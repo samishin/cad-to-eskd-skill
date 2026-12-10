@@ -1,0 +1,40 @@
+"""Приёмка закрытой формы и смещения зоны на собственном А2."""
+from collections import Counter
+import json
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+
+import fitz
+
+root=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(root/"scripts"))
+from bearing_cup_sheet import drawing,verify
+from verify_corpus import checked,digest
+
+manifest=json.loads((root/"examples/corpus-v1.json").read_text())
+row,=[r for r in manifest["sheets"] if r["id"]=="СПУРВ.0018"]
+single={**manifest,"sheets":[row]}
+lib=Path(sys.argv[1])
+assert checked(single,root,lib,"/usr/bin/python3")["verified_training_sheets"]==1
+g=json.loads(subprocess.check_output(["/usr/bin/python3",str(root/"scripts/bearing_cup_geometry.py"),
+             str(root/row["step"]),"--freecad-lib",str(lib)],text=True))
+assert g["gap_mm3"]==[0,0]
+def words(pdf):
+    with fitz.open(pdf) as doc:
+        return Counter(w[4] for w in doc[0].get_text("words"))
+
+with tempfile.TemporaryDirectory() as td:
+    out=Path(td)
+    a,b=out/"correct.pdf",out/"wrong-zone.pdf"
+    meta=drawing(a,g)
+    assert digest(a)==row["pdf_sha256"] and verify(a,g,meta)["labels_checked"]>=30
+    drawing(b,g,shift=True)
+    assert words(a)==words(b)
+    try:verify(b,g,meta)
+    except ValueError as exc:
+        finding=json.loads(str(exc))
+        assert finding["rule"]=="PDF_TREATMENT_ZONE" and finding["surface"]=="seat_inner_before_groove"
+    else:raise AssertionError("Схема с цементацией соседней ступени принята.")
+print("PASS: пересборка А2 совпала; подмена зоны с теми же надписями отклонена.")
