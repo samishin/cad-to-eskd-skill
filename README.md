@@ -6,3 +6,5 @@
 python tests/corpus_registry.py
 python scripts/verify_corpus.py --freecad-lib /usr/lib/freecad/lib
 ```
+
+Сравнение архитектуры открытых CAD-скиллов: [обзор аналогов](references/cad-skill-benchmark.md).
