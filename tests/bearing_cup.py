@@ -5,6 +5,7 @@ from pathlib import Path
 import subprocess
 import sys
 import tempfile
+from unittest.mock import patch
 
 import fitz
 
@@ -37,4 +38,11 @@ with tempfile.TemporaryDirectory() as td:
         finding=json.loads(str(exc))
         assert finding["rule"]=="PDF_TREATMENT_ZONE" and finding["surface"]=="seat_inner_before_groove"
     else:raise AssertionError("Схема с цементацией соседней ступени принята.")
+    wrong_form=out/"wrong-form.pdf"
+    with patch("bearing_cup_sheet.form1",return_value=None):
+        drawing(wrong_form,g)
+    try:verify(wrong_form,g,meta)
+    except ValueError as exc:
+        assert "185×55" in str(exc)
+    else:raise AssertionError("Лист без граф основной надписи принят.")
 print("PASS: пересборка А2 совпала; подмена зоны с теми же надписями отклонена.")
