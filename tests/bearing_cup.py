@@ -45,4 +45,20 @@ with tempfile.TemporaryDirectory() as td:
     except ValueError as exc:
         assert "185×55" in str(exc)
     else:raise AssertionError("Лист без граф основной надписи принят.")
-print("PASS: пересборка А2 совпала; подмена зоны с теми же надписями отклонена.")
+    for flag,rule in (("wrong_face","PDF_GDT_TARGET"),("wrong_datum","PDF_DATUM_TARGET")):
+        mutant=out/(flag+".pdf")
+        drawing(mutant,g,**{flag:True})
+        assert words(a)==words(mutant)
+        try:
+            verify(mutant,g,meta)
+        except ValueError as exc:
+            assert str(exc).startswith(rule+":"), str(exc)
+        else:
+            raise AssertionError(f"Векторная подмена {flag} принята.")
+
+# Две идеальные параллельные оси: диаметр отверстия и ориентация
+# переднего торца одинаковы. Только отдельное требование к оси их различает.
+from decimal import Decimal
+limit=Decimal("0.08")  # Только учебная цилиндрическая зона, не ТТ листа.
+assert 2*Decimal("0.00") <= limit < 2*Decimal("0.06")
+print("PASS: А2 совпал; подмена зоны цементации, торца допуска и базы отклонена.")

@@ -2,6 +2,7 @@
 import argparse
 from hashlib import sha256
 import json
+from math import hypot
 from pathlib import Path
 import tempfile
 
@@ -13,7 +14,7 @@ from form1_layout import form1, verify_form1
 def n(v):
     return f"{v:g}".replace(".",",")
 
-def drawing(path,g,shift=False):
+def drawing(path,g,shift=False,*,wrong_face=False,wrong_datum=False):
     s=Sheet(path,594,420)
     s.rect(20,5,589,415,.70)
     from reportlab.pdfbase import pdfmetrics
@@ -118,8 +119,9 @@ def drawing(path,g,shift=False):
     vdim(418,oy-2*rf,oy+2*rf,ox+2*e,f"⌀{n(2*rf)} ±0,20")
     # Базовая ось задана диаметром заднего наружного цилиндра.
     bx,by=254,oy+2*ro+2
-    s.poly([(bx,by),(bx-1.6,by+3),(bx+1.6,by+3)],fill=1)
-    s.line((bx,by+3),(bx,by+11))
+    tx=254+16 if wrong_datum else bx
+    s.poly([(tx,by),(tx-1.6,by+3),(tx+1.6,by+3)],fill=1)
+    s.line((tx,by+3),(bx,by+11))
     s.rect(bx-3,by+11,bx+3,by+17,.30);label(bx,by+15.4,"А",3.6)
     # Перпендикулярность переднего фланцевого торца к базовой оси.
     fx,fy=458,227
@@ -129,7 +131,7 @@ def drawing(path,g,shift=False):
     s.line((fx+3.5,fy+2.1),(fx+3.5,fy+5.9),.29)
     s.text(fx+15,fy+5.7,"0,06",3.55)
     s.text(fx+26.5,fy+5.7,"А",3.55)
-    t=(ox+2*e,oy+2*(p+h)+4); q=(444,fy+4)
+    t=(ox+2*(b if wrong_face else e),oy+2*(p+h)+4); q=(444,fy+4)
     s.line(t,q);s.line(q,(fx,fy+4))
     dx,dy=t[0]-q[0],t[1]-q[1];m=(dx*dx+dy*dy)**.5
     s.arrow(*t,dx/m,dy/m)
@@ -175,6 +177,60 @@ def drawing(path,g,shift=False):
     return labels,dimlabels,dict(surface="seat_inner_before_groove",axial_mm=line,
                                  y_surface_mm=y,scheme_mm=(74,300,202,364))
 
+def verify_gdt(page,g):
+    """Проверка двух привязок профиля А2 по векторной геометрии PDF."""
+    lines,triangles=[],[]
+    for path in page.get_drawings():
+        edges=[((a.x/U,a.y/U),(b.x/U,b.y/U)) for kind,*pts in path["items"]
+               if kind=="l" for a,b in [pts]]
+        if path["type"]=="s" and path.get("width"):
+            lines.extend((a,b,path["width"]/U) for a,b in edges)
+        if path["type"]=="f" and len(edges)==3:
+            triangles.append(tuple(a for a,_ in edges))
+
+    def near(p,q):
+        return hypot(p[0]-q[0],p[1]-q[1])<.04  # Погрешность PDF, не допуск детали.
+
+    def line(p,q,thick=False):
+        return any((w>=.6 if thick else w<=.35) and
+                   ((near(a,p) and near(b,q)) or (near(b,p) and near(a,q)))
+                   for a,b,w in lines)
+
+    def triangle(*pts):
+        return any(all(any(near(p,q) for q in t) for p in pts) for t in triangles)
+
+    def word(rect,value):
+        return page.get_text(clip=fitz.Rect(*(v*U for v in rect))).strip()==value
+
+    # Положение рамки фиксировано профилем. Торец и диапазон его
+    # материала получаются из импортированного STEP, а не из генератора выносок.
+    x=270+2*g["end"]
+    y=141+2*(g["p"]+g["h"])
+    tip,knee,entry=(x,y+4),(444,231),(458,231)
+    dx,dy=tip[0]-knee[0],tip[1]-knee[1]
+    h=hypot(dx,dy)
+    dx,dy=dx/h,dy/h
+    a,b=tip[0]-2.7*dx,tip[1]-2.7*dy
+    if not (line((x,y),(x,141+2*g["front"]),thick=True)
+            and line(tip,knee) and line(knee,entry)
+            and triangle(tip,(a-.55*dy,b+.55*dx),(a+.55*dy,b-.55*dx))
+            and line((459.5,232.9),(463.5,232.9))
+            and line((461.5,229.1),(461.5,232.9))
+            and word((465,227,481,235),"0,06") and word((481,227,488,235),"А")):
+        raise ValueError("PDF_GDT_TARGET: рамка ⊥ 0,06 | А не привязана к переднему торцу.")
+
+    lo,hi=141-2*g["rear"],141+2*g["rear"]
+    x=254
+    # Проверяем обе выносные линии от наружного Ø60 и совмещение
+    # знака базы с продолжением той же диаметральной размерной линии.
+    if not (line((x,lo),(x,hi))
+            and all(line((270,y0),(x-2,y0)) for y0 in (lo,hi))
+            and triangle((x,hi+2),(x-1.6,hi+5),(x+1.6,hi+5))
+            and line((x,hi+5),(x,hi+13))
+            and word((x-3,hi+13,x+3,hi+19),"А")):
+        raise ValueError("PDF_DATUM_TARGET: знак А не привязан к размерной линии наружного Ø60.")
+
+
 def verify(pdf,g,meta):
     labels,dimlabels,zone=meta
     issue=graphic_zone(pdf,**zone)
@@ -192,8 +248,7 @@ def verify(pdf,g,meta):
             if " ".join(r[4] for r in ordered)!=t:
                 raise ValueError(f"PDF: отсутствует или пересекается надпись {t!r}.")
         page_text=page.get_text()
-        if "0,06" not in page.get_text(clip=fitz.Rect(*(v*U for v in (465,227,481,235)))):
-            raise ValueError("PDF: не подтверждено значение в рамке допуска торца.")
+        verify_gdt(page,g)
         for x,y,t,vertical in dimlabels:
             rect=(x-7,y-14,x+4,y+14) if vertical else (x-15,y-7,x+15,y+4)
             content=page.get_text(clip=fitz.Rect(*(v*U for v in rect)))
