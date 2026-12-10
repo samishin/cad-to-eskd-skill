@@ -8,3 +8,5 @@ python scripts/verify_corpus.py --freecad-lib /usr/lib/freecad/lib
 ```
 
 Сравнение архитектуры открытых CAD-скиллов: [обзор аналогов](references/cad-skill-benchmark.md).
+
+Внешний эталон со сложным выносным элементом: [пара PDF/STEP на шкив ODRI](references/odri-pulley-holdout.md), вне счётчика корпуса.
