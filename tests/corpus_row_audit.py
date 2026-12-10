@@ -13,7 +13,7 @@ import fitz
 root=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(root/"scripts"))
 from verify_corpus import checked
-from slot_sheet import Sheet, draw, generate, X, Y, SY
+from slot_sheet import Sheet, draw, generate, U, X, Y, SY
 
 m=json.loads((root/"examples/corpus-v1.json").read_text())
 m["sheets"]=[r for r in m["sheets"] if r["id"] in {"СПУРВ.0016","СПУРВ.0017"}]
@@ -77,6 +77,24 @@ with tempfile.TemporaryDirectory() as work:
             "PDF_FEATURE_BINDING",expected_feature,expected_missing)
         assert len(issue["zone_mm"])==4
 
+    # Эллипс того же габарита вместо первого паза, прочие команды PDF не меняются.
+    from reportlab.pdfgen.canvas import Canvas
+    original_round_rect=Canvas.roundRect
+    x0=X+feature["x"]-feature["length"]/2
+    def elliptical_slot(canvas,x,y,w,h,r,*args,**kwargs):
+        if abs(x/U-x0)<1e-6:
+            return canvas.ellipse(x,y,x+w,y+h,*args,**kwargs)
+        return original_round_rect(canvas,x,y,w,h,r,*args,**kwargs)
+    with patch.object(Canvas,"roundRect",elliptical_slot):
+        draw(altered,g)
+    assert words(altered)==correct
+    b["pdf_sha256"]=hash(altered)
+    report=check(m,base)
+    assert report["verified_training_sheets"]==1, "Эллипс того же габарита принят."
+    issue,=report["sheets"][-1]["findings"]
+    assert issue["rule"]=="PDF_FEATURE_CONTOUR" and issue["feature"]==feature["id"]
+    assert issue["deviation_mm"]>1
+
     # Иной байтовый STEP с допустимым комментарием после HEADER — та же номинальная геометрия.
     dup=base/"examples/duplicate"
     dup.mkdir()
@@ -98,3 +116,4 @@ with tempfile.TemporaryDirectory() as work:
 print("PASS: второй лист без жёстко заданного пути принят; после подмены блокируется только испорченная строка.")
 print("PASS: повторный экспорт того же номинала под другим обозначением исключён.")
 print("PASS: сдвиг выносной линии и стрелки Ra обнаружен без изменений текста PDF.")
+print("PASS: эллиптическая подмена продольного паза отклонена по контуру.")

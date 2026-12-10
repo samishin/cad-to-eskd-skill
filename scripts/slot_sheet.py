@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 import tempfile
 import subprocess
-from math import hypot
+from math import atan2, hypot, pi
 
 from academic_audit import Gray,pdf_words,to_words,PT_PER_MM as U,sha
 from assembly_sheet import Sheet
@@ -15,10 +15,33 @@ TOP,ROW=63,9
 
 class BindingError(ValueError):
     """Дефект графической привязки на экспортированном листе."""
-    def __init__(self, feature, view, sheet_box, expected, missing):
+    def __init__(self, feature, view, sheet_box, expected, missing, rule="PDF_FEATURE_BINDING"):
         super().__init__(f"{view}, {feature}: неверная привязка ({missing}).")
-        self.finding = {"rule": "PDF_FEATURE_BINDING", "severity": "blocking", "view": view,
+        self.finding = {"rule": rule, "severity": "blocking", "view": view,
                         "feature": feature, "zone_mm": sheet_box, "expected": expected, "missing": missing}
+
+def outline_error(items,x,y,length,width):
+    """Проверка замкнутого контура по номинальному кругу или капсуле в масштабе 1:1."""
+    pts=[]
+    for item in items:
+        if item[0] not in {"l","c"}:
+            return None
+        p=[(q.x/U-x,q.y/U-y) for q in item[1:]]
+        if pts and hypot(pts[-1][0]-p[0][0],pts[-1][1]-p[0][1])>.015:
+            return None
+        if not pts:
+            pts.append(p[0])
+        for k in range(1,65):
+            t=k/64
+            weights=(1-t,t) if item[0]=="l" else ((1-t)**3,3*t*(1-t)**2,3*t*t*(1-t),t**3)
+            pts.append(tuple(sum(w*q[i] for w,q in zip(weights,p)) for i in (0,1)))
+    if not pts or hypot(pts[-1][0]-pts[0][0],pts[-1][1]-pts[0][1])>.015:
+        return None
+    turn=sum(atan2(a*d-b*c,a*c+b*d) for (a,b),(c,d) in zip(pts,pts[1:]))
+    if abs(abs(turn)-2*pi)>.015:
+        return None
+    half_spine=(length-width)/2
+    return max(abs(hypot(max(0,abs(a)-half_spine),b)-width/2) for a,b in pts)
 
 def n(v):return f"{v:.5f}".rstrip("0").rstrip(".").replace(".",",")
 
@@ -211,7 +234,15 @@ def audit(pdf,g,meta):
         else:a,b=f["length"],f["width"]
         shape=[p for p in paths if any(item[0]=="c" for item in p["items"]) and
                  all(abs(u/U-v)<.1 for u,v in zip(tuple(p["rect"]),(x-a/2,y-b/2,x+a/2,y+b/2)))]
-        if len(shape)!=1:raise ValueError(f"{f['id']}: контур не на своей позиции.")
+        limit=.04  # Порог сверки векторов листа, не допуск детали.
+        error=outline_error(shape[0]["items"],x,y,a,b) if len(shape)==1 else None
+        if error is None or error>limit:
+            detail="нет единого замкнутого контура" if error is None else "отклонение контура"
+            issue=BindingError(f["id"],plan,(x-a/2,y-b/2,x+a/2,y+b/2),
+                               {"length_mm":a,"width_mm":b,"pdf_check_threshold_mm":limit},
+                               detail,rule="PDF_FEATURE_CONTOUR")
+            issue.finding["deviation_mm"]=round(error,4) if error is not None else None
+            raise issue
         if f["kind"]=="round":continue
         if not all(bound(p,q) for p,q in midpoint_lines(x,y)):
             raise ValueError(f"{f['id']}: метка не привязана к середине паза.")
