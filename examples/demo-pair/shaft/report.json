@@ -1,0 +1,396 @@
+{
+  "status": "draft_not_for_manufacturing",
+  "source": "shaft.step",
+  "source_sha256": "9503d3cccc1d259a0e4f8cc33eeb4507d03fa77c884770fc28d5adc68cf47ef4",
+  "freecad": "1.0.0",
+  "units": "mm",
+  "aabb_mm": [
+    126.0,
+    56.0,
+    56.0
+  ],
+  "aabb_is_not_drawing_dimensions": true,
+  "tight_aabb_mm": [
+    126.0,
+    56.0,
+    56.0
+  ],
+  "scale": 1.0,
+  "projection": "first_angle",
+  "sheet": {
+    "format": "A4 portrait",
+    "template": "ГОСТ Р 2.104-2023, форма 1: черновой профиль",
+    "fields": {
+      "designation": "СПУРВ.0010",
+      "title": "Вал с кольцевой канавкой",
+      "material": "Сталь 40Х ГОСТ 4543-2016",
+      "scale": "1:1",
+      "sheets": "1"
+    }
+  },
+  "visible_edges": {
+    "ShaftFront": 22
+  },
+  "section_y_mm": null,
+  "bushing": null,
+  "prismatic": null,
+  "shaft": {
+    "status": "verified_geometry",
+    "axis": "X",
+    "length": 126.0,
+    "stations": [
+      0.0,
+      2.0,
+      23.0,
+      41.0,
+      49.0,
+      78.0,
+      125.0,
+      126.0
+    ],
+    "segments": [
+      {
+        "from": 0.0,
+        "to": 2.0,
+        "r_left": 17.0,
+        "r_right": 19.0,
+        "kind": "chamfer45"
+      },
+      {
+        "from": 2.0,
+        "to": 23.0,
+        "r_left": 19.0,
+        "r_right": 19.0,
+        "kind": "cylinder",
+        "diameter": 38.0,
+        "id": "D1"
+      },
+      {
+        "from": 23.0,
+        "to": 41.0,
+        "r_left": 24.0,
+        "r_right": 24.0,
+        "kind": "cylinder",
+        "diameter": 48.0,
+        "id": "D2"
+      },
+      {
+        "from": 41.0,
+        "to": 49.0,
+        "r_left": 21.0,
+        "r_right": 21.0,
+        "kind": "cylinder",
+        "diameter": 42.0,
+        "id": "D3"
+      },
+      {
+        "from": 49.0,
+        "to": 78.0,
+        "r_left": 28.0,
+        "r_right": 28.0,
+        "kind": "cylinder",
+        "diameter": 56.0,
+        "id": "D4"
+      },
+      {
+        "from": 78.0,
+        "to": 125.0,
+        "r_left": 20.0,
+        "r_right": 20.0,
+        "kind": "cylinder",
+        "diameter": 40.0,
+        "id": "D5"
+      },
+      {
+        "from": 125.0,
+        "to": 126.0,
+        "r_left": 20.0,
+        "r_right": 19.0,
+        "kind": "chamfer45"
+      }
+    ],
+    "axial_chain": [
+      {
+        "id": "ChamferLeft",
+        "kind": "chamfer45",
+        "from": 0.0,
+        "to": 2.0,
+        "value": 2.0
+      },
+      {
+        "id": "ChamferRight",
+        "kind": "chamfer45",
+        "from": 125.0,
+        "to": 126.0,
+        "value": 1.0
+      },
+      {
+        "id": "Length3",
+        "kind": "axial",
+        "from": 0.0,
+        "to": 23.0,
+        "value": 23.0
+      },
+      {
+        "id": "Length4",
+        "kind": "axial",
+        "from": 0.0,
+        "to": 41.0,
+        "value": 41.0
+      },
+      {
+        "id": "Length5",
+        "kind": "axial",
+        "from": 0.0,
+        "to": 49.0,
+        "value": 49.0
+      },
+      {
+        "id": "Length6",
+        "kind": "axial",
+        "from": 0.0,
+        "to": 78.0,
+        "value": 78.0
+      },
+      {
+        "id": "Length7",
+        "kind": "axial",
+        "from": 0.0,
+        "to": 126.0,
+        "value": 126.0
+      }
+    ],
+    "symmetric_difference_mm3": 2.240994945168495e-09,
+    "verification_tolerance_mm3": 0.0002011938767211953,
+    "general_tolerance_checks": [
+      {
+        "kind": "chamfer_height",
+        "role": "working",
+        "nominal": 2.0,
+        "x_mm": [
+          0.0,
+          2.0
+        ],
+        "result": {
+          "source": "general_m",
+          "table": 2,
+          "min": "1.8",
+          "max": "2.2"
+        }
+      },
+      {
+        "kind": "angle",
+        "role": "working",
+        "nominal": 45,
+        "short_side_mm": 2.8284271247461903,
+        "short_side_basis": "upper_bound_by_chamfer_face_length",
+        "x_mm": [
+          0.0,
+          2.0
+        ],
+        "result": {
+          "source": "general_m",
+          "table": 3,
+          "min": "44",
+          "max": "46"
+        }
+      },
+      {
+        "kind": "chamfer_height",
+        "role": "working",
+        "nominal": 1.0,
+        "x_mm": [
+          125.0,
+          126.0
+        ],
+        "result": {
+          "source": "general_m",
+          "table": 2,
+          "min": "0.8",
+          "max": "1.2"
+        }
+      },
+      {
+        "kind": "angle",
+        "role": "working",
+        "nominal": 45,
+        "short_side_mm": 1.4142135623730951,
+        "short_side_basis": "upper_bound_by_chamfer_face_length",
+        "x_mm": [
+          125.0,
+          126.0
+        ],
+        "result": {
+          "source": "general_m",
+          "table": 3,
+          "min": "44",
+          "max": "46"
+        }
+      }
+    ],
+    "native_dimensions": [
+      {
+        "name": "D1",
+        "nominal": 38.0,
+        "format": "⌀%.6w h7",
+        "label_mm": [
+          62.0,
+          136.0
+        ]
+      },
+      {
+        "name": "D2",
+        "nominal": 48.0,
+        "format": "⌀%.6w",
+        "label_mm": [
+          81.5,
+          136.0
+        ]
+      },
+      {
+        "name": "D3",
+        "nominal": 42.0,
+        "format": "⌀%.6w",
+        "label_mm": [
+          94.5,
+          136.0
+        ]
+      },
+      {
+        "name": "D4",
+        "nominal": 56.0,
+        "format": "⌀%.6w",
+        "label_mm": [
+          113.0,
+          136.0
+        ]
+      },
+      {
+        "name": "D5",
+        "nominal": 40.0,
+        "format": "⌀%.6w k6",
+        "label_mm": [
+          151.0,
+          136.0
+        ]
+      },
+      {
+        "name": "ChamferLeft",
+        "nominal": 2.0,
+        "format": "%.6w × 45°",
+        "label_mm": [
+          38.0,
+          103.0
+        ]
+      },
+      {
+        "name": "ChamferRight",
+        "nominal": 1.0,
+        "format": "%.6w × 45°",
+        "label_mm": [
+          187.5,
+          103.0
+        ]
+      },
+      {
+        "name": "Length3",
+        "nominal": 23.0,
+        "format": "%.6w",
+        "label_mm": [
+          61.0,
+          92.0
+        ]
+      },
+      {
+        "name": "Length4",
+        "nominal": 41.0,
+        "format": "%.6w",
+        "label_mm": [
+          70.0,
+          83.0
+        ]
+      },
+      {
+        "name": "Length5",
+        "nominal": 49.0,
+        "format": "%.6w",
+        "label_mm": [
+          74.0,
+          74.0
+        ]
+      },
+      {
+        "name": "Length6",
+        "nominal": 78.0,
+        "format": "%.6w",
+        "label_mm": [
+          88.5,
+          65.0
+        ]
+      },
+      {
+        "name": "Length7",
+        "nominal": 126.0,
+        "format": "%.6w",
+        "label_mm": [
+          112.5,
+          56.0
+        ]
+      }
+    ]
+  },
+  "housing": null,
+  "eskd_review": {
+    "release_allowed": false,
+    "reference_dimension_standard": "ГОСТ 2.307-2011: проверенный поднабор, не декларация соответствия",
+    "checked_subset": [
+      "ГОСТ 2.307-2011, п. 4.13: незамкнутая цепь рабочих осевых размеров",
+      "ГОСТ 2.307-2011, п. 5.44: оформление распознанных концевых фасок 45°",
+      "ГОСТ 2.307-2011, п. 5.31: штрихи не пересекают проверенные размерные надписи"
+    ],
+    "manual_gates": [
+      "применимая редакция и утверждённая основная надпись предприятия",
+      "функциональные базы и позиционные/геометрические допуски",
+      "предельные отклонения всех рабочих размеров либо подтверждённое общее указание",
+      "шероховатость, материал и технические требования нужной ревизии",
+      "нормоконтроль по полному комплекту КД"
+    ],
+    "coordinate_table_is_not_eskd_verification": false,
+    "pdf_checks": {
+      "vector": true,
+      "page_count": 1,
+      "checked_dimension_count": 12,
+      "text_labels_checked_by_position": true,
+      "text_overlap": false,
+      "text_outside_frame": false,
+      "dimension_text_crossed_by_stroke": false,
+      "general_tolerance_note": true
+    }
+  },
+  "declared": {
+    "designation": "СПУРВ.0010",
+    "title": "Вал с кольцевой канавкой",
+    "material": "Сталь 40Х ГОСТ 4543-2016",
+    "shaft_fits": {
+      "D1": "h7",
+      "D5": "k6"
+    },
+    "step_sha256": "9503d3cccc1d259a0e4f8cc33eeb4507d03fa77c884770fc28d5adc68cf47ef4",
+    "source": "Учебная КД СПУРВ, ред. Б",
+    "shaft_general_tolerances": {
+      "standard": "ГОСТ 30893.1-2002",
+      "class": "m",
+      "process": "metal_cutting"
+    }
+  },
+  "missing": [],
+  "needs_review": [
+    "Ориентация главного вида по осям модели и достаточность видов/разрезов",
+    "Размеры, допуски, базы, технические требования, материал и шероховатость",
+    "Утверждённая основная надпись и применимая редакция ЕСКД"
+  ],
+  "output_sha256": {
+    "drawing.FCStd": "c695e6b3e3608c5e711cbde6f203827382f5dbc3d564a4f01b7092a41da91133",
+    "drawing.pdf": "be33a570a481437ab931f1dd08b72d8fe78a42390ca33cef6414234ac94e5761"
+  }
+}

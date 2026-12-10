@@ -1,0 +1,110 @@
+{
+  "cap_pdf": {
+    "format": "A4",
+    "word_callout": "9 x 3.4 THRU",
+    "checked_visible_bore_circles": 9,
+    "leader_joins_bore_circle": true,
+    "pitch_pdf_text": "73 ±0.1",
+    "drawing_standard": "GB/T (графическая сверка поднабора, не ЕСКД)",
+    "formal_release_revision_verified": false
+  },
+  "geometry": {
+    "freecad": "1.0.0",
+    "cap": {
+      "faces": 62,
+      "raw_bore_faces": 18,
+      "axes_xy_mm": [
+        [
+          -35.945483,
+          6.338158
+        ],
+        [
+          -31.609927,
+          -18.25
+        ],
+        [
+          -23.461748,
+          27.960622
+        ],
+        [
+          -12.483735,
+          -34.298781
+        ],
+        [
+          0.0,
+          36.5
+        ],
+        [
+          12.483735,
+          -34.298781
+        ],
+        [
+          23.461748,
+          27.960622
+        ],
+        [
+          31.609927,
+          -18.25
+        ],
+        [
+          35.945483,
+          6.338158
+        ]
+      ],
+      "dia_mm": 3.4,
+      "pitch_dia_mm": 73,
+      "cylindrical_spans_mm": [
+        3.5
+      ],
+      "through_count": 9
+    },
+    "mirror": {
+      "faces": [
+        320,
+        320
+      ],
+      "fixed_frame_vertices": [
+        475,
+        475
+      ],
+      "direct_vertex_matches": 114,
+      "z_reflected_vertex_matches": 475,
+      "boolean_difference_each_way_mm3": [
+        0.0,
+        0.0
+      ],
+      "reported_volume_delta_mm3": 0.00496447,
+      "proper_rigid_equivalence_not_checked": true
+    }
+  },
+  "spreadsheet": [
+    [
+      "D2W-02-07 Bearing End Cap",
+      4,
+      "6061-T6",
+      null
+    ],
+    [
+      "D2W-02-05 Lower Leg",
+      2,
+      "7075-T6",
+      "150-grit sandblasting; black anodizing"
+    ],
+    [
+      "Mirrored D2W-02-05 Lower Leg",
+      2,
+      "7075-T6",
+      "150-grit sandblasting; black anodizing"
+    ]
+  ],
+  "omitted_thru_caught": true,
+  "mirrored_quantity_separate": true,
+  "source_sha256": {
+    "cap.step": "eb426dbe5f825b02a76f109135a0902fc1309eedc18720b0c4c6625f0767ac10",
+    "cap.pdf": "79852a6c3a82d692b9bf3212baf09a65663321b84be79df43dd9bb253506f886",
+    "leg.step": "cd2e06572cf94d373735765413ac9af3098a380bf65e9b179d458993bc35a59f",
+    "leg-mirror.step": "7801015bed7162fd2b54fd0d3af706db6745fb813a182c301967b224eca7a701",
+    "leg.pdf": "e05fbb28238769e8df0fa5307ae303c6fd11a90e6becb926ec79212ad3d73355",
+    "orders.xlsx": "ad203e185c06a425a2d930da1c4a796f483b26805968f6fe236bb9950a00b600"
+  }
+}

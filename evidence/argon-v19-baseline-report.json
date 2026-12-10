@@ -1,0 +1,64 @@
+{
+  "status": "draft_not_for_manufacturing",
+  "source": "Heater_Block_16_x_18_x_17.step",
+  "source_sha256": "27db392120c21076eb1c44c1167a90e1520b6e76b9ec1d52322cac478439e0ee",
+  "freecad": "1.0.0",
+  "units": "mm",
+  "aabb_mm": [
+    18.0,
+    16.97815,
+    17.017658
+  ],
+  "aabb_is_not_drawing_dimensions": true,
+  "scale": 1.0,
+  "projection": "first_angle",
+  "sheet": {
+    "format": "A4 portrait",
+    "template": "ГОСТ Р 2.104-2023, форма 1: черновой профиль",
+    "fields": {
+      "designation": "",
+      "title": "",
+      "material": "",
+      "scale": "1:1",
+      "sheets": "1"
+    }
+  },
+  "visible_edges": {
+    "Front": 34,
+    "Top": 17,
+    "Right": 11
+  },
+  "section_y_mm": null,
+  "bushing": null,
+  "prismatic": null,
+  "shaft": null,
+  "housing": null,
+  "eskd_review": {
+    "release_allowed": false,
+    "reference_dimension_standard": "ГОСТ 2.307-2011: проверенный поднабор, не декларация соответствия",
+    "checked_subset": [],
+    "manual_gates": [
+      "применимая редакция и утверждённая основная надпись предприятия",
+      "функциональные базы и позиционные/геометрические допуски",
+      "предельные отклонения всех рабочих размеров либо подтверждённое общее указание",
+      "шероховатость, материал и технические требования нужной ревизии",
+      "нормоконтроль по полному комплекту КД"
+    ],
+    "coordinate_table_is_not_eskd_verification": false
+  },
+  "declared": {},
+  "missing": [
+    "designation",
+    "material",
+    "title"
+  ],
+  "needs_review": [
+    "Ориентация главного вида по осям модели и достаточность видов/разрезов",
+    "Размеры, допуски, базы, технические требования, материал и шероховатость",
+    "Утверждённая основная надпись и применимая редакция ЕСКД"
+  ],
+  "output_sha256": {
+    "drawing.FCStd": "4c52393094451be1cf3a3f4225cdb1705d092f8fd741127213e2ac7099e64a8b",
+    "drawing.pdf": "9484f031524f1cc1a8bb9005889860978cb036016315846015dd500f6c3d7e7f"
+  }
+}

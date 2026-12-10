@@ -1,0 +1,41 @@
+{
+  "requirements": {
+    "step_sha256": "a30910306af769a430a12234d790efa811dd57cafd2ddc8aed16fe7105793c9e",
+    "source": "Учебная КД СПУРВ.0013, ред. А",
+    "designation": "СПУРВ.0013",
+    "material": "Сталь 45 ГОСТ 1050-2013",
+    "tolerances_mm": {
+      "length": 0.2,
+      "width": 0.2,
+      "thickness": 0.1,
+      "pocket_length": 0.1,
+      "pocket_width": 0.1,
+      "offset_x": 0.1,
+      "offset_y": 0.1,
+      "depth": 0.1,
+      "plan_radius": 0.2,
+      "floor_radius": 0.1
+    },
+    "roughness_um": {
+      "floor_ra": 1.6,
+      "wall_ra": 3.2
+    }
+  },
+  "dimensions_mm": {
+    "length": 150.0,
+    "width": 100.0,
+    "thickness": 24.0,
+    "pocket_length": 86.0,
+    "pocket_width": 52.0,
+    "offset_x": 29.0,
+    "offset_y": 23.0,
+    "depth": 15.0,
+    "plan_radius": 5.0,
+    "floor_radius": 0.5
+  },
+  "boolean_gap_mm3": [
+    0.0,
+    0.0
+  ],
+  "release_allowed": false
+}

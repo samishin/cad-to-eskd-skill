@@ -1,0 +1,74 @@
+{
+  "sha256": "ffdd54c78cf1631ff7a6706e6fce0a26cbdf8724ed3deaa90b813a58d4607d06",
+  "source": "Учебные требования СПУРВ · редакция C (тот же STEP)",
+  "designation": "СПУРВ.0005",
+  "title": "Корпус редуктора",
+  "material": "СЧ20 ГОСТ 1412-85",
+  "cut_step_x": 136,
+  "seats": [
+    {
+      "id": "1",
+      "x": 85,
+      "z": 62,
+      "seat_d": 68,
+      "clear_d": 54,
+      "front_y": 4,
+      "rear_y": 166,
+      "depth": 11,
+      "fit": "H7",
+      "ra": 1.6
+    },
+    {
+      "id": "2",
+      "x": 187,
+      "z": 77,
+      "seat_d": 80,
+      "clear_d": 64,
+      "front_y": 4,
+      "rear_y": 166,
+      "depth": 13,
+      "fit": "H7",
+      "ra": 1.6
+    }
+  ],
+  "notes": [
+    "Шероховатость Ra 1,6 относится к посадочным расточкам 1 и 2.",
+    "Схема литейных уклонов и припусков не задана."
+  ],
+  "geometric_control": {
+    "datums": [
+      {
+        "label": "А",
+        "feature": "left_foot_bottom"
+      }
+    ],
+    "tolerances": [
+      {
+        "id": "flat_left_foot",
+        "feature": "left_foot_bottom",
+        "kind": "flatness",
+        "mm": 0.05,
+        "datums": []
+      },
+      {
+        "id": "parallel_top_flange",
+        "feature": "upper_flange_top",
+        "kind": "parallelism",
+        "mm": 0.1,
+        "datums": [
+          "А"
+        ]
+      }
+    ]
+  },
+  "mount_requirements": {
+    "9": {
+      "kind": "blind_flat",
+      "depth_mm": 13
+    },
+    "16": {
+      "kind": "through_local_wall",
+      "wall_mm": 18
+    }
+  }
+}

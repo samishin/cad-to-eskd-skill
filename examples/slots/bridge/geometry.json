@@ -1,0 +1,68 @@
+{
+  "status": "verified_geometry",
+  "dimensions_mm": {
+    "length_x": 146.0,
+    "length_y": 88.0,
+    "thickness_z": 22.0
+  },
+  "datum_step_mm": [
+    0.0,
+    0.0,
+    22.0
+  ],
+  "features": [
+    {
+      "kind": "slot",
+      "x": 39.0,
+      "y": 44.0,
+      "length": 40.0,
+      "width": 12.0,
+      "end_radius": 6.0,
+      "direction": "X",
+      "from_top": 0.0,
+      "to_top": 22.0,
+      "depth": 22.0,
+      "id": "P1",
+      "stage": 1,
+      "through_bottom": true
+    },
+    {
+      "kind": "slot",
+      "x": 104.0,
+      "y": 44.0,
+      "length": 37.0,
+      "width": 18.0,
+      "end_radius": 9.0,
+      "direction": "X",
+      "from_top": 0.0,
+      "to_top": 12.0,
+      "depth": 12.0,
+      "id": "P2",
+      "stage": 1,
+      "through_bottom": false
+    }
+  ],
+  "symmetric_difference_mm3": 0.0,
+  "verification_tolerance_mm3": 0.00026561823055906757,
+  "requirements": {
+    "designation": "СПУРВ.0016",
+    "material": "Сталь 45 ГОСТ 1050-2013",
+    "slot_roughness_ra_um": {
+      "P1": 3.2,
+      "P2": 1.6
+    },
+    "source": "Учебная КД СПУРВ.0016, ред. А",
+    "step_sha256": "966e66021f55eb5a2ba30da8507535236a93a523618ffb5b73dd4e7597c21269",
+    "title": "Плита с двумя пазами",
+    "tolerances_mm": {
+      "depth": 0.1,
+      "length": 0.1,
+      "length_x": 0.2,
+      "length_y": 0.2,
+      "thickness_z": 0.1,
+      "width": 0.05,
+      "x": 0.1,
+      "y": 0.1
+    }
+  }
+}

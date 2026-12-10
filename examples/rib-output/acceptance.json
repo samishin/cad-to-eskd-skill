@@ -1,0 +1,63 @@
+{
+  "verdict": "reference_pass",
+  "checks": [
+    {
+      "check": "one_sheet",
+      "pass": true,
+      "found_pages": 1
+    },
+    {
+      "check": "a3_landscape",
+      "pass": true,
+      "size_mm": [
+        419.999936111111,
+        297.0000127777778
+      ]
+    },
+    {
+      "check": "А–А",
+      "pass": true
+    },
+    {
+      "check": "Б–Б",
+      "pass": true
+    },
+    {
+      "check": "long_rib_blank",
+      "pass": true,
+      "ink_ratio": 0.00223
+    },
+    {
+      "check": "long_rib_contour",
+      "pass": true,
+      "ink_ratio": 0.77215
+    },
+    {
+      "check": "long_wall_hat",
+      "pass": true,
+      "ink_ratio": 0.11216
+    },
+    {
+      "check": "long_body_hat",
+      "pass": true,
+      "ink_ratio": 0.10819
+    },
+    {
+      "check": "transverse_rib_hat",
+      "pass": true,
+      "ink_ratio": 0.09777
+    },
+    {
+      "check": "transverse_base_hat",
+      "pass": true,
+      "ink_ratio": 0.10235
+    },
+    {
+      "check": "transverse_outside_blank",
+      "pass": true,
+      "ink_ratio": 0.0
+    }
+  ],
+  "release_allowed": false,
+  "pdf_sha256": "3e259a2dc5f90678e7b7ee2d86951bab7138b82fe0be40b526f7d59db740d05c"
+}

@@ -1,0 +1,159 @@
+{
+  "designation": "PP-MP0114",
+  "source_pdf_revision": "A",
+  "step_sha256": "27db392120c21076eb1c44c1167a90e1520b6e76b9ec1d52322cac478439e0ee",
+  "pdf_sha256": "26523f049fcb4955ecac5078ff43a7067c447522ff84808b5fef6c22b58a0f62",
+  "numeric_checks": {
+    "width": {
+      "source": "18.0",
+      "geometry": "18.0",
+      "equal_at_print_precision": true,
+      "source_general_plus_minus": "0.75",
+      "binding": "profile_geometry"
+    },
+    "depth": {
+      "source": "16.0",
+      "geometry": "16.0",
+      "equal_at_print_precision": true,
+      "source_general_plus_minus": "0.75",
+      "binding": "profile_geometry"
+    },
+    "height": {
+      "source": "17.0",
+      "geometry": "17.0",
+      "equal_at_print_precision": true,
+      "source_general_plus_minus": "0.75",
+      "binding": "profile_geometry"
+    },
+    "corner_count": {
+      "source": "4",
+      "geometry": "4",
+      "equal_at_print_precision": true,
+      "source_general_plus_minus": null,
+      "binding": "profile_geometry"
+    },
+    "corner_radius": {
+      "source": "2.0",
+      "geometry": "2.0",
+      "equal_at_print_precision": true,
+      "source_general_plus_minus": "0.75",
+      "binding": "profile_geometry"
+    },
+    "vertical_x": {
+      "source": "5.0",
+      "geometry": "5.0",
+      "equal_at_print_precision": true,
+      "source_general_plus_minus": "0.75",
+      "binding": "profile_geometry"
+    },
+    "vertical_y": {
+      "source": "8.0",
+      "geometry": "8.0",
+      "equal_at_print_precision": true,
+      "source_general_plus_minus": "0.75",
+      "binding": "profile_geometry"
+    },
+    "slot_r": {
+      "source": "1.0",
+      "geometry": "1.0",
+      "equal_at_print_precision": true,
+      "source_general_plus_minus": "0.75",
+      "binding": "profile_geometry"
+    },
+    "slot_depth": {
+      "source": "5.0",
+      "geometry": "5.0",
+      "equal_at_print_precision": true,
+      "source_general_plus_minus": "0.75",
+      "binding": "profile_geometry"
+    },
+    "upper_x": {
+      "source": "10.0",
+      "geometry": "10.0",
+      "equal_at_print_precision": true,
+      "source_general_plus_minus": "0.75",
+      "binding": "profile_geometry"
+    },
+    "upper_z": {
+      "source": "13.0",
+      "geometry": "13.0",
+      "equal_at_print_precision": true,
+      "source_general_plus_minus": "0.75",
+      "binding": "profile_geometry"
+    },
+    "lower_x": {
+      "source": "12.0",
+      "geometry": "12.0",
+      "equal_at_print_precision": true,
+      "source_general_plus_minus": "0.75",
+      "binding": "profile_geometry"
+    },
+    "lower_z": {
+      "source": "5.0",
+      "geometry": "5.0",
+      "equal_at_print_precision": true,
+      "source_general_plus_minus": "0.75",
+      "binding": "profile_geometry"
+    },
+    "lower_d": {
+      "source": "6.10",
+      "geometry": "6.10",
+      "equal_at_print_precision": true,
+      "source_general_plus_minus": "0.25",
+      "binding": "profile_geometry"
+    },
+    "side_y": {
+      "source": "8",
+      "geometry": "8.0",
+      "equal_at_print_precision": true,
+      "source_general_plus_minus": null,
+      "binding": "profile_geometry"
+    },
+    "side_z": {
+      "source": "5.0",
+      "geometry": "5.0",
+      "equal_at_print_precision": true,
+      "source_general_plus_minus": "0.75",
+      "binding": "profile_geometry"
+    },
+    "tilt_d": {
+      "source": "2.0",
+      "geometry": "2.0",
+      "equal_at_print_precision": true,
+      "source_general_plus_minus": "0.75",
+      "binding": "profile_geometry"
+    },
+    "tilt_angle": {
+      "source": "12",
+      "geometry": "12.0",
+      "equal_at_print_precision": true,
+      "source_general_plus_minus": "1",
+      "binding": "profile_geometry"
+    },
+    "rim_level": {
+      "source": "2.4",
+      "geometry": "2.41",
+      "equal_at_print_precision": true,
+      "source_general_plus_minus": "0.75",
+      "binding": "profile_candidate_review"
+    }
+  },
+  "count_agree": 19,
+  "all_numeric_agree": true,
+  "feature_landmark_rim_not_tip": true,
+  "side_reaches_lower_axis_probe": true,
+  "verified_source_only": {
+    "vertical": "M6×1.0, сквозная",
+    "upper": "M3×0.5, сквозная",
+    "side": "M3×0.5, до отверстия Ø6.10"
+  },
+  "unresolved": [
+    "Одинаковая ревизия именно рабочего STEP и PDF",
+    "Классы резьб и их полная спецификация для выпуска по ЕСКД",
+    "Смысл и единицы знака шероховатости 63",
+    "Общие отклонения для записи 8 без десятичной точки",
+    "Окончательная привязка размера 2.4 на наклонной расточке",
+    "Нормоконтроль, комплектность и допуск к производству"
+  ],
+  "release_allowed": false
+}

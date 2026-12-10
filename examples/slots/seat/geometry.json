@@ -1,0 +1,101 @@
+{
+  "status": "verified_geometry",
+  "dimensions_mm": {
+    "length_x": 132.0,
+    "length_y": 90.0,
+    "thickness_z": 20.0
+  },
+  "datum_step_mm": [
+    0.0,
+    0.0,
+    20.0
+  ],
+  "features": [
+    {
+      "kind": "round",
+      "x": 20.0,
+      "y": 17.0,
+      "diameter": 7.0,
+      "from_top": 0.0,
+      "to_top": 20.0,
+      "depth": 20.0,
+      "id": "P1",
+      "stage": 1,
+      "through_bottom": true
+    },
+    {
+      "kind": "round",
+      "x": 20.0,
+      "y": 73.0,
+      "diameter": 7.0,
+      "from_top": 0.0,
+      "to_top": 20.0,
+      "depth": 20.0,
+      "id": "P2",
+      "stage": 1,
+      "through_bottom": true
+    },
+    {
+      "kind": "slot",
+      "x": 65.0,
+      "y": 45.0,
+      "length": 54.0,
+      "width": 18.0,
+      "end_radius": 9.0,
+      "direction": "X",
+      "from_top": 0.0,
+      "to_top": 11.0,
+      "depth": 11.0,
+      "id": "P3",
+      "stage": 1,
+      "through_bottom": false
+    },
+    {
+      "kind": "round",
+      "x": 110.0,
+      "y": 17.0,
+      "diameter": 7.0,
+      "from_top": 0.0,
+      "to_top": 20.0,
+      "depth": 20.0,
+      "id": "P4",
+      "stage": 1,
+      "through_bottom": true
+    },
+    {
+      "kind": "round",
+      "x": 110.0,
+      "y": 73.0,
+      "diameter": 7.0,
+      "from_top": 0.0,
+      "to_top": 20.0,
+      "depth": 20.0,
+      "id": "P5",
+      "stage": 1,
+      "through_bottom": true
+    }
+  ],
+  "symmetric_difference_mm3": 0.0,
+  "verification_tolerance_mm3": 0.00022459408014513353,
+  "requirements": {
+    "designation": "СПУРВ.0015",
+    "material": "Сталь 45 ГОСТ 1050-2013",
+    "slot_roughness_ra_um": {
+      "P3": 1.6
+    },
+    "source": "Учебная КД СПУРВ.0015, ред. А",
+    "step_sha256": "cdda7bab85cf43732985dbda0ec32c6b68fa6ed3310a4bf7da117e4bd6d70117",
+    "title": "Плита с глухим пазом",
+    "tolerances_mm": {
+      "depth": 0.1,
+      "diameter": 0.05,
+      "length": 0.1,
+      "length_x": 0.2,
+      "length_y": 0.2,
+      "thickness_z": 0.1,
+      "width": 0.05,
+      "x": 0.1,
+      "y": 0.1
+    }
+  }
+}

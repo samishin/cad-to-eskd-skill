@@ -1,0 +1,258 @@
+{
+  "part": "SC-45A",
+  "pdf_sha256": "d0b8a4c57af17af6f0ff7771122ed0b7840741b78c4a5e61ee0cd3dd55f9c387",
+  "pdf_fields": {
+    "part_top": "SC-45A",
+    "part_bottom": "SC-45A",
+    "outside": "4.250",
+    "bore": "2.812",
+    "width": ".880",
+    "screw": "3/8-24",
+    "units": "INCHES",
+    "material": "ALUMINUM",
+    "finish_value": ""
+  },
+  "cad": {
+    "step_sha256": "507e8475da7087da170102cba0a72601a336ab779be6dbcc53fab837ec94d014",
+    "cad_version": "1.0.0",
+    "bodies": [
+      {
+        "body": 1,
+        "valid": false,
+        "role": "collar_half",
+        "outer_face": 1,
+        "bore_face": 12
+      },
+      {
+        "body": 2,
+        "valid": false,
+        "role": "collar_half",
+        "outer_face": 3,
+        "bore_face": 6
+      },
+      {
+        "body": 3,
+        "valid": true,
+        "role": "screw",
+        "crest_faces": [
+          13,
+          17,
+          21,
+          25,
+          29,
+          33,
+          37,
+          41,
+          45,
+          49,
+          53,
+          57,
+          61,
+          65,
+          69,
+          73,
+          77,
+          81,
+          85,
+          89,
+          93,
+          97,
+          101
+        ],
+        "checked_intervals": 22
+      },
+      {
+        "body": 4,
+        "valid": true,
+        "role": "screw",
+        "crest_faces": [
+          13,
+          17,
+          21,
+          25,
+          29,
+          33,
+          37,
+          41,
+          45,
+          49,
+          53,
+          57,
+          61,
+          65,
+          69,
+          73,
+          77,
+          81,
+          85,
+          89,
+          93,
+          97,
+          101
+        ],
+        "checked_intervals": 22
+      }
+    ],
+    "mm": {
+      "outside": [
+        {
+          "body": 1,
+          "value": 107.95
+        },
+        {
+          "body": 2,
+          "value": 107.95
+        }
+      ],
+      "bore": [
+        {
+          "body": 1,
+          "value": 71.4248
+        },
+        {
+          "body": 2,
+          "value": 71.4248
+        }
+      ],
+      "width": [
+        {
+          "body": 1,
+          "value": 22.352
+        },
+        {
+          "body": 2,
+          "value": 22.352
+        }
+      ],
+      "screw_major": [
+        {
+          "body": 3,
+          "value": 9.525
+        },
+        {
+          "body": 4,
+          "value": 9.525
+        }
+      ],
+      "screw_pitch": [
+        {
+          "body": 3,
+          "value": 1.05833333
+        },
+        {
+          "body": 4,
+          "value": 1.05833333
+        }
+      ]
+    }
+  },
+  "series_sha256": "5844cac52d3c729b8418413a11244446575c7843d791b547274efb7d0f145c72",
+  "series_fields": {
+    "bore": "2.812",
+    "outside": "4.250",
+    "width": "0.880",
+    "screw": "3/8-24",
+    "units": "INCHES"
+  },
+  "catalog_matches_print": true,
+  "numeric_resolution_mm": "0.001",
+  "checks": {
+    "outside": {
+      "pdf_mm": "107.9500",
+      "role": "catalog_limit_max",
+      "measurements": [
+        {
+          "body": 1,
+          "step_mm": 107.95,
+          "delta_mm": "0.0000"
+        },
+        {
+          "body": 2,
+          "step_mm": 107.95,
+          "delta_mm": "0.0000"
+        }
+      ],
+      "matches": true
+    },
+    "bore": {
+      "pdf_mm": "71.4248",
+      "role": "stated_bore",
+      "measurements": [
+        {
+          "body": 1,
+          "step_mm": 71.4248,
+          "delta_mm": "0.0000"
+        },
+        {
+          "body": 2,
+          "step_mm": 71.4248,
+          "delta_mm": "0.0000"
+        }
+      ],
+      "matches": true
+    },
+    "width": {
+      "pdf_mm": "22.3520",
+      "role": "catalog_limit_max",
+      "measurements": [
+        {
+          "body": 1,
+          "step_mm": 22.352,
+          "delta_mm": "0.0000"
+        },
+        {
+          "body": 2,
+          "step_mm": 22.352,
+          "delta_mm": "0.0000"
+        }
+      ],
+      "matches": true
+    },
+    "screw_major": {
+      "pdf_mm": "9.525",
+      "role": "fastener_geometry",
+      "measurements": [
+        {
+          "body": 3,
+          "step_mm": 9.525,
+          "delta_mm": "0.000"
+        },
+        {
+          "body": 4,
+          "step_mm": 9.525,
+          "delta_mm": "0.000"
+        }
+      ],
+      "matches": true
+    },
+    "screw_pitch": {
+      "pdf_mm": "1.058333333333333333333333333",
+      "role": "fastener_geometry",
+      "measurements": [
+        {
+          "body": 3,
+          "step_mm": 1.05833333,
+          "delta_mm": "-3.333333333333333333E-9"
+        },
+        {
+          "body": 4,
+          "step_mm": 1.05833333,
+          "delta_mm": "-3.333333333333333333E-9"
+        }
+      ],
+      "matches": true
+    }
+  },
+  "dimensional_values_match": true,
+  "all_solids_valid": false,
+  "release_allowed": false,
+  "working_drawing_generated": false,
+  "not_verified": [
+    "revision_equivalence",
+    "tolerances_and_fits",
+    "exact_alloy",
+    "roughness",
+    "thread_form_class_handedness",
+    "manufacturing_completeness"
+  ]
+}

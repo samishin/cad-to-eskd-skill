@@ -1,0 +1,90 @@
+{
+  "profile": "reference_rib_dimension_basis",
+  "pdf_sha256": "3e259a2dc5f90678e7b7ee2d86951bab7138b82fe0be40b526f7d59db740d05c",
+  "dimensions_mm": {
+    "length": 120.0,
+    "width": 80.0,
+    "base": 12.0,
+    "upright_x0": 94.0,
+    "upright_x1": 110.0,
+    "height": 82.0,
+    "rib_x0": 22.0,
+    "rib_z1": 65.0,
+    "rib_y0": 35.0,
+    "rib_width": 10.0
+  },
+  "independent_nominals": 10,
+  "constraints": [
+    {
+      "id": "length",
+      "a": "x0",
+      "b": "xmax",
+      "mm": "120",
+      "physical_line_mm": 120
+    },
+    {
+      "id": "rib_toe",
+      "a": "x0",
+      "b": "toe",
+      "mm": "22",
+      "physical_line_mm": 22
+    },
+    {
+      "id": "upright_location",
+      "a": "x0",
+      "b": "front",
+      "mm": "94",
+      "physical_line_mm": 94
+    },
+    {
+      "id": "upright_thickness",
+      "a": "front",
+      "b": "rear",
+      "mm": "16",
+      "physical_line_mm": 16
+    },
+    {
+      "id": "width",
+      "a": "y0",
+      "b": "ymax",
+      "mm": "80",
+      "physical_line_mm": 80
+    },
+    {
+      "id": "rib_offset",
+      "a": "y0",
+      "b": "rib0",
+      "mm": "35",
+      "physical_line_mm": 35
+    },
+    {
+      "id": "rib_thickness",
+      "a": "rib0",
+      "b": "rib1",
+      "mm": "10",
+      "physical_line_mm": 10
+    },
+    {
+      "id": "height",
+      "a": "z0",
+      "b": "zmax",
+      "mm": "82",
+      "physical_line_mm": 82
+    },
+    {
+      "id": "base_thickness",
+      "a": "z0",
+      "b": "base",
+      "mm": "12",
+      "physical_line_mm": 12
+    },
+    {
+      "id": "rib_height",
+      "a": "z0",
+      "b": "ribtop",
+      "mm": "65",
+      "physical_line_mm": 65
+    }
+  ],
+  "release_allowed": false
+}

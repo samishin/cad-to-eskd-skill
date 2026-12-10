@@ -1,0 +1,140 @@
+{
+  "verdict": "reference_pass",
+  "checks": [
+    {
+      "id": "one_A4",
+      "pass": true
+    },
+    {
+      "id": "origin_label",
+      "pass": true,
+      "expected": "Отсчёт от левого торца",
+      "actual": "Отсчёт от левого торца"
+    },
+    {
+      "id": "length",
+      "pass": true,
+      "expected": "40",
+      "actual": "40"
+    },
+    {
+      "id": "boundary_offset",
+      "pass": true,
+      "expected": "20",
+      "actual": "20"
+    },
+    {
+      "id": "scale",
+      "pass": true,
+      "expected": "2:1",
+      "actual": "2:1"
+    },
+    {
+      "id": "actual_band_line",
+      "pass": true,
+      "ink_ratio": 0.502
+    },
+    {
+      "id": "actual_length_line",
+      "pass": true
+    },
+    {
+      "id": "actual_band_offset_line",
+      "pass": true
+    },
+    {
+      "id": "I_diameter",
+      "pass": true,
+      "expected": "⌀30g6",
+      "actual": "⌀30g6"
+    },
+    {
+      "id": "I_start_end",
+      "pass": true,
+      "expected": "0–20",
+      "actual": "0–20"
+    },
+    {
+      "id": "I_numerator",
+      "pass": true,
+      "expected": "H7",
+      "actual": "H7"
+    },
+    {
+      "id": "I_denominator",
+      "pass": true,
+      "expected": "g6",
+      "actual": "g6"
+    },
+    {
+      "id": "I_fraction_bar",
+      "pass": true
+    },
+    {
+      "id": "I_hole_limit",
+      "pass": true,
+      "expected": "0…+21",
+      "actual": "0…+21"
+    },
+    {
+      "id": "I_shaft_limit",
+      "pass": true,
+      "expected": "−20…−7",
+      "actual": "−20…−7"
+    },
+    {
+      "id": "I_result",
+      "pass": true,
+      "expected": "зазор 7…41",
+      "actual": "зазор 7…41"
+    },
+    {
+      "id": "II_diameter",
+      "pass": true,
+      "expected": "⌀30p6",
+      "actual": "⌀30p6"
+    },
+    {
+      "id": "II_start_end",
+      "pass": true,
+      "expected": "20–40",
+      "actual": "20–40"
+    },
+    {
+      "id": "II_numerator",
+      "pass": true,
+      "expected": "H7",
+      "actual": "H7"
+    },
+    {
+      "id": "II_denominator",
+      "pass": true,
+      "expected": "p6",
+      "actual": "p6"
+    },
+    {
+      "id": "II_fraction_bar",
+      "pass": true
+    },
+    {
+      "id": "II_hole_limit",
+      "pass": true,
+      "expected": "0…+21",
+      "actual": "0…+21"
+    },
+    {
+      "id": "II_shaft_limit",
+      "pass": true,
+      "expected": "+22…+35",
+      "actual": "+22…+35"
+    },
+    {
+      "id": "II_result",
+      "pass": true,
+      "expected": "натяг 1…35",
+      "actual": "натяг 1…35"
+    }
+  ],
+  "release_allowed": false,
+  "pdf_sha256": "f00f7efefdad877c955a89c99e51b65fca9414e93b2ee73bc1f1cabc4a264b72"
+}

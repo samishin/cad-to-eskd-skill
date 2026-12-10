@@ -1,0 +1,182 @@
+{
+  "status": "draft_not_for_manufacturing",
+  "source": "complex-plate.step",
+  "source_sha256": "bb3fcc5f51232f23d11fa93f2e8207346ae951df5ef30f5dea6a20ef92489e4c",
+  "freecad": "1.0.0",
+  "units": "mm",
+  "aabb_mm": [
+    100.0,
+    72.0,
+    20.0
+  ],
+  "aabb_is_not_drawing_dimensions": true,
+  "scale": 0.5,
+  "projection": "first_angle",
+  "sheet": {
+    "format": "A4 portrait",
+    "template": "ГОСТ Р 2.104-2023, форма 1: черновой профиль",
+    "fields": {
+      "designation": "СПУРВ.0002",
+      "title": "Монтажная плита",
+      "material": "Сталь 45 ГОСТ 1050-2013",
+      "scale": "1:2",
+      "sheets": "3"
+    }
+  },
+  "visible_edges": {
+    "Front": 4,
+    "Top": 17,
+    "Right": 4,
+    "SectionAA": 20
+  },
+  "section_y_mm": 53.0,
+  "bushing": null,
+  "prismatic": {
+    "status": "verified_geometry",
+    "dimensions_mm": {
+      "length_x": 100.0,
+      "length_y": 72.0,
+      "thickness_z": 20.0
+    },
+    "datum_step_mm": [
+      0.0,
+      0.0,
+      20.0
+    ],
+    "features": [
+      {
+        "kind": "round",
+        "x": 14.0,
+        "y": 53.0,
+        "diameter": 14.0,
+        "from_top": 0.0,
+        "to_top": 4.0,
+        "depth": 4.0,
+        "id": "P1",
+        "stage": 1,
+        "through_bottom": false
+      },
+      {
+        "kind": "round",
+        "x": 14.0,
+        "y": 53.0,
+        "diameter": 8.0,
+        "from_top": 4.0,
+        "to_top": 20.0,
+        "depth": 16.0,
+        "id": "P1",
+        "stage": 2,
+        "through_bottom": true
+      },
+      {
+        "kind": "slot",
+        "x": 29.5,
+        "y": 15.5,
+        "length": 24.0,
+        "width": 7.0,
+        "end_radius": 3.5,
+        "direction": "X",
+        "from_top": 0.0,
+        "to_top": 20.0,
+        "depth": 20.0,
+        "id": "P2",
+        "stage": 1,
+        "through_bottom": true
+      },
+      {
+        "kind": "rectangle",
+        "x": 57.0,
+        "y": 37.0,
+        "length_x": 34.0,
+        "length_y": 24.0,
+        "from_top": 0.0,
+        "to_top": 6.0,
+        "depth": 6.0,
+        "id": "P3",
+        "stage": 1,
+        "through_bottom": false
+      },
+      {
+        "kind": "round",
+        "x": 57.0,
+        "y": 37.0,
+        "diameter": 8.0,
+        "from_top": 6.0,
+        "to_top": 11.0,
+        "depth": 5.0,
+        "id": "P3",
+        "stage": 2,
+        "through_bottom": false
+      },
+      {
+        "kind": "round",
+        "x": 83.0,
+        "y": 55.0,
+        "diameter": 6.5,
+        "from_top": 0.0,
+        "to_top": 12.0,
+        "depth": 12.0,
+        "id": "P4",
+        "stage": 1,
+        "through_bottom": false
+      }
+    ],
+    "symmetric_difference_mm3": 0.0,
+    "verification_tolerance_mm3": 0.00013388478563931827,
+    "section": {
+      "symbol": "А–А",
+      "through": "P1",
+      "step_y_mm": 53.0
+    },
+    "drawing_marks": {
+      "labeled_positions": true,
+      "position_count": 4
+    },
+    "drawing_dimensions": [
+      "OverallX",
+      "OverallZ",
+      "OverallY"
+    ]
+  },
+  "shaft": null,
+  "eskd_review": {
+    "release_allowed": false,
+    "reference_dimension_standard": "ГОСТ 2.307-2011: проверенный поднабор, не декларация соответствия",
+    "checked_subset": [],
+    "manual_gates": [
+      "применимая редакция и утверждённая основная надпись предприятия",
+      "функциональные базы и позиционные/геометрические допуски",
+      "предельные отклонения всех рабочих размеров либо подтверждённое общее указание",
+      "шероховатость, материал и технические требования нужной ревизии",
+      "нормоконтроль по полному комплекту КД"
+    ],
+    "coordinate_table_is_not_eskd_verification": true
+  },
+  "declared": {
+    "source": "Учебные требования",
+    "designation": "СПУРВ.0002",
+    "title": "Монтажная плита",
+    "material": "Сталь 45 ГОСТ 1050-2013",
+    "step_sha256": "bb3fcc5f51232f23d11fa93f2e8207346ae951df5ef30f5dea6a20ef92489e4c",
+    "requirements": [
+      {
+        "target": "P1.2",
+        "text": "Поле допуска отверстия H7; Ra 1,6 мкм."
+      },
+      {
+        "target": "general",
+        "text": "Острые кромки притупить по согласованному заданию."
+      }
+    ]
+  },
+  "missing": [],
+  "needs_review": [
+    "Ориентация главного вида по осям модели и достаточность видов/разрезов",
+    "Размеры, допуски, базы, технические требования, материал и шероховатость",
+    "Утверждённая основная надпись и применимая редакция ЕСКД"
+  ],
+  "output_sha256": {
+    "drawing.FCStd": "c6fd70c076cd31b618463092c13839d5d483043bba5515d1340a457e111cc594",
+    "drawing.pdf": "ab37217b49049ea79096c55582c5e03f2249cb5a6f10c48c12298b04abec1cce"
+  }
+}

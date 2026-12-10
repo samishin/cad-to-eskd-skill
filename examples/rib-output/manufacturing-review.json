@@ -1,0 +1,72 @@
+{
+  "profile": "reference_rib_dimension_basis",
+  "release_allowed": false,
+  "status": "blocked",
+  "checks": [
+    {
+      "id": "nominal_geometry",
+      "title": "Номинальная геометрия",
+      "status": "verified_subset",
+      "verified_linear_dimensions": 10,
+      "limit": "Только данный учебный кронштейн и его подтверждённая топология."
+    },
+    {
+      "id": "linear_tolerances",
+      "title": "Предельные отклонения рабочих размеров",
+      "status": "missing",
+      "individually_documented": [],
+      "possible_general_coverage": [],
+      "missing": [
+        "base_thickness",
+        "height",
+        "length",
+        "rib_height",
+        "rib_offset",
+        "rib_thickness",
+        "rib_toe",
+        "upright_location",
+        "upright_thickness",
+        "width"
+      ],
+      "reason": null,
+      "limit": "Даже заявление об общем классе не подтверждает, что покрытие и численные пределы проверены."
+    },
+    {
+      "id": "material",
+      "title": "Материал, документ и требуемое состояние",
+      "status": "missing",
+      "claimed_source": null
+    },
+    {
+      "id": "surface_finish",
+      "title": "Шероховатость и нормируемые поверхности",
+      "status": "missing",
+      "claimed_source": null
+    },
+    {
+      "id": "geometry_tolerances",
+      "title": "Функциональные базы и геометрические допуски",
+      "status": "missing",
+      "claimed_source": null
+    },
+    {
+      "id": "technical_requirements",
+      "title": "Технические требования, включая нужные покрытия или обработку",
+      "status": "missing",
+      "claimed_source": null
+    },
+    {
+      "id": "inspection",
+      "title": "Контролируемые параметры, метод и критерии приёмки",
+      "status": "missing",
+      "claimed_source": null
+    },
+    {
+      "id": "approval",
+      "title": "Утверждение КД и нормоконтроль",
+      "status": "missing",
+      "claimed_source": null
+    }
+  ],
+  "scope_warning": "Проверяется учебный профиль. Отметки в JSON не заменяют подтверждение инженером и выпуск."
+}

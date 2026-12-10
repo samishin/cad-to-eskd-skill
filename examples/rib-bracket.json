@@ -1,0 +1,33 @@
+{
+  "sha256": "14fba7808c0ff2d311778054f4fa210afbdc1144f91a17fdcad8cbdddc11d240",
+  "role": {
+    "id": "R1",
+    "kind": "stiffening_rib",
+    "long_axis": "X",
+    "evidence": "Учебная параметрическая модель СПУРВ R1"
+  },
+  "geometry_mm": {
+    "length": 120,
+    "width": 80,
+    "base": 12,
+    "upright_x0": 94,
+    "upright_x1": 110,
+    "height": 82,
+    "rib_x0": 22,
+    "rib_z1": 65,
+    "rib_y0": 35,
+    "rib_width": 10
+  },
+  "planes": [
+    {
+      "label": "А–А",
+      "normal": "Y",
+      "coordinate": 40
+    },
+    {
+      "label": "Б–Б",
+      "normal": "X",
+      "coordinate": 64
+    }
+  ]
+}

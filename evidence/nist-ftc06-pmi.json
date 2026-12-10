@@ -1,0 +1,83 @@
+{
+  "cad": "1.0.0",
+  "source_sha256": "b87afb7f25adc0d44d12e182209d50f0b085b533c0742fb8ffd58f4c87403447",
+  "reference_ftc_ap242": {
+    "geometric_tolerance": 28,
+    "size_or_location": 24,
+    "plus_minus": 19,
+    "datum_feature": 6,
+    "datum_target": 6,
+    "maximum_material": 4,
+    "presentation": 201
+  },
+  "official_ftc_ap203": {
+    "geometric_tolerance": 0,
+    "size_or_location": 0,
+    "plus_minus": 0,
+    "datum_feature": 0,
+    "datum_target": 0,
+    "maximum_material": 0,
+    "presentation": 0
+  },
+  "official_stc_ap242": {
+    "geometric_tolerance": 25,
+    "size_or_location": 17,
+    "plus_minus": 16,
+    "datum_feature": 6,
+    "datum_target": 0,
+    "maximum_material": 3,
+    "presentation": 165
+  },
+  "geometry_only_export": {
+    "geometric_tolerance": 0,
+    "size_or_location": 0,
+    "plus_minus": 0,
+    "datum_feature": 0,
+    "datum_target": 0,
+    "maximum_material": 0,
+    "presentation": 0
+  },
+  "shape_bboxes_mm": {
+    "source": [
+      304.8,
+      97.79,
+      247.65
+    ],
+    "native_export": [
+      304.8,
+      97.79,
+      247.65
+    ],
+    "ap203": [
+      304.8,
+      97.79,
+      247.65
+    ],
+    "stc": [
+      247.65,
+      304.8,
+      97.79
+    ]
+  },
+  "source_and_export_face_counts": [
+    187,
+    187
+  ],
+  "boolean_difference_each_way_mm3": [
+    0.0,
+    0.0
+  ],
+  "removed_maximum_material_keeps_geometric_tolerance_total": true,
+  "same_name_with_different_modifiers": [
+    {
+      "id": "#112",
+      "max_material": true
+    },
+    {
+      "id": "#133",
+      "max_material": false
+    }
+  ],
+  "numerical_zero_is_not_pmi_equivalence": true,
+  "release_allowed": false
+}

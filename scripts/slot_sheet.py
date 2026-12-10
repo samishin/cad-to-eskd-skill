@@ -1,0 +1,203 @@
+"""Однолистовой векторный профиль плит с продольными пазами."""
+import argparse
+import json
+from pathlib import Path
+import tempfile
+import subprocess
+from math import hypot
+
+from academic_audit import Gray,pdf_words,to_words,PT_PER_MM as U,sha
+from assembly_sheet import Sheet
+
+X,Y,SY=44,56,186
+COLS=(213,231,261,291,357,413)
+TOP,ROW=63,9
+
+def n(v):return f"{v:.5f}".rstrip("0").rstrip(".").replace(".",",")
+
+def table(g):
+    tol=g["requirements"]["tolerances_mm"]
+    def val(k,v):return n(v)+" ±"+n(tol[k])
+    rows=[("Поз.","X","Y","Профиль","Глубина")]
+    for f in g["features"]:
+        if f["kind"]=="slot":
+            size=val("length",f["length"])+" × "+val("width",f["width"])
+        else:size="⌀"+val("diameter",f["diameter"])
+        end="Сквозное" if f["through_bottom"] else val("depth",f["depth"])
+        rows.append((f["id"],val("x",f["x"]),val("y",f["y"]),size,end))
+    return rows
+
+def draw(out,g,swap=False):
+    s=Sheet(out,420,297)
+    d,req=g["dimensions_mm"],g["requirements"]
+    L,W,T=(d[k] for k in ("length_x","length_y","thickness_z"))
+    slots=[r for r in g["features"] if r["kind"]=="slot"]
+    boxes={}
+    def text(key,x,y,value,size=3.45,vertical=False):
+        w=max(9,len(value)*1.13)
+        if vertical:
+            s.c.saveState();s.c.translate(*s.p(x,y));s.c.rotate(90)
+            s.c.setFont("Drawing",size*U);s.c.drawCentredString(0,0,value);s.c.restoreState()
+            boxes[key]=[value,(x-4.1,y-w,x+1.1,y+w),True]
+        else:
+            s.text(x,y,value,size)
+            boxes[key]=[value,(x-w,y-4.1,x+w,y+1.1),False]
+    def dim(key,a,b,v,start,direction):
+        label=n(d[key])+" ±"+n(req["tolerances_mm"][key])
+        if direction=="X":
+            for x in (a,b):s.line((x,start),(x,v-2),.23)
+            s.line((a,v),(b,v),.23);s.arrow(a,v,-1,0);s.arrow(b,v,1,0)
+            text(key,(a+b)/2,v-1.6,label)
+        else:
+            ext=-2 if v<start else 2
+            for y in (a,b):s.line((start,y),(v+ext,y),.23)
+            s.line((v,a),(v,b),.23);s.arrow(v,a,0,-1);s.arrow(v,b,0,1)
+            text(key,v-1.65,(a+b)/2,label,3.2,True)
+    s.rect(20,5,415,292,.5)
+    s.rect(X,Y,X+L,Y+W,.47)
+    cx=lambda a:X+a
+    cy=lambda a:Y+W-a
+    for f in g["features"]:
+        x,y=cx(f["x"]),cy(f["y"])
+        s.c.setLineWidth(.43*U)
+        if f["kind"]=="round":
+            s.c.circle(*s.p(x,y),f["diameter"]*U/2,stroke=1,fill=0)
+        else:
+            l,w=f["length"],f["width"]
+            s.c.roundRect(*s.p(x-l/2,y+w/2),l*U,w*U,w*U/2,stroke=1,fill=0)
+        # У каждого контура ровно одна метка; число не связывается по одному диаметру.
+        text("view_"+f["id"],x,y+.9,f["id"],2.65)
+    dim("length_x",X,X+L,39,Y,"X")
+    dim("length_y",Y,Y+W,30,X,"Y")
+    sy=cy(slots[0]["y"])
+    for x in (X-6,X+L+6):
+        s.line((x-2.5,sy),(x+2.5,sy),.62);s.line((x,sy+8),(x,sy),.41)
+        s.arrow(x,sy,0,-1);s.text(x,sy+13,"А",4)
+    s.text(X-1,Y+W+8,"0",2.9)
+    s.line((X+6,Y+W+5),(X+22,Y+W+5));s.arrow(X+22,Y+W+5,1,0)
+    s.line((X-6,Y+W-4),(X-6,Y+W-17));s.arrow(X-6,Y+W-17,0,-1)
+    s.text(X+26,Y+W+6,"X",2.9);s.text(X-6,Y+W-20,"Y",2.9)
+
+    rows=table(g)
+    if swap:
+        rows[1],rows[2]=(rows[1][:-1]+(rows[2][-1],),rows[2][:-1]+(rows[1][-1],))
+    text("table",313,56,"Размеры и координаты элементов",4)
+    for x in COLS:s.line((x,TOP),(x,TOP+ROW*len(rows)),.24)
+    for i in range(len(rows)+1):s.line((COLS[0],TOP+ROW*i),(COLS[-1],TOP+ROW*i),.24)
+    for i,row in enumerate(rows):
+        for j,(a,b,v) in enumerate(zip(COLS,COLS[1:],row)):
+            y=TOP+ROW*i
+            s.text((a+b)/2,y+5.9,v,3.05)
+            boxes[f"cell_{i}_{j}"]=(v,(a+.35,y+.5,b-.35,y+ROW-.5),False)
+    text("origin",313,TOP+ROW*len(rows)+8,"X, Y от угла 0. Глубина от верхней плоскости.",3.1)
+    text("slot_dims",313,TOP+ROW*len(rows)+15,"Пазы: длина × ширина, торцы — полуокружности.",3.1)
+
+    text("section",X+L/2,167,"А–А",4.2)
+    s.line((X,SY),(X,SY+T),.47);s.line((X+L,SY),(X+L,SY+T),.47)
+    def hatch(x0,x1,y0,y1):
+        p=[(x0,y0),(x1,y0),(x1,y1),(x0,y1)];s.hatch(p,1,4)
+    prev=X
+    tips={}
+    for i,f in enumerate(slots):
+        x1=cx(f["x"]-f["length"]/2);x2=cx(f["x"]+f["length"]/2);z=SY+f["depth"]
+        s.line((prev,SY),(x1,SY),.47);s.line((prev,SY+T),(x1,SY+T),.47)
+        hatch(prev,x1,SY,SY+T)
+        for x in (x1,x2):s.line((x,SY),(x,z),.47)
+        if not f["through_bottom"]:
+            s.line((x1,z),(x2,z),.47);s.line((x1,SY+T),(x2,SY+T),.47)
+            hatch(x1,x2,z,SY+T)
+        # Знак привязан к видимой стенке, а не к дну или верхней грани.
+        p=(x1,SY+min(5,f["depth"]/2));el=(x1+8,SY-8);end=(x1+37,SY-8)
+        tips[f["id"]]=(p,el,end)
+        s.line(p,el);s.line(el,end)
+        dx,dy=p[0]-el[0],p[1]-el[1];m=hypot(dx,dy);s.arrow(*p,dx/m,dy/m)
+        a,b=el;s.line((a+1,b-2),(a+3,b));s.line((a+3,b),(a+6,b-6))
+        text("Ra_"+f["id"],el[0]+16,el[1]-1.5,"Ra "+n(req["slot_roughness_ra_um"][f["id"]]),3.0)
+        prev=x2
+    s.line((prev,SY),(X+L,SY),.47);s.line((prev,SY+T),(X+L,SY+T),.47)
+    hatch(prev,X+L,SY,SY+T)
+    dim("thickness_z",SY,SY+T,X+L+10,X+L,"Y")
+
+    for y,x0,x1 in ((237,230,415),(252,295,415),(272,295,415),(262,365,415),
+                    *((y,230,295) for y in (242,247,252,257,262,267,272,277,282,287))):
+        s.line((x0,y),(x1,y),.25)
+    for x,y0,y1 in ((230,237,292),(295,237,292),(365,252,292),(380,252,262),(397,252,262),
+                    (392,262,272),(247,237,292),(270,237,292),(285,237,292),(237,237,262),
+                    (370,257,262),(375,257,262)):
+        s.line((x,y0),(x,y1),.25)
+    for value,x,y in (("Изм.",233.5,261),("Лист",242,261),("№ докум.",258.5,261),("Подп.",277.5,261),
+                       ("Дата",290,261),("Лит.",372.5,255.7),("Масса",388.5,255.7),("Масштаб",406,255.7),
+                       ("Лист",371,266),("Листов",403.5,266),("Разраб.",238,266),("Пров.",238,271),
+                       ("Т. контр.",238,276),("Н. контр.",238,286),("Утв.",238,291)):
+        s.text(x,y,value,2.25)
+    text("designation",355,247,req["designation"],4.5)
+    text("title",330,264,req["title"],3.8)
+    text("material",330,284,req["material"],3.4)
+    text("scale",406,260,"1:1",2.8)
+    text("format",28,287,"А3",2.9)
+    s.text(284,232,"Учебный лист. Не для производства.",3.1)
+    s.text(371,270.5,"1",2.8);s.text(403.5,270.5,"1",2.8)
+    s.finish()
+    return boxes,tips
+
+def audit(pdf,g,meta):
+    import fitz
+    zones,tips=meta
+    pages=pdf_words(pdf)
+    if len(pages)!=1 or any(abs(float(pages[0].get(k))/U-v)>.25 for k,v in (("width",420),("height",297))):raise ValueError("Нужен один А3.")
+    w=to_words(pages[0]); gr=Gray(pdf)
+    for key,(target,(a,b,c,d),vertical) in zones.items():
+        local=[(box,t) for box,t in w if a<(box[0]+box[2])/2<c and b<(box[1]+box[3])/2<d]
+        local.sort(key=lambda i:-i[0][1] if vertical else i[0][0])
+        value=" ".join(t for _,t in local)
+        if value!=target or any(gr.ratio((x+.08,y+.08,z-.08,k-.08))<.018 for (x,y,z,k),_ in local):
+            raise ValueError(f"{key}: ожидалось видимое «{target}», найдено «{value}».")
+    with fitz.open(pdf) as doc:
+        paths=doc[0].get_drawings()
+    near=lambda p,q:hypot(p[0]-q[0],p[1]-q[1])<.08
+    coords=lambda p:(p.x/U,p.y/U)
+    seg=[(coords(i[1]),coords(i[2])) for r in paths for i in r["items"] if i[0]=="l"]
+    def bound(a,b):return any((near(p,a) and near(q,b)) or (near(q,a) and near(p,b)) for p,q in seg)
+    T,W=(g["dimensions_mm"][k] for k in ("thickness_z","length_y"))
+    for f in g["features"]:
+        x,y=X+f["x"],Y+W-f["y"]
+        if f["kind"]=="round":
+            a=b=f["diameter"]
+        else:a,b=f["length"],f["width"]
+        shape=[p for p in paths if any(item[0]=="c" for item in p["items"]) and
+                 all(abs(u/U-v)<.1 for u,v in zip(tuple(p["rect"]),(x-a/2,y-b/2,x+a/2,y+b/2)))]
+        if len(shape)!=1:raise ValueError(f"{f['id']}: контур не на своей позиции.")
+        if f["kind"]=="round":continue
+        xa,xb=x-a/2,x+a/2
+        if not all(bound((px,SY),(px,SY+f["depth"])) for px in (xa,xb)):raise ValueError("Паз не совпал с сечением.")
+        if not all(bound(p,q) for p,q in zip(tips[f["id"]],tips[f["id"]][1:])):raise ValueError("Неверная привязка Ra.")
+        if gr.ratio((xa+4,SY+1.5,xb-4,SY+f["depth"]-1.2))>.017:raise ValueError("Полость паза заштрихована.")
+        if f["through_bottom"]:
+            if bound((xa,SY+T),(xb,SY+T)):raise ValueError("Сквозной паз ошибочно закрыт дном.")
+        elif not bound((xa,SY+f["depth"]),(xb,SY+f["depth"])) or gr.ratio((xa+4,SY+T-3,xb-4,SY+T-.4))<.02:
+            raise ValueError("Нет подтверждения дна глухого паза.")
+    return {"pdf_sha256":sha(pdf),"labels_checked":len(zones),"features_checked":len(g["features"]),
+            "finish_leaders_checked":len(tips),"release_allowed":False}
+
+def generate(step,req,out,lib):
+    if out.exists() or out.is_symlink() or not out.parent.is_dir():raise ValueError("Укажите новую папку результата.")
+    cmd=["/usr/bin/python3",str(Path(__file__).with_name("slot_geometry.py")),"--freecad-lib",str(lib),"read",str(step),str(req)]
+    p=subprocess.run(cmd,capture_output=True,text=True,timeout=60)
+    if p.returncode:raise ValueError(p.stderr.strip() or "Тело не подтверждено.")
+    g=json.loads(p.stdout)
+    with tempfile.TemporaryDirectory(dir=out.parent) as temp:
+        stage=Path(temp)/"checked";stage.mkdir()
+        pdf=stage/"drawing.pdf";result=audit(pdf,g,draw(pdf,g))
+        for filename,d in (("geometry.json",g),("acceptance.json",result)):
+            (stage/filename).write_text(json.dumps(d,ensure_ascii=False,indent=2)+"\n")
+        stage.rename(out)
+    return result
+
+if __name__=="__main__":
+    cli=argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("step",type=Path);cli.add_argument("requirements",type=Path);cli.add_argument("output",type=Path)
+    cli.add_argument("--freecad-lib",type=Path,required=True)
+    p=cli.parse_args()
+    try:out=generate(p.step,p.requirements,p.output,p.freecad_lib)
+    except (OSError,ValueError,RuntimeError,subprocess.TimeoutExpired) as exc:cli.exit(2,f"Чертёж не выдан: {exc}\n")
+    print(json.dumps(out,ensure_ascii=False,indent=2))

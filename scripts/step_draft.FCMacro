@@ -1,0 +1,450 @@
+# -*- coding: utf-8 -*-
+"""Локальный прототип СПУРВ: STEP одной детали → лист TechDraw и PDF."""
+import hashlib
+import json
+import os
+from pathlib import Path
+import tempfile
+import shutil
+import subprocess
+import runpy
+import time
+
+import FreeCAD as App
+import FreeCADGui as Gui
+import Part
+import TechDrawGui
+
+
+def sha256(path):
+    digest = hashlib.sha256()
+    with path.open("rb") as stream:
+        for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def make_draft(source, destination, section_y=None, bushing=False, declared=None, prismatic=False, shaft=False, housing=False, one_sheet=False):
+    helper = runpy.run_path(str(Path(__file__).with_name('bushing.py')))
+    declared = helper["requirements"]({} if declared is None else declared)
+    bore_fields = {"bore_fit", "bore_ra_um", "counterbore_rz_um"}
+    if (bushing and section_y is None) or (bore_fields & declared.keys() and not bushing):
+        raise ValueError("Авторазмеры требуют заданную плоскость разреза; требования к отверстиям относятся только к режиму втулки.")
+    if sum((bushing, prismatic, shaft, housing)) > 1:
+        raise ValueError("Профили взаимоисключающие.")
+    if (not (prismatic or shaft or housing) and "step_sha256" in declared) or ("requirements" in declared and not prismatic):
+        raise ValueError("Привязка входных требований не поддерживается выбранным профилем.")
+    if ({"shaft_fits","shaft_general_tolerances"} & declared.keys() and not shaft) or ((shaft or housing) and section_y is not None):
+        raise ValueError("Поля вала и разрез Y нельзя переносить из другого профиля.")
+    if prismatic and section_y is not None:
+        raise ValueError("В этой версии координатная схема не совмещается с ручным разрезом Y.")
+    if source.suffix.lower() not in {".step", ".stp"} or not source.is_file():
+        raise ValueError("Нужен существующий файл .step или .stp.")
+    if not destination.parent.is_dir():
+        raise ValueError("Родительская папка результата должна существовать.")
+    if destination.exists() or destination.is_symlink():
+        raise ValueError("Папка результата уже существует. Выбери новую.")
+    digest = sha256(source)
+    shape = Part.read(str(source))
+    if shape.isNull() or not shape.isValid():
+        raise ValueError("CAD не подтвердил корректность геометрии.")
+    single = shape
+    while single.ShapeType in {"Compound", "CompSolid"}:
+        children = single.childShapes()
+        if len(children) != 1:
+            raise ValueError("Эта версия открывает только одну деталь: найдено несколько тел или отдельных объектов.")
+        single = children[0]
+    if single.ShapeType != "Solid":
+        raise ValueError("Нужен один замкнутый объём. Сборки и поверхности не поддерживаются.")
+    if sha256(source) != digest:
+        raise ValueError("STEP изменился при чтении. Повтори на неизменяемой копии.")
+    box = single.BoundBox
+    x, y, z = (box.XLength, box.YLength, box.ZLength)
+    # Обёртка ядра может завысить размер наклонной обрезанной поверхности.
+    # Геометрический габарит и назначенные размеры чертежа остаются разными.
+    tight = single.optimalBoundingBox(False, False)
+    exact_aabb = [round(getattr(tight, axis + "Length"), 6) for axis in "XYZ"]
+    if section_y is not None and not box.YMin < section_y < box.YMax:
+        raise ValueError("Плоскость разреза должна проходить внутри габарита детали по оси Y.")
+    shaft_data = None
+    shaft_helper = None
+    if shaft:
+        shaft_helper = runpy.run_path(str(Path(__file__).with_name("shaft.py")))
+        try:
+            shaft_data = shaft_helper["analyze"](single)
+        except (shaft_helper["UnresolvedShaft"], Part.OCCError) as exc:
+            shaft_data = {"status": "geometry_unresolved", "reason": str(exc)}
+    house = None
+    house_helper = None
+    if housing:
+        house_helper = runpy.run_path(str(Path(__file__).with_name("housing.py")))
+        try:
+            house = house_helper["analyze"](single)
+        except (house_helper["UnresolvedHousing"], Part.OCCError) as exc:
+            house = {"status": "geometry_unresolved", "reason": str(exc)}
+    if one_sheet and not housing:
+        raise ValueError("Однолистовой профиль предназначен для корпуса.")
+    house_ok = house is not None and house["status"] == "verified_geometry"
+    shaft_ok = shaft_data is not None and shaft_data["status"] == "verified_geometry"
+    if declared.get("shaft_fits"):
+        measured = {s["id"] for s in shaft_data.get("segments", []) if s["kind"] == "cylinder"}
+        if declared.get("step_sha256") != digest or set(declared["shaft_fits"]) - measured:
+            raise ValueError("Поля вала не относятся к этой версии STEP или рабочим поверхностям.")
+    general = declared.get("shaft_general_tolerances")
+    tolerance_module = None
+    if "shaft_general_tolerances" in declared:
+        tolerance_module=runpy.run_path(str(Path(__file__).with_name("machining_tolerances.py")))
+        if (not shaft_ok or declared.get("step_sha256")!=digest or not declared.get("source")
+            or general!={"standard":tolerance_module["STD"],"class":"m","process":"metal_cutting"}):
+            raise ValueError("Общий допуск вала: нужен проверенный профиль m и привязка к версии STEP.")
+        rows=[]
+        for row in shaft_data["axial_chain"]:
+            if row["kind"]!="chamfer45":continue
+            val=row["value"]
+            rows.append({"kind":"chamfer_height","role":"working","nominal":val,
+                         "x_mm":[row["from"],row["to"]]})
+            # Для двух торцевых 45° фасок длина скоса ограничивает
+            # меньшую из двух сторон угла сверху. При длине скоса <=10
+            # меньшая сторона точно попадает в тот же интервал таблицы 3.
+            rows.append({"kind":"angle","role":"working","nominal":45,
+                         "short_side_mm":val*2**.5,"short_side_basis":"upper_bound_by_chamfer_face_length",
+                         "x_mm":[row["from"],row["to"]]})
+        shaft_data["general_tolerance_checks"]=[
+            dict(row,result=tolerance_module["evaluate"](row,general)) for row in rows
+        ]
+    house_req = bool({"housing_roughness","housing_notes","housing_detail_section","housing_detail_requirements","housing_section_diameter_pm_mm"} & declared.keys())
+    if house_req and (not house_ok or declared.get("step_sha256") != digest):
+        raise ValueError("Требования корпуса не относятся к этой версии STEP или распознанному корпусу.")
+    house_sheet = None
+    if one_sheet:
+        if not house_ok:
+            raise ValueError(f"Геометрия корпуса не подтверждена: {house['reason']}")
+        house_sheet = runpy.run_path(str(Path(__file__).with_name("housing_sheet.py")))
+        house["one_sheet"] = house_sheet["plan"](house)
+        house["one_sheet"]["has_detail_section"]="housing_detail_section" in declared
+        house["one_sheet"]["detail_has_dimensions"]="housing_detail_requirements" in declared
+        house["one_sheet"]["detail_hole"]=declared.get("housing_detail_section")
+    if "housing_section_diameter_pm_mm" in declared:
+        import math
+        mapping=declared["housing_section_diameter_pm_mm"]
+        sec=house.get("section_candidate")
+        if (not one_sheet or not sec or not isinstance(mapping,dict)
+            or set(mapping)!={str(i) for i in sec["channels"]}
+            or not all(type(v) in (float,int) and math.isfinite(v) and 0<v<=1 for v in mapping.values())):
+            raise ValueError("А–А: задайте явный допуск диаметра обоих пересекающихся каналов.")
+        house["one_sheet"]["section_diameter_pm"]=mapping
+    # Сдержанные окна: есть место вокруг видов, рамки и служебной надписи.
+    divisors = (1, 2, 2.5, 5, 10, 20, 25, 50, 100)
+    limit = 136 if shaft_ok else 50 if (prismatic or house_ok) else 76
+    scale = next((1/d for d in divisors if x/d <= limit and y/d <= 72 and z/d <= 74), None)
+    if one_sheet:
+        scale = 1.0
+    if scale is None:
+        raise ValueError("Деталь не помещается на предусмотренный лист A4.")
+    verification = None
+    prismatic_helper = None
+    extra_requirements = []
+    if prismatic:
+        prismatic_helper = runpy.run_path(str(Path(__file__).with_name("prismatic.py")))
+        try:
+            verification = prismatic_helper["analyze"](single)
+        except (prismatic_helper["UnresolvedGeometry"], Part.OCCError) as exc:
+            verification = {"status": "geometry_unresolved", "reason": str(exc)}
+        extra_requirements = prismatic_helper["validate_requirements"](
+            declared, digest, verification if verification["status"] == "verified_geometry" else None)
+    is_covered = verification is not None and verification["status"] == "verified_geometry"
+    if is_covered:
+        stepped_round = next((r for r in verification["features"] if r["kind"] == "round" and r["stage"] > 1), None)
+        if stepped_round is not None:
+            section_y = box.YMin + stepped_round["y"]
+            verification["section"] = {"symbol": "А–А", "through": stepped_round["id"], "step_y_mm": section_y}
+    finish_pages = []
+    layout_tmp = tempfile.TemporaryDirectory(prefix=".templates-", dir=destination.parent) if (is_covered or house_ok) else None
+    template_path = Path(__file__).resolve().parents[1] / "assets" / "a4-form1.svg"
+    doc = App.newDocument("SpurvDraft")
+    colors = App.ParamGet("User parameter:BaseApp/Preferences/Mod/TechDraw/Colors")
+    old_face = next((value for kind, name, value in (colors.GetContents() or ()) if name == "FaceColor" and kind == "Unsigned Long"), None)
+    if section_y is not None or house_ok:
+        colors.SetUnsigned("FaceColor", 0xFFFFFFFF)
+    saved_locale = None
+    if shaft_ok:
+        try:
+            from PySide import QtCore
+        except ImportError:
+            try:
+                from PySide6 import QtCore
+            except ImportError:
+                from PySide2 import QtCore
+        saved_locale = QtCore.QLocale()
+        russian_locale = QtCore.QLocale(QtCore.QLocale.Russian, QtCore.QLocale.Russia)
+        russian_locale.setNumberOptions(QtCore.QLocale.OmitGroupSeparator)
+        QtCore.QLocale.setDefault(russian_locale)
+    try:
+        part = doc.addObject("Part::Feature", "ImportedSolid")
+        part.Shape = single
+        doc.recompute()
+        page = doc.addObject("TechDraw::DrawPage", "DraftPage")
+        template = doc.addObject("TechDraw::DrawSVGTemplate", "DraftTemplate")
+        template.Template = str(template_path)
+        page.Template = template
+        page.Scale = scale
+        fields = {k: declared.get(k, "") for k in ("designation", "title", "material")}
+        fields.update(scale=f"1:{1 / scale:g}".replace(".", ","), sheets="1")
+        notes = runpy.run_path(str(Path(__file__).with_name("annotations.py")))
+        if is_covered:
+            table_fields = {**fields, "source": declared.get("source", "")}
+            finish_pages = prismatic_helper["table_layout"](doc, verification, table_fields, extra_requirements, layout_tmp.name)
+            fields["sheets"] = str(1 + len(finish_pages))
+        if house_ok and not one_sheet:
+            finish_pages = house_helper["add_pages"](doc, part, house, fields, layout_tmp.name)
+            fields["sheets"] = str(1 + len(finish_pages) + int(bool(house["section_candidate"])))
+        if not one_sheet:
+            notes["add_form_text"](doc, page, fields)
+        if housing and not one_sheet:
+            msg = "Координаты по входным граням: см. последующие листы." if house_ok else "КАНАЛЫ НЕ ПОДТВЕРЖДЕНЫ · см. отчёт"
+            notes["add_text"](doc, page, "HousingStatus", msg, 105, 84, 3.2)
+        if (is_covered or house_ok) and not one_sheet:
+            notes["add_text"](doc, page, "SheetCurrent", "1", 161, 27.8, 2.8)
+        if shaft and not shaft_ok:
+            notes["add_text"](doc, page, "ShaftStatus", "РАЗМЕРЫ ВАЛА НЕ ПОДТВЕРЖДЕНЫ · см. отчёт", 105, 84, 3.2)
+        if prismatic:
+            text = "Номиналы, координаты и глубины: см. лист 2 и далее" if is_covered else "РАЗМЕРЫ НЕ ПОДТВЕРЖДЕНЫ · см. отчёт"
+            notes["add_text"](doc, page, "DimensionsStatus", text, 105, 84, 3.2)
+        vector = App.Vector
+        layout = (
+            ("Front", (0, -1, 0), (1, 0, 0), 157, 224),
+            ("Top", (0, 0, 1), (1, 0, 0), 157, 124),
+            ("Right", (1, 0, 0), (0, 1, 0), 75, 224),
+        )
+        # Первый угол: вид сверху под главным, вид справа слева от главного.
+        views = []
+        if shaft_ok:
+            layout = (("ShaftFront", (0, -1, 0), (1, 0, 0), 112.5, 161),)
+        if one_sheet:
+            views = house_sheet["new_views"](doc, page, part, house, layout_tmp.name, fields)
+            layout = ()
+        for name, direction, horizontal, px, py in layout:
+            if (is_covered or house_ok) and name in ("Front", "Top"):
+                px = 150
+            view = doc.addObject("TechDraw::DrawViewPart", name)
+            view.Source = [part]
+            page.addView(view)
+            view.ScaleType = "Page"
+            view.HardHidden = not shaft_ok and (not (is_covered or house_ok) or name == "Front")
+            if shaft_ok or is_covered or house_ok:
+                view.ViewObject.LineWidth = .60 if shaft_ok else .4
+                view.ViewObject.HiddenWidth = .22
+            view.Direction = vector(*direction)
+            view.XDirection = vector(*horizontal)
+            view.X, view.Y = px, py
+            views.append(view)
+        doc.recompute()
+        if section_y is not None:
+            section = doc.addObject("TechDraw::DrawViewSection", "SectionAA")
+            section.BaseView = views[1]
+            section.Source = [part]
+            page.addView(section)
+            section.SectionDirection = "Aligned"
+            section.SectionOrigin = vector((box.XMin + box.XMax) / 2, section_y, (box.ZMin + box.ZMax) / 2)
+            section.Direction = section.SectionNormal = vector(0, -1, 0)
+            section.XDirection = vector(1, 0, 0)
+            section.SectionSymbol = "А"
+            section.Caption = "А–А"
+            section.ScaleType = "Page"
+            section.X, section.Y = 75, 124
+            if is_covered:
+                section.ViewObject.LineWidth = .4
+                section.ViewObject.HiddenWidth = .22
+            section.CutSurfaceDisplay = "PatHatch"
+            section.FileGeomPattern = str(Path(__file__).resolve().parents[1] / "assets" / "section-hatch.pat")
+            section.NameGeomPattern = "SPURV45"
+            section.ViewObject.GeomHatchColor = (0.0, 0.0, 0.0)
+            section.ViewObject.HatchCutSurface = True
+            section.ViewObject.CutSurfaceColor = (1.0, 1.0, 1.0)
+            section.ViewObject.FaceColor = (1.0, 1.0, 1.0)
+            section.ViewObject.CutSurfaceTransparency = 100
+            section.ViewObject.HatchColor = (0.0, 0.0, 0.0)
+            views[1].ViewObject.ShowSectionLine = True
+            views.append(section)
+            doc.recompute()
+        page.ViewObject.show()
+        deadline = time.monotonic() + 5
+        while True:
+            Gui.updateGui()
+            edge_counts = {v.Name: len(v.getVisibleEdges()) for v in views}
+            if all(edge_counts.values()):
+                break
+            if time.monotonic() >= deadline:
+                raise RuntimeError(f"CAD не построил все проекции: {edge_counts}.")
+            time.sleep(0.02)
+        if tolerance_module:
+            anno=runpy.run_path(str(Path(__file__).with_name("annotations.py")))
+            anno["add_text"](doc,page,"GeneralToleranceNote",tolerance_module["NOTE"],112,86,3.55)
+            doc.recompute()
+        if is_covered:
+            verification["drawing_marks"] = prismatic_helper["mark_view"](doc, page, views[1], verification)
+            verification["drawing_dimensions"] = prismatic_helper["add_outline_dimensions"](
+                doc, page, views[0], views[1], verification)
+        if house_ok:
+            candidate=house_helper["add_section"](doc,part,house,fields,page,views[0])
+            if candidate is not None and not one_sheet:
+                finish_pages.append(candidate)
+            helper_dimensions = runpy.run_path(str(Path(__file__).with_name("prismatic.py")))
+            dims = dict(zip(("length_x","length_y","thickness_z"),house["gabarit_mm"]))
+            house["outline_dimensions"] = helper_dimensions["add_outline_dimensions"](
+                doc, page, views[0], views[1], {"dimensions_mm":dims}, views[2])
+            house_views = [doc.getObject(f["view"]) for f in house["faces"]]
+            if "housing_detail_section" in declared:
+                doc.getObject("OverallX").Y=doc.getObject("OverallX").Y.Value+8
+                if "housing_detail_requirements" in declared:
+                    doc.getObject("OverallY").X=doc.getObject("OverallY").X.Value+8
+                detail=runpy.run_path(str(Path(__file__).with_name("housing_detail_section.py")))
+                house_views.append(detail["add_section"](doc,part,house,page,views[0],declared["housing_detail_section"]))
+            if house.get("section"):
+                house_views.append(doc.getObject(house["section"]["view"]))
+            for t in finish_pages:
+                t.ViewObject.show()
+            doc.recompute()
+            deadline = time.monotonic() + 6
+            while any(not h.getVisibleEdges() for h in house_views):
+                Gui.updateGui()
+                if time.monotonic() >= deadline:
+                    raise RuntimeError("Не построены входные виды корпуса.")
+                time.sleep(.025)
+            house_helper["attach_badges"](doc, house)
+            house_helper["attach_section_requirements"](doc,house,declared)
+            if "housing_section_diameter_pm_mm" in declared:
+                aa=runpy.run_path(str(Path(__file__).with_name("housing_aa_dimensions.py")))
+                aa["place"](doc,page,house)
+            if "housing_detail_requirements" in declared:
+                if "detail_section" not in house:
+                    raise ValueError("Для допусков и шероховатости В–В нужен разрез.")
+                detail["dimension_section"](doc,page,part,house,declared["housing_detail_requirements"])
+            doc.recompute()
+            edge_counts.update({v.Name: len(v.getVisibleEdges()) for v in house_views})
+        if shaft_ok:
+            shaft_data["native_dimensions"] = shaft_helper["add_dims"](
+                doc, page, views[0], single, shaft_data, declared)
+        nominal = helper["build_dimensions"](doc, page, section, single, section_y, declared) if bushing else None
+        Gui.updateGui()
+        report = {
+            "status": "draft_not_for_manufacturing",
+            "source": source.name,
+            "source_sha256": digest,
+            "freecad": ".".join(App.Version()[:3]),
+            "units": "mm",
+            "aabb_mm": [round(x, 6), round(y, 6), round(z, 6)],
+            "aabb_is_not_drawing_dimensions": True,
+            "tight_aabb_mm": exact_aabb,
+            "scale": scale,
+            "projection": "first_angle",
+            "sheet": {"format": house["one_sheet"]["format"] + " landscape" if one_sheet else "A4 portrait", "template": "ГОСТ Р 2.104-2023, форма 1: черновой профиль", "fields": fields},
+            "visible_edges": edge_counts,
+            "section_y_mm": section_y,
+            "bushing": nominal,
+            "prismatic": verification,
+            "shaft": shaft_data,
+            "housing": house,
+            "eskd_review": {
+                "release_allowed": False,
+                "reference_dimension_standard": "ГОСТ 2.307-2011: проверенный поднабор, не декларация соответствия",
+                "checked_subset": ["ГОСТ 2.307-2011, п. 4.13: незамкнутая цепь рабочих осевых размеров",
+                                   "ГОСТ 2.307-2011, п. 5.44: оформление распознанных концевых фасок 45°",
+                                   "ГОСТ 2.307-2011, п. 5.31: штрихи не пересекают проверенные размерные надписи"]
+                                  if shaft_ok else [],
+                "manual_gates": ["применимая редакция и утверждённая основная надпись предприятия",
+                                 "функциональные базы и позиционные/геометрические допуски",
+                                 "предельные отклонения всех рабочих размеров либо подтверждённое общее указание",
+                                 "шероховатость, материал и технические требования нужной ревизии",
+                                 "нормоконтроль по полному комплекту КД"],
+                "coordinate_table_is_not_eskd_verification": is_covered,
+            },
+            "declared": declared,
+            "missing": sorted(({"designation", "title", "material"} | (bore_fields if bushing else set())) - declared.keys()),
+            "needs_review": [
+                "Ориентация главного вида по осям модели и достаточность видов/разрезов",
+                "Размеры, допуски, базы, технические требования, материал и шероховатость",
+                "Утверждённая основная надпись и применимая редакция ЕСКД",
+            ],
+        }
+        with tempfile.TemporaryDirectory(prefix=".spurv-", dir=destination.parent) as tmp:
+            stage = Path(tmp)
+            pdf, native = stage / "drawing.pdf", stage / "drawing.FCStd"
+            doc.saveAs(str(native))
+            if house_ok or shaft_ok or is_covered or (nominal and nominal["surface_marks"]):
+                # В FreeCAD 1.0 первый показ нового символа может обогнать пересчёт X/Y.
+                page_names = [p.Name for p in finish_pages]
+                App.closeDocument(doc.Name)
+                doc = None
+                doc = App.openDocument(str(native))
+                page = doc.DraftPage
+                finish_pages = [doc.getObject(name) for name in page_names]
+                doc.recompute()
+                page.ViewObject.show()
+                deadline = time.monotonic() + 5
+                while any(not doc.getObject(name).getVisibleEdges() for name in edge_counts):
+                    Gui.updateGui()
+                    if time.monotonic() >= deadline:
+                        raise RuntimeError("Разрез не восстановился после открытия FCStd.")
+                    time.sleep(0.02)
+                for _ in range(12):
+                    Gui.updateGui()
+                    time.sleep(.025)
+            if finish_pages:
+                if not shutil.which("pdfunite"):
+                    raise RuntimeError("Для многостраничного PDF нужна утилита Poppler pdfunite.")
+                paths = []
+                for i, current in enumerate([page, *finish_pages], 1):
+                    path = stage / f"sheet-{i}.pdf"
+                    current.ViewObject.show()
+                    Gui.updateGui()
+                    TechDrawGui.exportPageAsPdf(current, str(path))
+                    if not path.is_file() or path.stat().st_size <= 500:
+                        raise RuntimeError(f"Не выгружен лист {i}.")
+                    paths.append(str(path))
+                process = subprocess.run(["pdfunite", *paths, str(pdf)], check=False, capture_output=True, timeout=30)
+                if process.returncode:
+                    raise RuntimeError("Не удалось объединить листы PDF.")
+            else:
+                TechDrawGui.exportPageAsPdf(page, str(pdf))
+            if not pdf.is_file() or pdf.stat().st_size < 500 or not native.is_file():
+                raise RuntimeError("CAD не вернул оба выходных файла.")
+            with pdf.open("rb") as stream:
+                if stream.read(5) != b"%PDF-":
+                    raise RuntimeError("Полученный файл не является PDF.")
+            if house_ok:
+                house_helper["verify_pdf"](pdf, house)
+            if shaft_ok:
+                audit = runpy.run_path(str(Path(__file__).with_name("shaft_pdf.py")))["verify"]
+                report["eskd_review"]["pdf_checks"] = audit(pdf, shaft_data)
+                if tolerance_module:
+                    tolerance_module["verify_note"](pdf)
+                    report["eskd_review"]["pdf_checks"]["general_tolerance_note"]=True
+            report["output_sha256"] = {"drawing.FCStd": sha256(native), "drawing.pdf": sha256(pdf)}
+            (stage / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            destination.mkdir()
+            for filename in ("drawing.FCStd", "drawing.pdf", "report.json"):
+                (stage / filename).replace(destination / filename)
+        return report
+    finally:
+        try:
+            if doc is not None:
+                App.closeDocument(doc.Name)
+        finally:
+            if saved_locale is not None:
+                QtCore.QLocale.setDefault(saved_locale)
+            if layout_tmp is not None:
+                layout_tmp.cleanup()
+            if section_y is not None or house_ok:
+                if old_face is None:
+                    colors.RemUnsigned("FaceColor")
+                else:
+                    colors.SetUnsigned("FaceColor", old_face)
+
+
+if __name__ == "__main__":
+    raw = os.environ.get("SPURV_REQUIREMENTS")
+    section_y = os.environ.get("SPURV_SECTION_Y")
+    make_draft(Path(os.environ["SPURV_STEP"]).resolve(), Path(os.environ["SPURV_OUT"]).absolute(),
+               float(section_y) if section_y is not None else None, os.environ.get("SPURV_BUSHING") == "1",
+               json.loads(Path(raw).read_text(encoding="utf-8")) if raw else None, os.environ.get("SPURV_PRISMATIC") == "1", os.environ.get("SPURV_SHAFT") == "1", os.environ.get("SPURV_HOUSING") == "1", os.environ.get("SPURV_HOUSING") == "1")

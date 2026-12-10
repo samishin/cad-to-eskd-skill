@@ -1,0 +1,92 @@
+"""Авторские сценарии фрезерованных плит с прямым круглостенным пазом."""
+from hashlib import sha256
+import argparse
+import json
+from pathlib import Path
+import runpy
+import sys
+import math
+
+CASES={
+    "guide": {"id":"СПУРВ.0014","title":"Плита направляющая","stock":(136,86,18),
+              "slots":[(66,44,60,14,18)],"holes":[(22,18,9),(112,18,9)]},
+    "seat": {"id":"СПУРВ.0015","title":"Плита с глухим пазом","stock":(132,90,20),
+             "slots":[(65,45,54,18,11)],"holes":[(20,17,7),(20,73,7),(110,17,7),(110,73,7)]},
+    "bridge": {"id":"СПУРВ.0016","title":"Плита с двумя пазами","stock":(146,88,22),
+               "slots":[(39,44,40,12,22),(104,44,37,18,12)],"holes":[]},
+}
+STOCK=("length_x","length_y","thickness_z")
+TOL={"length_x":.2,"length_y":.2,"thickness_z":.1,"length":.1,"width":.05,"x":.1,"y":.1,"diameter":.05,"depth":.1}
+
+def make(case,folder,App,Part):
+    spec=CASES[case];L,W,T=spec["stock"]
+    V=App.Vector
+    body=Part.makeBox(L,W,T)
+    for x,y,l,w,d in spec["slots"]:
+        rad=w/2;a,b=x-l/2+rad,x+l/2-rad
+        tool=Part.makeBox(b-a,w,d,V(a,y-rad,T-d)).fuse(Part.makeCylinder(rad,d,V(a,y,T-d)))
+        tool=tool.fuse(Part.makeCylinder(rad,d,V(b,y,T-d))).removeSplitter()
+        body=body.cut(tool)
+    for x,y,d in spec["holes"]:
+        body=body.cut(Part.makeCylinder(d/2,T,V(x,y,0)))
+    if not body.isValid():raise ValueError("Исходная модель невалидна.")
+    folder.mkdir(exist_ok=True,parents=True)
+    file=folder/"plate.step";body.removeSplitter().exportStep(str(file))
+    geom=read(file,None,App,Part)
+    r={"step_sha256":sha256(file.read_bytes()).hexdigest(),"source":f"Учебная КД {spec['id']}, ред. А",
+       "designation":spec["id"],"title":spec["title"],"material":"Сталь 45 ГОСТ 1050-2013",
+       "tolerances_mm":{k:TOL[k] for k in required_tolerances(geom)},
+       "slot_roughness_ra_um":{g["id"]:(1.6 if not g["through_bottom"] else 3.2)
+                              for g in geom["features"] if g["kind"]=="slot"}}
+    (folder/"requirements.json").write_text(json.dumps(r,ensure_ascii=False,indent=2,sort_keys=True)+"\n")
+
+def required_tolerances(g):
+    out=set(STOCK)|{"length","width","x","y"}
+    for f in g["features"]:
+        if f["kind"]=="round":out.add("diameter")
+        if not f["through_bottom"]:out.add("depth")
+    return out
+
+def read(step,req,App,Part):
+    dg=sha256(step.read_bytes()).hexdigest()
+    p=Part.read(str(step))
+    if p.isNull() or not p.isValid() or len(p.Solids)!=1 or len(p.Solids[0].Faces)!=len(p.Faces):
+        raise ValueError("Нужен один валидный солид.")
+    f=runpy.run_path(str(Path(__file__).with_name("prismatic.py")))
+    g=f["analyze"](p)
+    rows=g["features"]
+    slots=[r for r in rows if r["kind"]=="slot"]
+    holes=[r for r in rows if r["kind"]=="round"]
+    L,W,T=[g["dimensions_mm"][k] for k in STOCK]
+    if not (110<=L<=150 and 75<=W<=100 and 16<=T<=25 and 1<=len(slots)<=2 and len(rows)<=6
+            and len(slots)+len(holes)==len(rows) and all(f["stage"]==1 for f in rows)):
+        raise ValueError("Не помещается в проверенный профиль однолистовой плиты с пазами.")
+    if any(r["direction"]!="X" or r["y"]!=slots[0]["y"] or not 8<=r["width"]<=22 or r["depth"]<7 or r["from_top"]!=0 for r in slots):
+        raise ValueError("Поддерживаются только продольные пазы на общей линии разреза.")
+    if any(abs(h["y"]-slots[0]["y"])<h["diameter"]/2+4 or not h["through_bottom"] or h["diameter"]<6 for h in holes):
+        raise ValueError("Не поддерживается пересечение крепёжного отверстия с сечением паза.")
+    if req is not None:
+        if dg!=req.get("step_sha256") or any(not isinstance(req.get(k),str) or not req[k].strip()
+                            for k in ("designation","title","material","source")):
+            raise ValueError("Требования не привязаны к STEP.")
+        r,t=req.get("slot_roughness_ra_um",{}),req.get("tolerances_mm",{})
+        if (set(t)!=required_tolerances(g) or set(r)!={s["id"] for s in slots} or
+            not all(type(v) in (float,int) and math.isfinite(v) and 0<v<=limit for src,limit in ((r,25),(t,1)) for v in src.values())):
+            raise ValueError("Нужны допуски всех рабочих размеров и Ra стенок каждого паза.")
+        g["requirements"]=req
+    if sha256(step.read_bytes()).hexdigest()!=dg:raise ValueError("STEP изменился при проверке.")
+    return g
+
+if __name__=="__main__":
+    cli=argparse.ArgumentParser(description=__doc__);cli.add_argument("--freecad-lib",type=Path,required=True)
+    cmd=cli.add_subparsers(dest="command",required=True)
+    a=cmd.add_parser("make");a.add_argument("folder",type=Path)
+    a=cmd.add_parser("read");a.add_argument("step",type=Path);a.add_argument("requirements",type=Path)
+    p=cli.parse_args();sys.path.insert(0,str(p.freecad_lib))
+    import FreeCAD as A
+    import Part
+    if p.command=="make":
+        for key in CASES:make(key,p.folder/key,A,Part)
+    else:
+        try:print(json.dumps(read(p.step,json.loads(p.requirements.read_text()),A,Part),ensure_ascii=False,indent=2))
+        except (OSError,ValueError) as err:cli.exit(2,str(err)+"\n")

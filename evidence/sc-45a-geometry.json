@@ -1,0 +1,134 @@
+{
+  "step_sha256": "507e8475da7087da170102cba0a72601a336ab779be6dbcc53fab837ec94d014",
+  "cad_version": "1.0.0",
+  "bodies": [
+    {
+      "body": 1,
+      "valid": false,
+      "role": "collar_half",
+      "outer_face": 1,
+      "bore_face": 12
+    },
+    {
+      "body": 2,
+      "valid": false,
+      "role": "collar_half",
+      "outer_face": 3,
+      "bore_face": 6
+    },
+    {
+      "body": 3,
+      "valid": true,
+      "role": "screw",
+      "crest_faces": [
+        13,
+        17,
+        21,
+        25,
+        29,
+        33,
+        37,
+        41,
+        45,
+        49,
+        53,
+        57,
+        61,
+        65,
+        69,
+        73,
+        77,
+        81,
+        85,
+        89,
+        93,
+        97,
+        101
+      ],
+      "checked_intervals": 22
+    },
+    {
+      "body": 4,
+      "valid": true,
+      "role": "screw",
+      "crest_faces": [
+        13,
+        17,
+        21,
+        25,
+        29,
+        33,
+        37,
+        41,
+        45,
+        49,
+        53,
+        57,
+        61,
+        65,
+        69,
+        73,
+        77,
+        81,
+        85,
+        89,
+        93,
+        97,
+        101
+      ],
+      "checked_intervals": 22
+    }
+  ],
+  "mm": {
+    "outside": [
+      {
+        "body": 1,
+        "value": 107.95
+      },
+      {
+        "body": 2,
+        "value": 107.95
+      }
+    ],
+    "bore": [
+      {
+        "body": 1,
+        "value": 71.4248
+      },
+      {
+        "body": 2,
+        "value": 71.4248
+      }
+    ],
+    "width": [
+      {
+        "body": 1,
+        "value": 22.352
+      },
+      {
+        "body": 2,
+        "value": 22.352
+      }
+    ],
+    "screw_major": [
+      {
+        "body": 3,
+        "value": 9.525
+      },
+      {
+        "body": 4,
+        "value": 9.525
+      }
+    ],
+    "screw_pitch": [
+      {
+        "body": 3,
+        "value": 1.05833333
+      },
+      {
+        "body": 4,
+        "value": 1.05833333
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "verdict": "reference_pass",
+  "checks": [
+    {
+      "check": "separate_a3_a4",
+      "pass": true,
+      "assembly_pages": 1,
+      "specification_pages": 1
+    },
+    {
+      "check": "document_pair",
+      "pass": true
+    },
+    {
+      "check": "section_label",
+      "pass": true
+    },
+    {
+      "check": "position_set",
+      "pass": true
+    },
+    {
+      "check": "position_1",
+      "pass": true,
+      "observed_position": "1"
+    },
+    {
+      "check": "position_2",
+      "pass": true,
+      "observed_position": "2"
+    },
+    {
+      "check": "position_3",
+      "pass": true,
+      "observed_position": "3"
+    },
+    {
+      "check": "position_4",
+      "pass": true,
+      "observed_position": "4"
+    },
+    {
+      "check": "position_5",
+      "pass": true,
+      "observed_position": "5"
+    },
+    {
+      "check": "shaft_not_hatched",
+      "pass": true,
+      "ink_ratio": 0.0
+    },
+    {
+      "check": "roller_hatched",
+      "pass": true,
+      "ink_ratio": 0.07127
+    },
+    {
+      "check": "frame_hatched",
+      "pass": true,
+      "ink_ratio": 0.10208
+    },
+    {
+      "check": "specification_1",
+      "pass": true,
+      "observed": {
+        "position": "1",
+        "designation": "СПУРВ.0007.001",
+        "name": "Кронштейн",
+        "quantity": "1"
+      }
+    },
+    {
+      "check": "specification_2",
+      "pass": true,
+      "observed": {
+        "position": "2",
+        "designation": "СПУРВ.0007.002",
+        "name": "Втулка опорная",
+        "quantity": "2"
+      }
+    },
+    {
+      "check": "specification_3",
+      "pass": true,
+      "observed": {
+        "position": "3",
+        "designation": "СПУРВ.0007.003",
+        "name": "Ролик",
+        "quantity": "1"
+      }
+    },
+    {
+      "check": "specification_4",
+      "pass": true,
+      "observed": {
+        "position": "4",
+        "designation": "СПУРВ.0007.004",
+        "name": "Ось",
+        "quantity": "1"
+      }
+    },
+    {
+      "check": "specification_5",
+      "pass": true,
+      "observed": {
+        "position": "5",
+        "designation": "СПУРВ.0007.005",
+        "name": "Втулка дистанционная",
+        "quantity": "2"
+      }
+    },
+    {
+      "check": "csv_matches",
+      "pass": true
+    }
+  ],
+  "release_allowed": false,
+  "assembly_hash": "583777bd43f1d14d4718c9fa498537ae09e99a79a102ef4a2a3e339a97e1eeb4",
+  "specification_hash": "fc1a17663dabd6bda0c4572009ffb1c06c5be377dde5dfdf32abf56f431b4371",
+  "csv_hash": "982f9a94fc916cae92a3e913245ac1d0d230eb3975c58ddb0bcaff15b9585d8c"
+}

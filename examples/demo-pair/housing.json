@@ -1,0 +1,38 @@
+{
+  "designation": "СПУРВ.0011",
+  "title": "Корпус каналов",
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "housing_roughness": [
+    {
+      "hole": 2,
+      "parameter": "Ra",
+      "value_um": 1.6
+    },
+    {
+      "hole": 4,
+      "parameter": "Rz",
+      "value_um": 12.5
+    }
+  ],
+  "housing_notes": [
+    "Проверить свободный проход между каналами 2 и 4."
+  ],
+  "step_sha256": "e8b3a6789ac853f5f8f6c2a4128ecd834d6dfb31f42791e5901eb44cb12b194f",
+  "source": "Учебная КД СПУРВ, ред. В",
+  "housing_detail_section": 3,
+  "housing_detail_requirements": {
+    "diameter_pm_mm": [
+      0.1,
+      0.05
+    ],
+    "depth_pm_mm": [
+      0.1,
+      0.2
+    ],
+    "lower_wall_ra_um": 3.2
+  },
+  "housing_section_diameter_pm_mm": {
+    "2": 0.1,
+    "4": 0.05
+  }
+}
