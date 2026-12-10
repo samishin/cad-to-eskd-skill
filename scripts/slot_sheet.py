@@ -13,6 +13,13 @@ X,Y,SY=44,56,186
 COLS=(213,231,261,291,357,413)
 TOP,ROW=63,9
 
+class BindingError(ValueError):
+    """Дефект графической привязки на экспортированном листе."""
+    def __init__(self, feature, view, sheet_box, expected, missing):
+        super().__init__(f"{view}, {feature}: неверная привязка ({missing}).")
+        self.finding = {"rule": "PDF_FEATURE_BINDING", "severity": "blocking", "view": view,
+                        "feature": feature, "zone_mm": sheet_box, "expected": expected, "missing": missing}
+
 def n(v):return f"{v:.5f}".rstrip("0").rstrip(".").replace(".",",")
 
 def table(g):
@@ -165,7 +172,38 @@ def audit(pdf,g,meta):
     coords=lambda p:(p.x/U,p.y/U)
     seg=[(coords(i[1]),coords(i[2])) for r in paths for i in r["items"] if i[0]=="l"]
     def bound(a,b):return any((near(p,a) and near(q,b)) or (near(q,a) and near(p,b)) for p,q in seg)
-    T,W=(g["dimensions_mm"][k] for k in ("thickness_z","length_y"))
+    # Сверяем линии и направление стрелок с номиналами STEP, не с текстом PDF.
+    triangles=[]
+    for path in paths:
+        items=path["items"]
+        if path.get("fill") is not None and len(items) in (2,3) and all(i[0]=="l" for i in items):
+            triangles.append((coords(items[0][1]),coords(items[0][2]),coords(items[1][2])))
+
+    def arrow(p,dx,dy):
+        a,b=p[0]-dx*2.7,p[1]-dy*2.7
+        q,r=(a-.55*dy,b+.55*dx),(a+.55*dy,b-.55*dx)
+        return any(near(t,p) and ((near(u,q) and near(v,r)) or (near(u,r) and near(v,q)))
+                   for t,u,v in triangles)
+
+    L,W,T=(g["dimensions_mm"][k] for k in ("length_x","length_y","thickness_z"))
+    plan="Вид сверху"
+    section="Разрез А–А"
+    for key,view,endpoints,extensions,direction,zone in (
+        ("length_x",plan,((X,39),(X+L,39)),(((X,Y),(X,37)),((X+L,Y),(X+L,37))),(1,0),(X,34,X+L,Y)),
+        ("length_y",plan,((30,Y),(30,Y+W)),(((X,Y),(28,Y)),((X,Y+W),(28,Y+W))),(0,1),(25,Y,X,Y+W)),
+        ("thickness_z",section,((X+L+10,SY),(X+L+10,SY+T)),
+         (((X+L,SY),(X+L+12,SY)),((X+L,SY+T),(X+L+12,SY+T))),(0,1),
+         (X+L,SY,X+L+12,SY+T)),
+    ):
+        p,q=endpoints
+        dx,dy=direction
+        missing=[]
+        if not bound(p,q):missing.append("размерная линия")
+        if not all(bound(*edge) for edge in extensions):missing.append("выносная линия")
+        if not (arrow(p,-dx,-dy) and arrow(q,dx,dy)):missing.append("стрелка")
+        if missing:
+            raise BindingError(key,view,zone,{"tips_mm":endpoints,"nominal_mm":g["dimensions_mm"][key]},
+                               ", ".join(missing))
     for f in g["features"]:
         x,y=X+f["x"],Y+W-f["y"]
         if f["kind"]=="round":
@@ -179,7 +217,15 @@ def audit(pdf,g,meta):
             raise ValueError(f"{f['id']}: метка не привязана к середине паза.")
         xa,xb=x-a/2,x+a/2
         if not all(bound((px,SY),(px,SY+f["depth"])) for px in (xa,xb)):raise ValueError("Паз не совпал с сечением.")
-        if not all(bound(p,q) for p,q in zip(tips[f["id"]],tips[f["id"]][1:])):raise ValueError("Неверная привязка Ra.")
+        p,el,end=tips[f["id"]]
+        dx,dy=p[0]-el[0],p[1]-el[1]
+        m=hypot(dx,dy)
+        leaders=bound(p,el) and bound(el,end)
+        if not leaders or not arrow(p,dx/m,dy/m):
+            raise BindingError("Ra_"+f["id"],section,
+                               (min(p[0],el[0]),el[1]-6,end[0],p[1]),
+                               {"tip_mm":p,"target":"стенка паза"},
+                               "линия выноски" if not leaders else "стрелка выноски")
         if gr.ratio((xa+4,SY+1.5,xb-4,SY+f["depth"]-1.2))>.017:raise ValueError("Полость паза заштрихована.")
         if f["through_bottom"]:
             if bound((xa,SY+T),(xb,SY+T)):raise ValueError("Сквозной паз ошибочно закрыт дном.")

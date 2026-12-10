@@ -121,6 +121,8 @@ def _measure_archived(row,base,lib,cad_python,folder):
     return evidence
 
 def checked(m,base,lib,cad_python):
+    from slot_sheet import BindingError
+
     entries=validate(m,base)
     sheets=[]; shapes=set()
     native=any(r["profile"] in {"native_shaft","native_manifold"} for r in entries)
@@ -145,6 +147,8 @@ def checked(m,base,lib,cad_python):
                     if k in shapes:raise ValueError("Номинальная геометрия уже зарегистрирована под другим номером.")
                     shapes.add(k)
                 result.update(status="passed",evidence=evidence)
+            except BindingError as exc:
+                result.update(status="blocked",reason=str(exc),findings=[exc.finding])
             except (ValueError,TypeError,KeyError,OSError,subprocess.TimeoutExpired) as exc:
                 result.update(status="blocked",reason=str(exc))
             sheets.append(result)

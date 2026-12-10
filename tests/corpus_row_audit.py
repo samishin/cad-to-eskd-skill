@@ -7,12 +7,13 @@ from pathlib import Path
 import shutil
 import sys
 import tempfile
+from unittest.mock import patch
 
 import fitz
 root=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(root/"scripts"))
 from verify_corpus import checked
-from slot_sheet import draw,generate
+from slot_sheet import Sheet, draw, generate, X, Y, SY
 
 m=json.loads((root/"examples/corpus-v1.json").read_text())
 m["sheets"]=[r for r in m["sheets"] if r["id"] in {"СПУРВ.0016","СПУРВ.0017"}]
@@ -44,6 +45,38 @@ with tempfile.TemporaryDirectory() as work:
     assert [(r["id"],r["status"]) for r in report["sheets"]]==[("СПУРВ.0016","passed"),("СПУРВ.0017","blocked")]
     assert "cell_1_4" in report["sheets"][-1]["reason"]
 
+    # Отводим стрелку от стенки, не меняя ни текст, ни остальной контур.
+    original_arrow=Sheet.arrow
+    feature=next(f for f in g["features"] if f["kind"]=="slot")
+    wall=X+feature["x"]-feature["length"]/2
+    z=SY+min(5,feature["depth"]/2)
+    def shifted_arrow(sheet,x,y,dx,dy):
+        if (x,y)==(wall,z):x+=2
+        original_arrow(sheet,x,y,dx,dy)
+
+    # Сдвиг выносной линии габарита при том же числовом размере и стрелках.
+    original_line=Sheet.line
+    def shifted_line(sheet,a,b,*args,**kwargs):
+        if (a,b)==((X,Y),(X,37)):a,b=(X+2,Y),(X+2,37)
+        original_line(sheet,a,b,*args,**kwargs)
+
+    for method,mutation,expected_feature,expected_missing in (
+        ("arrow",shifted_arrow,"Ra_"+feature["id"],"стрелка выноски"),
+        ("line",shifted_line,"length_x","выносная линия"),
+    ):
+        with patch.object(Sheet,method,mutation):
+            draw(altered,g)
+        assert words(altered)==correct
+        b["pdf_sha256"]=hash(altered)
+        report=check(m,base)
+        assert report["verified_training_sheets"]==1
+        failure=report["sheets"][-1]
+        assert failure["status"]=="blocked" and failure["id"]=="СПУРВ.0017"
+        issue,=failure["findings"]
+        assert (issue["rule"],issue["feature"],issue["missing"])==(
+            "PDF_FEATURE_BINDING",expected_feature,expected_missing)
+        assert len(issue["zone_mm"])==4
+
     # Иной байтовый STEP с допустимым комментарием после HEADER — та же номинальная геометрия.
     dup=base/"examples/duplicate"
     dup.mkdir()
@@ -64,3 +97,4 @@ with tempfile.TemporaryDirectory() as work:
     assert "Номинальная геометрия уже зарегистрирована" in report["sheets"][1]["reason"]
 print("PASS: второй лист без жёстко заданного пути принят; после подмены блокируется только испорченная строка.")
 print("PASS: повторный экспорт того же номинала под другим обозначением исключён.")
+print("PASS: сдвиг выносной линии и стрелки Ra обнаружен без изменений текста PDF.")
