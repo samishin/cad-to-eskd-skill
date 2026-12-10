@@ -1,5 +1,6 @@
 """Приёмка закрытой формы и смещения зоны на собственном А2."""
 from collections import Counter
+from decimal import Decimal
 import json
 from pathlib import Path
 import subprocess
@@ -13,6 +14,7 @@ root=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(root/"scripts"))
 from bearing_cup_sheet import drawing,verify
 from verify_corpus import checked,digest
+from roughness_trace import MECHANICAL, OPTICAL, check_length, ra_base
 
 manifest=json.loads((root/"examples/corpus-v1.json").read_text())
 row,=[r for r in manifest["sheets"] if r["id"]=="СПУРВ.0018"]
@@ -30,7 +32,15 @@ with tempfile.TemporaryDirectory() as td:
     out=Path(td)
     a,b=out/"correct.pdf",out/"wrong-zone.pdf"
     meta=drawing(a,g)
-    assert digest(a)==row["pdf_sha256"] and verify(a,g,meta)["labels_checked"]>=30
+    result=verify(a,g,meta)
+    assert digest(a)==row["pdf_sha256"] and result["labels_checked"]>=30
+    groove,short,long=result["roughness_trace"]["findings"]
+    assert groove["surface"]=="groove_bottom_d48"
+    assert groove["length_status"]=="insufficient_length"
+    assert groove["evaluation_mm"]==12.5 and groove["available_limits_mm"]==[4.0,4.1]
+    assert [r["length_status"] for r in (short,long)]==["length_only_ok"]*2
+    assert short["available_limits_mm"]==[9.92,10.08] and long["available_limits_mm"]==[19.57,20.33]
+    assert not any(r["method_confirmed"] for r in (groove,short,long))
     drawing(b,g,shift=True)
     assert words(a)==words(b)
     try:verify(b,g,meta)
@@ -58,7 +68,19 @@ with tempfile.TemporaryDirectory() as td:
 
 # Две идеальные параллельные оси: диаметр отверстия и ориентация
 # переднего торца одинаковы. Только отдельное требование к оси их различает.
-from decimal import Decimal
 limit=Decimal("0.08")  # Только учебная цилиндрическая зона, не ТТ листа.
 assert 2*Decimal("0.00") <= limit < 2*Decimal("0.06")
 print("PASS: А2 совпал; подмена зоны цементации, торца допуска и базы отклонена.")
+
+for source in (MECHANICAL,OPTICAL):
+    tests={"3.2":"0.8","3.20001":"2.5","6.3":"2.5","12.5":"2.5","12.50001":"8","16":"8"}
+    assert all(ra_base(ra,source)==Decimal(base) for ra,base in tests.items())
+assert check_length("0.8",MECHANICAL,5,("4","4.1"),"0.08")["length_status"]=="depends_on_actual_length"
+assert check_length("0.8",MECHANICAL,5,("4","4.1"),"0.11")["length_status"]=="insufficient_length"
+try:
+    ra_base("6.3","ГОСТ Р 71448-2024 без поправки")
+except ValueError:
+    pass
+else:
+    raise AssertionError("Принята неверифицированная редакция таблицы.")
+print("PASS: границы Ra и осевая трасса проверены; метод измерения не назначен.")

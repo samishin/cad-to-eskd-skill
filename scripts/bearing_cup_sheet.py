@@ -10,6 +10,7 @@ import fitz
 from assembly_sheet import Sheet, U
 from treatment_audit import graphic_zone
 from form1_layout import form1, verify_form1
+from roughness_trace import cup_roughness_trace
 
 def n(v):
     return f"{v:g}".replace(".",",")
@@ -259,7 +260,7 @@ def verify(pdf,g,meta):
                 raise ValueError(f"PDF: не найден диаметр {key}.")
     return {"pdf_sha256":sha256(pdf.read_bytes()).hexdigest(),"labels_checked":len(labels)+len(dimlabels),
             "section_treatment_zone":zone,"geometry_gap_mm3":g["gap_mm3"],
-            "release_allowed":False}
+            "roughness_trace":cup_roughness_trace(g),"release_allowed":False}
 
 if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)
