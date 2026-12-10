@@ -14,6 +14,8 @@ CASES={
              "slots":[(65,45,54,18,11)],"holes":[(20,17,7),(20,73,7),(110,17,7),(110,73,7)]},
     "bridge": {"id":"СПУРВ.0016","title":"Плита с двумя пазами","stock":(146,88,22),
                "slots":[(39,44,40,12,22),(104,44,37,18,12)],"holes":[]},
+    "locators": {"id":"СПУРВ.0017","title":"Плита с двумя глухими пазами","stock":(148,90,24),
+                 "slots":[(42,45,43,12,9),(107,45,45,16,15)],"holes":[(34,17,6),(117,71,8)]},
 }
 STOCK=("length_x","length_y","thickness_z")
 TOL={"length_x":.2,"length_y":.2,"thickness_z":.1,"length":.1,"width":.05,"x":.1,"y":.1,"diameter":.05,"depth":.1}
@@ -80,13 +82,13 @@ def read(step,req,App,Part):
 if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__);cli.add_argument("--freecad-lib",type=Path,required=True)
     cmd=cli.add_subparsers(dest="command",required=True)
-    a=cmd.add_parser("make");a.add_argument("folder",type=Path)
+    a=cmd.add_parser("make");a.add_argument("folder",type=Path);a.add_argument("--case",choices=CASES)
     a=cmd.add_parser("read");a.add_argument("step",type=Path);a.add_argument("requirements",type=Path)
     p=cli.parse_args();sys.path.insert(0,str(p.freecad_lib))
     import FreeCAD as A
     import Part
     if p.command=="make":
-        for key in CASES:make(key,p.folder/key,A,Part)
+        for key in ([p.case] if p.case else CASES):make(key,p.folder/key,A,Part)
     else:
         try:print(json.dumps(read(p.step,json.loads(p.requirements.read_text()),A,Part),ensure_ascii=False,indent=2))
         except (OSError,ValueError) as err:cli.exit(2,str(err)+"\n")

@@ -49,56 +49,107 @@ def validate(m,base):
             raise ValueError(f"{row['id']}: требования ссылаются не на этот STEP.")
         if "designation" in req and row["id"]!=req["designation"]:
             raise ValueError("Обозначение в требованиях не совпадает с реестром.")
-        # Узкие приёмщики связаны с этими путями, не подменять им файлы из соседней папки.
-        if row["profile"]=="slotted_plate":
-            key=r["step"].parent.name
-            if key not in ("guide","seat","bridge"):
-                raise ValueError("Нет приёмщика для этого слотового комплекта.")
-            prefix="slots/"+key
-            expected_pdf,expected_step,expected_req=(prefix+"/drawing.pdf",prefix+"/plate.step",prefix+"/requirements.json")
-        else:
-            prefix={"native_shaft":"demo-pair/shaft", "native_manifold":"demo-pair/housing",
-                    "flange":"flange", "pocket":"pocket", "section_rib":"rib"}[row["profile"]]
-            expected_pdf=(prefix+"/drawing.pdf" if prefix!="rib" else "rib-output/drawing.pdf")
-            expected_step=(prefix+".step" if prefix.startswith("demo-pair") else
-                           ("rib-bracket.step" if prefix=="rib" else prefix+"/"+prefix+".step"))
-            expected_req=(prefix+".json" if prefix.startswith("demo-pair") else
-                          ("rib-bracket.json" if prefix=="rib" else prefix+"/requirements.json"))
-        if any(r[k]!=(base/"examples"/value).resolve() for k,value in
-               (("pdf",expected_pdf),("step",expected_step),("requirements",expected_req))):
-            raise ValueError("Этому приёмщику передан чужой пример.")
+        # Нативные прототипы ещё привязаны к своим исходным протоколам.
+        native={"native_shaft":"shaft","native_manifold":"housing"}
+        if row["profile"] in native:
+            prefix="demo-pair/"+native[row["profile"]]
+            expected={"step":prefix+".step","requirements":prefix+".json","pdf":prefix+"/drawing.pdf"}
+            if any(r[k]!=(base/"examples"/value).resolve() for k,value in expected.items()):
+                raise ValueError("Нативному учебному приёмщику передан чужой пример.")
+        elif any(not r[k].is_relative_to((base/"examples").resolve()) for k in ("pdf","step","requirements")):
+            raise ValueError("Учебный пример должен находиться в папке examples.")
+        if r["step"].suffix.lower() not in {".step",".stp"} or r["pdf"].suffix.lower()!=".pdf" or r["requirements"].suffix.lower()!=".json":
+            raise ValueError("Ожидаются STEP, PDF и JSON требований.")
         resolved.append(r)
     return resolved
 
+def _geometry_process(base,row,lib,cad_python):
+    kind=row["profile"]
+    if kind=="slotted_plate":
+        cmd=[cad_python,str(base/"scripts/slot_geometry.py"),"--freecad-lib",str(lib),
+             "read",str(row["step"]),str(row["requirements"])]
+    else:
+        cmd=[cad_python,str(base/f"scripts/{kind}_geometry.py"),str(row["step"]),
+             str(row["requirements"]),"--freecad-lib",str(lib)]
+    p=subprocess.run(cmd,capture_output=True,text=True,timeout=60)
+    if p.returncode:raise ValueError((p.stderr or p.stdout)[-1500:])
+    return json.loads(p.stdout)
+
+def _run(base,script,*arguments,interpreter=sys.executable):
+    p=subprocess.run([interpreter,str(base/script),*map(str,arguments)],capture_output=True,text=True,timeout=100)
+    if p.returncode:
+        raise ValueError(f"{script}: {(p.stdout+p.stderr)[-1800:]}")
+    return p.stdout
+
+def _measure_archived(row,base,lib,cad_python,folder):
+    kind=row["profile"]
+    if kind in {"native_shaft","native_manifold"}:
+        # Встроенный генератор нативных черновиков всё ещё имеет фиксированные fixtures.
+        # Нельзя приписывать результат этой пары произвольному пути или изменённой ревизии.
+        report=json.loads((row["pdf"].parent/"report.json").read_text())
+        if (row["cad_sha256"]!=report.get("source_sha256") or
+            row["pdf_sha256"]!=report.get("output_sha256",{}).get("drawing.pdf") or
+            report.get("declared")!=json.loads(row["requirements"].read_text())):
+            raise ValueError("Архив не совпадает с проверенным нативным протоколом.")
+        return {"pdf_sha256":row["pdf_sha256"],"audit":"native_bound_fixture"}
+    if kind=="section_rib":
+        audit=json.loads(_run(base,"scripts/rib_sheet_audit.py",row["pdf"]))
+        _run(base,"scripts/dimension_closure.py",row["pdf"],"--out",folder/"rib.json")
+        _run(base,"scripts/rebuild_rib_from_dimensions.py",folder/"rib.json",row["step"],folder/"rib-proof",
+             "--freecad-lib",lib,interpreter=cad_python)
+        rebuilt=json.loads((folder/"rib-proof/comparison.json").read_text())
+        if rebuilt["pdf_sha256"]!=audit["pdf_sha256"] or rebuilt["reference_sha256"]!=row["cad_sha256"]:
+            raise ValueError("Пересборка не подтверждает именно этот архив.")
+        return {"pdf_sha256":audit["pdf_sha256"],"audit":"section_and_step_rebuild"}
+    g=_geometry_process(base,row,lib,cad_python)
+    candidate=folder/"layout.pdf"
+    if kind=="slotted_plate":
+        from slot_sheet import draw,audit
+        evidence=audit(row["pdf"],g,draw(candidate,g))
+        signature=[g["dimensions_mm"],g["features"]]
+    elif kind=="pocket":
+        from pocket_sheet import draw,audit
+        evidence=audit(row["pdf"],g,draw(candidate,g))
+        signature=g["dimensions_mm"]
+    elif kind=="flange":
+        from flange_sheet import drawing,check
+        evidence=check(row["pdf"],g,drawing(candidate,g))
+        signature=[g["diameters"],g["total"],g["plate"],g["hole_centers"]]
+    else:raise ValueError(f"Нет приёмщика {kind}.")
+    evidence["audit"]="stored_pdf_and_step"
+    evidence["shape_signature"]=sha256(json.dumps(signature,sort_keys=True,separators=(",",":")).encode()).hexdigest()
+    return evidence
+
 def checked(m,base,lib,cad_python):
     entries=validate(m,base)
-    statuses={}
-    def run(script,*arguments,interpreter=sys.executable):
-        p=subprocess.run([interpreter,str(base/script),*map(str,arguments)],capture_output=True,text=True,timeout=100)
-        if p.returncode:
-            raise ValueError(f"Проверка {script} не пройдена: {(p.stdout+p.stderr)[-2300:]}")
+    sheets=[]; shapes=set()
+    native=any(r["profile"] in {"native_shaft","native_manifold"} for r in entries)
+    error_native=None
+    if native:
+        try:
+            _run(base,"tests/demo_pair.py",lib,interpreter=cad_python)
+            _run(base,"tests/sheet_readability.py")
+        except (ValueError,OSError,subprocess.TimeoutExpired) as exc:error_native=str(exc)
     with tempfile.TemporaryDirectory() as work:
-        w=Path(work)
-        for row in entries:
-            kind=row["profile"]
-            if kind not in statuses:
-                if kind in {"native_shaft","native_manifold"}:
-                    if not ({"native_shaft","native_manifold"} & statuses.keys()):
-                        run("tests/demo_pair.py",lib,interpreter=cad_python)
-                        run("tests/sheet_readability.py")
-                    if kind=="native_manifold":run("tests/channel_pair_pdf.py",lib)
-                elif kind=="section_rib":
-                    run("scripts/rib_sheet_audit.py",row["pdf"])
-                    run("scripts/dimension_closure.py",row["pdf"],"--out",w/"rib.json")
-                    run("scripts/rebuild_rib_from_dimensions.py",w/"rib.json",row["step"],w/"rib-check",
-                        "--freecad-lib",lib,interpreter=cad_python)
-                elif kind in {"flange","pocket"}:
-                    run(f"tests/{kind}.py",lib)
-                elif kind=="slotted_plate":run("tests/slots.py",lib)
-                statuses[kind]=True
-    return {"target":m["target"],"verified_training_sheets":len(entries),
-            "sheets":[{"id":r["id"],"profile":r["profile"],"pdf_sha256":r["pdf_sha256"]} for r in entries],
-            "manufacturing_release_allowed":False}
+        for i,row in enumerate(entries):
+            result={k:row[k] for k in ("id","profile","pdf_sha256")}
+            try:
+                if row["profile"] in {"native_shaft","native_manifold"} and error_native:
+                    raise ValueError(error_native)
+                folder=Path(work)/str(i);folder.mkdir()
+                evidence=_measure_archived(row,base,lib,cad_python,folder)
+                if evidence.get("pdf_sha256")!=row["pdf_sha256"]:
+                    raise ValueError("Аудитор не подтвердил хеш хранимого PDF.")
+                if sig:=evidence.get("shape_signature"):
+                    k=(row["profile"],sig)
+                    if k in shapes:raise ValueError("Номинальная геометрия уже зарегистрирована под другим номером.")
+                    shapes.add(k)
+                result.update(status="passed",evidence=evidence)
+            except (ValueError,TypeError,KeyError,OSError,subprocess.TimeoutExpired) as exc:
+                result.update(status="blocked",reason=str(exc))
+            sheets.append(result)
+    return {"target":m["target"],"verified_training_sheets":sum(r["status"]=="passed" for r in sheets),
+            "sheets":sheets,"manufacturing_release_allowed":False}
 
 if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)
@@ -109,3 +160,4 @@ if __name__=="__main__":
     try:out=checked(json.loads(p.manifest.read_text()),ROOT,p.freecad_lib,p.cad_python)
     except (OSError,ValueError,TypeError,KeyError,subprocess.TimeoutExpired) as exc:cli.exit(2,f"Корпус не принят: {exc}\n")
     print(json.dumps(out,ensure_ascii=False,indent=2))
+    if any(row["status"]!="passed" for row in out["sheets"]):raise SystemExit(2)

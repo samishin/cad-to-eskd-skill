@@ -27,6 +27,10 @@ def table(g):
         rows.append((f["id"],val("x",f["x"]),val("y",f["y"]),size,end))
     return rows
 
+def midpoint_lines(x,y):
+    # Центральная метка вокруг позиционного номера, не центр торцевой дуги.
+    return (((x-7,y),(x-3,y)),((x+3,y),(x+7,y)),((x,y-4),(x,y-2.25)),((x,y+2.25),(x,y+4)))
+
 def draw(out,g,swap=False):
     s=Sheet(out,420,297)
     d,req=g["dimensions_mm"],g["requirements"]
@@ -65,6 +69,8 @@ def draw(out,g,swap=False):
         else:
             l,w=f["length"],f["width"]
             s.c.roundRect(*s.p(x-l/2,y+w/2),l*U,w*U,w*U/2,stroke=1,fill=0)
+            for a,b in midpoint_lines(x,y):
+                s.line(a,b,.18)
         # У каждого контура ровно одна метка; число не связывается по одному диаметру.
         text("view_"+f["id"],x,y+.9,f["id"],2.65)
     dim("length_x",X,X+L,39,Y,"X")
@@ -90,7 +96,8 @@ def draw(out,g,swap=False):
             s.text((a+b)/2,y+5.9,v,3.05)
             boxes[f"cell_{i}_{j}"]=(v,(a+.35,y+.5,b-.35,y+ROW-.5),False)
     text("origin",313,TOP+ROW*len(rows)+8,"X, Y от угла 0. Глубина от верхней плоскости.",3.1)
-    text("slot_dims",313,TOP+ROW*len(rows)+15,"Пазы: длина × ширина, торцы — полуокружности.",3.1)
+    text("xy_meaning",313,TOP+ROW*len(rows)+15,"X, Y: середина паза или центр отверстия.",3.1)
+    text("slot_dims",313,TOP+ROW*len(rows)+22,"Пазы: полная длина × ширина, торцы — полуокружности.",3.1)
 
     text("section",X+L/2,167,"А–А",4.2)
     s.line((X,SY),(X,SY+T),.47);s.line((X+L,SY),(X+L,SY+T),.47)
@@ -168,6 +175,8 @@ def audit(pdf,g,meta):
                  all(abs(u/U-v)<.1 for u,v in zip(tuple(p["rect"]),(x-a/2,y-b/2,x+a/2,y+b/2)))]
         if len(shape)!=1:raise ValueError(f"{f['id']}: контур не на своей позиции.")
         if f["kind"]=="round":continue
+        if not all(bound(p,q) for p,q in midpoint_lines(x,y)):
+            raise ValueError(f"{f['id']}: метка не привязана к середине паза.")
         xa,xb=x-a/2,x+a/2
         if not all(bound((px,SY),(px,SY+f["depth"])) for px in (xa,xb)):raise ValueError("Паз не совпал с сечением.")
         if not all(bound(p,q) for p,q in zip(tips[f["id"]],tips[f["id"]][1:])):raise ValueError("Неверная привязка Ra.")

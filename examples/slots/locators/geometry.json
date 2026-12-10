@@ -1,0 +1,93 @@
+{
+  "status": "verified_geometry",
+  "dimensions_mm": {
+    "length_x": 148.0,
+    "length_y": 90.0,
+    "thickness_z": 24.0
+  },
+  "datum_step_mm": [
+    0.0,
+    0.0,
+    24.0
+  ],
+  "features": [
+    {
+      "kind": "round",
+      "x": 34.0,
+      "y": 17.0,
+      "diameter": 6.0,
+      "from_top": 0.0,
+      "to_top": 24.0,
+      "depth": 24.0,
+      "id": "P1",
+      "stage": 1,
+      "through_bottom": true
+    },
+    {
+      "kind": "slot",
+      "x": 42.0,
+      "y": 45.0,
+      "length": 43.0,
+      "width": 12.0,
+      "end_radius": 6.0,
+      "direction": "X",
+      "from_top": 0.0,
+      "to_top": 9.0,
+      "depth": 9.0,
+      "id": "P2",
+      "stage": 1,
+      "through_bottom": false
+    },
+    {
+      "kind": "slot",
+      "x": 107.0,
+      "y": 45.0,
+      "length": 45.0,
+      "width": 16.0,
+      "end_radius": 8.0,
+      "direction": "X",
+      "from_top": 0.0,
+      "to_top": 15.0,
+      "depth": 15.0,
+      "id": "P3",
+      "stage": 1,
+      "through_bottom": false
+    },
+    {
+      "kind": "round",
+      "x": 117.0,
+      "y": 71.0,
+      "diameter": 8.0,
+      "from_top": 0.0,
+      "to_top": 24.0,
+      "depth": 24.0,
+      "id": "P4",
+      "stage": 1,
+      "through_bottom": true
+    }
+  ],
+  "symmetric_difference_mm3": 0.0,
+  "verification_tolerance_mm3": 0.00030345323944063683,
+  "requirements": {
+    "designation": "СПУРВ.0017",
+    "material": "Сталь 45 ГОСТ 1050-2013",
+    "slot_roughness_ra_um": {
+      "P2": 1.6,
+      "P3": 1.6
+    },
+    "source": "Учебная КД СПУРВ.0017, ред. А",
+    "step_sha256": "d345d115a1a839bdd3620dde2dc927091fdbe9977b549167ace4b91480c726dc",
+    "title": "Плита с двумя глухими пазами",
+    "tolerances_mm": {
+      "depth": 0.1,
+      "diameter": 0.05,
+      "length": 0.1,
+      "length_x": 0.2,
+      "length_y": 0.2,
+      "thickness_z": 0.1,
+      "width": 0.05,
+      "x": 0.1,
+      "y": 0.1
+    }
+  }
+}
