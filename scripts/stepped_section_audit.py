@@ -113,9 +113,17 @@ def features(page,g,req):
         envelope.append(margins)
         cx,cy=75+2*float(values["x"]),309-2*float(values["y"])
         for key in ("bore","counter"):
-            if sum(close((cx,cy),(x,y)) and max(abs(dx-2*p[key]),abs(dy-2*p[key]))<EPS
+            diameter=p[key]*2
+            if sum(close((cx,cy),(x,y)) and max(abs(dx-diameter),abs(dy-diameter))<EPS
                    for x,y,dx,dy in circles)!=1:
-                raise ValueError("PDF_STEPPED_VIEW: ось или диаметр на виде не совпадает с таблицей.")
+                raise ValueError(f"PDF_STEPPED_VIEW: отверстие {i+1}, {key}: "
+                                 f"ожидалась окружность ⌀{p[key]:g} на X{p['x']:g} Y{p['y']:g}.")
+            # Вектор может быть сохранён в PDF, но закрыт белой заливкой.
+            r=p[key]*.70710678
+            for sx,sy in ((-1,-1),(1,-1),(-1,1),(1,1)):
+                x,y=cx+sx*r,cy+sy*r
+                if gray_ratio((x-.7,y-.7,x+.7,y+.7))<.06:
+                    raise ValueError(f"PDF_STEPPED_VIEW: отверстие {i+1}, {key}: скрыта часть окружности.")
         endpoint=(cx+p["counter"]*.7071,cy+p["counter"]*.7071)
         if not (has(thin,endpoint,(cx+31,cy+35)) and has(thin,(cx+31,cy+35),(cx+43,cy+35))):
             raise ValueError("PDF_STEPPED_VIEW: номер строки не привязан к своей окружности.")

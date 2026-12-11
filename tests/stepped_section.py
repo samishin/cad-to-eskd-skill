@@ -41,7 +41,8 @@ def words(pdf):
 with tempfile.TemporaryDirectory() as work:
     for key,error in (("wrong_step","PDF_STEPPED_TRACE"),
                       ("wrong_bore","PDF_STEPPED_SECTION"),("wrong_table","PDF_STEPPED_TABLE"),
-                      ("swap_axes","PDF_STEPPED_TABLE: заголовок столбца 2")):
+                      ("swap_axes","PDF_STEPPED_TABLE: заголовок столбца 2"),
+                      ("drift_plan","PDF_STEPPED_VIEW: отверстие 2, bore")):
         p=Path(work)/(key+".pdf")
         draw(p,g,req,**{key:True})
         assert words(p)==words(orig)
@@ -65,8 +66,23 @@ with tempfile.TemporaryDirectory() as work:
         try:audit(hidden,g,req)
         except ValueError as exc:assert str(exc)==f"PDF_STEPPED_TABLE: {location}: значение скрыто.",exc
         else:raise AssertionError(name)
+    masked=Path(work)/"masked-outer-circle.pdf"
+    with fitz.open(orig) as doc:
+        page=doc[0]
+        before=len(page.get_drawings())
+        page.draw_rect(fitz.Rect(*(v*72/25.4 for v in (222,188,226,192))),
+                       fill=(1,1,1),color=None,overlay=True)
+        doc.save(masked)
+    with fitz.open(masked) as doc:
+        assert len(doc[0].get_drawings())==before+1
+    assert words(masked)==words(orig)
+    try:audit(masked,g,req)
+    except ValueError as exc:
+        assert str(exc)=="PDF_STEPPED_VIEW: отверстие 2, counter: скрыта часть окружности.",exc
+    else:raise AssertionError("Вектор под белой маской принят как видимый.")
+
     # Согласованные пары STEP/PDF; меняется Y в геометрии, а не только подпись.
-    for y,minimum in (("57.59",.01),("57.60",0),("57.80",-.20)):
+    for y,minimum in (("51",6.60),("57.59",.01),("57.60",0),("57.80",-.20)):
         cad=Path(work)/f"offset-{y}.step"
         pdf=cad.with_suffix(".pdf")
         check_output(["/usr/bin/python3","-c", """
@@ -85,6 +101,14 @@ body.removeSplitter().exportStep(sys.argv[2])
         assert round(72-candidate["ports"][1]["y"]-14,2)>0
         inputs={**req,"step_sha256":candidate["step_sha256"]}
         draw(pdf,candidate,inputs)
+        if y=="51":
+            assert candidate["ports"][1]["y"]==51 and g["ports"][1]["y"]==50
+            assert g["step_sha256"]!=candidate["step_sha256"]
+            # Даже с исходным обозначением и заполненной таблицей это другой STEP.
+            for drawing,other,contract in ((pdf,g,req),(orig,candidate,inputs)):
+                try:audit(drawing,other,contract)
+                except ValueError as exc:assert str(exc).startswith("PDF_STEPPED_TABLE"),exc
+                else:raise AssertionError("Смешаны съёмки модели с Y50 и Y51.")
         if minimum>0:
             assert audit(pdf,candidate,inputs)["linear_ligament_minima_mm"][1]["y_far"]==minimum
         else:
@@ -101,4 +125,4 @@ body.removeSplitter().exportStep(sys.argv[2])
     except ValueError as exc:
         assert str(exc)=="PDF_STEPPED_LIGAMENT: отверстие 2, under_blind_floor, предельная перемычка 0 мм.",exc
     else:raise AssertionError("Допустимая глубина до противоположной плоскости принята.")
-print("PASS: А2, восемь подмен PDF и предельные боковая/донная перемычки.")
+print("PASS: А2, подмены вида и пары STEP/PDF, предельные боковая/донная перемычки.")

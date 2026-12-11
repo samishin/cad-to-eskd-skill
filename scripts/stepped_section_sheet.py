@@ -28,7 +28,7 @@ def table(g,req):
             for i,(p,t) in enumerate(zip(g["ports"],req["ports"]),1)]
 
 
-def draw(path,g,req,*,wrong_step=False,wrong_bore=False,wrong_table=False,swap_axes=False):
+def draw(path,g,req,*,wrong_step=False,wrong_bore=False,wrong_table=False,swap_axes=False,drift_plan=False):
     if (g["step_sha256"]!=req["step_sha256"] or req["designation"]!="СПУРВ.0019"
             or req["revision"]!="01" or len(req["ports"])!=2):
         raise ValueError("Для этого образца требуется зафиксированная ревизия.")
@@ -44,9 +44,11 @@ def draw(path,g,req,*,wrong_step=False,wrong_bore=False,wrong_table=False,swap_a
 
     for i,p in enumerate((a,b),1):
         cx,cy=X+2*p["x"],Y-2*p["y"]
-        for key in ("bore","counter"):circle(cx,cy,p[key])
-        axis((cx-p["counter"]-5,cy),(cx+p["counter"]+5,cy))
-        axis((cx,cy-p["counter"]-5),(cx,cy+p["counter"]+5))
+        # Отрицательный тест: перестроился только контур на виде, а таблица осталась старой.
+        yc=cy-2 if drift_plan and i==2 else cy
+        for key in ("bore","counter"):circle(cx,yc,p[key])
+        axis((cx-p["counter"]-5,yc),(cx+p["counter"]+5,yc))
+        axis((cx,yc-p["counter"]-5),(cx,yc+p["counter"]+5))
         endpoint=(cx+p["counter"]*.7071,cy+p["counter"]*.7071)
         bend=(cx+31,cy+35)
         s.line(endpoint,bend);s.line(bend,(cx+43,cy+35))
