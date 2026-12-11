@@ -12,4 +12,4 @@
 python3 scripts/check_bundle.py
 ```
 
-[SKILL.md](SKILL.md) содержит маршруты для поддерживаемых семейств и условия остановки. [Обзор аналогов](references/cad-skill-benchmark.md) сравнивает устройство открытых CAD-скиллов. [Внешняя пара PDF/STEP на шкив ODRI](references/odri-pulley-holdout.md) не входит в счётчик собственных учебных листов.
+[Установка в отдельный проект Codex и запуск из его папки](references/handoff.md). [SKILL.md](SKILL.md) содержит маршруты для поддерживаемых семейств и условия остановки. [Обзор аналогов](references/cad-skill-benchmark.md) сравнивает устройство открытых CAD-скиллов. [Внешняя пара PDF/STEP на шкив ODRI](references/odri-pulley-holdout.md) не входит в счётчик собственных учебных листов.
