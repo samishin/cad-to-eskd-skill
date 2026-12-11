@@ -71,7 +71,7 @@ def digest(path):
     with path.open("rb") as f:return hashlib.file_digest(f,"sha256").hexdigest()
 
 def close_data(root,as_of,extended=False):
-    for tool in ("pdftotext","pdftoppm"):
+    for tool in ("pdftotext","pdftoppm","pdftocairo"):
         if shutil.which(tool) is None:
             raise OSError(f"Не найден {tool}; для проверки нужен Poppler.")
     record=read(file_at(root,RECORD))

@@ -1,5 +1,6 @@
 """Приёмка переданного пакета на чистой копии, включая подмены файлов."""
 import json
+import os
 from pathlib import Path
 import shutil
 import subprocess
@@ -8,9 +9,9 @@ import tempfile
 import hashlib
 
 BASE=Path(__file__).resolve().parents[1]
-def run(root,*flags):
+def run(root,*flags,env=None):
     return subprocess.run([sys.executable,str(root/"scripts/check_bundle.py"),*flags],
-                          capture_output=True,text=True,encoding="utf-8",timeout=30)
+                          capture_output=True,text=True,encoding="utf-8",timeout=30,env=env)
 def write(path,payload):
     path.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 def read(path):
@@ -18,6 +19,16 @@ def read(path):
 with tempfile.TemporaryDirectory() as work:
     root=Path(work)/BASE.name
     shutil.copytree(BASE,root,ignore=shutil.ignore_patterns("__pycache__"))
+    bin_dir=Path(work)/"bin"
+    bin_dir.mkdir()
+    for name in ("pdftotext","pdftoppm"):
+        stub=bin_dir/name
+        stub.write_text("#!/bin/sh\necho 'Утилита вызвана до проверки зависимостей' >&2\nexit 99\n")
+        stub.chmod(0o755)
+    missing=run(root,env={**os.environ,"PATH":str(bin_dir)})
+    assert missing.returncode==2 and "Не найден pdftocairo" in missing.stderr,missing.stderr
+    assert "Утилита вызвана" not in missing.stderr,missing.stderr
+    print("PASS: отсутствие pdftocairo диагностируется до обработки PDF.")
     result=run(root)
     assert result.returncode==0,result.stderr
     report=json.loads(result.stdout)

@@ -1,13 +1,15 @@
 # CAD → ЕСКД: скилл чертежей механообработки
 
-Описание и маршруты запуска: [SKILL.md](SKILL.md). [Приёмка учебного корпуса](references/corpus-verify.md) повторяет сверку STEP, требований и финального PDF. Архив содержит собственные учебные примеры; сторонние модели и чертежи не включаются без разрешения на распространение. Выход не утверждён для производства.
+Скилл строит и проверяет однолистовые чертежи для поддерживаемых семейств деталей. Образцы учебные: успешная проверка не разрешает производство.
+
+## С чего начать
+
+1. **Посмотреть чертёж без установки.** [Плита СПУРВ.0019, PDF А2](examples/stepped-section/drawing.pdf): ступенчатый разрез через сквозное и глухое отверстия, координатная таблица, размеры с отклонениями и шероховатость. Рядом [STEP](examples/stepped-section/plate.step) и [разбор проверки](references/stepped-section.md).
+2. **Перепроверить пять готовых комплектов без FreeCAD.** Из корня репозитория запусти команду ниже. Нужны Python 3.11+ и Poppler с утилитами `pdftotext`, `pdftoppm`, `pdftocairo` в PATH (на Debian/Ubuntu пакет `poppler-utils`). Это проверка сохранённых файлов, а не новый импорт STEP или пересчёт всего корпуса.
+3. **Заново построить учебный А2 или проверить весь корпус.** Используй [команды для плиты](references/stepped-section.md) и [инструкцию для корпуса](references/corpus-verify.md). Здесь нужны FreeCAD, доступный системному Python, Poppler, ReportLab и PyMuPDF. Команды проверены на Linux; перестроение на macOS Intel отдельно не подтверждено.
 
 ```bash
-python tests/linear_chain.py
-python tests/corpus_registry.py
-python scripts/verify_corpus.py --freecad-lib /usr/lib/freecad/lib
+python3 scripts/check_bundle.py
 ```
 
-Сравнение архитектуры открытых CAD-скиллов: [обзор аналогов](references/cad-skill-benchmark.md).
-
-Внешний эталон со сложным выносным элементом: [пара PDF/STEP на шкив ODRI](references/odri-pulley-holdout.md), вне счётчика корпуса.
+[SKILL.md](SKILL.md) содержит маршруты для поддерживаемых семейств и условия остановки. [Обзор аналогов](references/cad-skill-benchmark.md) сравнивает устройство открытых CAD-скиллов. [Внешняя пара PDF/STEP на шкив ODRI](references/odri-pulley-holdout.md) не входит в счётчик собственных учебных листов.
