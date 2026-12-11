@@ -38,6 +38,21 @@ assert checked(single,root,lib,"/usr/bin/python3")["verified_training_sheets"]==
 def words(pdf):
     with fitz.open(pdf) as doc:return Counter(w[4] for w in doc[0].get_text("words"))
 
+def read_variant(cad, parameters):
+    check_output(["/usr/bin/python3","-c", """
+import sys
+sys.path.insert(0,sys.argv[1])
+import FreeCAD,Part
+x2,y2,d1,d2=map(float,sys.argv[3:])
+body=Part.makeBox(116,72,34)
+for x,y,d,h in ((32,22,10,34),(32,22,d1,6),(x2,y2,14,22),(x2,y2,d2,9)):
+    body=body.cut(Part.makeCylinder(d/2,h,FreeCAD.Vector(x,y,34-h)))
+body.removeSplitter().exportStep(sys.argv[2])
+""",lib,str(cad),*map(str,parameters)])
+    return json.loads(check_output(["/usr/bin/python3",
+        str(root/"scripts/stepped_section_geometry.py"),str(cad),"--freecad-lib",lib]))
+
+
 with tempfile.TemporaryDirectory() as work:
     for key,error in (("wrong_step","PDF_STEPPED_TRACE"),
                       ("wrong_bore","PDF_STEPPED_SECTION"),("wrong_table","PDF_STEPPED_TABLE"),
@@ -85,18 +100,7 @@ with tempfile.TemporaryDirectory() as work:
     for y,minimum in (("51",6.60),("57.59",.01),("57.60",0),("57.80",-.20)):
         cad=Path(work)/f"offset-{y}.step"
         pdf=cad.with_suffix(".pdf")
-        check_output(["/usr/bin/python3","-c", """
-import sys
-sys.path.insert(0,sys.argv[1])
-import FreeCAD,Part
-body=Part.makeBox(116,72,34)
-for x,y,d,h in ((32,22,10,34),(32,22,24,6),(84,float(sys.argv[3]),14,22),
-                (84,float(sys.argv[3]),28,9)):
-    body=body.cut(Part.makeCylinder(d/2,h,FreeCAD.Vector(x,y,34-h)))
-body.removeSplitter().exportStep(sys.argv[2])
-""",lib,str(cad),y])
-        candidate=json.loads(check_output(["/usr/bin/python3",
-            str(root/"scripts/stepped_section_geometry.py"),str(cad),"--freecad-lib",lib]))
+        candidate=read_variant(cad,(84,y,24,28))
         assert candidate["gaps_mm3"]==[0,0]
         assert round(72-candidate["ports"][1]["y"]-14,2)>0
         inputs={**req,"step_sha256":candidate["step_sha256"]}
@@ -125,4 +129,32 @@ body.removeSplitter().exportStep(sys.argv[2])
     except ValueError as exc:
         assert str(exc)=="PDF_STEPPED_LIGAMENT: отверстие 2, under_blind_floor, предельная перемычка 0 мм.",exc
     else:raise AssertionError("Допустимая глубина до противоположной плоскости принята.")
-print("PASS: А2, подмены вида и пары STEP/PDF, предельные боковая/донная перемычки.")
+    near=read_variant(Path(work)/"near.step",(58.6,30.75,26,26))
+    assert near["gaps_mm3"]==[0,0]
+    near_req=deepcopy(req)
+    near_req["step_sha256"]=near["step_sha256"]
+    for row in near_req["ports"]:
+        row["counter_deviation"]="+0,25"
+    for xy,expected in (("±0,10",None),("±0,70","касание"),("±0,80","пересечение")):
+        near_req["xy_deviation"]=xy
+        pdf=Path(work)/f"near-{xy}.pdf"
+        draw(pdf,near,near_req)
+        if expected is None:
+            checked_near=audit(pdf,near,near_req)
+            assert abs(checked_near["counterbore_pair_minimum_mm"]-1.5)<1e-10
+            assert min(min(row.values()) for row in checked_near["linear_ligament_minima_mm"])>8
+        else:
+            try:audit(pdf,near,near_req)
+            except ValueError as exc:
+                assert str(exc).startswith(f"PDF_STEPPED_PAIR: верхние ступени 1–2: {expected}"),exc
+                assert str(exc).endswith("0 мм." if expected=="касание" else "-0.247644 мм."),exc
+            else:raise AssertionError(xy)
+
+    # Между проекциями X44–45 есть место, но середина осей X45,5 вне полосы.
+    asym=read_variant(Path(work)/"asym.step",(59,49,24,28))
+    assert asym["gaps_mm3"]==[0,0]
+    asym_req={**req,"step_sha256":asym["step_sha256"]}
+    pdf=Path(work)/"asym.pdf"
+    draw(pdf,asym,asym_req)
+    assert audit(pdf,asym,asym_req)["jog_x_on_sheet_mm"]==164
+print("PASS: А2, подмены STEP/PDF, предельные перемычки и излом между проекциями.")

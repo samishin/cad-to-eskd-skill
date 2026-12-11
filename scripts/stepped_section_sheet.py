@@ -59,14 +59,20 @@ def draw(path,g,req,*,wrong_step=False,wrong_bore=False,wrong_table=False,swap_a
     # Правый конец и оба излома закрепляют две плоскости, а не один прямой след.
     y1=Y-2*a["y"]
     y2=Y-2*b["y"]+(35 if wrong_step else 0)
+    low,high=X+2*a["x"]+a["counter"],X+2*b["x"]-b["counter"]
     xm=X+a["x"]+b["x"]
+    if high-low<=1:
+        raise ValueError("Нет места для излома в свободной полосе этого шаблона.")
+    if not low+.5<xm<high-.5:
+        xm=(low+high)/2
+    left_arm,right_arm=min(7,xm-low-.5),min(7,high-xm-.5)
     for x,y,side in ((X-11,y1,-1),(right+11,y2,1)):
         lo,hi=(x-2.5,x+6) if side==-1 else (x-6,x+2.5)
         s.line((lo,y),(hi,y),.76)
         s.line((x,y+9),(x,y),.34);s.arrow(x,y,0,-1)
         s.text(x,y+15,"А",4.2)
-    s.line((xm-7,y1),(xm,y1),.76);s.line((xm,y1),(xm,y1-7),.76)
-    s.line((xm,y2+7),(xm,y2),.76);s.line((xm,y2),(xm+7,y2),.76)
+    s.line((xm-left_arm,y1),(xm,y1),.76);s.line((xm,y1),(xm,y1-7),.76)
+    s.line((xm,y2+7),(xm,y2),.76);s.line((xm,y2),(xm+right_arm,y2),.76)
     # Начало табличных координат совпадает с левым нижним углом вида.
     s.line((X,Y),(X+13,Y));s.arrow(X+13,Y,1,0);s.text(X+17,Y+1,"X",3.9)
     s.line((X,Y),(X,Y-13));s.arrow(X,Y-13,0,-1);s.text(X-4,Y-17,"Y",3.9)

@@ -2,7 +2,7 @@
 from math import hypot
 import fitz
 
-from port_envelope import ligaments, limits_mm, nominal_mm
+from port_envelope import counterbore_separation, ligaments, limits_mm, nominal_mm
 
 U=72/25.4
 EPS=.06
@@ -88,6 +88,7 @@ def features(page,g,req):
     text((305,96,330,104),"Ra "+req["blind_bottom_ra"])
     text((330,196,540,201),"2. Прочие обработанные поверхности: Ra "+req["general_machined_ra"]+".")
     envelope=[]
+    counters=[]
     for i,(p,t) in enumerate(zip(g["ports"],req["ports"])):
         y=97 if i==0 else 113
         row=[read((a+1,y-4,b-1,y+4)) for a,b in zip(GRID,GRID[1:])]
@@ -105,9 +106,10 @@ def features(page,g,req):
             values["depth"]=field(row[4],t["depth_deviation"])
         if any(float(value)!=p[key] for key,value in values.items()):
             raise ValueError("PDF_STEPPED_TABLE: геометрия строки отличается от STEP.")
-        margins=ligaments(size_limits,
-            (limits_mm(values["x"],row[1][1]),limits_mm(values["y"],row[2][1])),
-            limits_mm(values["counter"],row[5][1]),
+        xy=tuple(limits_mm(values[name],row[j][1]) for name,j in (("x",1),("y",2)))
+        counter=limits_mm(values["counter"],row[5][1])
+        counters.append((xy,counter))
+        margins=ligaments(size_limits,xy,counter,
             limits_mm(values["counter_depth"],row[6][1]),
             limits_mm(values["depth"],row[4][1]) if "depth" in values else None)
         envelope.append(margins)
@@ -132,14 +134,27 @@ def features(page,g,req):
 
     a,b=g["ports"]
     y1,y2=[309-2*p["y"] for p in (a,b)]
-    joint=75+a["x"]+b["x"]
-    if not (75+2*a["x"]+a["counter"]<joint<75+2*b["x"]-b["counter"]):
-        raise ValueError("PDF_STEPPED_TRACE: переход пересекает отверстие.")
-    marks=(((joint-7,y1),(joint,y1)),((joint,y1),(joint,y1-7)),
-           ((joint,y2),(joint,y2+7)),((joint,y2),(joint+7,y2)),
-           ((61.5,y1),(70,y1)),((80+2*L,y2),(88.5+2*L,y2)))
-    if not all(has(thick,p,q) for p,q in marks):
-        raise ValueError("PDF_STEPPED_TRACE: переход или крайний штрих не на оси выбранной ступени.")
+    low,high=75+2*a["x"]+a["counter"],75+2*b["x"]-b["counter"]
+    candidates=set()
+    for p,q in thick:
+        if abs(p[0]-q[0])<EPS and abs(min(p[1],q[1])-(y1-7))<EPS and abs(max(p[1],q[1])-y1)<EPS:
+            candidates.add(p[0])
+    jogs=[]
+    for x in candidates:
+        def arm(y,left):
+            for p,q in thick:
+                for end,outer in ((p,q),(q,p)):
+                    if close(end,(x,y)) and abs(outer[1]-y)<EPS and (
+                        low+EPS<outer[0]<x-EPS if left else x+EPS<outer[0]<high-EPS
+                    ):
+                        return True
+            return False
+        if low+EPS<x<high-EPS and has(thick,(x,y2),(x,y2+7)) and arm(y1,True) and arm(y2,False):
+            jogs.append(x)
+    if len(jogs)!=1 or not all(has(thick,p,q) for p,q in (
+        ((61.5,y1),(70,y1)),((80+2*L,y2),(88.5+2*L,y2)),
+    )):
+        raise ValueError("PDF_STEPPED_TRACE: не подтверждён излом в свободной полосе или крайний штрих.")
     for x,y in ((64,y1),(86+2*L,y2)):
         if not arrow((x,y),(0,-1)) or not has(thin,(x,y+9),(x,y)):
             raise ValueError("PDF_STEPPED_TRACE: ошибка направления стрелок.")
@@ -159,7 +174,7 @@ def features(page,g,req):
         if not all(has(thick,p,q) for p,q in segments):
             raise ValueError("PDF_STEPPED_SECTION: геометрия дна или ступени не совпадает со STEP.")
     xa,xb=75+2*a["x"],75+2*b["x"]
-    if gray_ratio((xa+2,91,xa+7,111))>.015 or gray_ratio((xb+2,77,xb+7,88))>.015:
+    if gray_ratio((xa+2,91,xa+7,111))>.015 or gray_ratio((xb+2,79,xb+7,88))>.015:
         raise ValueError("PDF_STEPPED_SECTION: полость заштрихована.")
     if gray_ratio((xb+2,97,xb+8,110))<.035:
         raise ValueError("PDF_STEPPED_SECTION: не подтверждён материал под глухим дном.")
@@ -173,6 +188,12 @@ def features(page,g,req):
             if minimum<=0:
                 raise ValueError(f"PDF_STEPPED_LIGAMENT: отверстие {i}, {location}, "
                                  f"предельная перемычка {float(minimum):.6g} мм.")
+    square_margin,counter_gap=counterbore_separation(*counters)
+    if square_margin<=0:
+        state="касание" if square_margin==0 else "пересечение"
+        raise ValueError(f"PDF_STEPPED_PAIR: верхние ступени 1–2: {state}, "
+                         f"предельная перемычка {counter_gap if square_margin else 0:.6g} мм.")
     return {"section_stations_on_sheet_mm":[y1,y2],"matched_table_rows":2,"matched_table_headers":len(headers),
-            "endings":["through","blind"],"orthogonal_jogs_checked":2,"nominal_dimensions_checked":14,
-            "linear_ligament_minima_mm":[{k:float(v) for k,v in m.items()} for m in envelope]}
+            "endings":["through","blind"],"orthogonal_jogs_checked":2,"jog_x_on_sheet_mm":round(jogs[0],4),"nominal_dimensions_checked":14,
+            "linear_ligament_minima_mm":[{k:float(v) for k,v in m.items()} for m in envelope],
+            "counterbore_pair_minimum_mm":counter_gap}

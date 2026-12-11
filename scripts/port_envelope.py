@@ -34,3 +34,16 @@ def ligaments(size, xy, counter_diameter, counter_depth, blind_depth):
     if blind_depth is not None:
         result["under_blind_floor"]=thickness[0]-blind_depth[1]
     return result
+
+
+def counterbore_separation(left, right):
+    """Две верхние ступени с общей входной плоскостью и независимыми X/Y."""
+    def axis_gap(a, b):
+        return max(0,b[0]-a[1],a[0]-b[1])
+
+    xy1,d1=left
+    xy2,d2=right
+    d_sq=sum(axis_gap(a,b)**2 for a,b in zip(xy1,xy2))
+    r_sum=(d1[1]+d2[1])/2
+    # Для принятия сравниваем квадраты точно; корень используется лишь для отчёта.
+    return d_sq-r_sum*r_sum, float(d_sq)**.5-float(r_sum)
