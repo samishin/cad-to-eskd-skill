@@ -115,7 +115,9 @@ def check(pdf,g,meta):
     pages=pdf_words(pdf)
     if len(pages)!=1 or any(abs(float(pages[0].get(k))/PT_PER_MM-v)>.25 for k,v in (("width",420),("height",297))):
         raise ValueError("Нужен один лист А3.")
+    from linear_chain import LinearChain
     words=to_words(pages[0]); raster=Gray(pdf)
+    axial=[]
     for key,rec in zones.items():
         a,b,c,d=rec["box"]
         items=[(box,t) for box,t in words if a<(box[0]+box[2])/2<c and b<(box[1]+box[3])/2<d]
@@ -123,6 +125,13 @@ def check(pdf,g,meta):
         value=" ".join(t for _,t in items)
         if value!=rec["text"] or any(raster.ratio((x+.1,y+.1,z-.1,w-.1))<.026 for (x,y,z,w),_ in items):
             raise ValueError(f"{key}: ожидалось видимое «{rec['text']}», найдено «{value}».")
+        if key in {"total","plate"}:
+            n, dev = value.replace(",",".").split(" ±")
+            axial.append(dict(id=key,a="rear",b=key,mm=n,deviations_mm=["-"+dev,dev]))
+    chain=LinearChain(axial,("rear",),("plate","total"))
+    hub_projection=chain.span("plate","total")
+    if abs(hub_projection["nominal_mm"]-(g["total"]-g["plate"]))>1e-6 or hub_projection["limits_mm"][0]<=0:
+        raise ValueError("Толщина ступицы по рабочей цепи не подтверждена.")
     with fitz.open(pdf) as doc:
         page=doc[0];paths=page.get_drawings()
         circles=[]
@@ -148,7 +157,7 @@ def check(pdf,g,meta):
     if any(raster.ratio((x-2,BACK-10,x+2,BACK-3))<.025 for x in (SX-34,SX+34)):
         raise ValueError("В разрезе не видна штриховка материала.")
     return {"annotations_checked":len(zones),"circles_checked":len(expected),"leader_tips_checked":len(tips),
-            "section_checks":5,"pdf_sha256":sha(pdf),"release_allowed":False}
+            "section_checks":5,"derived_axial":{"hub_projection":hub_projection},"pdf_sha256":sha(pdf),"release_allowed":False}
 
 if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)

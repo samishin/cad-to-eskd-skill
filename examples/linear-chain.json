@@ -1,0 +1,10 @@
+{
+  "origins": ["rear"],
+  "required_points": ["shoulder", "front"],
+  "dimensions": [
+    {"id": "total", "a": "rear", "b": "front", "mm": "32", "deviations_mm": ["-0.15", "0.15"]},
+    {"id": "plate", "a": "rear", "b": "shoulder", "mm": "14", "deviations_mm": ["-0.10", "0.10"]},
+    {"id": "projection_ref", "a": "shoulder", "b": "front", "mm": "18", "reference": true}
+  ],
+  "derived_spans": [{"id": "projection", "a": "shoulder", "b": "front"}]
+}

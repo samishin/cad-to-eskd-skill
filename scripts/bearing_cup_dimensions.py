@@ -2,6 +2,8 @@
 from collections import Counter
 import re
 
+from linear_chain import LinearChain
+
 U = 72/25.4
 
 # Ожидаемые отклонения учебной детали и отдельные области листа.
@@ -52,16 +54,16 @@ def verify_dimensions(page, measured):
     # Восстанавливаем независимые параметры тела из PDF, без чтения его контура.
     # Геометрический модуль отдельно доказывает, что эти же параметры
     # реконструируют импортированный STEP двусторонней булевой разностью.
-    e=nominal["overall"]
-    d=e-nominal["short_land"]
-    reconstructed=dict(
-        end=e, st=nominal["back_step"], fl=e-nominal["flange"], g1=d,
-        g0=d-nominal["groove_width"], rear=nominal["rear_od"]/2,
-        small=nominal["small_id"]/2, seat=nominal["both_seats_id"]/2,
-        front=nominal["flange_od"]/2, groove=nominal["groove_id"]/2,
-        h=nominal["hole"]/2,p=nominal["bolt_circle"]/2,
-    )
+    axial_edges = {"overall":("rear_end","end"), "back_step":("rear_end","st"),
+                   "flange":("fl","end"), "short_land":("g1","end"),"groove_width":("g0","g1")}
+    chain=LinearChain([dict(id=k,a=a,b=b,mm=nominal[k],deviations_mm=tolerances[k])
+                       for k,(a,b) in axial_edges.items()],("rear_end",),("st","fl","g0","g1","end"))
+    reconstructed={k:float(chain.coordinates[k]) for k in ("st","fl","g0","g1","end")}
+    reconstructed.update(rear=nominal["rear_od"]/2, small=nominal["small_id"]/2,
+                         seat=nominal["both_seats_id"]/2, front=nominal["flange_od"]/2,
+                         groove=nominal["groove_id"]/2, h=nominal["hole"]/2,p=nominal["bolt_circle"]/2)
     if any(abs(v-measured[k])>1e-6 for k,v in reconstructed.items()):
         raise ValueError("PDF_DIM_COVERAGE: параметры, восстановленные из PDF, расходятся со STEP.")
     return dict(nominals=nominal, tolerances_mm=tolerances, reconstructed_geometry=reconstructed,
+                derived_axial={"long_seat":chain.span("st","g0"), "flange_before_groove":chain.span("fl","g0")},
                 holes={"count":4,"termination":"through","equally_spaced":True})

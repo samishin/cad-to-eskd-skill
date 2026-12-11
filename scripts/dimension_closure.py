@@ -1,13 +1,12 @@
 """Полнота номиналов: читает PDF кронштейна и решает размерные цепи, не заглядывая в STEP."""
 import argparse
-from collections import defaultdict,deque
-from fractions import Fraction
 import json
 from pathlib import Path
 import re
 import tempfile
 from xml.etree import ElementTree as ET
 from academic_audit import Gray, local_words,pdf_words,poppler,PT_PER_MM,sha,to_words
+from linear_chain import LinearChain
 
 # Направленные размеры: начало, конец, зона числа, положение размерной линии.
 # Значения не хранятся здесь: они извлекаются из PDF.
@@ -26,46 +25,7 @@ MAP={
 ORIGINS=("x0","y0","z0")
 
 def solve(items):
-    values={}
-    graph=defaultdict(list)
-    refs=[]
-    for row in items:
-        a,b,v=row["a"],row["b"],Fraction(str(row["mm"]))
-        if a==b or v<=0:
-            raise ValueError(f"{row['id']}: неверно задан размер.")
-        if row.get("reference"):
-            refs.append((a,b,v,row["id"]))
-            continue
-        queue=deque([(a,Fraction(0))]); visited={a}; delta=None
-        while queue:
-            node,total=queue.popleft()
-            if node==b:
-                delta=total;break
-            for other,dist in graph[node]:
-                if other not in visited:
-                    visited.add(other);queue.append((other,total+dist))
-        if delta is not None:
-            detail="противоречивая" if delta!=v else "замкнутая"
-            raise ValueError(f"{detail} рабочая цепь: {row['id']}.")
-        graph[a].append((b,v));graph[b].append((a,-v))
-    for root in ORIGINS:
-        values[root]=Fraction(0)
-        queue=deque([root])
-        while queue:
-            node=queue.popleft()
-            for other,diff in graph[node]:
-                if other not in values:
-                    values[other]=values[node]+diff
-                    queue.append(other)
-    for a,b,v,id in refs:
-        if a not in values or b not in values:
-            raise ValueError(f"{id}: справочный размер не заменяет недостающий рабочий.")
-        if values[b]-values[a]!=v:
-            raise ValueError(f"{id}: справочный размер противоречит рабочим.")
-    need={x for row in MAP.values() for x in row[:2]}
-    if missing:=sorted(need-values.keys()):
-        raise ValueError("Геометрия не определяется однозначно; недостающие координаты: "+", ".join(missing))
-    return values
+    return LinearChain(items,ORIGINS,{p for row in MAP.values() for p in row[:2]}).coordinates
 
 def vectors(pdf):
     with tempfile.TemporaryDirectory() as work:

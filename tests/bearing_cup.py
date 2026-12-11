@@ -54,6 +54,10 @@ with tempfile.TemporaryDirectory() as td:
                 assert str(exc).startswith("PDF_DIM_COVERAGE:"), str(exc)
             else:
                 raise AssertionError(f"PDF без {deleted!r} принят.")
+    chains=result["dimension_coverage"]["derived_axial"]
+    assert chains["long_seat"]["limits_mm"]==[19.57,20.33]
+    assert chains["flange_before_groove"]["limits_mm"]==[5.72,6.18]
+    assert "overall" not in chains["flange_before_groove"]["path"]
     assert len(result["dimension_coverage"]["nominals"])==13
     assert len(result["dimension_coverage"]["tolerances_mm"])==11
     drawing(b,g,shift=True)
