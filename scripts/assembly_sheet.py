@@ -1,8 +1,12 @@
 """Два связанных документа: сборочный лист и учебная спецификация."""
 import argparse
 import csv
+import ctypes
+import errno
 import json
+import os
 from pathlib import Path
+import sys
 import tempfile
 
 U=72/25.4
@@ -160,6 +164,34 @@ def specification(path,m):
     s.text(112,288,"Спецификация · лист 1 из 1",3.3)
     s.finish()
 
+def publish_directory(source, destination):
+    """Показать весь комплект сразу, не заменяя даже пустой каталог."""
+    if os.name == "nt":
+        # В Windows os.rename не заменяет существующий путь.
+        source.rename(destination)
+        return
+    libc = ctypes.CDLL(None, use_errno=True)
+    file_arg = ctypes.c_char_p
+    flag_arg = ctypes.c_uint
+    src, dst = os.fsencode(source), os.fsencode(destination)
+    if sys.platform == "linux" and hasattr(libc, "renameat2"):
+        rename = libc.renameat2
+        rename.argtypes = [ctypes.c_int, file_arg, ctypes.c_int, file_arg, flag_arg]
+        rename.restype = ctypes.c_int
+        # AT_FDCWD=-100, RENAME_NOREPLACE=1.
+        result = rename(-100, src, -100, dst, 1)
+    elif sys.platform == "darwin" and hasattr(libc, "renamex_np"):
+        rename = libc.renamex_np
+        rename.argtypes = [file_arg, file_arg, flag_arg]
+        rename.restype = ctypes.c_int
+        result = rename(src, dst, 4)  # RENAME_EXCL.
+    else:
+        raise OSError(errno.ENOTSUP, "Нет безопасного переименования без замены")
+    if result != 0:
+        code = ctypes.get_errno()
+        raise OSError(code, os.strerror(code), str(source), None, str(destination))
+
+
 def main():
     cli=argparse.ArgumentParser(description=__doc__)
     cli.add_argument("geometry",type=Path);cli.add_argument("out",type=Path)
@@ -169,8 +201,10 @@ def main():
     m=json.loads(p.geometry.read_text(encoding="utf-8"))
     if m.get("designation")!="СПУРВ.0007" or m.get("release_allowed") is not False:
         cli.error("Неизвестный либо не учебный комплект.")
-    with tempfile.TemporaryDirectory(dir=p.out.parent) as temp:
-        t=Path(temp); sheet=t/"assembly.pdf"; spec=t/"specification.pdf"
+    with tempfile.TemporaryDirectory(prefix=".assembly-", dir=p.out.parent) as temp:
+        t=Path(temp)/"payload"
+        t.mkdir()
+        sheet=t/"assembly.pdf"; spec=t/"specification.pdf"
         drawing(sheet,m);specification(spec,m)
         csvpath=t/"specification.csv"
         with csvpath.open("w",encoding="utf-8-sig",newline="") as stream:
@@ -182,8 +216,12 @@ def main():
             cli.exit(3,"Сборочный комплект не подтверждён: "+json.dumps(r,ensure_ascii=False)+"\n")
         report=t/"acceptance.json"
         report.write_text(json.dumps(r,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-        p.out.mkdir()
-        for f in (sheet,spec,csvpath,report):f.replace(p.out/f.name)
+        try:
+            publish_directory(t, p.out)
+        except FileExistsError:
+            cli.exit(4, "Выходной путь появился во время сборки; существующий результат сохранён.\n")
+        except OSError as exc:
+            cli.exit(4, f"Невозможно выдать комплект без замены: {exc.strerror}.\n")
         print("Проверены: сборочный лист, спецификация и CSV.")
 if __name__=="__main__":
     main()
