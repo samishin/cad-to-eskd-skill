@@ -95,6 +95,22 @@ with tempfile.TemporaryDirectory() as td:
     try: verify(hidden_scale,g,meta)
     except ValueError as exc: assert "обозначение масштаба не видно" in str(exc), exc
     else: raise AssertionError("Скрытый масштаб I принят.")
+    wrong_trace=out/"wrong-trace.pdf"
+    drawing(wrong_trace,g,section_shift=18)
+    assert words(a)==words(wrong_trace)
+    try: verify(wrong_trace,g,meta)
+    except ValueError as exc: assert "след не проходит" in str(exc), exc
+    else: raise AssertionError("Смещённый след А–А принят.")
+
+    bridge=out/"filled-hole.pdf"
+    with fitz.open(a) as doc:
+        page=doc[0];u=72/25.4
+        page.draw_rect(fitz.Rect(*(v*u for v in (355,65,363,69))),color=None,fill=(0,0,0))
+        doc.save(bridge)
+    assert words(a)==words(bridge)
+    try: verify(bridge,g,meta)
+    except ValueError as exc: assert "полость сквозного отверстия перекрыта" in str(exc), exc
+    else: raise AssertionError("Перекрытое отверстие А–А принято.")
     for flag,rule in (("wrong_face","PDF_GDT_TARGET"),("wrong_datum","PDF_DATUM_TARGET")):
         mutant=out/(flag+".pdf")
         drawing(mutant,g,**{flag:True})

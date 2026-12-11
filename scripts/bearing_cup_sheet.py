@@ -13,11 +13,12 @@ from form1_layout import form1, verify_form1
 from roughness_trace import cup_roughness_trace
 from bearing_cup_dimensions import verify_dimensions
 from pdf_scale import verify_cup_scales
+from pdf_sections import cup_trace
 
 def n(v):
     return f"{v:g}".replace(".",",")
 
-def drawing(path,g,shift=False,*,wrong_face=False,wrong_datum=False,front_factor=2,detail_xfactor=5):
+def drawing(path,g,shift=False,*,wrong_face=False,wrong_datum=False,front_factor=2,detail_xfactor=5,section_shift=0):
     s=Sheet(path,594,420)
     s.rect(20,5,589,415,.70)
     from reportlab.pdfbase import pdfmetrics
@@ -94,8 +95,9 @@ def drawing(path,g,shift=False,*,wrong_face=False,wrong_datum=False,front_factor
     dash((cx-98,cy),(cx+98,cy))
     dash((cx,cy-99),(cx,cy+99))
     for yy in (cy-98,cy+98):
-        s.line((cx,yy-3),(cx,yy+3),.65);s.line((cx-10,yy),(cx,yy),.35)
-        s.arrow(cx,yy,1,0);label(cx-13,yy+1,"А",4.2)
+        cut=cx+section_shift
+        s.line((cut,yy-3),(cut,yy+3),.65);s.line((cut-10,yy),(cut,yy),.35)
+        s.arrow(cut,yy,1,0);label(cx-13,yy+1,"А",4.2)
     # Четыре отверстия одного массива: размер, тип и положение раздельно.
     t=(cx-5,cy-2*p-5); bend=(103,39)
     s.line(t,bend);s.line(bend,(43,39))
@@ -316,6 +318,7 @@ def verify(pdf,g,meta):
             if " ".join(r[4] for r in ordered)!=t:
                 raise ValueError(f"PDF: отсутствует или пересекается надпись {t!r}.")
         scales=verify_cup_scales(page,g)
+        trace=cup_trace(page,g)
         coverage=verify_dimensions(page,g)
         verify_gdt(page,g)
         for x,y,t,vertical in dimlabels:
@@ -325,7 +328,7 @@ def verify(pdf,g,meta):
                 raise ValueError(f"PDF: размер или отклонение отсутствует в зоне {t!r}.")
     return {"pdf_sha256":sha256(pdf.read_bytes()).hexdigest(),"labels_checked":len(labels)+len(dimlabels),
             "section_treatment_zone":zone,"geometry_gap_mm3":g["gap_mm3"],
-            "sheet_format":form,"drawing_scales":scales,"dimension_coverage":coverage,"roughness_trace":cup_roughness_trace(g),"release_allowed":False}
+            "sheet_format":form,"drawing_scales":scales,"section_trace":trace,"dimension_coverage":coverage,"roughness_trace":cup_roughness_trace(g),"release_allowed":False}
 
 if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)

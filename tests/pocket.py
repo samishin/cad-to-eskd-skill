@@ -40,6 +40,11 @@ with tempfile.TemporaryDirectory() as work:
     draw(zoom,g,detail_factor=4)
     assert tokens(zoom)==tokens(pdf)
     reject(zoom,zones,"PDF_SCALE: Б")
+    for opts,key in (({"section_shift":28},"след не проходит"), ({"reverse_section":True},"стрелка смотрит не в сторону")):
+        wrong=r/(next(iter(opts))+".pdf")
+        draw(wrong,g,**opts)
+        assert tokens(wrong)==tokens(pdf)
+        reject(wrong,zones,key)
     hidden=r/"hidden.pdf"
     with fitz.open(pdf) as doc:
         page=doc[0]

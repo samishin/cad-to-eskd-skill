@@ -9,6 +9,7 @@ import tempfile
 from academic_audit import Gray,pdf_words,to_words,PT_PER_MM as U,sha
 from assembly_sheet import Sheet
 from pdf_scale import verify_pocket_scales
+from pdf_sections import pocket_trace
 
 K=.5522847498
 PX,PY,SY=61,59,207
@@ -32,7 +33,7 @@ def layout(g):
         "wall_ra":((DX,DY-18),(331,98),(357,98)),
         "floor_ra":((DX+23,DY),(359,123),(389,123))}
 
-def draw(out,g,swap=None,*,detail_factor=ZOOM):
+def draw(out,g,swap=None,*,detail_factor=ZOOM,section_shift=0,reverse_section=False):
     s=Sheet(out,420,297)
     d,req=g["dimensions_mm"],g["requirements"]
     tol,r=req["tolerances_mm"],req["roughness_um"]
@@ -83,10 +84,11 @@ def draw(out,g,swap=None,*,detail_factor=ZOOM):
     ydim("width",PY,PY+W,PX,PX,31)
     ydim("offset_y",yb,PY+W,xl+pr,PX,47)
     ydim("pocket_width",yt,yb,xr-pr,xr-pr,225)
-    cy=(yt+yb)/2
+    cy=(yt+yb)/2+section_shift
+    sign=1 if reverse_section else -1
     for x in (PX-7,PX+L+7):
         s.line((x-2.5,cy),(x+2.5,cy),.65)
-        s.line((x,cy+8),(x,cy),.38);s.arrow(x,cy,0,-1)
+        s.line((x,cy-8*sign),(x,cy),.38);s.arrow(x,cy,0,sign)
         s.text(x,cy+13.5,"А",4.0)
     leader("plan_radius")
 
@@ -163,6 +165,7 @@ def audit(pdf,g,zones):
     coords=lambda p:(p.x/U,p.y/U)
     with fitz.open(pdf) as doc:
         scales=verify_pocket_scales(doc[0],g["dimensions_mm"])
+        trace=pocket_trace(doc[0],g["dimensions_mm"])
         elems=[item for path in doc[0].get_drawings() for item in path["items"]]
     seg=[(coords(i[1]),coords(i[2])) for i in elems if i[0]=="l"]
     def bound(a,b):return any((near(p,a) and near(q,b)) or (near(q,a) and near(p,b)) for p,q in seg)
@@ -179,7 +182,7 @@ def audit(pdf,g,zones):
     if gr.ratio((xl+12,SY+3,xr-24,fy-3))>.012 or gr.ratio((xl+12,fy+1.3,xr-11,fy+5))<.028:
         raise ValueError("А–А: потеряно различие между металлом и полостью.")
     return {"pdf_sha256":sha(pdf),"labels_checked":len(zones),"leaders_checked":len(leaders),
-            "detail_scale":ZOOM,"drawing_scales":scales,"solid_gaps_mm3":g["boolean_gap_mm3"],"release_allowed":False}
+            "detail_scale":ZOOM,"drawing_scales":scales,"section_trace":trace,"solid_gaps_mm3":g["boolean_gap_mm3"],"release_allowed":False}
 
 def generate(step, requirements, out, lib, cad_python):
     if out.exists() or out.is_symlink() or not out.parent.is_dir():
