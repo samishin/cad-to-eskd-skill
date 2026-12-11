@@ -1,7 +1,7 @@
 """Размерная сетка основной надписи формы 1 для учебного листа."""
 from assembly_sheet import U
 
-def form1(s, *, designation, name, material, scale, page_format):
+def form1(s, *, designation, name, material, scale, page_format, revision="02"):
     """Форма 1, приложение Б ГОСТ Р 2.104-2023. Подписи не подставляются."""
     x,y=s.w-190,s.h-60
     def line(x0,y0,x1,y1,w=.24):
@@ -30,7 +30,7 @@ def form1(s, *, designation, name, material, scale, page_format):
     for a in (140,145):line(a,20,a,35,.24)
     line(155,35,155,55,.30)
     text(180,3.8,"Вер.",2.35)
-    text(180,12,"02",3.3)
+    text(180,12,revision,3.3)
     text(120,10,designation,5.2)
     text(100,30.5,name,4.7)
     text(100,49.5,material,3.5)
@@ -53,7 +53,7 @@ def form1(s, *, designation, name, material, scale, page_format):
     s.rect(20,5,90,19,.48)
 
 
-def verify_form1(page):
+def verify_form1(page,revision="02"):
     """Проверяется граница, сетка и набор заголовков, не факт подписания."""
     import fitz
     import math
@@ -78,6 +78,6 @@ def verify_form1(page):
     box=fitz.Rect(*(v*U for v in (x,y,x+185,y+55)))
     visible=page.get_text(clip=box)
     texts=("Разраб.","Пров.","Т. контр.","Н. контр.","Утв.","№ докум.","Масса",
-           "Масштаб","Вер.","02","СПУРВ.0018","Стакан подшипника","Сталь 20Х","2:1")
+           "Масштаб","Вер.",revision,"СПУРВ.0018","Стакан подшипника","Сталь 20Х","2:1")
     if any(t not in visible for t in texts):
         raise ValueError("PDF: отсутствуют графы или данные основной надписи.")

@@ -11,6 +11,7 @@ from assembly_sheet import Sheet, U
 from treatment_audit import graphic_zone
 from form1_layout import form1, verify_form1
 from roughness_trace import cup_roughness_trace
+from bearing_cup_dimensions import verify_dimensions
 
 def n(v):
     return f"{v:g}".replace(".",",")
@@ -94,10 +95,31 @@ def drawing(path,g,shift=False,*,wrong_face=False,wrong_datum=False):
     for yy in (cy-98,cy+98):
         s.line((cx,yy-3),(cx,yy+3),.65);s.line((cx-10,yy),(cx,yy),.35)
         s.arrow(cx,yy,1,0);label(cx-13,yy+1,"А",4.2)
-    leader(f"4 отв. ⌀{n(2*h)} +0,15",(cx-5,cy-2*p-5),(103,37),(50,37),4)
-    leader(f"⌀{n(2*p)} ±0,10 — окружность центров",(cx-2*p*0.7071,cy+2*p*0.7071),
-           (34,248),(151,248),3.8)
-    label(141,258,"Равномерно, угловой шаг 90° ±30′",3.75)
+    # Четыре отверстия одного массива: размер, тип и положение раздельно.
+    t=(cx-5,cy-2*p-5); bend=(103,39)
+    s.line(t,bend);s.line(bend,(43,39))
+    dx,dy=t[0]-bend[0],t[1]-bend[1];m=hypot(dx,dy)
+    s.arrow(*t,dx/m,dy/m)
+    label(72,28,"4 отв. сквозные",3.9)
+    dimension_text(72,37,f"⌀{n(2*h)} +0,15")
+    # Позиционный допуск связан с обозначением группы сквозных отверстий.
+    s.line((56,39),(56,45))
+    s.rect(43,45,75,53,.30)
+    for k in (50,69):s.line((k,45),(k,53))
+    circ(46.5,49,1.35,.24)
+    s.line((44.1,49),(48.9,49),.24)
+    s.line((46.5,46.6),(46.5,51.4),.24)
+    s.text(56,50.4,"⌀0,20",3.5)
+    circ(65.5,49,1.8,.24);s.text(65.5,50.0,"А",2.7)
+    s.text(72,50.4,"А",3.5)
+    # Теоретически точные диаметр окружности центров и шаг.
+    leader(f"⌀{n(2*p)}",(cx-2*p*0.7071,cy+2*p*0.7071),(34,248),(66,248),3.8)
+    s.rect(42,241,58,247.6,.24)
+    label(103,246,"Окружность центров",3.7)
+    label(75,258,"Шаг",3.75)
+    label(90,258,"90°",3.75)
+    s.rect(83,252.5,97,260,.24)
+    label(151,258,"Поворот группы не нормирован",3.25)
     # Ось разреза; материал возле осевых отверстий разбит на два реальных контура.
     ox,oy=270,141
     def sec(poly,sign):
@@ -136,8 +158,20 @@ def drawing(path,g,shift=False,*,wrong_face=False,wrong_datum=False):
     s.line(t,q);s.line(q,(fx,fy+4))
     dx,dy=t[0]-q[0],t[1]-q[1];m=(dx*dx+dy*dy)**.5
     s.arrow(*t,dx/m,dy/m)
+    # Радиальное биение задано для каждого из двух поясков относительно А.
+    for fx,fy,tip in ((316,118,(349,97)),(332,151,(379,185))):
+        s.rect(fx,fy,fx+29,fy+8,.30)
+        for k in (7,22):s.line((fx+k,fy),(fx+k,fy+8))
+        s.line((fx+1.6,fy+6.2),(fx+5.4,fy+1.8),.24)
+        s.line((fx+5.4,fy+1.8),(fx+3.1,fy+2.2),.24)
+        s.line((fx+5.4,fy+1.8),(fx+5.3,fy+4.0),.24)
+        s.text(fx+14.5,fy+5.45,"0,05",3.45);s.text(fx+25.5,fy+5.45,"А",3.45)
+        edge=(fx+29,fy+4)
+        s.line(edge,tip)
+        dx,dy=tip[0]-edge[0],tip[1]-edge[1];m=hypot(dx,dy)
+        s.arrow(*tip,dx/m,dy/m)
     ra(ox+2*a+4,oy-2*rs,1,"Ra 0,8")
-    ra(ox+2*d+5,oy+2*rs,-1,"Ra 0,8")
+    ra(ox+2*d+5,oy-2*rs,1,"Ra 0,8")
     # Выносной элемент: фактический участок разреза, а не вновь заданная геометрия.
     circ(ox+g["g0"]+g["g1"],oy-2*rg,11,.25)
     s.line((ox+c+d+8,oy-2*rg-8),(ox+c+d+19,oy-2*rg-21))
@@ -167,25 +201,29 @@ def drawing(path,g,shift=False,*,wrong_face=False,wrong_datum=False):
                  (300,"2. После шлифования: h 0,70…0,90 мм; 58…62 HRC."),
                  (309,"3. h — эффективная глубина слоя."),
                  (316,"    Метод контроля не утверждён."),
-                 (325,"4. Неуказанные линейные отклонения ±0,20 мм."),
+                 (325,"4. ⌀44 +0,025 относится к обоим посадочным пояскам."),
                  (334,"5. Остальные обрабатываемые поверхности: Ra 6,3."),
-                 (347,"Учебный лист. Не для производства.")):
+                 (342,"6. Заусенцы удалить."),
+                 (353,"Учебные допуски. Не для производства.")):
         s.text(306,yy,t,3.9,False)
         labels.append((None,yy,t.strip()))
     form1(s,designation="СПУРВ.0018",name="Стакан подшипника",
-          material="Сталь 20Х",scale="2:1",page_format="А2")
+          material="Сталь 20Х",scale="2:1",page_format="А2",revision="03")
     s.finish()
     return labels,dimlabels,dict(surface="seat_inner_before_groove",axial_mm=line,
                                  y_surface_mm=y,scheme_mm=(74,300,202,364))
 
 def verify_gdt(page,g):
     """Проверка двух привязок профиля А2 по векторной геометрии PDF."""
-    lines,triangles=[],[]
+    lines,triangles,rectangles,curves=[],[],[],[]
     for path in page.get_drawings():
         edges=[((a.x/U,a.y/U),(b.x/U,b.y/U)) for kind,*pts in path["items"]
                if kind=="l" for a,b in [pts]]
         if path["type"]=="s" and path.get("width"):
             lines.extend((a,b,path["width"]/U) for a,b in edges)
+        rectangles.extend(tuple(v/U for v in item[1]) for item in path["items"] if item[0]=="re")
+        if sorted(item[0] for item in path["items"])==["c"]*4:
+            curves.append(tuple(v/U for v in path["rect"]))
         if path["type"]=="f" and len(edges)==3:
             triangles.append(tuple(a for a,_ in edges))
 
@@ -232,13 +270,39 @@ def verify_gdt(page,g):
         raise ValueError("PDF_DATUM_TARGET: знак А не привязан к размерной линии наружного Ø60.")
 
 
+    def match_box(items,expected):
+        return any(all(abs(a-b)<.04 for a,b in zip(box,expected)) for box in items)
+
+    def arrow(tip,start):
+        dx,dy=tip[0]-start[0],tip[1]-start[1]
+        h=hypot(dx,dy)
+        dx,dy=dx/h,dy/h
+        a,b=tip[0]-2.7*dx,tip[1]-2.7*dy
+        return triangle(tip,(a-.55*dy,b+.55*dx),(a+.55*dy,b-.55*dx))
+
+    for fx,fy,tip in ((316,118,(349,141-2*g["seat"])),(332,151,(379,141+2*g["seat"]))):
+        edge=(fx+29,fy+4)
+        if not (match_box(rectangles,(fx,fy,fx+29,fy+8)) and line(edge,tip) and arrow(tip,edge)
+                and line((fx+1.6,fy+6.2),(fx+5.4,fy+1.8))
+                and word((fx+7,fy,fx+22,fy+8),"0,05") and word((fx+22,fy,fx+29,fy+8),"А")):
+            raise ValueError("PDF_GDT_TARGET: не подтверждено биение посадочного пояска.")
+    hole_tip=(137,141-2*g["p"]-5)
+    if not (all(match_box(rectangles,box) for box in ((43,45,75,53),(42,241,58,247.6),(83,252.5,97,260)))
+            and match_box(curves,(63.7,47.2,67.3,50.8))
+            and match_box(curves,(45.15,47.65,47.85,50.35))
+            and line((56,39),(56,45)) and line((103,39),(43,39))
+            and line(hole_tip,(103,39)) and arrow(hole_tip,(103,39))
+            and word((50,45,63,53),"⌀0,20") and word((69,45,75,53),"А")):
+        raise ValueError("PDF_GDT_TARGET: не подтверждены рамка положения осей отверстий или точные размеры.")
+
+
 def verify(pdf,g,meta):
     labels,dimlabels,zone=meta
     issue=graphic_zone(pdf,**zone)
     if issue:raise ValueError(json.dumps(issue,ensure_ascii=False))
     with fitz.open(pdf) as doc:
         page=doc[0]
-        verify_form1(page)
+        verify_form1(page,revision="03")
         words=page.get_text("words")
         for x,y,t in labels:
             def in_zone(r):
@@ -248,19 +312,16 @@ def verify(pdf,g,meta):
             ordered=sorted(filter(in_zone,words),key=lambda r:r[0])
             if " ".join(r[4] for r in ordered)!=t:
                 raise ValueError(f"PDF: отсутствует или пересекается надпись {t!r}.")
-        page_text=page.get_text()
+        coverage=verify_dimensions(page,g)
         verify_gdt(page,g)
         for x,y,t,vertical in dimlabels:
             rect=(x-7,y-14,x+4,y+14) if vertical else (x-15,y-7,x+15,y+4)
             content=page.get_text(clip=fitz.Rect(*(v*U for v in rect)))
             if any(part not in content for part in t.split()):
                 raise ValueError(f"PDF: размер или отклонение отсутствует в зоне {t!r}.")
-        for key in ("rear","small","seat","front"):
-            if f"⌀{n(2*g[key])}" not in page_text:
-                raise ValueError(f"PDF: не найден диаметр {key}.")
     return {"pdf_sha256":sha256(pdf.read_bytes()).hexdigest(),"labels_checked":len(labels)+len(dimlabels),
             "section_treatment_zone":zone,"geometry_gap_mm3":g["gap_mm3"],
-            "roughness_trace":cup_roughness_trace(g),"release_allowed":False}
+            "dimension_coverage":coverage,"roughness_trace":cup_roughness_trace(g),"release_allowed":False}
 
 if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)

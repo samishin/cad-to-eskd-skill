@@ -13,6 +13,7 @@ import fitz
 root=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(root/"scripts"))
 from bearing_cup_sheet import drawing,verify
+from bearing_cup_dimensions import verify_dimensions
 from verify_corpus import checked,digest
 from roughness_trace import MECHANICAL, OPTICAL, check_length, ra_base
 
@@ -41,6 +42,20 @@ with tempfile.TemporaryDirectory() as td:
     assert [r["length_status"] for r in (short,long)]==["length_only_ok"]*2
     assert short["available_limits_mm"]==[9.92,10.08] and long["available_limits_mm"]==[19.57,20.33]
     assert not any(r["method_confirmed"] for r in (groove,short,long))
+    for deleted in ("+0,025", "90°", "58", "сквозные"):
+        with fitz.open(a) as doc:
+            page=doc[0]
+            text=next(w for w in page.get_text("words") if w[4]==deleted)
+            page.add_redact_annot(fitz.Rect(text[:4]),fill=None)
+            page.apply_redactions(images=0,graphics=0)
+            try:
+                verify_dimensions(page,g)
+            except ValueError as exc:
+                assert str(exc).startswith("PDF_DIM_COVERAGE:"), str(exc)
+            else:
+                raise AssertionError(f"PDF без {deleted!r} принят.")
+    assert len(result["dimension_coverage"]["nominals"])==13
+    assert len(result["dimension_coverage"]["tolerances_mm"])==11
     drawing(b,g,shift=True)
     assert words(a)==words(b)
     try:verify(b,g,meta)

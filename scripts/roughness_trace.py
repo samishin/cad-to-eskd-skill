@@ -39,7 +39,7 @@ def check_length(ra, source, samples, limits, extra_mm="0"):
 
 
 def cup_roughness_trace(g):
-    """Расчёт для авторского СПУРВ.0018-02: осевая трасса, пробная настройка."""
+    """Расчёт для авторского СПУРВ.0018-03: осевая трасса, пробная настройка."""
     # Отклонения взяты из этого листа, не извлечены из STEP.
     a,c,d,e = (D(str(g[key])) for key in ("st","g0","g1","end"))
     groove,short,long = d-c,e-d,c-a
@@ -51,7 +51,7 @@ def cup_roughness_trace(g):
         ("seat_short_d44", "0.8", short-short_tol, short+short_tol),
         ("seat_long_d44", "0.8", long-long_tol-groove_plus, long+long_tol),
     )
-    return dict(source=MECHANICAL, direction="axial", profile="СПУРВ.0018-02",
+    return dict(source=MECHANICAL, direction="axial", profile="СПУРВ.0018-03",
                 travel_excludes_unverified_runup=True,
                 findings=[dict(surface=surface,**check_length(ra,MECHANICAL,5,(lo,hi)))
                           for surface,ra,lo,hi in inputs])

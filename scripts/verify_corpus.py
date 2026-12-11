@@ -121,7 +121,7 @@ def _measure_archived(row,base,lib,cad_python,folder):
         from bearing_cup_sheet import drawing,verify
         req=json.loads(row["requirements"].read_text())
         if (row["id"]!="СПУРВ.0018" or req.get("drawing_profile")!="bearing_cup_a2_v1"
-                or req.get("drawing_revision")!="02" or req["step_sha256"]!=g["step_sha256"]):
+                or req.get("drawing_revision")!="03" or req["step_sha256"]!=g["step_sha256"]):
             raise ValueError("Эта учебная приёмка закреплена за одним стаканом.")
         evidence=verify(row["pdf"],g,drawing(candidate,g))
         if digest(candidate)!=evidence["pdf_sha256"]:
