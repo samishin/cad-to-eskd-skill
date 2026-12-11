@@ -12,11 +12,12 @@ from treatment_audit import graphic_zone
 from form1_layout import form1, verify_form1
 from roughness_trace import cup_roughness_trace
 from bearing_cup_dimensions import verify_dimensions
+from pdf_scale import verify_cup_scales
 
 def n(v):
     return f"{v:g}".replace(".",",")
 
-def drawing(path,g,shift=False,*,wrong_face=False,wrong_datum=False):
+def drawing(path,g,shift=False,*,wrong_face=False,wrong_datum=False,front_factor=2,detail_xfactor=5):
     s=Sheet(path,594,420)
     s.rect(20,5,589,415,.70)
     from reportlab.pdfbase import pdfmetrics
@@ -84,7 +85,7 @@ def drawing(path,g,shift=False,*,wrong_face=False,wrong_datum=False):
         raise ValueError("Эти учебные требования нельзя переносить на другую геометрию.")
     # Правый торец: только видимые окружности; канавка видна на разрезе.
     cx,cy=142,141
-    for r in (rf,rs,ri):circ(cx,cy,2*r)
+    for r in (rf,rs,ri):circ(cx,cy,front_factor*r)
     circ(cx,cy,2*p,.21,True)
     for dx,dy in ((2*p,0),(0,2*p),(-2*p,0),(0,-2*p)):
         circ(cx+dx,cy+dy,2*h)
@@ -181,7 +182,8 @@ def drawing(path,g,shift=False,*,wrong_face=False,wrong_datum=False):
     w=(d-c)*5; depth=(rg-rs)*5
     poly=[(mx-23,my-31),(mx+w+23,my-31),(mx+w+23,my),(mx+w,my),
           (mx+w,my-depth),(mx,my-depth),(mx,my),(mx-23,my)]
-    s.poly(poly,.65);hatch(poly,4)
+    visible_poly=[(mx+(x-mx)*detail_xfactor/5 if mx<=x<=mx+w else x,y) for x,y in poly]
+    s.poly(visible_poly,.65);hatch(visible_poly,4)
     hdim(mx,mx+w,151,(my,my),f"{n(d-c)} +0,10")
     leader(f"⌀{n(2*rg)} ±0,12",(mx+w/2,my-depth),(535,93),(573,93),4)
 
@@ -313,6 +315,7 @@ def verify(pdf,g,meta):
             ordered=sorted(filter(in_zone,words),key=lambda r:r[0])
             if " ".join(r[4] for r in ordered)!=t:
                 raise ValueError(f"PDF: отсутствует или пересекается надпись {t!r}.")
+        scales=verify_cup_scales(page,g)
         coverage=verify_dimensions(page,g)
         verify_gdt(page,g)
         for x,y,t,vertical in dimlabels:
@@ -322,7 +325,7 @@ def verify(pdf,g,meta):
                 raise ValueError(f"PDF: размер или отклонение отсутствует в зоне {t!r}.")
     return {"pdf_sha256":sha256(pdf.read_bytes()).hexdigest(),"labels_checked":len(labels)+len(dimlabels),
             "section_treatment_zone":zone,"geometry_gap_mm3":g["gap_mm3"],
-            "sheet_format":form,"dimension_coverage":coverage,"roughness_trace":cup_roughness_trace(g),"release_allowed":False}
+            "sheet_format":form,"drawing_scales":scales,"dimension_coverage":coverage,"roughness_trace":cup_roughness_trace(g),"release_allowed":False}
 
 if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)

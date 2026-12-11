@@ -8,6 +8,7 @@ import tempfile
 
 from academic_audit import Gray,pdf_words,to_words,PT_PER_MM as U,sha
 from assembly_sheet import Sheet
+from pdf_scale import verify_pocket_scales
 
 K=.5522847498
 PX,PY,SY=61,59,207
@@ -31,7 +32,7 @@ def layout(g):
         "wall_ra":((DX,DY-18),(331,98),(357,98)),
         "floor_ra":((DX+23,DY),(359,123),(389,123))}
 
-def draw(out,g,swap=None):
+def draw(out,g,swap=None,*,detail_factor=ZOOM):
     s=Sheet(out,420,297)
     d,req=g["dimensions_mm"],g["requirements"]
     tol,r=req["tolerances_mm"],req["roughness_um"]
@@ -96,7 +97,7 @@ def draw(out,g,swap=None):
         def line(x,y):p.lineTo(*s.p(x,y))
         def bez(*xy):p.curveTo(*[v for i in range(0,6,2) for v in s.p(xy[i],xy[i+1])])
         if is_detail:
-            rr=fr*ZOOM;x,y=DX,DY
+            rr=fr*detail_factor;x,y=DX,DY
             move(x-16,y-33);line(x,y-33);line(x,y-rr)
             bez(x,y-rr+K*rr,x+rr-K*rr,y,x+rr,y)
             line(x+43,y);line(x+43,y+13);line(x-16,y+13);p.close()
@@ -161,6 +162,7 @@ def audit(pdf,g,zones):
     def near(p,q):return hypot(p[0]-q[0],p[1]-q[1])<.08
     coords=lambda p:(p.x/U,p.y/U)
     with fitz.open(pdf) as doc:
+        scales=verify_pocket_scales(doc[0],g["dimensions_mm"])
         elems=[item for path in doc[0].get_drawings() for item in path["items"]]
     seg=[(coords(i[1]),coords(i[2])) for i in elems if i[0]=="l"]
     def bound(a,b):return any((near(p,a) and near(q,b)) or (near(q,a) and near(p,b)) for p,q in seg)
@@ -171,13 +173,13 @@ def audit(pdf,g,zones):
     # Сверка подписи, рабочего контура в разрезе и геометрии увеличенного перехода.
     a=DX; b=DY; k=d["floor_radius"]*ZOOM
     if not any(i[0]=="c" and near(coords(i[1]),(a,b-k)) and near(coords(i[4]),(a+k,b)) for i in elems):
-        raise ValueError("Б: размер сопряжения не совпадает с увеличенной геометрией.")
+        raise ValueError("Б: положение сопряжения не совпадает с увеличенной геометрией.")
     if not bound((xl+d["floor_radius"],fy),(xr-d["floor_radius"],fy)):
         raise ValueError("А–А: граница плоского дна не соответствует STEP.")
     if gr.ratio((xl+12,SY+3,xr-24,fy-3))>.012 or gr.ratio((xl+12,fy+1.3,xr-11,fy+5))<.028:
         raise ValueError("А–А: потеряно различие между металлом и полостью.")
     return {"pdf_sha256":sha(pdf),"labels_checked":len(zones),"leaders_checked":len(leaders),
-            "detail_scale":ZOOM,"solid_gaps_mm3":g["boolean_gap_mm3"],"release_allowed":False}
+            "detail_scale":ZOOM,"drawing_scales":scales,"solid_gaps_mm3":g["boolean_gap_mm3"],"release_allowed":False}
 
 def generate(step, requirements, out, lib, cad_python):
     if out.exists() or out.is_symlink() or not out.parent.is_dir():

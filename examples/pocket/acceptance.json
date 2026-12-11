@@ -3,6 +3,40 @@
   "labels_checked": 20,
   "leaders_checked": 4,
   "detail_scale": 5,
+  "drawing_scales": [
+    {
+      "view": "Вид сверху",
+      "printed_scale": "1:1",
+      "checks": [
+        {
+          "feature": "plate_x",
+          "pdf_mm": 150.0,
+          "nominal_mm": 150.0
+        },
+        {
+          "feature": "plate_y",
+          "pdf_mm": 100.0,
+          "nominal_mm": 100.0
+        }
+      ]
+    },
+    {
+      "view": "Б",
+      "printed_scale": "5:1",
+      "checks": [
+        {
+          "feature": "fillet_dx",
+          "pdf_mm": 2.5,
+          "nominal_mm": 0.5
+        },
+        {
+          "feature": "fillet_dy",
+          "pdf_mm": 2.5,
+          "nominal_mm": 0.5
+        }
+      ]
+    }
+  ],
   "solid_gaps_mm3": [
     0.0,
     0.0

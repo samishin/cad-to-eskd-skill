@@ -74,6 +74,27 @@ with tempfile.TemporaryDirectory() as td:
     except ValueError as exc:
         assert "185×55" in str(exc)
     else:raise AssertionError("Лист без граф основной надписи принят.")
+    assert [(r["view"],r["printed_scale"]) for r in result["drawing_scales"]]==[("Торец","2:1"),("А–А","2:1"),("I","5:1")]
+    for field,factor,view in (("front_factor",1.8,"Торец"),("detail_xfactor",4,"I")):
+        bad=out/(field+".pdf")
+        drawing(bad,g,**{field:factor})
+        assert words(a)==words(bad)
+        try:
+            verify(bad,g,meta)
+        except ValueError as exc:
+            assert str(exc).startswith(f"PDF_SCALE: {view}"), str(exc)
+        else:
+            raise AssertionError(f"Геометрическая подмена масштаба {view} принята.")
+    hidden_scale=out/"hidden-scale.pdf"
+    with fitz.open(a) as doc:
+        page=doc[0]
+        area,=page.search_for("5:1")
+        page.draw_rect(area,color=None,fill=(1,1,1),overlay=True)
+        doc.save(hidden_scale)
+    assert words(a)==words(hidden_scale)
+    try: verify(hidden_scale,g,meta)
+    except ValueError as exc: assert "обозначение масштаба не видно" in str(exc), exc
+    else: raise AssertionError("Скрытый масштаб I принят.")
     for flag,rule in (("wrong_face","PDF_GDT_TARGET"),("wrong_datum","PDF_DATUM_TARGET")):
         mutant=out/(flag+".pdf")
         drawing(mutant,g,**{flag:True})

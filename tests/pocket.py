@@ -36,6 +36,10 @@ with tempfile.TemporaryDirectory() as work:
         draw(wrong,g,keys)
         assert tokens(wrong)==tokens(pdf)
         reject(wrong,zones,keys[0])
+    zoom=r/"bad-detail-scale.pdf"
+    draw(zoom,g,detail_factor=4)
+    assert tokens(zoom)==tokens(pdf)
+    reject(zoom,zones,"PDF_SCALE: Б")
     hidden=r/"hidden.pdf"
     with fitz.open(pdf) as doc:
         page=doc[0]
