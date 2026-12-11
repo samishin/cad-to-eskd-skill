@@ -29,6 +29,9 @@ def route(family,features):
     if family=="plate" and {"blind_rounded_pocket","pocket_floor_fillet"} <= feature_set:
         status,ref,known=("draft","references/pocket.md",
                          {"solid","rectangular_outline","blind_rounded_pocket","pocket_floor_fillet"})
+    elif family=="plate" and {"offset_counterbores","stepped_cut"} <= feature_set:
+        status,ref,known=("reference","references/stepped-section.md",
+                         {"solid","rectangular_outline","offset_counterbores","stepped_cut","through_hole","blind_flat_hole"})
     elif family=="plate" and "straight_rounded_slot" in feature_set:
         status,ref,known=("draft","references/slots.md",
                          {"solid","rectangular_outline","straight_rounded_slot","through_holes","blind_slot","through_slot"})

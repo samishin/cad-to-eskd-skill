@@ -8,7 +8,7 @@ import sys
 import tempfile
 
 ROOT=Path(__file__).resolve().parents[1]
-ROUTES={"native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup"}
+ROUTES={"native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup","stepped_section"}
 
 def canonical(base,rel):
     if not isinstance(rel,str) or not rel.strip():
@@ -70,6 +70,8 @@ def _geometry_process(base,row,lib,cad_python):
              "read",str(row["step"]),str(row["requirements"])]
     elif kind=="bearing_cup":
         cmd=[cad_python,str(base/"scripts/bearing_cup_geometry.py"),str(row["step"]),"--freecad-lib",str(lib)]
+    elif kind=="stepped_section":
+        cmd=[cad_python,str(base/"scripts/stepped_section_geometry.py"),str(row["step"]),"--freecad-lib",str(lib)]
     else:
         cmd=[cad_python,str(base/f"scripts/{kind}_geometry.py"),str(row["step"]),
              str(row["requirements"]),"--freecad-lib",str(lib)]
@@ -127,6 +129,14 @@ def _measure_archived(row,base,lib,cad_python,folder):
         if digest(candidate)!=evidence["pdf_sha256"]:
             raise ValueError("Сохранённый лист отличается от повторной сборки по проверенному STEP.")
         signature=[g[k] for k in ("rear","front","small","seat","groove","st","fl","g0","g1","end","h","p")]
+    elif kind=="stepped_section":
+        from stepped_section_sheet import draw,audit
+        req=json.loads(row["requirements"].read_text())
+        draw(candidate,g,req)
+        evidence=audit(row["pdf"],g,req)
+        if digest(candidate)!=evidence["pdf_sha256"]:
+            raise ValueError("Сохранённый А2 отличается от повторной сборки.")
+        signature=[g["size_mm"],g["ports"]]
     else:raise ValueError(f"Нет приёмщика {kind}.")
     evidence["audit"]="stored_pdf_and_step"
     evidence["shape_signature"]=sha256(json.dumps(signature,sort_keys=True,separators=(",",":")).encode()).hexdigest()
