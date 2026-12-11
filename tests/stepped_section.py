@@ -1,5 +1,6 @@
 """Приёмка А2 и подмены с тем же набором слов."""
 from collections import Counter
+from copy import deepcopy
 import json
 from pathlib import Path
 from subprocess import check_output
@@ -27,6 +28,9 @@ assert route("plate",features+["angled_hole"])["unhandled_features"]==["angled_h
 report=audit(orig,g,req)
 assert report["endings"]==["through","blind"]
 assert report["matched_table_headers"]==7
+assert report["linear_ligament_minima_mm"][1]["y_far"]==7.6
+assert report["linear_ligament_minima_mm"][1]["under_blind_floor"]==11.75
+assert "under_blind_floor" not in report["linear_ligament_minima_mm"][0]
 manifest=json.loads((root/"examples/corpus-v1.json").read_text())
 single={**manifest,"sheets":[r for r in manifest["sheets"] if r["id"]=="СПУРВ.0019"]}
 assert checked(single,root,lib,"/usr/bin/python3")["verified_training_sheets"]==1
@@ -61,4 +65,40 @@ with tempfile.TemporaryDirectory() as work:
         try:audit(hidden,g,req)
         except ValueError as exc:assert str(exc)==f"PDF_STEPPED_TABLE: {location}: значение скрыто.",exc
         else:raise AssertionError(name)
-print("PASS: А2, два разных окончания, ступенчатый след и восемь дефектов конечного PDF.")
+    # Согласованные пары STEP/PDF; меняется Y в геометрии, а не только подпись.
+    for y,minimum in (("57.59",.01),("57.60",0),("57.80",-.20)):
+        cad=Path(work)/f"offset-{y}.step"
+        pdf=cad.with_suffix(".pdf")
+        check_output(["/usr/bin/python3","-c", """
+import sys
+sys.path.insert(0,sys.argv[1])
+import FreeCAD,Part
+body=Part.makeBox(116,72,34)
+for x,y,d,h in ((32,22,10,34),(32,22,24,6),(84,float(sys.argv[3]),14,22),
+                (84,float(sys.argv[3]),28,9)):
+    body=body.cut(Part.makeCylinder(d/2,h,FreeCAD.Vector(x,y,34-h)))
+body.removeSplitter().exportStep(sys.argv[2])
+""",lib,str(cad),y])
+        candidate=json.loads(check_output(["/usr/bin/python3",
+            str(root/"scripts/stepped_section_geometry.py"),str(cad),"--freecad-lib",lib]))
+        assert candidate["gaps_mm3"]==[0,0]
+        assert round(72-candidate["ports"][1]["y"]-14,2)>0
+        inputs={**req,"step_sha256":candidate["step_sha256"]}
+        draw(pdf,candidate,inputs)
+        if minimum>0:
+            assert audit(pdf,candidate,inputs)["linear_ligament_minima_mm"][1]["y_far"]==minimum
+        else:
+            try:audit(pdf,candidate,inputs)
+            except ValueError as exc:
+                assert str(exc)==f"PDF_STEPPED_LIGAMENT: отверстие 2, y_far, предельная перемычка {minimum:g} мм.",exc
+            else:raise AssertionError(y)
+
+    deep=deepcopy(req)
+    deep["ports"][1]["depth_deviation"]="±11,90"
+    pdf=Path(work)/"floor-zero.pdf"
+    draw(pdf,g,deep)
+    try:audit(pdf,g,deep)
+    except ValueError as exc:
+        assert str(exc)=="PDF_STEPPED_LIGAMENT: отверстие 2, under_blind_floor, предельная перемычка 0 мм.",exc
+    else:raise AssertionError("Допустимая глубина до противоположной плоскости принята.")
+print("PASS: А2, восемь подмен PDF и предельные боковая/донная перемычки.")

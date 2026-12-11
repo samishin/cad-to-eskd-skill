@@ -1,8 +1,8 @@
 """Независимые признаки одного А2: две плоскости, окончания и таблица."""
 from math import hypot
-import re
-
 import fitz
+
+from port_envelope import ligaments, limits_mm, nominal_mm
 
 U=72/25.4
 EPS=.06
@@ -62,23 +62,20 @@ def features(page,g,req):
         if any(gray_ratio(tuple(v/U for v in w[:4]))<.025 for w in observed):
             raise ValueError(f"PDF_STEPPED_TABLE: {label}: значение скрыто.")
 
-    def number(token):
-        if not re.fullmatch(r"\d+(,\d+)?",token):
-            raise ValueError("PDF_STEPPED_TABLE: отсутствует численное поле.")
-        return float(token.replace(",","."))
-
     def field(tokens,suffix,prefix=""):
         if len(tokens)!=2 or tokens[1]!=suffix or not tokens[0].startswith(prefix):
             raise ValueError(f"PDF_STEPPED_TABLE: неверное поле или потеряно отклонение: {tokens!r}.")
-        return number(tokens[0].removeprefix(prefix))
+        return nominal_mm(tokens[0].removeprefix(prefix))
 
     L,W,T=g["size_mm"]
+    size_limits=[]
     for lim,dev,nom in zip(((171,317,211,324),(37,224,43,251),(44,69,51,96)),
                            req["size_deviations"],(L,W,T)):
         candidates=read(lim)
         val=list(v for v in candidates if v!=dev)
-        if candidates.count(dev)!=1 or len(val)!=1 or number(val[0])!=nom:
+        if candidates.count(dev)!=1 or len(val)!=1 or float(nominal_mm(val[0]))!=nom:
             raise ValueError(f"PDF_STEPPED_SIZE: не подтверждён размер {nom:g} с отклонением.")
+        size_limits.append(limits_mm(nominal_mm(val[0]),dev))
     if not all(has(thin,p,q) for p,q in (
         ((75,324),(75+2*L,324)),((44,309-2*W),(44,309)),((52,47),(52,47+2*T)))):
         raise ValueError("PDF_STEPPED_SIZE: размерная линия не совпала с номиналом STEP.")
@@ -90,6 +87,7 @@ def features(page,g,req):
     visible_table_text((428,126,488,134),"Глубины от верхней плоскости",label="отсчёт глубин")
     text((305,96,330,104),"Ra "+req["blind_bottom_ra"])
     text((330,196,540,201),"2. Прочие обработанные поверхности: Ra "+req["general_machined_ra"]+".")
+    envelope=[]
     for i,(p,t) in enumerate(zip(g["ports"],req["ports"])):
         y=97 if i==0 else 113
         row=[read((a+1,y-4,b-1,y+4)) for a,b in zip(GRID,GRID[1:])]
@@ -105,9 +103,15 @@ def features(page,g,req):
                 raise ValueError("PDF_STEPPED_TABLE: сквозное отверстие получило глубину.")
         else:
             values["depth"]=field(row[4],t["depth_deviation"])
-        if any(value!=p[key] for key,value in values.items()):
+        if any(float(value)!=p[key] for key,value in values.items()):
             raise ValueError("PDF_STEPPED_TABLE: геометрия строки отличается от STEP.")
-        cx,cy=75+2*values["x"],309-2*values["y"]
+        margins=ligaments(size_limits,
+            (limits_mm(values["x"],row[1][1]),limits_mm(values["y"],row[2][1])),
+            limits_mm(values["counter"],row[5][1]),
+            limits_mm(values["counter_depth"],row[6][1]),
+            limits_mm(values["depth"],row[4][1]) if "depth" in values else None)
+        envelope.append(margins)
+        cx,cy=75+2*float(values["x"]),309-2*float(values["y"])
         for key in ("bore","counter"):
             if sum(close((cx,cy),(x,y)) and max(abs(dx-2*p[key]),abs(dy-2*p[key]))<EPS
                    for x,y,dx,dy in circles)!=1:
@@ -156,5 +160,11 @@ def features(page,g,req):
     dd=hypot(tip[0]-q[0],tip[1]-q[1])
     if not has(thin,tip,q) or not arrow(tip,((tip[0]-q[0])/dd,(tip[1]-q[1])/dd)):
         raise ValueError("PDF_STEPPED_RA: стрелка Ra не привязана к плоскому дну.")
+    for i,margins in enumerate(envelope,1):
+        for location,minimum in margins.items():
+            if minimum<=0:
+                raise ValueError(f"PDF_STEPPED_LIGAMENT: отверстие {i}, {location}, "
+                                 f"предельная перемычка {float(minimum):.6g} мм.")
     return {"section_stations_on_sheet_mm":[y1,y2],"matched_table_rows":2,"matched_table_headers":len(headers),
-            "endings":["through","blind"],"orthogonal_jogs_checked":2,"nominal_dimensions_checked":14}
+            "endings":["through","blind"],"orthogonal_jogs_checked":2,"nominal_dimensions_checked":14,
+            "linear_ligament_minima_mm":[{k:float(v) for k,v in m.items()} for m in envelope]}
