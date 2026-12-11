@@ -28,7 +28,7 @@ def table(g,req):
             for i,(p,t) in enumerate(zip(g["ports"],req["ports"]),1)]
 
 
-def draw(path,g,req,*,wrong_step=False,wrong_bore=False,wrong_table=False):
+def draw(path,g,req,*,wrong_step=False,wrong_bore=False,wrong_table=False,swap_axes=False):
     if (g["step_sha256"]!=req["step_sha256"] or req["designation"]!="СПУРВ.0019"
             or req["revision"]!="01" or len(req["ports"])!=2):
         raise ValueError("Для этого образца требуется зафиксированная ревизия.")
@@ -109,6 +109,7 @@ def draw(path,g,req,*,wrong_step=False,wrong_bore=False,wrong_table=False):
 
     s.text(458,68,"Таблица отверстий",5)
     headers=("№","X","Y","⌀ отв.","Глубина отв.","⌀ ступени","Глубина ступ.")
+    if swap_axes:headers=(headers[0],headers[2],headers[1],*headers[3:])
     vals=table(g,req)
     if wrong_table:vals[0][4],vals[1][4]=vals[1][4],vals[0][4]
     for y in (76,89,105,121):s.line((COLS[0],y),(COLS[-1],y),.28)

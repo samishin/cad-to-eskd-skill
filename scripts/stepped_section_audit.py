@@ -37,11 +37,14 @@ def features(page,g,req):
         return any(close(t,p) and all(any(close(v,w) for w in (q,r)) for v in (
             (a-.55*dy,b+.55*dx),(a+.55*dy,b-.55*dx))) for p,q,r in triangles)
 
-    words=[((w[0]+w[2])/2/U,(w[1]+w[3])/2/U,w[4]) for w in page.get_text("words")]
+    words=page.get_text("words")
+
+    def in_box(box):
+        x0,y0,x1,y1=box
+        return [w for w in words if x0<(w[0]+w[2])/2/U<x1 and y0<(w[1]+w[3])/2/U<y1]
 
     def read(box):
-        x0,y0,x1,y1=box
-        return [v for x,y,v in words if x0<x<x1 and y0<y<y1]
+        return [w[4] for w in in_box(box)]
 
     def text(box,value):
         if read(box)!=value.split():
@@ -51,6 +54,13 @@ def features(page,g,req):
         clip=fitz.Rect(*(v*U for v in box))
         sample=page.get_pixmap(matrix=fitz.Matrix(2,2),clip=clip,colorspace=fitz.csGRAY,alpha=False)
         return sum(v<150 for v in sample.samples_mv)/(sample.width*sample.height)
+
+    def visible_table_text(box, expected=None, *, label):
+        observed=in_box(box)
+        if expected is not None and [w[4] for w in observed]!=expected.split():
+            raise ValueError(f"PDF_STEPPED_TABLE: {label}: ожидалось «{expected}» в своей ячейке или зоне.")
+        if any(gray_ratio(tuple(v/U for v in w[:4]))<.025 for w in observed):
+            raise ValueError(f"PDF_STEPPED_TABLE: {label}: значение скрыто.")
 
     def number(token):
         if not re.fullmatch(r"\d+(,\d+)?",token):
@@ -73,16 +83,17 @@ def features(page,g,req):
         ((75,324),(75+2*L,324)),((44,309-2*W),(44,309)),((52,47),(52,47+2*T)))):
         raise ValueError("PDF_STEPPED_SIZE: размерная линия не совпала с номиналом STEP.")
     text((180,19,201,30),"А–А")
-    text((428,126,488,134),"Глубины от верхней плоскости")
+    # Схема чтения зафиксирована независимо от генератора и чисел в строках.
+    headers=("№","X","Y","⌀ отв.","Глубина отв.","⌀ ступени","Глубина ступ.")
+    for j,(a,b,header) in enumerate(zip(GRID,GRID[1:],headers),1):
+        visible_table_text((a+1,77,b-1,88),header,label=f"заголовок столбца {j}")
+    visible_table_text((428,126,488,134),"Глубины от верхней плоскости",label="отсчёт глубин")
     text((305,96,330,104),"Ra "+req["blind_bottom_ra"])
     text((330,196,540,201),"2. Прочие обработанные поверхности: Ra "+req["general_machined_ra"]+".")
     for i,(p,t) in enumerate(zip(g["ports"],req["ports"])):
         y=97 if i==0 else 113
         row=[read((a+1,y-4,b-1,y+4)) for a,b in zip(GRID,GRID[1:])]
-        for w in page.get_text("words"):
-            x,cy=(w[0]+w[2])/2/U,(w[1]+w[3])/2/U
-            if GRID[0]+1<x<GRID[-1]-1 and y-4<cy<y+4 and gray_ratio(tuple(v/U for v in w[:4]))<.025:
-                raise ValueError("PDF_STEPPED_TABLE: значение в таблице скрыто.")
+        visible_table_text((GRID[0]+1,y-4,GRID[-1]-1,y+4),label=f"строка {i+1}")
         if row[0]!=[str(i+1)]:
             raise ValueError("PDF_STEPPED_TABLE: неверный номер отверстия.")
         values={"x":field(row[1],req["xy_deviation"]),"y":field(row[2],req["xy_deviation"]),
@@ -145,5 +156,5 @@ def features(page,g,req):
     dd=hypot(tip[0]-q[0],tip[1]-q[1])
     if not has(thin,tip,q) or not arrow(tip,((tip[0]-q[0])/dd,(tip[1]-q[1])/dd)):
         raise ValueError("PDF_STEPPED_RA: стрелка Ra не привязана к плоскому дну.")
-    return {"section_stations_on_sheet_mm":[y1,y2],"matched_table_rows":2,
+    return {"section_stations_on_sheet_mm":[y1,y2],"matched_table_rows":2,"matched_table_headers":len(headers),
             "endings":["through","blind"],"orthogonal_jogs_checked":2,"nominal_dimensions_checked":14}
