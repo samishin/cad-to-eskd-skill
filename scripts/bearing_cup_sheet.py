@@ -302,7 +302,8 @@ def verify(pdf,g,meta):
     if issue:raise ValueError(json.dumps(issue,ensure_ascii=False))
     with fitz.open(pdf) as doc:
         page=doc[0]
-        verify_form1(page,revision="03")
+        form=verify_form1(page,page_format="А2",designation="СПУРВ.0018",
+                          name="Стакан подшипника",material="Сталь 20Х",scale="2:1",revision="03")
         words=page.get_text("words")
         for x,y,t in labels:
             def in_zone(r):
@@ -321,7 +322,7 @@ def verify(pdf,g,meta):
                 raise ValueError(f"PDF: размер или отклонение отсутствует в зоне {t!r}.")
     return {"pdf_sha256":sha256(pdf.read_bytes()).hexdigest(),"labels_checked":len(labels)+len(dimlabels),
             "section_treatment_zone":zone,"geometry_gap_mm3":g["gap_mm3"],
-            "dimension_coverage":coverage,"roughness_trace":cup_roughness_trace(g),"release_allowed":False}
+            "sheet_format":form,"dimension_coverage":coverage,"roughness_trace":cup_roughness_trace(g),"release_allowed":False}
 
 if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)
