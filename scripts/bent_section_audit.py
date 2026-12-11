@@ -1,5 +1,8 @@
 """Приёмка векторного следа и результирующего А–А по срезам B-Rep."""
+from hashlib import sha256
 from math import hypot
+
+from form1_layout import verify_form1
 import fitz
 
 U=72/25.4
@@ -7,10 +10,14 @@ EPS=.06
 OX,OY,TOP=179,265,54
 
 
-def audit(pdf,g):
+def audit(pdf,g,req=None):
     with fitz.open(pdf) as doc:
         page,=doc
-        return features(page,g)
+        evidence=features(page,g)
+        if req is not None:
+            evidence.update(training_requirements(page,g,req))
+            evidence["pdf_sha256"]=sha256(pdf.read_bytes()).hexdigest()
+        return evidence
 
 
 def features(page,g):
@@ -82,7 +89,8 @@ def features(page,g):
         return OX+2*station,TOP+2*(T-z)
 
     plotted=[tuple(sorted((p,q))) for p,q in lines if max(p[1],q[1])<=TOP+2*T+EPS
-             and min(p[1],q[1])>=TOP-EPS]
+             and min(p[1],q[1])>=TOP-EPS and min(p[0],q[0])>=OX-2*R-EPS
+             and max(p[0],q[0])<=OX+2*R+EPS]
     expected=set()
     for cut in g["cuts"]:
         for p,q in cut:
@@ -101,3 +109,78 @@ def features(page,g):
     if len(plotted)!=len(projected) or not all(has(p,q,plotted) for p,q in projected):
         raise ValueError("PDF_BENT_SECTION: контур не совпал с двумя совмещёнными срезами STEP.")
     return {"branches":2,"section_edges":len(projected),"release_allowed":False}
+
+def training_requirements(page,g,req):
+    if (req["step_sha256"]!=g["step_sha256"] or req["designation"]!="СПУРВ.0020"
+        or req["revision"]!="01" or req["source"]!="Авторское учебное задание"):
+        raise ValueError("PDF_BENT_REVISION: не совпали требования и STEP учебной ревизии.")
+    form=verify_form1(page,page_format="А2",designation=req["designation"],name="Диск переходный",
+                      material=req["material"],scale="2:1",revision=req["revision"])
+    pix=page.get_pixmap(matrix=fitz.Matrix(2,2),colorspace=fitz.csGRAY)
+    samples=pix.samples_mv
+    words=page.get_text("words")
+
+    def box(a,b,c,d,expected,code):
+        found=[w for w in words if a<(w[0]+w[2])/(2*U)<c and b<(w[1]+w[3])/(2*U)<d]
+        if " ".join(w[4] for w in found)!=expected:
+            raise ValueError(f"{code}: ожидалось «{expected}».")
+        for w in found:
+            x0,y0,x1,y1=map(lambda z:round(2*z),w[:4])
+            if not any(min(samples[y*pix.stride+x0:y*pix.stride+x1],default=255)<140
+                       for y in range(y0+1,y1-1)):
+                raise ValueError(f"{code}: «{w[4]}» скрыто.")
+
+    t,r=g["top"],g["radius"]
+    box(OX-45,8,OX+45,17.9,f"⌀{2*r:g} "+req["diameter_dev"],"PDF_BENT_DIM")
+    box(20,TOP+5,27,TOP+2*t-5,f"{t:g} "+req["height_dev"],"PDF_BENT_DIM")
+    (x1,y1),(x2,y2)=g["axes"]
+    (p,), (q,v)=g["ports"]
+    d=req["hole_devs"]
+    cols=(344,357,390,423,464,507,546,580)
+    rows=(
+        ("№","X","Y","⌀ отв.","Глубина","⌀ ступени","Глубина ст."),
+        ("1",f"−{-x1:g} {d[0]}",f"{y1:g}",f"{p[0]*2:g} {d[1]}","Сквозное","—","—"),
+        ("2",f"{x2:g} {d[2]}",f"{y2:g} {d[3]}",f"{q[0]*2:g} {d[4]}",
+         f"{t-q[1]:g} {d[5]}",f"{v[0]*2:g} {d[6]}",f"{t-v[1]:g} {d[7]}"),
+    )
+    for interval,row in zip(((150,163),(163,179),(179,195)),rows):
+        for a,b,word in zip(cols,cols[1:],row):
+            box(a,interval[0],b,interval[1],word,"PDF_BENT_TABLE")
+    box(343,265,580,275,"2. Прочие поверхности: Ra "+req["general_ra"]+".","PDF_BENT_ROUGHNESS")
+    box(343,307,580,319,"Учебный лист. Не для производства.","PDF_BENT_STATUS")
+    for foot,limits in (
+        ("За начало X, Y принят центр наружного диаметра.",(203,213)),
+        ("Отверстие 1 задаёт направление −X; Y=0 по определению.",(214,223)),
+        ("Глубины отсчитывать от верхней плоскости.",(224,233)),
+        ("1. Дно глухого отверстия 2 плоское.",(254,264)),
+        ("3. Заусенцы удалить.",(276,286)),
+    ):
+        box(343,limits[0],580,limits[1],foot,"PDF_BENT_NOTE")
+    xb=OX+2*hypot(x2,y2)
+    box(xb+21,36,xb+42,44,"Ra "+req["bottom_ra"],"PDF_BENT_ROUGHNESS")
+    target=(xb+3,TOP+2*(t-q[1]))
+    elbow=(xb+10,45)
+    def near(point,target):
+        return hypot(point.x/U-target[0],point.y/U-target[1])<EPS
+    paths=page.get_drawings()
+    segments=[line for path in paths if path["type"]=="s" for line in path["items"] if line[0]=="l"]
+    def segment(a,b):
+        return any((near(p,a) and near(q,b)) or (near(q,a) and near(p,b)) for _,p,q in segments)
+
+    if not segment(target,elbow):
+        raise ValueError("PDF_BENT_ROUGHNESS: выноска Ra не касается дна.")
+    # Проверяем привязку номера к окружности, а не только число в таблице.
+    for i,((x,y),ports) in enumerate(zip(g["axes"],g["ports"]),1):
+        cx,cy=OX+2*x,OY-2*y
+        radius=max(p[0] for p in ports)
+        tip=(cx+radius*1.414,cy+radius*1.414)
+        if not (segment(tip,(cx+24,cy+31)) and segment((cx+24,cy+31),(cx+35,cy+31))):
+            raise ValueError("PDF_BENT_PORT_LEADER: номера отверстий не привязаны к виду.")
+        box(cx+24,cy+24,cx+35,cy+30,str(i),"PDF_BENT_PORT_LEADER")
+    for x in (OX-2*r,OX+2*r):
+        if not segment((x,TOP),(x,16)):
+            raise ValueError("PDF_BENT_DIM: диаметр не привязан к двум образующим.")
+    for y in (TOP,TOP+2*t):
+        if not segment((OX-2*r,y),(25,y)):
+            raise ValueError("PDF_BENT_DIM: высота не привязана к плоскостям.")
+    return {"form":form,"working_size_fields":10,"roughness_checked":2}

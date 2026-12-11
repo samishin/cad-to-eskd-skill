@@ -1,5 +1,6 @@
 """Две половины ломаного вертикального разреза: измерение STEP через B-Rep."""
 import argparse
+from hashlib import sha256
 from math import hypot
 import json
 from pathlib import Path
@@ -61,7 +62,7 @@ def measure(path, lib, create):
     right=slice_half(direction,0,R+1)
     if not all(len(e)==2 for e in left+right):
         raise ValueError("Ожидались прямолинейные следы стенок.")
-    return {"radius":R,"top":top,"axes":axes,"branches":[(-1,0),direction],
+    return {"step_sha256":sha256(path.read_bytes()).hexdigest(),"radius":R,"top":top,"axes":axes,"branches":[(-1,0),direction],
             "ports":[sorted(groups[p]) for p in axes],"cuts":[left,right],"gaps_mm3":gaps,
             "offaxis_right":slice_half(direction,0,R+1,3)}
 
