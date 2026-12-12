@@ -27,6 +27,8 @@ def digest(path):
 def validate(m,base):
     if set(m)!={"schema","target","sheets"} or m["schema"]!=1 or m["target"]!=500:
         raise ValueError("Неизвестный формат или цель реестра.")
+    if not isinstance(m["sheets"],list) or not m["sheets"]:
+        raise ValueError("Реестр должен содержать непустой список учебных листов.")
     ids,steps,pdfs=set(),set(),set()
     resolved=[]
     for row in m["sheets"]:
