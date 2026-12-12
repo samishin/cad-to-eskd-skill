@@ -38,6 +38,9 @@ def route(family,features):
     elif family=="flange" and {"two_circular_patterns","clocking_hole"} <= feature_set:
         status,ref,known=("reference","references/polar-pattern.md",
                          {"solid","round_outline","through_bore","two_circular_patterns","clocking_hole","through_holes"})
+    elif family=="bushing" and {"eccentric_bore","thin_wall_counterbore"} <= feature_set:
+        status,ref,known=("reference","references/eccentric-bush.md",
+                         {"solid","stepped_outer","eccentric_bore","thin_wall_counterbore","through_bore"})
     elif family=="plate" and "straight_rounded_slot" in feature_set:
         status,ref,known=("draft","references/slots.md",
                          {"solid","rectangular_outline","straight_rounded_slot","through_holes","blind_slot","through_slot"})
