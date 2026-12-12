@@ -5,10 +5,11 @@ from math import hypot
 from pathlib import Path
 
 from assembly_sheet import U
+from form1_mass import check_mass
 
 FORMATS = {"А0":(841,1189), "А1":(594,841), "А2":(420,594), "А3":(297,420), "А4":(210,297)}
 
-def form1(s, *, designation, name, material, scale, page_format, revision="02", auxiliary=True):
+def form1(s, *, designation, name, material, scale, page_format, revision="02", auxiliary=True, mass_display=""):
     """Форма 1, приложение Б ГОСТ Р 2.104-2023. Подписи не подставляются."""
     x,y=s.w-190,s.h-60
     def line(x0,y0,x1,y1,w=.24):
@@ -43,6 +44,10 @@ def form1(s, *, designation, name, material, scale, page_format, revision="02", 
     text(100,49.5,material,3.5)
     for a,t in ((142.5,"Лит."),(158.5,"Масса"),(176,"Масштаб")):text(a,18.7,t,2.45)
     text(176,30,scale,3.7)
+    if mass_display:
+        if s.c.stringWidth(mass_display,"Drawing",3.3*U)>15*U:
+            raise ValueError("MASS_DISPLAY: надпись не помещается в графу 5.")
+        text(158.5,30,mass_display,3.3)
     text(145,38.7,"Лист  1",2.5);text(170,38.7,"Листов  1",2.5)
     text(170,49.5,"Учебный образец",2.8)
     text(167,58.4,"Формат "+page_format,2.4)
@@ -61,8 +66,10 @@ def form1(s, *, designation, name, material, scale, page_format, revision="02", 
         s.rect(20,5,90,19,.48)
 
 
-def verify_form1(page, *, page_format, designation, name, scale, material=None, revision=None):
+def verify_form1(page, *, page_format, designation, name, scale, material=None, revision=None, mass_contract=None):
     """Проверка типового рамочного листа, не состав/подписание всей КД."""
+    mass = (check_mass(mass_contract, designation=designation, revision=revision)
+            if mass_contract is not None else None)
     if page_format not in FORMATS:
         raise ValueError("PDF_FORMAT: формат не входит в профиль А0–А4.")
     if page.rotation or any(abs(a-b)>0.1 for a,b in zip(page.mediabox,page.cropbox)):
@@ -94,6 +101,8 @@ def verify_form1(page, *, page_format, designation, name, scale, material=None, 
     checks=(((0,0),(185,0)),((0,55),(185,55)),((0,0),(0,55)),((185,0),(185,55)),
             ((65,0),(65,55)),((65,15),(185,15)),((65,40),(185,40)),
             ((135,15),(135,55)),((135,35),(185,35)),((155,35),(155,55)),((167,15),(167,35)))
+    if mass is not None:
+        checks+=(((150,15),(150,35)),((135,20),(185,20)))
     if not all(has((x+a,y+b),(x+c,y+d)) for (a,b),(c,d) in checks):
         raise ValueError("PDF_FORM1_GRID: нарушена размерная сетка основной надписи 185×55.")
 
@@ -136,9 +145,20 @@ def verify_form1(page, *, page_format, designation, name, scale, material=None, 
         visible=" ".join(w[4] for w in inside)
         if visible!=" ".join(expected.split()) or not all(ink(w) for w in inside):
             raise ValueError(f"PDF_FORM1_FIELD: графа {field}: ожидалось «{expected}», прочитано «{visible}».")
+    if mass is not None:
+        # Не улавливать соседнюю сетку: берём внутреннюю площадь графы 5.
+        cell=fitz.Rect(*[(x+151)*U,(y+21)*U,(x+166)*U,(y+34)*U])
+        raw=page.get_text("rawdict",clip=cell)
+        lines=[line for block in raw["blocks"] if block["type"]==0 for line in block["lines"]]
+        chars=[ch for line in lines for span in line["spans"] for ch in span["chars"]]
+        label=" ".join("".join(ch["c"] for ch in chars).split())
+        if (label!=mass["display"] or len(lines)>1
+            or not all(ink(ch["bbox"]) for ch in chars if not ch["c"].isspace())
+            or (not label and ink(tuple(cell)))):
+            raise ValueError(f'PDF_FORM1_MASS: графа 5: ожидалось «{mass["display"]}», прочитано «{label}»; проверьте видимость и единицы.')
     return {"format":page_format,"page_mm":[width,height],"frame_margins_mm":[20,5,5,5],
-            "form1_mm":[185,55],"fields_checked":sorted({rec[0] for rec in cells},key=int),
-            "approval_checked":False}
+            "form1_mm":[185,55],"fields_checked":sorted({rec[0] for rec in cells} | ({"5"} if mass is not None else set()),key=int),
+            "approval_checked":False, **({"mass":mass} if mass is not None else {})}
 
 
 if __name__=="__main__":
@@ -149,12 +169,17 @@ if __name__=="__main__":
         cli.add_argument("--"+field,required=True)
     cli.add_argument("--material")
     cli.add_argument("--revision")
+    cli.add_argument("--mass-contract",type=Path)
     p=cli.parse_args()
     try:
+        contract=json.loads(p.mass_contract.read_text(encoding="utf-8")) if p.mass_contract else None
+        if p.mass_contract and not isinstance(contract,dict):
+            raise ValueError("MASS_CONTEXT: ожидается JSON-объект.")
         with fitz.open(p.pdf) as doc:
             if len(doc)!=1:
                 raise ValueError("PDF_FORMAT: проверка рассчитана на однолистовой чертёж.")
             result=verify_form1(doc[0],page_format=p.format,designation=p.designation,
-                                name=p.name,scale=p.scale,material=p.material,revision=p.revision)
+                                name=p.name,scale=p.scale,material=p.material,revision=p.revision,
+                                mass_contract=contract)
     except (OSError,ValueError) as exc:cli.exit(2,str(exc)+"\n")
     print(json.dumps(result,ensure_ascii=False,indent=2))
