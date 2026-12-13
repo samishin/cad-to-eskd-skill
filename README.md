@@ -6,10 +6,12 @@
 
 1. **Посмотреть чертёж без установки.** [Плита СПУРВ.0019, PDF А2](examples/stepped-section/drawing.pdf): ступенчатый разрез через сквозное и глухое отверстия, координатная таблица, размеры с отклонениями и шероховатость. Рядом [STEP](examples/stepped-section/plate.step) и [разбор проверки](references/stepped-section.md).
 2. **Перепроверить пять готовых комплектов без FreeCAD.** Из корня репозитория запусти команду ниже. Нужны Python 3.11+ и Poppler с утилитами `pdftotext`, `pdftoppm`, `pdftocairo` в PATH (на Debian/Ubuntu пакет `poppler-utils`). Это проверка сохранённых файлов, а не новый импорт STEP или пересчёт всего корпуса.
-3. **Заново построить учебный А2 или проверить весь корпус.** Используй [команды для плиты](references/stepped-section.md) и [инструкцию для корпуса](references/corpus-verify.md). Здесь нужны FreeCAD, доступный системному Python, Poppler, ReportLab и PyMuPDF. Команды проверены на Linux; перестроение на macOS Intel отдельно не подтверждено.
+3. **Заново построить учебный А2 или проверить весь корпус.** Используй [команды для плиты](references/stepped-section.md) и [инструкцию для корпуса](references/corpus-verify.md). Здесь нужны FreeCAD, доступный системному Python, Poppler, ReportLab, PyMuPDF и ezdxf. Команды проверены на Linux; перестроение на macOS Intel отдельно не подтверждено.
 
 ```bash
 python3 scripts/check_bundle.py
 ```
 
 [Установка в отдельный проект Codex и запуск из его папки](references/handoff.md). [SKILL.md](SKILL.md) содержит маршруты для поддерживаемых семейств и условия остановки. [Обзор аналогов](references/cad-skill-benchmark.md) сравнивает устройство открытых CAD-скиллов. [Внешняя пара PDF/STEP на шкив ODRI](references/odri-pulley-holdout.md) не входит в счётчик собственных учебных листов.
+
+[Кронштейн СПУРВ.0031](references/z-bracket.md): А3 готовой детали, STEP после двух гибов и отдельно проверяемый технологический DXF. Один и тот же габарит DXF может скрывать смещение среднего отверстия.
