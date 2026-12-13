@@ -8,7 +8,7 @@ import sys
 import tempfile
 
 ROOT=Path(__file__).resolve().parents[1]
-ROUTES={"native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup","stepped_section","bent_section","polar_flange","eccentric_bush","conical_sleeve","dovetail_guide"}
+ROUTES={"native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup","stepped_section","bent_section","polar_flange","eccentric_bush","conical_sleeve","dovetail_guide","two_gear_shaft"}
 
 def canonical(base,rel):
     if not isinstance(rel,str) or not rel.strip():
@@ -60,14 +60,21 @@ def validate(m,base):
                 raise ValueError("Нативному учебному приёмщику передан чужой пример.")
         elif any(not r[k].is_relative_to((base/"examples").resolve()) for k in ("pdf","step","requirements")):
             raise ValueError("Учебный пример должен находиться в папке examples.")
-        if r["step"].suffix.lower() not in {".step",".stp"} or r["pdf"].suffix.lower()!=".pdf" or r["requirements"].suffix.lower()!=".json":
+        step_name_ok = (r["step"].name.endswith(".step.gz") if row["profile"]=="two_gear_shaft"
+                        else r["step"].suffix.lower() in {".step",".stp"})
+        if not step_name_ok or r["pdf"].suffix.lower()!=".pdf" or r["requirements"].suffix.lower()!=".json":
             raise ValueError("Ожидаются STEP, PDF и JSON требований.")
         resolved.append(r)
     return resolved
 
-def _geometry_process(base,row,lib,cad_python):
+def _geometry_process(base,row,lib,cad_python,folder):
     kind=row["profile"]
-    if kind=="slotted_plate":
+    if kind=="two_gear_shaft":
+        from two_gear_shaft_sheet import unpack
+        req=json.loads(row["requirements"].read_text())
+        model=unpack(row["step"],folder/"shaft.step",req)
+        cmd=[cad_python,str(base/"scripts/two_gear_shaft_geometry.py"),str(model),"--freecad-lib",str(lib)]
+    elif kind=="slotted_plate":
         cmd=[cad_python,str(base/"scripts/slot_geometry.py"),"--freecad-lib",str(lib),
              "read",str(row["step"]),str(row["requirements"])]
     elif kind=="bearing_cup":
@@ -77,7 +84,7 @@ def _geometry_process(base,row,lib,cad_python):
     else:
         cmd=[cad_python,str(base/f"scripts/{kind}_geometry.py"),str(row["step"]),
              str(row["requirements"]),"--freecad-lib",str(lib)]
-    p=subprocess.run(cmd,capture_output=True,text=True,timeout=60)
+    p=subprocess.run(cmd,capture_output=True,text=True,timeout=360 if kind=="two_gear_shaft" else 60)
     if p.returncode:raise ValueError((p.stderr or p.stdout)[-1500:])
     return json.loads(p.stdout)
 
@@ -107,7 +114,7 @@ def _measure_archived(row,base,lib,cad_python,folder):
         if rebuilt["pdf_sha256"]!=audit["pdf_sha256"] or rebuilt["reference_sha256"]!=row["cad_sha256"]:
             raise ValueError("Пересборка не подтверждает именно этот архив.")
         return {"pdf_sha256":audit["pdf_sha256"],"audit":"section_and_step_rebuild"}
-    g=_geometry_process(base,row,lib,cad_python)
+    g=_geometry_process(base,row,lib,cad_python,folder)
     candidate=folder/"layout.pdf"
     if kind=="slotted_plate":
         from slot_sheet import draw,audit
@@ -180,6 +187,14 @@ def _measure_archived(row,base,lib,cad_python,folder):
         if digest(candidate)!=evidence["pdf_sha256"]:
             raise ValueError("Сохранённая направляющая отличается от повторной сборки.")
         signature=[g["a"],g["b"],g["cylinders"]]
+    elif kind=="two_gear_shaft":
+        from two_gear_shaft_sheet import audit,draw
+        req=json.loads(row["requirements"].read_text())
+        evidence=audit(row["pdf"],g,req)
+        draw(candidate,g,req)
+        if digest(candidate)!=evidence["pdf_sha256"]:
+            raise ValueError("Сохранённый двухвенцовый вал отличается от пересборки.")
+        signature=[g["axial"],g["journals"],[g["rims"][t]["hand"] for t in ("А","Б")]]
     else:raise ValueError(f"Нет приёмщика {kind}.")
     evidence["audit"]="stored_pdf_and_step"
     evidence["shape_signature"]=sha256(json.dumps(signature,sort_keys=True,separators=(",",":")).encode()).hexdigest()
@@ -214,7 +229,7 @@ def checked(m,base,lib,cad_python):
                 result.update(status="passed",evidence=evidence)
             except BindingError as exc:
                 result.update(status="blocked",reason=str(exc),findings=[exc.finding])
-            except (ValueError,TypeError,KeyError,OSError,subprocess.TimeoutExpired) as exc:
+            except (ValueError,TypeError,KeyError,OSError,EOFError,subprocess.TimeoutExpired) as exc:
                 result.update(status="blocked",reason=str(exc))
             sheets.append(result)
     return {"target":m["target"],"verified_training_sheets":sum(r["status"]=="passed" for r in sheets),
