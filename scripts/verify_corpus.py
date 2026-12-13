@@ -8,7 +8,7 @@ import sys
 import tempfile
 
 ROOT=Path(__file__).resolve().parents[1]
-ROUTES={"native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup","stepped_section","bent_section","polar_flange","eccentric_bush","conical_sleeve","dovetail_guide","two_gear_shaft","straight_spline","reworked_assembly","grouped_plate"}
+ROUTES={"native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup","stepped_section","bent_section","polar_flange","eccentric_bush","conical_sleeve","dovetail_guide","two_gear_shaft","straight_spline","reworked_assembly","grouped_plate","inclined_window"}
 
 def canonical(base,rel):
     if not isinstance(rel,str) or not rel.strip():
@@ -150,6 +150,17 @@ def _measure_archived(row,base,lib,cad_python,folder):
             raise ValueError("Групповой А2 отличается от повторной сборки.")
         return dict(evidence,audit="two_reopened_step_and_group_matrix",cad=cad,
                     shape_signature="grouped_plate_fixed_nominals_v1")
+    if kind=="inclined_window":
+        from inclined_window_sheet import audit,draw
+        req=json.loads(row["requirements"].read_text())
+        g=_geometry_process(base,row,lib,cad_python,folder)
+        evidence=audit(row["pdf"],g,req)
+        candidate=folder/"drawing.pdf"
+        draw(candidate,g,req)
+        if digest(candidate)!=evidence["pdf_sha256"]:
+            raise ValueError("Разрез наклонного окна отличается от повторной сборки.")
+        return dict(evidence,audit="reopened_inclined_window_and_section",cad=g,
+                    shape_signature="inclined_window_fixed_nominal_v1")
     g=_geometry_process(base,row,lib,cad_python,folder)
     candidate=folder/"layout.pdf"
     if kind=="slotted_plate":
