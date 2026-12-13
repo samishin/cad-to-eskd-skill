@@ -8,7 +8,7 @@ import sys
 import tempfile
 
 ROOT=Path(__file__).resolve().parents[1]
-ROUTES={"native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup","stepped_section","bent_section","polar_flange","eccentric_bush","conical_sleeve","dovetail_guide","two_gear_shaft","straight_spline"}
+ROUTES={"native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup","stepped_section","bent_section","polar_flange","eccentric_bush","conical_sleeve","dovetail_guide","two_gear_shaft","straight_spline","reworked_assembly"}
 
 def canonical(base,rel):
     if not isinstance(rel,str) or not rel.strip():
@@ -114,6 +114,26 @@ def _measure_archived(row,base,lib,cad_python,folder):
         if rebuilt["pdf_sha256"]!=audit["pdf_sha256"] or rebuilt["reference_sha256"]!=row["cad_sha256"]:
             raise ValueError("Пересборка не подтверждает именно этот архив.")
         return {"pdf_sha256":audit["pdf_sha256"],"audit":"section_and_step_rebuild"}
+    if kind=="reworked_assembly":
+        from reworked_assembly_sheet import audit,draw,spec
+        req=json.loads(row["requirements"].read_text())
+        pdf,step=row["pdf"],row["step"]
+        if pdf.parent!=step.parent or req.get("manufacturing_release_allowed") is not False:
+            raise ValueError("Стадии СБ и спецификация должны составлять учебный комплект.")
+        blankspec=canonical(base,str(pdf.with_name("specification.pdf").relative_to(base)))
+        before=canonical(base,str(step.with_name("blank.step").relative_to(base)))
+        if (blankspec!=pdf.with_name("specification.pdf") or before!=step.with_name("blank.step")
+                or digest(blankspec)!=req["specification_sha256"] or digest(before)!=req["blank_sha256"]):
+            raise ValueError("Связанные спецификация или ранний STEP изменились.")
+        cad=_geometry_process(base,row,lib,cad_python,folder)
+        evidence=audit(pdf,blankspec,req)
+        d,b=folder/"drawing.pdf",folder/"specification.pdf"
+        draw(d,req);spec(b,req)
+        if digest(d)!=evidence["pdf_sha256"] or digest(b)!=evidence["specification_sha256"]:
+            raise ValueError("СБ или спецификация отличаются от повторной сборки.")
+        # Геометрия подтверждена двусторонним B-Rep сравнением с одним учебным телом.
+        return dict(evidence,audit="reopened_stage_pair_and_pdf",cad=cad,
+                    shape_signature="reworked_assembly_fixed_nominal_v1")
     g=_geometry_process(base,row,lib,cad_python,folder)
     candidate=folder/"layout.pdf"
     if kind=="slotted_plate":
