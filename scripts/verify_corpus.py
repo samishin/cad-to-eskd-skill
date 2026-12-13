@@ -8,7 +8,7 @@ import sys
 import tempfile
 
 ROOT=Path(__file__).resolve().parents[1]
-ROUTES={"native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup","stepped_section","bent_section","polar_flange","eccentric_bush","conical_sleeve","dovetail_guide","two_gear_shaft","straight_spline","reworked_assembly"}
+ROUTES={"native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup","stepped_section","bent_section","polar_flange","eccentric_bush","conical_sleeve","dovetail_guide","two_gear_shaft","straight_spline","reworked_assembly","grouped_plate"}
 
 def canonical(base,rel):
     if not isinstance(rel,str) or not rel.strip():
@@ -134,6 +134,22 @@ def _measure_archived(row,base,lib,cad_python,folder):
         # Геометрия подтверждена двусторонним B-Rep сравнением с одним учебным телом.
         return dict(evidence,audit="reopened_stage_pair_and_pdf",cad=cad,
                     shape_signature="reworked_assembly_fixed_nominal_v1")
+    if kind=="grouped_plate":
+        from grouped_plate_sheet import audit,draw
+        req=json.loads(row["requirements"].read_text())
+        step=row["step"]
+        mirror=canonical(base,str(step.with_name("mirror.step").relative_to(base)))
+        if (row["pdf"].parent!=step.parent or mirror!=step.with_name("mirror.step")
+                or digest(mirror)!=req["mirror_sha256"]):
+            raise ValueError("Не подтверждён зеркальный STEP того же комплекта.")
+        cad=_geometry_process(base,row,lib,cad_python,folder)
+        evidence=audit(row["pdf"],cad,req)
+        candidate=folder/"drawing.pdf"
+        draw(candidate,req)
+        if digest(candidate)!=evidence["pdf_sha256"]:
+            raise ValueError("Групповой А2 отличается от повторной сборки.")
+        return dict(evidence,audit="two_reopened_step_and_group_matrix",cad=cad,
+                    shape_signature="grouped_plate_fixed_nominals_v1")
     g=_geometry_process(base,row,lib,cad_python,folder)
     candidate=folder/"layout.pdf"
     if kind=="slotted_plate":
