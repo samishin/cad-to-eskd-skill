@@ -8,7 +8,7 @@ import sys
 import tempfile
 
 ROOT=Path(__file__).resolve().parents[1]
-ROUTES={"native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup","stepped_section","bent_section","polar_flange","eccentric_bush","conical_sleeve","dovetail_guide","two_gear_shaft","straight_spline","reworked_assembly","grouped_plate","inclined_window","honed_sleeve","z_bracket","partial_datum","cz_beam","mmc_shoe","matched_guide","runout_shaft"}
+ROUTES={"native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup","stepped_section","bent_section","polar_flange","eccentric_bush","conical_sleeve","dovetail_guide","two_gear_shaft","straight_spline","reworked_assembly","grouped_plate","inclined_window","honed_sleeve","z_bracket","partial_datum","cz_beam","mmc_shoe","matched_guide","runout_shaft","selective_support"}
 
 def canonical(base,rel):
     if not isinstance(rel,str) or not rel.strip():
@@ -161,6 +161,23 @@ def _measure_archived(row,base,lib,cad_python,folder):
             raise ValueError("Разрез наклонного окна отличается от повторной сборки.")
         return dict(evidence,audit="reopened_inclined_window_and_section",cad=g,
                     shape_signature="inclined_window_fixed_nominal_v1")
+    if kind=="selective_support":
+        from selective_support_sheet import audit,draw,spec
+        req=json.loads(row["requirements"].read_text())
+        pdf,step=row["pdf"],row["step"]
+        if pdf.parent!=step.parent or req.get("manufacturing_release_allowed") is not False:
+            raise ValueError("СБ, STEP и спецификация должны составлять учебный комплект.")
+        bom=canonical(base,str(pdf.with_name("specification.pdf").relative_to(base)))
+        if bom!=pdf.with_name("specification.pdf") or digest(bom)!=req["specification_sha256"]:
+            raise ValueError("Изменилась связанная спецификация.")
+        g=_geometry_process(base,row,lib,cad_python,folder)
+        evidence=audit(pdf,bom,g,req)
+        d,b=folder/"drawing.pdf",folder/"specification.pdf"
+        draw(d,g,req);spec(b,req)
+        if digest(d)!=evidence["pdf_sha256"] or digest(b)!=evidence["specification_sha256"]:
+            raise ValueError("СБ подбора или спецификация не воспроизводятся.")
+        return dict(evidence,audit="reopened_installed_variant_and_linked_bom",cad=g,
+                    shape_signature="selective_support_fixed_variant_v1")
     if kind=="runout_shaft":
         from runout_shaft_sheet import audit,draw
         req=json.loads(row["requirements"].read_text())
