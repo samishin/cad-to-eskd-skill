@@ -8,7 +8,7 @@ import sys
 import tempfile
 
 ROOT=Path(__file__).resolve().parents[1]
-ROUTES={"native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup","stepped_section","bent_section","polar_flange","eccentric_bush","conical_sleeve","dovetail_guide","two_gear_shaft","straight_spline","reworked_assembly","grouped_plate","inclined_window","honed_sleeve","z_bracket","partial_datum","cz_beam","mmc_shoe","matched_guide","runout_shaft","selective_support"}
+ROUTES={"native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup","stepped_section","bent_section","polar_flange","eccentric_bush","conical_sleeve","dovetail_guide","two_gear_shaft","straight_spline","reworked_assembly","grouped_plate","inclined_window","honed_sleeve","z_bracket","partial_datum","cz_beam","mmc_shoe","matched_guide","runout_shaft","selective_support","balanced_rotor"}
 
 def canonical(base,rel):
     if not isinstance(rel,str) or not rel.strip():
@@ -178,6 +178,32 @@ def _measure_archived(row,base,lib,cad_python,folder):
             raise ValueError("СБ подбора или спецификация не воспроизводятся.")
         return dict(evidence,audit="reopened_installed_variant_and_linked_bom",cad=g,
                     shape_signature="selective_support_fixed_variant_v1")
+    if kind=="balanced_rotor":
+        from balanced_rotor_sheet import audit,draw
+        from two_plane_balance import evaluate
+        req=json.loads(row["requirements"].read_text())
+        protocol=canonical(base,str(row["pdf"].with_name("protocol.json").relative_to(base)))
+        if protocol!=row["pdf"].with_name("protocol.json") or digest(protocol)!=req["protocol_sha256"]:
+            raise ValueError("Изменился связанный учебный протокол балансировки.")
+        sample=json.loads(protocol.read_text())
+        if sample.get("synthetic") is not True:
+            raise ValueError("Протокол не объявлен учебным.")
+        outcomes={}
+        for case in sample["cases"]:
+            r=evaluate(req["balance"],case["observation"])
+            if r["status"]!=case["expected"] or r["release_allowed"] is not False:
+                raise ValueError("Решение по учебному вектору изменилось.")
+            outcomes[case["id"]]=r["status"]
+        if len(outcomes)!=4:
+            raise ValueError("Неполный контрольный протокол.")
+        g=_geometry_process(base,row,lib,cad_python,folder)
+        evidence=audit(row["pdf"],g,req)
+        candidate=folder/"drawing.pdf"
+        draw(candidate,g,req)
+        if digest(candidate)!=evidence["pdf_sha256"]:
+            raise ValueError("Лист ротора и плоскости не воспроизводятся.")
+        return dict(evidence,audit="reopened_rotor_two_plane_balance",cad=g,protocol=outcomes,
+                    shape_signature="balanced_rotor_fixed_nominal_v1")
     if kind=="runout_shaft":
         from runout_shaft_sheet import audit,draw
         req=json.loads(row["requirements"].read_text())

@@ -1,0 +1,149 @@
+{
+  "synthetic": true,
+  "cases": [
+    {
+      "id": "opposed_18",
+      "observation": {
+        "designation": "СПУРВ.0038",
+        "revision": "01",
+        "behavior": "rigid",
+        "state_id": "finished_after_balance",
+        "axis_id": "axis_x",
+        "datum_ref": "midpoint_between_working_necks",
+        "phase_ref": "shared_fixture_reference",
+        "source_planes_mm": [
+          -90,
+          90
+        ],
+        "quantity": "residual_unbalance_vector",
+        "unit": "g_mm",
+        "error_kind": "bounded_vector_norm",
+        "setup_ref": "Учебная зарегистрированная установка",
+        "error_ref": "Учебная граница 0,5 г·мм",
+        "errors_g_mm": [
+          0.5,
+          0.5
+        ],
+        "vectors_g_mm": [
+          [
+            18,
+            0
+          ],
+          [
+            -18,
+            0
+          ]
+        ]
+      },
+      "expected": "outside_limit"
+    },
+    {
+      "id": "aligned_18",
+      "observation": {
+        "designation": "СПУРВ.0038",
+        "revision": "01",
+        "behavior": "rigid",
+        "state_id": "finished_after_balance",
+        "axis_id": "axis_x",
+        "datum_ref": "midpoint_between_working_necks",
+        "phase_ref": "shared_fixture_reference",
+        "source_planes_mm": [
+          -90,
+          90
+        ],
+        "quantity": "residual_unbalance_vector",
+        "unit": "g_mm",
+        "error_kind": "bounded_vector_norm",
+        "setup_ref": "Учебная зарегистрированная установка",
+        "error_ref": "Учебная граница 0,5 г·мм",
+        "errors_g_mm": [
+          0.5,
+          0.5
+        ],
+        "vectors_g_mm": [
+          [
+            18,
+            0
+          ],
+          [
+            18,
+            0
+          ]
+        ]
+      },
+      "expected": "within_limit"
+    },
+    {
+      "id": "opposed_12",
+      "observation": {
+        "designation": "СПУРВ.0038",
+        "revision": "01",
+        "behavior": "rigid",
+        "state_id": "finished_after_balance",
+        "axis_id": "axis_x",
+        "datum_ref": "midpoint_between_working_necks",
+        "phase_ref": "shared_fixture_reference",
+        "source_planes_mm": [
+          -90,
+          90
+        ],
+        "quantity": "residual_unbalance_vector",
+        "unit": "g_mm",
+        "error_kind": "bounded_vector_norm",
+        "setup_ref": "Учебная зарегистрированная установка",
+        "error_ref": "Учебная граница 0,5 г·мм",
+        "errors_g_mm": [
+          0.5,
+          0.5
+        ],
+        "vectors_g_mm": [
+          [
+            12,
+            0
+          ],
+          [
+            -12,
+            0
+          ]
+        ]
+      },
+      "expected": "within_limit"
+    },
+    {
+      "id": "opposed_13",
+      "observation": {
+        "designation": "СПУРВ.0038",
+        "revision": "01",
+        "behavior": "rigid",
+        "state_id": "finished_after_balance",
+        "axis_id": "axis_x",
+        "datum_ref": "midpoint_between_working_necks",
+        "phase_ref": "shared_fixture_reference",
+        "source_planes_mm": [
+          -90,
+          90
+        ],
+        "quantity": "residual_unbalance_vector",
+        "unit": "g_mm",
+        "error_kind": "bounded_vector_norm",
+        "setup_ref": "Учебная зарегистрированная установка",
+        "error_ref": "Учебная граница 0,5 г·мм",
+        "errors_g_mm": [
+          0.5,
+          0.5
+        ],
+        "vectors_g_mm": [
+          [
+            13,
+            0
+          ],
+          [
+            -13,
+            0
+          ]
+        ]
+      },
+      "expected": "inconclusive"
+    }
+  ]
+}
