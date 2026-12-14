@@ -8,7 +8,7 @@ import sys
 import tempfile
 
 ROOT=Path(__file__).resolve().parents[1]
-ROUTES={"native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup","stepped_section","bent_section","polar_flange","eccentric_bush","conical_sleeve","dovetail_guide","two_gear_shaft","straight_spline","reworked_assembly","grouped_plate","inclined_window","honed_sleeve","z_bracket","partial_datum","cz_beam","mmc_shoe","matched_guide","runout_shaft","selective_support","balanced_rotor"}
+ROUTES={"native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup","stepped_section","bent_section","polar_flange","eccentric_bush","conical_sleeve","dovetail_guide","two_gear_shaft","straight_spline","reworked_assembly","grouped_plate","inclined_window","honed_sleeve","z_bracket","partial_datum","cz_beam","mmc_shoe","matched_guide","runout_shaft","selective_support","balanced_rotor","seal_journal"}
 
 def canonical(base,rel):
     if not isinstance(rel,str) or not rel.strip():
@@ -204,6 +204,32 @@ def _measure_archived(row,base,lib,cad_python,folder):
             raise ValueError("Лист ротора и плоскости не воспроизводятся.")
         return dict(evidence,audit="reopened_rotor_two_plane_balance",cad=g,protocol=outcomes,
                     shape_signature="balanced_rotor_fixed_nominal_v1")
+    if kind=="seal_journal":
+        from seal_journal_measure import evaluate
+        from seal_journal_sheet import audit,draw
+        req=json.loads(row["requirements"].read_text())
+        pdf,step=row["pdf"],row["step"]
+        protocol=canonical(base,str(pdf.with_name("protocol.json").relative_to(base)))
+        if pdf.parent!=step.parent or protocol!=pdf.with_name("protocol.json") or digest(protocol)!=req["protocol_sha256"]:
+            raise ValueError("Не подтверждён протокол макроследа той же ревизии.")
+        data=json.loads(protocol.read_text())
+        expected={"rings":"within","positive":"outside","negative":"outside","partial":"not_established"}
+        if data.get("synthetic") is not True or [c["id"] for c in data["cases"]]!=list(expected):
+            raise ValueError("Неполный учебный протокол макроследа.")
+        outcomes={}
+        for case in data["cases"]:
+            r=evaluate(case["observation"])
+            if r["status"]!=case["expected"] or r["status"]!=expected[case["id"]] or r["release_allowed"] is not False:
+                raise ValueError("Изменился результат оценки макроследа.")
+            outcomes[case["id"]]=r
+        g=_geometry_process(base,row,lib,cad_python,folder)
+        evidence=audit(pdf,g,req)
+        candidate=folder/"drawing.pdf"
+        draw(candidate,g,req)
+        if digest(candidate)!=evidence["pdf_sha256"]:
+            raise ValueError("А3 вала под манжету не воспроизводится.")
+        return dict(evidence,audit="reopened_seal_journal_and_separate_synthetic_lead_map",
+                    shape_signature="seal_journal_fixed_nominal_v1",cad=g,protocol=outcomes)
     if kind=="runout_shaft":
         from runout_shaft_sheet import audit,draw
         req=json.loads(row["requirements"].read_text())
