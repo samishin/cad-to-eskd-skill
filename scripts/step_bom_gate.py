@@ -30,10 +30,23 @@ def string(w):
         raise ValueError(f"Expected STEP string, got {w}")
     return w[1:-1].replace("''","'").strip()
 
+# Только наблюдаемые маркеры. DOCUMENT_FILE может указывать на документ, не на геометрию.
+# Следовательно, результат не используется как список загружаемых деталей.
+STEP_STRING_OR_COMMENT=re.compile(r"'(?:[^']|'')*'|/\*[\s\S]*?\*/")
+EXTERNAL_MARKERS=re.compile(
+    r"#\d+\s*=\s*(DOCUMENT_FILE|APPLIED_EXTERNAL_IDENTIFICATION_ASSIGNMENT|EXTERNAL_SOURCE)\s*\(",
+    re.I,
+)
+
+
+def external_markers(text):
+    return sorted({m.upper() for m in EXTERNAL_MARKERS.findall(STEP_STRING_OR_COMMENT.sub(" ",text))})
+
+
 def semantics(text,root_name):
     if not text.lstrip().startswith("ISO-10303-21;"):
         raise ValueError("Expected STEP Part 21, not a document or download pointer")
-    if not re.search(r"FILE_SCHEMA\s*\(\(\s*'(?:AUTOMOTIVE_DESIGN(?:_CC2)?|CONFIG_CONTROL_DESIGN)'",text,re.I):
+    if not re.search(r"FILE_SCHEMA\s*\(\(\s*'(?:AUTOMOTIVE_DESIGN(?:_CC2| \{ 1 0 10303 214 1 1 1 1 \})?|CONFIG_CONTROL_DESIGN)'",text,re.I):
         raise ValueError("Only the tested AP203/AP214 header spellings are supported")
     entities={}
     for number,typ,arg in ENTITY.findall(text):
@@ -118,13 +131,17 @@ if __name__=="__main__":
     p=cli.parse_args()
     try:
         if p.step.stat().st_size>64*1024*1024:raise ValueError("Input exceeds the tested parser envelope")
-        occurrence=semantics(p.step.read_text(encoding="latin-1"),p.root)
+        text=p.step.read_text(encoding="latin-1")
+        occurrence=semantics(text,p.root)
         documented=read_bom(p.bom,p.sheet)
         rows=compare(occurrence,documented)
         report={"root":p.root,"step_sha256":sha(p.step),"bom_sha256":sha(p.bom),
                 "step_leaf_occurrences":sum(occurrence.values()),"bom_occurrences":sum(documented.values()),
                 "positions_matched_exactly":sum(r["status"]=="match" for r in rows),
                 "reconciled":all(r["status"]=="match" for r in rows),
+                "comparison_scope":"logical_occurrences_only",
+                "geometry_completeness":"not_verified",
+                "possible_external_resource_markers":external_markers(text),
                 "release_allowed":False,"rows":rows}
     except (ValueError,TypeError,KeyError,OSError,ImportError) as e:
         cli.exit(2,"STEP/BOM not reconciled: "+str(e)+"\n")
