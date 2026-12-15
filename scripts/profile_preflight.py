@@ -21,10 +21,45 @@ PROFILES={
     "special":("manual","references/machining-coverage.md",set()),
 }
 
+SLOT_DATUM_MMC_MARKS={"datum_slot_mmc","shared_position_group_mmc"}
+SLOT_DATUM_PLATE={
+    "solid","rectangular_outline","straight_rounded_slot","through_holes",
+    "lower_counterbores","rear_ledge",
+}|SLOT_DATUM_MMC_MARKS
+
+
+def slot_datum_plate_route(feature_set):
+    # Семантические коды добавляет вызывающая сторона после проверки рамки,
+    # не классификатор геометрии, OCR или этот предварительный фильтр.
+    missing=sorted(SLOT_DATUM_PLATE-feature_set)
+    extra=sorted(feature_set-SLOT_DATUM_PLATE)
+    return {
+        "family":"plate","route":"manual" if missing or extra else "reference",
+        "profile_reference":"references/slot-datum-group.md",
+        "unhandled_features":extra,"missing_required_features":missing,
+        "auto_draft_candidate":False,"release_allowed":False,
+        "next_check":(
+            "Сверить общую рамку, обе ячейки Ⓜ и ревизию требований со STEP. "
+            "Различить подтверждённое отсутствие знака и неразборчивую ячейку; "
+            "до уточнения или проверки лишних признаков оставить ручной маршрут."
+            if missing or extra else
+            "Использовать СПУРВ.0040 только как эталон проверки; сверить общую рамку, "
+            "обе ячейки Ⓜ и ревизию требований со STEP. Не генерировать лист этим маршрутом."
+        ),
+    }
+
+
 def route(family,features):
     feature_set=set(features)
     if not family or not feature_set or any(not isinstance(f,str) or not f.strip() for f in features):
         raise ValueError("Укажи семейство и список наблюдаемых признаков.")
+    if family=="plate" and (
+        SLOT_DATUM_MMC_MARKS & feature_set
+        or {"lower_counterbores","rear_ledge"} <= feature_set
+        or ("straight_rounded_slot" in feature_set
+            and {"lower_counterbores","rear_ledge"} & feature_set)
+    ):
+        return slot_datum_plate_route(feature_set)
     status,ref,known=PROFILES.get(family,("manual","references/production-completeness.md",set()))
     if family=="plate" and {"blind_rounded_pocket","pocket_floor_fillet"} <= feature_set:
         status,ref,known=("draft","references/pocket.md",
