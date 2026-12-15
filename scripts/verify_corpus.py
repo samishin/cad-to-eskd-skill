@@ -8,7 +8,7 @@ import sys
 import tempfile
 
 ROOT=Path(__file__).resolve().parents[1]
-ROUTES={"native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup","stepped_section","bent_section","polar_flange","eccentric_bush","conical_sleeve","dovetail_guide","two_gear_shaft","straight_spline","reworked_assembly","grouped_plate","inclined_window","honed_sleeve","z_bracket","partial_datum","cz_beam","mmc_shoe","matched_guide","runout_shaft","selective_support","balanced_rotor","seal_journal"}
+ROUTES={"native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup","stepped_section","bent_section","polar_flange","eccentric_bush","conical_sleeve","dovetail_guide","two_gear_shaft","straight_spline","reworked_assembly","grouped_plate","inclined_window","honed_sleeve","z_bracket","partial_datum","cz_beam","mmc_shoe","matched_guide","runout_shaft","selective_support","balanced_rotor","seal_journal","slot_datum_plate"}
 
 def canonical(base,rel):
     if not isinstance(rel,str) or not rel.strip():
@@ -204,6 +204,22 @@ def _measure_archived(row,base,lib,cad_python,folder):
             raise ValueError("Лист ротора и плоскости не воспроизводятся.")
         return dict(evidence,audit="reopened_rotor_two_plane_balance",cad=g,protocol=outcomes,
                     shape_signature="balanced_rotor_fixed_nominal_v1")
+    if kind=="slot_datum_plate":
+        from slot_datum_plate_sheet import audit,draw
+        from slot_datum_plate_protocol import audit as protocol_audit
+        req=json.loads(row["requirements"].read_text())
+        pdf,step=row["pdf"],row["step"]
+        protocol=canonical(base,str(pdf.with_name("protocol.json").relative_to(base)))
+        if pdf.parent!=step.parent or protocol!=pdf.with_name("protocol.json"):
+            raise ValueError("PLATE_PACKAGE_ASSOCIATION")
+        g=_geometry_process(base,row,lib,cad_python,folder)
+        evidence=audit(pdf,g,req)
+        regenerated=folder/"drawing.pdf"
+        draw(regenerated,g,req)
+        if digest(regenerated)!=evidence["pdf_sha256"]:raise ValueError("PLATE_PDF_REPRODUCIBILITY")
+        return dict(evidence,audit="reopened_slot_and_shared_setup",cad=g,
+                    protocol=protocol_audit(protocol,req),
+                    shape_signature="slot_datum_plate_fixed_nominal_v1")
     if kind=="seal_journal":
         from seal_journal_measure import evaluate
         from seal_journal_sheet import audit,draw

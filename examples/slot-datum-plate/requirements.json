@@ -1,0 +1,82 @@
+{
+  "designation": "СПУРВ.0040",
+  "name": "Плита установочная",
+  "revision": "01",
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "manufacturing_release_allowed": false,
+  "outline_mm": [
+    100,
+    60,
+    16
+  ],
+  "outline_tolerances_mm": [
+    0.2,
+    0.2,
+    0.1
+  ],
+  "ledge_from_rear_mm": [
+    15,
+    0.1
+  ],
+  "ledge_depth_mm": [
+    4,
+    0.1
+  ],
+  "slot_width_mm": [
+    10,
+    0,
+    0.2
+  ],
+  "slot_centres_mm": [
+    42,
+    16,
+    24
+  ],
+  "slot_centre_tolerances_mm": [
+    0.1,
+    0.1,
+    0.1
+  ],
+  "through_hole_size_mm": [
+    8,
+    0,
+    0.2
+  ],
+  "counterbore_mm": [
+    14,
+    0.1,
+    4,
+    0.1
+  ],
+  "counterbore_axes_pos_diameter_mm": 0.1,
+  "group_theoretically_exact_xy_mm": [
+    [
+      20,
+      0
+    ],
+    [
+      80,
+      0
+    ]
+  ],
+  "group_pos_diameter_mm": 0.1,
+  "group_frame": [
+    "позиция",
+    "⌀0,10 Ⓜ",
+    "А",
+    "Б",
+    "В Ⓜ"
+  ],
+  "datums": {
+    "А": "sole_z0",
+    "Б": "x0",
+    "В": "slot_median"
+  },
+  "roughness_ra_um": {
+    "sole": 1.6,
+    "slot_lateral_and_guided_holes": 3.2,
+    "other": 6.3
+  },
+  "step_sha256": "d4666d2f63f71e21eb854fc7082fc9c5de8f75902307ca1aced94a51599dbdc1",
+  "protocol_sha256": "2aa56938ccc4f7b45cc492cfe16f665393b61617f4e2d78f7c21725d5930d363"
+}
