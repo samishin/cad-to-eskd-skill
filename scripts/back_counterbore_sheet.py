@@ -173,8 +173,16 @@ def draw(path,g,req,defect=""):
     s.finish()
 
 
+ANNOTATION_ZONES={
+    "4 скругл. R4 ±0,15":[120,69,178,89],
+    "Б (5:1)":[320,209,370,224],
+    "⌀24 ±0,05":[380,234,414,246],
+}
+
+
 def audit(path,g,req):
     import fitz
+    from pdf_annotation_clearance import inspect
     validate(req)
     with fitz.open(path) as doc:
         if len(doc)!=1:
@@ -218,5 +226,10 @@ def audit(path,g,req):
         ensure((l,yc),(r,yc),"COUNTERBORE_DETAIL_SIDE")
         ensure((l,259),(r,259),"COUNTERBORE_DEPTH_ORIGIN")
         ensure((l,detail_z(cb[4]-9)),(382,333),"COUNTERBORE_ROUGHNESS_TARGET")
+        layout=inspect(p,ANNOTATION_ZONES)
+        failed=[r for r in layout["results"] if r["state"]!="clear_for_checked_strokes"]
+        if failed:
+            raise ValueError(f'COUNTERBORE_PDF_LAYOUT: {failed[0]["label"]} ({failed[0]["state"]})')
     return {"pdf_sha256":sha256(path.read_bytes()).hexdigest(),"page_format":"А2",
-            "counterbore_side":req["counterbore_side"],"manufacturing_release_allowed":False}
+            "counterbore_side":req["counterbore_side"],"annotation_layout_zones":len(ANNOTATION_ZONES),
+            "manufacturing_release_allowed":False}
