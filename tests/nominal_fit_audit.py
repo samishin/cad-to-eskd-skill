@@ -9,8 +9,10 @@ from tempfile import TemporaryDirectory
 scripts = Path(__file__).resolve().parents[1] / "scripts"
 sys.path.insert(0, str(scripts))
 from nominal_fit_audit import audit
+from academic_audit import Gray, local_words, pdf_words, to_words
 from reportlab.pdfgen.canvas import Canvas
 from reportlab.lib.units import mm
+from reportlab.pdfbase.pdfmetrics import stringWidth
 from OCP.BRepBuilderAPI import BRepBuilderAPI_Transform
 from OCP.BRepAdaptor import BRepAdaptor_Surface
 from OCP.BRepAlgoAPI import BRepAlgoAPI_Cut
@@ -31,10 +33,22 @@ with TemporaryDirectory() as work:
     pdf = root / "probe.pdf"
     box = (9, 15, 70, 27)
 
-    def verify(text, **changes):
+    def verify(text, *, mask=None, before=False, gray=0, **changes):
         c = Canvas(str(pdf), pagesize=(100*mm, 50*mm))
         c.setFont("Helvetica", 10)
+        def cover():
+            if mask:
+                c.saveState()
+                c.setFillGray(1)
+                c.rect(*(v * mm for v in mask), stroke=0, fill=1)
+                c.restoreState()
+        if before:
+            cover()
+        c.setFillGray(gray)
         c.drawString(10*mm, 28*mm, text)
+        c.setFillGray(0)
+        if not before:
+            cover()
         c.drawString(10*mm, 9*mm, "Ø4,7625 H7 (+0,012)")  # Исправная надпись вне зоны не маскирует дефект.
         c.save()
         return audit(pdf, box, **(preset | changes))
@@ -59,6 +73,24 @@ with TemporaryDirectory() as work:
                           "--fit", "H7", "--edition", "ГОСТ 2.307-2011"],
                          capture_output=True, text=True, timeout=15)
     assert cli.returncode == 3 and json.loads(cli.stdout) == moved, cli
+
+    label = "Ø4,7625 H7 (+0,012)"
+    entire = (9, 23, 61, 12)
+    start = 10 + stringWidth("Ø4,7625 H7 (", "Helvetica", 10) / mm
+    last_digit = 10 + stringWidth("Ø4,7625 H7 (+0,01", "Helvetica", 10) / mm
+    number = (start, 23, 20, 12)
+    digit = (last_digit, 23, stringWidth("2", "Helvetica", 10) / mm, 12)
+    png = root / "zone.png"
+    for mask in (entire, number, digit):
+        result = verify(label, mask=mask, preview=png if mask == entire else None)
+        assert result["result"] == "unconfirmed" and result["reason"] == "FIT_VISUAL_LATE_PAINT", result
+        assert local_words(to_words(pdf_words(pdf)[0]), box) == label
+        assert (Gray(pdf).ratio(box) == 0) == (mask == entire)
+    assert png.read_bytes().startswith(b"\x89PNG\r\n\x1a\n")
+    assert verify(label, mask=entire, before=True)["result"] == "pass"
+    assert verify(label, mask=(9, 6, 61, 8))["result"] == "pass"
+    assert verify(label, gray=1)["reason"] == "FIT_VISUAL_INK_MISSING"
+    assert Gray(pdf).ratio(box) == 0
 
     hole_axis = gp_Ax2(gp_Pnt(5, 5, 0), gp_Dir(0, 0, 1))
     hole = BRepPrimAPI_MakeCylinder(hole_axis, 4.7625/2, 8).Shape()
@@ -96,4 +128,4 @@ with TemporaryDirectory() as work:
     finally:
         Interface_Static.SetCVal_s("write.step.unit", old)
 
-print("PASS: H7, эквивалентная запись, три разных отказа, два решения приёмки, STEP MM/INCH.")
+print("PASS: H7, эквивалентная запись, три разных отказа, два решения приёмки, маски до/после текста, STEP MM/INCH.")
