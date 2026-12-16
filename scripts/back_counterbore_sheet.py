@@ -157,7 +157,7 @@ def draw(path,g,req,defect=""):
     s.c.setDash()
     vdim((a+30,b+16),(a,b+74),447,"58 ±0,20")
     for v in (18,56):
-        px,py=a+95,b+74-v
+        px,py=a+95+(.7 if defect=="mounting" and v==56 else 0),b+74-v
         circle(px,py,4.5); center((px-7,py),(px+7,py)); center((px,py-7),(px,py+7))
     # Направление взгляда сверху на главном виде.
     s.line((292,52),(292,61),.28); s.arrow(292,61,0,1)
@@ -171,6 +171,42 @@ def draw(path,g,req,defect=""):
     form1(s,designation=req["designation"],name=req["name"],material=req["material"],
           scale="2:1",page_format="А2",revision=req["revision"],auxiliary=False)
     s.finish()
+
+
+def mounting_coverage(page,geometry,req):
+    """Связь фиксированной группы из CAD с действительными окружностями на виде В."""
+    import fitz
+    note_area=fitz.Rect(*(v*U for v in (457,346,586,359)))
+    note=" ".join(page.get_text(clip=note_area).split())
+    expected=("2 отв. ⌀9 ±0,10 сквозные; X от левого торца 95 ±0,15 "
+              "Y от плоскости входа 18 ±0,15 и 56 ±0,15")
+    if note!=expected:
+        raise ValueError("COUNTERBORE_MOUNTING_DIMENSIONS")
+    found=[]
+    for d in page.get_drawings(extended=True):
+        if d["type"]!="s" or d["level"]!=0 or [i[0] for i in d["items"]]!=["c"]*4:
+            continue
+        x0,y0,x1,y1=[q/U for q in d["rect"]]
+        if 453<x0<x1<563 and 260<y0<y1<334:
+            found.append((round((x0+x1)/2,3),round((y0+y1)/2,3),
+                          round(x1-x0,3),round(y1-y0,3)))
+    features=geometry["mounting_through_z"]
+    if len(features)!=2:
+        raise ValueError("COUNTERBORE_MOUNTING_CAD")
+    expected=[]
+    rows=[]
+    for f in features:
+        x,y=f["center_xy_mm"]
+        diameter=f["diameter_mm"]
+        if f["ends_z_mm"]!=[0,72]:
+            raise ValueError("COUNTERBORE_MOUNTING_CAD")
+        expected.append((453+x,334-y,diameter,diameter))
+        rows.append({"feature":f"mount_Z_{x:g}_{y:g}", "view":"В",
+                     "cad_xy_mm":[x,y],"cad_diameter_mm":diameter,
+                     "requirement_diameter_mm_tol":req["mounting_mm_tol"][0]})
+    if sorted(found)!=sorted(expected):
+        raise ValueError("COUNTERBORE_MOUNTING_PROJECTION")
+    return rows
 
 
 ANNOTATION_ZONES={
@@ -226,10 +262,11 @@ def audit(path,g,req):
         ensure((l,yc),(r,yc),"COUNTERBORE_DETAIL_SIDE")
         ensure((l,259),(r,259),"COUNTERBORE_DEPTH_ORIGIN")
         ensure((l,detail_z(cb[4]-9)),(382,333),"COUNTERBORE_ROUGHNESS_TARGET")
+        coverage=mounting_coverage(p,g,req)
         layout=inspect(p,ANNOTATION_ZONES)
         failed=[r for r in layout["results"] if r["state"]!="clear_for_checked_strokes"]
         if failed:
             raise ValueError(f'COUNTERBORE_PDF_LAYOUT: {failed[0]["label"]} ({failed[0]["state"]})')
     return {"pdf_sha256":sha256(path.read_bytes()).hexdigest(),"page_format":"А2",
-            "counterbore_side":req["counterbore_side"],"annotation_layout_zones":len(ANNOTATION_ZONES),
+            "counterbore_side":req["counterbore_side"],"annotation_layout_zones":len(ANNOTATION_ZONES),"feature_coverage":coverage,
             "manufacturing_release_allowed":False}

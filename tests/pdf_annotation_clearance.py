@@ -16,7 +16,8 @@ case=ROOT/"examples/back-counterbore"
 source=case/"drawing.pdf"
 label="4 скругл. R4 ±0,15"
 req=json.loads((case/"requirements.json").read_text())
-geom={"bore_cylinders":[[5.5,0,22,28,39],[12,22,30,28,39]]}
+geom={"bore_cylinders":[[5.5,0,22,28,39],[12,22,30,28,39]],
+      "mounting_through_z":[{"center_xy_mm":[95,y],"diameter_mm":9,"ends_z_mm":[0,72]} for y in (18,56)]}
 
 with fitz.open(source) as doc:
     result=inspect(doc[0],ANNOTATION_ZONES)

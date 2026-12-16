@@ -56,8 +56,12 @@ def audit(path, req):
     shape = solid()
     if shape.cut(s).Volume+s.cut(shape).Volume > 1e-6:
         raise ValueError("COUNTERBORE_FORM")
+    from simple_bore_inventory import confirmed_through_z
+    mounting=confirmed_through_z(s,0,72)
+    if [(a["center_xy_mm"],a["diameter_mm"]) for a in mounting]!=[([95,18],9),([95,56],9)]:
+        raise ValueError("COUNTERBORE_MOUNTING_INVENTORY")
     return {"size_mm": list(section), "volume_mm3": round(s.Volume,8),
-            "bore_cylinders": sorted(cylinders),
+            "bore_cylinders": sorted(cylinders),"mounting_through_z":mounting,
             "manufacturing_release_allowed": False}
 
 

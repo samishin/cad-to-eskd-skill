@@ -25,6 +25,7 @@ assert outcome(54699,30200,22500,2000)==(-1,"clearance_not_guaranteed")
 with TemporaryDirectory() as td:
     for mode,error in (("side","COUNTERBORE_DETAIL_SIDE"),
                        ("depth","COUNTERBORE_DEPTH_ORIGIN"),
+                       ("mounting","COUNTERBORE_MOUNTING_PROJECTION"),
                        ("rough","COUNTERBORE_ROUGHNESS_TARGET")):
         bad=Path(td)/f"{mode}.pdf"
         draw(bad,g,req,mode)
@@ -46,4 +47,4 @@ with TemporaryDirectory() as td:
             assert str(ex)==error,ex
         else:
             raise AssertionError(error)
-print("PASS: три STEP, три PDF и два контрпримера протокола отклонены.")
+print("PASS: три STEP, четыре PDF и два контрпримера протокола отклонены.")
