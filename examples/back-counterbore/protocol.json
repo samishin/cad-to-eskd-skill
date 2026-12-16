@@ -1,0 +1,17 @@
+{
+  "designation": "СПУРВ.0041",
+  "revision": "01",
+  "evidence": "training_plane_intersecting_swing_envelope_only",
+  "source": "https://www.heule.com/media/1747/download/HEULE_Catalogue_EN_3-1_BSF.pdf?v=4#page=5",
+  "tool_example": "BSF-D-1100/050-12.0",
+  "max_exit_um": 30200,
+  "swing_um": 22500,
+  "clearance_um": 2000,
+  "cases": [
+    {"limit_um":58000,"margin_um":3300,"status":"clearance_only"},
+    {"limit_um":51500,"margin_um":-3200,"status":"envelope_not_verified"},
+    {"limit_um":53000,"margin_um":-1700,"status":"clearance_not_guaranteed"},
+    {"limit_um":null,"margin_um":null,"status":"not_verified"}
+  ],
+  "manufacturing_release_allowed": false
+}
