@@ -1,0 +1,69 @@
+{
+  "designation": "СПУРВ.0042",
+  "name": "Плита с отверстиями",
+  "revision": "01",
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "manufacturing_release_allowed": false,
+  "outline_mm": [
+    90,
+    65,
+    20
+  ],
+  "notch_xy_mm": [
+    5,
+    7
+  ],
+  "outline_and_notch_tol_mm": 0.2,
+  "holes": [
+    {
+      "id": "1",
+      "xy_mm": [
+        20,
+        15
+      ],
+      "start_z_mm": 20,
+      "diameter_mm": 8,
+      "end": "blind_flat",
+      "depth_mm": 6
+    },
+    {
+      "id": "2",
+      "xy_mm": [
+        60,
+        15
+      ],
+      "start_z_mm": 20,
+      "diameter_mm": 8,
+      "end": "blind_flat",
+      "depth_mm": 12
+    },
+    {
+      "id": "3",
+      "xy_mm": [
+        20,
+        45
+      ],
+      "start_z_mm": 20,
+      "diameter_mm": 8,
+      "end": "blind_flat",
+      "depth_mm": 12
+    },
+    {
+      "id": "4",
+      "xy_mm": [
+        60,
+        45
+      ],
+      "start_z_mm": 20,
+      "diameter_mm": 8,
+      "end": "blind_flat",
+      "depth_mm": 6
+    }
+  ],
+  "hole_size_xy_and_depth_tol_mm": 0.1,
+  "ra_um": {
+    "hole_walls_and_bottoms": 3.2,
+    "other": 6.3
+  },
+  "step_sha256": "48be31e5bbc05e33fdc3ca8a3159a33c35e0c474b729f0824ff91f0115d7739a"
+}

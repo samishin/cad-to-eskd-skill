@@ -8,7 +8,7 @@ import sys
 import tempfile
 
 ROOT=Path(__file__).resolve().parents[1]
-ROUTES={"native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup","stepped_section","bent_section","polar_flange","eccentric_bush","conical_sleeve","dovetail_guide","two_gear_shaft","straight_spline","reworked_assembly","grouped_plate","inclined_window","honed_sleeve","z_bracket","partial_datum","cz_beam","mmc_shoe","matched_guide","runout_shaft","selective_support","balanced_rotor","seal_journal","slot_datum_plate","back_counterbore"}
+ROUTES={"native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup","stepped_section","bent_section","polar_flange","eccentric_bush","conical_sleeve","dovetail_guide","two_gear_shaft","straight_spline","reworked_assembly","grouped_plate","inclined_window","honed_sleeve","z_bracket","partial_datum","cz_beam","mmc_shoe","matched_guide","runout_shaft","selective_support","balanced_rotor","seal_journal","slot_datum_plate","back_counterbore","blind_depth_plate"}
 
 def canonical(base,rel):
     if not isinstance(rel,str) or not rel.strip():
@@ -237,6 +237,17 @@ def _measure_archived(row,base,lib,cad_python,folder):
         return dict(evidence,audit="reopened_back_counterbore",cad=g,
                     protocol=setup_audit(protocol,req),
                     shape_signature="back_counterbore_fixed_nominal_v1")
+    if kind=="blind_depth_plate":
+        from blind_depth_plate_sheet import audit,draw
+        req=json.loads(row["requirements"].read_text())
+        g=_geometry_process(base,row,lib,cad_python,folder)
+        evidence=audit(row["pdf"],g,req)
+        candidate=folder/"drawing.pdf"
+        draw(candidate,g,req)
+        if digest(candidate)!=evidence["pdf_sha256"]:
+            raise ValueError("DEPTH_PDF_REPRODUCIBILITY")
+        return dict(evidence,audit="reopened_blind_depth_address",cad=g,
+                    shape_signature="blind_depth_plate_fixed_nominal_v1")
     if kind=="seal_journal":
         from seal_journal_measure import evaluate
         from seal_journal_sheet import audit,draw
