@@ -69,8 +69,20 @@ b.cut(Part.makeCylinder(4.5,16,V(44*cos(pi/180),44*sin(pi/180),0))).removeSplitt
     assert abs(88*sin(pi/360)-.767935)<1e-5
 
 assert len(PROFILES)==15
-assert route("flange",["solid","coaxial_hub","single_equal_bolt_circle"])["auto_draft_candidate"]
-assert route("flange",["solid","angled_hole"])["unhandled_features"]==["angled_hole"]
+full=["solid","coaxial_hub","through_bore","single_equal_bolt_circle"]
+r=route("flange",full)
+assert r["route"]=="draft" and r["auto_draft_candidate"]
+assert r["missing_required_features"]==[] and not r["release_allowed"]
+for dropped in full:
+    r=route("flange",[f for f in full if f!=dropped])
+    assert r["route"]=="manual" and not r["auto_draft_candidate"]
+    assert r["missing_required_features"]==[dropped] and not r["release_allowed"]
+r=route("flange",["solid","angled_hole"])
+assert r["route"]=="manual" and r["unhandled_features"]==["angled_hole"]
+assert r["missing_required_features"]==["coaxial_hub","single_equal_bolt_circle","through_bore"]
+cli=subprocess.check_output([sys.executable,str(root/"scripts/profile_preflight.py"),
+                             "flange",*full,"angled_hole"],text=True)
+assert json.loads(cli)["route"]=="manual" and json.loads(cli)["missing_required_features"]==[]
 assert not route("gear",["solid","flank"])["auto_draft_candidate"]
 assert not any(route(f,["solid"])["release_allowed"] for f in PROFILES)
 print("PASS: реальный STEP и А3; подмена массива, неверная ревизия, потерянный допуск, скрытая шероховатость и неверное число отверстий выявлены.")

@@ -83,6 +83,18 @@ def route(family,features):
         status,ref,known=("draft","references/slots.md",
                          {"solid","rectangular_outline","straight_rounded_slot","through_holes","blind_slot","through_slot"})
     residual=sorted(feature_set-known)
+    # Простой фланец без подтверждения обязательных признаков не кандидат.
+    # Эталон двух массивов и остальные профили имеют отдельные границы.
+    if family=="flange" and ref=="references/flange.md":
+        missing=sorted(known-feature_set)
+        return {"family":family,"route":"manual" if missing or residual else status,
+                "profile_reference":ref,"unhandled_features":residual,
+                "missing_required_features":missing,
+                "auto_draft_candidate":not missing and not residual,
+                "release_allowed":False,
+                "next_check":("Подтвердить обязательные признаки и проверить непокрытые."
+                              if missing or residual else
+                              "Проверить реальный STEP и требования перед построением черновика.")}
     return {"family":family,"route":"manual" if residual else status,"profile_reference":ref,
             "unhandled_features":residual,"auto_draft_candidate":status=="draft" and not residual,
             "release_allowed":False,"next_check":"Сверить входной STEP и требования; для неизвестного признака не выдавать лист как полностью размеренный."}
