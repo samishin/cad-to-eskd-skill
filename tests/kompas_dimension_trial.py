@@ -7,9 +7,9 @@ from tempfile import TemporaryDirectory
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
 from kompas_dimension_trial import TARGET_GEOMETRY,evaluate
 
-def verify(support,auto,values,expected,disturb=None):
+def verify(support,auto,values,expected,disturb=None,kind=None):
     rows={name:dict(cad_ab_um=ab,support=support,auto=auto,pdf_um=pdf,
-                    reopened=True,pdf_visible=True)
+                    reopened=True,pdf_visible=True,object_kind=kind)
           for (name,ab),pdf in zip(TARGET_GEOMETRY.items(),values)}
     if disturb:
         name,changes=disturb
@@ -39,6 +39,12 @@ verify("A",True,[8000,8400,8000],"expected_auto_response")
 verify("B",True,[8000,8000,8600],"wrong_auto_support")
 verify("A",False,[8000,8000,8000],"manual_nominal")
 verify("none",None,[8000,8000,8000],"static_not_associative")
+verify("none",True,[8000,8000,8000],"coordinate_auto_without_model_support",kind="dimension")
+verify("none",True,[8000,8000,8000],"not_verified")
+verify("none",True,[8000,8000,8000],"not_verified",kind="text")
+verify("none",True,[8000,8000,8000],"not_verified",("only_a",{"support":None}),kind="dimension")
+verify("none",True,[8000,8400,8000],"inconsistent_response",kind="dimension")
+verify("none",None,[8000,8000,8000],"not_verified",kind="dimension")
 verify("A",True,[8000,8000,8000],"inconsistent_response")
 verify("A",True,[8000,8400,8000],"not_verified",("only_a",{"cad_ab_um":[8400,8600]}))
 verify("A",True,[8000,8400,8000],"not_verified",("only_b",{"pdf_visible":False}))

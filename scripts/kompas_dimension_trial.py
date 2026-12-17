@@ -36,7 +36,13 @@ def evaluate(report):
     support=[cases[n].get("support") for n in CASES]
     auto=[cases[n].get("auto") for n in CASES]
     extra={"source":source,"pdf_um":values,"support":support,"auto":auto}
-    if values==[8000]*3 and support==["none"]*3 and auto==[None]*3:
+    kinds=[cases[n].get("object_kind") for n in CASES]
+    if support==["none"]*3 and auto==[True]*3 and kinds==["dimension"]*3:
+        if values==[8000]*3:
+            return result("coordinate_auto_without_model_support",object_kind=kinds,**extra)
+        return result("inconsistent_response",object_kind=kinds,**extra)
+    if (values==[8000]*3 and support==["none"]*3 and auto==[None]*3
+            and kinds in ([None]*3,["text"]*3)):
         return result("static_not_associative",**extra)
     if any(s not in ("A","B") or type(a) is not bool for s,a in zip(support,auto)):
         return result("not_verified",reason="support_or_auto_unknown",**extra)
