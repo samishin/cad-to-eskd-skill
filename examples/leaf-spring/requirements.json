@@ -1,0 +1,60 @@
+{
+  "designation": "СПУРВ.0046",
+  "revision": "01",
+  "name": "Пружина пластинчатая",
+  "source": "Авторское учебное задание: проверка схемы и диаграммы",
+  "manufacturing_release_allowed": false,
+  "step_sha256": "4d7d78f0f3ffee4bb8f8d0e1cd938ac50a415baad6d5a2129ccca2ca78ab9390",
+  "material": null,
+  "roughness": null,
+  "geometric_tolerances": null,
+  "resource": null,
+  "geometry": {
+    "length_mm": 110,
+    "width_mm": 24,
+    "thickness_mm": 1.6,
+    "rise_mm": 8,
+    "radius_centerline_mm": 14,
+    "transition_begin_x_mm": 33,
+    "ramp_angle_deg": 30,
+    "holes_mm": [
+      [
+        9,
+        -6,
+        4
+      ],
+      [
+        19,
+        6,
+        4
+      ]
+    ]
+  },
+  "scheme_ref": "схема 1",
+  "diagram_ref": "диаграмма 1",
+  "clamp_x_um": 25000,
+  "load_x_um": 95000,
+  "probe_x_um": 95000,
+  "direction": "negative_y",
+  "cad_axes_of_test": [
+    "+X",
+    "+Z",
+    "−Y"
+  ],
+  "points": [
+    {
+      "deflection_um": 500,
+      "force_mn": [
+        11000,
+        13000
+      ]
+    },
+    {
+      "deflection_um": 1000,
+      "force_mn": [
+        22500,
+        25500
+      ]
+    }
+  ]
+}
