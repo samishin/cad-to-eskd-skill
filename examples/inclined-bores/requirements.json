@@ -1,0 +1,49 @@
+{
+  "designation": "СПУРВ.0045",
+  "revision": "01",
+  "name": "Плита с отверстиями",
+  "source": "Авторское учебное задание",
+  "manufacturing_release_allowed": false,
+  "step_sha256": "759258300b460ef682f0581688852cc4653bd829239de119e9728e5d47e98878",
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "size_mm_tol": [
+    [
+      80,
+      0.1
+    ],
+    [
+      60,
+      0.1
+    ],
+    [
+      12,
+      0.05
+    ]
+  ],
+  "bore_mm_tol": [
+    10,
+    0.03
+  ],
+  "centers_mm_tol": [
+    [
+      20,
+      15
+    ],
+    [
+      60,
+      45
+    ]
+  ],
+  "center_tol": 0.1,
+  "angle_deg_tol": [
+    30,
+    0.5
+  ],
+  "axis_plane": "XZ",
+  "directions": [
+    1,
+    -1
+  ],
+  "roughness_general_um": 6.3,
+  "roughness_bores_um": 1.6
+}

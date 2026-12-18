@@ -26,6 +26,7 @@
 | [`verify_corpus.py`](../scripts/verify_corpus.py) | Реестр → проверка пути и SHA-256, привязки требований, профильного CAD/PDF, где предусмотрено, повторной генерации и протокола → JSON по всему корпусу |
 | [`feature_coverage_gate.py`](../scripts/feature_coverage_gate.py) | Ведомость элементов и связей → адресная сверка доказательств STEP/PDF, той же ревизии и байтов → список пропусков или подмен; не распознаёт геометрию |
 | [`cross_channel_geometry.py`](../scripts/cross_channel_geometry.py) · [`cross_channel_sheet.py`](../scripts/cross_channel_sheet.py) | Эталон гидроблока: связность пустот из STEP, сравнение всей формы; отдельные контуры разрезов и адресная сверка ячеек в итоговом PDF |
+| [`inclined_bores_geometry.py`](../scripts/inclined_bores_geometry.py) · [`inclined_bores_sheet.py`](../scripts/inclined_bores_sheet.py) | Эталон разнонаправленных отверстий: адрес оси, поперечные сечения цилиндрической стенки, проверка двух разрезов в PDF |
 | [`linear_chain.py`](../scripts/linear_chain.py), [`blind_tap_clearance.py`](../scripts/blind_tap_clearance.py), [`bar_capacity.py`](../scripts/bar_capacity.py) | Явно заданные исходные данные → расчёт отдельного инженерного вопроса; не универсальный план обработки и не право выпуска |
 | [`tests/back_counterbore.py`](../tests/back_counterbore.py) | Хороший и намеренно изменённые комплекты → проверка, что скилл отличает содержательную ошибку от простой порчи файла |
 
