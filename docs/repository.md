@@ -24,6 +24,7 @@
 | `*_audit.py` и `audit()` внутри профиля | Конечный файл → результат сверки доступных свойств: от размеров страницы до связи выноски с контуром |
 | [`check_bundle.py`](../scripts/check_bundle.py) | Один переносимый набор из пяти контрольных комплектов → короткое подтверждение сохранённых работ и блокировок |
 | [`verify_corpus.py`](../scripts/verify_corpus.py) | Реестр → проверка пути и SHA-256, привязки требований, профильного CAD/PDF, где предусмотрено, повторной генерации и протокола → JSON по всему корпусу |
+| [`cross_channel_geometry.py`](../scripts/cross_channel_geometry.py) · [`cross_channel_sheet.py`](../scripts/cross_channel_sheet.py) | Эталон гидроблока: связность пустот из STEP, сравнение всей формы; отдельные контуры разрезов и адресная сверка ячеек в итоговом PDF |
 | [`linear_chain.py`](../scripts/linear_chain.py), [`blind_tap_clearance.py`](../scripts/blind_tap_clearance.py), [`bar_capacity.py`](../scripts/bar_capacity.py) | Явно заданные исходные данные → расчёт отдельного инженерного вопроса; не универсальный план обработки и не право выпуска |
 | [`tests/back_counterbore.py`](../tests/back_counterbore.py) | Хороший и намеренно изменённые комплекты → проверка, что скилл отличает содержательную ошибку от простой порчи файла |
 
