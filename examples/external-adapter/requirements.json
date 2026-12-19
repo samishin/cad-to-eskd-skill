@@ -1,0 +1,63 @@
+{
+  "source": "OpenAMRobot 2.0 rev23 / Botshare Ltd / MEC-004 J",
+  "commit": "00381494630dd5dd376c02b277d33ac600e379d1",
+  "source_sha256": {
+    "adapter.pdf": "58e3d3bfc3002aa7a896d96456fa6d52c2a7737dedcf27ba7873ce62c4556a33",
+    "adapter.step": "26ba3825d0257e37fc90972d43f28ce7832bf9ebbeee27c880dab01a9ff396e6"
+  },
+  "release_allowed": false,
+  "unverified": [
+    "Applicable ISO editions",
+    "Meaning and inspection setup for the position allowance",
+    "Individual B/C mapping and inspection setup not confirmed",
+    "Ra not specified"
+  ],
+  "requirements": {
+    "286": {
+      "id": "TABLE_SCOPE",
+      "text": "1. Сочетания X и Z в каждой строке задают все отверстия этой группы."
+    },
+    "294": {
+      "id": "COUNTERSINK",
+      "source": "FEATURES, both dia 9 rows; NOTES 2",
+      "text": "2. Зенковки групп 3 и 4: ⌀17,5, угол 90°. Сторона указана в таблице."
+    },
+    "302": {
+      "id": "GENERAL_TOLERANCE",
+      "source": "NOTES 2: General tolerances ISO 2768-mK. Hole positions within one pattern +/-0.1.",
+      "text": "3. По исходнику: ISO 2768-mK. Положение отверстий в пределах одного массива: ±0,1."
+    },
+    "310": {
+      "id": "EDGES",
+      "source": "NOTES 2",
+      "text": "4. По исходнику: заусенцы удалить; притупление 0,2–0,4. Ra не задана."
+    },
+    "323": {
+      "id": "ATTRIBUTION",
+      "text": "5. OpenAMRobot / Botshare Ltd, MEC-004 J, rev23. Изменено 19.12.2026: компоновка и оформление."
+    },
+    "331": {
+      "id": "RELEASE_GUARD",
+      "text": "6. Адаптация оформления. Не заменяет оригинал и не разрешает изготовление."
+    },
+    "339": {
+      "id": "SOURCE_DATUM_A",
+      "source": "NOTES 3; verified by alignment of four Ø17.5 countersink mouths",
+      "text": "7. Исходная база A: широкая лицевая грань. Назначение кромок B/C требует уточнения."
+    }
+  },
+  "source_datums": {
+    "A": {
+      "plane": "+Y",
+      "y_mm": 834,
+      "relation": "Верхняя широкая грань исходного вида; лицевая грань на А2"
+    },
+    "B_C": "Две наружные кромки, сходящиеся у заднего левого угла; распределение B/C по отдельным кромкам и метод измерения не подтверждены"
+  },
+  "step_sha256": "26ba3825d0257e37fc90972d43f28ce7832bf9ebbeee27c880dab01a9ff396e6",
+  "designation": "СПУРВ.0047",
+  "source_files": {
+    "step": "mechanical/cad/OpenAMRobot_2.0_rev23/04_Aluminium_plates/MEC-004_rev_J_adapter_plate.step",
+    "pdf": "mechanical/cad/OpenAMRobot_2.0_rev23/07_Drawings_and_DXF/MEC-004_rev_J_adapter_plate.pdf"
+  }
+}
