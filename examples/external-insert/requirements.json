@@ -1,0 +1,148 @@
+{
+  "designation": "СПУРВ.0049",
+  "release_allowed": false,
+  "step_sha256": "a54723c6a39ada0b247771fc0616796cef803fba56f1c356a6212da18bce9e8e",
+  "upstream": {
+    "commit": "00381494630dd5dd376c02b277d33ac600e379d1",
+    "source_id": "MEC-022 D",
+    "prefix": "mechanical/cad/OpenAMRobot_2.0_rev23/",
+    "drawing": [
+      "07_Drawings_and_DXF/MEC-022_rev_D_arch_backing_plate.pdf",
+      "17d4a487a037afeaf0588decedd75ab3c94adae5cff4d019153366f1293f8831"
+    ],
+    "bom": [
+      "06_BOM/OpenAMRobot_2.0_mechanical_BOM_rev3.0.xlsx",
+      "ad97fd19c93ae3fb65ba7952dd87b80460276f990af53aad390034e67d7c8854",
+      "Aluminium and profile:4; Fasteners:45,70; Rivet nuts and inserts:15"
+    ],
+    "manifest": [
+      "01_Full_assembly/Body_manifest_variant_A_and_B_rev23.csv",
+      "bb9089ee6442bb918b07be7472cab927153d4bcbc017cc1e300ab8dff3962cfa"
+    ]
+  },
+  "groups": {
+    "plain_cad_for_thread": {
+      "design": "M3–6H",
+      "diameter": 2.5,
+      "axes": [
+        [
+          -80.0,
+          -60.0
+        ],
+        [
+          -80.0,
+          60.0
+        ],
+        [
+          80.0,
+          -60.0
+        ],
+        [
+          80.0,
+          60.0
+        ]
+      ]
+    },
+    "wire_insert": {
+      "design": "M8 × 1,25, 1d",
+      "length": 8,
+      "diameter": 8.3,
+      "installer": "assembly",
+      "axes": [
+        [
+          -60.0,
+          -50.0
+        ],
+        [
+          -60.0,
+          50.0
+        ],
+        [
+          60.0,
+          -50.0
+        ],
+        [
+          60.0,
+          50.0
+        ]
+      ]
+    }
+  },
+  "insert_envelopes": [
+    {
+      "xz": [
+        -60.0,
+        -50.0
+      ],
+      "y": [
+        282.5,
+        290.5
+      ],
+      "variants": [
+        1,
+        1
+      ]
+    },
+    {
+      "xz": [
+        -60.0,
+        50.0
+      ],
+      "y": [
+        282.5,
+        290.5
+      ],
+      "variants": [
+        1,
+        1
+      ]
+    },
+    {
+      "xz": [
+        60.0,
+        -50.0
+      ],
+      "y": [
+        282.5,
+        290.5
+      ],
+      "variants": [
+        1,
+        1
+      ]
+    },
+    {
+      "xz": [
+        60.0,
+        50.0
+      ],
+      "y": [
+        282.5,
+        290.5
+      ],
+      "variants": [
+        1,
+        1
+      ]
+    }
+  ],
+  "plate_y": [
+    282,
+    292
+  ],
+  "unknown": [
+    "special receiving thread",
+    "Ra",
+    "inspection datums B/C",
+    "deburring applicability to existing bevels"
+  ],
+  "notes": {
+    "321": "1. Группа 1: четыре сквозных M3–6H по исходнику; в STEP представлены цилиндры ⌀2,5.",
+    "329": "2. Группа 2: четыре сквозных ⌀8,3 под отдельные проволочные вставки M8 × 1,25, 1d.",
+    "337": "3. Вставки устанавливает сборщик. На схеме только положение в сборочной модели, не допуски.",
+    "345": "4. В STEP четыре скоса 1 × 45°; общее притупление 0,2–0,4 по исходнику. Область применения уточнить.",
+    "353": "5. ISO 2768-mK по исходнику; ±0,1 в пределах одного массива. Ra и спецрезьба не подтверждены.",
+    "365": "6. OpenAMRobot / Botshare Ltd, MEC-022 D, rev23. Изменено 19.12.2026: оформление и схемы.",
+    "373": "7. Не заменяет оригинал и не разрешает изготовление."
+  }
+}
