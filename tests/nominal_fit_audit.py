@@ -74,6 +74,30 @@ with TemporaryDirectory() as work:
                          capture_output=True, text=True, timeout=15)
     assert cli.returncode == 3 and json.loads(cli.stdout) == moved, cli
 
+    # При выходе за интервал проверенной строки не переносить +0,012 в отчёт.
+    for value in ("6,001", "0", "3,000", "10,001"):
+        for explicit in ("", " (+0,012)", " (+0,015)"):
+            crossed = verify(f"Ø{value} H7{explicit}", nominal_mm="4.7600")
+            assert crossed == {
+                "result": "fail",
+                "reason": "FIT_LIMITS_SHIFTED",
+                "approved_limits_mm": ["4.7600", "4.7720"],
+                "field_limits_mm": None,
+                "printed_nominal_mm": value.replace(",", "."),
+                "field_limits_reason": "FIT_PRINTED_NOMINAL_OUTSIDE_VERIFIED_INTERVAL",
+            }, crossed
+    assert verify("Ø6,001 H7 (+0,015)", nominal_mm="6.001")["reason"] == "FIT_PROFILE_UNSUPPORTED"
+    for value, limits in (("3,001", ["3.001", "3.013"]), ("6,000", ["6.000", "6.012"])):
+        edge = verify(f"Ø{value} H7 (+0,012)", nominal_mm="4.7600")
+        assert edge["reason"] == "FIT_LIMITS_SHIFTED" and edge["field_limits_mm"] == limits, edge
+
+    crossed = verify("Ø6,001 H7 (+0,015)", nominal_mm="4.7600")
+    cli = subprocess.run([sys.executable, str(scripts / "nominal_fit_audit.py"), str(pdf),
+                          "--box", "9", "15", "70", "27", "--nominal", "4.7600",
+                          "--fit", "H7", "--edition", "ГОСТ 2.307-2011"],
+                         capture_output=True, text=True, timeout=15)
+    assert cli.returncode == 3 and json.loads(cli.stdout) == crossed, cli
+
     label = "Ø4,7625 H7 (+0,012)"
     entire = (9, 23, 61, 12)
     start = 10 + stringWidth("Ø4,7625 H7 (", "Helvetica", 10) / mm

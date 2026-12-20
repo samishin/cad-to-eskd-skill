@@ -14,6 +14,8 @@ _LABEL = re.compile(
 # ГОСТ 25347-2013, табл. 6; отсутствие именно этих номиналов в рядах ГОСТ 6636-69 проверено.
 _NOMINALS = {Decimal("4.7625"), Decimal("4.7600")}
 _LOWER, _UPPER = Decimal("0"), Decimal("0.012")
+# Только проверенная строка H7: свыше 3 до 6 мм включительно.
+_ROW_START, _ROW_END = Decimal("3"), Decimal("6")
 
 
 def _number(text):
@@ -84,9 +86,13 @@ def audit(pdf, box, *, nominal_mm, fit, edition, preview=None):
         return {"result": "fail", "reason": "FIT_FIELD_DIFFERS"}
     actual = _number(m["nominal"])
     expected = [approved + _LOWER, approved + _UPPER]
+    result = {"approved_limits_mm": [format(x, "f") for x in expected]}
+    if not _ROW_START < actual <= _ROW_END:
+        return {"result": "fail", "reason": "FIT_LIMITS_SHIFTED", **result,
+                "field_limits_mm": None, "printed_nominal_mm": format(actual, "f"),
+                "field_limits_reason": "FIT_PRINTED_NOMINAL_OUTSIDE_VERIFIED_INTERVAL"}
     printed = [actual + _LOWER, actual + _UPPER]
-    result = {"approved_limits_mm": [format(x, "f") for x in expected],
-              "field_limits_mm": [format(x, "f") for x in printed]}
+    result["field_limits_mm"] = [format(x, "f") for x in printed]
     if printed != expected:
         return {"result": "fail", "reason": "FIT_LIMITS_SHIFTED", **result}
     if m["upper"] is None:
