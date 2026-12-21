@@ -8,7 +8,7 @@ import sys
 import tempfile
 
 ROOT=Path(__file__).resolve().parents[1]
-ROUTES={"native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup","stepped_section","bent_section","polar_flange","eccentric_bush","conical_sleeve","dovetail_guide","two_gear_shaft","straight_spline","reworked_assembly","grouped_plate","inclined_window","honed_sleeve","z_bracket","partial_datum","cz_beam","mmc_shoe","matched_guide","runout_shaft","selective_support","balanced_rotor","seal_journal","slot_datum_plate","back_counterbore","blind_depth_plate","indexed_flats","cross_channel","inclined_bores","leaf_spring","external_adapter","external_upright","external_insert","keyed_ring","split_instrument_holder"}
+ROUTES={"native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup","stepped_section","bent_section","polar_flange","eccentric_bush","conical_sleeve","dovetail_guide","two_gear_shaft","straight_spline","reworked_assembly","grouped_plate","inclined_window","honed_sleeve","z_bracket","partial_datum","cz_beam","mmc_shoe","matched_guide","runout_shaft","selective_support","balanced_rotor","seal_journal","slot_datum_plate","back_counterbore","blind_depth_plate","indexed_flats","cross_channel","inclined_bores","leaf_spring","external_adapter","external_upright","external_insert","keyed_ring","split_instrument_holder","opposite_cones"}
 
 def canonical(base,rel):
     if not isinstance(rel,str) or not rel.strip():
@@ -281,6 +281,17 @@ def _measure_archived(row,base,lib,cad_python,folder):
             raise ValueError("INCLINED_PDF_REPRODUCIBILITY")
         return dict(evidence,audit="reopened_inclined_bore_addresses_and_geometry",cad=g,
                     shape_signature="inclined_bores_fixed_nominal_v1")
+    if kind=="opposite_cones":
+        from opposite_cones_sheet import audit,draw
+        req=json.loads(row["requirements"].read_text())
+        g=_geometry_process(base,row,lib,cad_python,folder)
+        evidence=audit(row["pdf"],g,req)
+        candidate=folder/"drawing.pdf"
+        draw(candidate,g,req)
+        if digest(candidate)!=evidence["pdf_sha256"]:
+            raise ValueError("CONE_PDF_REPRODUCIBILITY")
+        sig=sha256(json.dumps([g["volume"],g["features"]],sort_keys=True).encode()).hexdigest()
+        return dict(evidence,audit="reopened_opposite_face_cones",shape_signature=sig)
     if kind=="split_instrument_holder":
         from split_instrument_holder_sheet import audit,draw
         req=json.loads(row["requirements"].read_text())
