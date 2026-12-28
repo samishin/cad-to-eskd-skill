@@ -97,6 +97,10 @@ def check_pdf(path,s,geo=None):
   vds=[(157,112,144),(180,100,156),(405,116,140),(240,104,152),(348,110,146),(194,111,145)]
   for x,a,b in vds:
    assert exact((x,a),(x,b),thin);arrow((x,a),(0,-1));arrow((x,b),(0,1))
+  # Exact selected vertical deviation baselines in physical paper mm.
+  jt={''.join(chr(c[0]) for c in tr['chars']):tr for tr in p.get_texttrace()}
+  jup,jlo=jt['+0,02'],jt['-0,03'];ux,uy=[v/U for v in jup['chars'][0][2]];lx,ly=[v/U for v in jlo['chars'][0][2]]
+  assert abs(lx-ux-3.95)<.02 and abs(uy-ly)<.02,'stacked deviation physical baseline spacing'
   # Fixed-address glyph fields (incl. stacked deviations) on six vertical
   # dimensions. Independently derive exclusion intervals from exported
   # text extents, compare actual stroke geometry and unchanged complement.

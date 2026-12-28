@@ -1,0 +1,294 @@
+{
+  "status": "pass",
+  "designation": "СПУРВ.0334",
+  "cad": {
+    "faces": 15,
+    "actual_cylinders": [
+      [
+        2.5,
+        [
+          39.0,
+          -2.0,
+          7.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        172.78759594742726,
+        [
+          -14.0,
+          -3.0
+        ]
+      ],
+      [
+        20.0,
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        1674.9736532552804,
+        [
+          -20.0,
+          20.0
+        ]
+      ],
+      [
+        32.0,
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        2279.1546245668483,
+        [
+          -32.0,
+          32.0
+        ]
+      ],
+      [
+        5.0,
+        [
+          39.0,
+          18.0,
+          7.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        125.66370614358345,
+        [
+          13.0,
+          17.0
+        ]
+      ],
+      [
+        3.0,
+        [
+          39.0,
+          18.0,
+          7.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        188.49555921537515,
+        [
+          3.0,
+          13.0
+        ]
+      ]
+    ],
+    "analytic_volume_mm3": 32879.56288278277,
+    "imported_volume_mm3": 32879.56288278231,
+    "actual_material_void_witnesses": {
+      "void": 5615,
+      "material": 4143
+    },
+    "actual_normal_and_end_witnesses": 394,
+    "actual_sections": [
+      {
+        "material_islands": 3,
+        "boundary_loop_count": 3,
+        "actual_material_areas_mm2": [
+          48.0,
+          48.0,
+          169.0
+        ],
+        "analytic_mm2": [
+          48,
+          48,
+          169
+        ]
+      },
+      {
+        "material_islands": 2,
+        "boundary_loop_count": 3,
+        "actual_material_areas_mm2": [
+          210.52964092835063,
+          366.27829090905055
+        ],
+        "analytic_mm2": [
+          210.52964092835063,
+          366.2575918857338
+        ]
+      },
+      {
+        "material_islands": 2,
+        "boundary_loop_count": 3,
+        "actual_material_areas_mm2": [
+          177.14989585770368,
+          409.7615011113311
+        ],
+        "analytic_mm2": [
+          177.14989585770368,
+          409.74080699753677
+        ]
+      }
+    ]
+  },
+  "pdf": {
+    "actual_native_segments": [
+      583,
+      1419,
+      932,
+      537,
+      598,
+      542
+    ],
+    "physical_contour_probe_count": 7001,
+    "actual_dimension_text_count": 45,
+    "actual_2_to_1_projection_mappings": 6,
+    "physical_axis_segments": 69,
+    "actual_rear_only_witnesses": [
+      1391,
+      774,
+      1080
+    ],
+    "actual_hatch_witnesses": [
+      {
+        "sample_counts": [
+          376,
+          133
+        ],
+        "ratios": [
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "sample_counts": [
+          339,
+          437
+        ],
+        "ratios": [
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "sample_counts": [
+          403,
+          439
+        ],
+        "ratios": [
+          0.007444168734491315,
+          1.0
+        ]
+      }
+    ],
+    "aux": {
+      "cells": 7,
+      "upper_mm": [
+        302.00017700195303,
+        422.00017700195303
+      ],
+      "lower_mm": [
+        444.00017700195303,
+        589.000177001953
+      ],
+      "gap_mm": 22,
+      "field26_designation": "СПУРВ.0334",
+      "rotation_deg": 180,
+      "glyph_dark_pixels": [
+        1003,
+        1350,
+        1290,
+        1381,
+        2172,
+        281,
+        1268,
+        1326,
+        1256,
+        1450
+      ]
+    }
+  },
+  "glyph": {
+    "dpi": 600,
+    "glyph_source_identity": true,
+    "exact_painting_paths_and_clips_identity": true,
+    "all_text_runs": 74,
+    "overlap_cases": [],
+    "new_only_cases": [],
+    "total_added_pixels": 0,
+    "manufacturing_release_allowed": false
+  },
+  "rejected_negatives": {
+    "outer": "('independent exact nominal volume', 35203.838626244324, 32879.56288278277)",
+    "bore": "('independent exact nominal volume', 34510.53730488819, 32879.56288278277)",
+    "swap_ears": "('independent exact nominal volume', 32767.56288278231, 32879.56288278277)",
+    "closed_gap": "actual planar and cylinder surfaces",
+    "shift_gap": "actual planar and cylinder surfaces",
+    "P1_blind": "actual planar and cylinder surfaces",
+    "counterbore_d": "('independent exact nominal volume', 32813.58943705692, 32879.56288278277)",
+    "counterbore_depth": "('independent exact nominal volume', 32829.29740032486, 32879.56288278277)",
+    "missing_counterbore": "actual planar and cylinder surfaces",
+    "P2_axis": "actual independent coaxial Y cylinder station",
+    "P2_from_outer": "actual independent coaxial Y cylinder station",
+    "P2_through": "actual planar and cylinder surfaces",
+    "P2_cone": "actual planar and cylinder surfaces",
+    "P2_d": "('independent exact nominal volume', 32784.52970501122, 32879.56288278277)",
+    "P2_depth": "('independent exact nominal volume', 32899.19783686723, 32879.56288278277)",
+    "swap_passages": "('independent exact nominal volume', 32823.01421501767, 32879.56288278277)",
+    "pdf_missing_rear_A": "('actual native contour, address and 2:1 scale', (454.0, 143.0), (454.0, 143.3125))",
+    "pdf_missing_rear_B": "('actual native contour, address and 2:1 scale', (486.4575131106459, 285.0), (486.0596557706362, 285.0))",
+    "pdf_missing_rear_C": "('actual native contour, address and 2:1 scale', (736.6606055596467, 285.0), (736.2621207166071, 285.0))",
+    "pdf_missing_hatch_A": "('actual material hatch and true void', [376, 133], [np.float64(0.0), np.float64(0.0)])",
+    "pdf_missing_hatch_B": "('actual material hatch and true void', [339, 437], [np.float64(0.0), np.float64(0.0)])",
+    "pdf_missing_hatch_C": "('actual material hatch and true void', [403, 439], [np.float64(0.007444168734491315), np.float64(0.01366742596810934)])",
+    "pdf_reverse_А": "cut mark direction and source",
+    "pdf_reverse_Б": "cut mark direction and source",
+    "pdf_reverse_В": "cut mark direction and source",
+    "pdf_reverse_Г": "physical directed arrow actual fill",
+    "pdf_wrong_caption": "('addressed text', 'В-В', (700, 239.197))",
+    "pdf_wrong_scale_caption": "nonstandard scale caption",
+    "pdf_scale_A_wrong": "('actual native contour, address and 2:1 scale', (454.0, 153.0), (454.0, 162.0))",
+    "pdf_wrong_t": "('addressed text', '14', (62.298, 71.001))",
+    "pdf_wrong_outer": "('addressed text', '⌀64', (57, 143.599))",
+    "pdf_wrong_inner": "('addressed text', '⌀40', (55, 287.599))",
+    "pdf_wrong_gap": "('addressed text', '6', (257.298, 220))",
+    "pdf_wrong_axis_x": "('addressed text', '39', (184, 321.499))",
+    "pdf_wrong_axis_z": "('addressed text', '7', (373.298, 155))",
+    "pdf_wrong_cbore_depth": "('addressed text', '4', (490, 177.098))",
+    "pdf_wrong_blind_depth": "('addressed text', '11', (443, 191.498))",
+    "pdf_swap_ears": "('addressed text', 'E1', (282, 152.599))",
+    "pdf_swap_bores": "('addressed text', 'P1 ⌀6', (540, 107.599))",
+    "pdf_wrong_cbore_d": "('addressed text', '⌀10', (583, 248.599))",
+    "pdf_wrong_table": "('addressed text', '49', (466.5, 390.099))",
+    "pdf_wrong_note": "('addressed text', 'Ось P1 и P2 общая.', (380, 439))",
+    "pdf_solid_axis": "actual dash-dot centreline not solid",
+    "masked_field26": "field26 actual ink",
+    "masked_contour": "unsupported overpaint / masked physical ink",
+    "masked_arrow": "unsupported overpaint / masked physical ink",
+    "masked_dim": "unsupported overpaint / masked physical ink",
+    "masked_hatch": "unsupported overpaint / masked physical ink",
+    "masked_table": "unsupported overpaint / masked physical ink",
+    "authority_d": "raw authority SHA mismatch: manual review",
+    "authority_material": "raw authority SHA mismatch: manual review",
+    "authority_release": "raw authority SHA mismatch: manual review",
+    "authority_depth": "raw authority SHA mismatch: manual review"
+  },
+  "negative_count": 53,
+  "exact_pdf_replay": true,
+  "step_sha256": "1738e0a12243c9402cf88b1726ebee9c7bc270118a4fc7e49c510f3ba300d55b",
+  "pdf_sha256": "6ce01e1695a85330974d1965f221aaa5628c34919e73f8aad07f5c82d8fe2d74",
+  "raw_authority_sha256": "3fe82acff44777a6510b549b3ad32ec5be9d632516e62d0ea744779f37de177c",
+  "manufacturing_release_allowed": false
+}

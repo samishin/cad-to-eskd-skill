@@ -1,0 +1,54 @@
+{
+  "pdf_sha256": "62619f531f1f78ed9710d01f4d09c62a1ee1584a2494fb20ad98109e57bc3d50",
+  "step_sha256": "50daf2645b0be7b5bf62f30da013a5e03d41eb212a76edb805bc825ce7db320d",
+  "actual_local_roughness_crops": [
+    {
+      "label": "Ra 3,2",
+      "true_contact": [
+        542,
+        87
+      ],
+      "crop_mm": [
+        540,
+        27.5,
+        578,
+        60.3
+      ],
+      "pixel_exact": 697624
+    },
+    {
+      "label": "Ra 1,6",
+      "true_contact": [
+        520,
+        252.49742261192858
+      ],
+      "crop_mm": [
+        518,
+        148.5,
+        556,
+        171.3
+      ],
+      "pixel_exact": 484920
+    }
+  ],
+  "actual_negative_rejections": [
+    [
+      "rough_extra_crossing",
+      "('physical roughness shelf crop extra or missing ink', 'Ra 3,2', 1667)"
+    ],
+    [
+      "rough_shelf_mask",
+      "('physical roughness shelf crop extra or missing ink', 'Ra 3,2', 576)"
+    ],
+    [
+      "rough_V_mask",
+      "('physical roughness shelf crop extra or missing ink', 'Ra 3,2', 348)"
+    ],
+    [
+      "cut_actual_head_mask",
+      "('actual addressed role cut arrow', ['HEAD_INK_OCCLUDED'])"
+    ]
+  ],
+  "manufacturing_release_allowed": false,
+  "scope": "selected clear external roughness shelf local crop, direct CAD contact and physical cut arrow head; not universal"
+}

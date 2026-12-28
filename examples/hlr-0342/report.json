@@ -1,0 +1,781 @@
+{
+  "geometry": {
+    "step_sha256": "e47cd718dad3ce96f1f593dda49a224641e10c1b5416bc10db1e2f9ee61e9a9f",
+    "actual_volume_mm3": 82088.10657883107,
+    "analytic_volume_mm3": 82088.1065788307,
+    "actual_bounded_through_voids": [
+      {
+        "id": "W1",
+        "volume_mm3": 3619.1147369354417,
+        "actual_openings": [
+          {
+            "z_mm": 8.0,
+            "area_mm2": 452.3893421169303
+          },
+          {
+            "z_mm": 0.0,
+            "area_mm2": 452.3893421169303
+          }
+        ]
+      },
+      {
+        "id": "W2",
+        "volume_mm3": 7488.0,
+        "actual_openings": [
+          {
+            "z_mm": 8.0,
+            "area_mm2": 936.0
+          },
+          {
+            "z_mm": 0.0,
+            "area_mm2": 936.0
+          }
+        ]
+      },
+      {
+        "id": "H1",
+        "volume_mm3": 226.1946710584651,
+        "actual_openings": [
+          {
+            "z_mm": 8.0,
+            "area_mm2": 28.274333882308145
+          },
+          {
+            "z_mm": 0.0,
+            "area_mm2": 28.274333882308145
+          }
+        ]
+      },
+      {
+        "id": "H2",
+        "volume_mm3": 226.19467105846502,
+        "actual_openings": [
+          {
+            "z_mm": 8.0,
+            "area_mm2": 28.27433388230812
+          },
+          {
+            "z_mm": 0.0,
+            "area_mm2": 28.27433388230812
+          }
+        ]
+      },
+      {
+        "id": "H3",
+        "volume_mm3": 226.1946710584651,
+        "actual_openings": [
+          {
+            "z_mm": 8.0,
+            "area_mm2": 28.274333882308145
+          },
+          {
+            "z_mm": 0.0,
+            "area_mm2": 28.274333882308145
+          }
+        ]
+      },
+      {
+        "id": "H4",
+        "volume_mm3": 226.19467105846502,
+        "actual_openings": [
+          {
+            "z_mm": 8.0,
+            "area_mm2": 28.27433388230812
+          },
+          {
+            "z_mm": 0.0,
+            "area_mm2": 28.27433388230812
+          }
+        ]
+      }
+    ],
+    "true_cylinders": [
+      [
+        3.0,
+        8.0,
+        7.0,
+        0.0,
+        8.0
+      ],
+      [
+        3.0,
+        122.0,
+        7.0,
+        0.0,
+        8.0
+      ],
+      [
+        12.0,
+        37.0,
+        40.0,
+        0.0,
+        8.0
+      ],
+      [
+        3.0,
+        8.0,
+        73.0,
+        0.0,
+        8.0
+      ],
+      [
+        3.0,
+        122.0,
+        73.0,
+        0.0,
+        8.0
+      ]
+    ],
+    "true_rectangle_planes": [
+      [
+        "Y",
+        27.0
+      ],
+      [
+        "X",
+        112.0
+      ],
+      [
+        "X",
+        76.0
+      ],
+      [
+        "Y",
+        53.0
+      ]
+    ],
+    "true_rib_top_planes": [
+      {
+        "id": "R1",
+        "actual_vertices_mm": [
+          [
+            12.0,
+            10.5,
+            17.0
+          ],
+          [
+            118.0,
+            9.5,
+            17.0
+          ],
+          [
+            118.0,
+            14.5,
+            17.0
+          ],
+          [
+            12.0,
+            13.5,
+            17.0
+          ]
+        ],
+        "area_mm2": 423.9999999999809
+      },
+      {
+        "id": "R2",
+        "actual_vertices_mm": [
+          [
+            20.0,
+            64.0,
+            19.0
+          ],
+          [
+            112.0,
+            65.0,
+            19.0
+          ],
+          [
+            112.0,
+            71.0,
+            19.0
+          ],
+          [
+            20.0,
+            72.0,
+            19.0
+          ]
+        ],
+        "area_mm2": 644.0000000000257
+      }
+    ],
+    "true_rib_side_planes": [
+      {
+        "id": "R1",
+        "normal": [
+          0.009433542482531228,
+          0.9999555031481302,
+          -0.0
+        ],
+        "actual_area_mm2": 954.0424518856589
+      },
+      {
+        "id": "R1",
+        "normal": [
+          0.009433542482531228,
+          -0.9999555031481302,
+          0.0
+        ],
+        "actual_area_mm2": 954.0424518856589
+      },
+      {
+        "id": "R2",
+        "normal": [
+          -0.010868923168590375,
+          0.9999409315100345,
+          0.0
+        ],
+        "actual_area_mm2": 1012.0597808430091
+      },
+      {
+        "id": "R2",
+        "normal": [
+          -0.010868923168590375,
+          -0.9999409315100345,
+          0.0
+        ],
+        "actual_area_mm2": 1012.0597808430091
+      }
+    ],
+    "actual_width_stations": [
+      {
+        "id": "R1",
+        "x_mm": 20.1,
+        "actual_width_y_mm": 3.1528301886790917,
+        "analytic_width_y_mm": 3.1528301886792454
+      },
+      {
+        "id": "R2",
+        "x_mm": 20.1,
+        "actual_width_y_mm": 7.997826086956806,
+        "analytic_width_y_mm": 7.997826086956522
+      },
+      {
+        "id": "R1",
+        "x_mm": 37,
+        "actual_width_y_mm": 3.4716981132074523,
+        "analytic_width_y_mm": 3.4716981132075473
+      },
+      {
+        "id": "R2",
+        "x_mm": 37,
+        "actual_width_y_mm": 7.630434782608859,
+        "analytic_width_y_mm": 7.630434782608695
+      },
+      {
+        "id": "R1",
+        "x_mm": 60,
+        "actual_width_y_mm": 3.9056603773584744,
+        "analytic_width_y_mm": 3.9056603773584904
+      },
+      {
+        "id": "R2",
+        "x_mm": 60,
+        "actual_width_y_mm": 7.130434782608745,
+        "analytic_width_y_mm": 7.130434782608695
+      },
+      {
+        "id": "R1",
+        "x_mm": 94,
+        "actual_width_y_mm": 4.5471698113208525,
+        "analytic_width_y_mm": 4.547169811320755
+      },
+      {
+        "id": "R2",
+        "x_mm": 94,
+        "actual_width_y_mm": 6.391304347825908,
+        "analytic_width_y_mm": 6.391304347826087
+      },
+      {
+        "id": "R1",
+        "x_mm": 111.9,
+        "actual_width_y_mm": 4.884905660377518,
+        "analytic_width_y_mm": 4.884905660377359
+      },
+      {
+        "id": "R2",
+        "x_mm": 111.9,
+        "actual_width_y_mm": 6.002173913043194,
+        "analytic_width_y_mm": 6.002173913043478
+      }
+    ],
+    "actual_material_probes": 1106,
+    "sections": [
+      {
+        "section": "A",
+        "actual_area_mm2": 563.1800656275648,
+        "analytic_area_mm2": 563.1800656275636,
+        "actual_halfspace_mm3": 23607.5649793252,
+        "analytic_halfspace_mm3": 23607.56497932511,
+        "closed_loops": 2
+      },
+      {
+        "section": "B",
+        "actual_area_mm2": 543.2288761279729,
+        "analytic_area_mm2": 543.2288761279738,
+        "actual_halfspace_mm3": 60986.662450890566,
+        "analytic_halfspace_mm3": 60986.6624508902,
+        "closed_loops": 2
+      },
+      {
+        "section": "C",
+        "actual_area_mm2": 1994.0,
+        "analytic_area_mm2": 1994,
+        "actual_halfspace_mm3": 68152.49592094799,
+        "analytic_halfspace_mm3": 68152.49592094764,
+        "closed_loops": 1
+      },
+      {
+        "section": "D",
+        "actual_area_mm2": 2052.0,
+        "analytic_area_mm2": 2052,
+        "actual_halfspace_mm3": 15569.61065788315,
+        "analytic_halfspace_mm3": 15569.61065788307,
+        "closed_loops": 1
+      }
+    ],
+    "manufacturing_release_allowed": false
+  },
+  "pdf": {
+    "pdf_sha256": "5d64ad7039ffe96ef1446aaf8274c52fe22bf3a2cf32a90bd589f9ec68d0683f",
+    "actual_contour_segments": {
+      "F": 10,
+      "T": 773,
+      "A": 292,
+      "B": 86,
+      "C": 11,
+      "D": 8
+    },
+    "hatch": [
+      {
+        "section": "A",
+        "actual_loops": 2,
+        "raster_roles_ink_total": {
+          "base": [
+            546,
+            546
+          ],
+          "rib1": [
+            29,
+            29
+          ],
+          "rib2": [
+            98,
+            98
+          ],
+          "longitudinal_rib": [
+            0,
+            0
+          ],
+          "void": [
+            0,
+            1140
+          ]
+        }
+      },
+      {
+        "section": "B",
+        "actual_loops": 2,
+        "raster_roles_ink_total": {
+          "base": [
+            526,
+            526
+          ],
+          "rib1": [
+            45,
+            45
+          ],
+          "rib2": [
+            77,
+            77
+          ],
+          "longitudinal_rib": [
+            0,
+            0
+          ],
+          "void": [
+            0,
+            1156
+          ]
+        }
+      },
+      {
+        "section": "C",
+        "actual_loops": 1,
+        "raster_roles_ink_total": {
+          "base": [
+            778,
+            778
+          ],
+          "rib1": [
+            0,
+            0
+          ],
+          "rib2": [
+            0,
+            0
+          ],
+          "longitudinal_rib": [
+            0,
+            718
+          ],
+          "void": [
+            0,
+            156
+          ]
+        }
+      },
+      {
+        "section": "D",
+        "actual_loops": 1,
+        "raster_roles_ink_total": {
+          "base": [
+            778,
+            778
+          ],
+          "rib1": [
+            0,
+            0
+          ],
+          "rib2": [
+            0,
+            0
+          ],
+          "longitudinal_rib": [
+            0,
+            769
+          ],
+          "void": [
+            0,
+            315
+          ]
+        }
+      }
+    ],
+    "selected_sight_arrows": [
+      {
+        "label": "А",
+        "tip_mm": [
+          174,
+          139
+        ],
+        "actual_head_length_mm": 5.200000678168379,
+        "actual_included_angle_deg": 17.501934288635322,
+        "head_base_width_mm": 1.6008928087022412,
+        "shaft_behind_head_mm": 10.79999932183162
+      },
+      {
+        "label": "А",
+        "tip_mm": [
+          174,
+          322
+        ],
+        "actual_head_length_mm": 5.200000678168379,
+        "actual_included_angle_deg": 17.49984848371297,
+        "head_base_width_mm": 1.6006990220811304,
+        "shaft_behind_head_mm": 10.79999932183162
+      },
+      {
+        "label": "Б",
+        "tip_mm": [
+          288,
+          139
+        ],
+        "actual_head_length_mm": 5.199997456868459,
+        "actual_included_angle_deg": 17.501934288635322,
+        "head_base_width_mm": 1.6008928087022412,
+        "shaft_behind_head_mm": 10.80000254313154
+      },
+      {
+        "label": "Б",
+        "tip_mm": [
+          288,
+          322
+        ],
+        "actual_head_length_mm": 5.199997456868459,
+        "actual_included_angle_deg": 17.49984848371297,
+        "head_base_width_mm": 1.6006990220811304,
+        "shaft_behind_head_mm": 10.80000254313154
+      },
+      {
+        "label": "В",
+        "tip_mm": [
+          87,
+          286
+        ],
+        "actual_head_length_mm": 5.200184122721339,
+        "actual_included_angle_deg": 17.50019611867853,
+        "head_base_width_mm": 1.6007313198513344,
+        "shaft_behind_head_mm": 10.799815877278661
+      },
+      {
+        "label": "В",
+        "tip_mm": [
+          373,
+          286
+        ],
+        "actual_head_length_mm": 5.200184122721339,
+        "actual_included_angle_deg": 17.502397799253202,
+        "head_base_width_mm": 1.6009358723958371,
+        "shaft_behind_head_mm": 10.799815877278661
+      },
+      {
+        "label": "Г",
+        "tip_mm": [
+          87,
+          174
+        ],
+        "actual_head_length_mm": 5.200172932942678,
+        "actual_included_angle_deg": 17.50019611867853,
+        "head_base_width_mm": 1.6007313198513344,
+        "shaft_behind_head_mm": 10.799827067057322
+      },
+      {
+        "label": "Г",
+        "tip_mm": [
+          373,
+          174
+        ],
+        "actual_head_length_mm": 5.200172932942678,
+        "actual_included_angle_deg": 17.502397799253202,
+        "head_base_width_mm": 1.6009358723958371,
+        "shaft_behind_head_mm": 10.799827067057322
+      }
+    ],
+    "center_strokes": 126,
+    "dimension_count": 15,
+    "physical_dimensions": [
+      {
+        "view": "F",
+        "nominal_mm": 130.0,
+        "display": "130",
+        "paper_span_mm": 260,
+        "scale": 2
+      },
+      {
+        "view": "T",
+        "nominal_mm": 36.0,
+        "display": "36",
+        "paper_span_mm": 72,
+        "scale": 2
+      },
+      {
+        "view": "C",
+        "nominal_mm": 106.0,
+        "display": "106",
+        "paper_span_mm": 212,
+        "scale": 2
+      },
+      {
+        "view": "D",
+        "nominal_mm": 92.0,
+        "display": "92",
+        "paper_span_mm": 184,
+        "scale": 2
+      },
+      {
+        "view": "T",
+        "nominal_mm": 80.0,
+        "display": "80",
+        "paper_span_mm": 160,
+        "scale": 2
+      },
+      {
+        "view": "F",
+        "nominal_mm": 8.0,
+        "display": "8",
+        "paper_span_mm": 16,
+        "scale": 2
+      },
+      {
+        "view": "T",
+        "nominal_mm": 26.0,
+        "display": "26",
+        "paper_span_mm": 52,
+        "scale": 2
+      },
+      {
+        "view": "T",
+        "nominal_mm": 3.0,
+        "display": "3",
+        "paper_span_mm": 6,
+        "scale": 2
+      },
+      {
+        "view": "T",
+        "nominal_mm": 5.0,
+        "display": "5",
+        "paper_span_mm": 10,
+        "scale": 2
+      },
+      {
+        "view": "T",
+        "nominal_mm": 8.0,
+        "display": "8",
+        "paper_span_mm": 16,
+        "scale": 2
+      },
+      {
+        "view": "T",
+        "nominal_mm": 6.0,
+        "display": "6",
+        "paper_span_mm": 12,
+        "scale": 2
+      },
+      {
+        "view": "C",
+        "nominal_mm": 9.0,
+        "display": "9",
+        "paper_span_mm": 18,
+        "scale": 2
+      },
+      {
+        "view": "D",
+        "nominal_mm": 11.0,
+        "display": "11",
+        "paper_span_mm": 22,
+        "scale": 2
+      }
+    ],
+    "window_diameter_mm": 24,
+    "mounting_holes_diameter_mm": 6,
+    "coordinate_table_cells": 36,
+    "physical_scales": {
+      "principal": "2:1",
+      "A": "2:1",
+      "B": "2:1",
+      "C": "2:1",
+      "D": "2:1"
+    },
+    "addressed_roughness": null,
+    "tt_lines": 9,
+    "auxiliary_form1": {
+      "upper_start_mm": 302.0,
+      "lower_start_mm": 444.0,
+      "gap_mm": 22,
+      "actual_cells": 7,
+      "actual_divider_widths_mm": [
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          841.0000013563367,
+          594.000177001953
+        ],
+        "bbox_mm": [
+          43.597710291544594,
+          8.38785876168145,
+          66.39784745110406,
+          13.587858973609075
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0342",
+        "glyphs": 10
+      }
+    },
+    "manufacturing_release_allowed": false
+  },
+  "glyph_audit": {
+    "dpi": 600,
+    "glyph_source_identity": true,
+    "exact_painting_paths_and_clips_identity": true,
+    "all_text_runs": 108,
+    "overlap_cases": [],
+    "new_only_cases": [],
+    "total_added_pixels": 0,
+    "manufacturing_release_allowed": false,
+    "pdf_sha256": "5d64ad7039ffe96ef1446aaf8274c52fe22bf3a2cf32a90bd589f9ec68d0683f"
+  },
+  "negatives": {
+    "base_length": "('analytic volume', 82728.10657883108, 82088.1065788307)",
+    "base_width": "('analytic volume', 83128.10657883105, 82088.1065788307)",
+    "base_thickness": "('analytic volume', 89918.61990118423, 82088.1065788307)",
+    "no_W1": "('analytic volume', 85707.22131576623, 82088.1065788307)",
+    "no_W2": "('analytic volume', 89576.10657883088, 82088.1065788307)",
+    "W1_x": "assertion",
+    "W1_y": "assertion",
+    "W1_radius": "('analytic volume', 81780.23049877926, 82088.1065788307)",
+    "W1_blind": "('analytic volume', 82540.49592094796, 82088.1065788307)",
+    "W2_x": "assertion",
+    "W2_y": "assertion",
+    "W2_length": "('analytic volume', 81880.10657883108, 82088.1065788307)",
+    "W2_width": "('analytic volume', 81800.10657883105, 82088.1065788307)",
+    "W2_blind": "('analytic volume', 83024.10657883105, 82088.1065788307)",
+    "W2_round": "assertion",
+    "no_hole0": "('analytic volume', 82314.30124988937, 82088.1065788307)",
+    "no_hole1": "('analytic volume', 82314.30124988963, 82088.1065788307)",
+    "hole_shift0": "assertion",
+    "hole_shift1": "assertion",
+    "hole_shift2": "assertion",
+    "hole_shift3": "assertion",
+    "hole_diameter": "('analytic volume', 82006.42516983773, 82088.1065788307)",
+    "no_R1": "('analytic volume', 78272.10657883112, 82088.1065788307)",
+    "no_R2": "('analytic volume', 75004.10657883102, 82088.1065788307)",
+    "R1_reverse": "('actual rib top endpoints', 'R1', 12, [9.5, 14.5], 3)",
+    "R2_reverse": "('actual rib top endpoints', 'R2', 20, [65.0, 71.0], 8)",
+    "R1_constant": "assertion",
+    "R2_constant": "assertion",
+    "R1_shift_y": "('actual rib top endpoints', 'R1', 12, [11.5, 14.5], 3)",
+    "R2_shift_y": "('actual rib top endpoints', 'R2', 20, [65.0, 73.0], 8)",
+    "R1_start": "('analytic volume', 82052.10657883114, 82088.1065788307)",
+    "R2_end": "('analytic volume', 82011.10657883085, 82088.1065788307)",
+    "R1_height": "('analytic volume', 82512.10657883104, 82088.1065788307)",
+    "R2_height": "('analytic volume', 82732.10657883108, 82088.1065788307)",
+    "R1_width1": "('analytic volume', 82565.10657883105, 82088.1065788307)",
+    "R2_width2": "('analytic volume', 82594.10657883102, 82088.1065788307)",
+    "wrong_B_plane": "('actual native contour', 'B', (606.0, 235.0), (660.0, 235.0))",
+    "wrong_B_scale": "('actual native contour', 'B', (500.0, 219.0), (500.0, 235.0))",
+    "no_A_hatch": "assertion",
+    "no_B_hatch": "assertion",
+    "no_C_hatch": "assertion",
+    "no_D_hatch": "assertion",
+    "no_A_rib_hatch": "('transverse ribs must be hatched', 'A', {'base': [546, 546], 'rib1': [0, 29], 'rib2': [0, 98], 'longitudinal_rib': [0, 0], 'void': [0, 1140]})",
+    "no_B_rib_hatch": "('transverse ribs must be hatched', 'B', {'base': [526, 526], 'rib1': [0, 45], 'rib2': [0, 77], 'longitudinal_rib': [0, 0], 'void': [0, 1156]})",
+    "hatch_C_rib": "('actual longitudinal rib material must remain unhatched', 'C', {'base': [778, 778], 'rib1': [0, 0], 'rib2': [0, 0], 'longitudinal_rib': [718, 718], 'void': [0, 156]})",
+    "hatch_D_rib": "('actual longitudinal rib material must remain unhatched', 'D', {'base': [778, 778], 'rib1': [0, 0], 'rib2': [0, 0], 'longitudinal_rib': [769, 769], 'void': [0, 315]})",
+    "hatch_window": "('actual through window void', 'A', {'base': [546, 546], 'rib1': [29, 29], 'rib2': [98, 98], 'longitudinal_rib': [0, 0], 'void': [215, 1140]})",
+    "A_section_only": "('actual native contour', 'A', (604.0, 125.0), (603.6, 125.0))",
+    "B_section_only": "('actual native contour', 'B', (554.0, 235.0), (606.0, 235.0))",
+    "C_section_only": "('actual native contour', 'C', (140.0, 366.0), (140.0, 362.0))",
+    "reverse_A": "assertion",
+    "old_view_head": "('actual addressed arrow', (174, 139), (-1, 0), 5.2, 0)",
+    "missing_axes": "assertion",
+    "wrong_diameter": "('addressed physical text', '⌀24', 221.0, 189.5, False, 0)",
+    "wrong_window_address": "('addressed physical text', 'W2', 216.5, 262.5, False, 0)",
+    "wrong_rib_address": "('addressed physical text', 'R1', 195.0, 273.5, False, 0)",
+    "wrong_coordinate": "('addressed physical text', '37', 174.0, 450.5, False, 0)",
+    "invented_Ra": "assertion",
+    "old_TT_position": "assertion",
+    "aux_old_position": "FORM1_AUX_GRAPH19_25: (302.00017700195303, 60, 'Перв. примен.', 0, 0, 0)",
+    "field26_empty": "FIELD26_EMPTY",
+    "field26_wrong_angle": "FIELD26_ANGLE",
+    "field26_wrong_id": "FIELD26_IDENTITY",
+    "field26_mask": "FIELD26_MASK",
+    "hd0": "('addressed physical text', '130', 230.0, 114.4, False, 0)",
+    "hd1": "('addressed physical text', '36', 288.0, 192.4, False, 0)",
+    "hd2": "('addressed physical text', '106', 230.0, 348.4, False, 0)",
+    "hd3": "('addressed physical text', '92', 582.0, 344.4, False, 0)",
+    "vd0": "('addressed physical text', '80', 73.2, 230.0, True, 0)",
+    "vd1": "('addressed physical text', '8', 78.2, 92.0, True, 0)",
+    "vd2": "('addressed physical text', '26', 340.2, 230.0, True, 0)",
+    "vd3": "('addressed physical text', '3', 92.2, 274, True, 0)",
+    "vd4": "('addressed physical text', '5', 327.2, 272, True, 0)",
+    "vd5": "('addressed physical text', '8', 126.2, 174.0, True, 0)",
+    "vd6": "('addressed physical text', '6', 334.2, 159, True, 0)",
+    "vd7": "('addressed physical text', '9', 373.2, 375.0, True, 0)",
+    "vd8": "('addressed physical text', '11', 718.2, 373.0, True, 0)",
+    "authority": "authority bytes"
+  },
+  "negative_count": 78,
+  "exact_pdf_replay": true,
+  "manufacturing_release_allowed": false
+}

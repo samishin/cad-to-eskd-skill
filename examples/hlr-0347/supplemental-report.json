@@ -1,0 +1,47 @@
+{
+  "pdf_sha256": "7b6c3917cb21762d57cf2940436c087c7e76e811ca6e44b551a30af48765b318",
+  "step_sha256": "55f7d263f0d5b05db3b38ea32f7c0a5f62e67e6b818020970eb2cd018abe0fc3",
+  "actual_center_crosses": [
+    {
+      "id": "left_rib_center",
+      "center_mm": [
+        170,
+        280
+      ],
+      "actual_vector_and_1200dpi_ink": true,
+      "no_duplicate_center_extension": true
+    },
+    {
+      "id": "right_rib_center",
+      "center_mm": [
+        310,
+        280
+      ],
+      "actual_vector_and_1200dpi_ink": true,
+      "no_duplicate_center_extension": true
+    }
+  ],
+  "tiny_glyph_mask_witness": {
+    "symbol": "normal thickness 2",
+    "white_mask_mm": [
+      820.9185833333331,
+      103.98241666666667,
+      820.9585833333331,
+      104.02241666666666
+    ],
+    "actual_coarse_missing_dark_pixels": 0,
+    "actual_1200dpi_missing_dark_pixels": 1
+  },
+  "actual_negative_rejections": [
+    [
+      "actual_rib_center_mask",
+      "('actual 1200dpi center cross ink gap', 'right_rib_center')"
+    ],
+    [
+      "actual_1200dpi_only_thickness_mask",
+      "('actual 1200dpi embedded glyph ink missing', '2')"
+    ]
+  ],
+  "manufacturing_release_allowed": false,
+  "scope": "selected actual physical cross and tiny thickness glyph high-resolution mask; no deviations present, no universal PDF claim"
+}

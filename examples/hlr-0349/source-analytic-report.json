@@ -1,0 +1,133 @@
+{
+  "status": "PASS_SOURCE_ARITHMETIC_ONLY",
+  "actual_CAD": false,
+  "material_volume_mm3": 632271.5931961881,
+  "void_edges": [
+    [
+      "A",
+      "D"
+    ],
+    [
+      "B",
+      "D"
+    ],
+    [
+      "C",
+      "E"
+    ]
+  ],
+  "void_groups": [
+    [
+      "A",
+      "B",
+      "D"
+    ],
+    [
+      "C",
+      "E"
+    ]
+  ],
+  "pair_overlap_volume_mm3": {
+    "A-D": 502.6548245743669,
+    "B-D": 402.1238596594935,
+    "C-E": 384.84510006474966
+  },
+  "independent_probes": 22,
+  "manufacturing_release_allowed": false,
+  "equal_volume_mutant_arithmetic": {
+    "status": "PASS_SOURCE_ARITHMETIC_ONLY",
+    "actual_CAD": false,
+    "material_volume_mm3": 632271.5931961881,
+    "void_edges": [
+      [
+        "B",
+        "D"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "C",
+        "E"
+      ]
+    ],
+    "void_groups": [
+      [
+        "A"
+      ],
+      [
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    ],
+    "pair_overlap_volume_mm3": {
+      "C-D": 502.6548245743669,
+      "B-D": 402.1238596594935,
+      "C-E": 384.84510006474966
+    },
+    "independent_probes": 0,
+    "manufacturing_release_allowed": false
+  },
+  "negative_count": 14,
+  "negative_source_cases": [
+    {
+      "mutation": "equal_volume_D_swapped_A_to_C",
+      "reason": "wrong intended connection graph"
+    },
+    {
+      "mutation": "D_stops_before_lower_corridor",
+      "reason": "wrong intended connection graph"
+    },
+    {
+      "mutation": "E_reaches_through_bottom",
+      "reason": "branch depth/address"
+    },
+    {
+      "mutation": "B_moved_down_direct_intersection",
+      "reason": "rectangular channels directly meet"
+    },
+    {
+      "mutation": "A_blind_instead_of_through",
+      "reason": "through extent"
+    },
+    {
+      "mutation": "C_open_side_slot",
+      "reason": "not a fully enclosed transverse cross-section"
+    },
+    {
+      "mutation": "D_diameter_changed",
+      "reason": "independent expected material volume"
+    },
+    {
+      "mutation": "D_axis_shift_partial_disk",
+      "reason": "partial intersection outside exact analytic oracle"
+    },
+    {
+      "mutation": "swap_two_Ra_addresses",
+      "reason": "training authority mutated"
+    },
+    {
+      "mutation": "unconfirmed_material",
+      "reason": "training authority mutated"
+    },
+    {
+      "mutation": "wrong_section_plane",
+      "reason": "section plane/address mutated"
+    },
+    {
+      "mutation": "wrong_branch_role",
+      "reason": "opening role"
+    },
+    {
+      "mutation": "false_release",
+      "reason": "no release"
+    },
+    {
+      "mutation": "wrong_revision",
+      "reason": "source identity"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "status": "PASS_SOURCE_ARITHMETIC_ONLY",
+  "actual_CAD": false,
+  "material_volume_mm3": 556131.6529693443,
+  "area_mm2": [
+    503.7020221255635,
+    1045.4645792283375,
+    272
+  ],
+  "removed_volume_mm3": [
+    6548.126287632325,
+    23000.220743023423,
+    2992
+  ],
+  "slope": 0.2679491924311227,
+  "P2_floor_extrema_z": [
+    16.516660498395403,
+    23.483339501604597
+  ],
+  "separation_lower_bounds_mm": {
+    "P1-P2": 23.0,
+    "P1-P3": 36.0,
+    "P2-P3": 38.0
+  },
+  "probes": 60,
+  "manufacturing_release_allowed": false,
+  "equal_volume_address_mutants": {
+    "equal_volume_rotate_sector_180": {
+      "status": "PASS_SOURCE_ARITHMETIC_ONLY",
+      "actual_CAD": false,
+      "material_volume_mm3": 556131.6529693443,
+      "area_mm2": [
+        503.7020221255635,
+        1045.4645792283375,
+        272
+      ],
+      "removed_volume_mm3": [
+        6548.126287632325,
+        23000.220743023423,
+        2992
+      ],
+      "slope": 0.2679491924311227,
+      "P2_floor_extrema_z": [
+        16.516660498395403,
+        23.483339501604597
+      ],
+      "separation_lower_bounds_mm": {
+        "P1-P2": 23.0,
+        "P1-P3": 36.0,
+        "P2-P3": 38.0
+      },
+      "probes": 0,
+      "manufacturing_release_allowed": false
+    },
+    "equal_volume_reverse_slope": {
+      "status": "PASS_SOURCE_ARITHMETIC_ONLY",
+      "actual_CAD": false,
+      "material_volume_mm3": 556131.6529693443,
+      "area_mm2": [
+        503.7020221255635,
+        1045.4645792283375,
+        272
+      ],
+      "removed_volume_mm3": [
+        6548.126287632325,
+        23000.220743023423,
+        2992
+      ],
+      "slope": -0.2679491924311227,
+      "P2_floor_extrema_z": [
+        16.516660498395403,
+        23.483339501604597
+      ],
+      "separation_lower_bounds_mm": {
+        "P1-P2": 23.0,
+        "P1-P3": 36.0,
+        "P2-P3": 38.0
+      },
+      "probes": 0,
+      "manufacturing_release_allowed": false
+    },
+    "equal_volume_shift_edge_notch": {
+      "status": "PASS_SOURCE_ARITHMETIC_ONLY",
+      "actual_CAD": false,
+      "material_volume_mm3": 556131.6529693443,
+      "area_mm2": [
+        503.7020221255635,
+        1045.4645792283375,
+        272
+      ],
+      "removed_volume_mm3": [
+        6548.126287632325,
+        23000.220743023423,
+        2992
+      ],
+      "slope": 0.2679491924311227,
+      "P2_floor_extrema_z": [
+        16.516660498395403,
+        23.483339501604597
+      ],
+      "separation_lower_bounds_mm": {
+        "P1-P2": 23.0,
+        "P1-P3": 46.0,
+        "P2-P3": 38.0
+      },
+      "probes": 0,
+      "manufacturing_release_allowed": false
+    }
+  },
+  "negative_count": 19,
+  "negative_source_cases": [
+    {
+      "mutation": "equal_volume_rotate_sector_180",
+      "reason": "nominal material/void mismatch (48.38666487320323, 39.65874281184537, 29.2)"
+    },
+    {
+      "mutation": "equal_volume_reverse_slope",
+      "reason": "nominal material/void mismatch (81, 56, 16.984609690826527)"
+    },
+    {
+      "mutation": "equal_volume_shift_edge_notch",
+      "reason": "nominal material/void mismatch (100, 0.5, 31.2)"
+    },
+    {
+      "mutation": "sector_small_angle_shift",
+      "reason": "nominal material/void mismatch (48.999314615155086, 35.15707763897073, 30)"
+    },
+    {
+      "mutation": "P1_through",
+      "reason": "sector radii/floor"
+    },
+    {
+      "mutation": "P1_wrong_R",
+      "reason": "independent expected material volume"
+    },
+    {
+      "mutation": "P1_open_to_edge",
+      "reason": "top pocket inadvertently open to outer edge"
+    },
+    {
+      "mutation": "P2_floor_flat",
+      "reason": "sloped floor not through and nonzero"
+    },
+    {
+      "mutation": "P2_wrong_plane",
+      "reason": "D true slope address"
+    },
+    {
+      "mutation": "P2_wrong_floor_mid",
+      "reason": "independent expected material volume"
+    },
+    {
+      "mutation": "P2_shift_toward_P1",
+      "reason": "conservative separated envelope overlap"
+    },
+    {
+      "mutation": "P3_not_open",
+      "reason": "notch open only front"
+    },
+    {
+      "mutation": "P3_connects_P2",
+      "reason": "conservative separated envelope overlap"
+    },
+    {
+      "mutation": "P3_through",
+      "reason": "notch open only front"
+    },
+    {
+      "mutation": "swap_Ra_address",
+      "reason": "training authority"
+    },
+    {
+      "mutation": "unconfirmed_material",
+      "reason": "training authority"
+    },
+    {
+      "mutation": "wrong_section",
+      "reason": "section role authority"
+    },
+    {
+      "mutation": "false_release",
+      "reason": "no release"
+    },
+    {
+      "mutation": "wrong_revision",
+      "reason": "source identity"
+    }
+  ]
+}

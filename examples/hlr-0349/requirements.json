@@ -1,0 +1,42 @@
+{
+ "designation":"СПУРВ.0349",
+ "revision":"01",
+ "name":"Корпус с перекрёстными проходами",
+ "profile":"civil_stacked_orthogonal_rectangular_passages_with_two_differently_addressed_vertical_blind_branches",
+ "source":"Новое авторское учебное задание, ревизия проекта; гражданский корпус для проверки адресного отображения измерительной оснастки. Назначение, действительные эксплуатационные свойства и технология не утверждены.",
+ "manufacturing_release_allowed":false,
+ "units":"mm",
+ "coordinate_system":{"origin":"front-left-bottom outer corner","X":"length, right","Y":"width, away from front","Z":"up"},
+ "geometry":{
+  "outer_box_xyz":[[0,124],[0,88],[0,62]],
+  "rectangular_through_passages":[
+   {"id":"A","axis":"X","bounded_xyz":[[0,124],[16,28],[14,24]]},
+   {"id":"C","axis":"X","bounded_xyz":[[0,124],[60,72],[14,24]]},
+   {"id":"B","axis":"Y","bounded_xyz":[[54,70],[0,88],[36,44]]}
+  ],
+  "vertical_blind_branches":[
+   {"id":"D","axis":"Z","entry":"top z62","center_xy":[62,22],"diameter":8,"depth_from_top":52,"flat_terminal_z":10},
+   {"id":"E","axis":"Z","entry":"top z62","center_xy":[29,66],"diameter":7,"depth_from_top":50,"flat_terminal_z":12}
+  ],
+  "intended_void_edges":[["A","D"],["B","D"],["C","E"]],
+  "intended_void_groups":[["A","B","D"],["C","E"]],
+  "each_passage_open_at_both_ends":true,
+  "each_branch_open_only_at_top_besides_intended_internal_intersections":true
+ },
+ "authorial_training_requirements":{
+  "status":"Номиналы и значения ниже только для учебной графической задачи; реальная пригодность не подтверждена.",
+  "unlisted_linear_deviation_mm":0.2,
+  "specific_rect_width_height_deviation_mm":0.1,
+  "specific_branch_diameter_deviation_mm":{"D":0.05,"E":0.1},
+  "branch_depth_deviation_mm":0.1,
+  "roughness":[{"surface":"D cylindrical walls, interrupted by rectangular passages","parameter":"Ra","um":1.6,"process":null},{"surface":"E cylindrical wall, interrupted by C","parameter":"Ra","um":3.2,"process":null}],
+  "remaining_surfaces":"Not normalized in this educational scenario; production requirements unknown, not a default roughness.",
+  "material":null,"density":null,"mass":null,"fit":null,"GD_and_T":null,"coating":null,"hardness":null,"technology":null,"process":null,"loads":null,"pressure_seal":null,"inspection":null
+ },
+ "section_plan":[
+  {"mark":"А-А","axis":"Y","value":22,"observer":-1,"witness":"A X passage, B cross-section and D vertical branch; E is not on cutting plane"},
+  {"mark":"Б-Б","axis":"Y","value":66,"observer":-1,"witness":"C X passage, B cross-section and E vertical branch; D is not on cutting plane"},
+  {"mark":"В-В","axis":"X","value":62,"observer":1,"witness":"B Y passage and D intersection at y22; A and C distinct transverse voids at z14–24; E not on cutting plane"}
+ ],
+ "release_blockers":["Не заданы материал, плотность и утверждённые характеристики поверхности/точности/контроля.","Не подтверждены назначение, эксплуатационные свойства, технологичность и способ получения внутренних прямоугольных проходов.","Это не гидравлическое, напорное, герметичное изделие или проект работающего устройства.","Нужны реальная CAD/PDF проверка, промышленный нормоконтроль, проверка КОМПАС и авторитетная выдача."]
+}

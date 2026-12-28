@@ -1,0 +1,21 @@
+{
+  "designation": "СПУРВ.0334",
+  "name": "Кольцо разрезное",
+  "revision": "01",
+  "profile": "civil_split_ring_unequal_ears_coaxial_transverse_counterbore_and_blind_hole",
+  "manufacturing_release_allowed": false,
+  "authority": {
+    "type": "authorial_educational_geometry_only",
+    "units": "mm",
+    "origin": "ring centre bottom face, positive Z toward upper face, opening toward +X",
+    "features": [
+      {"id":"D0","outer_diameter_mm":64,"bore_diameter_mm":40,"height_mm":14},
+      {"id":"G0","gap_width_mm":6,"gap_y_mm":[-3,3],"opens":"positive X, through full axial height"},
+      {"id":"E1","x_mm":[22,45],"y_mm":[3,17],"z_mm":[0,14]},
+      {"id":"E2","x_mm":[22,49],"y_mm":[-19,-3],"z_mm":[0,14]},
+      {"id":"P1","center_xz_mm":[39,7],"axis":"negative Y","entry_y_mm":17,"exit_y_mm":3,"diameter_mm":6,"counterbore_diameter_mm":10,"counterbore_depth_mm":4,"kind":"true through stepped cylindrical passage of E1"},
+      {"id":"P2","center_xz_mm":[39,7],"axis":"negative Y","entry_y_mm":-3,"bottom_y_mm":-14,"diameter_mm":5,"depth_mm":11,"kind":"true blind flat-bottom cylindrical passage of E2; no thread"}
+    ],
+    "material":null,"roughness":null,"tolerances":null,"thread":null,"function":null,"loads":null,"technology":null
+  }
+}

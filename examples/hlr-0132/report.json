@@ -1,203 +1,478 @@
 {
-  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
-  "verified": {
-    "pdf_sha256": "2720bc26ea52f7cdae6cb98a6313983381d6f4674c6f6f8e10c00d1c7981380e",
-    "audit": "occt_hlr_and_raster_fixed_fixture",
-    "shape_signature": "two_left_trapezoid_threads_symbolic_civilian_hand_feed_screw_fixed_nominal_01",
-    "evidence": {
-      "true_HLR_samples": [
-        1756,
-        798,
-        1289,
-        221,
-        240
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 27,
+    "cylinders": [
+      [
+        14.0,
+        32.0,
+        38.0
       ],
-      "linear_dims": 19,
-      "thread_full_intervals": 2,
-      "actual_runout_lines": 6,
-      "thread_root_arcs": 2,
-      "section_cap_mm": 7,
-      "dimension_cap_mm": 3.5,
-      "centre_crosses": 3,
-      "main_axis_text_clearances": 6,
-      "unconfirmed_thread_Ra_no_general_symbol": true,
-      "provisional_smooth_Ra_scope_explicit": true,
-      "stamp": {
-        "format": "А2",
-        "page_mm": [
-          594.0,
-          420.0
-        ],
-        "frame_margins_mm": [
-          20,
-          5,
-          5,
-          5
-        ],
-        "form1_mm": [
-          185,
-          55
-        ],
-        "fields_checked": [
-          "1",
-          "2",
-          "3",
-          "5",
-          "6",
-          "8",
-          "10",
-          "35"
-        ],
-        "approval_checked": false,
-        "mass": {
-          "source": "calculated",
-          "display": "0,359",
-          "mass_kg": "0.358711560687750",
-          "approval_checked": false
-        }
+      [
+        8.0,
+        16.0,
+        32.0
+      ],
+      [
+        8.5,
+        40.0,
+        45.585786437627
+      ],
+      [
+        12.0,
+        49.5,
+        94.0
+      ],
+      [
+        9.0,
+        94.0,
+        142.0
+      ],
+      [
+        6.0,
+        145.0,
+        150.0
+      ]
+    ],
+    "cones": [
+      [
+        44.999999999974314,
+        37.49999999999211,
+        46.292893218813,
+        49.5
+      ],
+      [
+        44.999999999974314,
+        151.00000000000807,
+        142.0,
+        145.0
+      ]
+    ],
+    "tori": [
+      [
+        10.5,
+        2.0,
+        40.0,
+        38.0,
+        40.0
+      ],
+      [
+        9.5,
+        1.0,
+        45.585786437627,
+        45.58578643762699,
+        46.29289321881305
+      ]
+    ],
+    "square_faces": [
+      [
+        6.0,
+        6.0,
+        -6.0,
+        6.0,
+        0.0,
+        16.0
+      ],
+      [
+        -6.0,
+        6.0,
+        -6.0,
+        -6.0,
+        0.0,
+        16.0
+      ],
+      [
+        -6.0,
+        -6.0,
+        -6.0,
+        6.0,
+        0.0,
+        16.0
+      ],
+      [
+        -6.0,
+        6.0,
+        6.0,
+        6.0,
+        0.0,
+        16.0
+      ]
+    ],
+    "volume_mm3": 45695.74021543769,
+    "formula_mm3": 45695.7402154387,
+    "occt_error": 6.017612707646837e-16,
+    "section_loops": 1,
+    "conceptual_thread_specs": [
+      {
+        "id": "I",
+        "d": 24,
+        "P": 5,
+        "d2": 21.5,
+        "d3": 18.5,
+        "starts": 1,
+        "hand": "LH",
+        "full_start_z": 49.5,
+        "full_end_z": 89,
+        "runout_end_z": 94
       },
-      "geometry": {
-        "faces": 27,
-        "cylinders": [
-          [
-            14.0,
-            32.0,
-            38.0
-          ],
-          [
-            8.0,
-            16.0,
-            32.0
-          ],
-          [
-            8.5,
-            40.0,
-            45.585786437627
-          ],
-          [
-            12.0,
-            49.5,
-            94.0
-          ],
-          [
-            9.0,
-            94.0,
-            142.0
-          ],
-          [
-            6.0,
-            145.0,
-            150.0
-          ]
-        ],
-        "cones": [
-          [
-            44.999999999974314,
-            37.49999999999211,
-            46.292893218813,
-            49.5
-          ],
-          [
-            44.999999999974314,
-            151.00000000000807,
-            142.0,
-            145.0
-          ]
-        ],
-        "tori": [
-          [
-            10.5,
-            2.0,
-            40.0,
-            38.0,
-            40.0
-          ],
-          [
-            9.5,
-            1.0,
-            45.585786437627,
-            45.58578643762699,
-            46.29289321881305
-          ]
-        ],
-        "square_faces": [
-          [
-            6.0,
-            6.0,
-            -6.0,
-            6.0,
-            0.0,
-            16.0
-          ],
-          [
-            -6.0,
-            6.0,
-            -6.0,
-            -6.0,
-            0.0,
-            16.0
-          ],
-          [
-            -6.0,
-            -6.0,
-            -6.0,
-            6.0,
-            0.0,
-            16.0
-          ],
-          [
-            -6.0,
-            6.0,
-            6.0,
-            6.0,
-            0.0,
-            16.0
-          ]
-        ],
-        "volume_mm3": 45695.74021543769,
-        "formula_mm3": 45695.7402154387,
-        "occt_error": 6.017612707646837e-16,
-        "section_loops": 1,
-        "conceptual_thread_specs": [
-          {
-            "id": "I",
-            "d": 24,
-            "P": 5,
-            "d2": 21.5,
-            "d3": 18.5,
-            "starts": 1,
-            "hand": "LH",
-            "full_start_z": 49.5,
-            "full_end_z": 89,
-            "runout_end_z": 94
-          },
-          {
-            "id": "II",
-            "d": 18,
-            "P": 4,
-            "d2": 16,
-            "d3": 13.5,
-            "starts": 1,
-            "hand": "LH",
-            "runout_start_z": 94,
-            "full_start_z": 98,
-            "full_end_z": 137,
-            "runout_end_z": 142
-          }
-        ]
+      {
+        "id": "II",
+        "d": 18,
+        "P": 4,
+        "d2": 16,
+        "d3": 13.5,
+        "starts": 1,
+        "hand": "LH",
+        "runout_start_z": 94,
+        "full_start_z": 98,
+        "full_end_z": 137,
+        "runout_end_z": 142
+      }
+    ]
+  },
+  "pdf": {
+    "true_HLR_samples": [
+      1756,
+      798,
+      1289,
+      221,
+      240
+    ],
+    "linear_dims": 19,
+    "thread_full_intervals": 2,
+    "actual_runout_lines": 6,
+    "thread_root_arcs": 2,
+    "section_cap_mm": 7,
+    "dimension_cap_mm": 3.5,
+    "centre_crosses": 3,
+    "main_axis_text_clearances": 6,
+    "unconfirmed_thread_Ra_no_general_symbol": true,
+    "provisional_smooth_Ra_scope_explicit": true,
+    "stamp": {
+      "format": "А2",
+      "page_mm": [
+        594.0,
+        420.0
+      ],
+      "frame_margins_mm": [
+        20,
+        5,
+        5,
+        5
+      ],
+      "form1_mm": [
+        185,
+        55
+      ],
+      "fields_checked": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "6",
+        "8",
+        "10",
+        "35"
+      ],
+      "approval_checked": false,
+      "mass": {
+        "source": "calculated",
+        "display": "0,359",
+        "mass_kg": "0.358711560687750",
+        "approval_checked": false
       }
     }
   },
-  "manufacturing_release_allowed": false,
-  "exact_pdf_repeat": true,
-  "historical_profile_report": {
-    "sha256": "1ba2b7aa1419db76c258218f4da3114f57a20fadd876d506328048e14b4869d1",
-    "pdf_sha256": "88b5a461e14c36e3c5a062a6663c2fe3acfd087ced6120097dca14f866d82d73",
-    "negative_cases_not_relabelled_current": true
+  "mutations_rejected": [
+    [
+      "STEP:square",
+      "('square faces', [(6.5, 6.5, -6.5, 6.5, 0.0, 16.0), (-6.5, 6.5, -6.5, -6.5, 0.0, 16.0), (-6.5, -6.5, -6.5, 6.5, 0.0, 16.0), (-6.5, 6.5, 6.5, 6.5, 0.0, 16.0)], [(-6, -6, -6, 6, 0, 16), (6, 6, -6, 6, 0,"
+    ],
+    [
+      "STEP:square_len",
+      "('cylinder addresses', [(14.0, 32.0, 38.0), (8.0, 17.0, 32.0), (8.5, 40.0, 45.585786437627), (12.0, 49.5, 94.0), (9.0, 94.0, 142.0), (6.0, 145.0, 150.0)], [(8, 16, 32), (14, 32, 38), (8.5, 40, 45.5857"
+    ],
+    [
+      "STEP:journal",
+      "('cylinder addresses', [(14.0, 32.0, 38.0), (8.5, 16.0, 32.0), (8.5, 40.0, 45.585786437627), (12.0, 49.5, 94.0), (9.0, 94.0, 142.0), (6.0, 145.0, 150.0)], [(8, 16, 32), (14, 32, 38), (8.5, 40, 45.5857"
+    ],
+    [
+      "STEP:journal_end",
+      "('cylinder addresses', [(14.0, 33.0, 38.0), (8.0, 16.0, 33.0), (8.5, 40.0, 45.585786437627), (12.0, 49.5, 94.0), (9.0, 94.0, 142.0), (6.0, 145.0, 150.0)], [(8, 16, 32), (14, 32, 38), (8.5, 40, 45.5857"
+    ],
+    [
+      "STEP:collar",
+      "('cylinder addresses', [(15.0, 32.0, 38.0), (8.0, 16.0, 32.0), (8.5, 40.0, 45.585786437627), (12.0, 49.5, 94.0), (9.0, 94.0, 142.0), (6.0, 145.0, 150.0)], [(8, 16, 32), (14, 32, 38), (8.5, 40, 45.5857"
+    ],
+    [
+      "STEP:collar_end",
+      "('cylinder addresses', [(14.0, 32.0, 39.0), (8.0, 16.0, 32.0), (8.5, 41.0, 45.585786437627), (12.0, 49.5, 94.0), (9.0, 94.0, 142.0), (6.0, 145.0, 150.0)], [(8, 16, 32), (14, 32, 38), (8.5, 40, 45.5857"
+    ],
+    [
+      "STEP:relief",
+      "('cylinder addresses', [(14.0, 32.0, 38.0), (8.0, 16.0, 32.0), (9.0, 40.0, 45.585786437627), (12.0, 49.0, 94.0), (9.0, 94.0, 142.0), (6.0, 145.0, 150.0)], [(8, 16, 32), (14, 32, 38), (8.5, 40, 45.5857"
+    ],
+    [
+      "STEP:relief_end",
+      "('cylinder addresses', [(14.0, 32.0, 38.0), (8.0, 16.0, 32.0), (8.5, 40.0, 46.585786437627), (12.0, 50.5, 94.0), (9.0, 94.0, 142.0), (6.0, 145.0, 150.0)], [(8, 16, 32), (14, 32, 38), (8.5, 40, 45.5857"
+    ],
+    [
+      "STEP:relief_root_R",
+      "('cylinder addresses', [(14.0, 32.0, 38.0), (8.0, 16.0, 32.0), (8.5, 40.2, 45.585786437627), (12.0, 49.5, 94.0), (9.0, 94.0, 142.0), (6.0, 145.0, 150.0)], [(8, 16, 32), (14, 32, 38), (8.5, 40, 45.5857"
+    ],
+    [
+      "STEP:relief_slope_R",
+      "('cylinder addresses', [(14.0, 32.0, 38.0), (8.0, 16.0, 32.0), (8.5, 40.0, 45.502943725152), (12.0, 49.5, 94.0), (9.0, 94.0, 142.0), (6.0, 145.0, 150.0)], [(8, 16, 32), (14, 32, 38), (8.5, 40, 45.5857"
+    ],
+    [
+      "STEP:thread1_d",
+      "('cylinder addresses', [(14.0, 32.0, 38.0), (8.0, 16.0, 32.0), (8.5, 40.0, 45.585786437627), (12.5, 50.0, 94.0), (9.0, 94.0, 142.0), (6.0, 145.0, 150.0)], [(8, 16, 32), (14, 32, 38), (8.5, 40, 45.5857"
+    ],
+    [
+      "STEP:thread1_end",
+      "('cylinder addresses', [(14.0, 32.0, 38.0), (8.0, 16.0, 32.0), (8.5, 40.0, 45.585786437627), (12.0, 49.5, 95.0), (9.0, 95.0, 142.0), (6.0, 145.0, 150.0)], [(8, 16, 32), (14, 32, 38), (8.5, 40, 45.5857"
+    ],
+    [
+      "STEP:thread2_d",
+      "('cylinder addresses', [(14.0, 32.0, 38.0), (8.0, 16.0, 32.0), (8.5, 40.0, 45.585786437627), (12.0, 49.5, 94.0), (9.5, 94.0, 142.0), (6.0, 145.0, 150.0)], [(8, 16, 32), (14, 32, 38), (8.5, 40, 45.5857"
+    ],
+    [
+      "STEP:thread2_end",
+      "('cylinder addresses', [(14.0, 32.0, 38.0), (8.0, 16.0, 32.0), (8.5, 40.0, 45.585786437627), (12.0, 49.5, 94.0), (9.0, 94.0, 141.0), (6.0, 145.0, 150.0)], [(8, 16, 32), (14, 32, 38), (8.5, 40, 45.5857"
+    ],
+    [
+      "STEP:tip_r",
+      "('cylinder addresses', [(14.0, 32.0, 38.0), (8.0, 16.0, 32.0), (8.5, 40.0, 45.585786437627), (12.0, 49.5, 94.0), (9.0, 94.0, 142.0), (6.5, 145.0, 150.0)], [(8, 16, 32), (14, 32, 38), (8.5, 40, 45.5857"
+    ],
+    [
+      "STEP:tip_start",
+      "('cylinder addresses', [(14.0, 32.0, 38.0), (8.0, 16.0, 32.0), (8.5, 40.0, 45.585786437627), (12.0, 49.5, 94.0), (9.0, 94.0, 142.0), (6.0, 146.0, 150.0)], [(8, 16, 32), (14, 32, 38), (8.5, 40, 45.5857"
+    ],
+    [
+      "STEP:total",
+      "('cylinder addresses', [(14.0, 32.0, 38.0), (8.0, 16.0, 32.0), (8.5, 40.0, 45.585786437627), (12.0, 49.5, 94.0), (9.0, 94.0, 142.0), (6.0, 145.0, 151.0)], [(8, 16, 32), (14, 32, 38), (8.5, 40, 45.5857"
+    ],
+    [
+      "STEP:square_rotated",
+      "('square faces', [(4.866957452070517, 6.950735584075, -4.866957452072, 6.950735584075, 0.0, 16.0), (-4.866957452072, 6.950735584075, -6.950735584075, -4.866957452070517, 0.0, 16.0), (-6.950735584075, "
+    ],
+    [
+      "PDF:thread_bound",
+      "root line missing/wrong thickness"
+    ],
+    [
+      "PDF:root_width",
+      "root line missing/wrong thickness"
+    ],
+    [
+      "PDF:omit_runout",
+      "runout end"
+    ],
+    [
+      "PDF:end_arc",
+      "('3/4 thread arc', 37)"
+    ],
+    [
+      "PDF:overall",
+      "('text address', '150±0,2', 260, 190, [])"
+    ],
+    [
+      "PDF:square_len",
+      "('text address', '16±0,1', 126, 172, [])"
+    ],
+    [
+      "PDF:journal_len",
+      "('text address', '16±0,1', 158, 172, [])"
+    ],
+    [
+      "PDF:collar_len",
+      "('text address', '6±0,1', 180, 172, [])"
+    ],
+    [
+      "PDF:relief_len",
+      "('text address', '8±0,1', 194, 188, [])"
+    ],
+    [
+      "PDF:first_env",
+      "('text address', '44,5*', 253, 172, [])"
+    ],
+    [
+      "PDF:second_env",
+      "('text address', '48*', 346, 172, [])"
+    ],
+    [
+      "PDF:tip_chamfer",
+      "('text address', '3±0,1×45°', 420, 157, [])"
+    ],
+    [
+      "PDF:journal",
+      "('text address', '⌀16', 154, 132, [])"
+    ],
+    [
+      "PDF:journal_lower",
+      "('text address', '-0,03', 155, 125, [])"
+    ],
+    [
+      "PDF:journal_ra",
+      "('text address', 'Ra 1,6', 156, 108, [])"
+    ],
+    [
+      "PDF:collar",
+      "('text address', '⌀28±0,1', 177, 128, [])"
+    ],
+    [
+      "PDF:tip",
+      "('text address', '⌀12±0,1', 402, 128, [])"
+    ],
+    [
+      "PDF:thread1",
+      "('text address', 'Tr 24×5 LH', 237, 128, [])"
+    ],
+    [
+      "PDF:thread2",
+      "('text address', 'Tr 18×4 LH', 345, 128, [])"
+    ],
+    [
+      "PDF:full1",
+      "('text address', '39,5±0,2', 248, 63, [])"
+    ],
+    [
+      "PDF:full2",
+      "('text address', '39±0,2', 345, 63, [])"
+    ],
+    [
+      "PDF:runout1",
+      "('text address', '5±0,1', 293, 48, [])"
+    ],
+    [
+      "PDF:runout2_start",
+      "('text address', '4±0,1', 302, 78, [])"
+    ],
+    [
+      "PDF:runout2_end",
+      "('text address', '5±0,1', 389, 48, [])"
+    ],
+    [
+      "PDF:small_label",
+      "('physical size', 'А', 3.9999994298494936, 7)"
+    ],
+    [
+      "PDF:square",
+      "('text address', '□12±0,1', 280, 320, [])"
+    ],
+    [
+      "PDF:relief",
+      "('text address', '⌀17±0,1', 191, 128, [])"
+    ],
+    [
+      "PDF:relief_ra",
+      "('text address', 'Ra 3,2', 410, 274, [])"
+    ],
+    [
+      "PDF:relief_R",
+      "('text address', 'R2±0,1', 367, 237, [])"
+    ],
+    [
+      "PDF:relief_R1",
+      "('text address', 'R1±0,1', 451, 293, [])"
+    ],
+    [
+      "PDF:relief_angle",
+      "('text address', '45°±1°', 461, 242, [])"
+    ],
+    [
+      "PDF:note",
+      "('text address', '    свинчивания не подтверждены.', 435, 330, [])"
+    ],
+    [
+      "PDF:unapproved_general_ra",
+      "unapproved graphic Ra on general or thread area"
+    ],
+    [
+      "PDF:unapproved_thread_ra",
+      "unapproved graphic Ra on general or thread area"
+    ],
+    [
+      "PDF:axis_restore_0",
+      "main axis intersects dimension text field"
+    ],
+    [
+      "PDF:axis_restore_1",
+      "main axis intersects dimension text field"
+    ],
+    [
+      "PDF:axis_restore_2",
+      "main axis intersects dimension text field"
+    ],
+    [
+      "PDF:axis_restore_3",
+      "main axis intersects dimension text field"
+    ],
+    [
+      "PDF:axis_restore_4",
+      "main axis intersects dimension text field"
+    ],
+    [
+      "PDF:axis_restore_5",
+      "main axis intersects dimension text field"
+    ],
+    [
+      "PDF:axis_excess",
+      "('main axis phase/extra gap', 250.02)"
+    ],
+    [
+      "PDF:masked_hand",
+      "missing visible label"
+    ],
+    [
+      "PDF:fake_org",
+      "graph9 empty"
+    ],
+    [
+      "PDF:fake_divider",
+      "graph9 extra divider"
+    ],
+    [
+      "PDF:masked_hatch",
+      "actual square hatch"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "square": 400.00000000098953,
+    "square_len": -57.061929828705615,
+    "journal": 414.690230274864,
+    "journal_end": -414.69023027279763,
+    "collar": 546.6371217256674,
+    "collar_end": 388.7720908827905,
+    "relief": 328.5736940647912,
+    "relief_end": -225.40927289403044,
+    "relief_root_R": 10.424994733228232,
+    "relief_slope_R": 0.5114921129861614,
+    "thread1_d": 1702.8741179406206,
+    "thread1_end": 197.92033717720187,
+    "thread2_d": 1433.3516482013947,
+    "thread2_end": -75.39822368510795,
+    "tip_r": 131.94689145181474,
+    "tip_start": 65.97344572643487,
+    "total": 113.09733553027036,
+    "square_rotated": 1.0477378964424133e-09
   },
+  "pdf_byte_identical": true,
+  "step_semantically_rechecked": true,
   "sha256": {
     "SPURV-0132.step": "0b0b156d5377925bcdf04c2d95187e477dbd5005251baf35c434f18b0aa8464b",
-    "SPURV-0132.pdf": "2720bc26ea52f7cdae6cb98a6313983381d6f4674c6f6f8e10c00d1c7981380e",
+    "SPURV-0132.pdf": "2246404eb4b404a124ca7c51d7e2abbdc6f18f160adda5639440865e96a1cd46",
     "requirements.json": "dd1636187c54927f068a792423f723f2ac04db487e441ab2b4cfb6f6af3bfd74"
-  }
+  },
+  "historical_tight_baseline_negative": {
+    "old_pdf_sha256": "2720bc26ea52f7cdae6cb98a6313983381d6f4674c6f6f8e10c00d1c7981380e",
+    "rejected_by_current_profile": "stacked deviation physical baseline spacing",
+    "independent_old_baseline_mm": 2.7500044080946178,
+    "independent_new_baseline_mm": 3.9500065273708764
+  },
+  "profile_negative_count": 63,
+  "total_negative_count_including_historical_pdf": 64,
+  "revision": "01",
+  "correction_physical_evidence_sha256": "38c6e42e59b6f872bd45b658f0ff48dd2a350f44b2d25bb369e3d531253c31d8"
 }

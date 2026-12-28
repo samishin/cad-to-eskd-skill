@@ -1,0 +1,288 @@
+{
+  "geometry": {
+    "step_sha256": "5e68df9496e10649face9e6d3771af63a3c5bd5f64f239d48288864adf59bc3c",
+    "actual_volume_mm3": 81260.44071863947,
+    "analytic_volume_mm3": 81260.44071863804,
+    "actual_disconnected_voids_mm3": [
+      197.920337176157,
+      640.8849013323236,
+      13755.9870325191
+    ],
+    "analytic_disconnected_voids_mm3": [
+      197.92033717615698,
+      640.8849013323178,
+      13755.98703251851
+    ],
+    "true_cylinders": [
+      [
+        36.0,
+        0.0,
+        0.0,
+        0.0,
+        12.0
+      ],
+      [
+        29.0,
+        0.0,
+        0.0,
+        12.0,
+        19.0
+      ],
+      [
+        3.0,
+        24.0,
+        0.0,
+        0.0,
+        7.0
+      ],
+      [
+        6.0,
+        -15.0,
+        20.0,
+        0.0,
+        3.0
+      ],
+      [
+        11.0,
+        0.0,
+        0.0,
+        1.0,
+        35.0
+      ],
+      [
+        4.0,
+        -15.0,
+        20.0,
+        3.0,
+        9.0
+      ]
+    ],
+    "true_chamfers": [
+      [
+        45.0,
+        0.0,
+        1.0
+      ],
+      [
+        45.0,
+        35.0,
+        36.0
+      ]
+    ],
+    "hex_flat_normals_deg": [
+      60.0,
+      120.0,
+      180.0,
+      240.0,
+      300.0,
+      0.0
+    ],
+    "actual_independent_material_probes": 532,
+    "actual_cuts": [
+      {
+        "azimuth_deg": 0,
+        "actual_halfspace_mm3": 40309.777908654025,
+        "analytic_halfspace_mm3": 40309.77790865286,
+        "actual_section_area_mm2": 1182.0,
+        "analytic_section_area_mm2": 1182.0,
+        "section_loops": 2
+      },
+      {
+        "azimuth_deg": 126.86989764584402,
+        "actual_halfspace_mm3": 40729.180527904195,
+        "analytic_halfspace_mm3": 40729.1805279071,
+        "actual_section_area_mm2": 1145.4092349347318,
+        "analytic_section_area_mm2": 1145.4092349348925,
+        "section_loops": 2
+      }
+    ],
+    "thread_representation": "conditional only; no helical flank or manufacturing bore claim",
+    "manufacturing_release_allowed": false
+  },
+  "pdf": {
+    "pdf_sha256": "a615d6a8ebbb7e53248df6d665a8cf1a9938de463a28c71f84703b180312a8f4",
+    "actual_contour_segments": [
+      1021,
+      1887,
+      2395,
+      657,
+      732
+    ],
+    "hatch": [
+      {
+        "section": "A",
+        "loops": 2,
+        "material": [
+          1186,
+          1186
+        ],
+        "void_ink": [
+          0,
+          1480
+        ]
+      },
+      {
+        "section": "B",
+        "loops": 2,
+        "material": [
+          1129,
+          1129
+        ],
+        "void_ink": [
+          0,
+          1503
+        ]
+      }
+    ],
+    "physical_dimensions": 13,
+    "physical_thread_dimension": "M24×2-6H",
+    "thread_arcs": [
+      {
+        "center_mm": [
+          160,
+          105
+        ],
+        "arc_degrees": 270,
+        "actual_major_paper_radius_mm": 24,
+        "actual_proxy_paper_radius_mm": 22,
+        "paper_gap_mm": 2
+      },
+      {
+        "center_mm": [
+          160,
+          440
+        ],
+        "arc_degrees": 270,
+        "actual_major_paper_radius_mm": 24,
+        "actual_proxy_paper_radius_mm": 22,
+        "paper_gap_mm": 2
+      }
+    ],
+    "actual_centerline_strokes": 164,
+    "physical_cut_trace_endpoints": 4,
+    "section_azimuths_deg": [
+      0,
+      126.86989764584402
+    ],
+    "physical_4_leaders": 4,
+    "coordinate_table_cells": 9,
+    "TT_lines": 10,
+    "auxiliary_form1": {
+      "upper_start_mm": 302.0,
+      "lower_start_mm": 444.0,
+      "gap_mm": 22,
+      "actual_cells": 7,
+      "actual_divider_widths_mm": [
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          841.0000013563367,
+          594.000177001953
+        ],
+        "bbox_mm": [
+          43.56606385972764,
+          8.38785876168145,
+          66.43339114718967,
+          13.587858973609075
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0338",
+        "glyphs": 10
+      }
+    },
+    "manufacturing_release_allowed": false
+  },
+  "glyph_audit": {
+    "dpi": 600,
+    "glyph_source_identity": true,
+    "exact_painting_paths_and_clips_identity": true,
+    "all_text_runs": 74,
+    "overlap_cases": [],
+    "new_only_cases": [],
+    "total_added_pixels": 0,
+    "manufacturing_release_allowed": false,
+    "pdf_sha256": "a615d6a8ebbb7e53248df6d665a8cf1a9938de463a28c71f84703b180312a8f4"
+  },
+  "negatives": {
+    "flange_radius": "('analytic volume', 84012.47588318423, 81260.44071863804)",
+    "flange_height": "('analytic volume', 82689.86537602183, 81260.44071863804)",
+    "collar_radius": "('analytic volume', 82557.91848457209, 81260.44071863804)",
+    "collar_height": "('analytic volume', 82225.89495858192, 81260.44071863804)",
+    "hex_width": "('analytic volume', 82570.73715456313, 81260.44071863804)",
+    "hex_phase": "('three disconnected actual voids', 9)",
+    "hex_height": "('analytic volume', 82556.93318928138, 81260.44071863804)",
+    "no_proxy": "('analytic volume', 95016.42775115844, 81260.44071863804)",
+    "proxy_radius": "('analytic volume', 80539.52060286445, 81260.44071863804)",
+    "no_lower_chamfer": "('analytic volume', 81296.04543538006, 81260.44071863804)",
+    "no_upper_chamfer": "('analytic volume', 81296.04543538047, 81260.44071863804)",
+    "lower_chamfer": "('analytic volume', 81249.35089657232, 81260.44071863804)",
+    "upper_chamfer": "('analytic volume', 81249.35089657232, 81260.44071863804)",
+    "no_O1": "('analytic volume', 81458.3610558159, 81260.44071863804)",
+    "O1_x": "('true cylinders', [(36.0, 0.0, 0.0, 0.0, 12.0), (29.0, 0.0, 0.0, 12.0, 19.0), (3.0, 25.0, 0.0, 0.0, 7.0), (6.0, -15.0, 20.0, 0.0, 3.0), (11.0, 0.0, 0.0, 1.0, 35.0), (4.0, -15.0, 20.0, 3.0, 9.0)])",
+    "O1_y": "('true cylinders', [(36.0, 0.0, 0.0, 0.0, 12.0), (29.0, 0.0, 0.0, 12.0, 19.0), (3.0, 24.0, 1.0, 0.0, 7.0), (6.0, -15.0, 20.0, 0.0, 3.0), (11.0, 0.0, 0.0, 1.0, 35.0), (4.0, -15.0, 20.0, 3.0, 9.0)])",
+    "O1_diameter": "('analytic volume', 81188.96948577027, 81260.44071863804)",
+    "O1_depth": "('analytic volume', 81232.16638475716, 81260.44071863804)",
+    "common_depth": "('analytic volume', 81203.89205087483, 81260.44071863804)",
+    "O1_through": "('analytic volume', 80868.49151668945, 81260.44071863804)",
+    "no_O2": "('analytic volume', 81901.32561997144, 81260.44071863804)",
+    "O2_x": "('true cylinders', [(36.0, 0.0, 0.0, 0.0, 12.0), (29.0, 0.0, 0.0, 12.0, 19.0), (3.0, 24.0, 0.0, 0.0, 7.0), (6.0, -14.0, 20.0, 0.0, 3.0), (11.0, 0.0, 0.0, 1.0, 35.0), (4.0, -14.0, 20.0, 3.0, 9.0)])",
+    "O2_y": "('true cylinders', [(36.0, 0.0, 0.0, 0.0, 12.0), (29.0, 0.0, 0.0, 12.0, 19.0), (3.0, 24.0, 0.0, 0.0, 7.0), (6.0, -15.0, 21.0, 0.0, 3.0), (11.0, 0.0, 0.0, 1.0, 35.0), (4.0, -15.0, 21.0, 3.0, 9.0)])",
+    "O2_diameter": "('analytic volume', 81180.33010597291, 81260.44071863804)",
+    "O2_depth": "('analytic volume', 81210.17523618204, 81260.44071863804)",
+    "swap_depths": "('analytic volume', 81304.42301578973, 81260.44071863804)",
+    "O2_through": "('analytic volume', 80679.3949821071, 81260.44071863804)",
+    "no_counterbore": "('analytic volume', 81448.93627785481, 81260.44071863804)",
+    "counter_diameter": "('analytic volume', 81201.53585638464, 81260.44071863804)",
+    "counter_depth": "('analytic volume', 81197.6088655677, 81260.44071863804)",
+    "counter_shift": "('true cylinders', [(36.0, 0.0, 0.0, 0.0, 12.0), (29.0, 0.0, 0.0, 12.0, 19.0), (3.0, 24.0, 0.0, 0.0, 7.0), (6.0, -14.0, 20.0, 0.0, 3.0), (11.0, 0.0, 0.0, 1.0, 35.0), (4.0, -15.0, 20.0, 3.0, 9.0)])",
+    "extra_hole": "('analytic volume', 81119.06904922801, 81260.44071863804)",
+    "no_A_hatch": "('actual hatch material/void', 'A', 1186, 0, 1480, 0)",
+    "no_B_hatch": "('actual hatch material/void', 'B', 1129, 0, 1503, 0)",
+    "wrong_label": "assertion",
+    "reverse_A": "assertion",
+    "show_entry_ring": "('physical hidden entry ring', 'D')",
+    "missing_thread_arc": "assertion",
+    "closed_thread_arc": "assertion",
+    "missing_thread_line": "assertion",
+    "missing_axes": "('actual center stroke', (80.0, 105.0), (88.43076923076923, 105.0))",
+    "wrong_thread_anchor": "assertion",
+    "wrong_thread": "assertion",
+    "counter_depth_label": "assertion",
+    "swap_hole_address": "assertion",
+    "wrong_chamfer_label": "assertion",
+    "wrong_coordinate": "('actual table cell', 2, 1, '-15')",
+    "wrong_connectivity": "assertion",
+    "old_TT_position": "assertion",
+    "aux_old_position": "FORM1_AUX_GRAPH19_25: (302.00017700195303, 60, 'Перв. примен.', 0, 0, 0)",
+    "field26_empty": "FIELD26_EMPTY",
+    "field26_wrong_angle": "FIELD26_ANGLE",
+    "field26_wrong_id": "FIELD26_IDENTITY",
+    "field26_mask": "FIELD26_MASK",
+    "hd0": "('horizontal dimension', '⌀72', '99')",
+    "hd1": "('horizontal dimension', '⌀58', '99')",
+    "hd2": "('horizontal dimension', '44', '99')",
+    "hd3": "('horizontal dimension', '⌀6', '99')",
+    "hd4": "('horizontal dimension', '⌀8', '99')",
+    "hd5": "('horizontal dimension', '⌀12', '99')",
+    "vd0": "('vertical dimension', '36', '99')",
+    "vd1": "('vertical dimension', '12', '99')",
+    "vd2": "('vertical dimension', '7', '99')",
+    "vd3": "('vertical dimension', '7', '99')",
+    "vd4": "('vertical dimension', '9', '99')",
+    "authority": "assertion"
+  },
+  "negative_count": 66,
+  "exact_pdf_replay": true,
+  "manufacturing_release_allowed": false
+}

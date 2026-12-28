@@ -1,0 +1,2 @@
+# civil_open_measurement_enclosure_flange_independent_round_rectangular_through_windows_two_longitudinal_variable_width_ribs
+geometry.read(step); check_model.check_model(step)->solid,report; drawing.actual(str(step.resolve()),sha(step))->dict; drawing.render(step,pdf); check.verify_pdf(pdf,gs,heavy=True,contours=True). Фиксированный учебный профиль, без технологической или функциональной выдачи. Exact requirements.json b20ec948…; исходный analytic-report.json и geometry_source_draft.py — исторический предварительный план, не итоговая CAD проверка.

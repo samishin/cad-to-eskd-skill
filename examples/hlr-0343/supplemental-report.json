@@ -1,0 +1,126 @@
+{
+  "pdf_sha256": "ec47e399f844363c2ddb14d26037955e38a6d2b768ca40ab8dfd38057b320518",
+  "step_sha256": "4b780bc948cd2796cee170cbffe76d614e76bd72b28480cf32cbacd49fd13917",
+  "actual_local_roughness_crops": [
+    {
+      "surface": "A.left_merged",
+      "label": "Ra 1,6",
+      "true_contact": [
+        486,
+        77
+      ],
+      "actual_model_probe": [
+        28,
+        28,
+        24
+      ],
+      "crop_mm": [
+        484.5,
+        28.6,
+        521,
+        39.2
+      ],
+      "pixel_exact": 216864
+    },
+    {
+      "surface": "A.right",
+      "label": "Ra 1,6",
+      "true_contact": [
+        752,
+        77
+      ],
+      "actual_model_probe": [
+        108,
+        34,
+        24
+      ],
+      "crop_mm": [
+        750.5,
+        28.6,
+        787,
+        39.2
+      ],
+      "pixel_exact": 216613
+    },
+    {
+      "surface": "B.floor",
+      "label": "Ra 3,2",
+      "true_contact": [
+        525,
+        232
+      ],
+      "actual_model_probe": [
+        84.5,
+        28,
+        14
+      ],
+      "crop_mm": [
+        511,
+        188.6,
+        541,
+        199.2
+      ],
+      "pixel_exact": 178210
+    },
+    {
+      "surface": "REF_LOW",
+      "label": "Ra 0,8",
+      "true_contact": [
+        560,
+        390
+      ],
+      "actual_model_probe": [
+        84,
+        19,
+        0
+      ],
+      "crop_mm": [
+        619,
+        400.6,
+        655,
+        411.2
+      ],
+      "pixel_exact": 214452
+    },
+    {
+      "surface": "REF_HIGH",
+      "label": "Ra 3,2",
+      "true_contact": [
+        455,
+        378
+      ],
+      "actual_model_probe": [
+        84,
+        71.5,
+        6
+      ],
+      "crop_mm": [
+        436,
+        397.6,
+        472,
+        408.2
+      ],
+      "pixel_exact": 213601
+    }
+  ],
+  "actual_negative_rejections": [
+    [
+      "rough_added_crossing",
+      "('physical roughness shelf crop extra or missing ink', 'A.left_merged', 1614)"
+    ],
+    [
+      "rough_V_mask",
+      "('physical roughness shelf crop extra or missing ink', 'A.left_merged', 322)"
+    ],
+    [
+      "rough_shelf_mask",
+      "('physical roughness shelf crop extra or missing ink', 'A.left_merged', 576)"
+    ],
+    [
+      "rough_REF_HIGH_mask",
+      "('physical roughness shelf crop extra or missing ink', 'REF_HIGH', 384)"
+    ]
+  ],
+  "manufacturing_release_allowed": false,
+  "scope": "selected local roughness crop and true CAD contour addresses, basic method only; not universal"
+}

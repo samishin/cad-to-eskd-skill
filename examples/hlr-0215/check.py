@@ -130,6 +130,7 @@ def check_pdf(path,s,g=None,*,physical_spacing=True):
         assert set(tokens)=={'14','+0,10','-0,05'},('stacked deviation exact tokens',tokens)
         nom,up,lo=(tokens[v] for v in ('14','+0,10','-0,05'))
         assert abs(up[0]-lo[0])<.001 and abs(up[0]/nom[0]-2.5/3.5)<.001 and abs(up[2]-lo[2])<.01 and up[3]<nom[3]<lo[3],'stack alignment and height'
+        assert abs(lo[3]-up[3]-3.95)<.02,'stacked deviation physical baseline spacing'
         assert lo[3]<254-.9,'lower baseline clearance'
         dims=[
            ((75,195),(315,195),(180,188,210,196),'120±0,2'),

@@ -1,0 +1,14 @@
+{
+ "designation":"СПУРВ.0345","revision":"01","name":"Плита контрольная",
+ "profile":"civil_gauge_template_plate_three_equal_bores_flat_conical_spherical_bottoms_one_side_open_pocket",
+ "source":"Собственная гражданская учебная плита контрольного шаблона. Номинальная форма отверстий и кармана задана автором. Назначение, материал, рабочие требования и технология не подтверждены.",
+ "envelope_mm":[120,80,32],
+ "holes":[
+  {"address":"О1","center_xy_mm":[24,24],"entry_z_mm":32,"diameter_mm":16,"bottom_type":"flat","cylindrical_depth_mm":12,"bottom_z_mm":20,"connected_to":"К"},
+  {"address":"О2","center_xy_mm":[65,40],"entry_z_mm":32,"diameter_mm":16,"bottom_type":"cone","cylindrical_depth_mm":10,"cone_included_angle_deg":90,"apex_z_mm":14,"overall_depth_ref_mm":18,"connected_to":null},
+  {"address":"О3","center_xy_mm":[96,60],"entry_z_mm":32,"diameter_mm":16,"bottom_type":"sphere","cylindrical_depth_mm":12,"sphere_radius_mm":8,"sphere_center_z_mm":20,"lowest_z_mm":12,"overall_depth_ref_mm":20,"connected_to":null}
+ ],
+ "open_pocket":{"address":"К","entry_z_mm":32,"open_side":"X=0","width_y_mm":8,"center_y_mm":24,"depth_mm":5,"communicates_only":"О1","cutter_end_inside_O1_not_physical_dimension":true},
+ "sections":[{"designation":"А","axis":"Y","coordinate_mm":24,"observer":-1},{"designation":"Б","axis":"Y","coordinate_mm":40,"observer":-1},{"designation":"В","axis":"Y","coordinate_mm":60,"observer":-1}],
+ "material":null,"fits":null,"tolerances":null,"roughness":null,"technology":null,"manufacturing_release_allowed":false
+}

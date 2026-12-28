@@ -1,0 +1,23 @@
+{
+  "designation": "СПУРВ.0351",
+  "name": "Кронштейн измерительного упора",
+  "revision": "01",
+  "profile": "civil_single_body_two_skew_noncoaxial_rounded_ears_one_azimuthal_inclined_independent_mounting_pockets",
+  "manufacturing_release_allowed": false,
+  "authority": {
+    "type": "authorial_educational_geometry_only",
+    "units": "mm",
+    "origin": "front-left-bottom base corner, X along length, Y along width, Z upward",
+    "features": [
+      {"id":"D0","box_xyz_mm":[[0,110],[0,60],[0,12]]},
+      {"id":"E1","midplane_center_xy_mm":[33,17],"local_horizontal_azimuth_deg":0,"local_vertical":"+Z","ear_thickness_mm":10,"head_center_z_mm":32,"head_radius_mm":16,"straight_sides_start_z_mm":12,"internal_root_overlap_z_mm":[8,12]},
+      {"id":"P1","ear":"E1","axis_center_xyz_mm":[33,17,32],"axis_direction":"normal +Y","through_d_mm":12,"counterbore_entry":"negative local normal face","counterbore_d_mm":18,"counterbore_depth_mm":3},
+      {"id":"E2","midplane_center_xy_mm":[84,38],"local_horizontal_azimuth_deg":35,"local_vertical":"+Z","ear_thickness_mm":8,"head_center_z_mm":35,"head_radius_mm":12,"straight_sides_start_z_mm":12,"internal_root_overlap_z_mm":[8,12]},
+      {"id":"P2","ear":"E2","axis_center_xyz_mm":[84,38,35],"axis_direction":"n2=(-sin35°,cos35°,0)","through_d_mm":10,"entry_chamfer":"negative local normal face","chamfer_mm":1,"chamfer_angle_deg":45},
+      {"id":"M1","center_xy_mm":[10,47],"axis":"Z","through_d_mm":7,"counterbore_entry_z_mm":12,"counterbore_d_mm":12,"counterbore_depth_mm":4},
+      {"id":"M2","center_xy_mm":[99,7],"axis":"Z","through_d_mm":9},
+      {"id":"G1","box_xy_mm":[[54,66],[10,50]],"depth_mm":3,"entry_z_mm":12,"bottom_z_mm":9,"kind":"independent top rectangular relief, no functional seal"}
+    ],
+    "material":null,"roughness":null,"tolerances":null,"thread":null,"functional_fit":null,"load":null,"movement":null,"technology":null
+  }
+}

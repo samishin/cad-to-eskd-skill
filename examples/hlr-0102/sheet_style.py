@@ -48,7 +48,7 @@ class S(Base):
             start=-(tw+dw+1*U)/2
             self.c.drawString(start,0,t)
             self.c.setFont("Drawing",small)
-            self.c.drawString(start+tw+0.6*U,2.1*U,dev[0])
+            self.c.drawString(start+tw+0.6*U,3.3*U,dev[0])
             self.c.drawString(start+tw+0.6*U,-0.65*U,dev[1])
         else:self.c.drawCentredString(0,0,t)
         if box:
@@ -61,7 +61,7 @@ class S(Base):
             self.dtext((a+b)/2,y-2.0,t,dev=dev)
         else:
             self.line((a,y),(b,y),.22);self.arrow(a,y,-1,0);self.arrow(b,y,1,0)
-            self.dtext((a+b)/2,y-1.6,t,dev=dev)
+            self.dtext((a+b)/2,y-1.6-(.3 if dev else 0),t,dev=dev)
     def vd(self,x,a,b,xa,xb,t,dev=None):
         for y,q in [(a,xa),(b,xb)]:self.line((q,y),(x+(-2 if x<q else 2),y),.22)
         self.line((x,a),(x,b),.22);self.arrow(x,a,0,-1);self.arrow(x,b,0,1)

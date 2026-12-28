@@ -1,0 +1,72 @@
+PDF PASS {'pdf_sha256': '66edddda5806ef29abb894bd3cdd1271ef4b3ed8a46084d12baa261b701a663e', 'actual_contour_segments': [4, 764, 118, 169, 214], 'hatch': [{'section': 'A', 'loops': 1, 'material': [2491, 2491], 'void_ink': [0, 151]}, {'section': 'B', 'loops': 1, 'material': [2489, 2489], 'void_ink': [0, 113]}, {'section': 'C', 'loops': 1, 'material': [2454, 2454], 'void_ink': [0, 176]}], 'physical_dimensions': 13, 'actual_cone_angle_deg': 90, 'actual_spherical_radius_mm': 8, 'actual_centerline_strokes': 78, 'physical_cut_trace_endpoints': 6, 'section_stations_mm': [24, 40, 60], 'physical_4_leaders': 4, 'coordinate_table_cells': 12, 'TT_lines': 8, 'auxiliary_form1': {'upper_start_mm': 302.0, 'lower_start_mm': 444.0, 'gap_mm': 22, 'actual_cells': 7, 'actual_divider_widths_mm': [0.3, 0.3, 0.3, 0.3, 0.3, 0.3, 0.3], 'field26': {'status': 'CHECKED', 'paper_mm': [841.0000013563367, 594.000177001953], 'bbox_mm': [43.52534713745117, 8.38785876168145, 66.47021060519748, 13.587858973609075], 'dir': (-1.0, 0.0), 'text': 'СПУРВ.0345', 'glyphs': 10}}, 'manufacturing_release_allowed': False}
+STEP PASS {'step_sha256': '4809bf06b7826b14ae7cf8282afd60778d5ed24682b3c430df6c8f8951c108a0', 'actual_volume_mm3': 298101.51461994695, 'analytic_volume_mm3': 298101.5146199476, 'actual_disconnected_voids_mm3': [2546.784444509586, 3066.627485159735, 3485.0734503823005], 'analytic_disconnected_voids_mm3': [2546.7844445101255, 3066.627485159995, 3485.073450382277], 'pocket_extra_plan_area_mm2': 130.77686544060683, 'true_cylinders': [(8.0, 24.0, 24.0, 20.0, 32.0), (8.0, 65.0, 40.0, 22.0, 32.0), (8.0, 96.0, 60.0, 20.0, 32.0)], 'true_cone': [(45.0, 65.0, 40.0, 14.0, 22.0)], 'true_sphere': [(8.0, 96.0, 60.0, 20.0, 12.0, 20.0)], 'true_flat_bottom': [(24.0, 24.0, 201.06192982974667)], 'actual_independent_material_probes': 509, 'actual_cuts': [{'coordinate_mm': 24, 'actual_halfspace_mm3': 207474.8283625269, 'analytic_halfspace_mm3': 207474.8283625276, 'actual_section_area_mm2': 3568.0, 'analytic_section_area_mm2': 3568}, {'coordinate_mm': 40, 'actual_halfspace_mm3': 148841.53432736217, 'analytic_halfspace_mm3': 148841.53432736266, 'actual_section_area_mm2': 3616.0000000000464, 'analytic_section_area_mm2': 3616.0}, {'coordinate_mm': 60, 'actual_halfspace_mm3': 75057.46327480886, 'analytic_halfspace_mm3': 75057.46327480886, 'actual_section_area_mm2': 3547.4794509120898, 'analytic_section_area_mm2': 3547.4690350851265}], 'manufacturing_release_allowed': False}
+REJECT plate_length ('analytic volume', 300661.51461994695, 298101.5146199476)
+REJECT plate_width ('analytic volume', 301941.51461994695, 298101.5146199476)
+REJECT plate_height ('analytic volume', 306967.55196501705, 298101.5146199476)
+REJECT no_O1 ('analytic volume', 300048.1421051071, 298101.5146199476)
+REJECT no_O2 ('analytic volume', 300648.2990644569, 298101.5146199476)
+REJECT no_O3 ('analytic volume', 301586.5880703299, 298101.5146199476)
+REJECT O1_x ('analytic volume', 298061.5146199469, 298101.5146199476)
+REJECT O1_y ('analytic volume', 298098.60743997234, 298101.5146199476)
+REJECT O1_diameter ('analytic volume', 297811.37835855386, 298101.5146199476)
+REJECT O1_depth ('analytic volume', 297900.4526901172, 298101.5146199476)
+REJECT O2_x ('three actual same-diameter cylinders', [(8.0, 24.0, 24.0, 20.0, 32.0), (8.0, 66.0, 40.0, 22.0, 32.0), (8.0, 96.0, 60.0, 20.0, 32.0)])
+REJECT O2_y ('three actual same-diameter cylinders', [(8.0, 24.0, 24.0, 20.0, 32.0), (8.0, 65.0, 41.0, 22.0, 32.0), (8.0, 96.0, 60.0, 20.0, 32.0)])
+REJECT O2_diameter ('analytic volume', 297735.3881761099, 298101.5146199476)
+REJECT O2_depth ('analytic volume', 297900.4526901172, 298101.5146199476)
+REJECT O3_x ('three actual same-diameter cylinders', [(8.0, 24.0, 24.0, 20.0, 32.0), (8.0, 65.0, 40.0, 22.0, 32.0), (8.0, 97.0, 60.0, 20.0, 32.0)])
+REJECT O3_y ('three actual same-diameter cylinders', [(8.0, 24.0, 24.0, 20.0, 32.0), (8.0, 65.0, 40.0, 22.0, 32.0), (8.0, 96.0, 61.0, 20.0, 32.0)])
+REJECT O3_diameter ('analytic volume', 297576.60684740957, 298101.5146199476)
+REJECT O3_depth ('analytic volume', 297900.45269011706, 298101.5146199476)
+REJECT common_depth ('analytic volume', 297699.39076028747, 298101.5146199476)
+REJECT swap_cone_sphere assertion
+REJECT all_flat ('analytic volume', 299710.0100585844, 298101.5146199476)
+REJECT O1_cone ('analytic volume', 297565.3494737349, 298101.5146199476)
+REJECT O2_flat ('analytic volume', 298637.67976615916, 298101.5146199476)
+REJECT O3_flat ('analytic volume', 299173.8449123722, 298101.5146199476)
+REJECT O3_cone ('analytic volume', 298637.67976615997, 298101.5146199476)
+REJECT O1_through ('analytic volume', 294080.2760233516, 298101.5146199476)
+REJECT O2_through ('analytic volume', 294214.3173099041, 298101.5146199476)
+REJECT O3_through ('analytic volume', 295152.6063157759, 298101.5146199476)
+REJECT cone_height ('analytic volume', 298034.4939766693, 298101.5146199476)
+REJECT sphere_radius ('analytic volume', 297887.624520115, 298101.5146199476)
+REJECT no_pocket ('analytic volume', 298755.39894715085, 298101.5146199476)
+REJECT closed_side_pocket ('analytic volume', 298261.5146199469, 298101.5146199476)
+REJECT disconnected_pocket ('analytic volume', 298195.3989471502, 298101.5146199476)
+REJECT connect_wrong ('analytic volume', 296461.51461994793, 298101.5146199476)
+REJECT pocket_y ('analytic volume', 298098.607439972, 298101.5146199476)
+REJECT pocket_width ('analytic volume', 298014.5403037981, 298101.5146199476)
+REJECT pocket_depth ('analytic volume', 297970.73775450635, 298101.5146199476)
+REJECT no_A_hatch ('actual hatch material/void', 'A', 2491, 0, 151, 0)
+REJECT no_B_hatch ('actual hatch material/void', 'B', 2489, 0, 113, 0)
+REJECT no_C_hatch ('actual hatch material/void', 'C', 2454, 0, 176, 0)
+REJECT wrong_B_scale ('actual native contour', 'B', (490.0, 260.0), (490.0, 196.0))
+REJECT wrong_label assertion
+REJECT reverse_A assertion
+REJECT missing_axes ('actual center stroke', (90.0, 312.0), (96.93333333333334, 312.0))
+REJECT wrong_cone_angle assertion
+REJECT wrong_sphere_radius assertion
+REJECT swap_hole_address assertion
+REJECT wrong_coordinate ('actual coordinate table', 2, 1)
+REJECT wrong_connectivity assertion
+REJECT old_TT_position assertion
+REJECT aux_old_position FORM1_AUX_GRAPH19_25: (302.00017700195303, 60, 'Перв. примен.', 0, 0, 0)
+REJECT field26_empty FIELD26_EMPTY
+REJECT field26_wrong_angle FIELD26_ANGLE
+REJECT field26_wrong_id FIELD26_IDENTITY
+REJECT field26_mask FIELD26_MASK
+REJECT hd0 ('horizontal dimension', '120', '99')
+REJECT hd1 ('horizontal dimension', '⌀16', '99')
+REJECT hd2 ('horizontal dimension', '⌀16', '99')
+REJECT hd3 ('horizontal dimension', '⌀16', '99')
+REJECT vd0 ('vertical dimension', '80', '99')
+REJECT vd1 ('vertical dimension', '32', '99')
+REJECT vd2 ('vertical dimension', '8', '99')
+REJECT vd3 ('vertical dimension', '12', '99')
+REJECT vd4 ('vertical dimension', '5', '99')
+REJECT vd5 ('vertical dimension', '10', '99')
+REJECT vd6 ('vertical dimension', '18*', '99')
+REJECT vd7 ('vertical dimension', '12', '99')
+REJECT vd8 ('vertical dimension', '20*', '99')
+REJECT authority assertion
+PASS 69

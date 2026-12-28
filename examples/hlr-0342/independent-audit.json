@@ -1,0 +1,60 @@
+{
+  "step_sha256": "e47cd718dad3ce96f1f593dda49a224641e10c1b5416bc10db1e2f9ee61e9a9f",
+  "pdf_sha256": "5d64ad7039ffe96ef1446aaf8274c52fe22bf3a2cf32a90bd589f9ec68d0683f",
+  "same_volume_actual_witnesses": [
+    {
+      "mutation": "W2_round",
+      "actual_volume_mm3": 82088.10657882993,
+      "absolute_delta_mm3": 1.1350493878126144e-09,
+      "rejected": ""
+    },
+    {
+      "mutation": "R1_reverse",
+      "actual_volume_mm3": 82088.10657883114,
+      "absolute_delta_mm3": 7.275957614183426e-11,
+      "rejected": "('actual rib top endpoints', 'R1', 12, [9.5, 14.5], 3)"
+    },
+    {
+      "mutation": "R2_reverse",
+      "actual_volume_mm3": 82088.10657883092,
+      "absolute_delta_mm3": 1.4551915228366852e-10,
+      "rejected": "('actual rib top endpoints', 'R2', 20, [65.0, 71.0], 8)"
+    },
+    {
+      "mutation": "R1_constant",
+      "actual_volume_mm3": 82088.1065788311,
+      "absolute_delta_mm3": 2.9103830456733704e-11,
+      "rejected": ""
+    },
+    {
+      "mutation": "R2_constant",
+      "actual_volume_mm3": 82088.10657883101,
+      "absolute_delta_mm3": 5.820766091346741e-11,
+      "rejected": ""
+    },
+    {
+      "mutation": "R1_shift_y",
+      "actual_volume_mm3": 82088.10657883107,
+      "absolute_delta_mm3": 0.0,
+      "rejected": "('actual rib top endpoints', 'R1', 12, [11.5, 14.5], 3)"
+    },
+    {
+      "mutation": "R2_shift_y",
+      "actual_volume_mm3": 82088.10657883105,
+      "absolute_delta_mm3": 1.4551915228366852e-11,
+      "rejected": "('actual rib top endpoints', 'R2', 20, [65.0, 73.0], 8)"
+    }
+  ],
+  "actual_base_hatch_mask": {
+    "paper_bbox_mm": [
+      180,
+      387,
+      200,
+      397
+    ],
+    "mutated_pdf_sha256": "a5a69e4bb144c6be43d211b59a526079282d885a4469fda663a457b1d3902d71",
+    "rejected": "base material raster hatch missing",
+    "retained_source_hatch_vectors": true
+  },
+  "manufacturing_release_allowed": false
+}

@@ -1,0 +1,31 @@
+{
+  "scope": "selected actual sampled segment endpoint sets; A removed section and hypothetical full cut look identical in uniform region; B/V full cuts actual rear contours, role not inferred from appearance alone",
+  "step_sha256": "55f7d263f0d5b05db3b38ea32f7c0a5f62e67e6b818020970eb2cd018abe0fc3",
+  "rows": [
+    {
+      "id": "A",
+      "actual_section_segments": 175,
+      "actual_full_cut_segments": 175,
+      "actual_rear_only_segments": 0,
+      "section_segments_missing_in_full": 0,
+      "appearance_can_distinguish": false
+    },
+    {
+      "id": "B",
+      "actual_section_segments": 435,
+      "actual_full_cut_segments": 545,
+      "actual_rear_only_segments": 110,
+      "section_segments_missing_in_full": 0,
+      "appearance_can_distinguish": true
+    },
+    {
+      "id": "V",
+      "actual_section_segments": 264,
+      "actual_full_cut_segments": 446,
+      "actual_rear_only_segments": 182,
+      "section_segments_missing_in_full": 0,
+      "appearance_can_distinguish": true
+    }
+  ],
+  "manufacturing_release_allowed": false
+}

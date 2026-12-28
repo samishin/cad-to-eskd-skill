@@ -1,0 +1,252 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "geometry": {
+    "one_valid_solid": true,
+    "faces": 14,
+    "actual_cylinders": 5,
+    "geometry_pairs_by_slot": [
+      195,
+      195,
+      195
+    ],
+    "analytic_volume_mm3": 169883.25408184787,
+    "actual_volume_mm3": 169883.2540908616,
+    "OCC_adaptive_estimated_relative_error": 2.9960946382054543e-14,
+    "nonadaptive_volume_mm3": 169883.2503215109,
+    "sections": [
+      {
+        "station_z_mm": 12,
+        "components": 1,
+        "actual_mm2": 2718.665249407513,
+        "analytic_mm2": 2718.6657475917154
+      },
+      {
+        "station_z_mm": 42,
+        "components": 3,
+        "actual_mm2": 2558.4037346138075,
+        "analytic_mm2": 2558.4050519213506
+      },
+      {
+        "station_z_mm": 56,
+        "components": 2,
+        "actual_mm2": 2654.6055247159147,
+        "analytic_mm2": 2654.60632194609
+      }
+    ]
+  },
+  "pdf": {
+    "actual_HLR_contour_segments": [
+      950,
+      904,
+      834,
+      1888,
+      1702,
+      1735,
+      1888
+    ],
+    "dense_raster_witnesses": 13321,
+    "full_cut_rear_only_raster_points": [
+      0,
+      324,
+      488
+    ],
+    "hatch": [
+      {
+        "counts": [
+          318,
+          594
+        ],
+        "ratios": [
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "counts": [
+          342,
+          547
+        ],
+        "ratios": [
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "counts": [
+          324,
+          573
+        ],
+        "ratios": [
+          0.0,
+          1.0
+        ]
+      }
+    ],
+    "scope": "selected dimensions and actual section topology",
+    "selected_auxiliary": {
+      "cells": 7,
+      "upper_mm": [
+        302.00017700195303,
+        422.00017700195303
+      ],
+      "lower_mm": [
+        444.00017700195303,
+        589.000177001953
+      ],
+      "gap_mm": 22,
+      "field26_designation": "СПУРВ.0335",
+      "rotation_deg": 180,
+      "glyph_dark_pixels": [
+        1003,
+        1350,
+        1290,
+        1381,
+        2172,
+        281,
+        1268,
+        1326,
+        1256,
+        1498
+      ]
+    },
+    "glyph_screen": {
+      "pdf_sha256": "71d8b3e8411802b76e6efd5a74fe3e72e74591599902fc578084a3f83a6f0497",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 65,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    }
+  },
+  "negative_rejections": [
+    [
+      "mask_outer_contour",
+      "actual dense contour raster"
+    ],
+    [
+      "mask_body_length_label_partial",
+      "('actual embedded glyph ink missing', '64', '6')"
+    ],
+    [
+      "mask_body_length_label_full",
+      "('actual embedded glyph ink missing', '64', '6')"
+    ],
+    [
+      "outer_d",
+      "independent smooth radial-slot integral volume"
+    ],
+    [
+      "bore_d",
+      "independent smooth radial-slot integral volume"
+    ],
+    [
+      "length",
+      "independent smooth radial-slot integral volume"
+    ],
+    [
+      "swap_open_ends",
+      "independent smooth radial-slot integral volume"
+    ],
+    [
+      "wrong_cap_station",
+      "independent smooth radial-slot integral volume"
+    ],
+    [
+      "wrong_equal_station_swap",
+      "independent smooth radial-slot integral volume"
+    ],
+    [
+      "wrong_width",
+      "independent smooth radial-slot integral volume"
+    ],
+    [
+      "wrong_azimuth",
+      "actual radial analytical cap radius/axis/center"
+    ],
+    [
+      "wrong_cap_radius",
+      "independent smooth radial-slot integral volume"
+    ],
+    [
+      "not_through_wall",
+      "independent smooth radial-slot integral volume"
+    ],
+    [
+      "missing_slot",
+      "independent smooth radial-slot integral volume"
+    ],
+    [
+      "square_cap",
+      "independent smooth radial-slot integral volume"
+    ],
+    [
+      "swap_size_ends",
+      "dimension span"
+    ],
+    [
+      "wrong_width",
+      "('addressed text', '4', 605, 29.4)"
+    ],
+    [
+      "wrong_length",
+      "('addressed text', '42', 236.2, 89.0)"
+    ],
+    [
+      "wrong_radius",
+      "('addressed text', 'R3*', 399.0, 63.5)"
+    ],
+    [
+      "wrong_body",
+      "('addressed text', '64', 28.2, 111)"
+    ],
+    [
+      "reverse_section",
+      "actual section cut mark"
+    ],
+    [
+      "wrong_outer",
+      "('addressed text', '⌀72', 31.2, 330)"
+    ],
+    [
+      "wrong_bore",
+      "('addressed text', '⌀40', 222.2, 330)"
+    ],
+    [
+      "swap_sections",
+      "actual addressed HLR/section contour"
+    ],
+    [
+      "removed_disjoint",
+      "actual addressed HLR/section contour"
+    ],
+    [
+      "missing_hatch",
+      "physical hatch material/void"
+    ],
+    [
+      "wrong_caption",
+      "('addressed text', 'Б-Б', 530, 237)"
+    ],
+    [
+      "wrong_authority",
+      "explicit azimuth/open-end authority"
+    ],
+    [
+      "thin_old",
+      "dimension span"
+    ],
+    [
+      "old_layout",
+      "dimension span"
+    ]
+  ],
+  "pdf_byte_exact_repeat": true,
+  "sha256": {
+    "SPURV-0335.step": "ad3677d020e3793c185ce24867d889fca6c88f9e70b2db7d3ee5b01239320daa",
+    "SPURV-0335.pdf": "71d8b3e8411802b76e6efd5a74fe3e72e74591599902fc578084a3f83a6f0497",
+    "requirements.json": "e2dcb567dd555e101b20789767a1adb9e5012308b6a0922b4c0ba305a043c296"
+  }
+}

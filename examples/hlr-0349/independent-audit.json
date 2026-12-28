@@ -1,0 +1,69 @@
+{
+  "old_A_label_negative": [
+    {
+      "text": "A",
+      "bbox_mm": [
+        395.621,
+        100.696,
+        399.379,
+        106.501
+      ],
+      "old_overlap_pixels": 422,
+      "new_overlap_pixels": 422,
+      "added_pixels": 0,
+      "removed_pixels": 0
+    }
+  ],
+  "step_sha256": "ece3fef21673b99e717cf38cb4da7cff8919d792c41db67b450a125e96329245",
+  "pdf_sha256": "918314f35224ebcf4e6e3d251e58484a14adaedec9498a367ca5243dc0f17b35",
+  "actual_equal_volume_network_witness": {
+    "original_volume_mm3": 632271.5931961878,
+    "mutant_volume_mm3": 632271.5931961878,
+    "absolute_difference_mm3": 0.0,
+    "original_groups": [
+      [
+        "A",
+        "B",
+        "D"
+      ],
+      [
+        "C",
+        "E"
+      ]
+    ],
+    "mutant_groups": [
+      [
+        "A"
+      ],
+      [
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    ],
+    "checker_rejected": "('address component', 'D', [])"
+  },
+  "roughness_glyphs": [
+    {
+      "label": "Ra 1,6",
+      "source_glyph_dark_pixels": 4648,
+      "actual_visible_dark_pixels": 4648,
+      "visible_fraction": 1.0
+    },
+    {
+      "label": "Ra 3,2",
+      "source_glyph_dark_pixels": 4563,
+      "actual_visible_dark_pixels": 4563,
+      "visible_fraction": 1.0
+    }
+  ],
+  "masked_Ra_negative": {
+    "source_glyph_pixels": 4648,
+    "actual_visible_pixels": 2132,
+    "visible_fraction": 0.45869191049913943,
+    "retained_text_vector": true,
+    "rejected": true
+  },
+  "manufacturing_release_allowed": false
+}

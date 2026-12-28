@@ -1,0 +1,2 @@
+# civil_prismatic_skew_stepped_through_channel_independent_oblique_blind_and_open_shelf
+geometry.read(step); check_model.check_model(step)->solid,report; drawing.actual(str(step.resolve()),sha(step))->dict of actual view/cut geometries; drawing.render(step,pdf); check.verify_pdf(pdf,gs,heavy=True,contours=True). Целевой профиль фиксирован; не универсальная CAD реконструкция. Без функциональной пригодности, производственного выпуска, назначения допусков/материала/технологии.
