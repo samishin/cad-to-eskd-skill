@@ -1,0 +1,87 @@
+{
+  "positive": {
+    "pdf_sha256": "11d2c457967dd668cc2d2498b7d27f44bda50571146658e2dcfb2cc4e89bb5b0",
+    "top_rows": [
+      2,
+      3
+    ],
+    "base_datum_and_flatness_separate": true,
+    "raster_samples": 297,
+    "five_cell_texts": true,
+    "scope": "selected fixed physical fixture, no general GD&T recognition or manufacturing release",
+    "manufacturing_release_allowed": false
+  },
+  "negative_cases": 17,
+  "negatives": [
+    [
+      "missing_divider",
+      "physical frame/leader/symbol mismatch"
+    ],
+    [
+      "extend_datum",
+      "physical frame/leader/symbol mismatch"
+    ],
+    [
+      "wide_flat_top",
+      "physical frame/leader/symbol mismatch"
+    ],
+    [
+      "extra_upper_cell",
+      "extra physical cell/symbol line"
+    ],
+    [
+      "merge_bottom_datum",
+      "extra physical cell/symbol line"
+    ],
+    [
+      "symbol_missing",
+      "physical frame/leader/symbol mismatch"
+    ],
+    [
+      "wrong_top_surface",
+      "physical frame/leader/symbol mismatch"
+    ],
+    [
+      "base_leader_missing",
+      "physical frame/leader/symbol mismatch"
+    ],
+    [
+      "datum_shift",
+      "arrow/datum triangle address"
+    ],
+    [
+      "swap_values",
+      "wrong row/cell label"
+    ],
+    [
+      "datum_in_top",
+      "wrong row/cell label"
+    ],
+    [
+      "wrong_value",
+      "wrong row/cell label"
+    ],
+    [
+      "duplicate_datum",
+      "datum in flatness row"
+    ],
+    [
+      "mask_symbol",
+      "masked cell/leader/symbol"
+    ],
+    [
+      "mask_text",
+      "masked text physical glyph"
+    ],
+    [
+      "mask_leader",
+      "masked cell/leader/symbol"
+    ],
+    [
+      "mask_cell",
+      "masked cell/leader/symbol"
+    ]
+  ],
+  "exact_repeat": true,
+  "manufacturing_release_allowed": false
+}

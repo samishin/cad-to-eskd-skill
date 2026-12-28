@@ -1,0 +1,36 @@
+{
+  "aux_glyph_raster_witnesses": 79,
+  "aux_grid_raster_witnesses": 351,
+  "actual_contour_raster_samples": 135,
+  "actual_arrow_tips": 12,
+  "selected_outer_spacing_mm": [
+    23.99999932183158,
+    31.999979358249234
+  ],
+  "dpi": 600,
+  "negative_cases": [
+    {
+      "mutation": "graph26_mask",
+      "rejected": "masked auxiliary glyph"
+    },
+    {
+      "mutation": "aux_row_label_mask",
+      "rejected": "masked auxiliary glyph"
+    },
+    {
+      "mutation": "aux_grid_mask",
+      "rejected": "masked grid"
+    },
+    {
+      "mutation": "contour_mask",
+      "rejected": "CAD contour white mask"
+    },
+    {
+      "mutation": "invent_registration",
+      "rejected": "invented ink"
+    }
+  ],
+  "negative_count": 5,
+  "pdf_sha256": "a5fb7d86f8c7e37769c11fa4e8fd4cb7851ba23ab6b7481ecd79cba5cb40ec02",
+  "manufacturing_release_allowed": false
+}

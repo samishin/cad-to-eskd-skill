@@ -1,0 +1,22 @@
+{
+ "designation":"СПУРВ.0281","drawing_designation":"СПУРВ.0281 СБ","revision":"01","name":"Блок установочный склеиваемый",
+ "purpose":"Авторская учебная гражданская сборка установочного блока измерительной оснастки. Заданы лишь номинальная геометрия, две области соединения и явно исключённая полоса. Не доказана прочность или эксплуатационная работоспособность.",
+ "parts":[
+  {"position":1,"designation":"СПУРВ.0281.001","name":"Основание","quantity":1,"occurrences":["P1_BASE"]},
+  {"position":2,"designation":"СПУРВ.0281.002","name":"Вкладыш верхний","quantity":1,"occurrences":["P2_TOP_INSERT"]},
+  {"position":3,"designation":"СПУРВ.0281.003","name":"Вкладыш нижний","quantity":1,"occurrences":["P3_BOTTOM_INSERT"]}
+ ],
+ "base":{"bbox_mm":[0,120,0,80,0,18],"mounts":[{"center_xy_mm":[9,9],"diameter_mm":6},{"center_xy_mm":[111,71],"diameter_mm":8}]},
+ "top":{"bbox_mm":[15,60,12,42,18,30],"upper_corner_relief_bbox_mm":[15,25,12,20,25,30]},
+ "bottom":{"bbox_mm":[70,108,28,66,-8,0],"lower_blind_relief_bbox_mm":[82,98,38,56,-8,-4]},
+ "bond_authority":{"source":"authorial educational requirements confirmed for this fixture only",
+  "coordinate_origin":"base left/front/bottom; X length, Y width from front edge, Z upwards",
+  "interfaces":[
+   {"id":"E1","owners":["P1_BASE","P2_TOP_INSERT"],"plane_z_mm":18,"contact_x_mm":[15,60],"contact_y_mm":[12,42],"bond_x_mm":[15,60],"bond_y_mm":[12,42],"excluded_x_mm":null,"closed_line_seam":false,"tt_item":2},
+   {"id":"E2","owners":["P1_BASE","P3_BOTTOM_INSERT"],"plane_z_mm":0,"contact_x_mm":[70,108],"contact_y_mm":[28,66],"bond_x_mm":[70,102],"bond_y_mm":[28,66],"excluded_x_mm":[102,108],"closed_line_seam":false,"tt_item":3}
+  ],
+  "adhesive_material":null,"layer_thickness_mm":null,"process":null,"strength":null,"tolerances":null,
+  "representation":"nominal coincident faces; no physical adhesive layer in STEP; 2s is conditional graphic width, not physical thickness"
+ },
+ "manufacturing_release_allowed":false
+}

@@ -1,0 +1,47 @@
+{
+  "aux_grid_raster_witnesses": 351,
+  "actual_contour_raster_samples": 168,
+  "actual_arrow_tips": 12,
+  "position_dots": 5,
+  "absent_repeated_round_head_raster_samples": 8,
+  "selected_outer_spacing_mm": [
+    38.000027635362414,
+    35.00000080532497,
+    20.000028143988743,
+    20.000028143988743
+  ],
+  "dpi": 600,
+  "negative_cases": [
+    {
+      "mutation": "graph26_mask",
+      "rejected": "masked graph26"
+    },
+    {
+      "mutation": "aux_grid_mask",
+      "rejected": "masked auxiliary grid"
+    },
+    {
+      "mutation": "contour_mask",
+      "rejected": "CAD contour white mask"
+    },
+    {
+      "mutation": "arrow_mask",
+      "rejected": ""
+    },
+    {
+      "mutation": "position_mask",
+      "rejected": ""
+    },
+    {
+      "mutation": "quantity",
+      "rejected": "actual CSV rows"
+    },
+    {
+      "mutation": "occurrence",
+      "rejected": "actual CSV rows"
+    }
+  ],
+  "negative_count": 7,
+  "pdf_sha256": "bf68e7d9f21b7b09bfa4d6c4b257447f714c57fb302c0f73da1909531b61dc97",
+  "manufacturing_release_allowed": false
+}

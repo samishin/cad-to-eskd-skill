@@ -1,0 +1,21 @@
+{
+ "schema":1,"designation":"СПУРВ.0283","drawing_designation":"СПУРВ.0283 СБ","name":"Секторный узел","revision":"01",
+ "profile":"civil_pair_of_cam_followers_single_rotary_sector_support_two_distinct_tracks",
+ "authority":"Самостоятельная гражданская учебная статическая сборка секторной направляющей с двумя независимыми роликами. Номинальные контакты геометрические, не рабочие посадки, не кинематический или прочностной расчет.",
+ "manufacturing_release_allowed":false,
+ "sector":{"angle_deg":[0,90],"base_radii_mm":[18,110],"base_z_mm":[0,8],"tracks":[{"address":"Д1","radii_mm":[35,45],"z_mm":[8,18]},{"address":"Д2","radii_mm":[74,84],"z_mm":[8,28]}]},
+ "stations":[{"address":"С1","radius_mm":55,"azimuth_deg":30,"roller_z_mm":[11,17],"spacer_height_mm":3,"axle_stem_height_mm":17,"track":"Д1"},{"address":"С2","radius_mm":94,"azimuth_deg":60,"roller_z_mm":[20,26],"spacer_height_mm":12,"axle_stem_height_mm":26,"track":"Д2"}],
+ "roller":{"radius_mm":10,"bore_radius_mm":4,"height_mm":6},
+ "spacer":{"outer_radius_mm":6,"bore_radius_mm":4},
+ "axle":{"stem_radius_mm":4,"head_radius_mm":6,"head_height_mm":3},
+ "parts":[
+  {"position":1,"designation":"СПУРВ.0283.01","name":"Сектор","quantity":1,"occurrences":["P1_SECTOR"]},
+  {"position":2,"designation":"СПУРВ.0283.02","name":"Ролик","quantity":2,"occurrences":["P2_ROLLER_1","P2_ROLLER_2"]},
+  {"position":3,"designation":"СПУРВ.0283.03","name":"Ось малая","quantity":1,"occurrences":["P3_AXLE_1"]},
+  {"position":4,"designation":"СПУРВ.0283.04","name":"Ось большая","quantity":1,"occurrences":["P4_AXLE_2"]},
+  {"position":5,"designation":"СПУРВ.0283.05","name":"Кольцо малое","quantity":1,"occurrences":["P5_SPACER_1"]},
+  {"position":6,"designation":"СПУРВ.0283.06","name":"Кольцо большое","quantity":1,"occurrences":["P6_SPACER_2"]}
+ ],
+ "material":null,"manufacturing_technology":null,"working_fit_tolerance":null,"kinematics":null,"load_authority":null,
+ "release_blockers":["Материал, рабочие посадки, нагрузки и технология не утверждены.","Показаны только статические номинальные геометрические контакты, не подтверждены крепление, движение, зацепление или эксплуатационная пригодность.","Деталировка, промышленный выпуск, КОМПАС/CDW и печать не подтверждены."]
+}

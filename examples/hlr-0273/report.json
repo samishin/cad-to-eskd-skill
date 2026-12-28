@@ -1,0 +1,575 @@
+{
+  "status": "pass",
+  "designation": "СПУРВ.0273",
+  "revision": "01",
+  "step_sha256": "9d6ad3a16bf8778b9b2b8ec78a2948ff6318db617bd90cd890d832a04897c69f",
+  "pdf_sha256": "d962895a2130d24dcb75bdd0b065569148a3ffbf56d08b68242bbdfa2f7fe320",
+  "requirements_sha256": "cfc8709ab05448600c363d5a573e808eadd756f4744c0f4d116974964f5e1424",
+  "glyph_audit_sha256": "fa2811d34fea1c6ee86107e946116452ff6a5d7f6cbd7a42f6716a52ad0c23df",
+  "CAD": {
+    "solid_count": 1,
+    "volume_mm3": 251018.89858534533,
+    "actual_distinct_complement_volumes_mm3": [
+      23037.29892499389,
+      33143.8024871462
+    ],
+    "actual_classification_and_ellipse_probes": 6045,
+    "actual_ellipses": [
+      {
+        "address": "К1",
+        "actual_major_radius": 20.446811897301,
+        "actual_minor_radius": 20.0,
+        "actual_center": [
+          39.99999999999828,
+          32.0,
+          37.00000000000813
+        ],
+        "actual_area": 1284.7110809178635,
+        "boundary_samples": 120
+      },
+      {
+        "address": "К2",
+        "actual_major_radius": 17.09364075258,
+        "actual_minor_radius": 17.0,
+        "actual_center": [
+          39.99999999999831,
+          32.0,
+          22.000000000016083
+        ],
+        "actual_area": 912.9213555939431,
+        "boundary_samples": 120
+      }
+    ],
+    "normal_rays": 97,
+    "normal_grid_thickness_min_max_mm": [
+      13.167784985943017,
+      16.338280349247892
+    ],
+    "vertical_extrema_at_common_chord_boundary_mm": [
+      13.173310451126124,
+      16.826689548873876
+    ],
+    "full_section_loops": [
+      1,
+      1
+    ],
+    "remaining_volumes_mm3": [
+      125509.44930550148,
+      124720.06569808882
+    ]
+  },
+  "PDF": {
+    "native_contour_segments": [
+      1419,
+      1231,
+      4,
+      861,
+      1034
+    ],
+    "full_cut_rear_edges": [
+      841,
+      1014
+    ],
+    "hatch": [
+      {
+        "cut": "A",
+        "material": [
+          1271,
+          1271
+        ],
+        "void_ink": [
+          0,
+          644
+        ]
+      },
+      {
+        "cut": "B",
+        "material": [
+          1091,
+          1091
+        ],
+        "void_ink": [
+          0,
+          852
+        ]
+      }
+    ],
+    "dimension_count": 13,
+    "actual_angular_dimensions": [
+      {
+        "angle": "12°",
+        "center_mm": [
+          510,
+          131
+        ],
+        "radius_mm": 33,
+        "external_arrows": false,
+        "arc_segments": 25
+      },
+      {
+        "angle": "6°",
+        "center_mm": [
+          510,
+          161
+        ],
+        "radius_mm": 32,
+        "external_arrows": true,
+        "arc_segments": 25
+      }
+    ],
+    "floor_arrows": 2,
+    "Ra_count": 2,
+    "flatness_symbol_h_mm": 3.5,
+    "flatness_symbol_base_mm": 5.6,
+    "view_arrows": [
+      {
+        "tip_mm": [
+          725,
+          88
+        ],
+        "head_mm": 5.1998860677083485,
+        "free_shaft_mm": 10.799943712022568,
+        "angle_deg": 18.00303735805385,
+        "raster_stations": 28
+      },
+      {
+        "tip_mm": [
+          725,
+          228
+        ],
+        "head_mm": 5.200236002604129,
+        "free_shaft_mm": 10.799943712022582,
+        "angle_deg": 18.001845729883946,
+        "raster_stations": 28
+      }
+    ],
+    "cut_traces": 4,
+    "trace_length_mm": 8,
+    "trace_arrow_offset_mm": 2.5,
+    "TT_rows": 12,
+    "auxiliary": {
+      "upper_start_mm": 302.0,
+      "lower_start_mm": 444.0,
+      "gap_mm": 22,
+      "actual_cells": 7,
+      "actual_divider_widths_mm": [
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          841.0000013563367,
+          594.000177001953
+        ],
+        "bbox_mm": [
+          43.683299382527665,
+          8.38785876168145,
+          66.31025051540797,
+          13.587858973609075
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0273",
+        "glyphs": 10
+      }
+    },
+    "manufacturing_release_allowed": false
+  },
+  "exact_replay": true,
+  "negative_count": 64,
+  "negatives": [
+    {
+      "mutation": "material:not authorized",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "manufacturing_technology:not authorized",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "functional_load_authority:not authorized",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "linear_deviation_mm:0.2",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "angle_deviation_deg:1",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "manufacturing_release_allowed:True",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "flatness:{'address': 'К2 floor', 'value_mm': 0.1, 'datum': None}",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "pockets:[{'address': 'К1', 'entry': 'top z60', 'entry_diameter_mm': 50, 'step_depth_mm': 6, 'inner_diameter_mm': 40, 'floor': {'z_at_x40_mm': 37, 'slope_deg': 12, 'increases_z_with_x': True}, 'Ra_um': 1.6}, {'address': 'К2', 'entry': 'bottom z0', 'entry_diameter_mm': 44, 'step_depth_mm': 5, 'inner_diameter_mm': 34, 'floor': {'z_at_x40_mm': 22, 'slope_deg': 6, 'increases_z_with_x': True}, 'Ra_um': 1.6}]",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "width",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "offset_upper",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('classification', 15.3, 32, 54.1)"
+    },
+    {
+      "mutation": "offset_lower",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('classification', 19.7, 24, 0.2)"
+    },
+    {
+      "mutation": "swap_depth",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('classification', 23.3, 32, 21)"
+    },
+    {
+      "mutation": "invert_slope",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('classification', 20.3, 32, 35)"
+    },
+    {
+      "mutation": "top_angle",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "bottom_angle",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('classification', 56.7, 32, 24)"
+    },
+    {
+      "mutation": "parallel_web",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('classification', 34, 19.7, 21)"
+    },
+    {
+      "mutation": "top_depth",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('classification', 34, 14.7, 35)"
+    },
+    {
+      "mutation": "bottom_depth",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('classification', 23.3, 32, 21)"
+    },
+    {
+      "mutation": "top_inner",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('classification', 19.7, 32, 35)"
+    },
+    {
+      "mutation": "bottom_inner",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('classification', 22.7, 32, 5.1)"
+    },
+    {
+      "mutation": "top_entry",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('classification', 14.7, 32, 54.1)"
+    },
+    {
+      "mutation": "top_step",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('classification', 15.3, 32, 53.9)"
+    },
+    {
+      "mutation": "bottom_entry",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('classification', 34, 10.3, 0.2)"
+    },
+    {
+      "mutation": "bottom_step",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('classification', 18.3, 32, 5.1)"
+    },
+    {
+      "mutation": "through_web",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('classification', 40, 32, 24)"
+    },
+    {
+      "mutation": "no_A_hatch",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('actual hatch material/void', 'A', 1271, 0, 644, 0)"
+    },
+    {
+      "mutation": "no_B_hatch",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('actual hatch material/void', 'B', 1091, 0, 852, 0)"
+    },
+    {
+      "mutation": "void_hatch",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('actual hatch material/void', 'A', 1271, 1271, 644, 40)"
+    },
+    {
+      "mutation": "A_section_only",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('actual native contour', 'A', (560.0, 85.0), (559.6, 85.0))"
+    },
+    {
+      "mutation": "B_section_only",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('actual native contour', 'C', (538.0, 430.0), (537.6, 430.0))"
+    },
+    {
+      "mutation": "bad_cut_label",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "reverse_end",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('aux view arrow base/direction', (725, 88))"
+    },
+    {
+      "mutation": "reverse_A",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "reverse_B",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "short_trace",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "bad_length",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('horizontal dimension', '80', '81')"
+    },
+    {
+      "mutation": "bad_width",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('vertical dimension', '64', ['65'])"
+    },
+    {
+      "mutation": "bad_center_x",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('horizontal dimension', '40', '41')"
+    },
+    {
+      "mutation": "bad_center_y",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('vertical dimension', '32', ['33'])"
+    },
+    {
+      "mutation": "bad_thickness",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('vertical dimension', '60', ['61'])"
+    },
+    {
+      "mutation": "bad_upper_dia",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('horizontal dimension', 'Ø40', 'Ø41')"
+    },
+    {
+      "mutation": "bad_lower_dia",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('horizontal dimension', 'Ø34', 'Ø35')"
+    },
+    {
+      "mutation": "bad_top_step",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('vertical dimension', '6', ['7'])"
+    },
+    {
+      "mutation": "bad_bottom_step",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('vertical dimension', '5', ['6'])"
+    },
+    {
+      "mutation": "bad_top_depth",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('vertical dimension', '23', ['22'])"
+    },
+    {
+      "mutation": "bad_bottom_depth",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('vertical dimension', '22', ['23'])"
+    },
+    {
+      "mutation": "swap_floor_addr",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "actual inclined floor arrow"
+    },
+    {
+      "mutation": "swap_angles",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "bad_angle_arc",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('actual angle arc', '12°', 0)"
+    },
+    {
+      "mutation": "invert_angle_table",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "1.Неуказанныепредельныеотклонениялинейныхразмеров±0,1мм,углов±0,5°.2.К1иК2—раздельныекарманы.Осикармановсовпадают.ОбаднищанаА–Аподнимаютсявлево.3.Raиплоскостность—учебные.Шероховатостьпрочихповерхностейненормирована.4.Материал,назначениеитехнологиянезаданы.5.Учебнаягеометрия.Недляпроизводства."
+    },
+    {
+      "mutation": "no_Ra",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "swap_Ra",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "bad_Ra_address",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "old_ra",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "old_flatness",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "App.A flatness"
+    },
+    {
+      "mutation": "bad_flatness_value",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "bad_flatness_address",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "bad_TT",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "1.Неуказанныепредельныеотклонениялинейныхразмеров±0,1мм,углов±0,5°.2.К1иК2сообщаются.Осикармановсовпадают.ОбаднищанаА–Аподнимаютсявправо.3.Raиплоскостность—учебные.Шероховатостьпрочихповерхностейненормирована.4.Материал,назначениеитехнологиянезаданы.5.Учебнаягеометрия.Недляпроизводства."
+    },
+    {
+      "mutation": "old_TT_position",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "aux_old_position",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "FORM1_AUX_GRAPH19_25: (302.00017700195303, 60, 'Перв. примен.', 0, 0, 0)"
+    },
+    {
+      "mutation": "field26_empty",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "FIELD26_EMPTY"
+    },
+    {
+      "mutation": "field26_wrong_angle",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "FIELD26_ANGLE"
+    },
+    {
+      "mutation": "field26_wrong_id",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "FIELD26_IDENTITY"
+    },
+    {
+      "mutation": "field26_mask",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "FIELD26_MASK"
+    }
+  ],
+  "manufacturing_release_allowed": false
+}

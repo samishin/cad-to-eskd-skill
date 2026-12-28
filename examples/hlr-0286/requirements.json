@@ -1,0 +1,69 @@
+{
+  "designation": "СПУРВ.0286",
+  "revision": "01",
+  "name": "Трубка пространственно изогнутая",
+  "purpose": "Авторская учебная гражданская полая деталь лабораторной измерительной оснастки. Геометрия сформированного состояния без назначения давления, герметичности, несущей способности и технологии.",
+  "outer_diameter_mm": 12,
+  "outer_diameter_deviation_mm": "±0,1",
+  "normal_wall_mm": 2,
+  "normal_wall_deviation_mm": "±0,1",
+  "inner_diameter_mm_reference": 8,
+  "axis_definition": {
+    "origin_mm": [
+      0,
+      0,
+      0
+    ],
+    "initial_direction": "+X",
+    "straight_lengths_mm": [
+      35,
+      45,
+      30
+    ],
+    "bend1": {
+      "centerline_radius_mm": 25,
+      "angle_deg": 90,
+      "plane": "XY",
+      "turn": "+X to +Y"
+    },
+    "bend2": {
+      "centerline_radius_mm": 18,
+      "angle_deg": 60,
+      "plane": "YZ parallel at X=60",
+      "turn": "+Y toward +Z"
+    },
+    "tangent_joins": true,
+    "length_deviation_mm": "±0,2",
+    "radius_deviation_mm": "±0,2",
+    "angle_deviation_deg": "±1°",
+    "planes_dihedral_angle_deg": 90,
+    "plane_dihedral_deviation_deg": "±1°"
+  },
+  "ends": {
+    "both_plain_normal_to_local_axis": true,
+    "Ra": "3,2"
+  },
+  "normal_sections": [
+    {
+      "path_address": "straight 1",
+      "station_mm": 15,
+      "address_id": "A",
+      "display_label": "А-А"
+    },
+    {
+      "path_address": "bend 2",
+      "angle_deg": 30,
+      "address_id": "B",
+      "display_label": "А-А"
+    },
+    {
+      "path_address": "straight 3",
+      "station_mm": 15,
+      "address_id": "C",
+      "display_label": "А-А"
+    }
+  ],
+  "material": null,
+  "manufacturing_release_allowed": false,
+  "section_display": "three distinct actual normal planes, identical annuli, common removed section А-А under GOST 2.305-2008 §7.7"
+}

@@ -818,6 +818,7 @@ def main():
     s=sub.add_parser('review-example',help='Повторная проверка конкретной зарегистрированной учебной пары');s.add_argument('designation');deps(s)
     s=sub.add_parser('chamfer-review',help='Адресная модель/лист: фаска показанная или условно опущенная');s.add_argument('step',type=Path);s.add_argument('pdf',type=Path);s.add_argument('witnesses',type=Path)
     s=sub.add_parser('roughness-review',help='Адресная область Ra и фактические знаки по подтверждённым поверхностям');s.add_argument('pdf',type=Path);s.add_argument('witnesses',type=Path)
+    s=sub.add_parser('section-topology-review',help='Выборочная топология секущей плоскости: число областей материала, не PDF');s.add_argument('step',type=Path);s.add_argument('witnesses',type=Path)
     s=sub.add_parser('tt-columns-review',help='Явные колонки технических требований и исходный список; выборочная проверка PDF');s.add_argument('pdf',type=Path);s.add_argument('witnesses',type=Path)
     s=sub.add_parser('spacing-review',help='Адресная проверка внешних размерных линий по бумажным мм');s.add_argument('pdf',type=Path);s.add_argument('witnesses',type=Path)
     s=sub.add_parser('normcheck',help='Предварительный текстовый нормоконтроль PDF');s.add_argument('pdf',type=Path)
@@ -864,6 +865,9 @@ def main():
             from roughness_application import check_pdf as verify_ra_application
             result=verify_ra_application(a.pdf,read_json(a.witnesses));emit(result)
             return 3 if result['unknown_surfaces'] else 0
+        if a.command=='section-topology-review':
+            from section_topology_gate import topology
+            result=topology(a.step,read_json(a.witnesses));emit(result);return 0 if result['status']=='selected_topology_compatible' else 3
         if a.command=='tt-columns-review':
             from tt_columns import verify as verify_tt
             result=verify_tt(a.pdf,read_json(a.witnesses));emit(result);return 0

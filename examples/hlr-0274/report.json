@@ -1,0 +1,175 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "one_valid_solid": true,
+    "analytic_volume_mm3": 289782.9256391281,
+    "actual_volume_mm3": 289782.9256391301,
+    "actual_planar_faces": 12,
+    "actual_included_angles_deg": [
+      90,
+      60
+    ],
+    "physical_flank_probe_pairs": 80,
+    "web_material_witnesses": 45,
+    "web_nominal_mm": 17,
+    "section_loops": [
+      1,
+      1
+    ]
+  },
+  "pdf": {
+    "native_contour_segments": [
+      13,
+      13,
+      10,
+      10
+    ],
+    "hatch": [
+      [
+        [
+          601,
+          1019
+        ],
+        [
+          0.009983361064891847,
+          1.0
+        ]
+      ],
+      [
+        [
+          690,
+          1521
+        ],
+        [
+          0.004347826086956522,
+          1.0
+        ]
+      ]
+    ],
+    "auxiliary": {
+      "checked_cells": 7,
+      "upper_mm": [
+        302.00017700195303,
+        422.00017700195303
+      ],
+      "lower_mm": [
+        444.00017700195303,
+        589.000177001953
+      ],
+      "gap_mm": 22,
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          841.0000013563367,
+          594.000177001953
+        ],
+        "bbox_mm": [
+          43.60204895867241,
+          8.38785876168145,
+          66.39150093926322,
+          13.587858973609075
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0274",
+        "glyphs": 10
+      },
+      "graphics_collision": false
+    },
+    "glyph_ink_audit": {
+      "pdf_sha256": "4e2924981947afb751adb597be7109d7643eeb60ec8615d9e4579b427afef26e",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 60,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    }
+  },
+  "mutations_rejected": [
+    [
+      "length",
+      "bounds"
+    ],
+    [
+      "shift_top",
+      "actual inclined face normal/area/address"
+    ],
+    [
+      "shift_bottom",
+      "actual inclined face normal/area/address"
+    ],
+    [
+      "mirror_top",
+      "actual inclined face normal/area/address"
+    ],
+    [
+      "depth_top",
+      "analytic volume"
+    ],
+    [
+      "touch",
+      "analytic volume"
+    ],
+    [
+      "swap_angles",
+      "analytic volume"
+    ],
+    [
+      "wrong_angle",
+      "analytic volume"
+    ],
+    [
+      "no_hatch",
+      "('actual hatch', 'A', [601, 1019], [0.009983361064891847, 0.001962708537782139])"
+    ],
+    [
+      "wrong_cut",
+      "cut stroke and arrow line"
+    ],
+    [
+      "wrong_bottom",
+      "('native CAD contour', 'G', (0.0, 0.0), (0.0, -72.0))"
+    ],
+    [
+      "swap_cuts",
+      "('native CAD contour', 'B', (1.110223024625e-16, 46.0), (1.110223024625e-16, 32.0))"
+    ],
+    [
+      "swap_angle_text",
+      "('addressed text', '90°±0,5°', 170, 367)"
+    ],
+    [
+      "swap_ra",
+      "surface-addressed roughness"
+    ],
+    [
+      "wrong_note",
+      "TT authority"
+    ],
+    [
+      "masked_groove",
+      "visible physical groove line raster"
+    ],
+    [
+      "masked_TT",
+      "unsupported content operator"
+    ]
+  ],
+  "same_text_multiset_rejected": [
+    "no_hatch",
+    "wrong_cut",
+    "wrong_bottom",
+    "swap_cuts",
+    "swap_angle_text",
+    "swap_ra"
+  ],
+  "sha256": {
+    "SPURV-0274.step": "460104f77faac4c6f8750f6424bdad96856683c06c980f01cda296153c43b285",
+    "SPURV-0274.pdf": "4e2924981947afb751adb597be7109d7643eeb60ec8615d9e4579b427afef26e",
+    "requirements.json": "38ea2386aea769d22c3c8a4bf56381493bd4732c54bbe0e359c55d5ba6348030"
+  }
+}

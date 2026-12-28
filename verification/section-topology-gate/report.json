@@ -1,0 +1,197 @@
+{
+  "scope": "exact physical plane common, no CAD output, no PDF approval",
+  "cases": [
+    {
+      "id": "0099",
+      "step_sha256": "cd15a9575fa59fdff883da43644cefdfa4f4153229d113656560e59b4371e2dc",
+      "section_axis": "Y",
+      "coord_mm": 15,
+      "observer": 1,
+      "presentation": "removed",
+      "actual_material_components": 2,
+      "boundary_wires_per_component": [
+        1,
+        1
+      ],
+      "component_areas_mm2": [
+        672.1181948607306,
+        488.00901154086426
+      ],
+      "minimum_inter_component_gap_mm": 16.0,
+      "status": "requires_full_cut_or_applicable_special_rule",
+      "scope": "selected exact BRep plane common; no section-PDF visibility, no exceptions, no manufacturing release",
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "0099",
+      "step_sha256": "cd15a9575fa59fdff883da43644cefdfa4f4153229d113656560e59b4371e2dc",
+      "section_axis": "Y",
+      "coord_mm": 15,
+      "observer": 1,
+      "presentation": "full",
+      "actual_material_components": 2,
+      "boundary_wires_per_component": [
+        1,
+        1
+      ],
+      "component_areas_mm2": [
+        672.1181948607306,
+        488.00901154086426
+      ],
+      "minimum_inter_component_gap_mm": 16.0,
+      "status": "selected_topology_compatible",
+      "scope": "selected exact BRep plane common; no section-PDF visibility, no exceptions, no manufacturing release",
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "0147",
+      "step_sha256": "31c3f332f9c9e884c54197b7e3a6f9d3355373f1f8b40ded5419c04ad6ad0050",
+      "section_axis": "Z",
+      "coord_mm": 21,
+      "observer": 1,
+      "presentation": "removed",
+      "actual_material_components": 6,
+      "boundary_wires_per_component": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "component_areas_mm2": [
+        20.97660318096903,
+        20.976603180981733,
+        20.976603180963796,
+        20.976603180963814,
+        20.976603180976163,
+        20.976603180969015
+      ],
+      "minimum_inter_component_gap_mm": 3.999999999998846,
+      "status": "requires_full_cut_or_applicable_special_rule",
+      "scope": "selected exact BRep plane common; no section-PDF visibility, no exceptions, no manufacturing release",
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "0147",
+      "step_sha256": "31c3f332f9c9e884c54197b7e3a6f9d3355373f1f8b40ded5419c04ad6ad0050",
+      "section_axis": "Z",
+      "coord_mm": 21,
+      "observer": 1,
+      "presentation": "full",
+      "actual_material_components": 6,
+      "boundary_wires_per_component": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "component_areas_mm2": [
+        20.97660318096903,
+        20.976603180981733,
+        20.976603180963796,
+        20.976603180963814,
+        20.976603180976163,
+        20.976603180969015
+      ],
+      "minimum_inter_component_gap_mm": 3.999999999998846,
+      "status": "selected_topology_compatible",
+      "scope": "selected exact BRep plane common; no section-PDF visibility, no exceptions, no manufacturing release",
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "0264",
+      "step_sha256": "698eed316261d9ab3116df7b2f60c42e0249a1f8ecc5261705ed8c4a08f90804",
+      "section_axis": "Z",
+      "coord_mm": 15,
+      "observer": 1,
+      "presentation": "removed",
+      "actual_material_components": 1,
+      "boundary_wires_per_component": [
+        2
+      ],
+      "component_areas_mm2": [
+        3414.5561557937076
+      ],
+      "minimum_inter_component_gap_mm": null,
+      "status": "selected_topology_compatible",
+      "scope": "selected exact BRep plane common; no section-PDF visibility, no exceptions, no manufacturing release",
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "0264",
+      "step_sha256": "698eed316261d9ab3116df7b2f60c42e0249a1f8ecc5261705ed8c4a08f90804",
+      "section_axis": "Z",
+      "coord_mm": 33,
+      "observer": 1,
+      "presentation": "removed",
+      "actual_material_components": 1,
+      "boundary_wires_per_component": [
+        2
+      ],
+      "component_areas_mm2": [
+        4085.91495448709
+      ],
+      "minimum_inter_component_gap_mm": null,
+      "status": "selected_topology_compatible",
+      "scope": "selected exact BRep plane common; no section-PDF visibility, no exceptions, no manufacturing release",
+      "manufacturing_release_allowed": false
+    },
+    {
+      "synthetic": "single body U",
+      "step_sha256": "44019c7e936a84a11fb5d9e16d941bb243e034bd7bf61f03a22ebc3647e82378",
+      "section_axis": "Z",
+      "coord_mm": 10,
+      "observer": 1,
+      "presentation": "removed",
+      "actual_material_components": 2,
+      "boundary_wires_per_component": [
+        1,
+        1
+      ],
+      "component_areas_mm2": [
+        39.99999999999999,
+        39.99999999999999
+      ],
+      "minimum_inter_component_gap_mm": 20.0,
+      "status": "requires_full_cut_or_applicable_special_rule",
+      "scope": "selected exact BRep plane common; no section-PDF visibility, no exceptions, no manufacturing release",
+      "manufacturing_release_allowed": false
+    },
+    {
+      "negative": "wrong_hash",
+      "reason": "source binding missing"
+    },
+    {
+      "negative": "bad_mode",
+      "reason": "invalid section declaration"
+    },
+    {
+      "negative": "no_authority",
+      "reason": "source binding missing"
+    },
+    {
+      "negative": "out_of_range",
+      "reason": "plane outside or on limit"
+    },
+    {
+      "negative": "tangent_boundary",
+      "reason": "plane outside or on limit"
+    },
+    {
+      "negative": "bool_coord",
+      "reason": "invalid section declaration"
+    },
+    {
+      "negative": "wrong_obs",
+      "reason": "invalid section declaration"
+    },
+    {
+      "negative": "unknown_field",
+      "reason": "explicit section authority required"
+    }
+  ],
+  "manufacturing_release_allowed": false
+}

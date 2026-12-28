@@ -1,0 +1,2 @@
+# СПУРВ.0280
+Учебный пример, не выпускаемая КД. STEP, А1 СБ, A4 спецификация, CSV состава/вхождений, учебное задание, исходники, физические аудиты и паспорт. Из каталога примера: python geometry.py; python drawing.py; python check.py; python physical_audit.py. Для standalone использовать SPURV_SCRIPTS с проверенными общими скриптами СПУРВ; Python CadQuery/OCP, ReportLab, OSIFont, PyMuPDF, NumPy, pypdf. Побайтное воспроизведение относится к PDF/спецификации/CSV из неизменного STEP (не повторный STEP-экспорт).

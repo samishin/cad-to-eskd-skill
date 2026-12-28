@@ -1,0 +1,235 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 78,
+    "planar_slopes": [
+      [
+        8,
+        5,
+        10.203973721708417
+      ],
+      [
+        8,
+        6,
+        10.20397372171364
+      ],
+      [
+        8,
+        7,
+        10.203973721708417
+      ],
+      [
+        8,
+        4,
+        10.20397372171364
+      ],
+      [
+        8,
+        3,
+        10.203973721708417
+      ],
+      [
+        8,
+        0,
+        10.20397372171364
+      ],
+      [
+        8,
+        2,
+        10.20397372171364
+      ],
+      [
+        8,
+        1,
+        10.203973721708417
+      ],
+      [
+        6,
+        4,
+        15.64224645722145
+      ],
+      [
+        6,
+        5,
+        15.64224645722145
+      ],
+      [
+        6,
+        0,
+        15.642246457213142
+      ],
+      [
+        6,
+        3,
+        15.642246457213142
+      ],
+      [
+        6,
+        2,
+        15.64224645722145
+      ],
+      [
+        6,
+        1,
+        15.64224645722145
+      ]
+    ],
+    "radial_flanks": 28,
+    "analytic_cylinders": {
+      "48.0": 1,
+      "10.0": 1,
+      "34.0": 8,
+      "45.0": 8,
+      "33.0": 1,
+      "28.0": 1,
+      "17.0": 6,
+      "27.0": 6
+    },
+    "material_void_probes": 2766,
+    "analytic_volume_mm3": 95436.97714683265,
+    "actual_volume_mm3": 95436.97714683352
+  },
+  "pdf": {
+    "native_vector_raster_segments": [
+      1864,
+      5800,
+      1043,
+      1128,
+      1057
+    ],
+    "addressed_dimension_spans": 7,
+    "actual_extension_checks": 14,
+    "section_arrows": 6,
+    "detail_slopes": [
+      {
+        "segment_count": 5,
+        "angle_deg": 10.203973721731684,
+        "signed_slope": 0.18
+      },
+      {
+        "segment_count": 5,
+        "angle_deg": 15.642246457208728,
+        "signed_slope": -0.28
+      }
+    ],
+    "table_cells": 27,
+    "material_hatch_fractions": [
+      0.1136503539550631,
+      0.1080091533180778,
+      0.10893512851897184,
+      0.1057633973710819,
+      0.11326701467546538,
+      0.11110018035743564
+    ],
+    "void_ink_fractions": [
+      0.0,
+      0.0
+    ]
+  },
+  "negatives": [
+    [
+      "groove_outer",
+      "independent analytical volume"
+    ],
+    [
+      "groove_inner",
+      "independent analytical volume"
+    ],
+    [
+      "outer_radius",
+      "independent analytical volume"
+    ],
+    [
+      "outer_slope",
+      "true signed rotated slope normal"
+    ],
+    [
+      "outer_height",
+      "independent analytical volume"
+    ],
+    [
+      "outer_count",
+      "one solid 78 BRep faces"
+    ],
+    [
+      "outer_span",
+      "independent analytical volume"
+    ],
+    [
+      "inner_radius",
+      "independent analytical volume"
+    ],
+    [
+      "inner_slope",
+      "true signed rotated slope normal"
+    ],
+    [
+      "inner_height",
+      "independent analytical volume"
+    ],
+    [
+      "inner_count",
+      "one solid 78 BRep faces"
+    ],
+    [
+      "inner_span",
+      "independent analytical volume"
+    ],
+    [
+      "inner_phase",
+      "true addressed planar slope centre"
+    ],
+    [
+      "missing_outer",
+      "one solid 78 BRep faces"
+    ],
+    [
+      "single_width_swap",
+      "all independent flank angular addresses"
+    ],
+    [
+      "one_shift",
+      "true addressed planar slope centre"
+    ],
+    [
+      "wrong_dia",
+      "('addressed text', '⌀96', 155, 119)"
+    ],
+    [
+      "wrong_cut",
+      "section shaft"
+    ],
+    [
+      "wrong_pitch",
+      "('addressed text', '45°', 525, 401)"
+    ],
+    [
+      "swap_slopes",
+      "('addressed text', '10,204°', 525, 451)"
+    ],
+    [
+      "wrong_count",
+      "('addressed text', '8', 525, 391)"
+    ],
+    [
+      "wrong_scope",
+      "('TT identity', '1. Авторский профиль, не нормативное зацепление.')"
+    ],
+    [
+      "detail_missing",
+      "printed exact slope"
+    ],
+    [
+      "no_hatch",
+      "('actual material hatch', [0.0, 0.0, 0.0, 0.0, 0.11326701467546538, 0.11110018035743564])"
+    ]
+  ],
+  "exact_replay": true,
+  "sha256": {
+    "SPURV-0285.step": "17beca6f2e043110a0a8dd34e5e3e3be2479e446354cdde0975f031c567cb3e9",
+    "SPURV-0285.pdf": "b6284bc0b142c43c421fa6d7300773e878929e2ec6227d01c40935c94f852464",
+    "requirements.json": "823c5adf0a2c9e7795cffeab4b8d037442e374fa5fd641f5cacd5580706a0fd0"
+  },
+  "physical_audit_sha256": "b2ca8289c11715d36b0808c9a66ca6924a1499a256069deed409ed6fb6c9650a"
+}

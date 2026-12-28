@@ -1,0 +1,740 @@
+{
+  "status": "synthetic_figure2_verified_only",
+  "manufacturing_release_allowed": false,
+  "positives": [
+    {
+      "fixture": "local-only",
+      "exact_pdf_replay": true,
+      "authority_sha256": "dbeb1fd32869fac4a7aeae1bb35c59dcdf3f4b4e369bc03a4a4943d7baf31269",
+      "status": "synthetic_figure2_verified_only",
+      "manufacturing_release_allowed": false,
+      "pdf_sha256": "f7d7a7e68f70c2942ceb4ddcffd9f3c66a84265d6fa9ba112ebcfdf4db49d7df",
+      "authority_source_id": "AUTHOR-FIG2-SYNTHETIC-01",
+      "symbols": [
+        {
+          "address": "S1",
+          "anchor_mm": [
+            65,
+            105
+          ],
+          "h_mm": 3.5,
+          "H_mm": 8.75,
+          "stroke_mm": 0.3,
+          "method": "not_set_by_designer",
+          "parameter": {
+            "kind": "Ra",
+            "mode": "max",
+            "value": "0.63"
+          }
+        },
+        {
+          "address": "S3",
+          "anchor_mm": [
+            125,
+            90
+          ],
+          "h_mm": 3.5,
+          "H_mm": 8.75,
+          "stroke_mm": 0.3,
+          "method": "remove_layer_required",
+          "parameter": {
+            "kind": "Rz",
+            "mode": "max",
+            "value": "16"
+          }
+        },
+        {
+          "address": "S5",
+          "anchor_mm": [
+            185,
+            110
+          ],
+          "h_mm": 3.5,
+          "H_mm": 12.25,
+          "stroke_mm": 0.3,
+          "method": "no_removal_required",
+          "parameter": {
+            "kind": "Rz",
+            "mode": "range",
+            "upper": "25",
+            "lower": "6.3"
+          }
+        }
+      ],
+      "rings": [
+        {
+          "address": "S5",
+          "centre_mm": [
+            185.00000194973416,
+            107.66665704515245
+          ],
+          "radius_mm": 1.1666492886013344,
+          "leg_distances_mm": [
+            1.1666747835932183,
+            1.1666541863785453
+          ]
+        }
+      ],
+      "actual_text_runs": 7,
+      "actual_line_count": 25,
+      "actual_curve_count": 1,
+      "raster_witnesses_600dpi": 70,
+      "actual_text": [
+        {
+          "address": "title",
+          "text": "УЧЕБНЫЕ ЗНАКИ. НЕ ЧЕРТЕЖ ДЕТАЛИ",
+          "glyph_heights_mm": []
+        },
+        {
+          "address": "dimension",
+          "text": "180",
+          "glyph_heights_mm": [
+            3.4884106550727862,
+            3.5023179400763986,
+            3.5000000592424634
+          ]
+        },
+        {
+          "address": "S1:value",
+          "text": "Ra 0,63",
+          "glyph_heights_mm": [
+            3.486092774238851,
+            3.5000000592424634,
+            3.5000000592424634,
+            3.5000000592424634
+          ]
+        },
+        {
+          "address": "S3:value",
+          "text": "Rz 16",
+          "glyph_heights_mm": [
+            3.486092774238851,
+            3.4884106550727862,
+            3.5000000592424634
+          ]
+        },
+        {
+          "address": "S5:parameter",
+          "text": "Rz",
+          "glyph_heights_mm": [
+            3.486092774238851
+          ]
+        },
+        {
+          "address": "S5:upper",
+          "text": "25",
+          "glyph_heights_mm": [
+            3.5000000592424634,
+            3.5000000592424634
+          ]
+        },
+        {
+          "address": "S5:lower",
+          "text": "6,3",
+          "glyph_heights_mm": [
+            3.5000000592424634,
+            3.5000000592424634
+          ]
+        }
+      ],
+      "scope": "controlled vector fixture, not arbitrary drawings or CAD/production"
+    },
+    {
+      "fixture": "general-remaining",
+      "exact_pdf_replay": true,
+      "authority_sha256": "5d3d99555d741c70afb2b9ec82143958ef79123fa93cad13c50fddfef185d78f",
+      "status": "synthetic_figure2_verified_only",
+      "manufacturing_release_allowed": false,
+      "pdf_sha256": "347f1121eae4af35aa55616a8047ad8c7ed47343e58b46f6f3db1a11ea8c92f0",
+      "authority_source_id": "AUTHOR-FIG2-SYNTHETIC-01",
+      "symbols": [
+        {
+          "address": "S1",
+          "anchor_mm": [
+            65,
+            105
+          ],
+          "h_mm": 3.5,
+          "H_mm": 8.75,
+          "stroke_mm": 0.3,
+          "method": "not_set_by_designer",
+          "parameter": {
+            "kind": "Ra",
+            "mode": "max",
+            "value": "0.63"
+          }
+        },
+        {
+          "address": "S3",
+          "anchor_mm": [
+            125,
+            90
+          ],
+          "h_mm": 3.5,
+          "H_mm": 8.75,
+          "stroke_mm": 0.3,
+          "method": "remove_layer_required",
+          "parameter": {
+            "kind": "Rz",
+            "mode": "max",
+            "value": "16"
+          }
+        },
+        {
+          "address": "S5",
+          "anchor_mm": [
+            185,
+            110
+          ],
+          "h_mm": 3.5,
+          "H_mm": 12.25,
+          "stroke_mm": 0.3,
+          "method": "no_removal_required",
+          "parameter": {
+            "kind": "Rz",
+            "mode": "range",
+            "upper": "25",
+            "lower": "6.3"
+          }
+        },
+        {
+          "address": "general",
+          "anchor_mm": [
+            222,
+            29
+          ],
+          "h_mm": 5.25,
+          "H_mm": 13.125,
+          "stroke_mm": 0.44999999999999996,
+          "method": "no_removal_required",
+          "parameter": {
+            "kind": "Rz",
+            "mode": "min",
+            "value": "40"
+          }
+        },
+        {
+          "address": "general:bracket",
+          "anchor_mm": [
+            279,
+            29
+          ],
+          "h_mm": 3.5,
+          "H_mm": 8.75,
+          "stroke_mm": 0.3,
+          "method": "bare_bracket",
+          "parameter": null
+        }
+      ],
+      "rings": [
+        {
+          "address": "S5",
+          "centre_mm": [
+            185.00000194973416,
+            107.66665704515245
+          ],
+          "radius_mm": 1.1666492886013344,
+          "leg_distances_mm": [
+            1.1666747835932183,
+            1.1666541863785453
+          ]
+        },
+        {
+          "address": "general",
+          "centre_mm": [
+            222.00000449286563,
+            25.499983130560977
+          ],
+          "radius_mm": 1.7500116136339017,
+          "leg_distances_mm": [
+            1.750000784927132,
+            1.7499890969892207
+          ]
+        }
+      ],
+      "actual_text_runs": 8,
+      "actual_line_count": 30,
+      "actual_curve_count": 4,
+      "raster_witnesses_600dpi": 125,
+      "actual_text": [
+        {
+          "address": "title",
+          "text": "УЧЕБНЫЕ ЗНАКИ. НЕ ЧЕРТЕЖ ДЕТАЛИ",
+          "glyph_heights_mm": []
+        },
+        {
+          "address": "dimension",
+          "text": "180",
+          "glyph_heights_mm": [
+            3.4884106550727862,
+            3.5023179400763986,
+            3.5000000592424634
+          ]
+        },
+        {
+          "address": "S1:value",
+          "text": "Ra 0,63",
+          "glyph_heights_mm": [
+            3.486092774238851,
+            3.5000000592424634,
+            3.5000000592424634,
+            3.5000000592424634
+          ]
+        },
+        {
+          "address": "S3:value",
+          "text": "Rz 16",
+          "glyph_heights_mm": [
+            3.486092774238851,
+            3.4884106550727862,
+            3.5000000592424634
+          ]
+        },
+        {
+          "address": "S5:parameter",
+          "text": "Rz",
+          "glyph_heights_mm": [
+            3.486092774238851
+          ]
+        },
+        {
+          "address": "S5:upper",
+          "text": "25",
+          "glyph_heights_mm": [
+            3.5000000592424634,
+            3.5000000592424634
+          ]
+        },
+        {
+          "address": "S5:lower",
+          "text": "6,3",
+          "glyph_heights_mm": [
+            3.5000000592424634,
+            3.5000000592424634
+          ]
+        },
+        {
+          "address": "general:value",
+          "text": "Rz 40 min",
+          "glyph_heights_mm": [
+            5.229139161358276,
+            5.256953731365502,
+            5.250000088863695
+          ]
+        }
+      ],
+      "scope": "controlled vector fixture, not arbitrary drawings or CAD/production"
+    },
+    {
+      "fixture": "general-all",
+      "exact_pdf_replay": true,
+      "authority_sha256": "6827186a02ccaa60d0590314c3f00e557b97b3b01b13162cf6284ccad49ea01a",
+      "status": "synthetic_figure2_verified_only",
+      "manufacturing_release_allowed": false,
+      "pdf_sha256": "edc3565ad221ee79a9160870c6c6e8443645a68548c2ec9d0ef8c69d8f374c27",
+      "authority_source_id": "AUTHOR-FIG2-SYNTHETIC-01",
+      "symbols": [
+        {
+          "address": "general",
+          "anchor_mm": [
+            240,
+            29
+          ],
+          "h_mm": 5.25,
+          "H_mm": 13.125,
+          "stroke_mm": 0.44999999999999996,
+          "method": "remove_layer_required",
+          "parameter": {
+            "kind": "Ra",
+            "mode": "max",
+            "value": "1.25"
+          }
+        }
+      ],
+      "rings": [],
+      "actual_text_runs": 3,
+      "actual_line_count": 19,
+      "actual_curve_count": 0,
+      "raster_witnesses_600dpi": 20,
+      "actual_text": [
+        {
+          "address": "title",
+          "text": "УЧЕБНЫЕ ЗНАКИ. НЕ ЧЕРТЕЖ ДЕТАЛИ",
+          "glyph_heights_mm": []
+        },
+        {
+          "address": "dimension",
+          "text": "180",
+          "glyph_heights_mm": [
+            3.4884106550727862,
+            3.5023179400763986,
+            3.5000000592424634
+          ]
+        },
+        {
+          "address": "general:value",
+          "text": "Ra 1,25",
+          "glyph_heights_mm": [
+            5.229139161358276,
+            5.23261598260918,
+            5.250000088863695,
+            5.250000088863695
+          ]
+        }
+      ],
+      "scope": "controlled vector fixture, not arbitrary drawings or CAD/production"
+    }
+  ],
+  "actual_pdf_negatives": [
+    {
+      "mutation": "parameter_swap",
+      "rejection": "actual text parameter/value/row/address absent: S1:value",
+      "mutated_pdf_sha256": "48d1b643c999fb56f3fbaa498898f246114b59003ecc4793ae977f13d6d29680",
+      "retained_file": "negative/parameter_swap.pdf"
+    },
+    {
+      "mutation": "numeric_swap",
+      "rejection": "actual text parameter/value/row/address absent: S1:value",
+      "mutated_pdf_sha256": "e40154d421f12ad4f2a0e30dcb474528ceadaa8e3c75fe468afa07cfbe1b8d6c",
+      "retained_file": "negative/numeric_swap.pdf"
+    },
+    {
+      "mutation": "converted_pair",
+      "rejection": "actual text parameter/value/row/address absent: S1:value",
+      "mutated_pdf_sha256": "1cf5f9b2c650d2d39be0570284b6f248ef00284a23d0ffaefa4da30b59f96a2a",
+      "retained_file": "negative/converted_pair.pdf"
+    },
+    {
+      "mutation": "method_swap",
+      "rejection": "physical line absent/wrong size, method, or address: S3:closure-at-h",
+      "mutated_pdf_sha256": "8a5f6d0de48fd53b25fa9b3372bc8b2809ec739d531da9b112ce541a1fbebc79",
+      "retained_file": "negative/method_swap.pdf"
+    },
+    {
+      "mutation": "missing_bar",
+      "rejection": "physical line absent/wrong size, method, or address: S3:closure-at-h",
+      "mutated_pdf_sha256": "5c74fa5844294be06cbe669f310e2f9c30dda640fd69a7b47cbe3ff70be981bc",
+      "retained_file": "negative/missing_bar.pdf"
+    },
+    {
+      "mutation": "bar_wrong_height",
+      "rejection": "physical line absent/wrong size, method, or address: S3:closure-at-h",
+      "mutated_pdf_sha256": "04297cc30cc781aee53109db30ab55e65487263a6e9f03cf9e51bb916ae08c80",
+      "retained_file": "negative/bar_wrong_height.pdf"
+    },
+    {
+      "mutation": "missing_ring",
+      "rejection": "missing or displaced no-removal circle: S5",
+      "mutated_pdf_sha256": "00a80dd7776db5835896f0ca8e1987a38e17b9718187eb5b769fb4cf5e599d62",
+      "retained_file": "negative/missing_ring.pdf"
+    },
+    {
+      "mutation": "ring_detached",
+      "rejection": "missing or displaced no-removal circle: S5",
+      "mutated_pdf_sha256": "9e35ce037cebad1a25f90b97e9b838716cce83a6f5912387e7a18d570a6dde3f",
+      "retained_file": "negative/ring_detached.pdf"
+    },
+    {
+      "mutation": "ring_big",
+      "rejection": "missing or displaced no-removal circle: S5",
+      "mutated_pdf_sha256": "086c32ebb70dc1d6ff05d66fccf9cce8c63d47996054134728c7c3b37206ce32",
+      "retained_file": "negative/ring_big.pdf"
+    },
+    {
+      "mutation": "ring_at_apex",
+      "rejection": "missing or displaced no-removal circle: S5",
+      "mutated_pdf_sha256": "38d23819beae6752f60d8fe7bbd1bc37d4eeafdd40049b9043063383f6a6b55c",
+      "retained_file": "negative/ring_at_apex.pdf"
+    },
+    {
+      "mutation": "wrong_angle",
+      "rejection": "physical line absent/wrong size, method, or address: S1:short",
+      "mutated_pdf_sha256": "bff0781c0964b28263c6f84cd94b7cb9d0941101ec734681d617475f2fe6c565",
+      "retained_file": "negative/wrong_angle.pdf"
+    },
+    {
+      "mutation": "wrong_h",
+      "rejection": "physical line absent/wrong size, method, or address: S1:short",
+      "mutated_pdf_sha256": "fe319893e61681ef7e8e67567ffbdac86b1a486f08ed9d04f97c08510be53fa5",
+      "retained_file": "negative/wrong_h.pdf"
+    },
+    {
+      "mutation": "wrong_H",
+      "rejection": "physical line absent/wrong size, method, or address: S1:long",
+      "mutated_pdf_sha256": "b09b6a6e866e46de3d8d13156ada15e78f913bf69edbc5ecad1c1aff62c30dd5",
+      "retained_file": "negative/wrong_H.pdf"
+    },
+    {
+      "mutation": "thin_symbol",
+      "rejection": "physical line absent/wrong size, method, or address: S1:short",
+      "mutated_pdf_sha256": "c3bb802618faa894bb956971e521ad8943474de542b183e7da9275fb14580ee7",
+      "retained_file": "negative/thin_symbol.pdf"
+    },
+    {
+      "mutation": "missing_shelf",
+      "rejection": "physical line absent/wrong size, method, or address: S1:shelf",
+      "mutated_pdf_sha256": "c79086a0e9de3b6de69d9c507aaa0a7af0cdae4de97fda2c7a2d4147b5745860",
+      "retained_file": "negative/missing_shelf.pdf"
+    },
+    {
+      "mutation": "range_inverted",
+      "rejection": "actual text parameter/value/row/address absent: S5:upper",
+      "mutated_pdf_sha256": "8b32f58cf749b2637cb748a6841505490d1865881eebd50dfc03db65a0ac34f8",
+      "retained_file": "negative/range_inverted.pdf"
+    },
+    {
+      "mutation": "range_same_line",
+      "rejection": "actual text parameter/value/row/address absent: S5:parameter",
+      "mutated_pdf_sha256": "87c34c69be6039162901061446578372a97aafadf960da311c6c846c0cf2c0d3",
+      "retained_file": "negative/range_same_line.pdf"
+    },
+    {
+      "mutation": "anchor_shift",
+      "rejection": "physical line absent/wrong size, method, or address: S1:short",
+      "mutated_pdf_sha256": "bc2ceb03e55258f971a011d65d74ed91d0fe8989a5aaab94b9db245d32a0d6de",
+      "retained_file": "negative/anchor_shift.pdf"
+    },
+    {
+      "mutation": "local_address_swap",
+      "rejection": "physical line absent/wrong size, method, or address: S3:closure-at-h",
+      "mutated_pdf_sha256": "b21f4010a70565ae039505366e10ce7d97842c93171f07bf395f681c308c0a84",
+      "retained_file": "negative/local_address_swap.pdf"
+    },
+    {
+      "mutation": "wrong_local_scale",
+      "rejection": "physical line absent/wrong size, method, or address: S1:short",
+      "mutated_pdf_sha256": "5b7886a0c5a7732d820afc0b20bcb4798fd97dfa1cd0633c4dfe156d053aed8f",
+      "retained_file": "negative/wrong_local_scale.pdf"
+    },
+    {
+      "mutation": "general_scale",
+      "rejection": "physical line absent/wrong size, method, or address: general:short",
+      "mutated_pdf_sha256": "d32eb47c99bc137057a4f1aadd4204c143c66406c32563af0ef5f8463f2bbad4",
+      "retained_file": "negative/general_scale.pdf"
+    },
+    {
+      "mutation": "bracket_scale",
+      "rejection": "physical line absent/wrong size, method, or address: general:bracket:short",
+      "mutated_pdf_sha256": "a4d1fc371ab9ba18bdc242cc7e3bbc8dfec939909167d2a7b8ce8a8f52241bf4",
+      "retained_file": "negative/bracket_scale.pdf"
+    },
+    {
+      "mutation": "bracket_shelf",
+      "rejection": "extra line or unauthorized symbol",
+      "mutated_pdf_sha256": "b31df78a11cc32208a0ea63ee574396968a35a8c5682441173e5286b0dd1c472",
+      "retained_file": "negative/bracket_shelf.pdf"
+    },
+    {
+      "mutation": "bracket_method",
+      "rejection": "extra circle/curve or wrong graphical method",
+      "mutated_pdf_sha256": "d37bacc3405f7990eb278c60c1f28e4d4285441de5182707f3e08809155c4320",
+      "retained_file": "negative/bracket_method.pdf"
+    },
+    {
+      "mutation": "bracket_missing",
+      "rejection": "physical line absent/wrong size, method, or address: general:bracket:short",
+      "mutated_pdf_sha256": "408dd0b621ad9b3c33489838c7f66a521ffe173d8bc611bd511f79f6955377b2",
+      "retained_file": "negative/bracket_missing.pdf"
+    },
+    {
+      "mutation": "general_wrong_location",
+      "rejection": "physical line absent/wrong size, method, or address: general:short",
+      "mutated_pdf_sha256": "920ed4452baf87418073144dc766b4667cb1680c1d119ae8691faafa99d5cb5e",
+      "retained_file": "negative/general_wrong_location.pdf"
+    },
+    {
+      "mutation": "local_extra",
+      "rejection": "extra line or unauthorized symbol",
+      "mutated_pdf_sha256": "975144d833fbd427e18cace5bc858104a8f07ea9fcec51de4d9bae0fd1b4c1ed",
+      "retained_file": "negative/local_extra.pdf"
+    },
+    {
+      "mutation": "extra_bar",
+      "rejection": "extra line or unauthorized symbol",
+      "mutated_pdf_sha256": "69cdd39306418755135d821f9cc5d1c9fbe1091a36c9771f3c27cb92988dbf39",
+      "retained_file": "negative/extra_bar.pdf"
+    },
+    {
+      "mutation": "general_swap_parameter",
+      "rejection": "actual text parameter/value/row/address absent: general:value",
+      "mutated_pdf_sha256": "532da43c65b53287711f581351d078c596d406a42c39afef7ec9011dca02e5bd",
+      "retained_file": "negative/general_swap_parameter.pdf"
+    },
+    {
+      "mutation": "masked_circle",
+      "rejection": "masked/erased physical roughness stroke: S5:ring",
+      "mutated_pdf_sha256": "ea7aecc48317a605b90891aaa3531d2cf233d5f399d80c13675df3d970a43b62",
+      "retained_file": "negative/masked_circle.pdf"
+    },
+    {
+      "mutation": "masked_closure",
+      "rejection": "masked/erased physical roughness stroke: S3:closure-at-h",
+      "mutated_pdf_sha256": "0e4ff8c28b1e60f5920946f436fb62125df6e34854e4c97b9cf8f894d10f26f4",
+      "retained_file": "negative/masked_closure.pdf"
+    },
+    {
+      "mutation": "masked_parameter",
+      "rejection": "masked/erased glyph ink",
+      "mutated_pdf_sha256": "be40df5f56dcd7a94ab1593d3a423a0978ffed251d8fdd3a7b772fe0058ed11b",
+      "retained_file": "negative/masked_parameter.pdf"
+    },
+    {
+      "mutation": "masked_bracket",
+      "rejection": "masked/erased physical roughness stroke: general:bracket:short",
+      "mutated_pdf_sha256": "1494a364abc820af0795dfacbf67149d380a266d5c9596f1e26b2fe051eb56b8",
+      "retained_file": "negative/masked_bracket.pdf"
+    },
+    {
+      "mutation": "masked_general_ring",
+      "rejection": "masked/erased physical roughness stroke: general:ring",
+      "mutated_pdf_sha256": "640f6526be2ed273094c04c6158c2292e24bf122eac2cc3769a64d4bf1cb373b",
+      "retained_file": "negative/masked_general_ring.pdf"
+    },
+    {
+      "mutation": "unexpected_bracket",
+      "rejection": "extra line or unauthorized symbol",
+      "mutated_pdf_sha256": "8ea37b98eb72c269ec26f6866573305916b0357a7a5d7c5f17271bd079f07785",
+      "retained_file": "negative/unexpected_bracket.pdf"
+    }
+  ],
+  "same_text_multiset_rejected": [
+    "method_swap",
+    "missing_bar",
+    "bar_wrong_height",
+    "missing_ring",
+    "ring_detached",
+    "ring_big",
+    "ring_at_apex",
+    "wrong_angle",
+    "wrong_h",
+    "wrong_H",
+    "thin_symbol",
+    "missing_shelf",
+    "range_inverted",
+    "range_same_line",
+    "anchor_shift",
+    "local_address_swap",
+    "wrong_local_scale",
+    "general_scale",
+    "bracket_scale",
+    "bracket_shelf",
+    "bracket_method",
+    "bracket_missing",
+    "general_wrong_location",
+    "extra_bar",
+    "masked_circle",
+    "masked_closure",
+    "masked_parameter",
+    "masked_bracket",
+    "masked_general_ring"
+  ],
+  "authority_negatives": [
+    {
+      "mutation": "missing_method",
+      "rejection": "unexpected or missing authority field: ['method']",
+      "no_pdf": true
+    },
+    {
+      "mutation": "unknown_method",
+      "rejection": "method not set by evidence; ask designer",
+      "no_pdf": true
+    },
+    {
+      "mutation": "missing_source",
+      "rejection": "missing parameter/method source",
+      "no_pdf": true
+    },
+    {
+      "mutation": "unsupported_parameter",
+      "rejection": "unsupported roughness parameter; no conversion",
+      "no_pdf": true
+    },
+    {
+      "mutation": "nonexplicit_numeric",
+      "rejection": "parameter value must be an explicit decimal string",
+      "no_pdf": true
+    },
+    {
+      "mutation": "incorrect_range",
+      "rejection": "coarser upper value must exceed lower",
+      "no_pdf": true
+    },
+    {
+      "mutation": "unknown_surface",
+      "rejection": "unknown surface roughness: ask designer, never infer",
+      "no_pdf": true
+    },
+    {
+      "mutation": "general_unregulated",
+      "rejection": "§2.7 general prohibited with any explicitly unregulated surface",
+      "no_pdf": true
+    },
+    {
+      "mutation": "missing_surface",
+      "rejection": "surface inventory must exhaust explicit contour",
+      "no_pdf": true
+    },
+    {
+      "mutation": "duplicate_local",
+      "rejection": "local surface not unique/known",
+      "no_pdf": true
+    },
+    {
+      "mutation": "misaddressed_local",
+      "rejection": "direct symbol must touch its addressed outward top contour",
+      "no_pdf": true
+    },
+    {
+      "mutation": "local_contour_collision",
+      "rejection": "local symbol would overlap another contour; reposition",
+      "no_pdf": true
+    },
+    {
+      "mutation": "parameter_overflows_shelf",
+      "rejection": "parameter text exceeds controlled shelf; reposition/extend with new contract",
+      "no_pdf": true
+    },
+    {
+      "mutation": "general_scope_missing",
+      "rejection": "general scope must exactly cover remaining explicit surfaces",
+      "no_pdf": true
+    },
+    {
+      "mutation": "general_scope_overlap",
+      "rejection": "general scope must exactly cover remaining explicit surfaces",
+      "no_pdf": true
+    },
+    {
+      "mutation": "general_different_parameter",
+      "rejection": "general cannot substitute/convert any parameter or method",
+      "no_pdf": true
+    },
+    {
+      "mutation": "general_missing_bracket",
+      "rejection": "invalid physical position",
+      "no_pdf": true
+    },
+    {
+      "mutation": "general_all_with_locals",
+      "rejection": "all surfaces: no local signs or bracket",
+      "no_pdf": true
+    },
+    {
+      "mutation": "general_unapproved_edition",
+      "rejection": "unsupported edition/scope; 2026 edition needs a separate explicit contract",
+      "no_pdf": true
+    },
+    {
+      "mutation": "manufacturing_claim",
+      "rejection": "not a manufacturing release",
+      "no_pdf": true
+    },
+    {
+      "mutation": "missing_general",
+      "rejection": "every specified surface needs local or authorized general mark",
+      "no_pdf": true
+    }
+  ],
+  "CLI_exact_render_and_blocked_no_file": true,
+  "legacy_Ra_gate_changed": false
+}

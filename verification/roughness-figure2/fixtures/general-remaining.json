@@ -1,0 +1,250 @@
+{
+  "schema": "spurv_roughness_figure2_v1",
+  "edition": "ГОСТ 2.309-73 (изд. 2007, изм. 1–3)",
+  "source_kind": "synthetic_educational_authority",
+  "source_id": "AUTHOR-FIG2-SYNTHETIC-01",
+  "manufacturing_release_allowed": false,
+  "paper_mm": [
+    297,
+    210
+  ],
+  "contour": [
+    {
+      "surface_id": "S1",
+      "start": [
+        35,
+        105
+      ],
+      "end": [
+        95,
+        105
+      ]
+    },
+    {
+      "surface_id": "S2",
+      "start": [
+        95,
+        105
+      ],
+      "end": [
+        95,
+        90
+      ]
+    },
+    {
+      "surface_id": "S3",
+      "start": [
+        95,
+        90
+      ],
+      "end": [
+        155,
+        90
+      ]
+    },
+    {
+      "surface_id": "S4",
+      "start": [
+        155,
+        90
+      ],
+      "end": [
+        155,
+        110
+      ]
+    },
+    {
+      "surface_id": "S5",
+      "start": [
+        155,
+        110
+      ],
+      "end": [
+        215,
+        110
+      ]
+    },
+    {
+      "surface_id": "S6",
+      "start": [
+        215,
+        110
+      ],
+      "end": [
+        215,
+        150
+      ]
+    },
+    {
+      "surface_id": "S7",
+      "start": [
+        215,
+        150
+      ],
+      "end": [
+        35,
+        150
+      ]
+    },
+    {
+      "surface_id": "S8",
+      "start": [
+        35,
+        150
+      ],
+      "end": [
+        35,
+        105
+      ]
+    }
+  ],
+  "surfaces": {
+    "S1": {
+      "state": "specified",
+      "specification": {
+        "parameter": {
+          "kind": "Ra",
+          "mode": "max",
+          "value": "0.63"
+        },
+        "method": "not_set_by_designer",
+        "source_id": "AUTHOR-FIG2-SYNTHETIC-01"
+      }
+    },
+    "S2": {
+      "state": "specified",
+      "specification": {
+        "parameter": {
+          "kind": "Rz",
+          "mode": "min",
+          "value": "40"
+        },
+        "method": "no_removal_required",
+        "source_id": "AUTHOR-FIG2-SYNTHETIC-01"
+      }
+    },
+    "S3": {
+      "state": "specified",
+      "specification": {
+        "parameter": {
+          "kind": "Rz",
+          "mode": "max",
+          "value": "16"
+        },
+        "method": "remove_layer_required",
+        "source_id": "AUTHOR-FIG2-SYNTHETIC-01"
+      }
+    },
+    "S4": {
+      "state": "specified",
+      "specification": {
+        "parameter": {
+          "kind": "Rz",
+          "mode": "min",
+          "value": "40"
+        },
+        "method": "no_removal_required",
+        "source_id": "AUTHOR-FIG2-SYNTHETIC-01"
+      }
+    },
+    "S5": {
+      "state": "specified",
+      "specification": {
+        "parameter": {
+          "kind": "Rz",
+          "mode": "range",
+          "upper": "25",
+          "lower": "6.3"
+        },
+        "method": "no_removal_required",
+        "source_id": "AUTHOR-FIG2-SYNTHETIC-01"
+      }
+    },
+    "S6": {
+      "state": "specified",
+      "specification": {
+        "parameter": {
+          "kind": "Rz",
+          "mode": "min",
+          "value": "40"
+        },
+        "method": "no_removal_required",
+        "source_id": "AUTHOR-FIG2-SYNTHETIC-01"
+      }
+    },
+    "S7": {
+      "state": "specified",
+      "specification": {
+        "parameter": {
+          "kind": "Rz",
+          "mode": "min",
+          "value": "40"
+        },
+        "method": "no_removal_required",
+        "source_id": "AUTHOR-FIG2-SYNTHETIC-01"
+      }
+    },
+    "S8": {
+      "state": "specified",
+      "specification": {
+        "parameter": {
+          "kind": "Rz",
+          "mode": "min",
+          "value": "40"
+        },
+        "method": "no_removal_required",
+        "source_id": "AUTHOR-FIG2-SYNTHETIC-01"
+      }
+    }
+  },
+  "locals": [
+    {
+      "surface_id": "S1",
+      "anchor": [
+        65,
+        105
+      ]
+    },
+    {
+      "surface_id": "S3",
+      "anchor": [
+        125,
+        90
+      ]
+    },
+    {
+      "surface_id": "S5",
+      "anchor": [
+        185,
+        110
+      ]
+    }
+  ],
+  "general": {
+    "scope": "remaining",
+    "surface_ids": [
+      "S2",
+      "S4",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "specification": {
+      "parameter": {
+        "kind": "Rz",
+        "mode": "min",
+        "value": "40"
+      },
+      "method": "no_removal_required",
+      "source_id": "AUTHOR-FIG2-SYNTHETIC-01"
+    },
+    "anchor": [
+      222,
+      29
+    ],
+    "bracket_anchor": [
+      279,
+      29
+    ]
+  }
+}

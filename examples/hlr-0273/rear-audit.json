@@ -1,0 +1,71 @@
+{
+  "pdf_sha256": "d962895a2130d24dcb75bdd0b065569148a3ffbf56d08b68242bbdfa2f7fe320",
+  "step_sha256": "9d6ad3a16bf8778b9b2b8ec78a2948ff6318db617bd90cd890d832a04897c69f",
+  "physical_rear_witnesses": [
+    {
+      "cut": "А–А",
+      "unique_midpoint_witnesses_beyond_section_0_6_mm": 828,
+      "sample_mm": [
+        [
+          559.0,
+          85.0
+        ],
+        [
+          558.6,
+          85.0
+        ],
+        [
+          558.2,
+          85.0
+        ],
+        [
+          557.8,
+          85.0
+        ],
+        [
+          557.4,
+          85.0
+        ]
+      ]
+    },
+    {
+      "cut": "Б–Б",
+      "unique_midpoint_witnesses_beyond_section_0_6_mm": 997,
+      "sample_mm": [
+        [
+          537.0,
+          430.0
+        ],
+        [
+          536.6,
+          430.0
+        ],
+        [
+          536.2,
+          430.0
+        ],
+        [
+          535.8,
+          430.0
+        ],
+        [
+          535.4,
+          430.0
+        ]
+      ]
+    }
+  ],
+  "negative_controls": [
+    {
+      "mutation": "A_section_only",
+      "rejected": true,
+      "reason": "('rear segment missing', 'А–А', (559.0, 85.0))"
+    },
+    {
+      "mutation": "B_section_only",
+      "rejected": true,
+      "reason": "('rear segment missing', 'Б–Б', (537.0, 430.0))"
+    }
+  ],
+  "scope": "Midpoints >0.6mm from actual section loops. Distinct from generic sampled-edge set difference."
+}

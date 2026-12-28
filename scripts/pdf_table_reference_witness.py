@@ -7,7 +7,7 @@ import re,math
 import fitz
 U=72/25.4
 SIMPLE=re.compile(r'([А-Я])[-–]\1')
-HEADER={'Разрез','Сечение','Глубины'}
+HEADER={'Разрез','Сечение','Глубины','Разрез/сечение'}
 def plain(t):return t.strip().replace('–','-')
 def _spans(p):
  return [s for b in p.get_text('dict')['blocks'] if b['type']==0 for l in b['lines'] for s in l['spans']]
