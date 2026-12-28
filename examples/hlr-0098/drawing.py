@@ -89,7 +89,7 @@ def render(step,pdf,mutation=None):
     xb=lambda x:570-2*x;zb=lambda z:244-2*z
     # Seat datum on untouched underside from real geometry.
     x,y=412,130
-    s.poly([(x,y),(x-1.7,y+3.1),(x+1.7,y+3.1)],fill=1);s.line((x,y+3.1),(x,y+8),.22);s.rect(x-4,y+8,x+4,y+15,.24);s.text(x,y+13.5,'А',3.5)
+    s.poly([(x,y),(x-1.7,y+3.1),(x+1.7,y+3.1)] if mutation=='inverted_planar_datum' else [(x,y+3.1),(x-1.7,y),(x+1.7,y)],fill=1);s.line((x,y+3.1),(x,y+8),.22);s.rect(x-4,y+8,x+4,y+15,.24);s.text(x,y+13.5,'А',3.5)
     rough_lead(s,(xa(64),za(0)),(490,146),'1,6' if mutation!='wrong_seat_ra' else '3,2')
     # Flatness of seat on actual plane, no datum in flatness frame.
     fx,fy=343,150

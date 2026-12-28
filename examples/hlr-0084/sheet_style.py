@@ -54,18 +54,19 @@ class S(Base):
         if box:
             self.c.setLineWidth(.2*U);self.c.rect(-tw/2-1.1*U,-1*U,tw+2.2*U,5.4*U)
         self.c.restoreState()
-    def hd(self,a,b,y,ya,yb,t,dev=None,short=False):
+    def hd(self,a,b,y,ya,yb,t,dev=None,short=False,text_center=None,text_end=None):
         for x,q in [(a,ya),(b,yb)]:self.line((x,q),(x,y+(-2 if y<q else 2)),.22)
         if short:
             self.line((a-5,y),(b+5,y),.22);self.arrow(a,y,1,0);self.arrow(b,y,-1,0)
             self.dtext((a+b)/2,y-2.0,t,dev=dev)
         else:
             self.line((a,y),(b,y),.22);self.arrow(a,y,-1,0);self.arrow(b,y,1,0)
-            self.dtext((a+b)/2,y-1.6,t,dev=dev)
-    def vd(self,x,a,b,xa,xb,t,dev=None):
+            if text_end is not None:self.line((b,y),(text_end,y),.22)
+            self.dtext((a+b)/2 if text_center is None else text_center,y-1.6,t,dev=dev)
+    def vd(self,x,a,b,xa,xb,t,dev=None,text_center=None):
         for y,q in [(a,xa),(b,xb)]:self.line((q,y),(x+(-2 if x<q else 2),y),.22)
         self.line((x,a),(x,b),.22);self.arrow(x,a,0,-1);self.arrow(x,b,0,1)
-        self.dtext(x-1.8,(a+b)/2,t,True,dev)
+        self.dtext(x-1.8,(a+b)/2 if text_center is None else text_center,t,True,dev)
     def leader(self,a,b,end,t,size=3.5,arrow=True):
         self.line(a,b,.22);self.line(b,end,.22)
         if arrow:

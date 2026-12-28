@@ -1,0 +1,144 @@
+{
+  "cad": {
+    "solid_volume_mm3": 191991.14209274386,
+    "analytic_volume_mm3": 191991.1420927335,
+    "actual_conical_flanks": 4,
+    "actual_cylindrical_roots": 2,
+    "actual_radial_boundary_planes": 4,
+    "actual_material_void_probes": 768,
+    "actual_section_loops": [
+      2,
+      2,
+      2,
+      2
+    ]
+  },
+  "pdf": {
+    "actual_HLR_and_section_segments": 9618,
+    "actual_enlarged_undercut_edges": 6,
+    "actual_hatch_clips": 8,
+    "actual_table_cells": 12,
+    "angular_boundary_address_leaders": 4,
+    "aux_glyph_raster_witnesses": 79
+  },
+  "negative_count": 28,
+  "negatives": [
+    {
+      "mutation": "A_shift",
+      "reason": "('radial boundary actual plane', 25)"
+    },
+    {
+      "mutation": "A_span",
+      "reason": "('analytic volume', 191973.89242196985, 191991.1420927335)"
+    },
+    {
+      "mutation": "A_z",
+      "reason": "('true groove root cylinder', (27, 0, 0, 1, 13.0, 23.0, 376.99111843077515))"
+    },
+    {
+      "mutation": "A_mouth",
+      "reason": "('analytic volume', 191949.83596711492, 191991.1420927335)"
+    },
+    {
+      "mutation": "A_root",
+      "reason": "('analytic volume', 191946.9270850277, 191991.1420927335)"
+    },
+    {
+      "mutation": "A_depth",
+      "reason": "('analytic volume', 191836.50592101825, 191991.1420927335)"
+    },
+    {
+      "mutation": "B_shift",
+      "reason": "('radial boundary actual plane', 190)"
+    },
+    {
+      "mutation": "B_span",
+      "reason": "('analytic volume', 191974.29384769802, 191991.1420927335)"
+    },
+    {
+      "mutation": "B_z",
+      "reason": "('true groove root cylinder', (26, 0, 0, 1, 33.5, 45.5, 381.17990863556156))"
+    },
+    {
+      "mutation": "B_mouth",
+      "reason": "('analytic volume', 191962.63504829313, 191991.1420927335)"
+    },
+    {
+      "mutation": "B_root",
+      "reason": "('analytic volume', 191961.00607432623, 191991.1420927335)"
+    },
+    {
+      "mutation": "B_depth",
+      "reason": "('analytic volume', 191829.05918287497, 191991.1420927335)"
+    },
+    {
+      "mutation": "height",
+      "reason": "actual bounds"
+    },
+    {
+      "mutation": "bore",
+      "reason": "('analytic volume', 187744.75602264222, 191991.1420927335)"
+    },
+    {
+      "mutation": "flange",
+      "reason": "actual bounds"
+    },
+    {
+      "mutation": "body_d",
+      "reason": "('analytic volume', 198119.60396173436, 191991.1420927335)"
+    },
+    {
+      "mutation": "flange_h",
+      "reason": "('analytic volume', 192746.40631835975, 191991.1420927335)"
+    },
+    {
+      "mutation": "flat",
+      "reason": "actual bounds"
+    },
+    {
+      "mutation": "missing_B",
+      "reason": "('analytic volume', 193170.5192459527, 191991.1420927335)"
+    },
+    {
+      "mutation": "joined_B",
+      "reason": "('analytic volume', 190559.04126383938, 191991.1420927335)"
+    },
+    {
+      "mutation": "A_reversed",
+      "reason": "('analytic volume', 192014.41314943935, 191991.1420927335)"
+    },
+    {
+      "mutation": "no_hatch",
+      "reason": "actual hatch clipping"
+    },
+    {
+      "mutation": "swap_sections",
+      "reason": "('actual CAD projection missing', (368.6119620154902, 97.4992636432807), (368.22640985053897, 97.60445100022275))"
+    },
+    {
+      "mutation": "hide_undercut",
+      "reason": "('actual enlarged undercut contour', (300, 520.0), (320, 530.0))"
+    },
+    {
+      "mutation": "wrong_root",
+      "reason": "('missing text', '12±0,1')"
+    },
+    {
+      "mutation": "wrong_Ra",
+      "reason": "('missing text', 'Ra 1,6')"
+    },
+    {
+      "mutation": "swap_address",
+      "reason": "('angular address label', 'Ж1')"
+    },
+    {
+      "mutation": "wrong_angle",
+      "reason": "('angular table address', 1, 1, '190°±1°')"
+    }
+  ],
+  "repeat_pdf_byte_exact": true,
+  "step_sha256": "0085bd33fdf24f3ff6949ee8af7e20d91dfb6648e883710da9a13a7e4ec50d9c",
+  "pdf_sha256": "b14f999407abbeccba330622f579785545756844d607d592da7322eeeb973c34",
+  "requirements_sha256": "e1d56bcd409460f3a302ff02b522f3a0be008b8e0f2cbce13b4a636fd2138fc9",
+  "manufacturing_release_allowed": false
+}

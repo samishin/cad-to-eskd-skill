@@ -1,0 +1,184 @@
+{
+  "cad": {
+    "occurrence_count": 3,
+    "definition_count": 3,
+    "pair_count": 3,
+    "actual_contact_areas_mm2": [
+      351.8583772020564,
+      1206.37157897856,
+      1005.3096491488001
+    ],
+    "actual_distinct_axis_yz_mm": [
+      [
+        20,
+        42
+      ],
+      [
+        42,
+        48
+      ]
+    ],
+    "actual_cylinders": 7,
+    "actual_material_void_probes": 576,
+    "actual_section_loops_per_cut": [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  "pdf": {
+    "actual_HLR_and_section_segments": 1683,
+    "actual_hatch_clips": 4,
+    "actual_position_leaders": 3,
+    "actual_table_cells": 22
+  },
+  "spec": {
+    "form2_mm": [
+      185,
+      40
+    ],
+    "checked_graphs": [
+      "1",
+      "2",
+      "4",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "graph9": "unknown_blank_blocker",
+    "graph35": "not_inserted_without_authority",
+    "required_segments": 24,
+    "organization_verified": false,
+    "release_allowed": false
+  },
+  "negative_count": 28,
+  "negatives": [
+    {
+      "mutation": "frame_l",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "left_hole",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "right_hole",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "left_od",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "left_id",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "flange_od",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "right_od",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "right_id",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "right_length",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "left_gap",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "left_y",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "left_z",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "right_x",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "right_y",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "right_z",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "missing_left",
+      "reason": "XCAF ids"
+    },
+    {
+      "mutation": "missing_right",
+      "reason": "XCAF ids"
+    },
+    {
+      "mutation": "swap_ids",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "swapped_parts",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "missing_hatch",
+      "reason": "actual hatch clipping"
+    },
+    {
+      "mutation": "wrong_section",
+      "reason": "('missing text', 'А–А')"
+    },
+    {
+      "mutation": "wrong_gabarit",
+      "reason": "('missing text', '128*')"
+    },
+    {
+      "mutation": "wrong_position",
+      "reason": "actual position label"
+    },
+    {
+      "mutation": "wrong_coordinate",
+      "reason": "('coordinate table', 2, 1, '42')"
+    },
+    {
+      "mutation": "wrong_quantity",
+      "reason": "('actual spec cell', 3, '1', '2')"
+    },
+    {
+      "mutation": "fake_solder_standard",
+      "reason": "unexpected specification row"
+    },
+    {
+      "mutation": "form2_wrong_count",
+      "reason": "FORM2_FIELD_8: '2'"
+    },
+    {
+      "mutation": "form2_org_placeholder",
+      "reason": "FORM2_FIELD_9: 'Учебный образец'"
+    }
+  ],
+  "repeat_pdf_spec_csv_byte_exact": true,
+  "step_sha256": "145959a1b80f801fbd40eaeafb38fb2838d15a97b8857b80b477162cdea7ad60",
+  "pdf_sha256": "a0e26df0faf8a4edcf6b913153f3630b27b395fd5735184f7b2045335765f616",
+  "spec_sha256": "d9fc1a3ee4cfd2cff48cfb7cee2b26be3a6186b471323b5ff661ade26aff8bb6",
+  "requirements_sha256": "7bd3920543216a857e320014e368493faf8754dd90efcfd6e6c07dea70ba1ade",
+  "manufacturing_release_allowed": false
+}

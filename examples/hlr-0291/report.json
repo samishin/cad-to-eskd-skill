@@ -1,0 +1,227 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "one_valid_solid": true,
+    "analytic_volume_mm3": 110586.70100698568,
+    "actual_volume_mm3": 110586.7010069863,
+    "actual_faces": 21,
+    "groove_probes": 216,
+    "seat_address_probes": 72,
+    "notch_probes": 126,
+    "open_notch_removed_mm3": 394.7718700541411,
+    "section_loops": [
+      2,
+      1
+    ],
+    "remaining_volume_mm3": [
+      55293.35050349288,
+      105760.94398003769
+    ]
+  },
+  "pdf": {
+    "native_contour_segments": [
+      2456,
+      3646,
+      625,
+      638
+    ],
+    "hatch": [
+      [
+        [
+          746,
+          441
+        ],
+        [
+          0.006702412868632708,
+          1.0
+        ]
+      ],
+      [
+        [
+          55,
+          664
+        ],
+        [
+          0.05454545454545454,
+          1.0
+        ]
+      ]
+    ],
+    "rear_only_raster_points": [
+      1558,
+      1867
+    ],
+    "auxiliary": {
+      "checked_cells": 7,
+      "upper_mm": [
+        302.00017700195303,
+        422.00017700195303
+      ],
+      "lower_mm": [
+        444.00017700195303,
+        589.000177001953
+      ],
+      "gap_mm": 22,
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          841.0000013563367,
+          594.000177001953
+        ],
+        "bbox_mm": [
+          43.958519448174364,
+          8.38785876168145,
+          66.03476130167643,
+          13.587858973609075
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0291",
+        "glyphs": 10
+      },
+      "graphics_collision": false
+    },
+    "glyph_ink_audit": {
+      "pdf_sha256": "2088f5af8f6dbc70b1bca6f33e462f81bf8b5e8c4694be029eb8dc0a125f7942",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 63,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    }
+  },
+  "mutations_rejected": [
+    [
+      "outer",
+      "bounds"
+    ],
+    [
+      "body",
+      "bounds"
+    ],
+    [
+      "bore",
+      "analytic volume"
+    ],
+    [
+      "groove_shift",
+      "analytic volume"
+    ],
+    [
+      "groove_depth",
+      "analytic volume"
+    ],
+    [
+      "groove_top",
+      "independent annular groove true depth and radii"
+    ],
+    [
+      "swap_pads",
+      "analytic volume"
+    ],
+    [
+      "rotate_right",
+      "seat height and radial width"
+    ],
+    [
+      "rotate_left",
+      "seat height and radial width"
+    ],
+    [
+      "seat_width",
+      "analytic volume"
+    ],
+    [
+      "seat_angle",
+      "analytic volume"
+    ],
+    [
+      "notch_start",
+      "analytic volume"
+    ],
+    [
+      "notch_shift",
+      "analytic volume"
+    ],
+    [
+      "notch_width",
+      "analytic volume"
+    ],
+    [
+      "notch_deep",
+      "analytic volume"
+    ],
+    [
+      "notch_left",
+      "analytic volume"
+    ],
+    [
+      "no_notch",
+      "analytic volume"
+    ],
+    [
+      "no_hatch",
+      "('actual hatch', 'A', [746, 441], [0.006702412868632708, 0.0])"
+    ],
+    [
+      "removed_only",
+      "('native CAD contour', 'A', (43.897608135296, 22.0), (43.897608135296, 28.0))"
+    ],
+    [
+      "wrong_cut",
+      "cut stroke and direction"
+    ],
+    [
+      "wrong_bottom",
+      "('native CAD contour', 'G', (44.0, 0.0), (43.99954591483853, -0.19989819412979695))"
+    ],
+    [
+      "swap_cuts",
+      "('native CAD contour', 'B', (22.181073012818835, 0.0), (22.181073012818835, 28.0))"
+    ],
+    [
+      "swap_heights_text",
+      "('vertical text', '9±0,1', 123.2, 122.0)"
+    ],
+    [
+      "swap_widths",
+      "('addressed text', '9±0,1', 151.0, 89.4)"
+    ],
+    [
+      "swap_angles",
+      "('addressed text', '80°±0,5°', 355, 341)"
+    ],
+    [
+      "swap_ra",
+      "surface-addressed roughness"
+    ],
+    [
+      "masked_rear_only",
+      "actual rear-only full cut contour raster"
+    ],
+    [
+      "masked_TT",
+      "actual TT raster visibility"
+    ]
+  ],
+  "same_text_multiset_rejected": [
+    "no_hatch",
+    "removed_only",
+    "wrong_cut",
+    "wrong_bottom",
+    "swap_cuts",
+    "swap_heights_text",
+    "swap_widths",
+    "swap_angles",
+    "swap_ra"
+  ],
+  "sha256": {
+    "SPURV-0291.step": "6b369ea1ce0f9965e4bd90665a7da7e419c8b51b142c037d6a2c34912a06a5f4",
+    "SPURV-0291.pdf": "2088f5af8f6dbc70b1bca6f33e462f81bf8b5e8c4694be029eb8dc0a125f7942",
+    "requirements.json": "0d0c8e3c2a58513d6ab61e319c37fbbf303dd0d250d4cfa96c07351fbb2f4bb4"
+  }
+}

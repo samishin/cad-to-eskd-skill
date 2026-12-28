@@ -1,0 +1,143 @@
+{
+  "cad": {
+    "solid_volume_mm3": 143392.3559520512,
+    "analytic_volume_mm3": 143392.3559520516,
+    "actual_radial_boundary_angles_deg": [
+      15,
+      75,
+      135,
+      200,
+      245,
+      315
+    ],
+    "actual_cylinders": 7,
+    "actual_cone_slope_deg": 10.304846468766033,
+    "actual_pad_top_faces": 2,
+    "actual_material_void_probes": 1896,
+    "actual_section_loops": [
+      1,
+      1,
+      1
+    ]
+  },
+  "pdf": {
+    "actual_HLR_and_section_segments": 8342,
+    "actual_hatch_clips": 3,
+    "actual_table_cells": 28
+  },
+  "negative_count": 22,
+  "negatives": [
+    {
+      "mutation": "authority_designation",
+      "reason": "authority designation"
+    },
+    {
+      "mutation": "authority_revision",
+      "reason": "authority revision"
+    },
+    {
+      "mutation": "authority_manufacturing_release_allowed",
+      "reason": "authority release flag"
+    },
+    {
+      "mutation": "authority_production_release_allowed",
+      "reason": "authority release flag"
+    },
+    {
+      "mutation": "base_radius",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "base_thickness",
+      "reason": "('independent volume', 143392.3559520516, 148888.17949551417)"
+    },
+    {
+      "mutation": "missing_III",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "I_shift",
+      "reason": "('radial face address', 15, 119.0)"
+    },
+    {
+      "mutation": "II_span",
+      "reason": "('independent volume', 143392.3559520516, 143636.05045774253)"
+    },
+    {
+      "mutation": "III_shift",
+      "reason": "('radial face address', 245, 174.0)"
+    },
+    {
+      "mutation": "I_height",
+      "reason": "('independent volume', 143392.3559520516, 143777.20105211614)"
+    },
+    {
+      "mutation": "II_no_slope",
+      "reason": "('independent volume', 143392.3559520516, 145854.89917133702)"
+    },
+    {
+      "mutation": "II_reverse_slope",
+      "reason": "('independent volume', 143392.3559520516, 148184.3319463342)"
+    },
+    {
+      "mutation": "III_step_height",
+      "reason": "('independent volume', 143392.3559520516, 143651.36281304684)"
+    },
+    {
+      "mutation": "III_step_width",
+      "reason": "('independent volume', 143392.3559520516, 144336.1427450669)"
+    },
+    {
+      "mutation": "missing_P2",
+      "reason": "('independent volume', 143392.3559520516, 136480.35595205185)"
+    },
+    {
+      "mutation": "P1_shift",
+      "reason": "('pad top face', -30, -11)"
+    },
+    {
+      "mutation": "P2_height",
+      "reason": "('independent volume', 143392.3559520516, 143824.35595205124)"
+    },
+    {
+      "mutation": "P2_width",
+      "reason": "('independent volume', 143392.3559520516, 143776.35595205118)"
+    },
+    {
+      "mutation": "no_hatch",
+      "reason": "actual hatch clipping"
+    },
+    {
+      "mutation": "wrong_cut",
+      "reason": "('missing text', 'Б–Б')"
+    },
+    {
+      "mutation": "wrong_rib",
+      "reason": "('missing text', '200°')"
+    }
+  ],
+  "repeat_pdf_byte_exact": true,
+  "step_sha256": "ea6666d8ca899091cef719aa35b57c202d14ad1d1505b3f8a19ba7d8188c1ea2",
+  "pdf_sha256": "3f70e382dfb40123c2b94ef6c309d5a0311b13938e3cafc63474600f8d226331",
+  "requirements_sha256": "12aeaea0ffa07ea7b9e7b538cfd4a5ab8a76886a72873252b176f33ae99a127b",
+  "manufacturing_release_allowed": false,
+  "authority_schema_rebind": {
+    "prior_requirements_sha256": "fb493b8c9ff74668aec5b53a9d34b3141c8a440472e41d1b7f30a339fb7ece0d",
+    "new_requirements_sha256": "12aeaea0ffa07ea7b9e7b538cfd4a5ab8a76886a72873252b176f33ae99a127b",
+    "original_authority_fields_preserved": true,
+    "identity_fields": {
+      "designation": "СПУРВ.0300",
+      "revision": "01",
+      "manufacturing_release_allowed": false
+    },
+    "exact_previous_artifact_sha256": {
+      "SPURV-0300.step": "ea6666d8ca899091cef719aa35b57c202d14ad1d1505b3f8a19ba7d8188c1ea2",
+      "SPURV-0300.pdf": "3f70e382dfb40123c2b94ef6c309d5a0311b13938e3cafc63474600f8d226331"
+    },
+    "full_core_replay_pass": true,
+    "full_physical_replay_pass": true,
+    "glyph_replay_zero": true,
+    "normcheck_replay_no_flags": true,
+    "supersedes_zip_sha256": "91ca0f1667a3fed8a33af1da9ffeb7ae47d5d3dcaba35bec25e4dd8a3b67d639"
+  }
+}

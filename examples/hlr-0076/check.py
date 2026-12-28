@@ -55,7 +55,7 @@ def check_pdf(path,s,geo):
         for box,expected in [((420,5,444,16),'А-А'),((354,168,376,180),'Б-Б'),((510,168,532,180),'В-В'),
             ((378,58,386,72),'⌀28+0,1'),((424,56,433,74),'⌀20+0,021'),((474,58,482,73),'⌀30+0,1'),
             ((380,13,392,20),'10±0,1'),((474,13,486,20),'8±0,1'),((359,311,371,318),'8±0,1'),((514,311,528,318),'10±0,1'),
-            ((437,77,452,85),'Ra1,6'),((345,82,360,90),'Ra3,2'),((550,82,565,90),'Ra3,2'),
+            ((447,77,462,85),'Ra1,6'),((345,72,360,80),'Ra3,2'),((524,72,540,80),'Ra3,2'),
             ((548,322,564,330),'Ra3,2'),((530,13,549,21),'Ra12,5'),((240,175,267,184),'4отв.⌀8+0,2'),
             ((419,328,512,334),'2.Ось⌀20параллельнабазеАсдопуском0,05мм.')]:
             assert txt(box)==expected,('label zone',box,txt(box),expected)
@@ -85,6 +85,40 @@ def check_pdf(path,s,geo):
         for l,r in [((48,155),(248,155)),((92,13),(204,13)),((376,19),(396,19)),((472,19),(488,19)),((357,317),(373,317)),((511,317),(531,317))]:
             assert exact(l,r,thin),('dimension',l,r)
             arrow_at(l,(-1,0));arrow_at(r,(1,0))
+        # Physical witness: direct surface sign is clear of the separate
+        # diameter line and its arrow; keep the same lower bore wall.
+        for aa,bb in [((441.5,81),(444,85)),((444,85),(448.5,77.2)),((448.5,77.2),(468,77.2)),((441.5,81),(446.308,81))]:
+            assert exact(aa,bb,thin),'roughness sign path'
+        assert exact((396,85),(472,85),thick),'roughness receiving bore wall'
+        # Actual rendered ink, not unclipped hatch vectors.
+        def local_ink(q):
+            f=600/72;pt=[v*U for v in q]
+            pix=p.get_pixmap(matrix=fitz.Matrix(f,f),clip=fitz.Rect(pt[0]-.12*U,pt[1]-.12*U,pt[0]+.12*U,pt[1]+.12*U),colorspace=fitz.csGRAY,alpha=False)
+            return min(pix.samples)<120
+        assert all(local_ink(q) for q in [(442.125,82),(445.125,83.05),(458,77.2),(444,81),(444,85)]),'roughness physical strokes'
+        assert not any(local_ink(q) for q in [(442.125,81.4),(442.125,82.6),(445.818,83.45),(444.432,82.65),(442.156,83.37),(443.344,82.63),(438,82),(438,83)]),'roughness clear strokes'
+        # Shelf signs in clear areas; actual receiving contours and filled
+        # arrows prove address even when identical Ra text appears multiple times.
+        for t,b,l,r,xy,target in [
+            ((380,93),(366,80),(333,80),(366,80),(342,80),((376,93),(396,93))),
+            ((484,95),(510,80),(510,80),(545,80),(521,80),((472,95),(488,95))),
+            ((550,310),(536,330),(536,330),(569,330),(545,330),((457,310),(585,310)))]:
+            assert exact(*target,thick),'Ra actual receiving surface'
+            assert exact(t,b,thin) and exact(l,r,thin),'Ra leader and independent lower shelf'
+            arrow_at(t,(t[0]-b[0],t[1]-b[1]))
+            x,y=xy
+            for aa,bb in [((x-2.5,y-4),xy),(xy,(x+4.5,y-7.8)),((x+4.5,y-7.8),(x+24,y-7.8)),((x-2.5,y-4),(x+2.308,y-4))]:
+                assert exact(aa,bb,thin),'Ra shelf symbol'
+            assert all(local_ink(q) for q in [(x-1.25,y-2),(x+1.125,y-1.95),(x+19,y-7.8),(x+19,y)]),'Ra shelf raster strokes'
+            assert not any(local_ink(q) for q in [(x+19,y-5.8),(x+19,y-2.0),(x-4,y-2)]),'Ra shelf clear white channel'
+        # ГОСТ Р 2.308-2023 §6.4, full plane datum A. Actual underside
+        # of section Б-Б is a thick contour, not a dimension extension.
+        assert exact((301,310),(429,310),thick),'datum receiving plane contour'
+        assert any(all(any(math.dist(q,v)<.065 for v in vv) for q in [(404.3,310),(407.7,310),(406,313.1)]) for vv in arrows),'datum triangle base contact'
+        assert exact((406,313.1),(406,318),thin),'datum leader from apex'
+        assert txt((402.1,318.1,409.9,325))=='А','datum frame text'
+        assert all(local_ink(q) for q in [(404.4,310),(407.6,310),(405.1,310.7),(406.9,310.7),(406,312),(406,316)]),'datum physical fill'
+        assert not any(local_ink(q) for q in [(404.35,312.4),(407.65,312.4),(405.1,315),(406.9,315)]),'datum clear exterior'
         c=[check_cross(p,xy) for xy in [(72,216),(72,304),(224,216),(224,304),(365,226),(521,226)]]
         assert all(check_raster_cross(p,v['center_mm']) for v in c)
         ff,tt,aa,bb,cc=views(s);geo2=[ff,tt,aa['full'],bb['full'],cc['full']]
@@ -134,12 +168,24 @@ def main():
         for label in ('rib1_thickness','rib2_shift','rib1_slope','mount_y_shift','cb_side_swap','axis_shift','chamfer_missing'):
             p=tmp/(label+'.step');m=make_model(p,label);volume_deltas[label]=m.Volume()-s.Volume()
             neg.append(reject(lambda:check_model(p),label))
-        for label in ('long_rib_hatched','arrow_reversal','wrong_fit','wrong_ra','wrong_rib_width','general_unscaled','bracket_oversized','general_wrong_value'):
+        for label in ('long_rib_hatched','arrow_reversal','wrong_fit','wrong_ra','wrong_rib_width','general_unscaled','bracket_oversized','general_wrong_value','old_ra_crossing','old_ra_leader','wrong_ra_leader_address','short_ra_shelf','missing_ra_arrows','old_datum_tip'):
             p=tmp/(label+'.pdf');render(step,p,label);neg.append(reject(lambda:check_pdf(p,s,g),label))
         q=tmp/'white_rib.pdf'
         with fitz.open(str(pdf)) as d:
             d[0].draw_rect(fitz.Rect(*[v*U for v in (358.5,268,371.5,283.5)]),color=(1,1,1),fill=(1,1,1),overlay=True);d.save(str(q))
         neg.append(reject(lambda:check_pdf(q,s,g),'transverse rib hatch masked'))
+        q=tmp/'white_roughness.pdf'
+        with fitz.open(str(pdf)) as d:
+            d[0].draw_rect(fitz.Rect(*[v*U for v in (441.7,81.65,442.55,82.35)]),color=(1,1,1),fill=(1,1,1),overlay=True);d.save(str(q))
+        neg.append(reject(lambda:check_pdf(q,s,g),'roughness sign masked'))
+        q=tmp/'white_ra_shelf.pdf'
+        with fitz.open(str(pdf)) as d:
+            d[0].draw_rect(fitz.Rect(*[v*U for v in (563.5,329.6,564.5,330.4)]),color=(1,1,1),fill=(1,1,1),overlay=True);d.save(str(q))
+        neg.append(reject(lambda:check_pdf(q,s,g),'Ra shelf physically masked'))
+        q=tmp/'white_datum.pdf'
+        with fitz.open(str(pdf)) as d:
+            d[0].draw_rect(fitz.Rect(*[v*U for v in (404.6,310.4,407.4,312.8)]),color=(1,1,1),fill=(1,1,1),overlay=True);d.save(str(q))
+        neg.append(reject(lambda:check_pdf(q,s,g),'datum triangle physically masked'))
         candidate=tmp/'repeat.pdf';render(step,candidate);assert sha(candidate)==sha(pdf),'PDF repeat mismatch'
     result={'status':'educational_verified_only','manufacturing_release_allowed':False,'geometry':g,'pdf':e,'mutations_rejected':neg,'volume_deltas_mm3':volume_deltas,'sha256':{p.name:sha(p) for p in (step,pdf,ROOT/'requirements.json')}}
     (ROOT/'report.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');print(json.dumps(result,ensure_ascii=False,indent=2))

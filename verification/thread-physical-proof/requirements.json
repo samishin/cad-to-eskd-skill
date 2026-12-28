@@ -1,0 +1,51 @@
+{
+  "schema": "thread-symbol-proof-v1",
+  "revision": "01",
+  "authority": "authorial_civil_training_only",
+  "manufacturing_release_allowed": false,
+  "edition": "ГОСТ 2.311-68 (Изм.1)",
+  "scale": 1,
+  "records": [
+    {
+      "id": "external",
+      "kind": "metric_external",
+      "designation": "M20×2-6g",
+      "pitch_mm": 2,
+      "major_mm": 20,
+      "graphic_minor_mm": 17.546,
+      "full_profile_length_mm": 28,
+      "runout_mm": 3,
+      "entry_x_mm": 0,
+      "chamfer_mm": 1.5,
+      "step_sha256": "5be427d955d8ee3b58cfa4e549ece5bd414b44cb02e4bd9cfc8444d64cad2eba",
+      "source": "ГОСТ 24705-2004 табл.1; ГОСТ 16093-2004 разд.5"
+    },
+    {
+      "id": "blind",
+      "kind": "metric_internal_blind",
+      "designation": "M16-6H-LH",
+      "pitch_mm": 2,
+      "major_mm": 16,
+      "graphic_minor_mm": 13.835,
+      "full_profile_length_mm": 22,
+      "drill_cylindrical_end_x_mm": 34,
+      "tip_included_angle_deg": 118,
+      "entry_x_mm": 0,
+      "chamfer_mm": 1.5,
+      "step_sha256": "32bb24cb08be1c8a0934ace13af80fb0b8242a2078c87c9e99b808ebdde6a6e7",
+      "source": "ГОСТ 24705-2004 табл.1; ГОСТ 16093-2004 разд.5"
+    },
+    {
+      "id": "pipe",
+      "kind": "pipe_cylindrical_internal",
+      "designation": "G1/2-A",
+      "pitch_mm": 1.814,
+      "major_mm": 20.955,
+      "graphic_minor_mm": 18.631,
+      "full_profile_length_mm": 32,
+      "entry_x_mm": 0,
+      "step_sha256": "3fc21fde251248be2fc5cdd5a5f12c76aeff72eab4a38e7eedb53d176efe8902",
+      "source": "ГОСТ 6357-81 табл.2, п.4.1"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "cad": {
+    "solid_volume_mm3": 199349.04252959313,
+    "analytic_volume_mm3": 199349.0425295501,
+    "polygon_area_mm2": 1052.0,
+    "circle_polygon_intersection_mm2": 903.75652842878,
+    "actual_cylindrical_wall_aperture_area_mm2": 3595.529208024,
+    "aperture_angular_limits_deg": [
+      -12.402626208303438,
+      17.45530850998698
+    ],
+    "actual_polygon_wall_faces": 10,
+    "actual_local_chamfer_face": 1,
+    "actual_local_chamfer_end_caps": 2,
+    "actual_material_void_probes": 547,
+    "actual_section_loops": [
+      1,
+      1
+    ]
+  },
+  "pdf": {
+    "actual_HLR_and_section_segments": 1340,
+    "actual_enlarged_chamfer_edges": 2,
+    "actual_hatch_clips": 4,
+    "actual_table_cells": 30,
+    "actual_polygon_vertex_address_leaders": 10,
+    "aux_glyph_raster_witnesses": 79
+  },
+  "negative_count": 29,
+  "negatives": [
+    {
+      "mutation": "plate_length",
+      "reason": "actual bounds"
+    },
+    {
+      "mutation": "plate_width",
+      "reason": "actual bounds"
+    },
+    {
+      "mutation": "plate_thickness",
+      "reason": "actual bounds"
+    },
+    {
+      "mutation": "boss_shift_x",
+      "reason": "('independent volume', 199190.85774409864, 199349.0425295501)"
+    },
+    {
+      "mutation": "boss_shift_y",
+      "reason": "('independent volume', 199343.7341231986, 199349.0425295501)"
+    },
+    {
+      "mutation": "boss_radius",
+      "reason": "('independent volume', 201168.27981805612, 199349.0425295501)"
+    },
+    {
+      "mutation": "boss_height",
+      "reason": "actual bounds"
+    },
+    {
+      "mutation": "mirror_slot",
+      "reason": "('actual polygon wall', 101, 39, 112, 43)"
+    },
+    {
+      "mutation": "short_slot",
+      "reason": "('independent volume', 202151.1992118452, 199349.0425295501)"
+    },
+    {
+      "mutation": "polygon_vertex",
+      "reason": "('independent volume', 199513.29616547644, 199349.0425295501)"
+    },
+    {
+      "mutation": "slot_shift_y",
+      "reason": "('independent volume', 199357.91669441108, 199349.0425295501)"
+    },
+    {
+      "mutation": "extra_opposite_outlet",
+      "reason": "('independent volume', 197735.7484491687, 199349.0425295501)"
+    },
+    {
+      "mutation": "floor",
+      "reason": "('independent volume', 199875.04252959322, 199349.0425295501)"
+    },
+    {
+      "mutation": "through_slot",
+      "reason": "('independent volume', 190933.0425295884, 199349.0425295501)"
+    },
+    {
+      "mutation": "missing_chamfer",
+      "reason": "('independent volume', 199367.04252959296, 199349.0425295501)"
+    },
+    {
+      "mutation": "chamfer_shift",
+      "reason": "actual partial chamfer plane"
+    },
+    {
+      "mutation": "chamfer_length",
+      "reason": "('independent volume', 199347.91752959308, 199349.0425295501)"
+    },
+    {
+      "mutation": "chamfer_size",
+      "reason": "('independent volume', 199342.54252959313, 199349.0425295501)"
+    },
+    {
+      "mutation": "wrong_edge",
+      "reason": "('independent volume', 199359.04252959308, 199349.0425295501)"
+    },
+    {
+      "mutation": "full_edge_chamfer",
+      "reason": "('independent volume', 199329.91752959302, 199349.0425295501)"
+    },
+    {
+      "mutation": "opposite_chamfer",
+      "reason": "actual partial chamfer plane"
+    },
+    {
+      "mutation": "chamfer_angle",
+      "reason": "('independent volume', 199356.24252959306, 199349.0425295501)"
+    },
+    {
+      "mutation": "no_hatch",
+      "reason": "actual hatch clipping"
+    },
+    {
+      "mutation": "hide_chamfer",
+      "reason": "('actual chamfer detail contour', (700.0, 315), (715, 330.0))"
+    },
+    {
+      "mutation": "wrong_section",
+      "reason": "('missing text', 'А–А')"
+    },
+    {
+      "mutation": "wrong_chamfer",
+      "reason": "('missing text', '1,5×45°')"
+    },
+    {
+      "mutation": "wrong_Ra",
+      "reason": "('actual roughness text', 'Ra 1,6')"
+    },
+    {
+      "mutation": "swap_vertex",
+      "reason": "('polygon address label', 3)"
+    },
+    {
+      "mutation": "wrong_vertex",
+      "reason": "('polygon table cell', 3, 1, '112±0,1')"
+    }
+  ],
+  "repeat_pdf_byte_exact": true,
+  "step_sha256": "788be1ab986b964ba0adac85790e284f43420b0bfa299da0bba2a4e85e74aa47",
+  "pdf_sha256": "802c66411f88eb2a82df04c9caa7da95829f70584557e1d7b59ff39d3b44242f",
+  "requirements_sha256": "fd7e3eef3b0757ea59860a40c9893a0277c9f60371ae43c981e032831cabd16e",
+  "manufacturing_release_allowed": false
+}

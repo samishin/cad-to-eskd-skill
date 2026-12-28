@@ -1,0 +1,240 @@
+{
+  "registry_sha256": "8edc955d53eb418653d60b414153f980bb720e11544379d12f687ba2b769189c",
+  "rows": 278,
+  "registered_input_snapshot_sha256": "a62e6c81eb584e999a99d6bf1b44f9bee8feb9e18ccb37a5440c66fe243b5205",
+  "specification_screen": {
+    "status": "CURRENT_SCREEN_ONLY",
+    "passed": 36,
+    "report_sha256": "9b9e0d5a48810ed8e1e617b0141d88b4a8ec2aaef567c9994c67b9f15d94c2ec",
+    "scope": "linked separate specification grid/fields evidence, not manufacturing release",
+    "manufacturing_release_allowed": false
+  },
+  "annotations": {
+    "status": "CURRENT_BUNDLES_HASH_VERIFIED",
+    "schema": "pilot_summary",
+    "summary_sha256": "f952961d1df6f6c4449549c172c3146a821aa6b0d1af1d19374212205e457e95",
+    "documents": [
+      {
+        "id": "0065",
+        "group": "СПУРВ.0065",
+        "counts": {
+          "objects": 90,
+          "ocr_spans": 94,
+          "ocr_eligible": 94,
+          "ocr_overlapping": 0,
+          "structured_ocr_groups": 4,
+          "arrows": 45,
+          "yolo_rows": 135
+        },
+        "bundle_hash_verified": true
+      },
+      {
+        "id": "0066",
+        "group": "СПУРВ.0066",
+        "counts": {
+          "objects": 59,
+          "ocr_spans": 60,
+          "ocr_eligible": 60,
+          "ocr_overlapping": 0,
+          "structured_ocr_groups": 1,
+          "arrows": 26,
+          "yolo_rows": 85
+        },
+        "bundle_hash_verified": true
+      },
+      {
+        "id": "0069",
+        "group": "СПУРВ.0069",
+        "counts": {
+          "objects": 89,
+          "ocr_spans": 96,
+          "ocr_eligible": 96,
+          "ocr_overlapping": 0,
+          "structured_ocr_groups": 7,
+          "arrows": 29,
+          "yolo_rows": 118
+        },
+        "bundle_hash_verified": true
+      },
+      {
+        "id": "0073",
+        "group": "СПУРВ.0073",
+        "counts": {
+          "objects": 59,
+          "ocr_spans": 61,
+          "ocr_eligible": 61,
+          "ocr_overlapping": 0,
+          "structured_ocr_groups": 2,
+          "arrows": 24,
+          "yolo_rows": 83
+        },
+        "bundle_hash_verified": true
+      },
+      {
+        "id": "0059",
+        "group": "СПУРВ.0059",
+        "counts": {
+          "objects": 90,
+          "ocr_spans": 96,
+          "ocr_eligible": 96,
+          "ocr_overlapping": 0,
+          "structured_ocr_groups": 6,
+          "arrows": 59,
+          "yolo_rows": 149
+        },
+        "bundle_hash_verified": true
+      },
+      {
+        "id": "0063",
+        "group": "СПУРВ.0063",
+        "counts": {
+          "objects": 70,
+          "ocr_spans": 74,
+          "ocr_eligible": 74,
+          "ocr_overlapping": 0,
+          "structured_ocr_groups": 4,
+          "arrows": 37,
+          "yolo_rows": 107
+        },
+        "bundle_hash_verified": true
+      },
+      {
+        "id": "0084",
+        "group": "СПУРВ.0084",
+        "counts": {
+          "objects": 74,
+          "ocr_spans": 80,
+          "ocr_eligible": 80,
+          "ocr_overlapping": 0,
+          "structured_ocr_groups": 5,
+          "arrows": 52,
+          "raw_arrow_emissions": 53,
+          "coincident_arrow_overprints": 1,
+          "yolo_rows": 126
+        },
+        "bundle_hash_verified": true
+      },
+      {
+        "id": "assembly",
+        "group": "СПУРВ.0027",
+        "counts": {
+          "objects": 42,
+          "ocr_spans": 42,
+          "ocr_eligible": 42,
+          "ocr_overlapping": 0,
+          "structured_ocr_groups": 0,
+          "arrows": 8,
+          "yolo_rows": 50
+        },
+        "bundle_hash_verified": true
+      },
+      {
+        "id": "spec",
+        "group": "СПУРВ.0027",
+        "counts": {
+          "objects": 33,
+          "ocr_spans": 33,
+          "ocr_eligible": 33,
+          "ocr_overlapping": 0,
+          "structured_ocr_groups": 0,
+          "arrows": 0,
+          "yolo_rows": 33
+        },
+        "bundle_hash_verified": true
+      }
+    ],
+    "blocked_documents": [],
+    "document_count": 9,
+    "bundle_hash_verified_count": 9,
+    "counts": {
+      "objects": 606,
+      "ocr_spans": 636,
+      "ocr_eligible": 636,
+      "ocr_overlapping": 0,
+      "structured_ocr_groups": 29,
+      "arrows": 280,
+      "yolo_rows": 886,
+      "raw_arrow_emissions": 53,
+      "coincident_arrow_overprints": 1
+    },
+    "raw_arrow_metric_document_count": 1,
+    "raw_arrow_metric_scope": "sum only across documents with explicit raw_arrow_emissions and coincident_arrow_overprints; not imputed for earlier docs",
+    "independent_holdout": false,
+    "complete_normative_review": false,
+    "adds_corpus_sheets": 0
+  },
+  "coverage": {
+    "scope": "portfolio planning only, independent verification report required for checked counts",
+    "target": 500,
+    "registered": 278,
+    "verified": null,
+    "categories": {
+      "fasteners": {
+        "label": "Болты, шпильки, гайки, шайбы, штифты",
+        "target": 55,
+        "registered": 28,
+        "verified": null,
+        "remaining_target": 27
+      },
+      "shafts": {
+        "label": "Валы, шпиндели, ролики, оси",
+        "target": 60,
+        "registered": 25,
+        "verified": null,
+        "remaining_target": 35
+      },
+      "bushings": {
+        "label": "Втулки, стаканы, опоры подшипников, уплотнения",
+        "target": 55,
+        "registered": 27,
+        "verified": null,
+        "remaining_target": 28
+      },
+      "flanges": {
+        "label": "Фланцы, кольца, переходники",
+        "target": 45,
+        "registered": 18,
+        "verified": null,
+        "remaining_target": 27
+      },
+      "fixtures": {
+        "label": "Плиты, направляющие, башмаки, кронштейны, оснастка",
+        "target": 85,
+        "registered": 57,
+        "verified": null,
+        "remaining_target": 28
+      },
+      "housings": {
+        "label": "Корпуса, крышки, отливки, коллекторы",
+        "target": 65,
+        "registered": 37,
+        "verified": null,
+        "remaining_target": 28
+      },
+      "sheet_metal": {
+        "label": "Листовые, гибка, сварные детали",
+        "target": 45,
+        "registered": 24,
+        "verified": null,
+        "remaining_target": 21
+      },
+      "kinematic": {
+        "label": "Шестерни, шлицы, кулачки, пружины",
+        "target": 45,
+        "registered": 29,
+        "verified": null,
+        "remaining_target": 16
+      },
+      "assemblies": {
+        "label": "Сборочные узлы и связанные спецификации",
+        "target": 45,
+        "registered": 33,
+        "verified": null,
+        "remaining_target": 12
+      }
+    },
+    "unclassified": []
+  },
+  "manufacturing_release_allowed": false,
+  "full_strict_pending": true
+}

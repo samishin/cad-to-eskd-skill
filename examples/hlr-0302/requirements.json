@@ -1,0 +1,93 @@
+{
+  "authority": "Авторское учебное задание СПУРВ.0302 редакция 01. Только заданная статическая геометрия и условные области пайки; марки припоя, материалы, допуски, шероховатость, процесс, прочность не заданы.",
+  "designation": "СПУРВ.0302",
+  "drawing_designation": "СПУРВ.0302 СБ",
+  "name": "Опора сборная",
+  "parts": [
+    {
+      "position": 1,
+      "designation": "СПУРВ.0302.001",
+      "name": "Плита",
+      "quantity": 1,
+      "occurrences": [
+        "P1_BASE"
+      ]
+    },
+    {
+      "position": 2,
+      "designation": "СПУРВ.0302.002",
+      "name": "Кольцо",
+      "quantity": 1,
+      "occurrences": [
+        "P2_RING"
+      ]
+    },
+    {
+      "position": 3,
+      "designation": "СПУРВ.0302.003",
+      "name": "Планка",
+      "quantity": 1,
+      "occurrences": [
+        "P3_BAR"
+      ]
+    }
+  ],
+  "base_mm": [
+    120,
+    70,
+    8
+  ],
+  "ring": {
+    "center_xy": [
+      30,
+      35
+    ],
+    "outer_d": 34,
+    "inner_d": 20,
+    "height": 18,
+    "bottom_z": 8
+  },
+  "bar": {
+    "origin_xyz": [
+      65,
+      25,
+      8
+    ],
+    "size_xyz": [
+      41,
+      20,
+      16
+    ]
+  },
+  "seam_closed": {
+    "part": 2,
+    "kind": "brazed_symbolic",
+    "boundary": "closed_annular_contact",
+    "inner_radius": 10,
+    "radius": 17,
+    "z": 8
+  },
+  "seam_open": {
+    "part": 3,
+    "kind": "brazed_symbolic",
+    "boundary": [
+      [
+        65,
+        25,
+        8
+      ],
+      [
+        106,
+        25,
+        8
+      ]
+    ]
+  },
+  "production_release_allowed": false,
+  "revision": "01",
+  "manufacturing_release_allowed": false,
+  "authority_schema_provenance": {
+    "prior_raw_sha256": "0a8ad14ae7755c73c9684d330f9a20c842d820e85c1273e135b2dc658fcc07e7",
+    "change": "Add structured identity and release fields from existing authorial passport; original fields unchanged."
+  }
+}

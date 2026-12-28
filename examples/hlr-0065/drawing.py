@@ -39,6 +39,8 @@ def mark(s,x,y,t,axis,direction):
 def mass_contract(s):
     return {'designation':R['designation'],'revision':R['revision'],'stage':'prototype','drawing_kind':'part','source':'calculated','context_ref':'Авторское учебное задание СПУРВ.0065','volume_ref':'STEP, мм³','density_ref':'Учебное значение 7850 кг/м³','volume_mm3':f'{s.Volume():.6f}','density_kg_m3':str(R['density_kg_m3']),'display_unit':'кг','decimal_places':3}
 def render(step,pdf,mutation=None):
+    legacy_glyphs=isinstance(mutation,str) and mutation.startswith('legacy_glyphs:')
+    if legacy_glyphs:mutation=mutation.split(':',1)[1]
     s=S(pdf);s.c.setTitle('СПУРВ.0065 - Опора установочная с упором')
     solid=cq.importers.importStep(str(step)).val();f,t,a,b=views(solid)
     s.rect(20,5,589,415,.6)
@@ -59,7 +61,7 @@ def render(step,pdf,mutation=None):
     s.center((cx,cy-13),(cx,cy+13),anchors=[(cx,cy)])
     # Metric designation is dimensioned at the nominal major diameter in B-B.
     s.hd(X(0),X(20),140,Z(0),cy,'20±0,1')
-    s.vd(142,cy,Z(0),cx,X(32),'28±0,1')
+    s.vd(142,cy+2 if mutation=="glyph_wrong_28_address" else cy,Z(0),cx,X(32),'28±0,1',text_center=None if legacy_glyphs or mutation in ('glyph_old_28','glyph_old_all') else 103)
     # Top projection and actual hole-address identifiers.
     s.vd(33,T(72),T(0),X(0),X(0),'72±0,2')
     for x,y,r,label,dx,dy in [(58,30,26,'1',1,-1),(20,50,8.5,'2',-1,-1),(80,50,8.5,'3',1,-1)]:
@@ -76,12 +78,20 @@ def render(step,pdf,mutation=None):
     for y in (153,311):mark(s,X(20),y,'Б','v',-1)
     # A-A: local x reversed, full HLR includes far upright silhouette.
     xa=lambda x:540-2*x;za=Z
-    c=xa(58);s.center((c,za(16)-8),(c,za(0)+7))
+    c=xa(58)
+    if legacy_glyphs or mutation in ('glyph_old_ra','glyph_old_all'):s.center((c,za(16)-8),(c,za(0)+7))
+    else:
+        # Keep existing dash phase; truncate only the final 3mm to 4mm beyond the contour.
+        from centerlines import center_segments
+        for p,q in center_segments((c,za(16)-8),(c,za(0)+7)):
+            if p[1]<124:s.line(p,(q[0],min(q[1],124)),.2)
     s.hd(xa(66),xa(50),143,Z(.8),Z(.8),'⌀16H7',dev(.027 if mutation=='wrong_fit' else .018,0,True))
     s.hd(xa(71),xa(45),76,Z(16),Z(16),'⌀26',dev(.2,0))
     s.vd(307,Z(16),Z(11),xa(71),xa(71),'5±0,1' if mutation!='depth_label' else '6±0,1')
     s.leader((xa(66.4),Z(.4)),(376,128),(350,128),'0,8±0,1×45°')
-    s.rough(xa(50),Z(7),'3,2' if mutation=='wrong_ra' else '1,6',rot=90)
+    if legacy_glyphs or mutation in ('glyph_old_ra','glyph_old_all'):
+        s.rough(xa(50),Z(7),'3,2' if mutation=='wrong_ra' else '1,6',rot=90)
+    else:s.rough(411,133,'3,2' if mutation=='wrong_ra' else '1,6')
     # B-B: actual retained left half, side thread. Minor diameter and cone
     # are real model; major diameter and full thread boundary are symbolic.
     Y=lambda y:344+2*y;W=lambda z:265-2*z
@@ -127,7 +137,7 @@ def render(step,pdf,mutation=None):
     # Bottom datum + perpendicularity of front of upright to base: frame
     # in B-B, anchored to actual front vertical face.
     dx,dy=420,265
-    s.poly([(dx,dy),(dx-1.7,dy+3.1),(dx+1.7,dy+3.1)],fill=1)
+    s.poly([(dx,dy),(dx-1.7,dy+3.1),(dx+1.7,dy+3.1)] if mutation=='datum_old_orientation' else [(dx-1.7,dy),(dx+1.7,dy),(dx,dy+3.1)],fill=1)
     s.line((dx,dy+3.1),(dx,dy+8),.22);s.rect(dx-4,dy+8,dx+4,dy+15,.24);s.text(dx,dy+13.5,'А',3.5)
     s.frame(278,173,'0,05',(344,W(37.5)),(333,181),kind='perp')
     s.leader((477,265),(510,276),(535,276),'',arrow=True);s.rough(510,276,'3,2')
@@ -147,5 +157,10 @@ def render(step,pdf,mutation=None):
         s.text(405,yy,txt,3.3,False)
     old=s.text;s.text=lambda x,y,w,k=3.45,center=True:old(x,y,w,k*CAP,center)
     form1(s,designation=R['designation'],name='Опора установочная с упором',material=R['material'],scale='2:1',page_format='А2',revision='01',mass_display=check_mass(mass_contract(solid),designation=R['designation'],revision=R['revision'])['display'])
+    if not legacy_glyphs and mutation not in ('glyph_old_ra','glyph_old_all'):
+        tip=(450,98) if mutation=='glyph_wrong_ra_surface' else (440,106)
+        elbow=(434,133);end=(411,133)
+        s.line(tip,elbow,.22);s.line(elbow,end,.22)
+        dx,dy=tip[0]-elbow[0],tip[1]-elbow[1];m=math.hypot(dx,dy);s.arrow(*tip,dx/m,dy/m)
     s.finish()
 if __name__=='__main__':render(ROOT/'SPURV-0065.step',ROOT/'SPURV-0065.pdf')

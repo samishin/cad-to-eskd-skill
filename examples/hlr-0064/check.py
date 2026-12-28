@@ -61,6 +61,8 @@ def dist(p,a,b):
  dx,dy=b[0]-a[0],b[1]-a[1];r=dx*dx+dy*dy;t=max(0,min(1,((p[0]-a[0])*dx+(p[1]-a[1])*dy)/r)) if r else 0
  return math.hypot(p[0]-a[0]-t*dx,p[1]-a[1]-t*dy)
 def check_pdf(path,s,geo):
+ from datum_orientation_gate import check as check_planar_datum
+ datum_orientation=check_planar_datum(path,420,267,'А',8)
  from pdf_roughness_witness import check_general_finish
  check_general_finish(path)
  with fitz.open(str(path)) as d:
@@ -160,7 +162,7 @@ def check_pdf(path,s,geo):
     assert exact((x,y+9),(x,y),thin)
     arrow_at((x,y),(0,-1))
   assert exact((456,293),(456,279),thin);arrow_at((456,279),(0,-1))
-  arrow_at((420,267),(0,-1));assert exact((420,270.1),(420,275),thin)
+  assert exact((420,270.1),(420,275),thin)  # datum apex, not an ordinary dimension arrow
   arrow_at((530,219),(15,25.5));assert exact((515,193.5),(530,219),thin)
   # Two distinct roughness marks on different cylinder walls.
   assert exact((408,112.5),(412,110),thin) and exact((412,110),(404.2,105.5),thin)
@@ -181,7 +183,7 @@ def check_pdf(path,s,geo):
    x,y=map(lambda v:round(v*U*2),q);return any(buf[(y+dy)*pix.stride+x+dx]<145 for dy in (-1,0,1) for dx in (-1,0,1))
   for group in points:assert sum(map(ink,group))/len(group)>.97,'raster occlusion'
   for tip,_,_,_ in leads:assert ink(tip),'invisible leader tip'
-  return {'table_cells':28,'dimension_line_and_extensions':len(ds),'positional_and_chamfer_leaders':len(leads),'arrow_triangles':len(arrows),'outline_samples':[len(p) for p in points],'BRep_edges':[len(x) for x in actual],'equal_nominal_seats_distinct_fits':True,'addressed_leaders':address_evidence,'coordinate_table_cells':cell_evidence,'seat_fit_bindings':[{'address':'seat_1','requirements_json_pointer':'/seats/0','dimension_mm':[(372,145),(412,145)],'physical_cylinder_end_mm':[(372,124),(412,124)],'fit':'H7','limits_mm':[20,20.021]}, {'address':'seat_2','requirements_json_pointer':'/seats/1','dimension_mm':[(492,60),(532,60)],'physical_cylinder_end_mm':[(492,78),(532,78)],'fit':'H8','limits_mm':[20,20.033]}],'annotation_scope':'fixed_address_evidence_not_full_ocr_dataset','part_group_id':'СПУРВ.0064','split':'unassigned'}
+  return {'datum_orientation':datum_orientation,'table_cells':28,'dimension_line_and_extensions':len(ds),'positional_and_chamfer_leaders':len(leads),'arrow_triangles':len(arrows),'outline_samples':[len(p) for p in points],'BRep_edges':[len(x) for x in actual],'equal_nominal_seats_distinct_fits':True,'addressed_leaders':address_evidence,'coordinate_table_cells':cell_evidence,'seat_fit_bindings':[{'address':'seat_1','requirements_json_pointer':'/seats/0','dimension_mm':[(372,145),(412,145)],'physical_cylinder_end_mm':[(372,124),(412,124)],'fit':'H7','limits_mm':[20,20.021]}, {'address':'seat_2','requirements_json_pointer':'/seats/1','dimension_mm':[(492,60),(532,60)],'physical_cylinder_end_mm':[(492,78),(532,78)],'fit':'H8','limits_mm':[20,20.033]}],'annotation_scope':'fixed_address_evidence_not_full_ocr_dataset','part_group_id':'СПУРВ.0064','split':'unassigned'}
 def reject(fn,label):
  try:fn()
  except (AssertionError,ValueError) as e:return (label,str(e)[:250])
@@ -208,6 +210,13 @@ def main():
    d[0].draw_rect(fitz.Rect(*[v*U for v in (359,76,377,88)]),color=(1,1,1),fill=(1,1,1),overlay=True);d.save(str(p))
   neg.append(reject(lambda:check_pdf(p,s,g),'white_mask_hole'))
   q=copy.deepcopy(R);q['seats'][0]['fit']='H8';neg.append(reject(lambda:validate_passport(q),'wrong requirement revision'))
+  old=t/'old_datum_orientation.pdf';render(step,old,'old_datum_orientation');assert tokens(old)==tokens(pdf);same_words.append('old_datum_orientation');neg.append(reject(lambda:check_pdf(old,s,g),'old planar datum apex to contour'))
+  masked=t/'masked_datum_triangle.pdf'
+  with fitz.open(str(pdf)) as doc:
+   doc[0].draw_rect(fitz.Rect(*[v*U for v in (419.05,267.35,419.32,267.7)]),color=None,fill=(1,1,1),overlay=True);doc.save(str(masked))
+  neg.append(reject(lambda:check_pdf(masked,s,g),'physical datum base interior masked'))
+  same=t/'datum_exact_replay.pdf';render(step,same);assert sha(same)==sha(pdf),'datum exact replay mismatch'
+
  r={'status':'educational verified only','manufacturing_release_allowed':False,'geometry':g,'pdf':e,'same_volume_negative_delta_mm3':contrast,'negative_rejections':neg,'same_text_multiset_rejected':same_words,'sha256':{p.name:sha(p) for p in (step,pdf,ROOT/'requirements.json')}}
  (ROOT/'report.json').write_text(json.dumps(r,ensure_ascii=False,indent=2)+'\n');print(json.dumps(r,ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

@@ -1,0 +1,101 @@
+{
+  "scope": "two addressed glyph changes and new same seat surface leader only",
+  "before": "0dc0bdf44a25e34ac419b1e9111e79864b60c73483fddc1cda2f9a09b2ca47e8",
+  "after": "24deb92d7237a6ddf5d4f11d9df8566e9f7711d3c4892f21eb6a1113ef69125f",
+  "objects_changed": {
+    "thread_center_z": [
+      "bbox_mm",
+      "bbox_px",
+      "emitter_kwargs",
+      "text_bbox_mm",
+      "text_bbox_px"
+    ],
+    "seat_ra": [
+      "arrow_ids",
+      "bbox_mm",
+      "bbox_px",
+      "emitter_args",
+      "emitter_kwargs",
+      "leader_shelf_mm",
+      "surface_tip_xyz_mm",
+      "symbol_anchor_mm",
+      "symbol_bbox_mm",
+      "text_bbox_mm",
+      "text_bbox_px"
+    ]
+  },
+  "ocr_spans_changed": {
+    "8": [
+      "baseline_mm",
+      "bbox_mm",
+      "bbox_pt",
+      "bbox_px",
+      "crop_bbox_px",
+      "crop_sha256"
+    ],
+    "23": [
+      "baseline_mm",
+      "bbox_mm",
+      "bbox_pt",
+      "bbox_px",
+      "crop_bbox_px",
+      "crop_rotation_deg",
+      "crop_sha256",
+      "direction"
+    ]
+  },
+  "all_old_45_arrows_exact": true,
+  "new_same_surface_arrow": {
+    "id": 45,
+    "group": null,
+    "tip_mm": [
+      439.999973,
+      105.999968
+    ],
+    "direction": [
+      0.21693,
+      -0.976187
+    ],
+    "bbox_pt": [
+      1244.062012,
+      300.472351,
+      1247.244019,
+      308.281799
+    ],
+    "seqno": 2812,
+    "bbox_px": [
+      3110,
+      751,
+      3119,
+      771
+    ],
+    "bbox_mm": [
+      438.877432,
+      105.999968,
+      439.999973,
+      108.754968
+    ],
+    "tip_px": [
+      3118.110045,
+      751.180876
+    ],
+    "object_id": "seat_ra",
+    "role": "roughness"
+  },
+  "all_nominal_requirements_and_datum_exact": true,
+  "yolo_rows_changed_indices_zero_based": [
+    6,
+    15
+  ],
+  "yolo_new_row": 135,
+  "changed_bundle_files": [
+    "overlay.png",
+    "sheet.png",
+    "labels.txt",
+    "annotations.json",
+    "ocr/text-008.png",
+    "ocr/text-023.png"
+  ],
+  "exact_regeneration": true,
+  "annotation_negative_count": 14
+}

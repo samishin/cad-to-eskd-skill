@@ -1,0 +1,14 @@
+{
+ "designation":"СПУРВ.0301","revision":"01","name":"Корпус с бобышками",
+ "profile":"civil_castlike_split_housing_open_side_windows_three_independent_bosses",
+ "source":"Собственная учебная геометрия; способ получения корпуса не задан.",
+ "base_envelope_mm":[120,80,50],
+ "front_opening":{"id":"К1","x":[10,52],"z":[10,40],"depth":30,"corner_radius":5},
+ "rear_opening":{"id":"К2","center_xz":[92,25],"semiaxes_xz":[16,13],"depth":30},
+ "bosses":[
+  {"id":"П1","base_center":[30,55,50],"direction":[0,0,1],"diameter":22,"protrusion":12},
+  {"id":"П2","base_center":[20,80,25],"direction":[0,1,0],"diameter":22,"protrusion":10,"educational_Ra":3.2},
+  {"id":"П3","base_center":[120,22,22],"axis_angle_to_plus_X_deg":20,"diameter":18,"protrusion_along_axis":18,"educational_Ra":1.6}
+ ],
+ "material":null,"fits":null,"tolerances":null,"general_roughness":null,"technology":null,"manufacturing_release_allowed":false
+}

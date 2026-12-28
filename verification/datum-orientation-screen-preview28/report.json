@@ -1,0 +1,2255 @@
+{
+  "scope": "Narrow visual diagnostic: straight-stem, filled, three-point datum symbols.\nNot a normative classifier; unrecognized or derived-axis symbols remain UNKNOWN.\nActual PDF raster and source requirement review needed to conclude §6.4 error.\n",
+  "registry_sha256": "7b0828875049330f0738a2347fa8dfa65b824c9c36e58651945e1e3da3aecbd6",
+  "sheets_scanned": 258,
+  "counts": {
+    "candidate_frames_single_letter": 50,
+    "filled_triangles_all": 7207,
+    "BASE_CENTER_TOWARD_FRAME_UNKNOWN_SUPPORT": 13,
+    "APEX_TOWARD_FRAME_UNKNOWN_SUPPORT": 11,
+    "APEX_TOWARD_FRAME_PHYSICAL_HEAVY_SUPPORT": 7,
+    "BASE_CENTER_TOWARD_FRAME_PHYSICAL_HEAVY_SUPPORT": 17
+  },
+  "rows": [
+    {
+      "id": "СПУРВ.0018",
+      "pdf": "examples/bearing-cup/drawing.pdf",
+      "pdf_sha256": "f4460ed7b9282fd5cfc7c6975cc8115eb6b4bd7eaeaf70d0e5891dd53a1f9de0",
+      "requirements": "examples/bearing-cup/requirements.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            251.00001085069442,
+            213.99994371202254,
+            256.9999891493055,
+            219.99996507432724
+          ],
+          "triangle_mm": [
+            [
+              253.99999999999997,
+              202.99994761149085
+            ],
+            [
+              252.40001152886282,
+              205.99993676079643
+            ],
+            [
+              255.59998847113712,
+              205.99993676079643
+            ]
+          ],
+          "base_center_mm": [
+            253.99999999999997,
+            205.99993676079643
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            253.99999999999997,
+            202.99994761149085
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0032",
+      "pdf": "examples/partial-datum/drawing.pdf",
+      "pdf_sha256": "d1d5e7296028f17c0bd99c05584cd1967a40e60ca241c5a88fad0f18cc483166",
+      "requirements": "examples/partial-datum/requirements.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            118.99999304877386,
+            163.99993794759112,
+            126.99999999999999,
+            171.99994489881726
+          ],
+          "triangle_mm": [
+            [
+              122.99999652438693,
+              160.99994879828557
+            ],
+            [
+              120.75001542833115,
+              156.9999560885959
+            ],
+            [
+              125.25000991821288,
+              156.9999560885959
+            ]
+          ],
+          "base_center_mm": [
+            123.00001267327201,
+            156.9999560885959
+          ],
+          "connection_to_frame": "APEX_TOWARD_FRAME",
+          "receive_mm": [
+            123.00001267327201,
+            156.9999560885959
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0034",
+      "pdf": "examples/mmc-shoe/drawing.pdf",
+      "pdf_sha256": "c82a6e837a7bb4a74f65068de860c8334bc807bf65dd4ad951262d53bb32c14f",
+      "requirements": "examples/mmc-shoe/requirements.json",
+      "records": [
+        {
+          "label": "Б",
+          "frame_mm": [
+            43.0000131395128,
+            88.00001186794704,
+            50.999987792968746,
+            95.99999728732638
+          ],
+          "triangle_mm": [
+            [
+              57.999980417887365,
+              91.99998304578992
+            ],
+            [
+              61.999989276462124,
+              89.79998813205295
+            ],
+            [
+              61.999989276462124,
+              94.20002102322047
+            ]
+          ],
+          "base_center_mm": [
+            61.999989276462124,
+            92.0000045776367
+          ],
+          "connection_to_frame": "APEX_TOWARD_FRAME",
+          "receive_mm": [
+            61.999989276462124,
+            92.0000045776367
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                61.999989276462124,
+                100.00001152886284
+              ],
+              [
+                61.999989276462124,
+                82.00001203748914
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        },
+        {
+          "label": "А",
+          "frame_mm": [
+            140.99998524983724,
+            109.00000050862629,
+            149.00000296698676,
+            117.00000745985241
+          ],
+          "triangle_mm": [
+            [
+              144.9999887254503,
+              104.0000042385525
+            ],
+            [
+              142.8000045776367,
+              100.00001152886284
+            ],
+            [
+              147.19998363918728,
+              100.00001152886284
+            ]
+          ],
+          "base_center_mm": [
+            144.999994108412,
+            100.00001152886284
+          ],
+          "connection_to_frame": "APEX_TOWARD_FRAME",
+          "receive_mm": [
+            144.999994108412,
+            100.00001152886284
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        },
+        {
+          "label": "В",
+          "frame_mm": [
+            126.00001797146265,
+            230.0000006781684,
+            133.9999926249186,
+            238.0000076293945
+          ],
+          "triangle_mm": [
+            [
+              129.99998914930555,
+              225.00000440809458
+            ],
+            [
+              127.79999423556856,
+              220.99999016655815
+            ],
+            [
+              132.2000163608127,
+              220.99999016655815
+            ]
+          ],
+          "base_center_mm": [
+            130.00000529819062,
+            220.99999016655815
+          ],
+          "connection_to_frame": "APEX_TOWARD_FRAME",
+          "receive_mm": [
+            130.00000529819062,
+            220.99999016655815
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0036",
+      "pdf": "examples/runout-shaft/drawing.pdf",
+      "pdf_sha256": "5b6a2d23a98917adcf0a7e84fd019a9bae9771cce350aa8cc591f5e47310d882",
+      "requirements": "examples/runout-shaft/requirements.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            323.99999084472654,
+            164.99996303982203,
+            332.00001932779946,
+            172.99994845920136
+          ],
+          "triangle_mm": [
+            [
+              328.000005086263,
+              156.9999560885959
+            ],
+            [
+              325.800010172526,
+              160.99994879828557
+            ],
+            [
+              330.2,
+              160.99994879828557
+            ]
+          ],
+          "base_center_mm": [
+            328.000005086263,
+            160.99994879828557
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            328.000005086263,
+            156.9999560885959
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0040",
+      "pdf": "examples/slot-datum-plate/drawing.pdf",
+      "pdf_sha256": "4d17652d1e96d34315348491ae60358dfb0f7b054fc1dbea4f224011d8868554",
+      "requirements": "examples/slot-datum-plate/requirements.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            104.99999703301323,
+            92.99996507432725,
+            113.00001475016275,
+            100.9999289618598
+          ],
+          "triangle_mm": [
+            [
+              109.00001127454968,
+              87.99992574055989
+            ],
+            [
+              106.8000163608127,
+              83.99995456271701
+            ],
+            [
+              111.19999542236327,
+              83.99995456271701
+            ]
+          ],
+          "base_center_mm": [
+            109.00000589158799,
+            83.99995456271701
+          ],
+          "connection_to_frame": "APEX_TOWARD_FRAME",
+          "receive_mm": [
+            109.00000589158799,
+            83.99995456271701
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                120.9999894036187,
+                83.99995456271701
+              ],
+              [
+                94.99998296101887,
+                83.99995456271701
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        },
+        {
+          "label": "Б",
+          "frame_mm": [
+            76.00001220703125,
+            218.99993998209632,
+            83.99998686048718,
+            226.99994693332246
+          ],
+          "triangle_mm": [
+            [
+              91.00001178317599,
+              222.99995422363278
+            ],
+            [
+              94.99998296101887,
+              220.7999593098958
+            ],
+            [
+              94.99998296101887,
+              225.199927605523
+            ]
+          ],
+          "base_center_mm": [
+            94.99998296101887,
+            222.99994345770938
+          ],
+          "connection_to_frame": "APEX_TOWARD_FRAME",
+          "receive_mm": [
+            94.99998296101887,
+            222.99994345770938
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        },
+        {
+          "label": "В",
+          "frame_mm": [
+            225.00000440809458,
+            218.99993998209632,
+            232.99998982747394,
+            226.99994693332246
+          ],
+          "triangle_mm": [
+            [
+              229.00001864963104,
+              213.99994371202254
+            ],
+            [
+              226.7999806722005,
+              209.99995100233286
+            ],
+            [
+              231.20001356336803,
+              209.99995100233286
+            ]
+          ],
+          "base_center_mm": [
+            228.99999711778426,
+            209.99995100233286
+          ],
+          "connection_to_frame": "APEX_TOWARD_FRAME",
+          "receive_mm": [
+            228.99999711778426,
+            209.99995100233286
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0059",
+      "pdf": "examples/hlr-0059/SPURV-0059.pdf",
+      "pdf_sha256": "14a1dfeada86cb00a248a28d8839195e2631e05b132e035acaed1a705eec8ea3",
+      "requirements": "examples/hlr-0059/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            190.99999101426863,
+            62.00000542534722,
+            198.99999796549477,
+            68.99996575249565
+          ],
+          "triangle_mm": [
+            [
+              195.0000052558051,
+              76.9999296400282
+            ],
+            [
+              193.3000013563368,
+              73.89992506239149
+            ],
+            [
+              196.70000915527342,
+              73.89992506239149
+            ]
+          ],
+          "base_center_mm": [
+            195.0000052558051,
+            73.89992506239149
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            195.0000052558051,
+            76.9999296400282
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0060",
+      "pdf": "examples/hlr-0060/SPURV-0060.pdf",
+      "pdf_sha256": "03f12cf2ac22147ff4ba511405925b8df34bf4ada8ae37ef16cd4b851488e875",
+      "requirements": "examples/hlr-0060/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            364.4998874240451,
+            62.00000542534722,
+            371.5000630696614,
+            68.99996575249565
+          ],
+          "triangle_mm": [
+            [
+              368.00014750162757,
+              73.49994947645399
+            ],
+            [
+              365.9794267442491,
+              76.9999296400282
+            ],
+            [
+              370.020868259006,
+              76.9999296400282
+            ]
+          ],
+          "base_center_mm": [
+            368.00014750162757,
+            76.9999296400282
+          ],
+          "connection_to_frame": "APEX_TOWARD_FRAME",
+          "receive_mm": [
+            368.00014750162757,
+            76.9999296400282
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0061",
+      "pdf": "examples/hlr-0061/SPURV-0061.pdf",
+      "pdf_sha256": "b29fd6f7b55d30558ec01e46f81e121425d573f7c9c60dbb24f6992fcb3bc6c4",
+      "requirements": "examples/hlr-0061/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            41.50000241597493,
+            37.000067138671874,
+            48.49999504089355,
+            43.999855211046004
+          ],
+          "triangle_mm": [
+            [
+              45.00001487731933,
+              48.49988199869791
+            ],
+            [
+              42.979269896613225,
+              51.999797566731765
+            ],
+            [
+              47.02072486877441,
+              51.999797566731765
+            ]
+          ],
+          "base_center_mm": [
+            44.99999738269382,
+            51.999797566731765
+          ],
+          "connection_to_frame": "APEX_TOWARD_FRAME",
+          "receive_mm": [
+            44.99999738269382,
+            51.999797566731765
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0063",
+      "pdf": "examples/hlr-0063/SPURV-0063.pdf",
+      "pdf_sha256": "c3dd3779131ee450486f7778f7c81c7f8a1e4d6954dce628b0b83c6017aec12d",
+      "requirements": "examples/hlr-0063/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            402.99994913736975,
+            286.99992370605463,
+            410.9998484293619,
+            293.99992709689667
+          ],
+          "triangle_mm": [
+            [
+              407.0000925699869,
+              278.9999598185221
+            ],
+            [
+              405.30002407497824,
+              282.09996439615884
+            ],
+            [
+              408.70011800130203,
+              282.09996439615884
+            ]
+          ],
+          "base_center_mm": [
+            407.00007103814016,
+            282.09996439615884
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            407.0000925699869,
+            278.9999598185221
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                385.9999101426866,
+                278.9999598185221
+              ],
+              [
+                478.00015157063797,
+                278.9999598185221
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0064",
+      "pdf": "examples/hlr-0064/SPURV-0064.pdf",
+      "pdf_sha256": "67eb78f5041862a0888e73216ea76daf6903f186ded732c85b77b468bfbc1ea5",
+      "requirements": "examples/hlr-0064/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            416.0001461452907,
+            274.99996710883244,
+            424.0000885009765,
+            281.99994896782766
+          ],
+          "triangle_mm": [
+            [
+              419.99994506835935,
+              266.9999386257595
+            ],
+            [
+              418.29991963704424,
+              270.09994320339626
+            ],
+            [
+              421.6999704996744,
+              270.09994320339626
+            ]
+          ],
+          "base_center_mm": [
+            419.99994506835935,
+            270.09994320339626
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            419.99994506835935,
+            266.9999386257595
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0065",
+      "pdf": "examples/hlr-0065/SPURV-0065.pdf",
+      "pdf_sha256": "790acfbb45f7b0513c55c59d55e15945d6846cfbae22fda61903cb0cbc987799",
+      "requirements": "examples/hlr-0065/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            416.0001461452907,
+            272.99995998806423,
+            424.0000885009765,
+            279.99994184705946
+          ],
+          "triangle_mm": [
+            [
+              419.99994506835935,
+              264.9999315049913
+            ],
+            [
+              418.29991963704424,
+              268.099936082628
+            ],
+            [
+              421.6999704996744,
+              268.099936082628
+            ]
+          ],
+          "base_center_mm": [
+            419.99994506835935,
+            268.099936082628
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            419.99994506835935,
+            264.9999315049913
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                343.99999745686847,
+                264.9999315049913
+              ],
+              [
+                435.49994642469613,
+                264.9999315049913
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0067",
+      "pdf": "examples/hlr-0067/SPURV-0067.pdf",
+      "pdf_sha256": "db14b073e1085ff515c5d46ac7fd2e9f6ce4ccf687abaa1cb1691a89c29cf4c0",
+      "requirements": "examples/hlr-0067/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            185.99999474419485,
+            117.99994642469616,
+            194.00002322726777,
+            124.99992828369139
+          ],
+          "triangle_mm": [
+            [
+              190.0000089857313,
+              109.99993947347004
+            ],
+            [
+              188.300005086263,
+              113.09992251925998
+            ],
+            [
+              191.70001288519964,
+              113.09992251925998
+            ]
+          ],
+          "base_center_mm": [
+            190.0000089857313,
+            113.09992251925998
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            190.0000089857313,
+            109.99993947347004
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                52.00000750223795,
+                109.99993947347004
+              ],
+              [
+                251.99999287923174,
+                109.99993947347004
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0068",
+      "pdf": "examples/hlr-0068/SPURV-0068.pdf",
+      "pdf_sha256": "ca5ba66035ef19365597d7c857d5aebc8bacfd6cbb26ae59018268149d6c2b2e",
+      "requirements": "examples/hlr-0068/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            506.00012207031244,
+            118.99997151692708,
+            514.0000644259982,
+            125.9999533759223
+          ],
+          "triangle_mm": [
+            [
+              509.99987792968744,
+              110.99994303385415
+            ],
+            [
+              508.29985249837233,
+              114.09994761149088
+            ],
+            [
+              511.6999464246961,
+              114.09994761149088
+            ]
+          ],
+          "base_center_mm": [
+            509.99989946153426,
+            114.09994761149088
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            509.99987792968744,
+            110.99994303385415
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                545.0000240749782,
+                110.99994303385415
+              ],
+              [
+                428.19991828070744,
+                110.99994303385415
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0069",
+      "pdf": "examples/hlr-0069/SPURV-0069.pdf",
+      "pdf_sha256": "83bd94e60e37fd88fea90f704ebbfba0b7776546287ce89a7f9ec750f262f7c6",
+      "requirements": "examples/hlr-0069/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            346.49999559190536,
+            137.9999315049913,
+            353.4999128553602,
+            144.99993489583332
+          ],
+          "triangle_mm": [
+            [
+              349.9999972873264,
+              133.49994778103297
+            ],
+            [
+              347.9792549981011,
+              129.99996761745876
+            ],
+            [
+              352.02071804470484,
+              129.99996761745876
+            ]
+          ],
+          "base_center_mm": [
+            349.999986521403,
+            129.99996761745876
+          ],
+          "connection_to_frame": "APEX_TOWARD_FRAME",
+          "receive_mm": [
+            349.999986521403,
+            129.99996761745876
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                354.50004560682504,
+                129.99996761745876
+              ],
+              [
+                333.0000013563368,
+                129.99996761745876
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0071",
+      "pdf": "examples/hlr-0071/SPURV-0071.pdf",
+      "pdf_sha256": "5b5f6722144fc2a8f0c261590d310b9b3692bbc6c61f0fd7dc49766c3f2ac691",
+      "requirements": "examples/hlr-0071/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            384.0000322129991,
+            172.99994845920136,
+            391.9999745686849,
+            179.9999303181966
+          ],
+          "triangle_mm": [
+            [
+              388.00017564561625,
+              164.99996303982203
+            ],
+            [
+              386.3001502143012,
+              168.09996761745876
+            ],
+            [
+              389.69985656738277,
+              168.09996761745876
+            ]
+          ],
+          "base_center_mm": [
+            388.000003390842,
+            168.09996761745876
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            388.00017564561625,
+            164.99996303982203
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                511.0000322129991,
+                164.99996303982203
+              ],
+              [
+                368.999914211697,
+                164.99996303982203
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0072",
+      "pdf": "examples/hlr-0072/SPURV-0072.pdf",
+      "pdf_sha256": "b907a20061df584686e128affff2467fd461c0289544b10dde325ba97eb1dfe2",
+      "requirements": "examples/hlr-0072/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            504.9999677870008,
+            107.9999538845486,
+            512.9999101426865,
+            114.99995727539061
+          ],
+          "triangle_mm": [
+            [
+              509.000111219618,
+              99.99994693332248
+            ],
+            [
+              507.3000857883029,
+              103.09995151095919
+            ],
+            [
+              510.7001797146267,
+              103.09995151095919
+            ]
+          ],
+          "base_center_mm": [
+            509.0001327514648,
+            103.09995151095919
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            509.000111219618,
+            99.99994693332248
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                534.9998592800564,
+                99.99994693332248
+              ],
+              [
+                448.5999650743272,
+                99.99994693332248
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0073",
+      "pdf": "examples/hlr-0073/SPURV-0073.pdf",
+      "pdf_sha256": "130e15d30ec45b3d85c63f1aaa7f36d4c26e82f4e7fd8d0e268f0e3d49ad3da8",
+      "requirements": "examples/hlr-0073/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            232.99998982747394,
+            228.9999540540907,
+            240.99999677870005,
+            235.99993591308592
+          ],
+          "triangle_mm": [
+            [
+              236.99998253716362,
+              220.99994710286455
+            ],
+            [
+              235.30000016954207,
+              224.0999301486545
+            ],
+            [
+              238.69998643663192,
+              224.0999301486545
+            ]
+          ],
+          "base_center_mm": [
+            236.999993303087,
+            224.0999301486545
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            236.99998253716362,
+            220.99994710286455
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0075",
+      "pdf": "examples/hlr-0075/SPURV-0075.pdf",
+      "pdf_sha256": "b58f266e37c18a3847b599cd119042f4c498be6edfeb36261fcae136cdad6e2a",
+      "requirements": "examples/hlr-0075/corpus-passport.json",
+      "records": [
+        {
+          "label": "Б",
+          "frame_mm": [
+            346.0000045776367,
+            125.9999533759223,
+            354.0001622517903,
+            132.9999567667643
+          ],
+          "triangle_mm": [
+            [
+              349.9999972873264,
+              117.99994642469616
+            ],
+            [
+              348.30001491970484,
+              121.09995100233289
+            ],
+            [
+              351.7000011867947,
+              121.09995100233289
+            ]
+          ],
+          "base_center_mm": [
+            350.00000805324976,
+            121.09995100233289
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            349.9999972873264,
+            117.99994642469616
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                387.4000830756293,
+                117.99994642469616
+              ],
+              [
+                335.000008477105,
+                117.99994642469616
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0076",
+      "pdf": "examples/hlr-0076/SPURV-0076.pdf",
+      "pdf_sha256": "eb6849170249bfe5f16a2ee0194e89f8f2768f8817255234e1850ed2475dcb72",
+      "requirements": "examples/hlr-0076/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            402.0001393636067,
+            317.99992641872825,
+            410.0000817192925,
+            324.99997287326386
+          ],
+          "triangle_mm": [
+            [
+              405.99993828667533,
+              309.99994099934895
+            ],
+            [
+              404.2999128553602,
+              313.09996710883246
+            ],
+            [
+              407.700006781684,
+              313.09996710883246
+            ]
+          ],
+          "base_center_mm": [
+            405.99995981852214,
+            313.09996710883246
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            405.99993828667533,
+            309.99994099934895
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                300.9999735514323,
+                309.99994099934895
+              ],
+              [
+                428.99999864366316,
+                309.99994099934895
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0078",
+      "pdf": "examples/hlr-0078/SPURV-0078.pdf",
+      "pdf_sha256": "6d38b87a0e50b84f4279fbe599c50718d2728911ee124f2597f3806725173dd0",
+      "requirements": "examples/hlr-0078/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            478.9999182807074,
+            132.9999567667643,
+            486.9998606363932,
+            139.99993862575954
+          ],
+          "triangle_mm": [
+            [
+              483.0000617133246,
+              124.99992828369139
+            ],
+            [
+              481.29999321831593,
+              128.0999328613281
+            ],
+            [
+              484.7000871446397,
+              128.0999328613281
+            ]
+          ],
+          "base_center_mm": [
+            483.00004018147786,
+            128.0999328613281
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            483.0000617133246,
+            124.99992828369139
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                450.59988606770827,
+                124.99992828369139
+              ],
+              [
+                568.9998511420355,
+                124.99992828369139
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0082",
+      "pdf": "examples/hlr-0082/SPURV-0082.pdf",
+      "pdf_sha256": "1dd66ea047569928a7b869b3092538cee07f4e4acbc2de3068659cf73a6b897a",
+      "requirements": "examples/hlr-0082/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            203.00001220703123,
+            149.99995269775388,
+            210.99999762641056,
+            156.9999560885959
+          ],
+          "triangle_mm": [
+            [
+              207.0000264485677,
+              141.99994574652777
+            ],
+            [
+              205.30002254909937,
+              145.09995032416447
+            ],
+            [
+              208.7000088161892,
+              145.09995032416447
+            ]
+          ],
+          "base_center_mm": [
+            207.0000156826443,
+            145.09995032416447
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            207.0000264485677,
+            141.99994574652777
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0083",
+      "pdf": "examples/hlr-0083/SPURV-0083.pdf",
+      "pdf_sha256": "75029f1279554afb122b9d5c56c7ae8fff35ddb7fbf2bac1515c2d516ab55117",
+      "requirements": "examples/hlr-0083/corpus-passport.json",
+      "records": [
+        {
+          "label": "В",
+          "frame_mm": [
+            371.0001797146267,
+            122.99994269476996,
+            379.00012207031244,
+            129.99996761745876
+          ],
+          "triangle_mm": [
+            [
+              374.9999355740017,
+              114.99995727539061
+            ],
+            [
+              373.2999101426866,
+              118.09996185302734
+            ],
+            [
+              376.7000040690104,
+              118.09996185302734
+            ]
+          ],
+          "base_center_mm": [
+            374.99995710584847,
+            118.09996185302734
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            374.9999355740017,
+            114.99995727539061
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                384.0000322129991,
+                114.99995727539061
+              ],
+              [
+                360.99997185601126,
+                114.99995727539061
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0084",
+      "pdf": "examples/hlr-0084/SPURV-0084.pdf",
+      "pdf_sha256": "f77f2bbc64077068549f29dce9d48b03e6f1c3ee6658c9e1e86588e1d30e41b1",
+      "requirements": "examples/hlr-0084/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            506.99988878038187,
+            150.99993472629123,
+            515.0001756456163,
+            157.99993811713324
+          ],
+          "triangle_mm": [
+            [
+              511.0000322129991,
+              142.9999277750651
+            ],
+            [
+              509.300006781684,
+              146.0999538845486
+            ],
+            [
+              512.7000576443141,
+              146.0999538845486
+            ]
+          ],
+          "base_center_mm": [
+            511.00003221299903,
+            146.0999538845486
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            511.0000322129991,
+            142.9999277750651
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                534.9998592800564,
+                142.9999277750651
+              ],
+              [
+                335.000008477105,
+                142.9999277750651
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        },
+        {
+          "label": "В",
+          "frame_mm": [
+            428.99999864366316,
+            26.99985928005642,
+            436.9999409993489,
+            34.000034925672736
+          ],
+          "triangle_mm": [
+            [
+              433.0001420762803,
+              38.999945068359374
+            ],
+            [
+              431.3001166449652,
+              41.999977281358504
+            ],
+            [
+              434.69982299804684,
+              41.999977281358504
+            ]
+          ],
+          "base_center_mm": [
+            432.99996982150606,
+            41.999977281358504
+          ],
+          "connection_to_frame": "APEX_TOWARD_FRAME",
+          "receive_mm": [
+            432.99996982150606,
+            41.999977281358504
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0087",
+      "pdf": "examples/hlr-0087/SPURV-0087.pdf",
+      "pdf_sha256": "8b1847a8fa920c1f5469eb6c70887e102f4f0d52d28dfa3ba6a0fbcf14565316",
+      "requirements": "examples/hlr-0087/corpus-passport.json",
+      "records": [
+        {
+          "label": "В",
+          "frame_mm": [
+            227.0000115288628,
+            147.99994557698565,
+            234.99999694824217,
+            154.99994896782766
+          ],
+          "triangle_mm": [
+            [
+              230.9999827067057,
+              139.99993862575954
+            ],
+            [
+              229.30002187093098,
+              143.09994320339626
+            ],
+            [
+              232.699986606174,
+              143.09994320339626
+            ]
+          ],
+          "base_center_mm": [
+            231.0000042385525,
+            143.09994320339626
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            230.9999827067057,
+            139.99993862575954
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                232.99998982747394,
+                139.99993862575954
+              ],
+              [
+                198.74999169243705,
+                139.99993862575954
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0088",
+      "pdf": "examples/hlr-0088/SPURV-0088.pdf",
+      "pdf_sha256": "4d1df8819cbe56f996f5414417d0916296e2421dff0c61281d7bbee1500f5855",
+      "requirements": "examples/hlr-0088/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            512.9999101426865,
+            143.999952867296,
+            520.9998524983723,
+            150.99993472629123
+          ],
+          "triangle_mm": [
+            [
+              517.0000535753038,
+              134.99994235568576
+            ],
+            [
+              515.3000281439887,
+              138.09994693332246
+            ],
+            [
+              518.7001220703124,
+              138.09994693332246
+            ]
+          ],
+          "base_center_mm": [
+            517.0000751071506,
+            138.09994693332246
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            517.0000535753038,
+            134.99994235568576
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                554.999887424045,
+                134.99994235568576
+              ],
+              [
+                335.000008477105,
+                134.99994235568576
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0090",
+      "pdf": "examples/hlr-0090/SPURV-0090.pdf",
+      "pdf_sha256": "23738ee5397025d9739644d8507242c8404fef4088087d66eb082ed33967321a",
+      "requirements": "examples/hlr-0090/corpus-passport.json",
+      "records": [
+        {
+          "label": "Е",
+          "frame_mm": [
+            357.0001729329427,
+            118.99997151692708,
+            365.0001152886284,
+            125.9999533759223
+          ],
+          "triangle_mm": [
+            [
+              360.99997185601126,
+              109.99993947347004
+            ],
+            [
+              359.40011257595484,
+              112.99995015462238
+            ],
+            [
+              362.6001756456163,
+              112.99995015462238
+            ]
+          ],
+          "base_center_mm": [
+            361.0001441107855,
+            112.99995015462238
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            360.99997185601126,
+            109.99993947347004
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                412.00000271267356,
+                109.99993947347004
+              ],
+              [
+                330.0000122070312,
+                109.99993947347004
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0092",
+      "pdf": "examples/hlr-0092/SPURV-0092.pdf",
+      "pdf_sha256": "7de9b90ea0548cfda5b8cb6e0c2b162f3b162af9e463c655d9eeaf6afafdbe92",
+      "requirements": "examples/hlr-0092/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            384.0000322129991,
+            137.9999315049913,
+            391.9999745686849,
+            144.99993489583332
+          ],
+          "triangle_mm": [
+            [
+              388.00017564561625,
+              129.99996761745876
+            ],
+            [
+              386.3001502143012,
+              133.09995066324868
+            ],
+            [
+              389.69985656738277,
+              133.09995066324868
+            ]
+          ],
+          "base_center_mm": [
+            388.000003390842,
+            133.09995066324868
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            388.00017564561625,
+            129.99996761745876
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                552.999966430664,
+                129.99996761745876
+              ],
+              [
+                333.0000013563368,
+                129.99996761745876
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0093",
+      "pdf": "examples/hlr-0093/SPURV-0093.pdf",
+      "pdf_sha256": "c7442a4ccb9aef88a5f596d557135a6ead56efabfcde892d4416abfb54b72b8b",
+      "requirements": "examples/hlr-0093/corpus-passport.json",
+      "records": [
+        {
+          "label": "В",
+          "frame_mm": [
+            126.00001797146265,
+            309.99994099934895,
+            133.9999926249186,
+            316.99994439019093
+          ],
+          "triangle_mm": [
+            [
+              129.99998914930555,
+              301.9999555799696
+            ],
+            [
+              128.29998524983722,
+              305.09993862575953
+            ],
+            [
+              131.69999304877385,
+              305.09993862575953
+            ]
+          ],
+          "base_center_mm": [
+            129.99998914930552,
+            305.09993862575953
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            129.99998914930555,
+            301.9999555799696
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0095",
+      "pdf": "examples/hlr-0095/SPURV-0095.pdf",
+      "pdf_sha256": "4a7e8fa1a88d73c2cd85c2f304144967f09af77f91ef43da2bd5a948f132bf3c",
+      "requirements": "examples/hlr-0095/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            207.0000264485677,
+            6.999831136067708,
+            214.99999033610024,
+            12.00008578830295
+          ],
+          "triangle_mm": [
+            [
+              210.99999762641056,
+              18.99991692437066
+            ],
+            [
+              209.4000091552734,
+              15.999884711371527
+            ],
+            [
+              212.6000076293945,
+              15.999884711371527
+            ]
+          ],
+          "base_center_mm": [
+            211.00000839233394,
+            15.999884711371527
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            210.99999762641056,
+            18.99991692437066
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0096",
+      "pdf": "examples/hlr-0096/SPURV-0096.pdf",
+      "pdf_sha256": "c3b574d880a772e185b404459a3043f92fa8b71f141072141d1911906591f6ad",
+      "requirements": "examples/hlr-0096/corpus-passport.json",
+      "records": [
+        {
+          "label": "В",
+          "frame_mm": [
+            113.99999677870008,
+            342.9999508327908,
+            122.0000144958496,
+            349.99995422363276
+          ],
+          "triangle_mm": [
+            [
+              118.00000025431314,
+              334.99994388156466
+            ],
+            [
+              116.30000712076821,
+              338.09994845920136
+            ],
+            [
+              119.70000415378145,
+              338.09994845920136
+            ]
+          ],
+          "base_center_mm": [
+            118.00000563727482,
+            338.09994845920136
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            118.00000025431314,
+            334.99994388156466
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0098",
+      "pdf": "examples/hlr-0098/SPURV-0098.pdf",
+      "pdf_sha256": "3ab78b6e4ebdcc832878df82164325e55550dde02afd0428a4ab005a841eb185",
+      "requirements": "examples/hlr-0098/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            407.9998592800564,
+            137.9999315049913,
+            416.0001461452907,
+            144.99993489583332
+          ],
+          "triangle_mm": [
+            [
+              412.00000271267356,
+              129.99996761745876
+            ],
+            [
+              410.29997728135845,
+              133.09995066324868
+            ],
+            [
+              413.7000281439887,
+              133.09995066324868
+            ]
+          ],
+          "base_center_mm": [
+            412.00000271267356,
+            133.09995066324868
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            412.00000271267356,
+            129.99996761745876
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                353.00002950032547,
+                129.99996761745876
+              ],
+              [
+                570.0000054253471,
+                129.99996761745876
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0099",
+      "pdf": "examples/hlr-0099/SPURV-0099.pdf",
+      "pdf_sha256": "bc565941f03284e3e7629722933f39d4356dd3ed042ba69a989cf6a432f433e2",
+      "requirements": "examples/hlr-0099/corpus-passport.json",
+      "records": [
+        {
+          "label": "И",
+          "frame_mm": [
+            360.99997185601126,
+            98.99992184109156,
+            368.999914211697,
+            105.99996829562716
+          ],
+          "triangle_mm": [
+            [
+              365.0001152886284,
+              89.99993286132812
+            ],
+            [
+              363.3999114990234,
+              92.99996507432725
+            ],
+            [
+              366.59997456868484,
+              92.99996507432725
+            ]
+          ],
+          "base_center_mm": [
+            364.99994303385415,
+            92.99996507432725
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            365.0001152886284,
+            89.99993286132812
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                382.000111219618,
+                89.99993286132812
+              ],
+              [
+                348.00001169840493,
+                89.99993286132812
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0101",
+      "pdf": "examples/hlr-0101/SPURV-0101.pdf",
+      "pdf_sha256": "8567cbf90662eeec8036bf8695ea2c9a37cf5370f88b54a80ac5328afc48a141",
+      "requirements": "examples/hlr-0101/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            188.00000186496308,
+            262.99992438422305,
+            196.00000881618922,
+            269.9999277750651
+          ],
+          "triangle_mm": [
+            [
+              192.00001610649954,
+              277.9999347262912
+            ],
+            [
+              190.30001220703124,
+              274.8999301486545
+            ],
+            [
+              193.70002000596787,
+              274.8999301486545
+            ]
+          ],
+          "base_center_mm": [
+            192.00001610649957,
+            274.8999301486545
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            192.00001610649954,
+            277.9999347262912
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0103",
+      "pdf": "examples/hlr-0103/SPURV-0103.pdf",
+      "pdf_sha256": "3b03bc64401dd25adda4da375f95790a99f51c46774d913f4ed982d2ba869420",
+      "requirements": "examples/hlr-0103/corpus-passport.json",
+      "records": [
+        {
+          "label": "В",
+          "frame_mm": [
+            282.00001356336804,
+            72.99995846218532,
+            288.99999542236327,
+            80.99994388156466
+          ],
+          "triangle_mm": [
+            [
+              275.000010172526,
+              76.9999296400282
+            ],
+            [
+              277.9999993218316,
+              75.39994116889105
+            ],
+            [
+              277.9999993218316,
+              78.59996117485893
+            ]
+          ],
+          "base_center_mm": [
+            277.9999993218316,
+            76.99995117187498
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            275.000010172526,
+            76.9999296400282
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0104",
+      "pdf": "examples/hlr-0104/SPURV-0104.pdf",
+      "pdf_sha256": "1a40b33e9f82d0a8ded07180e5a6a61883607faf4da1e929e5326a3db9620d69",
+      "requirements": "examples/hlr-0104/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            43.0000131395128,
+            47.99999864366319,
+            50.999987792968746,
+            54.999829779730895
+          ],
+          "triangle_mm": [
+            [
+              46.99998431735568,
+              62.99977213541666
+            ],
+            [
+              45.29998041788736,
+              59.89991828070746
+            ],
+            [
+              48.6999828338623,
+              59.89991828070746
+            ]
+          ],
+          "base_center_mm": [
+            46.99998162587483,
+            59.89991828070746
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            46.99998431735568,
+            62.99977213541666
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0110",
+      "pdf": "examples/hlr-0110/SPURV-0110.pdf",
+      "pdf_sha256": "66d7086d69e013bd21a9c27aaac74cd51812981af142ae705db62d61d780c8c2",
+      "requirements": "examples/hlr-0110/corpus-passport.json",
+      "records": [
+        {
+          "label": "В",
+          "frame_mm": [
+            330.9999942355685,
+            206.99996185302732,
+            339.0000011867947,
+            213.99994371202254
+          ],
+          "triangle_mm": [
+            [
+              335.000008477105,
+              198.99993336995442
+            ],
+            [
+              333.3000045776367,
+              202.09993794759112
+            ],
+            [
+              336.6999908447265,
+              202.09993794759112
+            ]
+          ],
+          "base_center_mm": [
+            334.9999977111816,
+            202.09993794759112
+          ],
+          "connection_to_frame": "BASE_CENTER_TOWARD_FRAME",
+          "receive_mm": [
+            335.000008477105,
+            198.99993336995442
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0173",
+      "pdf": "examples/hlr-0173/SPURV-0173.pdf",
+      "pdf_sha256": "20ba9c3e9c88019b642013a0b98087c116f48fdab75c482b25c4abe5e22e2be1",
+      "requirements": "examples/hlr-0173/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            126.50000898573133,
+            69.00018107096354,
+            133.50000161064995,
+            76.00035671657986
+          ],
+          "triangle_mm": [
+            [
+              129.99998914930555,
+              80.50003899468315
+            ],
+            [
+              127.97927915785047,
+              84.00029907226562
+            ],
+            [
+              132.0207314385308,
+              84.00029907226562
+            ]
+          ],
+          "base_center_mm": [
+            130.00000529819062,
+            84.00029907226562
+          ],
+          "connection_to_frame": "APEX_TOWARD_FRAME",
+          "receive_mm": [
+            130.00000529819062,
+            84.00029907226562
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                94.00000093248154,
+                84.00029907226562
+              ],
+              [
+                177.99998779296874,
+                84.00029907226562
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0240",
+      "pdf": "examples/hlr-0240/SPURV-0240.pdf",
+      "pdf_sha256": "4b7a0574799ab06c751e01a24287886a5e827dfaff1bf113f00d72cf50075cab",
+      "requirements": "examples/hlr-0240/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            386.5001380072699,
+            139.00008578830293,
+            393.49996914333764,
+            146.00026143391926
+          ],
+          "triangle_mm": [
+            [
+              390.00005357530375,
+              133.50029229058157
+            ],
+            [
+              387.97937588161886,
+              130.00003221299912
+            ],
+            [
+              392.02077433268227,
+              130.00003221299912
+            ]
+          ],
+          "base_center_mm": [
+            390.00007510715056,
+            130.00003221299912
+          ],
+          "connection_to_frame": "APEX_TOWARD_FRAME",
+          "receive_mm": [
+            390.00007510715056,
+            130.00003221299912
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                430.0001098632812,
+                130.00003221299912
+              ],
+              [
+                349.9999972873264,
+                130.00003221299912
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        },
+        {
+          "label": "Б",
+          "frame_mm": [
+            528.0000281439886,
+            148.50006578233504,
+            534.9998592800564,
+            155.50024142795138
+          ],
+          "triangle_mm": [
+            [
+              520.4999691433376,
+              152.00032585991752
+            ],
+            [
+              517.0000535753038,
+              149.97960510253904
+            ],
+            [
+              517.0000535753038,
+              154.0210035536024
+            ]
+          ],
+          "base_center_mm": [
+            517.0000535753038,
+            152.00030432807074
+          ],
+          "connection_to_frame": "APEX_TOWARD_FRAME",
+          "receive_mm": [
+            517.0000535753038,
+            152.00030432807074
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0243",
+      "pdf": "examples/hlr-0243/SPURV-0243.pdf",
+      "pdf_sha256": "3cd5f5eded71b8b2b97c1007d11d88f9e620c594d45fdb59285a21589b545eb2",
+      "requirements": "examples/hlr-0243/corpus-passport.json",
+      "records": [
+        {
+          "label": "А",
+          "frame_mm": [
+            115.50001288519964,
+            202.4999565972222,
+            122.50000551011826,
+            209.4999599880642
+          ],
+          "triangle_mm": [
+            [
+              118.99999304877386,
+              196.4999567667643
+            ],
+            [
+              116.97927229139539,
+              192.9999335394965
+            ],
+            [
+              121.02073533799911,
+              192.9999335394965
+            ]
+          ],
+          "base_center_mm": [
+            119.00000381469725,
+            192.9999335394965
+          ],
+          "connection_to_frame": "APEX_TOWARD_FRAME",
+          "receive_mm": [
+            119.00000381469725,
+            192.9999335394965
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0244",
+      "pdf": "examples/hlr-0244/SPURV-0244.pdf",
+      "pdf_sha256": "afa368c81201a2bdef54cf584a57a86c4eaf7b389e039938d6bc857b29fb9632",
+      "requirements": "examples/hlr-0244/corpus-passport.json",
+      "records": [
+        {
+          "label": "Г",
+          "frame_mm": [
+            371.0001797146267,
+            159.00011393229164,
+            379.00012207031244,
+            167.0000562879774
+          ],
+          "triangle_mm": [
+            [
+              374.9999355740017,
+              153.00009256998698
+            ],
+            [
+              373.0000576443142,
+              150.00006035698783
+            ],
+            [
+              376.9998565673828,
+              150.00006035698783
+            ]
+          ],
+          "base_center_mm": [
+            374.99995710584847,
+            150.00006035698783
+          ],
+          "connection_to_frame": "APEX_TOWARD_FRAME",
+          "receive_mm": [
+            374.99995710584847,
+            150.00006035698783
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                424.0000885009765,
+                150.00006035698783
+              ],
+              [
+                349.9999972873264,
+                150.00006035698783
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        },
+        {
+          "label": "Д",
+          "frame_mm": [
+            33.00000175899929,
+            218.00008714463974,
+            41.000008710225416,
+            226.0000295003255
+          ],
+          "triangle_mm": [
+            [
+              46.99998431735568,
+              222.00023057725693
+            ],
+            [
+              50.00000576443142,
+              220.00035264756943
+            ],
+            [
+              50.00000576443142,
+              224.000151570638
+            ]
+          ],
+          "base_center_mm": [
+            50.00000576443142,
+            222.0002521091037
+          ],
+          "connection_to_frame": "APEX_TOWARD_FRAME",
+          "receive_mm": [
+            50.00000576443142,
+            222.0002521091037
+          ],
+          "physical_heavy_parallel_support": [],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        },
+        {
+          "label": "Е",
+          "frame_mm": [
+            275.9999922010633,
+            498.0001797146267,
+            284.00002068413625,
+            506.000165134006
+          ],
+          "triangle_mm": [
+            [
+              280.0000064425998,
+              492.000158352322
+            ],
+            [
+              277.9999993218316,
+              489.00016920301647
+            ],
+            [
+              282.00001356336804,
+              489.00016920301647
+            ]
+          ],
+          "base_center_mm": [
+            280.0000064425998,
+            489.00016920301647
+          ],
+          "connection_to_frame": "APEX_TOWARD_FRAME",
+          "receive_mm": [
+            280.0000064425998,
+            489.00016920301647
+          ],
+          "physical_heavy_parallel_support": [
+            [
+              [
+                50.00000576443142,
+                489.00016920301647
+              ],
+              [
+                301.99999864366316,
+                489.00016920301647
+              ],
+              0.5999998400608698
+            ]
+          ],
+          "scope": "straight stem / filled triangle only; source type not inferred"
+        }
+      ]
+    }
+  ]
+}

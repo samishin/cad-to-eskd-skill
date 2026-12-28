@@ -54,8 +54,20 @@ def mass_contract(s):
     return {'designation':R['designation'],'revision':R['revision'],'stage':'prototype','drawing_kind':'part','source':'calculated','context_ref':'Авторское учебное задание СПУРВ.0076','volume_ref':'STEP, мм³','density_ref':'Учебное значение 7100 кг/м³','volume_mm3':f'{s.Volume():.6f}','density_kg_m3':str(R['density_kg_m3']),'display_unit':'кг','decimal_places':3}
 def rough_machined(s,x,y,v):
     s.rough(x,y,v);s.line((x-2.5,y-4),(x+4.5*4/7.8,y-4),.22)
-def rough_lead(s,tip,end,v):
-    bx,by=end;s.line(tip,(bx-9,by),.22);s.line((bx-9,by),end,.22);rough_machined(s,*end,v)
+def rough_lead(s,tip,end,v,mutation=None):
+    if mutation=='old_ra_leader':
+        bx,by=end;b=(bx-9,by);s.line(tip,b,.22);s.line(b,end,.22);rough_machined(s,*end,v);return
+    # Address-specific clean zones. The two counterbore leaders approach
+    # their material surfaces obliquely rather than nearly tangentially.
+    if end==(342,90):center=(342,80);l=(333,80);r=(366,80);b=r
+    elif end==(547,90):center=(521,80);l=(510,80);r=(545,80);b=l
+    else:center=end;l=(536,330);r=(569,330);b=l
+    t=tip if mutation!='wrong_ra_leader_address' else (tip[0],tip[1]-3)
+    s.line(t,b,.22);s.line(l,r if mutation!='short_ra_shelf' else center,.22)
+    dx,dy=t[0]-b[0],t[1]-b[1]
+    m=math.hypot(dx,dy)
+    if mutation!='missing_ra_arrows':s.arrow(*t,dx/m,dy/m)
+    rough_machined(s,*center,v)
 def render(step,pdf,mutation=None):
     s=S(pdf);s.c.setTitle('СПУРВ.0076 - Корпус опоры с ребрами')
     solid=cq.importers.importStep(str(step)).val();f,t,a,b,c=views(solid)
@@ -94,9 +106,9 @@ def render(step,pdf,mutation=None):
     s.vd(432,z(52),z(32),x(46),x(46),'⌀20',dev(.027 if mutation=='wrong_fit' else .021,0))
     s.vd(481,z(57),z(27),x(78),x(78),'⌀30',dev(.1,0))
     s.leader((x(22.5),z(61.5)),(366,31),(342,31),'2 фаски 1±0,1×45°',3)
-    rough_lead(s,(x(24),z(28)),(342,90),'3,2')
-    rough_machined(s,x(51),z(32),'3,2' if mutation=='wrong_ra' else '1,6')
-    rough_lead(s,(x(76),z(27)),(547,90),'3,2')
+    rough_lead(s,(x(24),z(28)),(342,90),'3,2',mutation)
+    rough_machined(s,x(51 if mutation=='old_ra_crossing' else 56),z(32),'3,2' if mutation=='wrong_ra' else '1,6')
+    rough_lead(s,(x(76),z(27)),(547,90),'3,2',mutation)
     # Rib identifiers anchored at their exposed sloping contours, no hatching.
     s.leader((x(14),z(19.5)),(354,101),(338,101),'Р1')
     s.leader((x(86),z(19.5)),(512,101),(537,101),'Р2')
@@ -108,9 +120,9 @@ def render(step,pdf,mutation=None):
         s.hd(cx-w,cx+w,317,310-2*12,310-2*12,f'{w if mutation!="wrong_rib_width" or w==10 else 9}±0,1')
     # Base datum A is attached to actual underside, general Ra on drawing upper right.
     dx,dy=406,310
-    s.poly([(dx,dy),(dx-1.7,dy+3.1),(dx+1.7,dy+3.1)],fill=1)
+    s.poly([(dx,dy+3.1),(dx-1.7,dy),(dx+1.7,dy)] if mutation!='old_datum_tip' else [(dx,dy),(dx-1.7,dy+3.1),(dx+1.7,dy+3.1)],fill=1)
     s.line((dx,dy+3.1),(dx,dy+8),.22);s.rect(dx-4,dy+8,dx+4,dy+15,.24);s.text(dx,dy+13.5,'А',3.5)
-    rough_lead(s,(550,310),(545,330),'3,2')
+    rough_lead(s,(550,310),(545,330),'3,2',mutation)
     general_finish(s,tip=(524, 22),bracket_tip=(574, 20),value='Ra 3,2' if mutation=='general_wrong_value' else 'Ra 12,5',brackets=(565, 586, 17),
                    main_scale=1 if mutation=='general_unscaled' else 1.5,bracket_scale=1.5 if mutation=='bracket_oversized' else 1.)
     # Coordinates from left and front edges; longitudinal web points completely specified.

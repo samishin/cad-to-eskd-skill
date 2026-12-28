@@ -1,0 +1,265 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 29,
+    "cylinders": [
+      [
+        3.5,
+        -44.0,
+        -34.0,
+        0.0,
+        12.0
+      ],
+      [
+        3.5,
+        44.0,
+        -34.0,
+        0.0,
+        12.0
+      ],
+      [
+        3.5,
+        -44.0,
+        34.0,
+        0.0,
+        12.0
+      ],
+      [
+        32.0,
+        0.0,
+        0.0,
+        12.0,
+        38.0
+      ],
+      [
+        9.0,
+        35.0,
+        24.0,
+        10.0,
+        12.0
+      ],
+      [
+        3.5,
+        44.0,
+        34.0,
+        0.0,
+        12.0
+      ],
+      [
+        14.0,
+        0.0,
+        0.0,
+        0.0,
+        29.0
+      ],
+      [
+        7.0,
+        35.0,
+        24.0,
+        6.0,
+        10.0
+      ],
+      [
+        21.0,
+        0.0,
+        0.0,
+        29.0,
+        37.0
+      ]
+    ],
+    "cones": [
+      [
+        44.999999999974314,
+        0.0,
+        0.0,
+        37.0,
+        38.0
+      ]
+    ],
+    "planes": 19,
+    "independent_rib_volume_mm3": 2522.0117184929045,
+    "volume_mm3": 171599.01335045396,
+    "analytical_volume_mm3": 171599.01334899274,
+    "section_loops": [
+      2,
+      2,
+      1
+    ],
+    "casting_blank_inferred": false
+  },
+  "pdf": {
+    "stamp_graph9_blank": true,
+    "actual_HLR_and_section_samples": [
+      1276,
+      5019,
+      1466,
+      566,
+      1415,
+      260
+    ],
+    "dimension_lines_checked": 14,
+    "rib_table_cells": 24,
+    "longitudinal_and_transverse_hatch_checked": true,
+    "pocket_true_enlarged_section": true,
+    "unilateral_stacks": [
+      {
+        "nominal": "4отв.⌀7",
+        "deviation": "+0,2",
+        "origin_mm": [
+          91.379,
+          315.9
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      },
+      {
+        "nominal": "⌀42",
+        "deviation": "+0,025",
+        "origin_mm": [
+          439.653,
+          18.3
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      },
+      {
+        "nominal": "⌀28",
+        "deviation": "+0,1",
+        "origin_mm": [
+          441.365,
+          116.3
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      },
+      {
+        "nominal": "⌀18",
+        "deviation": "+0,1",
+        "origin_mm": [
+          521.089,
+          182.3
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      },
+      {
+        "nominal": "⌀14",
+        "deviation": "+0,1",
+        "origin_mm": [
+          521.087,
+          243.3
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      }
+    ]
+  },
+  "mutations_rejected": [
+    [
+      "old inverted planar datum",
+      "wrong actual planar datum triangle orientation"
+    ],
+    [
+      "masked planar datum base",
+      "physical datum triangle masked at base"
+    ],
+    [
+      "rib2_angle",
+      "('rib azimuth, width, toe or slope', 125, (-0.8191520442889917, -0.5735764363510462, 0, 3.0))"
+    ],
+    [
+      "rib3_width",
+      "('rib azimuth, width, toe or slope', 265, (0.9961946980917455, -0.08715574274765825, 0, 5.0))"
+    ],
+    [
+      "rib1_slope",
+      "('rib azimuth, width, toe or slope', 0, (0.7071067811865475, 0.0, 0.7071067811865476, 43.840620433565945))"
+    ],
+    [
+      "rib2_toe",
+      "('rib azimuth, width, toe or slope', 125, (-0.3289899283371656, 0.4698463103929541, 0.8191520442889918, 36.78791703996706))"
+    ],
+    [
+      "pocket_x",
+      "cylinder radius, address and interval"
+    ],
+    [
+      "pocket_y",
+      "cylinder radius, address and interval"
+    ],
+    [
+      "pocket_depth",
+      "cylinder radius, address and interval"
+    ],
+    [
+      "counterbore_depth",
+      "cylinder radius, address and interval"
+    ],
+    [
+      "seat_depth",
+      "cylinder radius, address and interval"
+    ],
+    [
+      "seat_diameter",
+      "cylinder radius, address and interval"
+    ],
+    [
+      "mount_shift",
+      "cylinder radius, address and interval"
+    ],
+    [
+      "base_height",
+      "cylinder radius, address and interval"
+    ],
+    [
+      "rib_hatched",
+      "longitudinal rib must stay unhatched"
+    ],
+    [
+      "B_full",
+      "removed radial section includes rear flange contour"
+    ],
+    [
+      "wrong_rib_label",
+      "rib leader address"
+    ],
+    [
+      "wrong_frame",
+      "axis tolerance attached to seat size"
+    ],
+    [
+      "wrong_pocket_depth",
+      "('dimension text', (564, 194, 574, 216), '7±0,1', '6±0,1')"
+    ],
+    [
+      "wrong_rib_angle",
+      "('rib table address', 2, 1)"
+    ],
+    [
+      "pocket label/contour mask",
+      "raster HLR/section"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "rib2_angle": -1.0040821507573128e-08,
+    "rib3_width": 31.025413633615244,
+    "rib1_slope": 94.66395842225756,
+    "rib2_toe": 32.13309177395422,
+    "pocket_x": -8.061761036515236e-09,
+    "pocket_y": -8.17817635834217e-09,
+    "pocket_depth": -61.57521601833287,
+    "counterbore_depth": -40.21238597392221,
+    "seat_depth": 384.8451000567875,
+    "seat_diameter": -239.2636965053971,
+    "mount_shift": -7.945345714688301e-09,
+    "base_height": 1305.8142165316967
+  },
+  "deterministic_pdf": true,
+  "STEP_same_except_FILE_NAME_time": true,
+  "sha256": {
+    "SPURV-0090.step": "33eebef1112609dc9a3e4acea914502e6aa92b9f8b9b28c3314d27638a0ffc90",
+    "SPURV-0090.pdf": "155a65e8bafae412781a629b245ace213a9555f3dd42fa376cb66f88c50ad7b0",
+    "requirements.json": "4e55f2f9a4dea4c54d1db872b18121ac9b8d9d98090eec35a49005237386e7bf"
+  }
+}

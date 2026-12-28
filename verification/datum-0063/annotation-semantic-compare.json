@@ -1,0 +1,87 @@
+{
+  "old_annotation_sha256": "2a0fd994fa3d4ad64bee9eb50c4468d1925f487b05eafb8d61c6395998fa4c43",
+  "new_annotation_sha256": "54779eb5399a53a51f921e1f0e9e6e35d14523fb34750d03a7d336af21f7c77a",
+  "old_pdf_sha256": "c3dd3779131ee450486f7778f7c81c7f8a1e4d6954dce628b0b83c6017aec12d",
+  "new_pdf_sha256": "e867fdcc384ad0f6df847d28fa74e98a82dcd19df60445564a0b4747d9cde6fd",
+  "counts": {
+    "objects": 70,
+    "ocr_spans": 74,
+    "ocr_eligible": 74,
+    "ocr_overlapping": 0,
+    "structured_ocr_groups": 4,
+    "arrows": 37,
+    "yolo_rows": 107
+  },
+  "changed_object_ids": [
+    "datum_A"
+  ],
+  "unchanged_other_objects": 69,
+  "actual_datum_added_metadata": {
+    "case": "0063",
+    "datum": "А",
+    "base_support_mm": [
+      [
+        405.3,
+        279
+      ],
+      [
+        408.7,
+        279
+      ]
+    ],
+    "apex_mm": [
+      407,
+      282.1
+    ],
+    "fixed_stem_mm": [
+      [
+        407,
+        282.1
+      ],
+      [
+        407,
+        287
+      ]
+    ],
+    "physical_ink_stations": 8,
+    "geometry_ref": "bottom plane Z0",
+    "scope": "one addressed planar datum only"
+  },
+  "all_ocr_spans_and_crops_equal": true,
+  "all_arrow_tips_and_operator_seqnos_equal": true,
+  "all_text_operator_seqnos_equal": true,
+  "changed_bundle_files": [
+    "annotations.json",
+    "overlay.png",
+    "sheet.png"
+  ],
+  "unchanged_bundle_files": 80,
+  "changed_generator_sources": {
+    "annotate_roughness_0063_0073.py": {
+      "before": "5f2973ef6426b7d77ec133fa68eb1fd958916084cd30dd858a8ac7667358cd04",
+      "after": "ffa26a59afe6b46fd58dfe474a8f2335c74306ccd79d995fc8e601cd6e9f88b3"
+    },
+    "check.py": {
+      "before": "9fb7a9dbf3942ed49918dcb8afbff368d4fb12187b16c4fd6a5ca38072eac8aa",
+      "after": "a76889c9cb29c2b4be09cbbe17c9a9b75d7d6bd147f5143a288179c73fd43330"
+    },
+    "datum_planar_witness.py": {
+      "before": null,
+      "after": "9fbdf358de61dd431951b3ad7860353c24917cb1c5392a9e1888969ffd681d4e"
+    },
+    "drawing.py": {
+      "before": "c07e5387a7206f34b8f7aaadadb5c45f989059b26b7c448f01f9e093f34b9d76",
+      "after": "e06d83cfb49302d05491304f9ae808f392562b4133da5fd7058bdc3e2e8f9b5c"
+    },
+    "verify_bundle_roughness_0063.py": {
+      "before": "247340093ccc796242384bb4159109b655cd08887939d4b03d1fc9af274d11e4",
+      "after": "1fe4e3b0d5e75adaf8da779756e07ff17be95befa7f8ea6d9607ca4064b961d3"
+    }
+  },
+  "native_dataset_raster": {
+    "dpi": 180,
+    "changed_pixels": 302,
+    "outside_roi": 0
+  },
+  "manufacturing_release_allowed": false
+}

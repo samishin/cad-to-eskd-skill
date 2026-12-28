@@ -15,6 +15,8 @@ from recovered_profile_routes import PROFILES as RECOVERED_PROFILES
 ROUTES.update(RECOVERED_PROFILES)
 from new_wave_routes import PROFILES as NEW_WAVE_PROFILES
 ROUTES.update(NEW_WAVE_PROFILES)
+from third_wave_routes import PROFILES as THIRD_WAVE_PROFILES
+ROUTES.update(THIRD_WAVE_PROFILES)
 
 def canonical(base,rel):
     if not isinstance(rel,str) or not rel.strip():
@@ -102,6 +104,8 @@ def _run(base,script,*arguments,interpreter=sys.executable,timeout=100):
 
 def _measure_archived(row,base,lib,cad_python,folder):
     kind=row["profile"]
+    if kind in THIRD_WAVE_PROFILES:
+        return json.loads(_run(base,'scripts/third_wave_pair.py',kind,row['step'],row['pdf'],row['requirements'],timeout=(900 if THIRD_WAVE_PROFILES[kind]['sid']=='0307' else 300)))
     if kind in NEW_WAVE_PROFILES:
         return json.loads(_run(base,'scripts/new_wave_pair.py',kind,row['step'],row['pdf'],row['requirements'],timeout=300))
     if kind in RECOVERED_PROFILES:

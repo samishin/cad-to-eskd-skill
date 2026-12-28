@@ -53,6 +53,8 @@ def dist(q,a,b):
     dx,dy=b[0]-a[0],b[1]-a[1];r=dx*dx+dy*dy;t=max(0,min(1,((q[0]-a[0])*dx+(q[1]-a[1])*dy)/r)) if r else 0
     return math.hypot(q[0]-a[0]-t*dx,q[1]-a[1]-t*dy)
 def check_pdf(path,s,g):
+    from planar_datum_witness import check_planar_datum
+    check_planar_datum(path,231,140,1.7,3.1,8,'В')
     with fitz.open(str(path)) as d:
         assert len(d)==1;p=d[0]
         verify_form1(p,page_format='А2',designation=R['designation'],name=NAME,scale='2,5:1',material=R['material'],revision='01',mass_contract=mass_contract(s),blank_organization=True)
@@ -139,6 +141,11 @@ def main():
     neg=[];delta={}
     with tempfile.TemporaryDirectory() as td:
         tmp=Path(td)
+        dd=tmp/'old-planar-datum.pdf';render(step,dd,'old_planar_datum');neg.append(reject(lambda:check_pdf(dd,s,g),'old inverted planar datum'))
+        dd=tmp/'masked-planar-datum.pdf'
+        with fitz.open(str(pdf)) as doc:
+            doc[0].draw_rect(fitz.Rect(*[q*U for q in (229.5,140.4,232.5,141.1)]),color=(1,1,1),fill=(1,1,1),overlay=True);doc.save(str(dd))
+        neg.append(reject(lambda:check_pdf(dd,s,g),'masked planar datum base'))
         for label in ('outer_diameter','height','outer_bevel','sphere_radius','sphere_boundary','sphere_fake','bore','bore_bevel','counterbore','counter_depth','counter_bevel','bore_eccentric'):
             p=tmp/(label+'.step');m=make_model(p,label);delta[label]=m.Volume()-s.Volume();neg.append(reject(lambda:check_model(p),label))
         for label in ('wrong_hatch','small_label','wrong_height','radius_off_sphere','wrong_radius','wrong_sphere_ra','wrong_fit_anchor','wrong_fit','wrong_counter','wrong_depth','reverse_cut','wrong_outer','wrong_boundary','wrong_bore_ra','TT_heading','wrong_center_note'):

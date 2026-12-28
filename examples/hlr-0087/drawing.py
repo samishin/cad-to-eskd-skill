@@ -61,7 +61,7 @@ def render(step,pdf,mutation=None):
     # Lower entry chamfer addressed on the actual cone.
     s.leader(A((15.25,.25)),(237,164),(280,164),'0,5±0,1×45°',3.5)
     # Base В and bottom Ra: separate address on actual annular underside.
-    dx,dy=231,140;s.poly([(dx,dy),(dx-1.7,dy+3.1),(dx+1.7,dy+3.1)],fill=1);s.line((dx,dy+3.1),(dx,dy+8),.22);s.rect(dx-4,dy+8,dx+4,dy+15,.24);s.text(dx,dy+13.5,'В',3.5)
+    dx,dy=231,140;s.poly(([(dx,dy),(dx-1.7,dy+3.1),(dx+1.7,dy+3.1)] if mutation=='old_planar_datum' else [(dx-1.7,dy),(dx+1.7,dy),(dx,dy+3.1)]),fill=1);s.line((dx,dy+3.1),(dx,dy+8),.22);s.rect(dx-4,dy+8,dx+4,dy+15,.24);s.text(dx,dy+13.5,'В',3.5)
     rough_lead(s,(106,140),(81,178),'3,2')
     # Detail reference on actual section: circled upper chamfer/flat/sphere junction.
     cx,cy=A((13.5,13));s.circle(cx,cy,11.25,.22);s.line((cx+8,cy-8),(247,64),.22);s.line((247,64),(262,64),.22);s.text(254.5,61.5,'Б',7)

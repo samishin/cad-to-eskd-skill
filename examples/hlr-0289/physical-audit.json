@@ -1,0 +1,38 @@
+{
+  "aux_grid_raster_witnesses": 351,
+  "actual_contour_raster_samples": 221,
+  "actual_arrow_tips": 28,
+  "actual_enlarged_undercut_raster_samples": 54,
+  "selected_outer_spacing_mm": [
+    15.99993693033855,
+    17.000006696912976,
+    27.000031534830725,
+    11.999999660915819
+  ],
+  "dpi": 600,
+  "negative_cases": [
+    {
+      "mutation": "graph26_mask",
+      "rejected": "masked graph26"
+    },
+    {
+      "mutation": "aux_grid_mask",
+      "rejected": "masked auxiliary grid"
+    },
+    {
+      "mutation": "contour_mask",
+      "rejected": "masked main body contour"
+    },
+    {
+      "mutation": "arrow_mask",
+      "rejected": "masked dimension/section arrow"
+    },
+    {
+      "mutation": "detail_mask",
+      "rejected": "masked enlarged undercut"
+    }
+  ],
+  "negative_count": 5,
+  "pdf_sha256": "b14f999407abbeccba330622f579785545756844d607d592da7322eeeb973c34",
+  "manufacturing_release_allowed": false
+}

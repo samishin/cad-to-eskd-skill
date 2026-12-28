@@ -1,0 +1,80 @@
+{
+  "schema": "spurv_dual_polygon_sleeve_live_v1",
+  "profile": "civil_dual_polygon_sleeve_live",
+  "source": "Авторское подтверждённое учебное задание LIVE-02",
+  "designation": "СПУРВ.LIVE.02",
+  "revision": "01",
+  "title": "Втулка двухпрофильная",
+  "material": "not_assigned",
+  "functional_scope": "educational_nonconjugate_polygon_profiles_no_normative_engagement",
+  "orientation": "axis_Z_lower_z0_outer_flat_positive_X",
+  "step_sha256": "249f28aedae70c64fa31371ca2da61744a8b7752732984c5c059a2821fc74fed",
+  "manufacturing_release_allowed": false,
+  "nominals": {
+    "outer_diameter": 90,
+    "flat_x": 39.5,
+    "length": 58,
+    "A_end": 18,
+    "B_start": 31,
+    "relief_diameter": 54,
+    "A_count": 5,
+    "A_phase": 8,
+    "A_outer_offset": 15,
+    "A_inner_offset": 6,
+    "A_outer_r": 24,
+    "A_inner_r": 19,
+    "B_count": 9,
+    "B_phase": 20,
+    "B_outer_offset": 10,
+    "B_outer_r": 25,
+    "B_inner_r": 18.5
+  },
+  "deviations": {
+    "outer_diameter": 0.1,
+    "flat_x": 0.15,
+    "length": 0.1,
+    "A_end": 0.1,
+    "B_start": 0.1,
+    "relief_diameter": 0.1,
+    "A_phase": 0.4,
+    "A_outer_offset": 0.5,
+    "A_inner_offset": 0.5,
+    "A_outer_r": 0.12,
+    "A_inner_r": 0.08,
+    "B_phase": 0.3,
+    "B_outer_offset": 0.5,
+    "B_outer_r": 0.1,
+    "B_inner_r": 0.15
+  },
+  "roughness": {
+    "belt_A": {
+      "state": "specified",
+      "source": "AUTHOR-LIVE-02",
+      "parameter": "Rz",
+      "value": 12.5,
+      "method": "not_set_by_designer"
+    },
+    "belt_B": {
+      "state": "unregulated",
+      "source": "AUTHOR-LIVE-02",
+      "reason": "явное учебное решение: не нормировать"
+    },
+    "relief": {
+      "state": "unregulated",
+      "source": "AUTHOR-LIVE-02",
+      "reason": "явное учебное решение: не нормировать"
+    },
+    "flat": {
+      "state": "specified",
+      "source": "AUTHOR-LIVE-02",
+      "parameter": "Ra",
+      "value": 3.2,
+      "method": "not_set_by_designer"
+    },
+    "remaining": {
+      "state": "unregulated",
+      "source": "AUTHOR-LIVE-02",
+      "reason": "явное учебное решение: не нормировать"
+    }
+  }
+}

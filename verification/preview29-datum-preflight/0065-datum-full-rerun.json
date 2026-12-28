@@ -1,0 +1,304 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 18,
+    "cylinders": [
+      [
+        0,
+        13.0,
+        58.0,
+        30.0,
+        11.0,
+        16.0
+      ],
+      [
+        0,
+        4.25,
+        20.0,
+        50.0,
+        0.0,
+        16.0
+      ],
+      [
+        0,
+        4.25,
+        80.0,
+        50.0,
+        0.0,
+        16.0
+      ],
+      [
+        1,
+        4.25,
+        20.0,
+        28.0,
+        0.0,
+        12.0
+      ],
+      [
+        0,
+        8.0,
+        58.0,
+        30.0,
+        0.8,
+        11.0
+      ]
+    ],
+    "cones": [
+      [
+        44.999999999974314,
+        58.0,
+        30.0,
+        8.800000000007891
+      ],
+      [
+        59.0000000000198,
+        20.0,
+        14.553657630865132,
+        28.0
+      ]
+    ],
+    "A_cut_section_z_mm": 16,
+    "A_full_view_z_mm": 40,
+    "volume_mm3": 118139.96864979752
+  },
+  "pdf": {
+    "full_HLR_sample_counts": [
+      834,
+      1939,
+      1130,
+      830
+    ],
+    "rear_upright_visible_unhatched": true,
+    "table_cells": 16,
+    "checked_crosses": 4,
+    "checked_dim_lines": 6,
+    "checked_positional_leaders": 3,
+    "fit": {
+      "nominal": "⌀16H7",
+      "deviation": "(+0,018)",
+      "origin_mm": [
+        425.053,
+        139.3
+      ],
+      "baseline_offset_mm": -2.1,
+      "size_ratio": 0.714
+    },
+    "planar_datum_witness": {
+      "case": "0065",
+      "datum": "А",
+      "base_support_mm": [
+        [
+          418.3,
+          265
+        ],
+        [
+          421.7,
+          265
+        ]
+      ],
+      "apex_mm": [
+        420,
+        268.1
+      ],
+      "fixed_stem_mm": [
+        [
+          420,
+          268.1
+        ],
+        [
+          420,
+          273
+        ]
+      ],
+      "physical_ink_stations": 8,
+      "geometry_ref": "bottom plane Z0",
+      "scope": "one addressed planar datum only"
+    },
+    "local_glyph_witness": {
+      "seat_cylinder_point_xyz_mm": [
+        50,
+        30,
+        7
+      ],
+      "Ra_tip_mm": [
+        440,
+        106
+      ],
+      "Ra_shelf_mm": [
+        [
+          434,
+          133
+        ],
+        [
+          411,
+          133
+        ]
+      ],
+      "symbol_anchor_mm": [
+        411,
+        133
+      ],
+      "centerline_unmodified_phase_end_mm": [
+        424,
+        124
+      ],
+      "dimension_28_text_center_mm": 103,
+      "scope": "selected local fixes"
+    },
+    "physical_glyph_screen": {
+      "pdf_sha256": "24deb92d7237a6ddf5d4f11d9df8566e9f7711d3c4892f21eb6a1113ef69125f",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 94,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    }
+  },
+  "mutations_rejected": [
+    [
+      "boss_shift",
+      "face count"
+    ],
+    [
+      "boss_height",
+      "bounds"
+    ],
+    [
+      "seat_shift",
+      "cylinder address or depth"
+    ],
+    [
+      "counterbore_reverse",
+      "cylinder address or depth"
+    ],
+    [
+      "mount_shift",
+      "cylinder address or depth"
+    ],
+    [
+      "blind_depth",
+      "cylinder address or depth"
+    ],
+    [
+      "blind_axis",
+      "cylinder address or depth"
+    ],
+    [
+      "section_not_cut",
+      "('full HLR missing or shifted', 2)"
+    ],
+    [
+      "ref",
+      "['Б-Б']"
+    ],
+    [
+      "depth_label",
+      "['5±0,1']"
+    ],
+    [
+      "wrong_fit",
+      "['⌀16H7(+0,018)']"
+    ],
+    [
+      "wrong_ra",
+      "['Ra1,6']"
+    ],
+    [
+      "wrong_table",
+      "('coordinate table', 1, 1)"
+    ],
+    [
+      "reverse_cut_arrow",
+      "('arrow', (43, 244), (0, 1))"
+    ],
+    [
+      "thread_arc_missing",
+      "thread major arc missing or duplicated"
+    ],
+    [
+      "missing_detail",
+      "['118°±1°']"
+    ],
+    [
+      "bad_thread_designation",
+      "thread major diameter extension"
+    ],
+    [
+      "roman_detail",
+      "['В(5:1)']"
+    ],
+    [
+      "tt_header",
+      "TT header or unit"
+    ],
+    [
+      "general_unscaled",
+      "roughness short leg"
+    ],
+    [
+      "bracket_oversized",
+      "roughness short leg"
+    ],
+    [
+      "general_wrong_value",
+      "roughness parameter text"
+    ],
+    [
+      "rear boss masked",
+      "raster contour"
+    ],
+    [
+      "datum_old_orientation",
+      "('addressed planar datum triangle missing/wrong orientation', ((418.3, 265), (421.7, 265), (420, 268.1)))"
+    ],
+    [
+      "datum_white_mask",
+      "physical datum triangle/stem masked"
+    ],
+    [
+      "glyph_old_28",
+      "('addressed text', '28±0,1', (135, 96, 144, 111))"
+    ],
+    [
+      "glyph_old_28_physical",
+      "('actual glyph overlap or unsupported/hidden content', 'REVIEW_SELECTED_INK_OVERLAP', [{'text': '28±0,1', 'bbox_mm': [136.396, 86.006, 142.201, 97.989], 'overlap_pixels': 4}])"
+    ],
+    [
+      "glyph_old_ra",
+      "('addressed text', 'Ra 1,6', (411, 124, 437, 133.5))"
+    ],
+    [
+      "glyph_old_ra_physical",
+      "('actual glyph overlap or unsupported/hidden content', 'REVIEW_SELECTED_INK_OVERLAP', [{'text': 'Ra 1,6', 'bbox_mm': [433.496, 89.434, 439.301, 101.529], 'overlap_pixels': 279}])"
+    ],
+    [
+      "glyph_wrong_ra_surface",
+      "actual sign/bar/shelf/leader"
+    ],
+    [
+      "glyph_wrong_28_address",
+      "physical 28 axis and lower face anchors; local centerline end"
+    ],
+    [
+      "glyph_masked_ra",
+      "('actual glyph overlap or unsupported/hidden content', 'UNKNOWN_UNSUPPORTED', None)"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "boss_shift": 170.2350519166066,
+    "boss_height": -215.99999999979627,
+    "seat_shift": 1.8917489796876907e-10,
+    "counterbore_reverse": 2.1827872842550278e-10,
+    "mount_shift": 1.8917489796876907e-10,
+    "blind_depth": -28.372508652537363,
+    "blind_axis": 2.0372681319713593e-10
+  },
+  "sha256": {
+    "SPURV-0065.step": "4556b8184a518ad0075edaf9cffa7b2408fac92aaec93c38a64212a5d7796d37",
+    "SPURV-0065.pdf": "24deb92d7237a6ddf5d4f11d9df8566e9f7711d3c4892f21eb6a1113ef69125f",
+    "requirements.json": "dd35f636b0ce1a0e487aec3c4c000c42feb5d205923c776c36ae24363e5d2bf2"
+  }
+}

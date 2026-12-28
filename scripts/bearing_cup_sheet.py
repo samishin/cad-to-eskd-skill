@@ -19,7 +19,7 @@ from pdf_sections import cup_trace
 def n(v):
     return f"{v:g}".replace(".",",")
 
-def drawing(path,g,shift=False,*,wrong_face=False,wrong_datum=False,front_factor=2,detail_xfactor=5,section_shift=0,detail_mutation=None):
+def drawing(path,g,shift=False,*,wrong_face=False,wrong_datum=False,front_factor=2,detail_xfactor=5,section_shift=0,detail_mutation=None,datum_mutation=None):
     s=Sheet(path,594,420)
     s.rect(20,5,589,415,.70)
     from reportlab.pdfbase import pdfmetrics
@@ -147,7 +147,14 @@ def drawing(path,g,shift=False,*,wrong_face=False,wrong_datum=False,front_factor
     # Базовая ось задана диаметром заднего наружного цилиндра.
     bx,by=254,oy+2*ro+2
     tx=254+16 if wrong_datum else bx
-    s.poly([(tx,by),(tx-1.6,by+3),(tx+1.6,by+3)],fill=1)
+    # §6.6, рис.25: производная ось наружного Ø60; не знак полной плоскости.
+    # Продолжение диаметральной размерной линии соединяет её стрелку с основанием.
+    if datum_mutation not in ("detached","legacy_detached"):
+        s.line((bx,by-2),(tx,by))
+    if datum_mutation in ("inverted","legacy_detached"):
+        s.poly([(tx,by),(tx-1.6,by+3),(tx+1.6,by+3)],fill=1)
+    else:
+        s.poly([(tx,by+3),(tx-1.6,by),(tx+1.6,by)],fill=1)
     s.line((tx,by+3),(bx,by+11))
     s.rect(bx-3,by+11,bx+3,by+17,.30);label(bx,by+15.4,"А",3.6)
     # Перпендикулярность переднего фланцевого торца к базовой оси.
@@ -276,10 +283,23 @@ def verify_gdt(page,g):
     # знака базы с продолжением той же диаметральной размерной линии.
     if not (line((x,lo),(x,hi))
             and all(line((270,y0),(x-2,y0)) for y0 in (lo,hi))
-            and triangle((x,hi+2),(x-1.6,hi+5),(x+1.6,hi+5))
+            and line((x,hi),(x,hi+2))
+            and triangle((x,hi+5),(x-1.6,hi+2),(x+1.6,hi+2))
             and line((x,hi+5),(x,hi+13))
+            and any(all(abs(a-b)<.04 for a,b in zip(box,(x-3,hi+13,x+3,hi+19))) for box in rectangles)
             and word((x-3,hi+13,x+3,hi+19),"А")):
-        raise ValueError("PDF_DATUM_TARGET: знак А не привязан к размерной линии наружного Ø60.")
+        raise ValueError("PDF_DATUM_TARGET: знак А не соединён с продолжением размерной линии наружного Ø60 (§6.6).")
+    # Физическая видимость соединения и ориентации; извлекаемые пути не доказывают
+    # отсутствие белой маски PDF. 600dpi в отдельных малых окрестностях, без OCR.
+    def datum_dark(px,py):
+        z=page.get_pixmap(matrix=fitz.Matrix(600/72,600/72),colorspace=fitz.csGRAY,alpha=False,
+            clip=fitz.Rect((px-.08)*U,(py-.08)*U,(px+.08)*U,(py+.08)*U))
+        return sum(v<128 for v in z.samples)/len(z.samples)
+    black=[datum_dark(x,hi+t) for t in (.4,1,1.6,2.4,4.4,5.5,9,12.5)]
+    black += [datum_dark(x+dx,hi+2.6) for dx in (-.9,.9)]
+    white=[datum_dark(x+dx,hi+4.4) for dx in (-.9,.9)]
+    if not (min(black)>.65 and max(white)<.2):
+        raise ValueError("PDF_DATUM_TARGET: фактический растр символа или соединения отсутствует/инвертирован.")
 
 
     def match_box(items,expected):
@@ -306,7 +326,7 @@ def verify_gdt(page,g):
             and line(hole_tip,(103,39)) and arrow(hole_tip,(103,39))
             and word((50,45,63,53),"⌀0,20") and word((69,45,75,53),"А")):
         raise ValueError("PDF_GDT_TARGET: не подтверждены рамка положения осей отверстий или точные размеры.")
-
+    return {"role":"derived_axis","source":"rear_outer_diameter","diameter_mm":2*g["rear"],"dimension_line_mm":[[254,lo],[254,hi]],"collinear_extension_mm":[[254,hi],[254,hi+2]],"triangle_base_mm":[[252.4,hi+2],[255.6,hi+2]],"triangle_apex_mm":[254,hi+5],"raster_dark_fractions":black,"raster_white_fractions":white}
 
 def verify_detail_labels(page,g):
     """Independent PDF geometry + label glyph witnesses for this fixed profile."""
@@ -409,7 +429,7 @@ def verify(pdf,g,meta):
         detail=verify_detail_labels(page,g)
         trace=cup_trace(page,g)
         coverage=verify_dimensions(page,g)
-        verify_gdt(page,g)
+        datum=verify_gdt(page,g)
         for x,y,t,vertical in dimlabels:
             rect=(x-7,y-14,x+4,y+14) if vertical else (x-15,y-7,x+15,y+4)
             content=page.get_text(clip=fitz.Rect(*(v*U for v in rect)))
@@ -417,7 +437,7 @@ def verify(pdf,g,meta):
                 raise ValueError(f"PDF: размер или отклонение отсутствует в зоне {t!r}.")
     return {"pdf_sha256":sha256(pdf.read_bytes()).hexdigest(),"labels_checked":len(labels)+len(dimlabels),
             "section_treatment_zone":zone,"geometry_gap_mm3":g["gap_mm3"],
-            "sheet_format":form,"drawing_scales":scales,"detail_labels":detail,"section_trace":trace,"dimension_coverage":coverage,"roughness_trace":cup_roughness_trace(g),"release_allowed":False}
+            "sheet_format":form,"drawing_scales":scales,"detail_labels":detail,"section_trace":trace,"dimension_coverage":coverage,"roughness_trace":cup_roughness_trace(g),"derived_axis_datum":datum,"release_allowed":False}
 
 if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)

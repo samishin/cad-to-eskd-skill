@@ -56,7 +56,7 @@ def check_pdf(path,s,geo):
         assert txt((429,8,451,21))=='А-А' and txt((405,147,427,160))=='Б-Б','section labels'
         fit=check_unilateral(p,'⌀16H7',(413.16,141.4),'(+0,018)',(1,0),upper=True)
         assert txt((275,181,327,191))=='M10×1,5-6H','thread address'
-        assert 'Ra1,6' in txt((426,89,443,110)),'seat roughness address'
+        assert 'Ra1,6' in txt((411,124,437,133.5)),'seat roughness address'
         cols=[26,65,123,181,250];ys=[324,334,344,354,364]
         rows=[('Поз.','X±0,1','Y±0,1','Отверстие'),('1','58','30','⌀16H7'),('2','20','50','⌀8,5'),('3','80','50','⌀8,5')]
         for j,row in enumerate(rows):
@@ -133,7 +133,12 @@ def reject(fn,label):
     except (AssertionError,ValueError) as e:return (label,str(e)[:240])
     raise AssertionError('accepted wrong case: '+label)
 def main():
+    from datum_planar_witness import check as datum_check
     step=ROOT/'SPURV-0065.step';pdf=ROOT/'SPURV-0065.pdf';s,g=check_model(step);e=check_pdf(pdf,s,g)
+    from glyph_seat_witness import verify_page,verify_visual
+    with fitz.open(str(pdf)) as doc:
+        e['planar_datum_witness']=datum_check(doc[0],'0065');e['local_glyph_witness']=verify_page(doc[0],s)
+    e['physical_glyph_screen']=verify_visual(pdf)
     neg=[];volume_deltas={}
     with tempfile.TemporaryDirectory() as td:
         tmp=Path(td)
@@ -146,6 +151,25 @@ def main():
         with fitz.open(str(pdf)) as d:
             d[0].draw_rect(fitz.Rect(*[v*U for v in (476,35,525,45)]),color=(1,1,1),fill=(1,1,1),overlay=True);d.save(str(q))
         neg.append(reject(lambda:check_pdf(q,s,g),'rear boss masked'))
+        old=tmp/'datum-old.pdf';render(step,old,'datum_old_orientation')
+        def bad_datum(q):
+            with fitz.open(str(q)) as doc:datum_check(doc[0],'0065')
+        neg.append(reject(lambda:bad_datum(old),'datum_old_orientation'))
+        mask=tmp/'datum-mask.pdf'
+        with fitz.open(str(pdf)) as doc:
+            doc[0].draw_rect(fitz.Rect(*[v*U for v in (418,265.3,422,268.4)]),color=(1,1,1),fill=(1,1,1),overlay=True);doc.save(str(mask))
+        neg.append(reject(lambda:bad_datum(mask),'datum_white_mask'))
+        for label in ('glyph_old_28','glyph_old_ra','glyph_wrong_ra_surface','glyph_wrong_28_address'):
+            bad=tmp/(label+'.pdf');render(step,bad,label)
+            def local_bad():
+                with fitz.open(str(bad)) as doc:verify_page(doc[0],s)
+            neg.append(reject(local_bad,label))
+            if label in ('glyph_old_28','glyph_old_ra'):neg.append(reject(lambda:verify_visual(bad),label+'_physical'))
+        bad=tmp/'glyph-mask.pdf'
+        with fitz.open(str(pdf)) as d:
+            d[0].draw_rect(fitz.Rect(*[v*U for v in (408,125,437,133.4)]),color=(1,1,1),fill=(1,1,1),overlay=True);d.save(str(bad))
+        neg.append(reject(lambda:verify_visual(bad),'glyph_masked_ra'))
+        again=tmp/'repeat.pdf';render(step,again);assert sha(again)==sha(pdf),'PDF repeat mismatch'
     result={'status':'educational_verified_only','manufacturing_release_allowed':False,'geometry':g,'pdf':e,'mutations_rejected':neg,'volume_deltas_mm3':volume_deltas,'sha256':{p.name:sha(p) for p in (step,pdf,ROOT/'requirements.json')}}
     (ROOT/'report.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');print(json.dumps(result,ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

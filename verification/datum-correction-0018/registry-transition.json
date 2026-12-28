@@ -1,0 +1,47 @@
+{
+  "id": "СПУРВ.0018",
+  "before": {
+    "id": "СПУРВ.0018",
+    "profile": "bearing_cup",
+    "status": "training",
+    "step": "examples/bearing-cup/cup.step",
+    "pdf": "examples/bearing-cup/drawing.pdf",
+    "requirements": "examples/bearing-cup/requirements.json",
+    "cad_sha256": "69f15281a9726e8d11f184027d6a28ffb9e7a3ccb2d96259c80166a5fb0fa026",
+    "pdf_sha256": "f4460ed7b9282fd5cfc7c6975cc8115eb6b4bd7eaeaf70d0e5891dd53a1f9de0",
+    "requirements_sha256": "5a7274abc576a9fe4920b8ebc256c948849121947589170d21a47651b85a3576"
+  },
+  "after": {
+    "id": "СПУРВ.0018",
+    "profile": "bearing_cup",
+    "status": "training",
+    "step": "examples/bearing-cup/cup.step",
+    "pdf": "examples/bearing-cup/drawing.pdf",
+    "requirements": "examples/bearing-cup/requirements.json",
+    "cad_sha256": "69f15281a9726e8d11f184027d6a28ffb9e7a3ccb2d96259c80166a5fb0fa026",
+    "pdf_sha256": "c71584d6a8517d6e800499b7a94bc8e8d53a282c676cd76eff6d4756ceb96580",
+    "requirements_sha256": "5a7274abc576a9fe4920b8ebc256c948849121947589170d21a47651b85a3576"
+  },
+  "raw_requirements_unchanged": true,
+  "step_unchanged": true,
+  "source_sha_before": "554e350c1562102724070fe022e73521228ef5e75444b953448af93f9a4a1776",
+  "source_sha_after": "2df2f417a3e318ff021b0dd0a6ee90fef871342ba1882d2f340a6eb08f94f198",
+  "test_sha_before": "143a609ca0b7d9def0cd58b651b5bd5fd59e181a24c197630284379bc60be4bb",
+  "test_sha_after": "31ace404752070f0f57868cab6f9a22d3a5222e6b22b482c42f3a6ed37e7a8f6",
+  "prior_registration_registry_sha256": "8edc955d53eb418653d60b414153f980bb720e11544379d12f687ba2b769189c",
+  "derived_axis_datum_proof_sha256": "1c88a01641bf7e8d78b6e4a12d613e2734bb03910e5a953835ebfb2ec88c6182",
+  "current_profile_acceptance_sha256": "da4a300c0097bb87e3413b22128db22ace4037d383e4ca9d04fd9373113f90e1",
+  "live_smoke_report_sha256": "c237da1903fc285c4d0d487d5bcd77b1d2ca2aef2e29f7ffbd6fe337911b5354",
+  "unchanged_live_source_sha256": {
+    "scripts/bearing_cup_live.py": "98354afaa9680b249db674d445e1b8a2a1a7bd5b17179d2cdb501b4e7f18034a",
+    "scripts/bearing_cup_live_contract.py": "8004999c25a24b2b073c39d85c79b496cf6a8121302db711a544f49d6b7fdd65",
+    "scripts/bearing_cup_live_geometry.py": "4eab1089ebff5fe22c35bf86e3fed4ca17474865761ad488c1efd51320c2cf79",
+    "scripts/spurv.py": "0160a070230bd8ef9d29d74883cba072ff6bbf527f7fb4d574fddc1192b0e68f",
+    "examples/bearing-cup/live-demo-requirements.json": "33457b3c376ade9b9549d86fbc690f7a3cf29967b1623fad40cdfb07191fbbc3",
+    "tests/live_cup_cli.py": "e735762072222fa9b3abdfd6e472204e146db85b08cb1de1644f0e977f6f4851"
+  },
+  "historical_live_report_stale_relative_to_current_baseline": true,
+  "annotation_active_rebind_needed": false,
+  "manufacturing_release_allowed": false,
+  "scope": "fixed reference only"
+}

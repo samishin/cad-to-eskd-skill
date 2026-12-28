@@ -39,6 +39,8 @@ def dist(q,a,b):
     t=max(0,min(1,((q[0]-a[0])*dx+(q[1]-a[1])*dy)/r)) if r else 0
     return math.hypot(q[0]-a[0]-t*dx,q[1]-a[1]-t*dy)
 def check_pdf(path,s,geo):
+    from datum_orientation_gate import check as check_planar_datum
+    datum_orientation=check_planar_datum(path,509,100,'А',8)
     from pdf_roughness_witness import check_general_finish
     check_general_finish(path,tip=(523, 20.5),bracket_tip=(574, 17),value='Ra 6,3')
     with fitz.open(str(path)) as d:
@@ -103,7 +105,7 @@ def check_pdf(path,s,geo):
         # B-B sees rear of outer cup; C-C does not. No hatching on behind surfaces.
         assert all(ink((x,130)) for x in (378,382,389,450,456,463)),'B rear visibility'
         assert not any(ink((x,y)) for x in (380,385,390,452,458,462) for y in (142,151,160)),'behind-plane surface incorrectly hatched'
-        return {'full_HLR_sample_counts':[len(q) for q in allpts],'table_cells':30,'checked_crosses':len(c),'checked_dim_lines':6,'checked_roughness_leaders':6,'rear_visible_unhatched':True}
+        return {'datum_orientation':datum_orientation,'full_HLR_sample_counts':[len(q) for q in allpts],'table_cells':30,'checked_crosses':len(c),'checked_dim_lines':6,'checked_roughness_leaders':6,'rear_visible_unhatched':True}
 def reject(fn,label):
     try:fn()
     except (AssertionError,ValueError) as e:return (label,str(e)[:240])
@@ -123,6 +125,12 @@ def main():
             d[0].draw_rect(fitz.Rect(*[v*U for v in (375,128,397,161)]),color=(1,1,1),fill=(1,1,1),overlay=True);d.save(str(q))
         neg.append(reject(lambda:check_pdf(q,s,g),'rear edge masked'))
         candidate=tmp/'repeat.pdf';render(step,candidate);assert sha(candidate)==sha(pdf),'PDF repeat mismatch'
+        old=tmp/'old_datum_orientation.pdf';render(step,old,'old_datum_orientation');neg.append(reject(lambda:check_pdf(old,s,g),'old planar datum apex to contour'))
+        masked=tmp/'masked_datum_triangle.pdf'
+        with fitz.open(str(pdf)) as doc:
+            doc[0].draw_rect(fitz.Rect(*[v*U for v in (508.05,100.35,508.32,100.7)]),color=None,fill=(1,1,1),overlay=True);doc.save(str(masked))
+        neg.append(reject(lambda:check_pdf(masked,s,g),'physical datum base interior masked'))
+        same=tmp/'datum_exact_replay.pdf';render(step,same);assert sha(same)==sha(pdf),'datum exact replay mismatch'
     result={'status':'educational_verified_only','manufacturing_release_allowed':False,'geometry':g,'pdf':e,'mutations_rejected':neg,'volume_deltas_mm3':volume_deltas,'sha256':{p.name:sha(p) for p in (step,pdf,ROOT/'requirements.json')}}
     (ROOT/'report.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');print(json.dumps(result,ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

@@ -19,7 +19,7 @@ def paths(case,root):
 
 def check(bundle,root):
  doc=json.loads((bundle/'annotations.json').read_text());case=doc['profile'];pdf,req,steps=paths(case,root);r=json.loads(req.read_text());src=doc['source']
- assert case=='0084' and src['pdf_sha256']=='f77f2bbc64077068549f29dce9d48b03e6f1c3ee6658c9e1e86588e1d30e41b1' and src['step_sha256']=={'SPURV-0084.step':'ab2227b6aa8eb4776b1b97b820ff1db0b44a39b51e76e63310f8c713fe897d33'} and src['requirements_sha256']=='85a5a1c2215bccf19679cef2f91eed5e7258d776dd488a9d82aecfc409474320','pinned source identity'
+ assert case=='0084' and src['pdf_sha256']=='b3dc996b17159fa63490840995933ac1601e935549dcb63c19c2d6f0c25fe0b1' and src['step_sha256']=={'SPURV-0084.step':'ab2227b6aa8eb4776b1b97b820ff1db0b44a39b51e76e63310f8c713fe897d33'} and src['requirements_sha256']=='85a5a1c2215bccf19679cef2f91eed5e7258d776dd488a9d82aecfc409474320','pinned source identity'
  assert src['pdf_sha256']==sha(pdf) and src['requirements_sha256']==sha(req) and src['step_sha256']=={p.name:sha(p) for p in steps},'source hashes mismatch'
  assert doc['manufacturing_release_allowed'] is False,'no release' 
  assert doc['training_only'] is True and doc['split']=='unassigned','training/holdout gate'
@@ -67,6 +67,22 @@ def check(bundle,root):
   for id,fit,dev,sid in [('left_bore','H7',.018,23),('right_bore','H8',.033,25)]:
    o=by[id];assert o['fields']['fit']==fit and o['fields']['upper_deviation']==dev and o['fields']['lower_deviation']==0 and sid in o['span_ids'],'fit fields differ'
 
+  # New independent roughness physical semantic association: exact local symbol, arrow and same source requirement.
+  for ident,anchor,tip,elbow,ref,nominal in [
+      ('left_ra',(345,72.5),(403,79),(373,72.5),'/left_bore/Ra',1.6),
+      ('right_ra',(516,61),(465,43),(516,61),'/right_bore/Ra',1.6),
+      ('counterbore_ra',(515,115),(485,87),(515,115),'/right_counterbore/Ra',3.2)]:
+   o=by[ident];assert o['fields']['nominal']==nominal and o['requirement_refs']==[ref] and approx(o['symbol_anchor_mm'],anchor),'roughness physical symbol or requirement address'
+   x,y=anchor
+   assert approx(o['symbol_bbox_mm'],[x-2.5,y-7.8,x+24,y]),'roughness true graphic bounds'
+   assert len(o['arrow_ids'])==1,'one surface arrow';a=aa[o['arrow_ids'][0]];m=math.dist(tip,elbow);direction=[(tip[k]-elbow[k])/m for k in range(2)]
+   assert approx(a['tip_mm'],tip) and approx(a['direction'],direction),'roughness surface arrow association'
+  # Exact physical orientation of the addressed planar datum, distinct from derived-axis symbol.
+  from pathlib import Path as _Path
+  import sys as _sys
+  _sys.path.insert(0,str(root))
+  from datum_planar_witness import check as _datum_check
+  assert _datum_check(p,'0084') and by['datum_A']['datum_triangle_vertices_mm']==[[509.3,143],[512.7,143],[511,146.1]],'datum geometry annotation'
   # Physical paths of datum triangles are intentionally not arrow-tip targets.
   filled=[d for d in paths_by_seq.values() if d['type']=='f' and d['fill']==(0.,0.,0.)];assert len(filled)==55,'triangle/path census changed'
   for o in objects:

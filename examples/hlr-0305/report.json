@@ -1,0 +1,266 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "one_valid_solid": true,
+    "analytic_volume_mm3": 244457.59962830003,
+    "actual_volume_mm3": 244457.5996282866,
+    "actual_faces": 55,
+    "actual_planar_profile_facets": 48,
+    "wall_probe_pairs": [
+      216,
+      216
+    ],
+    "relief_probe_pairs": 120,
+    "flat_probe_pairs": 25,
+    "phase_deg": [
+      5,
+      22
+    ],
+    "section_loops": [
+      2,
+      2,
+      2
+    ],
+    "transverse_material_connected": true
+  },
+  "pdf": {
+    "native_contour_segments": [
+      1224,
+      1212,
+      74,
+      1196,
+      1196
+    ],
+    "hatch": [
+      [
+        [
+          1052,
+          905
+        ],
+        [
+          0.058935361216730035,
+          1.0
+        ]
+      ],
+      [
+        [
+          566,
+          1884
+        ],
+        [
+          0.0088339222614841,
+          1.0
+        ]
+      ],
+      [
+        [
+          620,
+          1828
+        ],
+        [
+          0.008064516129032258,
+          1.0
+        ]
+      ]
+    ],
+    "rear_only_raster_points": [
+      155
+    ],
+    "local_roughness_crops": 4,
+    "arrow_witnesses": 12,
+    "phase_arc_raster_witnesses": 10,
+    "table_cells": 30,
+    "auxiliary": {
+      "checked_cells": 7,
+      "upper_mm": [
+        302.00017700195303,
+        422.00017700195303
+      ],
+      "lower_mm": [
+        444.00017700195303,
+        589.000177001953
+      ],
+      "gap_mm": 22,
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          841.0000013563367,
+          594.000177001953
+        ],
+        "bbox_mm": [
+          43.63722661336263,
+          8.38785876168145,
+          66.35849261813694,
+          13.587858973609075
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0305",
+        "glyphs": 10
+      },
+      "graphics_collision": false
+    },
+    "glyph_ink_audit": {
+      "pdf_sha256": "823b3845556b061e32d09b63189283b61771f3e1a11071f83d7da1e89c4b4818",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 107,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    }
+  },
+  "mutations_rejected": [
+    [
+      "outer",
+      "bounds"
+    ],
+    [
+      "flat",
+      "bounds"
+    ],
+    [
+      "length",
+      "bounds"
+    ],
+    [
+      "A_station",
+      "independent polar polygon and clipped-cylinder volume"
+    ],
+    [
+      "B_station",
+      "independent polar polygon and clipped-cylinder volume"
+    ],
+    [
+      "relief_radius",
+      "independent polar polygon and clipped-cylinder volume"
+    ],
+    [
+      "A_count",
+      "independent polar polygon and clipped-cylinder volume"
+    ],
+    [
+      "B_count",
+      "independent polar polygon and clipped-cylinder volume"
+    ],
+    [
+      "A_phase",
+      "actual planar facet area/normal/phase/station"
+    ],
+    [
+      "B_phase",
+      "actual planar facet area/normal/phase/station"
+    ],
+    [
+      "same_phase",
+      "actual planar facet area/normal/phase/station"
+    ],
+    [
+      "swap_phase",
+      "actual planar facet area/normal/phase/station"
+    ],
+    [
+      "A_inner",
+      "independent polar polygon and clipped-cylinder volume"
+    ],
+    [
+      "B_inner",
+      "independent polar polygon and clipped-cylinder volume"
+    ],
+    [
+      "same_form",
+      "independent polar polygon and clipped-cylinder volume"
+    ],
+    [
+      "swap_belts",
+      "independent polar polygon and clipped-cylinder volume"
+    ],
+    [
+      "B_width",
+      "independent polar polygon and clipped-cylinder volume"
+    ],
+    [
+      "A_width",
+      "independent polar polygon and clipped-cylinder volume"
+    ],
+    [
+      "no_hatch",
+      "('actual hatch', 'A', [1052, 905], [0.058935361216730035, 0.0])"
+    ],
+    [
+      "removed_only",
+      "('native CAD contour', 'A', (16.22571745491888, 56.0), (23.599016359766534, 56.0))"
+    ],
+    [
+      "wrong_cut",
+      "cut stroke and direction"
+    ],
+    [
+      "wrong_bottom",
+      "('native CAD contour', 'G', (17.60665681320861, -3.7424104347199667), (17.989034886343767, 0.6281909406450207))"
+    ],
+    [
+      "swap_cuts",
+      "('native CAD contour', 'C', (16.225717454919, 6.555615384778001), (19.896901741319382, 13.420629683298868))"
+    ],
+    [
+      "swap_phase_text",
+      "('addressed text', '5°±0,5°', 548, 126)"
+    ],
+    [
+      "wrong_phase_geometry",
+      "actual phase angle arc"
+    ],
+    [
+      "swap_table",
+      "('addressed text', '18', 612.5, 321.6)"
+    ],
+    [
+      "swap_ra",
+      "roughness text address/shelf"
+    ],
+    [
+      "wrong_scale_label",
+      "actual scale label"
+    ],
+    [
+      "masked_rear_only",
+      "actual rear-only full cut contour raster"
+    ],
+    [
+      "masked_TT",
+      "actual TT raster visibility"
+    ],
+    [
+      "masked_relief_shelf",
+      "('actual local roughness crop collision or missing ink', 'Ra 1,25')"
+    ],
+    [
+      "masked_phase_arc",
+      "actual phase arc raster"
+    ],
+    [
+      "masked_table",
+      "actual table glyph raster visibility"
+    ]
+  ],
+  "same_text_multiset_rejected": [
+    "no_hatch",
+    "removed_only",
+    "wrong_cut",
+    "wrong_bottom",
+    "swap_cuts",
+    "swap_phase_text",
+    "wrong_phase_geometry",
+    "swap_table",
+    "swap_ra"
+  ],
+  "sha256": {
+    "SPURV-0305.step": "007fad2c1bedf9247d23e5edc9a4e7a6ad11a8eb4fcf5e7800be7f8d005ffed9",
+    "SPURV-0305.pdf": "823b3845556b061e32d09b63189283b61771f3e1a11071f83d7da1e89c4b4818",
+    "requirements.json": "2231ddc581d8f5123ed44b0a05db33f5ba49af9d2543ba73d3d662ecd1e8c9dc"
+  }
+}

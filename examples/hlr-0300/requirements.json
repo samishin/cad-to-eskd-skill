@@ -1,0 +1,122 @@
+{
+  "authority": "Авторское учебное задание СПУРВ.0300, редакция 01. Только заданная геометрия; материал, допуски, шероховатость и технология не назначены.",
+  "units": "mm",
+  "base": {
+    "radius": 65,
+    "thickness": 8
+  },
+  "ribs": [
+    {
+      "id": "I",
+      "angles_deg": [
+        15,
+        75
+      ],
+      "section_r_z": [
+        [
+          49,
+          8
+        ],
+        [
+          56,
+          8
+        ],
+        [
+          56,
+          25
+        ],
+        [
+          49,
+          25
+        ]
+      ]
+    },
+    {
+      "id": "II",
+      "angles_deg": [
+        135,
+        200
+      ],
+      "section_r_z": [
+        [
+          48,
+          8
+        ],
+        [
+          56,
+          8
+        ],
+        [
+          56,
+          30
+        ],
+        [
+          52,
+          30
+        ]
+      ]
+    },
+    {
+      "id": "III",
+      "angles_deg": [
+        245,
+        315
+      ],
+      "section_r_z": [
+        [
+          46,
+          8
+        ],
+        [
+          55,
+          8
+        ],
+        [
+          55,
+          19
+        ],
+        [
+          51,
+          19
+        ],
+        [
+          51,
+          34
+        ],
+        [
+          46,
+          34
+        ]
+      ]
+    }
+  ],
+  "pads": [
+    {
+      "id": "П1",
+      "x0": -30,
+      "y0": -11,
+      "length": 20,
+      "width": 22,
+      "top_z": 20,
+      "roughness_Ra": null
+    },
+    {
+      "id": "П2",
+      "x0": 10,
+      "y0": -9,
+      "length": 24,
+      "width": 18,
+      "top_z": 24,
+      "roughness_Ra": null
+    }
+  ],
+  "rib_II_slope": "arctan(4/22) = 10.304846 deg from vertical, derived reference only",
+  "production_release_allowed": false,
+  "designation": "СПУРВ.0300",
+  "revision": "01",
+  "manufacturing_release_allowed": false,
+  "authority_schema_provenance": {
+    "prior_raw_sha256": "fb493b8c9ff74668aec5b53a9d34b3141c8a440472e41d1b7f30a339fb7ece0d",
+    "change": "Add structured identity and release fields from existing authorial passport; original fields unchanged."
+  }
+}

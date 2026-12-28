@@ -14,7 +14,9 @@ class Routes(unittest.TestCase):
         self.assertFalse(static&set(recovered), 'Recovered profile collides with existing dispatch')
         from new_wave_routes import PROFILES as newwave
         self.assertFalse((static|set(recovered))&set(newwave))
-        self.assertEqual(KNOWN_PROFILES,static|set(recovered)|set(newwave))
+        from third_wave_routes import PROFILES as thirdwave
+        self.assertFalse((static|set(recovered)|set(newwave))&set(thirdwave))
+        self.assertEqual(KNOWN_PROFILES,static|set(recovered)|set(newwave)|set(thirdwave))
         self.assertEqual(actual_routes,KNOWN_PROFILES)
     def test_exact_live_cli_set(self):
         tree=ast.parse((ROOT/'scripts/spurv.py').read_text())

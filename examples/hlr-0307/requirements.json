@@ -1,0 +1,19 @@
+{
+ "designation":"СПУРВ.0307","revision":"01","name":"Канал переходный",
+ "profile":"civil_static_bent_rectangular_duct_two_tangent_transition_sections",
+ "source":"Собственная учебная геометрия открытого канала с разными семействами контуров. Материал, технология и эксплуатация не заданы.",
+ "stations":[
+  {"address":"К0","center":[0,0,0],"normal":[1,0,0],"outer":{"circle_diameter":18},"inner":{"circle_diameter":14}},
+  {"address":"К1","center":[20,0,0],"normal":[1,0,0],"outer":{"circle_diameter":18},"inner":{"circle_diameter":14}},
+  {"address":"К2","center":[55,0,0],"normal":[1,0,0],"outer":{"rounded_rectangle":[24,18,5]},"inner":{"rounded_rectangle":[20,14,3]}},
+  {"address":"К3","center":[90,35,0],"normal":[0,1,0],"outer":{"rounded_rectangle":[24,18,5]},"inner":{"rounded_rectangle":[20,14,3]}},
+  {"address":"К4","center":[90,50,0],"normal":[0,1,0],"outer":{"rounded_rectangle":[24,18,5]},"inner":{"rounded_rectangle":[20,14,3]}},
+  {"address":"К5","center":[90,85,0],"normal":[0,1,0],"outer":{"circle_diameter":20},"inner":{"circle_diameter":16}},
+  {"address":"К6","center":[90,105,0],"normal":[0,1,0],"outer":{"circle_diameter":20},"inner":{"circle_diameter":16}}
+ ],
+ "centerline_bend":{"radius_mm":35,"angle_deg":90,"plane":"XY"},
+ "transition1":{"axis":"X","length_mm":35,"outer_and_inner":"independent authorial lofts, intermediate station specified","mid_outer":[22,18,7],"mid_inner":[18,14,5]},
+ "transition2":{"axis":"Y","length_mm":35,"outer_and_inner":"independent authorial lofts, intermediate station specified","mid_outer":[22,19,7],"mid_inner":[18,15,5]},
+ "normal_thickness":"not constant across independent lofts; actual local measurements only",
+ "material":null,"fits":null,"tolerances":null,"roughness":null,"technology":null,"manufacturing_release_allowed":false
+}

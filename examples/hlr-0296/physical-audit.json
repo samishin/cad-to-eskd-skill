@@ -1,0 +1,43 @@
+{
+  "aux_grid_raster_witnesses": 351,
+  "actual_contour_raster_samples": 156,
+  "actual_arrow_tips": 28,
+  "actual_axis_strokes": 38,
+  "actual_chamfer_raster_samples": 9,
+  "selected_outer_spacing_mm": [
+    24.999981350368927,
+    35.999982833862305,
+    21.999992201063378,
+    82.21354336208765
+  ],
+  "dpi": 600,
+  "negative_cases": [
+    {
+      "mutation": "graph26_mask",
+      "rejected": "masked graph26"
+    },
+    {
+      "mutation": "aux_grid_mask",
+      "rejected": "masked auxiliary grid"
+    },
+    {
+      "mutation": "contour_mask",
+      "rejected": "CAD contour white mask"
+    },
+    {
+      "mutation": "arrow_mask",
+      "rejected": "masked dimension or vertex arrow"
+    },
+    {
+      "mutation": "chamfer_mask",
+      "rejected": "masked chamfer edge"
+    },
+    {
+      "mutation": "axis_mask",
+      "rejected": "masked axis stroke"
+    }
+  ],
+  "negative_count": 6,
+  "pdf_sha256": "802c66411f88eb2a82df04c9caa7da95829f70584557e1d7b59ff39d3b44242f",
+  "manufacturing_release_allowed": false
+}

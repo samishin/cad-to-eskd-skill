@@ -1,0 +1,329 @@
+{
+  "geometry": {
+    "step_sha256": "7b71915a48e492f2655748315edcbe5af166fc8868f5699fe191ee3c29b134cb",
+    "actual_volume_mm3": 436183.637074599,
+    "actual_disconnected_cavities_mm3": [
+      37156.19449019278,
+      19603.535677323598
+    ],
+    "actual_disconnected_bosses_mm3": [
+      3801.3271108436506,
+      4561.59253301238,
+      4580.442088688904
+    ],
+    "true_boss_end_planes": [
+      {
+        "base_center_mm": [
+          30,
+          55,
+          50
+        ],
+        "end_center_mm": [
+          30,
+          55,
+          62
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "diameter_mm": 22,
+        "actual_plane_area_mm2": 380.132711084365,
+        "protrusion_mm": 12
+      },
+      {
+        "base_center_mm": [
+          20,
+          80,
+          25
+        ],
+        "end_center_mm": [
+          20,
+          90,
+          25
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "diameter_mm": 22,
+        "actual_plane_area_mm2": 380.132711084365,
+        "protrusion_mm": 10
+      },
+      {
+        "base_center_mm": [
+          120,
+          22,
+          22
+        ],
+        "end_center_mm": [
+          136.91446717414635,
+          22.0,
+          28.156362579862037
+        ],
+        "normal": [
+          0.9396926207859084,
+          0,
+          0.3420201433256687
+        ],
+        "diameter_mm": 18,
+        "actual_plane_area_mm2": 254.46900494077312,
+        "protrusion_mm": 18
+      }
+    ],
+    "actual_ellipse_sections": [
+      [
+        "floor",
+        50
+      ],
+      [
+        50.5,
+        653.4797305123254,
+        9.85335027259282e-06
+      ],
+      [
+        65,
+        653.4797305123254,
+        9.85335027259282e-06
+      ],
+      [
+        79.5,
+        653.4797305123254,
+        9.85335027259282e-06
+      ]
+    ],
+    "cavity_membership_probes": [
+      531,
+      45,
+      45
+    ],
+    "boss_membership_probes": 144,
+    "manufacturing_release_allowed": false
+  },
+  "pdf": {
+    "pdf_sha256": "0adc54655a040c284b85dbff65d414d3ab193e177fae9d17c35c1d3d028b3c00",
+    "actual_contour_segments": [
+      373,
+      668,
+      1210,
+      284,
+      438,
+      806,
+      211
+    ],
+    "full_cut_rear_edges": [
+      112,
+      132,
+      195
+    ],
+    "hatch": [
+      {
+        "cut": "A",
+        "section_loops": 2,
+        "material": [
+          981,
+          981
+        ],
+        "void_ink": [
+          0,
+          678
+        ]
+      },
+      {
+        "cut": "B",
+        "section_loops": 1,
+        "material": [
+          1088,
+          1088
+        ],
+        "void_ink": [
+          0,
+          263
+        ]
+      },
+      {
+        "cut": "C",
+        "section_loops": 1,
+        "material": [
+          1057,
+          1057
+        ],
+        "void_ink": [
+          0,
+          605
+        ]
+      }
+    ],
+    "physical_dimensions": 22,
+    "physical_radius_diameters": [
+      {
+        "label": "R5",
+        "paper_radius_mm": 10,
+        "tip": [
+          107.92893218813452,
+          110.92893218813452
+        ]
+      },
+      {
+        "label": "⌀22",
+        "paper_radius_mm": 22,
+        "tip": [
+          160.55634918610406,
+          354.44365081389594
+        ]
+      },
+      {
+        "label": "⌀22",
+        "paper_radius_mm": 22,
+        "tip": [
+          725.5563491861041,
+          122.44365081389596
+        ]
+      },
+      {
+        "label": "⌀18",
+        "paper_radius_mm": 18,
+        "tip": [
+          911.7279220613578,
+          518.0104370222227
+        ]
+      }
+    ],
+    "physical_angle_degree": 20,
+    "physical_Ra_addresses": 2,
+    "physical_cut_trace_endpoints": 6,
+    "section_stations_mm": [
+      22,
+      92,
+      25
+    ],
+    "TT_lines": 11,
+    "auxiliary_form1": {
+      "upper_start_mm": 549.0,
+      "lower_start_mm": 691.0,
+      "gap_mm": 22,
+      "actual_cells": 7,
+      "actual_divider_widths_mm": [
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          1189.0001207139755,
+          841.0000013563367
+        ],
+        "bbox_mm": [
+          44.01173540751139,
+          8.387471188439262,
+          65.98397844102647,
+          13.587471400366887
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0301",
+        "glyphs": 10
+      }
+    },
+    "manufacturing_release_allowed": false
+  },
+  "glyph_audit": {
+    "dpi": 600,
+    "glyph_source_identity": true,
+    "exact_painting_paths_and_clips_identity": true,
+    "all_text_runs": 87,
+    "overlap_cases": [],
+    "new_only_cases": [],
+    "total_added_pixels": 0,
+    "manufacturing_release_allowed": false,
+    "pdf_sha256": "0adc54655a040c284b85dbff65d414d3ab193e177fae9d17c35c1d3d028b3c00"
+  },
+  "negatives": {
+    "front_shift": "assertion",
+    "front_z": "assertion",
+    "front_width": "actual volume",
+    "front_radius": "actual volume",
+    "front_depth": "actual volume",
+    "no_front": "actual volume",
+    "rear_shift": "assertion",
+    "rear_z": "assertion",
+    "rear_a": "actual volume",
+    "rear_b": "actual volume",
+    "rear_depth": "actual volume",
+    "no_rear": "actual volume",
+    "top_R": "actual volume",
+    "top_height": "actual volume",
+    "top_shift": "('true boss axis', (30, 55, 50))",
+    "top_y": "('true boss axis', (30, 55, 50))",
+    "rear_boss_R": "actual volume",
+    "rear_boss_height": "actual volume",
+    "rear_boss_x": "('true boss axis', (20, 80, 25))",
+    "rear_boss_z": "('true boss axis', (20, 80, 25))",
+    "no_rear_boss": "actual volume",
+    "incline_angle": "('true boss axis', (120, 22, 22))",
+    "incline_y": "('true boss axis', (120, 22, 22))",
+    "incline_z": "('true boss axis', (120, 22, 22))",
+    "incline_R": "actual volume",
+    "incline_length": "actual volume",
+    "connect": "actual volume",
+    "hidden_void": "actual volume",
+    "close_front": "actual volume",
+    "no_A_hatch": "('actual hatch material/void', 'A', 981, 0, 678, 0)",
+    "no_B_hatch": "('actual hatch material/void', 'B', 1088, 0, 263, 0)",
+    "no_C_hatch": "('actual hatch material/void', 'C', 1057, 0, 605, 0)",
+    "A_removed_only": "('actual native contour', 'A', (893.0, 64.0), (893.4, 64.0))",
+    "B_removed_only": "('actual native contour', 'B', (510.0, 403.99999999214197), (510.0, 404.39393938620043))",
+    "C_removed_only": "('actual native contour', 'C', (690.0, 635.0), (690.0, 634.6875))",
+    "wrong_label": "assertion",
+    "reverse_A": "assertion",
+    "wrong_radius": "('radius label', 'R5')",
+    "wrong_axial": "assertion",
+    "wrong_angle": "assertion",
+    "missing_ra": "assertion",
+    "swap_ra": "assertion",
+    "wrong_address": "assertion",
+    "old_TT_position": "assertion",
+    "aux_old_position": "FORM1_AUX_GRAPH19_25: (549.0000013563367, 60, 'Перв. примен.', 0, 0, 0)",
+    "field26_empty": "FIELD26_EMPTY",
+    "field26_wrong_angle": "FIELD26_ANGLE",
+    "field26_wrong_id": "FIELD26_IDENTITY",
+    "field26_mask": "FIELD26_MASK",
+    "dim0": "('horizontal dimension', '120', '99')",
+    "dim1": "('horizontal dimension', '42', '99')",
+    "dim2": "('horizontal dimension', '10', '99')",
+    "dim3": "('horizontal dimension', '32', '99')",
+    "dim4": "('horizontal dimension', '28', '99')",
+    "dim5": "('horizontal dimension', '20', '99')",
+    "dim6": "('horizontal dimension', '30', '99')",
+    "dim7": "('horizontal dimension', '30', '99')",
+    "dim8": "('horizontal dimension', '30', '99')",
+    "vd0": "('vertical dimension', '50', '99')",
+    "vd1": "('vertical dimension', '30', '99')",
+    "vd2": "('vertical dimension', '10', '99')",
+    "vd3": "('vertical dimension', '12', '99')",
+    "vd4": "('vertical dimension', '26', '99')",
+    "vd5": "('vertical dimension', '25', '99')",
+    "vd6": "('vertical dimension', '25', '99')",
+    "vd7": "('vertical dimension', '80', '99')",
+    "vd8": "('vertical dimension', '55', '99')",
+    "vd9": "('vertical dimension', '10', '99')",
+    "vd10": "('vertical dimension', '22', '99')",
+    "vd11": "('vertical dimension', '22', '99')",
+    "diam0": "('radius label', '⌀22')",
+    "diam1": "('radius label', '⌀22')",
+    "diam2": "('radius label', '⌀18')",
+    "authority": "assertion"
+  },
+  "negative_count": 74,
+  "exact_pdf_replay": true,
+  "manufacturing_release_allowed": false
+}

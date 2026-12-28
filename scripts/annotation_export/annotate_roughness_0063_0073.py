@@ -113,6 +113,9 @@ def dimensions_63(trace,spans,arrows,page,req):
  objects.append(free('parallelism','feature_control_frame','A-A',[F('0,05',(500,65,516,72)),F('А',(516,65,523,72))],['/requirements/parallelism_bottom_to_top'],{'control':'parallelism','tolerance_mm':.05,'datum':'А','requirement_status':'author_educational'},'upper lands relative to lower support plane',ai,[494,65,523,72]))
  prove_primitive_line(page,(403,287),(411,287));prove_primitive_line(page,(403,287),(403,294));prove_primitive_line(page,(411,287),(411,294))
  objects.append(free('datum_A','datum','B-B',[F('А',(403,287,411,295))],['/requirements/parallelism_bottom_to_top'],{'datum':'А'},'lower support surface Z0',shape=[403,279,411,294]))
+ # Physical orientation at the same fixed planar datum address (not an arrow).
+ from datum_planar_witness import check as datum_check
+ objects[-1]['datum_orientation_witness']=datum_check(page,'0063')
  # View labels and cutting arrows explicitly bound by view, not confused with datum A.
  for id,t,view,r in [('view_bottom','В (1:1)','bottom',(140,225,182,242)),('section_A','А-А (2,5:1)','A-A',(410,16,480,32)),('section_B','Б-Б','B-B',(410,208,450,222))]:objects.append(free(id,'view_label',view,[F(t,r)]))
  for k,a in enumerate([a for a in arrows if a['group'] is None and a['id'] not in ai]):
@@ -234,7 +237,7 @@ def export_to(case,root,out):
   step=root/('SPURV-'+case+'.step');original=root/('SPURV-'+case+'.pdf');reqp=root/'requirements.json';req=json.loads(reqp.read_text())
   passport=json.loads((root/'corpus-passport.json').read_text());assert passport['step_sha256']==sha(step) and passport['profile_requirements_sha256']==sha(reqp) and passport['manufacturing_release_allowed'] is False
   if case=='0063':
-   assert sha(original)=='c3dd3779131ee450486f7778f7c81c7f8a1e4d6954dce628b0b83c6017aec12d' and sha(step)==passport['step_sha256'] and sha(reqp)==passport['profile_requirements_sha256'] and sha(original)==passport['pdf_sha256'],'pinned new 0063 source'
+   assert sha(original)=='e867fdcc384ad0f6df847d28fa74e98a82dcd19df60445564a0b4747d9cde6fd' and sha(step)==passport['step_sha256'] and sha(reqp)==passport['profile_requirements_sha256'] and sha(original)==passport['pdf_sha256'],'pinned new 0063 source'
   if case=='0063':check.validate_passport(req);s,g=check.check_model(step);check.check_pdf(original,s,g);methods=('hd','vd','leader','rough')
   else:s,a,b=check.check_model(step);check.check_pdf(original,s,a,b);methods=('hd','vd','leader','rough','frame','datum')
   tr=Trace();generation=lambda p:drawing.render(step,p)
@@ -245,7 +248,7 @@ def export_to(case,root,out):
   capture=lambda:tr.capture(Sheet,[(S,x) for x in methods],functions=extra);source=[step];designation=req['designation'];reg='01'
   codepaths=[root/n for n in ('drawing.py','sheet_style.py','geometry.py','form1_layout.py','assembly_sheet.py','check.py')]+([root/'projection.py'] if case=='0063' else [])+[Path(__file__).resolve().parents[1]/n for n in ('drawing_numbers.py','centerlines.py')]
   if extra:codepaths += [Path(__file__).resolve().parents[1]/n for n in ('roughness_symbol.py','pdf_roughness_witness.py')]
-  if case=='0063':codepaths += [Path(__file__).resolve(),Path(__file__).with_name('verify_bundle_roughness_0063.py'),Path(__file__).with_name('trace_draw.py')]
+  if case=='0063':codepaths += [root/'datum_planar_witness.py',Path(__file__).resolve(),Path(__file__).with_name('verify_bundle_roughness_0063.py'),Path(__file__).with_name('trace_draw.py')]
  else:
   sys.path.insert(0,str(root/'scripts'));import reworked_assembly_sheet as a;from assembly_sheet import Sheet
   f=root/'examples/reworked-assembly';step=f/'finished.step';reqp=f/'requirements.json';req=json.loads(reqp.read_text());original=f/('drawing.pdf' if case=='assembly' else 'specification.pdf');other=f/'specification.pdf';assert sha(step)==req['step_sha256'] and sha(f/'blank.step')==req['blank_sha256'] and sha(other)==req['specification_sha256'];a.audit(f/'drawing.pdf',other,req)
@@ -332,7 +335,7 @@ def materialize(case,pdf,reqp,req,source,reg,designation,tr,codepaths,out):
    a['bbox_px']=box_px(a['bbox_pt'],im.size,sc);a['bbox_mm']=fmt(mm(a['bbox_pt']));a['bbox_pt']=fmt(a['bbox_pt']);a['tip_px']=fmt([v*U*sc for v in a['tip_mm']]);label('arrow_tip',a['bbox_px'])
   (out/'labels.txt').write_text('\n'.join(yolo)+'\n');(out/'classes.txt').write_text('\n'.join(CLASSES)+'\n');overlay.thumbnail((1700,1700));overlay.save(out/'overlay.png')
   result={'schema_version':1,'profile':case,'designation':designation,'revision':reg,'part_group_id':req['designation'],'split':'unassigned','training_only':True,'manufacturing_release_allowed':False,'source':{'pdf_sha256':sha(pdf),'requirements_sha256':sha(reqp),'related_specification_sha256':req.get('specification_sha256'),'step_sha256':{p.name:sha(p) for p in source},'generator_sha256':{p.name:sha(p) for p in codepaths},'regenerated_pdf_exact':True},'page':{'index':0,'physical_mm':fmt([p.rect.width/U,p.rect.height/U]),'dpi':DPI,'pixel_size':list(im.size),'coordinate_origin':'top-left; mm physical PDF; pixels after render matrix','sheet_image_sha256':sha(out/'sheet.png')},'objects':objects,'ocr_spans':spans,'arrow_tips':arrows,'counts':{'objects':len(objects),'ocr_spans':len(spans),'ocr_eligible':sum(s['ocr_eligible'] for s in spans),'ocr_overlapping':sum(not s['ocr_eligible'] for s in spans),'structured_ocr_groups':sum('grouped_ocr' in o for o in objects),'arrows':len(arrows),'yolo_rows':len(yolo)}}
-  if case=='0063':result['source']['supersedes_pdf_sha256']='e1e8ed2e5733d45fb15050a5af7e1d833a4d41e153d93ff0df64d4594bbfa646'
+  if case=='0063':result['source']['supersedes_pdf_sha256']='c3dd3779131ee450486f7778f7c81c7f8a1e4d6954dce628b0b83c6017aec12d'
   (out/'annotations.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');return result['counts']
 def export(case,root,out):
  if out.exists():raise FileExistsError(out)

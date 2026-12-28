@@ -16,6 +16,9 @@ from recovered_profile_routes import PROFILES as RECOVERED_PROFILES
 KNOWN_PROFILES.update(RECOVERED_PROFILES)
 from new_wave_routes import PROFILES as NEW_WAVE_PROFILES
 KNOWN_PROFILES.update(NEW_WAVE_PROFILES)
+from third_wave_routes import PROFILES as THIRD_WAVE_PROFILES
+KNOWN_PROFILES.update(THIRD_WAVE_PROFILES)
+FIXED_WAVE_PROFILES={**NEW_WAVE_PROFILES,**THIRD_WAVE_PROFILES}
 COUNT_KEYS={'objects','ocr_spans','ocr_eligible','ocr_overlapping','structured_ocr_groups','arrows','yolo_rows'}
 EXTRA_COUNTS={'raw_arrow_emissions','coincident_arrow_overprints'}
 ROW_KEYS={'id','profile','step','pdf','requirements','cad_sha256','pdf_sha256','requirements_sha256','status'}
@@ -104,12 +107,12 @@ def registry_snapshot(root,registry):
             if 'revision' in rq:require(rq['revision']==profile_req.get('revision'),f'{sid}: passport revision mismatch')
             if 'pdf_sha256' in rq:require(rq['pdf_sha256']==r['pdf_sha256'],f'{sid}: passport PDF mismatch')
         linked_profiles.update({p:set(v['linked_sha256']) for p,v in RECOVERED_PROFILES.items() if v['linked_sha256']})
-        linked_profiles.update({p:set(v['linked_sha256']) for p,v in NEW_WAVE_PROFILES.items() if v['linked_sha256']})
+        linked_profiles.update({p:set(v['linked_sha256']) for p,v in FIXED_WAVE_PROFILES.items() if v['linked_sha256']})
         # New-wave routes bind exact authored educational leaves, not arbitrary
         # input or a re-signed substituted linked file. Preserve old profile
         # contracts unchanged; the strict dispatcher independently replays CAD.
-        if r['profile'] in NEW_WAVE_PROFILES:
-            fixed=NEW_WAVE_PROFILES[r['profile']]
+        if r['profile'] in FIXED_WAVE_PROFILES:
+            fixed=FIXED_WAVE_PROFILES[r['profile']]
             require(rq==fixed['passport'] and r['requirements_sha256']==fixed['passport_sha256'],f'{sid}: exact fixed passport differs')
             require(profile_req_sha==fixed['raw_requirements_sha256'],f'{sid}: exact fixed source requirements differ')
             require(rq.get('linked_sha256',{})==fixed['linked_sha256'],f'{sid}: exact fixed linked authority differs')
@@ -363,11 +366,26 @@ def diversity_screen_status(path,s):
 def spec_screen_status(path,s):
     report=read(path);require(isinstance(report,dict) and isinstance(report.get('sheets'),list),'invalid specification screen report')
     expected={}
+    exact_document_designations={}
     for i,detail in s['details'].items():
         q=detail['requirements'];links=q.get('linked_sha256',{});nom={}
         if q.get('specification_sha256'):nom['specification.pdf']=q['specification_sha256']
         for name in ('specification.pdf','subassembly-specification.pdf'):
             if name in links:nom[name]=links[name]
+        # Fixed source-bound multi-assembly profile: its root BOM and both
+        # child BOMs remain separate. Neither filenames nor document
+        # identities may be inferred or flattened.
+        if s['rows'][i]['profile']=='civil_static_adjustable_stop_plate_two_different_pin_lock_assemblies':
+            require(i=='СПУРВ.0303',f'{i}: fixed nested specification identity mismatch')
+            raw=detail['profile_requirements'];sub=raw.get('subassemblies')
+            require(raw.get('designation')==i and isinstance(sub,dict) and set(sub)=={'A','B'},f'{i}: explicit child specification authority missing')
+            require(set(links)=={'specification.pdf','specification.csv','specification-A.pdf','specification-A.csv','specification-B.pdf','specification-B.csv','occurrences.csv'},f'{i}: exact seven nested linked assets required')
+            exact_document_designations[(i,'specification.pdf')]=i
+            for label in ('A','B'):
+                name=f'specification-{label}.pdf';des=sub[label].get('designation')
+                require(isinstance(des,str) and des.startswith(i+'.') and des!=i,f'{i}: child specification designation missing')
+                nom[name]=links[name];exact_document_designations[(i,name)]=des
+            require(exact_document_designations[(i,'specification-A.pdf')]!=exact_document_designations[(i,'specification-B.pdf')],f'{i}: distinct child designation required')
         for name,h in nom.items():expected[(i,name)]=(str(Path(s['rows'][i]['pdf']).with_name(name)),h)
     seen=set()
     for q in report['sheets']:
@@ -381,6 +399,7 @@ def spec_screen_status(path,s):
         else:
             require(ev.get('format')=='А4' and ev.get('frame_mm')==[185,40] and ev.get('designation_height_mm')==15 and ev.get('right_row_heights_mm')==[5,5,15] and ev.get('liter_cell_widths_mm')==[5,5,5] and ev.get('graph9_blank') is True and ev.get('graph35_not_assigned') is True and type(ev.get('grid_line_count')) is int and ev['grid_line_count']>=24 and ev.get('graph10_roles_checked')==5 and ev.get('manufacturing_release_allowed') is False,'incomplete legacy Form2 geometry/field checks')
         if name=='subassembly-specification.pdf':require(isinstance(q.get('document_designation'),str) and q['document_designation'].startswith(i+'.'),'missing distinct subassembly designation')
+        if key in exact_document_designations:require(q.get('document_designation')==exact_document_designations[key],f'{i}: exact nested document designation mismatch: {name}')
         seen.add(key)
     require(seen==set(expected) and report.get('passed')==len(seen),'incomplete specification screen')
     return {'status':'CURRENT_SCREEN_ONLY','passed':len(seen),'report_sha256':digest(path),'scope':'linked separate specification grid/fields evidence, not manufacturing release','manufacturing_release_allowed':False}

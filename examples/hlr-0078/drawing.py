@@ -78,7 +78,7 @@ def render(step,pdf,mutation=None):
         mark(s,x,Y(0),'А',1 if mutation=='reverse_cut_arrow' else -1)
         mark(s,x,Y(15),'Б',-1)
     # Datum and face parallelism, controlled plane shown in A-A.
-    x,y=A((29,0));s.poly([(x,y),(x-1.7,y+3.1),(x+1.7,y+3.1)],fill=1)
+    x,y=A((29,0));s.poly([(x,y),(x-1.7,y+3.1),(x+1.7,y+3.1)] if mutation=='inverted_planar_datum' else [(x,y+3.1),(x-1.7,y),(x+1.7,y)],fill=1)
     s.line((x,y+3.1),(x,y+8),.22);s.rect(x-4,y+8,x+4,y+15,.24);s.text(x,y+13.5,'А',3.5)
     parallel_frame(s,470,40,A((32,16)),(487,82))
     # Main pivot dimension and the two different-depth coaxial surfaces.

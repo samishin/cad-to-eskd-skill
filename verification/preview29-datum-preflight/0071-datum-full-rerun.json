@@ -1,0 +1,298 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 19,
+    "cylinder_edge_records": [
+      [
+        [
+          4.5,
+          10.0,
+          35.0,
+          0.0
+        ],
+        [
+          4.5,
+          10.0,
+          35.0,
+          12.0
+        ]
+      ],
+      [
+        [
+          4.5,
+          90.0,
+          35.0,
+          0.0
+        ],
+        [
+          4.5,
+          90.0,
+          35.0,
+          12.0
+        ]
+      ],
+      [
+        [
+          4.0,
+          30.0,
+          10.0,
+          21.0
+        ],
+        [
+          4.0,
+          30.0,
+          60.0,
+          21.0
+        ]
+      ],
+      [
+        [
+          13.0,
+          50.810889132455,
+          35.0,
+          42.633974596216
+        ],
+        [
+          13.0,
+          51.810889132455,
+          35.0,
+          40.901923788647
+        ]
+      ],
+      [
+        [
+          8.0,
+          51.810889132455,
+          35.0,
+          40.901923788647
+        ],
+        [
+          8.0,
+          59.310889132455,
+          35.0,
+          27.91154273188
+        ]
+      ]
+    ],
+    "cone_records": [
+      [
+        44.999999999974314,
+        [
+          [
+            13.0,
+            50.810889132455,
+            35.0,
+            42.633974596216
+          ],
+          [
+            14.0,
+            50.310889132455,
+            35.0,
+            43.5
+          ]
+        ]
+      ]
+    ],
+    "top_normal": [
+      -0.50000000000019,
+      0.0,
+      0.866025403784329
+    ],
+    "normal_blind_depth_mm": 18,
+    "section_loops": 4,
+    "volume_mm3": 169270.83174967088
+  },
+  "pdf": {
+    "full_HLR_sample_counts": [
+      1015,
+      2976,
+      1508,
+      2917
+    ],
+    "table_cells": 20,
+    "checked_centres": 6,
+    "checked_dim_lines": 12,
+    "checked_leaders": 7,
+    "fit": {
+      "nominal": "⌀16H7",
+      "deviation": "(+0,018)",
+      "origin_mm": [
+        557.252,
+        326.3
+      ],
+      "baseline_offset_mm": -2.1,
+      "size_ratio": 0.714
+    },
+    "counterbore": {
+      "nominal": "⌀26",
+      "deviation": "+0,2",
+      "origin_mm": [
+        557.322,
+        229.3
+      ],
+      "baseline_offset_mm": -2.1,
+      "size_ratio": 0.714
+    },
+    "material_fill_density": [
+      0.08146399055489964,
+      0.08591408591408592,
+      0.08686119075729465
+    ],
+    "void_density": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "view_arrow_geometry": [
+      {
+        "tip_mm": [
+          143,
+          56.32050807568877
+        ],
+        "head_mm": 5.5001000859663165,
+        "free_shaft_mm": 14.499942188039292,
+        "angle_deg": 17.49883995680126,
+        "raster_stations": 35
+      }
+    ],
+    "rotated_view": {
+      "circle_diameter_mm": 5.9996768527560675,
+      "center_mm": [
+        450,
+        180
+      ]
+    },
+    "planar_datum_orientation": "full_element_base_on_contour"
+  },
+  "mutations_rejected": [
+    [
+      "slope",
+      "overall/wedge angle"
+    ],
+    [
+      "seat_shift",
+      "('cylinder address or physical axial depth', [(13, 50.81088913245535, 35, 42.63397459621556), (13, 51.81088913245535, 35, 40.901923788646684)], [((13.0, 51.243901834348, 35.0, 42.883974596216), (13.0, 52.243901834348, 35.0, 41.151923788647)), ((8.0, "
+    ],
+    [
+      "seat_y",
+      "('cylinder address or physical axial depth', [(13, 50.81088913245535, 35, 42.63397459621556), (13, 51.81088913245535, 35, 40.901923788646684)], [((13.0, 50.810889132455, 35.4, 42.633974596216), (13.0, 51.810889132455, 35.4, 40.901923788647)), ((8.0, "
+    ],
+    [
+      "seat_depth",
+      "('cylinder address or physical axial depth', [(8, 51.81088913245535, 35, 40.901923788646684), (8, 59.31088913245535, 35, 27.911542731880104)], [((8.0, 51.810889132455, 35.0, 40.901923788647), (8.0, 59.560889132455, 35.0, 27.478530029988))])"
+    ],
+    [
+      "counterbore_depth",
+      "('cylinder address or physical axial depth', [(13, 50.81088913245535, 35, 42.63397459621556), (13, 51.81088913245535, 35, 40.901923788646684)], [((13.0, 50.810889132455, 35.0, 42.633974596216), (13.0, 52.010889132455, 35.0, 40.555513627133)), ((8.0, "
+    ],
+    [
+      "mount_shift",
+      "('cylinder address or physical axial depth', [(4.5, 10, 35, 0), (4.5, 10, 35, 12)], [((4.5, 10.0, 35.5, 0.0), (4.5, 10.0, 35.5, 12.0)), ((4.5, 90.0, 35.0, 0.0), (4.5, 90.0, 35.0, 12.0)), ((4.0, 30.0, 10.0, 21.0), (4.0, 30.0, 60.0, 21.0)), ((13.0, 50."
+    ],
+    [
+      "cross_shift",
+      "('cylinder address or physical axial depth', [(4, 30, 10, 21), (4, 30, 60, 21)], [((4.0, 30.4, 10.0, 21.0), (4.0, 30.4, 60.0, 21.0)), ((13.0, 50.810889132455, 35.0, 42.633974596216), (13.0, 51.810889132455, 35.0, 40.901923788647)), ((8.0, 51.81088913"
+    ],
+    [
+      "chamfer",
+      "('cylinder address or physical axial depth', [(13, 50.81088913245535, 35, 42.63397459621556), (13, 51.81088913245535, 35, 40.901923788646684)], [((13.0, 50.910889132455, 35.0, 42.460769515459), (13.0, 51.810889132455, 35.0, 40.901923788647)), ((8.0, "
+    ],
+    [
+      "omit_aux",
+      "('actual HLR mismatch', 3)"
+    ],
+    [
+      "cut_ref",
+      "['А-А']"
+    ],
+    [
+      "wrong_angle",
+      "[\"30°±0°15'\"]"
+    ],
+    [
+      "reverse_cut_arrow",
+      "('arrow tip/direction', (38, 268), (0, -1))"
+    ],
+    [
+      "depth_label",
+      "['18±0,1']"
+    ],
+    [
+      "rough_swap",
+      "['Ra1,6']"
+    ],
+    [
+      "wrong_aux_offset",
+      "['35±0,1']"
+    ],
+    [
+      "wrong_fit_target",
+      "('leader path', (460.95472465036227, 279.31370849898474), (532, 330))"
+    ],
+    [
+      "wrong_fit",
+      "['⌀16H7(+0,018)']"
+    ],
+    [
+      "wrong_table",
+      "('coordinate table', 2, 1)"
+    ],
+    [
+      "no_hatch",
+      "section hatching missing"
+    ],
+    [
+      "old_view_B",
+      "('aux view arrow ГОСТ 2.305-2008 fig14', (143, 56.32050807568877), 2.700007132067749, 17.300035141937858, 23.027227973227273)"
+    ],
+    [
+      "rotation_missing",
+      "('rotated-view circle fig67', 450, 180)"
+    ],
+    [
+      "rotation_wrong",
+      "cut and aux view labels"
+    ],
+    [
+      "general_unscaled",
+      "roughness short leg"
+    ],
+    [
+      "bracket_oversized",
+      "roughness short leg"
+    ],
+    [
+      "general_wrong_value",
+      "roughness parameter text"
+    ],
+    [
+      "normal view masked",
+      "центр (449.6410161513775, 268): разрыв в фактической печати"
+    ],
+    [
+      "inverted_planar_datum",
+      "planar datum base on real contour, apex to frame"
+    ],
+    [
+      "masked_planar_datum",
+      "('actual filled triangle physical orientation', [0.0, 0.0, 0.0], [0.0, 0.0])"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "slope": -2073.709596302244,
+    "seat_shift": 1.4813849702477455e-08,
+    "seat_y": 1.4842953532934189e-08,
+    "seat_depth": -100.530964900041,
+    "counterbore_depth": -131.94689143594587,
+    "mount_shift": 1.4813849702477455e-08,
+    "cross_shift": 1.4813849702477455e-08,
+    "chamfer": -18.732269780972274
+  },
+  "sha256": {
+    "SPURV-0071.step": "211573badea0f2d9219b74e4213547c259ff91d0c80f5c531da5c0089ce6c19d",
+    "SPURV-0071.pdf": "abfe289ac058485dc58d079afa7e451dd5b1ac6e3106dc24ab22b3ee4b56e37e",
+    "requirements.json": "8bafde04f6caaad54b67b14eef508ff7cb8bafe42894a73cb528f7b1624cf0c1"
+  }
+}

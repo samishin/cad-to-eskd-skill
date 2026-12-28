@@ -1,0 +1,3 @@
+# civil_castlike_split_housing_open_side_windows_three_independent_bosses
+Одна собственная учебная гражданская деталь, две независимые открытые полости разной формы, три аналитические бобышки с разными торцевыми плоскостями. Реальные HLR, три полных разреза и отдельный истинный вид по нормали к наклонному торцу. Не универсальный распознаватель корпусов, не расчёт сил, не утверждённая технология.
+API: geometry.read(path); check_model.check_model(path) -> solid,report; drawing.actual(str(step.resolve()),sha(step)) -> tuple f,t,l,a,b,d,c; drawing.render(step,pdf); check.verify_pdf(pdf,gs,heavy=True); address_audit.audit(step); view_arrow_audit.audit(pdf).

@@ -132,7 +132,7 @@ def render(step,pdf,mutation=None):
     s.rough(px,py,'3,2',rot=30)
     # Datum underside; controlled left end face perpendicular to A.
     x,y=A((24,0))
-    s.poly([(x,y),(x-1.7,y+3.1),(x+1.7,y+3.1)],fill=1)
+    s.poly([(x,y),(x-1.7,y+3.1),(x+1.7,y+3.1)] if mutation=='inverted_planar_datum' else [(x,y+3.1),(x-1.7,y),(x+1.7,y)],fill=1)
     s.line((x,y+3.1),(x,y+8),.22);s.rect(x-4,y+8,x+4,y+15,.24);s.text(x,y+13.5,'А',3.5)
     s.frame(295,137,'0,05',A((0,6)),(329,153),kind='perp')
     # Additional view B, actual normal orthographic projection, not top ellipse.

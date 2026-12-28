@@ -52,6 +52,8 @@ def dist(q,a,b):
 from pdf_text_layout import check_text_norm
 
 def check_pdf(path,s,geo):
+    from datum_orientation_gate import check as check_planar_datum
+    datum_orientation=check_planar_datum(path,510,111,'А',8)
     from pdf_roughness_witness import check_general_finish
     check_general_finish(path,tip=(527, 19),bracket_tip=(574, 17),value='Ra 6,3')
     with fitz.open(str(path)) as d:
@@ -131,7 +133,7 @@ def check_pdf(path,s,geo):
         for x,y in [(350,50),(505,88),(390,245),(500,258)]:assert frac(x,y)>.025,('material hatch missing',x,y)
         for x,y in [(379,44),(450,62),(418,203),(508,236)]:assert frac(x,y)<.04,('void hatched',x,y)
         for x,y in [(410,75),(423,75),(418,223),(430,223),(468,237),(468,245)]:assert ink((x,y)),'full cut rear edge masked'
-        return {'text_layout_normative_subset':text_norm,'full_HLR_sample_counts':[len(q) for q in allpts],'table_cells':20,'checked_crosses':len(c),'checked_dim_lines':len(dims)+1,'checked_positional_leaders':len(leads),'fit':fit}
+        return {'datum_orientation':datum_orientation,'text_layout_normative_subset':text_norm,'full_HLR_sample_counts':[len(q) for q in allpts],'table_cells':20,'checked_crosses':len(c),'checked_dim_lines':len(dims)+1,'checked_positional_leaders':len(leads),'fit':fit}
 def reject(fn,label):
     try:fn()
     except (AssertionError,ValueError) as e:return (label,str(e)[:240])
@@ -151,6 +153,12 @@ def main():
             d[0].draw_rect(fitz.Rect(*[v*U for v in (416,222,427,224)]),color=(1,1,1),fill=(1,1,1),overlay=True);d.save(str(q))
         neg.append(reject(lambda:check_pdf(q,s,g),'full section far edge masked'))
         candidate=tmp/'repeat.pdf';render(step,candidate);assert sha(candidate)==sha(pdf),'PDF repeat mismatch'
+        old=tmp/'old_datum_orientation.pdf';render(step,old,'old_datum_orientation');neg.append(reject(lambda:check_pdf(old,s,g),'old planar datum apex to contour'))
+        masked=tmp/'masked_datum_triangle.pdf'
+        with fitz.open(str(pdf)) as doc:
+            doc[0].draw_rect(fitz.Rect(*[v*U for v in (509.05,111.35,509.32,111.7)]),color=None,fill=(1,1,1),overlay=True);doc.save(str(masked))
+        neg.append(reject(lambda:check_pdf(masked,s,g),'physical datum base interior masked'))
+        same=tmp/'datum_exact_replay.pdf';render(step,same);assert sha(same)==sha(pdf),'datum exact replay mismatch'
     result={'status':'educational_verified_only','manufacturing_release_allowed':False,'geometry':g,'pdf':e,'mutations_rejected':neg,'volume_deltas_mm3':volume_deltas,'sha256':{p.name:sha(p) for p in (step,pdf,ROOT/'requirements.json')}}
     (ROOT/'report.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');print(json.dumps(result,ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

@@ -1,0 +1,223 @@
+{
+  "status": "passed",
+  "model": {
+    "faces": 22,
+    "true_cylinders": [
+      [
+        43.25,
+        [
+          35.0,
+          15.0,
+          45.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        1290.801881544224
+      ],
+      [
+        46.75,
+        [
+          35.0,
+          -15.0,
+          45.0
+        ],
+        [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        1395.2598372761263
+      ],
+      [
+        4.0,
+        [
+          8.0,
+          -5.0,
+          -4.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        43.982297150246
+      ]
+    ],
+    "analytic_volume_mm3": 10604.643413633215,
+    "imported_volume_mm3": 10604.643413635156,
+    "normal_station_count": 33,
+    "normal_address_samples": 1357,
+    "normal_material_thickness_witnesses": {
+      "S1": 1990,
+      "W1": 2720,
+      "S2": 1480
+    },
+    "actual_cut_void_witnesses": {
+      "S1": 171,
+      "W1": 90,
+      "S2": 96
+    },
+    "actual_section_areas": [
+      {
+        "origin_mm": [
+          20.0,
+          0.0,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "material_islands": 1,
+        "area_mm2": [
+          105.0
+        ]
+      },
+      {
+        "origin_mm": [
+          57.5,
+          0.0,
+          6.028856829700258
+        ],
+        "normal": [
+          0.8660254037844387,
+          0.0,
+          0.49999999999999994
+        ],
+        "material_islands": 1,
+        "area_mm2": [
+          87.5
+        ]
+      },
+      {
+        "origin_mm": [
+          84.97114317029974,
+          0.0,
+          41.552558883257646
+        ],
+        "normal": [
+          0.5000000000000001,
+          0.0,
+          0.8660254037844386
+        ],
+        "material_islands": 2,
+        "area_mm2": [
+          20.999999999983743,
+          63.000000000034106
+        ]
+      }
+    ]
+  },
+  "pdf": {
+    "actual_native_segments": [
+      478,
+      464,
+      498,
+      8,
+      162,
+      356
+    ],
+    "physical_contour_probe_count": 3240,
+    "actual_dimension_text_count": 28,
+    "hatch_witnesses": 12,
+    "rear_and_slot_white_witnesses": 4,
+    "aux": {
+      "cells": 7,
+      "upper_mm": [
+        302.00017700195303,
+        422.00017700195303
+      ],
+      "lower_mm": [
+        444.00017700195303,
+        589.000177001953
+      ],
+      "gap_mm": 22,
+      "field26_designation": "СПУРВ.0308",
+      "rotation_deg": 180,
+      "glyph_dark_pixels": [
+        1006,
+        1347,
+        1306,
+        1387,
+        2193,
+        233,
+        1214,
+        1383,
+        1464,
+        2001
+      ]
+    }
+  },
+  "glyph": {
+    "dpi": 600,
+    "glyph_source_identity": true,
+    "exact_painting_paths_and_clips_identity": true,
+    "all_text_runs": 71,
+    "overlap_cases": [],
+    "new_only_cases": [],
+    "total_added_pixels": 0,
+    "manufacturing_release_allowed": false
+  },
+  "negative_count": 50,
+  "negatives": {
+    "radius_wrong": "independent formed volume",
+    "thickness_wrong": "independent formed volume",
+    "angle_wrong": "independent formed volume",
+    "length2_wrong": "independent formed volume",
+    "local_thickness": "actual analytic surface classes",
+    "S1_missing": "actual analytic surface classes",
+    "slot_mirror": "actual round root cylindrical surface",
+    "S1_width": "independent formed volume",
+    "S1_depth": "independent formed volume",
+    "swap_slots": "actual round root cylindrical surface",
+    "S1_square": "actual analytic surface classes",
+    "S2_missing": "actual analytic surface classes",
+    "S2_shift": "('actual material at normal station', 'S2', 18, np.float64(2.1999999999999833), -1.6)",
+    "S2_width": "independent formed volume",
+    "S2_depth": "independent formed volume",
+    "step_missing": "actual analytic surface classes",
+    "step_other_side": "('actual material at normal station', 'W1', 23, np.float64(-14.6), -1.6)",
+    "step_width": "independent formed volume",
+    "step_start": "independent formed volume",
+    "step_end": "independent formed volume",
+    "section_only_B": "('native actual full contour', (480.0, 334.91119742735395), (480.0, 335.2733475077491))",
+    "section_only_C": "('native actual full contour', (480.0, 453.25), (480.0, 453.6467889908257))",
+    "missing_hatch_A": "physical material hatch",
+    "missing_hatch_B": "physical material hatch",
+    "missing_hatch_C": "physical material hatch",
+    "solid_axis_arc": "actual curved dash-dot pattern",
+    "wrong_length1": "('addressed text', '35', (115, 202.498))",
+    "wrong_length2": "('addressed text', '26', (264.757, 106.232))",
+    "wrong_angle": "('addressed text', '60°', (174.459, 116))",
+    "wrong_radius": "('addressed text', 'R45', (261.822, 160.492))",
+    "wrong_width": "('addressed text', '30', (510, 264.499))",
+    "wrong_thickness": "('addressed text', '3,5', (599.298, 245))",
+    "wrong_S1_depth": "('addressed text', '12', (92, 368.499))",
+    "wrong_S1_width": "('addressed text', '8', (42.298, 330))",
+    "wrong_root": "('addressed text', 'R4', (132.5, 303.599))",
+    "wrong_step": "('addressed text', '5', (223.298, 295))",
+    "wrong_S2_depth": "('addressed text', '9', (545.942, 202.498))",
+    "wrong_S2_width": "('addressed text', '6', (572.298, 148))",
+    "reverse_А": "actual normal section pointer",
+    "reverse_Б": "actual normal section pointer",
+    "reverse_В": "actual normal section pointer",
+    "wrong_step_angle": "('addressed text', '   от 22° до 40° от начала дуги.', (652, 471))",
+    "masked_field26": "field26 actual ink",
+    "masked_contour": "('physical contour ink', (80.0, 290.0), (80.0, 322.0))",
+    "masked_aux_dim": "actual text visible",
+    "masked_step_angle": "actual text visible",
+    "authority_radius": "raw authority SHA mismatch: manual review",
+    "authority_slot_swap": "raw authority SHA mismatch: manual review",
+    "authority_fabricated_material": "raw authority SHA mismatch: manual review",
+    "authority_release_true": "raw authority SHA mismatch: manual review"
+  },
+  "pdf_replay_exact": true,
+  "step_sha256": "ca035c9e895fa9c811059e2f1e1329f1fb01897c7105a27ee55d21f7c652342c",
+  "pdf_sha256": "a2c97a71c4a8f32b827fcb01c8bbd34ace462642fe097415316a16d8aa3fb479",
+  "requirements_sha256": "fc670640cfbe70777c1c5276b94ddcdb81c9fa98f5f9d9655f250bb390bf0cbe",
+  "manufacturing_release_allowed": false
+}

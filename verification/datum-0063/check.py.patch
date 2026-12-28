@@ -1,0 +1,34 @@
+--- a/examples/hlr-0063/check.py
++++ b/examples/hlr-0063/check.py
+@@ -98,13 +98,15 @@
+         def ink(x,y,rad=2):
+             c,r=round(x*U*2),round(y*U*2);return any(buf[(r+dy)*pix.stride+c+dx]<145 for dy in range(-rad,rad+1) for dx in range(-rad,rad+1))
+         for points in allpts:assert sum(ink(*q) for q in points)/len(points)>.97,'raster contour occluded'
+-        return {'tokens':len(req),'outline_samples':[len(p) for p in allpts],'BRep_edges':[len(x) for x in views(s)+sections(s)],'dimension_strokes_bound':len(strokes)}
++        from datum_planar_witness import check as datum_check
++        return {'tokens':len(req),'outline_samples':[len(p) for p in allpts],'BRep_edges':[len(x) for x in views(s)+sections(s)],'dimension_strokes_bound':len(strokes),'planar_datum_witness':datum_check(p,'0063')}
+ 
+ def reject(fn,label):
+     try:fn()
+     except (AssertionError,ValueError) as e:return (label,str(e)[:230])
+     raise AssertionError('wrong variant accepted: '+label)
+ def main():
++    from datum_planar_witness import check as datum_check
+     step=ROOT/'SPURV-0063.step';pdf=ROOT/'SPURV-0063.pdf';s,g=check_model(step);e=check_pdf(pdf,s,g)
+     neg=[];contrast={}
+     with tempfile.TemporaryDirectory() as td:
+@@ -120,6 +122,14 @@
+         with fitz.open(str(pdf)) as d:
+             d[0].draw_rect(fitz.Rect(*[q*U for q in (418,119,437,142)]),color=(1,1,1),fill=(1,1,1),overlay=True);d.save(str(p))
+         neg.append(reject(lambda:check_pdf(p,s,g),'masked undercut'))
++        old=tmp/'datum-old.pdf';render(step,old,'datum_old_orientation')
++        def bad_datum(q):
++            with fitz.open(str(q)) as doc:datum_check(doc[0],'0063')
++        neg.append(reject(lambda:bad_datum(old),'datum_old_orientation'))
++        mask=tmp/'datum-mask.pdf'
++        with fitz.open(str(pdf)) as doc:
++            doc[0].draw_rect(fitz.Rect(*[v*U for v in (405,279.3,409,282.4)]),color=(1,1,1),fill=(1,1,1),overlay=True);doc.save(str(mask))
++        neg.append(reject(lambda:bad_datum(mask),'datum_white_mask'))
+         candidate=tmp/'repeat.pdf';render(step,candidate);assert sha(candidate)==sha(pdf),'PDF repeat mismatch'
+         r=copy.deepcopy(R);r['requirements']['mouth_width']=[.052,0];neg.append(reject(lambda:validate_passport(r),'wrong H9 limit'))
+     report={'status':'educational verified only','manufacturing_release_allowed':False,'geometry':g,'pdf':e,'same_volume_negative_delta_mm3':contrast,'negative_rejections':neg,'sha256':{p.name:sha(p) for p in (step,pdf,ROOT/'requirements.json')}}

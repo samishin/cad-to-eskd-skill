@@ -1,0 +1,235 @@
+{
+  "schema": "spurv_derived_datum_physical_v1",
+  "source": "explicit_authorial_educational",
+  "purpose": "civil_selected_projection_fixture",
+  "pdf_sha256": "1fc7fdafb507d7ae7b0c8889c634483cdf2543499d0d95bcd7287739e4efff5f",
+  "page": 0,
+  "items": [
+    {
+      "feature_id": "journal_A",
+      "label": "А",
+      "role": "derived_cylinder_axis",
+      "source": "AUTHOR-CIVIL-EDU: selected explicit size feature, no functional load",
+      "size_mm": 30,
+      "scale": 1,
+      "form": "shelf",
+      "surfaces": [
+        [
+          [
+            22,
+            50
+          ],
+          [
+            80,
+            50
+          ]
+        ],
+        [
+          [
+            22,
+            80
+          ],
+          [
+            80,
+            80
+          ]
+        ]
+      ],
+      "witnesses": [
+        [
+          [
+            80,
+            50
+          ],
+          [
+            99,
+            50
+          ]
+        ],
+        [
+          [
+            80,
+            80
+          ],
+          [
+            99,
+            80
+          ]
+        ]
+      ],
+      "dimension": [
+        [
+          97,
+          50
+        ],
+        [
+          97,
+          80
+        ]
+      ],
+      "continuation": [
+        [
+          97,
+          80
+        ],
+        [
+          97,
+          90
+        ]
+      ],
+      "shelf": [
+        [
+          97,
+          90
+        ],
+        [
+          112,
+          90
+        ]
+      ],
+      "base_center": [
+        107,
+        90
+      ],
+      "frame": [
+        103.5,
+        98.5,
+        110.5,
+        105.5
+      ],
+      "stem_end": [
+        107,
+        98.5
+      ],
+      "size_text": "⌀30",
+      "size_anchor": [
+        95.2,
+        65.0
+      ],
+      "size_rotation": 90,
+      "placement_authority": "dimension_shelf_confirmed",
+      "reserved_limit_y": null
+    },
+    {
+      "feature_id": "slot_B",
+      "label": "Б",
+      "role": "derived_slot_median_plane",
+      "source": "AUTHOR-CIVIL-EDU: selected explicit size feature, no functional load",
+      "size_mm": 20,
+      "scale": 1,
+      "form": "shelf",
+      "surfaces": [
+        [
+          [
+            152,
+            55
+          ],
+          [
+            210,
+            55
+          ]
+        ],
+        [
+          [
+            152,
+            75
+          ],
+          [
+            210,
+            75
+          ]
+        ]
+      ],
+      "witnesses": [
+        [
+          [
+            210,
+            55
+          ],
+          [
+            229,
+            55
+          ]
+        ],
+        [
+          [
+            210,
+            75
+          ],
+          [
+            229,
+            75
+          ]
+        ]
+      ],
+      "dimension": [
+        [
+          227,
+          55
+        ],
+        [
+          227,
+          75
+        ]
+      ],
+      "continuation": [
+        [
+          227,
+          75
+        ],
+        [
+          227,
+          85
+        ]
+      ],
+      "shelf": [
+        [
+          227,
+          85
+        ],
+        [
+          242,
+          85
+        ]
+      ],
+      "base_center": [
+        237,
+        85
+      ],
+      "frame": [
+        233.5,
+        93.5,
+        240.5,
+        100.5
+      ],
+      "stem_end": [
+        237,
+        93.5
+      ],
+      "size_text": "20",
+      "size_anchor": [
+        225.2,
+        65.0
+      ],
+      "size_rotation": 90,
+      "placement_authority": "dimension_shelf_confirmed",
+      "reserved_limit_y": null
+    }
+  ],
+  "relation": {
+    "mode": "ordered",
+    "labels": [
+      "А",
+      "Б"
+    ],
+    "frame": [
+      20,
+      165,
+      56,
+      172
+    ],
+    "tolerance": "0,05",
+    "symbol": "parallelism_educational"
+  },
+  "manufacturing_release_allowed": false
+}

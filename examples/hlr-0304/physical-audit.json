@@ -1,0 +1,41 @@
+{
+  "aux_grid_raster_witnesses": 351,
+  "actual_contour_raster_samples": 194,
+  "actual_arrow_tips": 10,
+  "actual_axis_strokes": 54,
+  "selected_outer_spacing_mm": [
+    46.99997893439399,
+    27.000203789605024,
+    44.99988030327694
+  ],
+  "dpi": 600,
+  "negative_cases": [
+    {
+      "mutation": "graph26_mask",
+      "rejected": "masked graph26"
+    },
+    {
+      "mutation": "aux_grid_mask",
+      "rejected": "masked auxiliary grid"
+    },
+    {
+      "mutation": "contour_mask",
+      "rejected": "masked main contour"
+    },
+    {
+      "mutation": "arrow_mask",
+      "rejected": "masked dimension or address arrow"
+    },
+    {
+      "mutation": "axis_mask",
+      "rejected": "masked axis stroke"
+    },
+    {
+      "mutation": "position_dot_mask",
+      "rejected": "masked position dot"
+    }
+  ],
+  "negative_count": 6,
+  "pdf_sha256": "a0e26df0faf8a4edcf6b913153f3630b27b395fd5735184f7b2045335765f616",
+  "manufacturing_release_allowed": false
+}

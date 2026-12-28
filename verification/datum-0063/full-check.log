@@ -1,0 +1,222 @@
+{
+  "status": "educational verified only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "section_witness": [
+      {
+        "x": 0.1,
+        "edges": 14
+      },
+      {
+        "x": 50,
+        "edges": 14
+      },
+      {
+        "x": 99.9,
+        "edges": 14
+      }
+    ],
+    "left_lip_mm": 6,
+    "right_lip_mm": 10,
+    "mouth_y": [
+      -4,
+      10
+    ],
+    "undercut_y": [
+      -10,
+      20
+    ],
+    "floor_height_mm": 6,
+    "hole_cylinders": [
+      [
+        20.0,
+        -23.0,
+        4.25,
+        4.0,
+        24.0
+      ],
+      [
+        80.0,
+        -23.0,
+        4.25,
+        4.0,
+        24.0
+      ],
+      [
+        20.0,
+        -23.0,
+        7.0,
+        0.0,
+        4.0
+      ],
+      [
+        80.0,
+        -23.0,
+        7.0,
+        0.0,
+        4.0
+      ]
+    ],
+    "volume_mm3": 123273.69498757429
+  },
+  "pdf": {
+    "tokens": 28,
+    "outline_samples": [
+      1234,
+      744,
+      402,
+      487
+    ],
+    "BRep_edges": [
+      18,
+      8,
+      14,
+      20
+    ],
+    "dimension_strokes_bound": 19,
+    "planar_datum_witness": {
+      "case": "0063",
+      "datum": "А",
+      "base_support_mm": [
+        [
+          405.3,
+          279
+        ],
+        [
+          408.7,
+          279
+        ]
+      ],
+      "apex_mm": [
+        407,
+        282.1
+      ],
+      "fixed_stem_mm": [
+        [
+          407,
+          282.1
+        ],
+        [
+          407,
+          287
+        ]
+      ],
+      "physical_ink_stations": 8,
+      "geometry_ref": "bottom plane Z0",
+      "scope": "one addressed planar datum only"
+    }
+  },
+  "same_volume_negative_delta_mm3": {
+    "mirror_undercut": -1.4551915228366852e-11,
+    "equal_lips": -1.4551915228366852e-11,
+    "hole_shift": 0.0,
+    "counterbore_top": -2.1827872842550278e-10
+  },
+  "negative_rejections": [
+    [
+      "mirror_undercut",
+      "slot offsets, throat, chamfer, floor or lips differ"
+    ],
+    [
+      "equal_lips",
+      "slot offsets, throat, chamfer, floor or lips differ"
+    ],
+    [
+      "floor",
+      "slot offsets, throat, chamfer, floor or lips differ"
+    ],
+    [
+      "lip",
+      "slot offsets, throat, chamfer, floor or lips differ"
+    ],
+    [
+      "mouth",
+      "slot offsets, throat, chamfer, floor or lips differ"
+    ],
+    [
+      "chamfer",
+      "slot offsets, throat, chamfer, floor or lips differ"
+    ],
+    [
+      "hole_shift",
+      "hole axis, diameter or entry depth"
+    ],
+    [
+      "counterbore_top",
+      "hole axis, diameter or entry depth"
+    ],
+    [
+      "cb_depth",
+      "hole axis, diameter or entry depth"
+    ],
+    [
+      "cb_diameter",
+      "hole axis, diameter or entry depth"
+    ],
+    [
+      "ref",
+      "['А-А(2,5:1)']"
+    ],
+    [
+      "width",
+      "['30±0,1']"
+    ],
+    [
+      "floor",
+      "['6±0,1']"
+    ],
+    [
+      "ra",
+      "['Ra1,6']"
+    ],
+    [
+      "anchor",
+      "[((554, 271), (554, 279)), ((506, 271), (556, 271))]"
+    ],
+    [
+      "printed_zero",
+      "14H9: expected one printed deviation, got ['(+0,043)', '0']"
+    ],
+    [
+      "wrong_deviation_row",
+      "14H9: wrong upper/lower baseline"
+    ],
+    [
+      "missing_parentheses",
+      "14H9: expected (+0,043), found +0,043"
+    ],
+    [
+      "general_unscaled",
+      "roughness short leg"
+    ],
+    [
+      "bracket_oversized",
+      "roughness short leg"
+    ],
+    [
+      "general_wrong_value",
+      "roughness parameter text"
+    ],
+    [
+      "masked undercut",
+      "raster contour occluded"
+    ],
+    [
+      "datum_old_orientation",
+      "('addressed planar datum triangle missing/wrong orientation', ((405.3, 279), (408.7, 279), (407, 282.1)))"
+    ],
+    [
+      "datum_white_mask",
+      "physical datum triangle/stem masked"
+    ],
+    [
+      "wrong H9 limit",
+      "requirements differ from verified revision"
+    ]
+  ],
+  "sha256": {
+    "SPURV-0063.step": "78fb561ae65d5c0c36ddb4488016cbdfe9c0f448ab310a1c0b0bfe31c62326a0",
+    "SPURV-0063.pdf": "e867fdcc384ad0f6df847d28fa74e98a82dcd19df60445564a0b4747d9cde6fd",
+    "requirements.json": "d325064442c0a72fc09a4babf1c3e431540fde066f25ed6c223eed22bf384694"
+  }
+}

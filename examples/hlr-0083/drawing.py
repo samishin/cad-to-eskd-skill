@@ -96,7 +96,7 @@ def render(step,pdf,mutation=None):
     s.rough(485,Z(21),'3,2' if mutation!='wrong_ra' else '6,3')
     # Lower base datum V on bottom material edge, separated from section B.
     dx,dy=375,115
-    s.poly([(dx,dy),(dx-1.7,dy+3.1),(dx+1.7,dy+3.1)],fill=1);s.line((dx,dy+3.1),(dx,dy+8),.22);s.rect(dx-4,dy+8,dx+4,dy+15,.24);s.text(dx,dy+13.5,'В',3.5)
+    s.poly(([(dx,dy),(dx-1.7,dy+3.1),(dx+1.7,dy+3.1)] if mutation=='old_planar_datum' else [(dx-1.7,dy),(dx+1.7,dy),(dx,dy+3.1)]),fill=1);s.line((dx,dy+3.1),(dx,dy+8),.22);s.rect(dx-4,dy+8,dx+4,dy+15,.24);s.text(dx,dy+13.5,'В',3.5)
     rough_lead(s,(450,115),(434,151),'1,6')
     # Parallelism frame to upper continuous annular top face, datum В.
     x,y=505,42;s.rect(x,y,x+29,y+7,.24);s.line((x+7,y),(x+7,y+7));s.line((x+22,y),(x+22,y+7));s.line((x+1.8,y+5.4),(x+4.0,y+1.6),.25);s.line((x+3.7,y+5.4),(x+5.9,y+1.6),.25);s.text(x+14.5,y+5.35,'0,05',3.3);s.text(x+25.5,y+5.35,'В',3.3)

@@ -1,0 +1,3 @@
+# civil_combined_fixture_block_three_dovetail_slots_one_changes_cross_section
+Один собственный учебный гражданский блок. Реальная BRep-геометрия: шесть наклонных плоских граней, три независимых компонента вычтенного объёма, два сечения полного разреза ступенчато, отдельный полный разрез и вынесенное сечение. Проверка только адресных геометрии, размеров, оформления. Не универсальный распознаватель ласточкиного хвоста и не выпуск КД.
+API: geometry.read(path); check_model.check_model(path) -> solid,report; drawing.actual(str(step.resolve()),sha(step)) -> tuple f,t,l,a,b,c; drawing.render(step,pdf); check.verify_pdf(pdf,gs); address_audit.audit(step).

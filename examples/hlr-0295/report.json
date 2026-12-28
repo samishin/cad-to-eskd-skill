@@ -1,0 +1,240 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "one_valid_solid": true,
+    "analytic_volume_mm3": 498241.2552328468,
+    "actual_volume_mm3": 498241.25523285865,
+    "actual_faces": 28,
+    "actual_floor_normals": [
+      [
+        -0.25881904510252074,
+        -0.0,
+        0.9659258262890683
+      ],
+      [
+        -0.25881904510252074,
+        -0.0,
+        0.9659258262890683
+      ],
+      [
+        -0.1503837331804353,
+        0.08682408883346515,
+        0.984807753012208
+      ],
+      [
+        -0.1503837331804353,
+        0.08682408883346515,
+        0.984807753012208
+      ]
+    ],
+    "floor_probe_pairs": [
+      111,
+      105
+    ],
+    "step_address_probes": 20,
+    "polygon_wall_probe_pairs": 42,
+    "overhang_probe_pairs": 28,
+    "separating_material_probes": 60,
+    "section_loops": [
+      1,
+      1,
+      1
+    ]
+  },
+  "pdf": {
+    "native_contour_segments": [
+      22,
+      12,
+      15,
+      15
+    ],
+    "hatch": [
+      [
+        [
+          303,
+          1640
+        ],
+        [
+          0.033003300330033,
+          1.0
+        ]
+      ],
+      [
+        [
+          255,
+          1179
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      [
+        [
+          185,
+          1100
+        ],
+        [
+          0.005405405405405406,
+          1.0
+        ]
+      ]
+    ],
+    "rear_only_raster_points": [
+      6,
+      15,
+      9
+    ],
+    "table_cells": 47,
+    "auxiliary": {
+      "checked_cells": 7,
+      "upper_mm": [
+        302.00017700195303,
+        422.00017700195303
+      ],
+      "lower_mm": [
+        444.00017700195303,
+        589.000177001953
+      ],
+      "gap_mm": 22,
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          841.0000013563367,
+          594.000177001953
+        ],
+        "bbox_mm": [
+          43.584010654025604,
+          8.38785876168145,
+          66.40927547878688,
+          13.587858973609075
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0295",
+        "glyphs": 10
+      },
+      "graphics_collision": false
+    },
+    "glyph_ink_audit": {
+      "pdf_sha256": "cb41482a824380ac3ea57fe1b0d374d5766c479a2aee2d24ef199d5602024e20",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 123,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    }
+  },
+  "mutations_rejected": [
+    [
+      "plate_length",
+      "bounds"
+    ],
+    [
+      "step_shift_A",
+      "actual inclined planar floor normal, area, intercept, side"
+    ],
+    [
+      "step_shift_B",
+      "actual inclined planar floor normal, area, intercept, side"
+    ],
+    [
+      "flat_A",
+      "actual inclined planar floor normal, area, intercept, side"
+    ],
+    [
+      "flat_B",
+      "actual inclined planar floor normal, area, intercept, side"
+    ],
+    [
+      "step_height_A",
+      "actual inclined planar floor normal, area, intercept, side"
+    ],
+    [
+      "step_height_B",
+      "actual inclined planar floor normal, area, intercept, side"
+    ],
+    [
+      "roof_shift",
+      "independent analytic volume and roof"
+    ],
+    [
+      "roof_height",
+      "independent analytic volume and roof"
+    ],
+    [
+      "no_roof",
+      "independent analytic volume and roof"
+    ],
+    [
+      "shift_A",
+      "actual inclined planar floor normal, area, intercept, side"
+    ],
+    [
+      "shift_B",
+      "actual inclined planar floor normal, area, intercept, side"
+    ],
+    [
+      "angle_B",
+      "actual inclined planar floor normal, area, intercept, side"
+    ],
+    [
+      "swap_slopes",
+      "actual inclined planar floor normal, area, intercept, side"
+    ],
+    [
+      "no_hatch",
+      "('actual hatch', 'A', [303, 1640], [0.033003300330033, 0.0])"
+    ],
+    [
+      "removed_only",
+      "('native CAD contour', 'A', (63.0, 36.0), (13.0, 36.0))"
+    ],
+    [
+      "wrong_cut",
+      "cut stroke and direction"
+    ],
+    [
+      "swap_cuts",
+      "('native CAD contour', 'B', (48.497422611928585, 0.0), (-64.00000000000003, 0.0))"
+    ],
+    [
+      "swap_table",
+      "('addressed text', '-20', 517.5, 229.8)"
+    ],
+    [
+      "swap_floor_text",
+      "('addressed table/TT text', '    обеих плоскостей дна 15°±0,5° вдоль +u1.', 654, 449)"
+    ],
+    [
+      "swap_ra",
+      "surface-addressed roughness"
+    ],
+    [
+      "masked_rear_only",
+      "actual rear-only full cut contour raster"
+    ],
+    [
+      "masked_TT",
+      "actual TT raster visibility"
+    ]
+  ],
+  "same_text_multiset_rejected": [
+    "no_hatch",
+    "removed_only",
+    "wrong_cut",
+    "swap_cuts",
+    "swap_table",
+    "swap_floor_text",
+    "swap_ra"
+  ],
+  "sha256": {
+    "SPURV-0295.step": "8e8be5ff1521db489dcb2ec5f3b0e22e6a5bad1acf7e2f605fbed5b572c24c4e",
+    "SPURV-0295.pdf": "cb41482a824380ac3ea57fe1b0d374d5766c479a2aee2d24ef199d5602024e20",
+    "requirements.json": "e0438222cb730e49fecc77925c61b98a1f575dad6d4ab09987543e2f1630e588"
+  }
+}

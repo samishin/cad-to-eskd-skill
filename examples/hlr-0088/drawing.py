@@ -64,7 +64,7 @@ def render(step,pdf,mutation=None):
  s.leader(A((36,16)),(435,83),(462,83),'',arrow=True);s.rough(435,83,'3,2' if mutation!='groove_ra' else '1,6')
  s.leader(A((7,22)),(327,73),(300,73),'',arrow=True);s.rough(300,73,'1,6')
  # Base plane datum; parallelism of actual guide floor relative to it.
- s.poly([(517,135),(515.3,138.1),(518.7,138.1)],fill=1);s.line((517,138.1),(517,144),.22);s.rect(513,144,521,151,.24);s.text(517,149.5,'А',3.5)
+ s.poly([(517,135),(515.3,138.1),(518.7,138.1)] if mutation=='old_datum_orientation' else [(517,138.1),(515.3,135),(518.7,135)],fill=1);s.line((517,138.1),(517,144),.22);s.rect(513,144,521,151,.24);s.text(517,149.5,'А',3.5)
  s.rect(344,58,373,65,.24);s.line((351,58),(351,65));s.line((366,58),(366,65));s.line((346,63),(348,60),.24);s.line((348.5,63),(350.5,60),.24);s.text(358.5,63.35,'0,05',3.3);s.text(369.5,63.35,'А',3.3)
  s.line((358.5,65),(358,79),.22);s.line((358,79),(355,91),.22);q=(-3,12);m=math.hypot(*q);s.arrow(355,91,q[0]/m,q[1]/m)
  # B-B actual axis of bore 1; the cylindrical passage opens into the groove.

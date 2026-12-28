@@ -10,6 +10,8 @@ from form1_layout import verify_form1
 from sheet_style import CAP,f as font
 from centerlines import check_cross,check_raster_cross
 from pdf_roughness_witness import check_general_finish
+from local_roughness_shelf import check_local
+from center_label_hatch import check_label_hatch
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 def eq(a,b,t=5e-5):return len(a)==len(b) and all(abs(x-y)<t for x,y in zip(a,b))
 HEAD=[(-14,-10),(14,-10),(14,10),(8,16),(-14,16)]
@@ -61,7 +63,7 @@ def check_model(path):
 def dist(q,a,b):
  dx,dy=b[0]-a[0],b[1]-a[1];r=dx*dx+dy*dy;t=max(0,min(1,((q[0]-a[0])*dx+(q[1]-a[1])*dy)/r)) if r else 0;return math.hypot(q[0]-a[0]-t*dx,q[1]-a[1]-t*dy)
 def check_pdf(path,s,geo=None):
- rough=check_general_finish(path)
+ rough=check_general_finish(path);local_rough=check_local(path,s);center_label=check_label_hatch(path)
  with fitz.open(str(path)) as doc:
   assert len(doc)==1;p=doc[0];stamp=verify_form1(p,page_format='А2',designation=R['designation'],name=R['title'],scale='2:1',material=R['material'],revision='01',mass_contract=mass_contract(s))
   traces=[(''.join(chr(c[0]) for c in tr['chars']),tuple(k/U for k in tr['bbox']),tr['size']*CAP/U) for tr in p.get_texttrace()]
@@ -71,7 +73,7 @@ def check_pdf(path,s,geo=None):
    if size is not None:assert abs(h-size)<.015,('physical nominal size',t,h,size)
    pix=p.get_pixmap(matrix=fitz.Matrix(3,3),clip=fitz.Rect(*[v*U for v in b]),colorspace=fitz.csGRAY,alpha=False);assert any(i<145 for i in pix.samples),'missing visible label'
    return h
-  ms=[('70±0,2',115,25),('8±0,1',53,39),('14±0,1',75,39),('⌀18±0,1',144,59),('Ra 3,2',96,54),('⌀5±0,1',191,175),('1',119,221),('2',156.5,215),('6±0,1',422.5,83),('4±0,1',420,107.5),('1±0,1×45°',532.5,81),('Ra 1,6',401,70),('16±0,1',245,91),('28±0,1',245,199),('26±0,1',289,245.5),('10±0,1',195,265.5),('14±0,1',227.5,287),('Срез 6±0,1×45°',308,197),('О',242,124),('О',241,247),('О',433,253),('О1',460,272),('Ra 6,3',537,17)]
+  ms=[('70±0,2',115,25),('8±0,1',53,39),('14±0,1',75,39),('⌀18±0,1',144,59),('Ra 3,2',79,49),('⌀5±0,1',191,175),('1',119,221),('2',156.5,215),('6±0,1',422.5,83),('4±0,1',420,107.5),('1±0,1×45°',532.5,81),('Ra 1,6',398,72),('16±0,1',245,91),('28±0,1',245,199),('26±0,1',289,245.5),('10±0,1',195,265.5),('14±0,1',227.5,287),('Срез 6±0,1×45°',308,197),('О',242,124),('О',241,247),('О',433,253),('О1',460,272),('Ra 6,3',537,17)]
   for t,x,y in ms:mark(t,x,y,3.5)
   heights=[];glyphs=font['glyf'];cmap=font.getBestCmap();units=font['head'].unitsPerEm
   for t,x,y in [('А-А',419,46),('Б-Б',241,80),('В-В',241,181),('Г',435,185),('А',35,207),('А',192,207),('Б',85,160),('Б',85,240),('В',65,160),('В',65,240),('Г',211,84)]:
@@ -107,7 +109,7 @@ def check_pdf(path,s,geo=None):
   arrow((190,90),(-1,0))
   for x0,x1,y in [(45,185,28),(45,61,42),(61,89,42),(415,430,86),(225,265,94),(210,280,202),(210,245,290)]:assert exact((x0,y),(x1,y),thin);arrow((x0,y),(-1,0));arrow((x1,y),(1,0))
   for x,y0,y1 in [(423,102.5,112.5),(292,213,278),(198,253,278)]:assert exact((x,y0),(x,y1),thin);arrow((x,y0),(0,-1));arrow((x,y1),(0,1))
-  leads=[(F((29,7)),(132,62)),(F((14,8)),(85,57)),(T((60.5,3)),(184,177)),(T((38,8)),(111,224)),(T((58,5.5)),(149,218)),(A((69.5,6.5)),(515,84)),(A((30,7)),(390,73)),(C((11,13)),(291,200))]
+  leads=[(F((29,7)),(132,62)),(F((14,8)),(64,55)),(T((60.5,3)),(184,177)),(T((38,8)),(111,224)),(T((58,5.5)),(149,218)),(A((69.5,6.5)),(515,84)),(A((30,7)),(382,78)),(C((11,13)),(291,200))]
   for a,b in leads:assert exact(a,b,thin),('leader',a,b);arrow(a,(a[0]-b[0],a[1]-b[1]))
   for xx,yy in (([26,113,185],[272,282,292,302]),([26,91,138,185],[320,330,340])):
    for x in xx:assert exact((x,yy[0]),(x,yy[-1]),thin),'table grid'
@@ -155,7 +157,7 @@ def check_pdf(path,s,geo=None):
   crosses=[check_cross(p,pt) for pt in [B((0,0)),C((0,0)),G((0,0)),G((3,-2)),T((58,3)),A((58,-2))]];assert all(check_raster_cross(p,v['center_mm']) for v in crosses)
   assert not p.get_text(clip=fitz.Rect(539.5*U,400.5*U,588.5*U,414.5*U)).strip(),'graph9 empty'
   assert not any(abs(a[0]-b[0])<.06 and 539.1<a[0]<588.9 and max(a[1],b[1])>400.1 and min(a[1],b[1])<414.9 for a,b in thin),'graph9 extra divider'
-  return {'true_HLR_samples':[len(zz) for zz in allpts],'leader_addresses':len(leads),'table_cells':12,'actual_heading_outline_heights_mm':heights,'dimension_cap_mm':3.5,'eccentric_circle_stations':len(errs),'max_circle_paper_deviation_mm':max(errs),'removed_sections_only':True,'centre_crosses':6,'roughness_witness':rough,'stamp':stamp}
+  return {'true_HLR_samples':[len(zz) for zz in allpts],'leader_addresses':len(leads),'table_cells':12,'actual_heading_outline_heights_mm':heights,'dimension_cap_mm':3.5,'eccentric_circle_stations':len(errs),'max_circle_paper_deviation_mm':max(errs),'removed_sections_only':True,'centre_crosses':6,'roughness_witness':rough,'local_roughness_shelf':local_rough,'center_label_hatch':center_label,'stamp':stamp}
 def reject(fn,label):
  try:fn()
  except (AssertionError,ValueError) as e:return (label,str(e)[:200])
@@ -166,9 +168,9 @@ def main():
   qq=Path(td)
   for label in ('length','head_length','square_length','square_af','pin_diameter','chamfer','ecc_y','ecc_z','ecc_flip','head_width','head_height','head_clip','head_clip_other','notch_x_start','notch_width','notch_depth','hole_x','hole_diameter','hole_y_offset','hole_other_axis'):
    p=qq/(label+'.step');m=model(p,label);volumes[label]=m.Volume()-g['default_volume_mm3'];neg.append(reject(lambda:check_model(p),'STEP:'+label))
-  for label in ('wrong_B','length_dim','head_length','square_length','pin_d','square_ra','hole_d','reverse_A','notch_width','notch_depth','chamfer','pin_ra','square_af','head_w','head_h','head_offset','head_y','clip','wrong_center','general_unscaled','bracket_oversized','notch_x','ecc_y','ecc_z','omit_A_hatch','omit_B_hatch','B_full_view','C_full_view','duplicate_axis','scale3_A','scale_label'):
+  for label in ('wrong_B','length_dim','head_length','square_length','pin_d','square_ra','hole_d','reverse_A','notch_width','notch_depth','chamfer','pin_ra','square_af','head_w','head_h','head_offset','head_y','clip','wrong_center','general_unscaled','bracket_oversized','notch_x','ecc_y','ecc_z','omit_A_hatch','omit_B_hatch','B_full_view','C_full_view','duplicate_axis','scale3_A','scale_label','local_old_defect','local_other_surface','local_off_surface','local_float','local_merged','local_missing_shelf','local_dup_shelf','local_missing_arrow','local_wrong_arrow','local_crossing','local_duplicate_leg','local_wrong_method','old_B_hatch','old_C_hatch','old_both_O_hatch'):
    p=qq/(label+'.pdf');render(step,p,label);neg.append(reject(lambda:check_pdf(p,s,g),'PDF:'+label))
-  for label,box in [('masked_table',(140,283,161,291)),('fake_org',None),('fake_divider',None),('masked_ecc_circle',(484,263,491,277))]:
+  for label,box in [('masked_table',(140,283,161,291)),('fake_org',None),('fake_divider',None),('masked_ecc_circle',(484,263,491,277)),('masked_local_arrow',(71.75,71.8,72.5,72.5)),('masked_local_baseline',(82,54.7,84,55.3)),('masked_local_upper_shelf',(84,45.9,85.5,46.6)),('masked_local_parameter',(75,47,84,51)),('masked_pin_baseline',(403,77.7,405,78.3)),('masked_B_O',(240,122,244,126.5)),('masked_C_O',(239,245,243,249.5))]:
    p=qq/(label+'.pdf')
    with fitz.open(str(pdf)) as doc:
     if box:doc[0].draw_rect(fitz.Rect(*[v*U for v in box]),color=(1,1,1),fill=(1,1,1),overlay=True)

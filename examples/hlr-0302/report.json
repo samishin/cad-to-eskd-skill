@@ -1,0 +1,223 @@
+{
+  "cad": {
+    "occurrence_count": 3,
+    "definition_count": 3,
+    "pair_count": 3,
+    "actual_contact_areas_mm2": [
+      593.761011528471,
+      820.0
+    ],
+    "actual_annular_boundary_lengths_mm": [
+      62.83185307179586,
+      106.81415022205297
+    ],
+    "actual_open_edge_mm": 41.0,
+    "actual_material_void_probes": 480,
+    "actual_ring_section_loops": [
+      2,
+      2
+    ]
+  },
+  "pdf": {
+    "actual_HLR_and_section_segments": 1267,
+    "actual_hatch_clips": 5,
+    "actual_solder_2s_segments": 6,
+    "actual_closed_open_solder_marks": 2,
+    "actual_position_leaders": 3,
+    "actual_table_cells": 15
+  },
+  "spec": {
+    "form2_mm": [
+      185,
+      40
+    ],
+    "checked_graphs": [
+      "1",
+      "2",
+      "4",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "graph9": "unknown_blank_blocker",
+    "graph35": "not_inserted_without_authority",
+    "required_segments": 24,
+    "organization_verified": false,
+    "release_allowed": false
+  },
+  "negative_count": 35,
+  "negatives": [
+    {
+      "mutation": "authority_designation",
+      "reason": "authority designation"
+    },
+    {
+      "mutation": "authority_revision",
+      "reason": "authority revision"
+    },
+    {
+      "mutation": "authority_manufacturing_release_allowed",
+      "reason": "authority release flag"
+    },
+    {
+      "mutation": "authority_production_release_allowed",
+      "reason": "authority release flag"
+    },
+    {
+      "mutation": "base_l",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "base_w",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "base_t",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "ring_od",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "ring_id",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "ring_h",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "ring_shift",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "ring_gap",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "ring_overlap",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "bar_l",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "bar_w",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "bar_h",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "bar_shift",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "bar_cross_shift",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "bar_gap",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "missing_ring",
+      "reason": "XCAF ids"
+    },
+    {
+      "mutation": "missing_bar",
+      "reason": "XCAF ids"
+    },
+    {
+      "mutation": "swap_ids",
+      "reason": "actual occurrence bounds/volume"
+    },
+    {
+      "mutation": "missing_hatch",
+      "reason": "actual hatch clipping"
+    },
+    {
+      "mutation": "wrong_section",
+      "reason": "('missing text', 'А–А')"
+    },
+    {
+      "mutation": "wrong_gabarit",
+      "reason": "('missing text', '120*')"
+    },
+    {
+      "mutation": "wrong_thickness",
+      "reason": "actual 2s seam"
+    },
+    {
+      "mutation": "wrong_symbol",
+      "reason": "actual solder sign"
+    },
+    {
+      "mutation": "missing_circle",
+      "reason": "closed/open designation mismatch"
+    },
+    {
+      "mutation": "extra_circle",
+      "reason": "closed/open designation mismatch"
+    },
+    {
+      "mutation": "wrong_position",
+      "reason": "actual position label"
+    },
+    {
+      "mutation": "wrong_coordinate",
+      "reason": "('coordinate table', 3, 1, '65')"
+    },
+    {
+      "mutation": "wrong_quantity",
+      "reason": "('actual spec cell', 3, '1', '2')"
+    },
+    {
+      "mutation": "fake_solder_standard",
+      "reason": "unexpected specification row"
+    },
+    {
+      "mutation": "form2_wrong_count",
+      "reason": "FORM2_FIELD_8: '2'"
+    },
+    {
+      "mutation": "form2_org_placeholder",
+      "reason": "FORM2_FIELD_9: 'Учебный образец'"
+    }
+  ],
+  "repeat_pdf_spec_csv_byte_exact": true,
+  "step_sha256": "942bac14b11f710a39225dd41dca7a9d7a4853f668197a445717c0e9f551c7a6",
+  "pdf_sha256": "32ce33b595a570384c629849793cbc5bcc2483d836d96e714fff5c061e1df0ee",
+  "spec_sha256": "d78e720a3459cb5d2788924ee7eabd391464e7265e87dbc1327924e1ae2085de",
+  "requirements_sha256": "8f46a1ba0191771b6a220b7a64c80824c042eb02b60f0638edd8c6d2b1698a72",
+  "manufacturing_release_allowed": false,
+  "authority_schema_rebind": {
+    "prior_requirements_sha256": "0a8ad14ae7755c73c9684d330f9a20c842d820e85c1273e135b2dc658fcc07e7",
+    "new_requirements_sha256": "8f46a1ba0191771b6a220b7a64c80824c042eb02b60f0638edd8c6d2b1698a72",
+    "original_authority_fields_preserved": true,
+    "identity_fields": {
+      "designation": "СПУРВ.0302",
+      "revision": "01",
+      "manufacturing_release_allowed": false
+    },
+    "exact_previous_artifact_sha256": {
+      "specification.pdf": "d78e720a3459cb5d2788924ee7eabd391464e7265e87dbc1327924e1ae2085de",
+      "occurrences.csv": "036f743af10058c2bf45443bdf398ed7b1a8de9c693953a5af7661d40b2a24a7",
+      "specification.csv": "c5f10fee520c223a2f8615057468a2b68093dd7918539d8213616067a94cea16",
+      "SPURV-0302.pdf": "32ce33b595a570384c629849793cbc5bcc2483d836d96e714fff5c061e1df0ee",
+      "SPURV-0302.step": "942bac14b11f710a39225dd41dca7a9d7a4853f668197a445717c0e9f551c7a6"
+    },
+    "full_core_replay_pass": true,
+    "full_physical_replay_pass": true,
+    "glyph_replay_zero": true,
+    "normcheck_replay_no_flags": true,
+    "supersedes_zip_sha256": "ae529a3cabfa5a7da999d19bace0d3f7461234b77f42cb89708fa3427eedf393"
+  }
+}

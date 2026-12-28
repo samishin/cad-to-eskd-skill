@@ -1,0 +1,86 @@
+{
+  "schema": "spurv_dual_polygon_sleeve_live_v1",
+  "profile": "civil_dual_polygon_sleeve_live",
+  "source": "Авторское подтверждённое учебное задание LIVE-01",
+  "designation": "СПУРВ.LIVE.01",
+  "revision": "01",
+  "title": "Втулка двухпрофильная",
+  "material": "not_assigned",
+  "functional_scope": "educational_nonconjugate_polygon_profiles_no_normative_engagement",
+  "orientation": "axis_Z_lower_z0_outer_flat_positive_X",
+  "step_sha256": null,
+  "manufacturing_release_allowed": false,
+  "nominals": {
+    "outer_diameter": 88,
+    "flat_x": 39,
+    "length": 56,
+    "A_end": 20,
+    "B_start": 30,
+    "relief_diameter": 52,
+    "A_count": 6,
+    "A_phase": 5,
+    "A_outer_offset": 14,
+    "A_inner_offset": 7,
+    "A_outer_r": 23,
+    "A_inner_r": 18,
+    "B_count": 8,
+    "B_phase": 22,
+    "B_outer_offset": 12,
+    "B_outer_r": 24,
+    "B_inner_r": 17.5
+  },
+  "deviations": {
+    "outer_diameter": 0.1,
+    "flat_x": 0.1,
+    "length": 0.1,
+    "A_end": 0.1,
+    "B_start": 0.1,
+    "relief_diameter": 0.1,
+    "A_phase": 0.5,
+    "A_outer_offset": 0.5,
+    "A_inner_offset": 0.5,
+    "A_outer_r": 0.1,
+    "A_inner_r": 0.1,
+    "B_phase": 0.5,
+    "B_outer_offset": 0.5,
+    "B_outer_r": 0.1,
+    "B_inner_r": 0.1
+  },
+  "roughness": {
+    "belt_A": {
+      "state": "specified",
+      "source": "AUTHOR-LIVE-01",
+      "parameter": "Ra",
+      "value": 2.5,
+      "method": "not_set_by_designer"
+    },
+    "belt_B": {
+      "state": "specified",
+      "source": "AUTHOR-LIVE-01",
+      "parameter": "Ra",
+      "value": 1.6,
+      "method": "not_set_by_designer"
+    },
+    "relief": {
+      "state": "specified",
+      "source": "AUTHOR-LIVE-01",
+      "parameter": "Ra",
+      "value": 1.25,
+      "method": "not_set_by_designer"
+    },
+    "flat": {
+      "state": "specified",
+      "source": "AUTHOR-LIVE-01",
+      "parameter": "Ra",
+      "value": 3.2,
+      "method": "not_set_by_designer"
+    },
+    "remaining": {
+      "state": "specified",
+      "source": "AUTHOR-LIVE-01",
+      "parameter": "Ra",
+      "value": 6.3,
+      "method": "not_set_by_designer"
+    }
+  }
+}

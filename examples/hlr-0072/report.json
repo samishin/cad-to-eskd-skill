@@ -1,101 +1,207 @@
 {
-  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
-  "verified": {
-    "pdf_sha256": "b907a20061df584686e128affff2467fd461c0289544b10dde325ba97eb1dfe2",
-    "audit": "occt_hlr_and_raster_fixed_fixture",
-    "shape_signature": "asymmetric_bearing_cup_fixed_nominal_01",
-    "evidence": {
-      "full_HLR_sample_counts": [
-        930,
-        3010,
-        1371,
-        1114,
-        886
-      ],
-      "table_cells": 30,
-      "checked_crosses": 3,
-      "checked_dim_lines": 6,
-      "checked_roughness_leaders": 6,
-      "rear_visible_unhatched": true,
-      "geometry": {
-        "faces": 24,
-        "cylinders": [
-          [
-            4.0,
-            84.0,
-            12.0,
-            0.0,
-            14.0
-          ],
-          [
-            23.0,
-            43.0,
-            32.0,
-            14.0,
-            40.0
-          ],
-          [
-            4.0,
-            84.0,
-            52.0,
-            0.0,
-            14.0
-          ],
-          [
-            13.0,
-            43.0,
-            32.0,
-            0.8,
-            28.0
-          ],
-          [
-            18.0,
-            43.0,
-            32.0,
-            28.0,
-            40.0
-          ]
-        ],
-        "cones": [
-          [
-            44.999999999974314,
-            43.0,
-            32.0,
-            13.800000000012375,
-            0.0,
-            0.8
-          ]
-        ],
-        "slots_floor_bounds": [
-          [
-            8,
-            22,
-            8,
-            16,
-            10
-          ],
-          [
-            8,
-            26,
-            48,
-            56,
-            8
-          ]
-        ],
-        "volume_mm3": 102982.82895869891
-      }
-    }
-  },
+  "status": "educational_verified_only",
   "manufacturing_release_allowed": false,
-  "exact_pdf_repeat": true,
-  "historical_profile_report": {
-    "sha256": "d5422c5bbb7ba9bcb526ba65eae51b950682992008f3a8ab9deccb4188c446f4",
-    "pdf_sha256": "6d0f590adffd24ff0c9969492641c90edddc2b76b5d1d23f074ddd5787fe26f5",
-    "negative_cases_not_relabelled_current": true
+  "geometry": {
+    "faces": 24,
+    "cylinders": [
+      [
+        4.0,
+        84.0,
+        12.0,
+        0.0,
+        14.0
+      ],
+      [
+        23.0,
+        43.0,
+        32.0,
+        14.0,
+        40.0
+      ],
+      [
+        4.0,
+        84.0,
+        52.0,
+        0.0,
+        14.0
+      ],
+      [
+        13.0,
+        43.0,
+        32.0,
+        0.8,
+        28.0
+      ],
+      [
+        18.0,
+        43.0,
+        32.0,
+        28.0,
+        40.0
+      ]
+    ],
+    "cones": [
+      [
+        44.999999999974314,
+        43.0,
+        32.0,
+        13.800000000012375,
+        0.0,
+        0.8
+      ]
+    ],
+    "slots_floor_bounds": [
+      [
+        8,
+        22,
+        8,
+        16,
+        10
+      ],
+      [
+        8,
+        26,
+        48,
+        56,
+        8
+      ]
+    ],
+    "volume_mm3": 102982.82895869891
+  },
+  "pdf": {
+    "datum_orientation": {
+      "label": "А",
+      "contact_mm": [
+        509,
+        100
+      ],
+      "triangle_base_mm": [
+        [
+          507.3,
+          100
+        ],
+        [
+          510.7,
+          100
+        ]
+      ],
+      "apex_mm": [
+        509,
+        103.1
+      ],
+      "unchanged_nominal_height_mm": 3.1,
+      "unchanged_nominal_width_mm": 3.4,
+      "actual_support_segment_count": 1,
+      "actual_black_probes": 9,
+      "actual_white_probes": 2,
+      "scope": "only §6.4 orientation and addressed ink; dimensions not claimed appendix A conformity"
+    },
+    "full_HLR_sample_counts": [
+      930,
+      3010,
+      1371,
+      1114,
+      886
+    ],
+    "table_cells": 30,
+    "checked_crosses": 3,
+    "checked_dim_lines": 6,
+    "checked_roughness_leaders": 6,
+    "rear_visible_unhatched": true
+  },
+  "mutations_rejected": [
+    [
+      "boss_shift",
+      "cylinder address or depth"
+    ],
+    [
+      "counterbore_depth",
+      "cylinder address or depth"
+    ],
+    [
+      "slot_reversal",
+      "('floor address', (8, 22, 8, 16, 10, 10))"
+    ],
+    [
+      "slot_y_shift",
+      "('floor address', (8, 22, 8, 16, 10, 10))"
+    ],
+    [
+      "mount_shift",
+      "cylinder address or depth"
+    ],
+    [
+      "chamfer_missing",
+      "face count"
+    ],
+    [
+      "B_section_only",
+      "('full HLR missing or shifted', 3)"
+    ],
+    [
+      "reverse_cut_arrow",
+      "('arrow', (43, 226), (0, -1))"
+    ],
+    [
+      "wrong_fit",
+      "['⌀26+0,021']"
+    ],
+    [
+      "wrong_seat_ra",
+      "('label zone', (358, 45, 375, 54), 'Ra3,2', 'Ra1,6')"
+    ],
+    [
+      "wrong_depth",
+      "('label zone', (314, 180, 322, 192), '5±0,1', '4±0,1')"
+    ],
+    [
+      "swap_mount_fits",
+      "('label zone', (488, 213, 518, 225), '⌀8+0,2', '⌀8+0,015')"
+    ],
+    [
+      "swap_mount_ra",
+      "('label zone', (555, 180, 582, 194), 'Ra3,2', 'Ra1,6')"
+    ],
+    [
+      "wrong_table",
+      "('coordinate table', 5, 2, '47')"
+    ],
+    [
+      "general_unscaled",
+      "roughness short leg"
+    ],
+    [
+      "bracket_oversized",
+      "roughness short leg"
+    ],
+    [
+      "general_wrong_value",
+      "roughness parameter text"
+    ],
+    [
+      "rear edge masked",
+      "raster contour"
+    ],
+    [
+      "old planar datum apex to contour",
+      "planar datum must have triangle base on contour, apex toward frame"
+    ],
+    [
+      "physical datum base interior masked",
+      "physical datum triangle/support/stem masked"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "boss_shift": -1.1932570487260818e-09,
+    "counterbore_depth": 243.4734306520113,
+    "slot_reversal": 63.999999998821295,
+    "slot_y_shift": -1.2223608791828156e-09,
+    "mount_shift": -1.2223608791828156e-09,
+    "chamfer_missing": 26.67421602286049
   },
   "sha256": {
     "SPURV-0072.step": "aab8601d0c2c067a34a44984f894c4b46ead1fcc6caed2ade792d852f2642eb4",
-    "SPURV-0072.pdf": "b907a20061df584686e128affff2467fd461c0289544b10dde325ba97eb1dfe2",
+    "SPURV-0072.pdf": "684c45654b32941412ac447419aea684e496e82efa9ad2d349718375de95c953",
     "requirements.json": "3e0132d94d1a661213a2e18430d927e2d0220eacacaf3d9d44f9a03837f8a354"
   }
 }
