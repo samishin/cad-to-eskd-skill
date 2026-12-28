@@ -1,0 +1,391 @@
+{
+  "result": "pass",
+  "scope": "educational fragment only; not corpus sheet",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "holes": [
+      {
+        "id": "H1",
+        "type": 1,
+        "center_mm": [
+          25,
+          20
+        ],
+        "cylinders": [
+          {
+            "kind": "cyl",
+            "xy": [
+              25.0,
+              20.0
+            ],
+            "radius": 3.0,
+            "z_low": 0.0,
+            "z_high": 20.0
+          }
+        ],
+        "cones": []
+      },
+      {
+        "id": "H2",
+        "type": 2,
+        "center_mm": [
+          90,
+          20
+        ],
+        "cylinders": [
+          {
+            "kind": "cyl",
+            "xy": [
+              90.0,
+              20.0
+            ],
+            "radius": 4.0,
+            "z_low": 10.0,
+            "z_high": 20.0
+          }
+        ],
+        "cones": [
+          {
+            "kind": "cone",
+            "xy": [
+              90.0,
+              20.0
+            ],
+            "angle": 118.0000000000396,
+            "z_low": 7.596557523889777,
+            "z_high": 10.0,
+            "r_low": 3.100630863173137e-12,
+            "r_high": 4.0
+          }
+        ]
+      },
+      {
+        "id": "H3",
+        "type": 3,
+        "center_mm": [
+          25,
+          60
+        ],
+        "cylinders": [
+          {
+            "kind": "cyl",
+            "xy": [
+              25.0,
+              60.0
+            ],
+            "radius": 2.5,
+            "z_low": 0.0,
+            "z_high": 16.0
+          },
+          {
+            "kind": "cyl",
+            "xy": [
+              25.0,
+              60.0
+            ],
+            "radius": 5.0,
+            "z_low": 16.0,
+            "z_high": 20.0
+          }
+        ],
+        "cones": []
+      },
+      {
+        "id": "H4",
+        "type": 4,
+        "center_mm": [
+          90,
+          60
+        ],
+        "cylinders": [
+          {
+            "kind": "cyl",
+            "xy": [
+              90.0,
+              60.0
+            ],
+            "radius": 3.5,
+            "z_low": 0.0,
+            "z_high": 17.0
+          }
+        ],
+        "cones": [
+          {
+            "kind": "cone",
+            "xy": [
+              90.0,
+              60.0
+            ],
+            "angle": 89.99999999994863,
+            "z_low": 17.0,
+            "z_high": 20.0,
+            "r_low": 3.5000000000026903,
+            "r_high": 6.5
+          }
+        ]
+      }
+    ],
+    "solid_count": 1,
+    "volume_mm3": 189366.34519925443,
+    "analytical_volume_mm3": 189366.34519925484,
+    "material_void_probes": 242,
+    "actual_reimported": true
+  },
+  "pdf": {
+    "addressed_callouts": [
+      {
+        "id": "H1",
+        "text": "⌀6",
+        "axis_mm": [
+          110,
+          110
+        ],
+        "shelf_mm": [
+          [
+            70,
+            150
+          ],
+          [
+            25,
+            150
+          ]
+        ],
+        "actual_projected_radii_mm": [
+          3
+        ],
+        "raster_visible_glyphs": [
+          "⌀",
+          "6"
+        ]
+      },
+      {
+        "id": "H2",
+        "text": "⌀8×10",
+        "axis_mm": [
+          175,
+          110
+        ],
+        "shelf_mm": [
+          [
+            220,
+            150
+          ],
+          [
+            272,
+            150
+          ]
+        ],
+        "actual_projected_radii_mm": [
+          4
+        ],
+        "raster_visible_glyphs": [
+          "⌀",
+          "8",
+          "×",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "id": "H3",
+        "text": "⌀5/⌀10×4",
+        "axis_mm": [
+          110,
+          70
+        ],
+        "shelf_mm": [
+          [
+            70,
+            35
+          ],
+          [
+            25,
+            35
+          ]
+        ],
+        "actual_projected_radii_mm": [
+          2.5,
+          5
+        ],
+        "raster_visible_glyphs": [
+          "⌀",
+          "5",
+          "/",
+          "⌀",
+          "1",
+          "0",
+          "×",
+          "4"
+        ]
+      },
+      {
+        "id": "H4",
+        "text": "⌀7/⌀13×90°",
+        "axis_mm": [
+          175,
+          70
+        ],
+        "shelf_mm": [
+          [
+            220,
+            35
+          ],
+          [
+            272,
+            35
+          ]
+        ],
+        "actual_projected_radii_mm": [
+          3.5,
+          6.5
+        ],
+        "raster_visible_glyphs": [
+          "⌀",
+          "7",
+          "/",
+          "⌀",
+          "1",
+          "3",
+          "×",
+          "9",
+          "0",
+          "°"
+        ]
+      }
+    ],
+    "visible_HLR_circles": 6,
+    "axis_dots": 4,
+    "applicability": "§2: no longitudinal axial sections; top projection only",
+    "manufacturing_release_allowed": false
+  },
+  "negative_count": 20,
+  "negative": [
+    {
+      "case": "STEP:move_axis",
+      "rejected": true,
+      "reason": "('addressed surface count', 'H2', [], [])",
+      "sha256": "56377d6019fe859ab5dd2b686bbee45c96b675ef821004b747024382fb30ef54"
+    },
+    {
+      "case": "STEP:swap_holes",
+      "rejected": true,
+      "reason": "('addressed surface count', 'H1', [{'kind': 'cyl', 'xy': (25.0, 20.0), 'radius': 4.0, 'z_low': 10.0, 'z_high': 20.0}], [{'kind': 'cone', 'xy': (25.0, 20.0), 'angle': 118.0000000000396, 'z_low': 7.596557523889777, 'z_high",
+      "sha256": "0f95cec55fcc7aea7d74f604cb91212fe4108ac42378975d883f877122e57811"
+    },
+    {
+      "case": "STEP:wrong_cb_d",
+      "rejected": true,
+      "reason": "('actual cylinder', 'H3', {'kind': 'cyl', 'xy': (25.0, 60.0), 'radius': 5.5, 'z_low': 16.0, 'z_high': 20.0}, (5.0, 16, 20))",
+      "sha256": "f89daad3d984a334cc7acf7f6908544b23ab937c61a8691e7b2b77a20ea947a7"
+    },
+    {
+      "case": "STEP:wrong_cb_depth",
+      "rejected": true,
+      "reason": "('actual cylinder', 'H3', {'kind': 'cyl', 'xy': (25.0, 60.0), 'radius': 2.5, 'z_low': 0.0, 'z_high': 15.0}, (2.5, 0, 16))",
+      "sha256": "0385316b3ee9e4596b4bbed812ed76174715fd2d3edc2c7df4d05164bbab36c8"
+    },
+    {
+      "case": "STEP:wrong_cs_angle",
+      "rejected": true,
+      "reason": "('actual cylinder', 'H4', {'kind': 'cyl', 'xy': (90.0, 60.0), 'radius': 3.5, 'z_low': 0.0, 'z_high': 17.482701106468}, (3.5, 0, 17.0))",
+      "sha256": "39fc19f0f1381b52959d1f0426bb279d85cd71218bb2139cd8776ac4f7b51f8d"
+    },
+    {
+      "case": "STEP:wrong_blind_cyl",
+      "rejected": true,
+      "reason": "('actual cylinder', 'H2', {'kind': 'cyl', 'xy': (90.0, 20.0), 'radius': 4.0, 'z_low': 9.0, 'z_high': 20.0}, (4.0, 10, 20))",
+      "sha256": "59e7aacb26e6e2ca8987580de77b0e720a3e5187f60853baeacaf249edc8c223"
+    },
+    {
+      "case": "STEP:wrong_blind_tip",
+      "rejected": true,
+      "reason": "('actual cone', 'H2', {'kind': 'cone', 'xy': (90.0, 20.0), 'angle': 99.99999999998113, 'z_low': 6.643601475289573, 'z_high': 10.0, 'r_low': 2.184918912462308e-13, 'r_high': 4.0}, (118, 7.596557523889759, 10, 0, 4.0))",
+      "sha256": "4c8f12d7ad5ec803784b24d73cdc89f5e1549a250aff056ecff8bbfc4d1b0375"
+    },
+    {
+      "case": "STEP:extra_hole",
+      "rejected": true,
+      "reason": "unassigned hole surface",
+      "sha256": "30df3172e12b1d0a605a76df36ed3cb3f6ef8b90b07740bb9b4b87ac467f1d95"
+    },
+    {
+      "case": "PDF:swap_labels",
+      "rejected": true,
+      "reason": "('addressed shelf text', 'H1', '⌀6')",
+      "sha256": "71e3e808cc4dadbd5ae9c6843a8cc469998cd41f97ed242650375bde23e92ca4"
+    },
+    {
+      "case": "PDF:wrong_blind_apex",
+      "rejected": true,
+      "reason": "('addressed shelf text', 'H2', '⌀8×10')",
+      "sha256": "111e3c85bebe598e59db90508438ccc1b54433c8446f9368e47e776ea9b219bd"
+    },
+    {
+      "case": "PDF:wrong_cb_depth",
+      "rejected": true,
+      "reason": "('addressed shelf text', 'H3', '⌀5/⌀10×4')",
+      "sha256": "7f8441713c1c02af351f2f595c27e5d9b7cf42625fa6cb1405ba11c8e1e861bf"
+    },
+    {
+      "case": "PDF:wrong_angle",
+      "rejected": true,
+      "reason": "('addressed shelf text', 'H4', '⌀7/⌀13×90°')",
+      "sha256": "f0c6ef01458a7eaa1ddc0f13106a698220c1468503db4f86bf578aadbc60b09f"
+    },
+    {
+      "case": "PDF:wrong_cs_depth_instead_angle",
+      "rejected": true,
+      "reason": "('addressed shelf text', 'H4', '⌀7/⌀13×90°')",
+      "sha256": "9bc1d2f6fa043c76be4825d9c087d17c9de653160ef85b6db4237ed4629ac805"
+    },
+    {
+      "case": "PDF:wrong_separator",
+      "rejected": true,
+      "reason": "('addressed shelf text', 'H3', '⌀5/⌀10×4')",
+      "sha256": "36d803e7e583598df1202986b7d9d262426efd8c26baa3b9e6ee951617cbc4db"
+    },
+    {
+      "case": "PDF:edge_not_axis",
+      "rejected": true,
+      "reason": "axis dot not present",
+      "sha256": "0cc75f191bbe30913a85b56933909b2515354b36a8d99a9f15f56ee3020fcab0"
+    },
+    {
+      "case": "PDF:missing_dot",
+      "rejected": true,
+      "reason": "axis dot not present",
+      "sha256": "489b9cb6f8aab806c16fed6eecda808d316a7290c5cef1890e5892e6c98a212e"
+    },
+    {
+      "case": "PDF:masked_label",
+      "rejected": true,
+      "reason": "('glyph masked', 'H1', '⌀')",
+      "sha256": "5ab8a1280adfade642aa15f973883ac77b6db99490418104097ff709325f0b0b"
+    },
+    {
+      "case": "PDF:masked_leader",
+      "rejected": true,
+      "reason": "('leader masked', 'H1')",
+      "sha256": "cae81dab0a4d58d42c29a3ef908b9e7b868f3ce40d62b85ecf21de4f57d8b7a7"
+    },
+    {
+      "case": "PDF:masked_dot",
+      "rejected": true,
+      "reason": "axis dot hidden",
+      "sha256": "57ac360aa68c04b09e2c6120c900c41e426901b4143175cc901fa29c30eadc3b"
+    },
+    {
+      "case": "PDF:masked_circle",
+      "rejected": true,
+      "reason": "masked circle",
+      "sha256": "87f673f3db0417757f962973c5e60b651f0c5fc69d22be6aca59bd803c9df0f2"
+    }
+  ],
+  "deterministic_pdf": true,
+  "step_repeat_except_timestamp": true,
+  "sha256": {
+    "educational.step": "9f4d95a55f40fd5ba14f870a498abef9f6056265602f6021dbb99fb248f3ef1b",
+    "educational.pdf": "c92c4387333ebe5433b53e4010227a4d15ecd491f4722fad85a543cf722a0734",
+    "requirements.json": "736b6edd2800b7fc5ebf3ab8592cc9d099ac2cfe07cf99c33eea2ebccf6c428d"
+  }
+}

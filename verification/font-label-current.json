@@ -9528,7 +9528,7 @@
     },
     {
       "id": "СПУРВ.0186",
-      "pdf_sha256": "2301a1a94cae927db63c512cf5c55073b8fbf242af033c4c6bf00feb695827e1",
+      "pdf_sha256": "957bab0d0f846fb091dc348fede095ef7e87c68330f9e612c2ba6a755dc3889a",
       "labels": [
         {
           "page": 1,
@@ -10074,12 +10074,112 @@
           "scope": "physical embedded glyph outline from text trace; selected local letter raster ink separately; numerical screen threshold is internal, not ЕСКД tolerance"
         }
       ]
+    },
+    {
+      "id": "СПУРВ.0218",
+      "pdf_sha256": "dc00fd86a1e8ede8e08ffbfdc27c2f2b76697a4871c56231ffbf3b10ff82a867",
+      "labels": [
+        {
+          "page": 1,
+          "label": "А–А",
+          "bbox_mm": [
+            662.402,
+            81.45,
+            677.601,
+            90.944
+          ],
+          "letter_dark_pixels": [
+            1273,
+            1293
+          ],
+          "selected_letter_ink_visible": true,
+          "label_outline_h_mm": 7.013907403488539,
+          "median_dimension_digit_outline_h_mm": 3.5000000592424634,
+          "dimension_samples": 16,
+          "ratio": 2.003973509933775,
+          "classification": "selected_ratio_screen_ok",
+          "table_reference_witness": null,
+          "scope": "physical embedded glyph outline from text trace; selected local letter raster ink separately; numerical screen threshold is internal, not ЕСКД tolerance"
+        },
+        {
+          "page": 1,
+          "label": "Б–Б",
+          "bbox_mm": [
+            680.889,
+            246.45,
+            695.116,
+            255.944
+          ],
+          "letter_dark_pixels": [
+            1323,
+            1320
+          ],
+          "selected_letter_ink_visible": true,
+          "label_outline_h_mm": 6.9768213101455725,
+          "median_dimension_digit_outline_h_mm": 3.5000000592424634,
+          "dimension_samples": 16,
+          "ratio": 1.9933774834437086,
+          "classification": "selected_ratio_screen_ok",
+          "table_reference_witness": null,
+          "scope": "physical embedded glyph outline from text trace; selected local letter raster ink separately; numerical screen threshold is internal, not ЕСКД tolerance"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0219",
+      "pdf_sha256": "4f0d0423321d836d596b0b16be1e8ae15e3349f08d917fda4ce7efcd7ddbcee2",
+      "labels": [
+        {
+          "page": 1,
+          "label": "А-А",
+          "bbox_mm": [
+            392.557,
+            22.45,
+            407.443,
+            31.944
+          ],
+          "letter_dark_pixels": [
+            1273,
+            1290
+          ],
+          "selected_letter_ink_visible": true,
+          "label_outline_h_mm": 7.013907403488539,
+          "median_dimension_digit_outline_h_mm": null,
+          "dimension_samples": 2,
+          "ratio": null,
+          "classification": "unknown_embedded_metrics_or_sample",
+          "table_reference_witness": null,
+          "scope": "physical embedded glyph outline from text trace; selected local letter raster ink separately; numerical screen threshold is internal, not ЕСКД tolerance"
+        },
+        {
+          "page": 1,
+          "label": "Б-Б",
+          "bbox_mm": [
+            413.044,
+            135.45,
+            426.958,
+            144.944
+          ],
+          "letter_dark_pixels": [
+            1323,
+            1340
+          ],
+          "selected_letter_ink_visible": true,
+          "label_outline_h_mm": 6.9768213101455725,
+          "median_dimension_digit_outline_h_mm": null,
+          "dimension_samples": 2,
+          "ratio": null,
+          "classification": "unknown_embedded_metrics_or_sample",
+          "table_reference_witness": null,
+          "scope": "physical embedded glyph outline from text trace; selected local letter raster ink separately; numerical screen threshold is internal, not ЕСКД tolerance"
+        }
+      ]
     }
   ],
   "counts": {
-    "unknown_embedded_metrics_or_sample": 45,
+    "unknown_embedded_metrics_or_sample": 47,
     "requires_font_review": 2,
-    "selected_ratio_screen_ok": 330,
+    "selected_ratio_screen_ok": 332,
     "confirmed_table_reference_not_image_label": 15
   }
 }

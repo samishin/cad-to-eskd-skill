@@ -971,6 +971,16 @@
       "id": "СПУРВ.0217",
       "code": "EMPTY_9",
       "detail": "Required graph empty in expected cell"
+    },
+    {
+      "id": "СПУРВ.0218",
+      "code": "EMPTY_9",
+      "detail": "Required graph empty in expected cell"
+    },
+    {
+      "id": "СПУРВ.0219",
+      "code": "EMPTY_9",
+      "detail": "Required graph empty in expected cell"
     }
   ],
   "unknown_manufacturing_requisites": [
@@ -982,17 +992,17 @@
   "errors": [],
   "registry": {
     "status": "CURRENT_BYTES",
-    "registered_count": 187,
-    "registry_sha256": "bfdc1c31af9d6009ab3ad951d62ae198124bd7ccc71ad0f64410e1027c7a8d19",
-    "input_snapshot_sha256": "de53a7704fec5af076b093350bc1cead652465675d59f3b017a5650ace6c3a9b",
-    "files_checked": 749
+    "registered_count": 189,
+    "registry_sha256": "0db7bd362d534eb334f0297f1940ff07db700079ded3fe29aa9db2ebb871e6ad",
+    "input_snapshot_sha256": "903a7a8e41720ea7ca62cd0d01f4fa816c5665f48fd2e54903dc64d10de9dd0c",
+    "files_checked": 757
   },
   "corpus": {
     "status": "CURRENT_ALL_PASSED",
-    "registered_count": 187,
-    "verified_training_sheets": 187,
+    "registered_count": 189,
+    "verified_training_sheets": 189,
     "target": 500,
-    "report_sha256": "a8ec5848a2db89a87bd7df4226022e29aafc410f6390e3db11d89d492ec610fc",
+    "report_sha256": "1619bc495616baa6999859aaa7892c052fa921e1ef390b5fdf8bbebfac9ada09",
     "blocked_profiles": [],
     "text_flags": {},
     "text_flag_count": 0,
@@ -1000,23 +1010,23 @@
     "input_binding_unknown_ids": [],
     "parallel_snapshot_current": true,
     "complete_normative_review": false,
-    "reported_profile_pass_count": 187,
-    "matched_pdf_profile_pass_count": 187,
+    "reported_profile_pass_count": 189,
+    "matched_pdf_profile_pass_count": 189,
     "input_binding_status": "CURRENT_PARALLEL_SNAPSHOT",
-    "remaining_to_target": 313
+    "remaining_to_target": 311
   },
   "stamp_screen": {
     "status": "CURRENT_SCREEN_ONLY",
-    "sha256": "a7c4e950d3828f243121fd534cb5fc8622522f87634e6f6c9c5bf833caacd3ff",
-    "error_count": 186,
-    "review_count": 324,
+    "sha256": "415ca9033e6eea495924aca8b81f4c39073b91ae1f98bc9f6f244c8b581e1c5f",
+    "error_count": 188,
+    "review_count": 329,
     "confirmed_blockers_by_code": {
-      "EMPTY_9": 186
+      "EMPTY_9": 188
     },
     "unknown_or_review_by_code": {
-      "MATERIAL_AUTHORITY_UNKNOWN": 37,
-      "RELEASE_REQUISITES_UNVERIFIED": 187,
-      "MASS_CONTEXT_UNKNOWN": 94,
+      "MATERIAL_AUTHORITY_UNKNOWN": 38,
+      "RELEASE_REQUISITES_UNVERIFIED": 189,
+      "MASS_CONTEXT_UNKNOWN": 96,
       "GRID_MISSING": 1,
       "LEGACY_MATERIAL_PRESENT": 1,
       "EMPTY_8": 1,
@@ -1952,6 +1962,16 @@
       },
       {
         "id": "СПУРВ.0217",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0218",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0219",
         "code": "EMPTY_9",
         "detail": "Required graph empty in expected cell"
       }
@@ -3587,6 +3607,31 @@
         "id": "СПУРВ.0217",
         "code": "MASS_CONTEXT_UNKNOWN",
         "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0218",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0218",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0219",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0219",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0219",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
       }
     ],
     "release_checked": false
@@ -3748,26 +3793,26 @@
   "roughness_screen": {
     "status": "CURRENT_SCREEN_ONLY",
     "counts": {
-      "UNKNOWN_NO_PRINTED_RA_CANDIDATE": 72,
+      "UNKNOWN_NO_PRINTED_RA_CANDIDATE": 73,
       "REVIEW_AMBIGUOUS_GENERAL_SYMBOL": 7,
       "REVIEW_LOCAL_WITNESS_NOT_IDENTIFIED": 14,
-      "WITNESS_SHARED_STYLE_RATIO": 57,
+      "WITNESS_SHARED_STYLE_RATIO": 58,
       "REVIEW_GENERAL_OR_BRACKET_RATIO": 36,
       "REVIEW_PROCESS_SPECIFIC_SYMBOL": 1
     },
     "review_count": 58,
-    "unknown_count": 72,
-    "pdf_count": 187,
-    "report_sha256": "4ac0aa846e8d3319fa9a51356fae9cfa8e14b0a400ae1fbbc90a6ded5f15b696",
+    "unknown_count": 73,
+    "pdf_count": 189,
+    "report_sha256": "2e5ca25ee2ae196b15f46194177eda3852e47488f51f86d2674847e964b38354",
     "scope": "paper-space screen, not proof of general finish authority or normative acceptance",
     "manufacturing_release_allowed": false
   },
   "diversity_screen": {
     "status": "CURRENT_SCREEN_ONLY",
-    "observed": 187,
+    "observed": 189,
     "unknown": 0,
     "candidate_pairs": [],
-    "report_sha256": "7bc4fb14f248f5ab5cb0e173571f65b521ffbd0545d9efc1b042e472d35c69ea",
+    "report_sha256": "fbeeff430f547248f6f957305bb9136475fe062fffb38187f3b7559ede4e620c",
     "scope": "near-duplicate intrinsic signature screen, not proof of distinct functional designs; review candidates and unknown separately",
     "manufacturing_release_allowed": false
   },

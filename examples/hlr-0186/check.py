@@ -123,6 +123,18 @@ def check_pdf(path,s,geo):
    if k in (2,3):
     for loop in closed_loops(geo[k]['section']):
      for a,b in zip(loop,loop[1:]):assert exact(fn(a),fn(b),.6),'section intersection boundary'
+  # Independent exact-address witness for the A-A bore label. Use the
+  # actual PDF text extent and original untrimmed phase as references.
+  _,bb=mark('⌀20±0,2',483,119,3.5)
+  aa_axis=sorted(tuple(sorted((a[1],b[1]))) for (a,b),wd in lines
+      if abs(wd-.2)<.01 and max(abs(a[0]-483),abs(b[0]-483))<.035
+      and min(a[1],b[1])>=66.95 and max(a[1],b[1])<=120.05)
+  assert aa_axis and aa_axis[-1][1]<=bb[1]-.20,'A-A axis intersects bore dimension field'
+  from centerlines import center_segments
+  original=[(a[1],b[1]) for a,b in center_segments((483,67),(483,120),anchors=[(483,69),(483,110)])]
+  assert len(aa_axis)==len(original),'A-A excess axis removal'
+  assert all(max(abs(a-x),abs(b-y))<.03 for (a,b),(x,y) in zip(aa_axis[:-1],original[:-1])),'A-A axis phase changed'
+  assert abs(aa_axis[-1][0]-original[-1][0])<.03 and aa_axis[-1][1]>bb[1]-.45,'A-A excess axis removal'
   # Actual centre-line of the auxiliary bottom view: exact endpoint and rhythmic strokes.
   axis=[]
   for (a,b),wd in lines:
@@ -149,7 +161,7 @@ def check_pdf(path,s,geo):
   h=(540,26);a=(540-5.25/math.sqrt(3),26-5.25);b=(540+10.5/math.sqrt(3),15.5);c=(582,15.5)
   assert exact(a,h,.45) and exact(h,b,.45) and exact(b,c,.45),'general Ra physical symbol'
   assert not any(t in ('(',')') and box[0]>520 and box[1]<40 for t,box,z in traces),'no exception bracket'
-  return {'form1':stamp,'view_segments':counts,'analytic_arc_max_errors_paper_mm':errs,'hatch_pixels':hatchink,'section_and_aux_label_height_mm':7,'general_ra':'3,2','addressed_table_cells':25,'technical_requirements_physical_boxes_mm':tt_boxes,'aux_centerline_intervals_mm':axis}
+  return {'form1':stamp,'view_segments':counts,'analytic_arc_max_errors_paper_mm':errs,'hatch_pixels':hatchink,'section_and_aux_label_height_mm':7,'general_ra':'3,2','addressed_table_cells':25,'technical_requirements_physical_boxes_mm':tt_boxes,'aux_centerline_intervals_mm':axis,'aa_axis_end_mm':aa_axis[-1][1]}
 def main(heavy=False):
  s,a,v=check_model(ROOT/'SPURV-0186.step');b=check_pdf(ROOT/'SPURV-0186.pdf',s,v)
  report={'status':'pass','step':sha(ROOT/'SPURV-0186.step'),'pdf':sha(ROOT/'SPURV-0186.pdf'),'requirements':sha(ROOT/'requirements.json'),'cad':a,'pdf_proof':b,'manufacturing_release_allowed':False,'complete_normative_review':False}
@@ -157,7 +169,7 @@ def main(heavy=False):
   neg={}
   with tempfile.TemporaryDirectory() as td:
    td=Path(td);repeat=td/'repeat.pdf';render(ROOT/'SPURV-0186.step',repeat);assert sha(repeat)==report['pdf'];report['repeat_pdf_exact']=True
-   for k in ('length','radius','boss_d','bore','cb','boss_height','base_t','groove_inner','groove_outer','cbdepth','gdepth','h1x','h1d','h2y','h2d','h3x','h3d','sx','sy','slot','swap_holes','slot_tag','swap_groove','boss_x','ga','small_A','wrong_B','omit_hatch','rough_value','rough_scale','tt_old','axis_old','tt_missing'):
+   for k in ('length','radius','boss_d','bore','cb','boss_height','base_t','groove_inner','groove_outer','cbdepth','gdepth','h1x','h1d','h2y','h2d','h3x','h3d','sx','sy','slot','swap_holes','slot_tag','swap_groove','boss_x','ga','small_A','wrong_B','omit_hatch','rough_value','rough_scale','tt_old','axis_old','tt_missing','bore_axis_restore','bore_axis_excess'):
     q=td/(k+'.pdf');render(ROOT/'SPURV-0186.step',q,k)
     try:check_pdf(q,s,v)
     except AssertionError as e:neg['PDF:'+k]=str(e)
@@ -167,6 +179,6 @@ def main(heavy=False):
     try:check_model(q)
     except AssertionError as e:neg['STEP:'+k]=str(e)
     else:raise AssertionError(('accepted wrong STEP',k))
-  report['negative_cases']=neg;assert len(neg)==61
+  report['negative_cases']=neg;assert len(neg)==63
  print(json.dumps(report,ensure_ascii=False,indent=2,default=str))
 if __name__=='__main__':main('--heavy' in sys.argv)

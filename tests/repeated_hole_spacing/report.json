@@ -1,0 +1,130 @@
+{
+  "status": "pass",
+  "positive": {
+    "hole_centers_model": [
+      [
+        16,
+        20,
+        3.0
+      ],
+      [
+        30,
+        20,
+        3.0
+      ],
+      [
+        44,
+        20,
+        3.0
+      ],
+      [
+        58,
+        20,
+        3.0
+      ],
+      [
+        72,
+        20,
+        3.0
+      ]
+    ],
+    "interval_count": 4,
+    "pitch_mm": 14,
+    "span_mm": 56,
+    "labels": [
+      {
+        "label": "5 отв. ⌀6",
+        "address_mm": [
+          145,
+          28
+        ]
+      },
+      {
+        "label": "14",
+        "address_mm": [
+          63.0,
+          105.4
+        ]
+      },
+      {
+        "label": "4×14=56",
+        "address_mm": [
+          84.0,
+          118.4
+        ]
+      },
+      {
+        "label": "16",
+        "address_mm": [
+          48.0,
+          118.4
+        ]
+      }
+    ],
+    "release_allowed": false
+  },
+  "negative": [
+    {
+      "mutation": "wrong_count",
+      "reason": "missing, duplicated or wrong label 5 отв. ⌀6"
+    },
+    {
+      "mutation": "missing_count",
+      "reason": "missing, duplicated or wrong label 5 отв. ⌀6"
+    },
+    {
+      "mutation": "wrong_target",
+      "reason": "count leader address or shelf"
+    },
+    {
+      "mutation": "missing_leader",
+      "reason": "count leader address or shelf"
+    },
+    {
+      "mutation": "wrong_pitch",
+      "reason": "missing, duplicated or wrong label 14"
+    },
+    {
+      "mutation": "missing_span",
+      "reason": "dimension line endpoint binding"
+    },
+    {
+      "mutation": "wrong_span_endpoint",
+      "reason": "dimension line endpoint binding"
+    },
+    {
+      "mutation": "count_as_intervals",
+      "reason": "missing, duplicated or wrong label 4×14=56"
+    },
+    {
+      "mutation": "wrong_span",
+      "reason": "missing, duplicated or wrong label 4×14=56"
+    },
+    {
+      "mutation": "extra",
+      "reason": "hole quantity/addresses/pitch/radius"
+    },
+    {
+      "mutation": "missing",
+      "reason": "hole quantity/addresses/pitch/radius"
+    },
+    {
+      "mutation": "shift",
+      "reason": "hole quantity/addresses/pitch/radius"
+    },
+    {
+      "mutation": "off_row",
+      "reason": "hole quantity/addresses/pitch/radius"
+    },
+    {
+      "mutation": "radius",
+      "reason": "hole quantity/addresses/pitch/radius"
+    }
+  ],
+  "exact_pdf_repeat": true,
+  "step_sha256": "4ad83b20fe9e74cc7a074d42be46f54484038e8229c270feccc1e3e7de96f23f",
+  "pdf_sha256": "175c4a833fcdd2a19598d117b11ca58b62e9757b5bc7ae7d9a0b300af766479a",
+  "requirements_sha256": "31184e95fbab4088af6f0d46bf5244cff6facc696814a22c7e7a50a0b02a4e91",
+  "corpus_increment": 0,
+  "manufacturing_release_allowed": false
+}

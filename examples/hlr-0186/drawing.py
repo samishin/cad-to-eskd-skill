@@ -67,7 +67,13 @@ def render(step,pdf,mutation=None):
  for ang,tag,bend,end in ((35,'К1',(228,208),(246,208)),(125,'К2',(153,203),(168,203))):
   tip=T(polar(14,-3,18,ang));s.leader(tip,bend,end,w('swap_groove',tag,'К2' if tag=='К1' else 'К1'))
  # Section A-A through the offset circular axis: diameters and independent heights.
- s.center((483,43),(483,57));s.center((483,67),(483,120),anchors=[(483,69),(483,110)])
+ s.center((483,43),(483,57))
+ # Preserve longitudinal stroke phase; trim only the final stroke near
+ # bore size ⌀20±0,2 (ГОСТ 2.307-2011, п.5.31).
+ from centerlines import center_segments
+ end=120 if mutation=='bore_axis_restore' else 114 if mutation=='bore_axis_excess' else 117.8
+ for p,q in center_segments((483,67),(483,120),anchors=[(483,69),(483,110)]):
+  if p[1]<end:s.line(p,(483,min(q[1],end)),.2)
  s.hd(437,529,43,58,58,w('boss_d','⌀46±0,2','⌀48±0,2'))
  s.hd(463,503,123,110,110,w('bore','⌀20±0,2','⌀22±0,2'))
  s.vd(580,58,86,529,529,w('boss_height','14±0,1','15±0,1'));s.vd(580,86,110,567,567,w('base_t','12±0,2','13±0,2'))

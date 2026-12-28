@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "scope": "selected actual BRep near-duplicate screen; not proof of distinct functional designs; unknown imports not passes",
-  "manifest_sha256": "bfdc1c31af9d6009ab3ad951d62ae198124bd7ccc71ad0f64410e1027c7a8d19",
-  "registered": 187,
-  "observed": 187,
+  "manifest_sha256": "0db7bd362d534eb334f0297f1940ff07db700079ded3fe29aa9db2ebb871e6ad",
+  "registered": 189,
+  "observed": 189,
   "unknown": 0,
   "candidate_pairs": [],
   "manufacturing_release_allowed": false,
@@ -12889,6 +12889,82 @@
       ]
     },
     {
+      "id": "СПУРВ.0219",
+      "profile": "blind_measuring_cup_flange_flat_partial_90_degree_internal_groove",
+      "cad_sha256": "a4ecdee3c8694f15e285a0d85d42731ee51f30872481cc23685ceca2e74ef573",
+      "status": "observed",
+      "signature": [
+        {
+          "volume_mm3": 86922.46656241208,
+          "face_area_by_type_mm2": [
+            [
+              "CONE",
+              191.04396634082036
+            ],
+            [
+              "CONE",
+              262.1300933513629
+            ],
+            [
+              "CYLINDER",
+              188.49555921540002
+            ],
+            [
+              "CYLINDER",
+              1666.87527743696
+            ],
+            [
+              "CYLINDER",
+              3925.4200206604273
+            ],
+            [
+              "CYLINDER",
+              6220.3534541082
+            ],
+            [
+              "PLANE",
+              15.00000000000254
+            ],
+            [
+              "PLANE",
+              15.000000000002558
+            ],
+            [
+              "PLANE",
+              106.02875205875961
+            ],
+            [
+              "PLANE",
+              106.02875205875961
+            ],
+            [
+              "PLANE",
+              236.778377391112
+            ],
+            [
+              "PLANE",
+              1121.548577331556
+            ],
+            [
+              "PLANE",
+              1385.4423602330985
+            ],
+            [
+              "PLANE",
+              1649.3480962254757
+            ],
+            [
+              "PLANE",
+              4476.781484456289
+            ]
+          ],
+          "edge_count": 31,
+          "vertex_count": 20,
+          "face_count": 15
+        }
+      ]
+    },
+    {
       "id": "СПУРВ.0010",
       "profile": "native_shaft",
       "cad_sha256": "9503d3cccc1d259a0e4f8cc33eeb4507d03fa77c884770fc28d5adc68cf47ef4",
@@ -24689,6 +24765,98 @@
           "edge_count": 71,
           "vertex_count": 46,
           "face_count": 32
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0218",
+      "profile": "crossed_separate_v_and_round_bottom_groove_stepped_inspection_rail",
+      "cad_sha256": "3c34e275e08b00cf99e2f411bcd347cc8dca5caa962ac25399f12a6fda0fa35a",
+      "status": "observed",
+      "signature": [
+        {
+          "volume_mm3": 215539.24415332839,
+          "face_area_by_type_mm2": [
+            [
+              "CONE",
+              131.943128764452
+            ],
+            [
+              "CYLINDER",
+              78.53981633974999
+            ],
+            [
+              "CYLINDER",
+              1055.575131606101
+            ],
+            [
+              "CYLINDER",
+              1583.362697408856
+            ],
+            [
+              "PLANE",
+              149.99999999999997
+            ],
+            [
+              "PLANE",
+              149.99999999999997
+            ],
+            [
+              "PLANE",
+              339.2699081698724
+            ],
+            [
+              "PLANE",
+              720.0
+            ],
+            [
+              "PLANE",
+              720.0
+            ],
+            [
+              "PLANE",
+              960.0
+            ],
+            [
+              "PLANE",
+              1697.0562748477141
+            ],
+            [
+              "PLANE",
+              1697.0562748477141
+            ],
+            [
+              "PLANE",
+              1770.9026644707674
+            ],
+            [
+              "PLANE",
+              1834.0
+            ],
+            [
+              "PLANE",
+              2231.9999999999995
+            ],
+            [
+              "PLANE",
+              2803.03097998705
+            ],
+            [
+              "PLANE",
+              3763.03097998705
+            ],
+            [
+              "PLANE",
+              4460.730091830128
+            ],
+            [
+              "PLANE",
+              5400.0
+            ]
+          ],
+          "edge_count": 49,
+          "vertex_count": 33,
+          "face_count": 19
         }
       ]
     }
