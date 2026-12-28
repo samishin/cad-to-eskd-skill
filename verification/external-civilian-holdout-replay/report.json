@@ -1,0 +1,102 @@
+{
+  "status": "ACTUAL_SOURCE_SPECIFIC_REPLAY_PASS",
+  "source_originals_verified": 18,
+  "environment": {
+    "freecad": "1.0.0",
+    "python": "3.12.16",
+    "pymupdf": "1.26.6",
+    "poppler": "25.03.0"
+  },
+  "source_scope": "pinned external civilian sources; private diagnostics only; not training, not certification or ESKD release",
+  "result": {
+    "openframe": {
+      "pair_cases": 4,
+      "selected_match": 2,
+      "manual_review": 2,
+      "baseplate_check": "passed"
+    },
+    "cubemate": {
+      "pair_cases": 4,
+      "selected_match": 2,
+      "manual_review": 2,
+      "logic_cases": 2,
+      "all_logic_manual_review": true,
+      "bom_selected_checks": "passed",
+      "full_assembly_step_compared": false,
+      "eskd_specification_verified": false
+    },
+    "4pi": {
+      "cases": 8,
+      "selected_match": 2,
+      "selected_mismatch": 6,
+      "thread_conformance": "not_verified",
+      "revision_pairing": "not_verified"
+    },
+    "urj": {
+      "cases": 6,
+      "selected_nominal_pattern_match": 2,
+      "count_mismatch": 2,
+      "address_mismatch": 2,
+      "three_hole_annotation_scope": "manual_review",
+      "revision_pairing": "unconfirmed"
+    }
+  },
+  "training_sheets_added": 0,
+  "manufacturing_release_allowed": false,
+  "full_corpus_verification": false,
+  "local_report_sha256": {
+    "4pi.json": "709869ce00aa085f1727dda353fa92115ecd6a6ee22b67002955b72557e9151e",
+    "cubemate-bom.json": "bc74d0c70886e39afe306c96c411849d90072f873b3764bed2255163c83d0912",
+    "cubemate.json": "a6e4433456b213ed4bb0121154314838bb59ea68c0d39a6d56f3193561c2aae4",
+    "openframe.json": "29fa381dd4d3166358fbae33d6ac39b6c0826f2ea40aea89101b214c8589e465",
+    "urj.json": "c4b06a11d7c555a8bccc8fc6d53d447c280b2c1d1e52b60c348faa8f6383f140"
+  },
+  "stderr_all_empty": true,
+  "commands": [
+    {
+      "cwd": "external/openframe",
+      "argv": [
+        "python",
+        "<skill>/research/external-civilian-holdout/openframe/check.py"
+      ]
+    },
+    {
+      "cwd": "external/cubemate",
+      "argv": [
+        "python",
+        "<skill>/research/external-civilian-holdout/cubemate/check.py"
+      ]
+    },
+    {
+      "cwd": "external/cubemate",
+      "argv": [
+        "python",
+        "<skill>/research/external-civilian-holdout/cubemate/bom.py"
+      ]
+    },
+    {
+      "argv": [
+        "python",
+        "<skill>/research/external-civilian-holdout/4pi_ch/check.py",
+        "<external>/4pi",
+        "--freecad-lib",
+        "/usr/lib/freecad/lib"
+      ]
+    },
+    {
+      "argv": [
+        "python",
+        "<skill>/research/external-civilian-holdout/urj/check.py",
+        "<external>/urj"
+      ]
+    }
+  ],
+  "distributes_external_originals_or_derived_artifacts": false,
+  "report_detail": "original logs retained local/private, not distributed; SHA256 only",
+  "independent_root_replay": {
+    "all_five_stdout_byte_exact": true,
+    "all_five_exit_zero": true,
+    "stderr_empty": true,
+    "source_files_not_distributed": true
+  }
+}
