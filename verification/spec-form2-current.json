@@ -1,6 +1,6 @@
 {
-  "scope": "selected actual grid and field review; not full specification or manufacturing approval",
-  "passed": 31,
+  "scope": "current exact linked specification PDF, actual common Form2 grid and visible field recheck from explicit source names; no production release",
+  "passed": 36,
   "sheets": [
     {
       "id": "СПУРВ.0027",
@@ -30,7 +30,9 @@
         "graph10_roles_checked": 5,
         "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0027",
+      "name_authority": "examples/reworked-assembly/requirements.json"
     },
     {
       "id": "СПУРВ.0037",
@@ -60,7 +62,9 @@
         "graph10_roles_checked": 5,
         "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0037",
+      "name_authority": "examples/selective-support/requirements.json"
     },
     {
       "id": "СПУРВ.0074",
@@ -68,29 +72,31 @@
       "spec_sha256": "fa1410d2a96c9759525e7fd7eb5f4387d48076a057fc7cb1e5e6cdf1c82b9ef7",
       "status": "passed",
       "evidence": {
-        "form2_mm": [
+        "format": "А4",
+        "frame_mm": [
           185,
           40
         ],
-        "checked_graphs": [
-          "1",
-          "2",
-          "4",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13"
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
         ],
-        "graph9": "unknown_blank_blocker",
-        "graph35": "not_inserted_without_authority",
-        "required_segments": 24,
-        "organization_verified": false,
-        "release_allowed": false
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0074",
+      "name_authority": "examples/hlr-0074/drawing.py::ROOTNAME"
     },
     {
       "id": "СПУРВ.0080",
@@ -98,29 +104,31 @@
       "spec_sha256": "8be12f9279bab2f1f32216600355a9910c51183c2cf79da6ff01ad266c069ac2",
       "status": "passed",
       "evidence": {
-        "form2_mm": [
+        "format": "А4",
+        "frame_mm": [
           185,
           40
         ],
-        "checked_graphs": [
-          "1",
-          "2",
-          "4",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13"
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
         ],
-        "graph9": "unknown_blank_blocker",
-        "graph35": "not_inserted_without_authority",
-        "required_segments": 24,
-        "organization_verified": false,
-        "release_allowed": false
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0080",
+      "name_authority": "examples/hlr-0080/drawing.py::ROOTNAME"
     },
     {
       "id": "СПУРВ.0085",
@@ -128,29 +136,31 @@
       "spec_sha256": "483bd949dcded32850fd497b6a631de63873bc438ec537796aefb8ecd2ff9f19",
       "status": "passed",
       "evidence": {
-        "form2_mm": [
+        "format": "А4",
+        "frame_mm": [
           185,
           40
         ],
-        "checked_graphs": [
-          "1",
-          "2",
-          "4",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13"
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
         ],
-        "graph9": "unknown_blank_blocker",
-        "graph35": "not_inserted_without_authority",
-        "required_segments": 24,
-        "organization_verified": false,
-        "release_allowed": false
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0085",
+      "name_authority": "examples/hlr-0085/drawing.py::ROOTNAME"
     },
     {
       "id": "СПУРВ.0089",
@@ -158,29 +168,31 @@
       "spec_sha256": "9a0ea85bb49e8c4ff9e865cf3ae6d8602f0415d125e236b86b01a175fb591ac9",
       "status": "passed",
       "evidence": {
-        "form2_mm": [
+        "format": "А4",
+        "frame_mm": [
           185,
           40
         ],
-        "checked_graphs": [
-          "1",
-          "2",
-          "4",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13"
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
         ],
-        "graph9": "unknown_blank_blocker",
-        "graph35": "not_inserted_without_authority",
-        "required_segments": 24,
-        "organization_verified": false,
-        "release_allowed": false
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0089",
+      "name_authority": "examples/hlr-0089/drawing.py::ROOTNAME"
     },
     {
       "id": "СПУРВ.0097",
@@ -188,29 +200,31 @@
       "spec_sha256": "f22b1b60f212d86e4308d676722307d05628c4941b106ad0f7a12be7288bee13",
       "status": "passed",
       "evidence": {
-        "form2_mm": [
+        "format": "А4",
+        "frame_mm": [
           185,
           40
         ],
-        "checked_graphs": [
-          "1",
-          "2",
-          "4",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13"
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
         ],
-        "graph9": "unknown_blank_blocker",
-        "graph35": "not_inserted_without_authority",
-        "required_segments": 24,
-        "organization_verified": false,
-        "release_allowed": false
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0097",
+      "name_authority": "examples/hlr-0097/drawing.py::ROOTNAME"
     },
     {
       "id": "СПУРВ.0106",
@@ -218,29 +232,31 @@
       "spec_sha256": "2b727c4a1afebf928d14782e94b8d0ba680224bd633564f4368eecf89973e803",
       "status": "passed",
       "evidence": {
-        "form2_mm": [
+        "format": "А4",
+        "frame_mm": [
           185,
           40
         ],
-        "checked_graphs": [
-          "1",
-          "2",
-          "4",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13"
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
         ],
-        "graph9": "unknown_blank_blocker",
-        "graph35": "not_inserted_without_authority",
-        "required_segments": 24,
-        "organization_verified": false,
-        "release_allowed": false
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0106",
+      "name_authority": "examples/hlr-0106/drawing.py::ROOTNAME"
     },
     {
       "id": "СПУРВ.0112",
@@ -248,29 +264,31 @@
       "spec_sha256": "3c18ff3c11e1f65933159b8b32dac8dd64f34a4b22332c4c5097c1643ae3a64a",
       "status": "passed",
       "evidence": {
-        "form2_mm": [
+        "format": "А4",
+        "frame_mm": [
           185,
           40
         ],
-        "checked_graphs": [
-          "1",
-          "2",
-          "4",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13"
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
         ],
-        "graph9": "unknown_blank_blocker",
-        "graph35": "not_inserted_without_authority",
-        "required_segments": 24,
-        "organization_verified": false,
-        "release_allowed": false
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0112",
+      "name_authority": "examples/hlr-0112/drawing.py::ROOTNAME"
     },
     {
       "id": "СПУРВ.0117",
@@ -279,29 +297,30 @@
       "spec_sha256": "cd7800ffaf68d5316c15ea044646a88aa60cdaec6bf555eee97ce9a56fa76582",
       "status": "passed",
       "evidence": {
-        "form2_mm": [
+        "format": "А4",
+        "frame_mm": [
           185,
           40
         ],
-        "checked_graphs": [
-          "1",
-          "2",
-          "4",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13"
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
         ],
-        "graph9": "unknown_blank_blocker",
-        "graph35": "not_inserted_without_authority",
-        "required_segments": 24,
-        "organization_verified": false,
-        "release_allowed": false
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "name_authority": "examples/hlr-0117/drawing.py::ROOTNAME"
     },
     {
       "id": "СПУРВ.0117",
@@ -310,29 +329,30 @@
       "spec_sha256": "b132a64eb7eb2371de19f5aad19952662e3e31ac85438d1787fe007b5e5cb96f",
       "status": "passed",
       "evidence": {
-        "form2_mm": [
+        "format": "А4",
+        "frame_mm": [
           185,
           40
         ],
-        "checked_graphs": [
-          "1",
-          "2",
-          "4",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13"
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
         ],
-        "graph9": "unknown_blank_blocker",
-        "graph35": "not_inserted_without_authority",
-        "required_segments": 24,
-        "organization_verified": false,
-        "release_allowed": false
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "name_authority": "examples/hlr-0117/drawing.py::SUBNAME"
     },
     {
       "id": "СПУРВ.0121",
@@ -340,29 +360,31 @@
       "spec_sha256": "6ad24fced50df08146f94877ce00bb17a59b2878e79cd87e4ba1381a4eed62cd",
       "status": "passed",
       "evidence": {
-        "form2_mm": [
+        "format": "А4",
+        "frame_mm": [
           185,
           40
         ],
-        "checked_graphs": [
-          "1",
-          "2",
-          "4",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13"
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
         ],
-        "graph9": "unknown_blank_blocker",
-        "graph35": "not_inserted_without_authority",
-        "required_segments": 24,
-        "organization_verified": false,
-        "release_allowed": false
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0121",
+      "name_authority": "examples/hlr-0121/drawing.py::ROOTNAME"
     },
     {
       "id": "СПУРВ.0124",
@@ -370,29 +392,31 @@
       "spec_sha256": "a86b7943d5d1427d0b7ae8d85f9b9d8ff323efd140f9f03f3b3fa609445e9b89",
       "status": "passed",
       "evidence": {
-        "form2_mm": [
+        "format": "А4",
+        "frame_mm": [
           185,
           40
         ],
-        "checked_graphs": [
-          "1",
-          "2",
-          "4",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13"
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
         ],
-        "graph9": "unknown_blank_blocker",
-        "graph35": "not_inserted_without_authority",
-        "required_segments": 24,
-        "organization_verified": false,
-        "release_allowed": false
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0124",
+      "name_authority": "examples/hlr-0124/drawing.py::ROOTNAME"
     },
     {
       "id": "СПУРВ.0125",
@@ -400,29 +424,31 @@
       "spec_sha256": "1f008e429694f8a2c7c8d9f1f4931131ea0e846e0a5f59fceb09a77f9eb74d5c",
       "status": "passed",
       "evidence": {
-        "form2_mm": [
+        "format": "А4",
+        "frame_mm": [
           185,
           40
         ],
-        "checked_graphs": [
-          "1",
-          "2",
-          "4",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13"
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
         ],
-        "graph9": "unknown_blank_blocker",
-        "graph35": "not_inserted_without_authority",
-        "required_segments": 24,
-        "organization_verified": false,
-        "release_allowed": false
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0125",
+      "name_authority": "examples/hlr-0125/requirements.json"
     },
     {
       "id": "СПУРВ.0134",
@@ -430,29 +456,31 @@
       "spec_sha256": "98043c69cdf79cd3616ef71f0d100039e0ed55e6261735b2361d0e957306b53d",
       "status": "passed",
       "evidence": {
-        "form2_mm": [
+        "format": "А4",
+        "frame_mm": [
           185,
           40
         ],
-        "checked_graphs": [
-          "1",
-          "2",
-          "4",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13"
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
         ],
-        "graph9": "unknown_blank_blocker",
-        "graph35": "not_inserted_without_authority",
-        "required_segments": 24,
-        "organization_verified": false,
-        "release_allowed": false
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0134",
+      "name_authority": "examples/hlr-0134/drawing.py::ROOTNAME"
     },
     {
       "id": "СПУРВ.0135",
@@ -460,29 +488,31 @@
       "spec_sha256": "23c5054d0cda074dab69955cd1896702d03c558a7656ee6fa26df5bffab26a77",
       "status": "passed",
       "evidence": {
-        "form2_mm": [
+        "format": "А4",
+        "frame_mm": [
           185,
           40
         ],
-        "checked_graphs": [
-          "1",
-          "2",
-          "4",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13"
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
         ],
-        "graph9": "unknown_blank_blocker",
-        "graph35": "not_inserted_without_authority",
-        "required_segments": 24,
-        "organization_verified": false,
-        "release_allowed": false
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0135",
+      "name_authority": "examples/hlr-0135/drawing.py::ROOTNAME"
     },
     {
       "id": "СПУРВ.0154",
@@ -490,29 +520,31 @@
       "spec_sha256": "e79d73b8472f63fc486bd2bdefa1f49450c7090992aac3d70417b385a576665c",
       "status": "passed",
       "evidence": {
-        "form2_mm": [
+        "format": "А4",
+        "frame_mm": [
           185,
           40
         ],
-        "checked_graphs": [
-          "1",
-          "2",
-          "4",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13"
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
         ],
-        "graph9": "unknown_blank_blocker",
-        "graph35": "not_inserted_without_authority",
-        "required_segments": 24,
-        "organization_verified": false,
-        "release_allowed": false
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0154",
+      "name_authority": "examples/hlr-0154/drawing.py::ROOTNAME"
     },
     {
       "id": "СПУРВ.0163",
@@ -520,29 +552,31 @@
       "spec_sha256": "6c423edcea8141ced977c286fbf986423fc92030bfb679a9afadfffbcc1f4839",
       "status": "passed",
       "evidence": {
-        "form2_mm": [
+        "format": "А4",
+        "frame_mm": [
           185,
           40
         ],
-        "checked_graphs": [
-          "1",
-          "2",
-          "4",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13"
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
         ],
-        "graph9": "unknown_blank_blocker",
-        "graph35": "not_inserted_without_authority",
-        "required_segments": 24,
-        "organization_verified": false,
-        "release_allowed": false
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0163",
+      "name_authority": "examples/hlr-0163/drawing.py::ROOTNAME"
     },
     {
       "id": "СПУРВ.0167",
@@ -550,29 +584,31 @@
       "spec_sha256": "8b1a089d9c312ae2ecc80bb764d598fc90aeacd8e28e0106315e0238538e9131",
       "status": "passed",
       "evidence": {
-        "form2_mm": [
+        "format": "А4",
+        "frame_mm": [
           185,
           40
         ],
-        "checked_graphs": [
-          "1",
-          "2",
-          "4",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13"
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
         ],
-        "graph9": "unknown_blank_blocker",
-        "graph35": "not_inserted_without_authority",
-        "required_segments": 24,
-        "organization_verified": false,
-        "release_allowed": false
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0167",
+      "name_authority": "examples/hlr-0167/drawing.py::ROOTNAME"
     },
     {
       "id": "СПУРВ.0180",
@@ -580,29 +616,31 @@
       "spec_sha256": "bae1f1469e0a764513db54137b8f9d30144d847e44e7d9750d929b042f858446",
       "status": "passed",
       "evidence": {
-        "form2_mm": [
+        "format": "А4",
+        "frame_mm": [
           185,
           40
         ],
-        "checked_graphs": [
-          "1",
-          "2",
-          "4",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13"
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
         ],
-        "graph9": "unknown_blank_blocker",
-        "graph35": "not_inserted_without_authority",
-        "required_segments": 24,
-        "organization_verified": false,
-        "release_allowed": false
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0180",
+      "name_authority": "examples/hlr-0180/drawing.py::ROOTNAME"
     },
     {
       "id": "СПУРВ.0227",
@@ -610,29 +648,31 @@
       "spec_sha256": "fade5db712116cf9e717803ce4da1f21c3af0ed87ebf02e72b2ef255e85a66c5",
       "status": "passed",
       "evidence": {
-        "form2_mm": [
+        "format": "А4",
+        "frame_mm": [
           185,
           40
         ],
-        "checked_graphs": [
-          "1",
-          "2",
-          "4",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13"
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
         ],
-        "graph9": "unknown_blank_blocker",
-        "graph35": "not_inserted_without_authority",
-        "required_segments": 24,
-        "organization_verified": false,
-        "release_allowed": false
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0227",
+      "name_authority": "examples/hlr-0227/requirements.json"
     },
     {
       "id": "СПУРВ.0246",
@@ -640,29 +680,31 @@
       "spec_sha256": "01805c808eb286c002d470f7747455c25ae68a449d2e895116547e078c6d1d8b",
       "status": "passed",
       "evidence": {
-        "form2_mm": [
+        "format": "А4",
+        "frame_mm": [
           185,
           40
         ],
-        "checked_graphs": [
-          "1",
-          "2",
-          "4",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13"
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
         ],
-        "graph9": "unknown_blank_blocker",
-        "graph35": "not_inserted_without_authority",
-        "required_segments": 24,
-        "organization_verified": false,
-        "release_allowed": false
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0246",
+      "name_authority": "examples/hlr-0246/requirements.json"
     },
     {
       "id": "СПУРВ.0247",
@@ -670,29 +712,31 @@
       "spec_sha256": "fce2319651fd89d69e7d82da80988dd055df02df2597bfceca55cacf8816753c",
       "status": "passed",
       "evidence": {
-        "form2_mm": [
+        "format": "А4",
+        "frame_mm": [
           185,
           40
         ],
-        "checked_graphs": [
-          "1",
-          "2",
-          "4",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13"
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
         ],
-        "graph9": "unknown_blank_blocker",
-        "graph35": "not_inserted_without_authority",
-        "required_segments": 24,
-        "organization_verified": false,
-        "release_allowed": false
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0247",
+      "name_authority": "examples/hlr-0247/requirements.json"
     },
     {
       "id": "СПУРВ.0265",
@@ -722,7 +766,9 @@
         "graph10_roles_checked": 5,
         "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0265",
+      "name_authority": "examples/hlr-0265/requirements.json"
     },
     {
       "id": "СПУРВ.0266",
@@ -752,7 +798,9 @@
         "graph10_roles_checked": 5,
         "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0266",
+      "name_authority": "examples/hlr-0266/requirements.json"
     },
     {
       "id": "СПУРВ.0267",
@@ -782,7 +830,9 @@
         "graph10_roles_checked": 5,
         "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0267",
+      "name_authority": "examples/hlr-0267/requirements.json"
     },
     {
       "id": "СПУРВ.0268",
@@ -812,7 +862,9 @@
         "graph10_roles_checked": 5,
         "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0268",
+      "name_authority": "examples/hlr-0268/requirements.json"
     },
     {
       "id": "СПУРВ.0280",
@@ -842,7 +894,9 @@
         "graph10_roles_checked": 5,
         "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0280",
+      "name_authority": "examples/hlr-0280/requirements.json"
     },
     {
       "id": "СПУРВ.0281",
@@ -872,7 +926,9 @@
         "graph10_roles_checked": 5,
         "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0281",
+      "name_authority": "examples/hlr-0281/requirements.json"
     },
     {
       "id": "СПУРВ.0282",
@@ -902,7 +958,9 @@
         "graph10_roles_checked": 5,
         "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0282",
+      "name_authority": "examples/hlr-0282/requirements.json"
     },
     {
       "id": "СПУРВ.0283",
@@ -932,7 +990,169 @@
         "graph10_roles_checked": 5,
         "manufacturing_release_allowed": false
       },
-      "release_allowed": false
+      "release_allowed": false,
+      "document_designation": "СПУРВ.0283",
+      "name_authority": "examples/hlr-0283/requirements.json"
+    },
+    {
+      "id": "СПУРВ.0302",
+      "document_designation": "СПУРВ.0302",
+      "spec_path": "examples/hlr-0302/specification.pdf",
+      "spec_sha256": "d78e720a3459cb5d2788924ee7eabd391464e7265e87dbc1327924e1ae2085de",
+      "status": "passed",
+      "evidence": {
+        "format": "А4",
+        "frame_mm": [
+          185,
+          40
+        ],
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
+        ],
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
+      },
+      "release_allowed": false,
+      "name_authority": "examples/hlr-0302/requirements.json"
+    },
+    {
+      "id": "СПУРВ.0303",
+      "document_designation": "СПУРВ.0303",
+      "spec_path": "examples/hlr-0303/specification.pdf",
+      "spec_sha256": "e395bf7fe45fc175d677dd34a00e21dee19248acd4704a0a963d17d8d26aa43e",
+      "status": "passed",
+      "evidence": {
+        "format": "А4",
+        "frame_mm": [
+          185,
+          40
+        ],
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
+        ],
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
+      },
+      "release_allowed": false,
+      "name_authority": "examples/hlr-0303/requirements.json"
+    },
+    {
+      "id": "СПУРВ.0303",
+      "document_designation": "СПУРВ.0303.100",
+      "spec_path": "examples/hlr-0303/specification-A.pdf",
+      "spec_sha256": "7a3dce38ce5394a17e2a18e74537359ddea9830e83a9d936fff5c4dda088e58a",
+      "status": "passed",
+      "evidence": {
+        "format": "А4",
+        "frame_mm": [
+          185,
+          40
+        ],
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
+        ],
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
+      },
+      "release_allowed": false,
+      "name_authority": "examples/hlr-0303/requirements.json::subassemblies"
+    },
+    {
+      "id": "СПУРВ.0303",
+      "document_designation": "СПУРВ.0303.200",
+      "spec_path": "examples/hlr-0303/specification-B.pdf",
+      "spec_sha256": "519ec63efb8ad9a1cc8884b63501f9c25c426f583a7da96ded9445d30e428266",
+      "status": "passed",
+      "evidence": {
+        "format": "А4",
+        "frame_mm": [
+          185,
+          40
+        ],
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
+        ],
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
+      },
+      "release_allowed": false,
+      "name_authority": "examples/hlr-0303/requirements.json::subassemblies"
+    },
+    {
+      "id": "СПУРВ.0304",
+      "document_designation": "СПУРВ.0304",
+      "spec_path": "examples/hlr-0304/specification.pdf",
+      "spec_sha256": "d9fc1a3ee4cfd2cff48cfb7cee2b26be3a6186b471323b5ff661ade26aff8bb6",
+      "status": "passed",
+      "evidence": {
+        "format": "А4",
+        "frame_mm": [
+          185,
+          40
+        ],
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
+        ],
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
+      },
+      "release_allowed": false,
+      "name_authority": "examples/hlr-0304/requirements.json"
     }
   ]
 }

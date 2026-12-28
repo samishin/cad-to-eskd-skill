@@ -1,0 +1,1064 @@
+{
+  "status": "educational verified only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "cylinders": [
+      [
+        12.0,
+        10.0,
+        3.5,
+        0.0,
+        24.0
+      ],
+      [
+        12.0,
+        60.0,
+        3.5,
+        0.0,
+        24.0
+      ],
+      [
+        30.0,
+        35.0,
+        10.0,
+        0.5,
+        20.0
+      ],
+      [
+        30.0,
+        35.0,
+        16.0,
+        20.0,
+        24.0
+      ],
+      [
+        90.0,
+        35.0,
+        10.0,
+        6.0,
+        23.5
+      ],
+      [
+        90.0,
+        35.0,
+        16.0,
+        0.0,
+        6.0
+      ],
+      [
+        108.0,
+        10.0,
+        3.5,
+        0.0,
+        24.0
+      ],
+      [
+        108.0,
+        60.0,
+        3.5,
+        0.0,
+        24.0
+      ]
+    ],
+    "cones": [
+      [
+        79.5,
+        100.5,
+        24.5,
+        45.5,
+        23.5,
+        24.0,
+        0.785398163397
+      ],
+      [
+        19.5,
+        40.5,
+        24.5,
+        45.5,
+        0.0,
+        0.5000000000000001,
+        0.785398163397
+      ]
+    ],
+    "section_witness": [
+      [
+        35,
+        24
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        60,
+        12
+      ],
+      [
+        0.1,
+        4
+      ]
+    ],
+    "volume_mm3": 177908.98799989227
+  },
+  "pdf": {
+    "datum_orientation": {
+      "label": "А",
+      "contact_mm": [
+        420,
+        267
+      ],
+      "triangle_base_mm": [
+        [
+          418.3,
+          267
+        ],
+        [
+          421.7,
+          267
+        ]
+      ],
+      "apex_mm": [
+        420,
+        270.1
+      ],
+      "unchanged_nominal_height_mm": 3.1,
+      "unchanged_nominal_width_mm": 3.4,
+      "actual_support_segment_count": 1,
+      "actual_black_probes": 9,
+      "actual_white_probes": 2,
+      "scope": "only §6.4 orientation and addressed ink; dimensions not claimed appendix A conformity"
+    },
+    "table_cells": 28,
+    "dimension_line_and_extensions": 9,
+    "positional_and_chamfer_leaders": 8,
+    "arrow_triangles": 37,
+    "outline_samples": [
+      1173,
+      1173,
+      482,
+      552
+    ],
+    "BRep_edges": [
+      12,
+      12,
+      24,
+      12
+    ],
+    "equal_nominal_seats_distinct_fits": true,
+    "addressed_leaders": [
+      {
+        "label": "1",
+        "geometry_address": "seat_1_counterbore_top",
+        "leader_mm": [
+          [
+            82.37258300203048,
+            92.37258300203048
+          ],
+          [
+            60,
+            79
+          ],
+          [
+            75,
+            79
+          ]
+        ],
+        "tip_mm": [
+          82.37259,
+          92.37255
+        ],
+        "direction": [
+          0.85835,
+          0.51306
+        ]
+      },
+      {
+        "label": "2",
+        "geometry_address": "seat_2_upper_chamfer",
+        "leader_mm": [
+          [
+            239.8492424049175,
+            100.1507575950825
+          ],
+          [
+            267,
+            88
+          ],
+          [
+            282,
+            88
+          ]
+        ],
+        "tip_mm": [
+          239.84923,
+          100.15069
+        ],
+        "direction": [
+          -0.91277,
+          0.40848
+        ]
+      },
+      {
+        "label": "3",
+        "geometry_address": "mount_3",
+        "leader_mm": [
+          [
+            73.94974746830583,
+            160.05025253169416
+          ],
+          [
+            82,
+            153
+          ],
+          [
+            71,
+            153
+          ]
+        ],
+        "tip_mm": [
+          73.94974,
+          160.0502
+        ],
+        "direction": [
+          -0.75229,
+          0.65884
+        ]
+      },
+      {
+        "label": "4",
+        "geometry_address": "mount_4",
+        "leader_mm": [
+          [
+            256.0502525316942,
+            160.05025253169416
+          ],
+          [
+            248,
+            153
+          ],
+          [
+            259,
+            153
+          ]
+        ],
+        "tip_mm": [
+          256.05024,
+          160.0502
+        ],
+        "direction": [
+          0.75228,
+          0.65884
+        ]
+      },
+      {
+        "label": "5",
+        "geometry_address": "mount_5",
+        "leader_mm": [
+          [
+            64.05025253169417,
+            60.05025253169417
+          ],
+          [
+            56,
+            53
+          ],
+          [
+            67,
+            53
+          ]
+        ],
+        "tip_mm": [
+          64.05026,
+          60.05019
+        ],
+        "direction": [
+          0.75228,
+          0.65884
+        ]
+      },
+      {
+        "label": "6",
+        "geometry_address": "mount_6",
+        "leader_mm": [
+          [
+            265.9497474683058,
+            60.05025253169417
+          ],
+          [
+            274,
+            53
+          ],
+          [
+            263,
+            53
+          ]
+        ],
+        "tip_mm": [
+          265.94974,
+          60.05019
+        ],
+        "direction": [
+          -0.75228,
+          0.65884
+        ]
+      },
+      {
+        "label": "0,5±0,1×45°",
+        "geometry_address": "seat_1_bottom_chamfer",
+        "leader_mm": [
+          [
+            371.5,
+            124.5
+          ],
+          [
+            350,
+            168
+          ],
+          [
+            380,
+            168
+          ]
+        ],
+        "tip_mm": [
+          371.50006,
+          124.49994
+        ],
+        "direction": [
+          0.44313,
+          -0.89646
+        ]
+      },
+      {
+        "label": "0,5±0,1×45°",
+        "geometry_address": "seat_2_top_chamfer",
+        "leader_mm": [
+          [
+            532.5,
+            77.5
+          ],
+          [
+            550,
+            60
+          ],
+          [
+            575,
+            60
+          ]
+        ],
+        "tip_mm": [
+          532.50005,
+          77.49996
+        ],
+        "direction": [
+          -0.70708,
+          0.70713
+        ]
+      }
+    ],
+    "coordinate_table_cells": [
+      {
+        "row": 0,
+        "column": 0,
+        "printed": "Поз.",
+        "bbox_mm": [
+          60.98956,
+          313.92576,
+          68.01041,
+          319.10623
+        ],
+        "table_cell_mm": [
+          45.5,
+          310.4,
+          83.5,
+          320.6
+        ],
+        "requirements_json_pointer": null
+      },
+      {
+        "row": 0,
+        "column": 1,
+        "printed": "X±0,1",
+        "bbox_mm": [
+          111.34107,
+          313.92576,
+          120.65947,
+          319.10623
+        ],
+        "table_cell_mm": [
+          84.5,
+          310.4,
+          147.5,
+          320.6
+        ],
+        "requirements_json_pointer": null
+      },
+      {
+        "row": 0,
+        "column": 2,
+        "printed": "Y±0,1",
+        "bbox_mm": [
+          175.34569,
+          313.92576,
+          184.65462,
+          319.10623
+        ],
+        "table_cell_mm": [
+          148.5,
+          310.4,
+          211.5,
+          320.6
+        ],
+        "requirements_json_pointer": null
+      },
+      {
+        "row": 0,
+        "column": 3,
+        "printed": "Назначение",
+        "bbox_mm": [
+          238.0232,
+          313.92576,
+          258.97181,
+          319.10623
+        ],
+        "table_cell_mm": [
+          212.5,
+          310.4,
+          284.5,
+          320.6
+        ],
+        "requirements_json_pointer": null
+      },
+      {
+        "row": 1,
+        "column": 0,
+        "printed": "1",
+        "bbox_mm": [
+          63.75132,
+          324.92575,
+          65.24663,
+          330.10623
+        ],
+        "table_cell_mm": [
+          45.5,
+          321.4,
+          83.5,
+          331.6
+        ],
+        "requirements_json_pointer": "/seats/0/id"
+      },
+      {
+        "row": 1,
+        "column": 1,
+        "printed": "30",
+        "bbox_mm": [
+          113.91854,
+          324.92575,
+          118.08168,
+          330.10623
+        ],
+        "table_cell_mm": [
+          84.5,
+          321.4,
+          147.5,
+          331.6
+        ],
+        "requirements_json_pointer": "/seats/0/x"
+      },
+      {
+        "row": 1,
+        "column": 2,
+        "printed": "35",
+        "bbox_mm": [
+          177.85479,
+          324.92575,
+          182.14134,
+          330.10623
+        ],
+        "table_cell_mm": [
+          148.5,
+          321.4,
+          211.5,
+          331.6
+        ],
+        "requirements_json_pointer": "/seats/0/y"
+      },
+      {
+        "row": 1,
+        "column": 3,
+        "printed": "Посадочное",
+        "bbox_mm": [
+          238.62351,
+          324.92575,
+          258.36636,
+          330.10623
+        ],
+        "table_cell_mm": [
+          212.5,
+          321.4,
+          284.5,
+          331.6
+        ],
+        "requirements_json_pointer": null
+      },
+      {
+        "row": 2,
+        "column": 0,
+        "printed": "2",
+        "bbox_mm": [
+          63.47548,
+          335.92577,
+          65.5262,
+          341.10625
+        ],
+        "table_cell_mm": [
+          45.5,
+          332.4,
+          83.5,
+          342.6
+        ],
+        "requirements_json_pointer": "/seats/1/id"
+      },
+      {
+        "row": 2,
+        "column": 1,
+        "printed": "90",
+        "bbox_mm": [
+          113.86986,
+          335.92577,
+          118.13269,
+          341.10625
+        ],
+        "table_cell_mm": [
+          84.5,
+          332.4,
+          147.5,
+          342.6
+        ],
+        "requirements_json_pointer": "/seats/1/x"
+      },
+      {
+        "row": 2,
+        "column": 2,
+        "printed": "35",
+        "bbox_mm": [
+          177.85479,
+          335.92577,
+          182.14134,
+          341.10625
+        ],
+        "table_cell_mm": [
+          148.5,
+          332.4,
+          211.5,
+          342.6
+        ],
+        "requirements_json_pointer": "/seats/1/y"
+      },
+      {
+        "row": 2,
+        "column": 3,
+        "printed": "Посадочное",
+        "bbox_mm": [
+          238.62351,
+          335.92577,
+          258.36636,
+          341.10625
+        ],
+        "table_cell_mm": [
+          212.5,
+          332.4,
+          284.5,
+          342.6
+        ],
+        "requirements_json_pointer": null
+      },
+      {
+        "row": 3,
+        "column": 0,
+        "printed": "3",
+        "bbox_mm": [
+          63.44535,
+          346.92574,
+          65.55303,
+          352.10622
+        ],
+        "table_cell_mm": [
+          45.5,
+          343.4,
+          83.5,
+          353.6
+        ],
+        "requirements_json_pointer": "/mounts/0/id"
+      },
+      {
+        "row": 3,
+        "column": 1,
+        "printed": "12",
+        "bbox_mm": [
+          114.22683,
+          346.92574,
+          117.77286,
+          352.10622
+        ],
+        "table_cell_mm": [
+          84.5,
+          343.4,
+          147.5,
+          353.6
+        ],
+        "requirements_json_pointer": "/mounts/0/x"
+      },
+      {
+        "row": 3,
+        "column": 2,
+        "printed": "10",
+        "bbox_mm": [
+          178.2245,
+          346.92574,
+          181.77527,
+          352.10622
+        ],
+        "table_cell_mm": [
+          148.5,
+          343.4,
+          211.5,
+          353.6
+        ],
+        "requirements_json_pointer": "/mounts/0/y"
+      },
+      {
+        "row": 3,
+        "column": 3,
+        "printed": "Крепёжное",
+        "bbox_mm": [
+          239.19948,
+          346.92574,
+          257.79355,
+          352.10622
+        ],
+        "table_cell_mm": [
+          212.5,
+          343.4,
+          284.5,
+          353.6
+        ],
+        "requirements_json_pointer": null
+      },
+      {
+        "row": 4,
+        "column": 0,
+        "printed": "4",
+        "bbox_mm": [
+          63.3712,
+          357.92576,
+          65.63078,
+          363.10622
+        ],
+        "table_cell_mm": [
+          45.5,
+          354.4,
+          83.5,
+          364.6
+        ],
+        "requirements_json_pointer": "/mounts/1/id"
+      },
+      {
+        "row": 4,
+        "column": 1,
+        "printed": "108",
+        "bbox_mm": [
+          113.0934,
+          357.92576,
+          118.9085,
+          363.10622
+        ],
+        "table_cell_mm": [
+          84.5,
+          354.4,
+          147.5,
+          364.6
+        ],
+        "requirements_json_pointer": "/mounts/1/x"
+      },
+      {
+        "row": 4,
+        "column": 2,
+        "printed": "10",
+        "bbox_mm": [
+          178.2245,
+          357.92576,
+          181.77527,
+          363.10622
+        ],
+        "table_cell_mm": [
+          148.5,
+          354.4,
+          211.5,
+          364.6
+        ],
+        "requirements_json_pointer": "/mounts/1/y"
+      },
+      {
+        "row": 4,
+        "column": 3,
+        "printed": "Крепёжное",
+        "bbox_mm": [
+          239.19948,
+          357.92576,
+          257.79355,
+          363.10622
+        ],
+        "table_cell_mm": [
+          212.5,
+          354.4,
+          284.5,
+          364.6
+        ],
+        "requirements_json_pointer": null
+      },
+      {
+        "row": 5,
+        "column": 0,
+        "printed": "5",
+        "bbox_mm": [
+          63.40944,
+          368.92576,
+          65.58833,
+          374.10619
+        ],
+        "table_cell_mm": [
+          45.5,
+          365.4,
+          83.5,
+          375.6
+        ],
+        "requirements_json_pointer": "/mounts/2/id"
+      },
+      {
+        "row": 5,
+        "column": 1,
+        "printed": "12",
+        "bbox_mm": [
+          114.22683,
+          368.92576,
+          117.77286,
+          374.10619
+        ],
+        "table_cell_mm": [
+          84.5,
+          365.4,
+          147.5,
+          375.6
+        ],
+        "requirements_json_pointer": "/mounts/2/x"
+      },
+      {
+        "row": 5,
+        "column": 2,
+        "printed": "60",
+        "bbox_mm": [
+          177.88841,
+          368.92576,
+          182.11326,
+          374.10619
+        ],
+        "table_cell_mm": [
+          148.5,
+          365.4,
+          211.5,
+          375.6
+        ],
+        "requirements_json_pointer": "/mounts/2/y"
+      },
+      {
+        "row": 5,
+        "column": 3,
+        "printed": "Крепёжное",
+        "bbox_mm": [
+          239.19948,
+          368.92576,
+          257.79355,
+          374.10619
+        ],
+        "table_cell_mm": [
+          212.5,
+          365.4,
+          284.5,
+          375.6
+        ],
+        "requirements_json_pointer": null
+      },
+      {
+        "row": 6,
+        "column": 0,
+        "printed": "6",
+        "bbox_mm": [
+          63.41523,
+          379.92578,
+          65.58462,
+          385.10621
+        ],
+        "table_cell_mm": [
+          45.5,
+          376.4,
+          83.5,
+          386.6
+        ],
+        "requirements_json_pointer": "/mounts/3/id"
+      },
+      {
+        "row": 6,
+        "column": 1,
+        "printed": "108",
+        "bbox_mm": [
+          113.0934,
+          379.92578,
+          118.9085,
+          385.10621
+        ],
+        "table_cell_mm": [
+          84.5,
+          376.4,
+          147.5,
+          386.6
+        ],
+        "requirements_json_pointer": "/mounts/3/x"
+      },
+      {
+        "row": 6,
+        "column": 2,
+        "printed": "60",
+        "bbox_mm": [
+          177.88841,
+          379.92578,
+          182.11326,
+          385.10621
+        ],
+        "table_cell_mm": [
+          148.5,
+          376.4,
+          211.5,
+          386.6
+        ],
+        "requirements_json_pointer": "/mounts/3/y"
+      },
+      {
+        "row": 6,
+        "column": 3,
+        "printed": "Крепёжное",
+        "bbox_mm": [
+          239.19948,
+          379.92578,
+          257.79355,
+          385.10621
+        ],
+        "table_cell_mm": [
+          212.5,
+          376.4,
+          284.5,
+          386.6
+        ],
+        "requirements_json_pointer": null
+      }
+    ],
+    "seat_fit_bindings": [
+      {
+        "address": "seat_1",
+        "requirements_json_pointer": "/seats/0",
+        "dimension_mm": [
+          [
+            372,
+            145
+          ],
+          [
+            412,
+            145
+          ]
+        ],
+        "physical_cylinder_end_mm": [
+          [
+            372,
+            124
+          ],
+          [
+            412,
+            124
+          ]
+        ],
+        "fit": "H7",
+        "limits_mm": [
+          20,
+          20.021
+        ]
+      },
+      {
+        "address": "seat_2",
+        "requirements_json_pointer": "/seats/1",
+        "dimension_mm": [
+          [
+            492,
+            60
+          ],
+          [
+            532,
+            60
+          ]
+        ],
+        "physical_cylinder_end_mm": [
+          [
+            492,
+            78
+          ],
+          [
+            532,
+            78
+          ]
+        ],
+        "fit": "H8",
+        "limits_mm": [
+          20,
+          20.033
+        ]
+      }
+    ],
+    "annotation_scope": "fixed_address_evidence_not_full_ocr_dataset",
+    "part_group_id": "СПУРВ.0064",
+    "split": "unassigned"
+  },
+  "same_volume_negative_delta_mm3": {
+    "entries_swap": -1.4260876923799515e-09,
+    "depth_swap": 1.1641532182693481e-10,
+    "axis_shift": 2.9103830456733704e-11,
+    "mount_shift": 2.9103830456733704e-11
+  },
+  "negative_rejections": [
+    [
+      "entries_swap",
+      "axis/diameter/entry/depth inventory"
+    ],
+    [
+      "depth_swap",
+      "axis/diameter/entry/depth inventory"
+    ],
+    [
+      "axis_shift",
+      "axis/diameter/entry/depth inventory"
+    ],
+    [
+      "diameter_wrong",
+      "axis/diameter/entry/depth inventory"
+    ],
+    [
+      "counterbore_wrong",
+      "axis/diameter/entry/depth inventory"
+    ],
+    [
+      "mount_shift",
+      "axis/diameter/entry/depth inventory"
+    ],
+    [
+      "chamfer_wrong",
+      "axis/diameter/entry/depth inventory"
+    ],
+    [
+      "swap_fit",
+      "('⌀20H7(+0,021)', '⌀20H8(+0,033)')"
+    ],
+    [
+      "wrong_limit",
+      "('⌀20H7(+0,021)', '⌀20H7(+0,033)')"
+    ],
+    [
+      "extra_zero",
+      "('⌀20H7(+0,021)', '⌀20H7(+0,021)0')"
+    ],
+    [
+      "no_fit_parens",
+      "('⌀20H7(+0,021)', '⌀20H7+0,021')"
+    ],
+    [
+      "depth_swap",
+      "('4±0,1', '6±0,1')"
+    ],
+    [
+      "wrong_depth_anchor",
+      "('dimension line', (321, 77), (321, 85))"
+    ],
+    [
+      "swap_ra",
+      "('Ra0,8', 'Ra1,6')"
+    ],
+    [
+      "rough_wrong_wall",
+      "('Ra0,8', '')"
+    ],
+    [
+      "table_swap",
+      "(1, 1, '90', '30')"
+    ],
+    [
+      "tip1_inner",
+      "('leader attachment', '1')"
+    ],
+    [
+      "arrow_flip",
+      "('arrow tip/direction', (372, 145), [((371.99994642469613, 144.99993489583332), (0.9999999999920495, -3.987622424421443e-06))])"
+    ],
+    [
+      "chamfer_wrong_tip",
+      "('leader attachment', '0,5±0,1×45°')"
+    ],
+    [
+      "datum_wrong",
+      "planar datum must have triangle base on contour, apex toward frame"
+    ],
+    [
+      "ref",
+      "А-А"
+    ],
+    [
+      "general_unscaled",
+      "roughness short leg"
+    ],
+    [
+      "bracket_oversized",
+      "roughness short leg"
+    ],
+    [
+      "general_wrong_value",
+      "roughness parameter text"
+    ],
+    [
+      "white_mask_hole",
+      "raster occlusion"
+    ],
+    [
+      "wrong requirement revision",
+      "unverified requirement revision"
+    ],
+    [
+      "old planar datum apex to contour",
+      "planar datum must have triangle base on contour, apex toward frame"
+    ],
+    [
+      "physical datum base interior masked",
+      "physical datum triangle/support/stem masked"
+    ]
+  ],
+  "same_text_multiset_rejected": [
+    "swap_fit",
+    "depth_swap",
+    "swap_ra",
+    "table_swap",
+    "tip1_inner",
+    "arrow_flip",
+    "chamfer_wrong_tip",
+    "datum_wrong",
+    "old_datum_orientation"
+  ],
+  "sha256": {
+    "SPURV-0064.step": "d16eb185c202ff293cd8401317bfcb05298023e5f73242dfd5196df5e588e767",
+    "SPURV-0064.pdf": "facdb27fb08fe810b8673fe57186603f63872a09d07a279f73715cb42038f579",
+    "requirements.json": "b613656e85885bc1b53aace93083edb317451969eadf38800cef981bc6cda9b8"
+  }
+}

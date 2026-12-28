@@ -5,6 +5,7 @@ from sheet_style import S,U,CAP
 from form1_layout import form1
 from form1_mass import check_mass
 from roughness_symbol import general_finish
+from local_roughness_shelf import draw_local
 from reportlab.pdfbase import pdfmetrics
 def F(p):return (45+2*p[0],90-2*p[1])
 def T(p):return (45+2*p[0],200-2*p[1])
@@ -17,13 +18,19 @@ def outline(s,g,fn):
   for a,b in zip(l,l[1:]):s.line(fn(a),fn(b),.6)
  for l in g['smooth']:
   for a,b in zip(l,l[1:]):s.line(fn(a),fn(b),.22)
-def hatch(s,g,fn,skip=False):
+def hatch(s,g,fn,skip=False,label_gap=None):
  loops=closed_loops(g['section']);path=s.c.beginPath()
  for l in loops:
   p=[fn(q) for q in l];path.moveTo(*s.p(*p[0]))
   for q in p[1:]:path.lineTo(*s.p(*q))
   path.close()
  s.c.saveState();s.c.clipPath(path,stroke=0,fill=0,fillMode=0)
+ if label_gap is not None:
+  x0,y0,x1,y1=label_gap;gap=s.c.beginPath()
+  # Keep the original material clip intact; independent even-odd exclusion of only the glyph clearance.
+  for a,b,c,d in ((0,0,594,420),(x0,y0,x1,y1)):
+   gap.moveTo(*s.p(a,b));gap.lineTo(*s.p(c,b));gap.lineTo(*s.p(c,d));gap.lineTo(*s.p(a,d));gap.close()
+  s.c.clipPath(gap,stroke=0,fill=0,fillMode=0)
  if not skip:
   for k in range(0,1015,4):s.line((k,0),(k-420,420),.22)
  s.c.restoreState()
@@ -46,7 +53,7 @@ def render(step,pdf,mutation=None):
  if not _cache or _cache[0]!=key:
   so=cq.importers.importStep(str(step)).val();_cache=(key,so,views(so))
  _,so,(f,t,a,b,c,g)=_cache;s=S(pdf);s.c.setTitle('СПУРВ.0178 - Палец эксцентричный с упором');w=lambda k,v,m:m if mutation==k else v
- s.rect(20,5,589,415,.6);outline(s,f,F);outline(s,t,T);afn=(lambda p:(320+3*p[0],120-3*p[1])) if mutation=='scale3_A' else A;outline(s,a['full'],afn);hatch(s,a,afn,mutation=='omit_A_hatch');hatch(s,b,B,mutation=='omit_B_hatch');hatch(s,c,C)
+ s.rect(20,5,589,415,.6);outline(s,f,F);outline(s,t,T);afn=(lambda p:(320+3*p[0],120-3*p[1])) if mutation=='scale3_A' else A;outline(s,a['full'],afn);hatch(s,a,afn,mutation=='omit_A_hatch');hatch(s,b,B,mutation=='omit_B_hatch',None if mutation in ('old_B_hatch','old_both_O_hatch') else (239.8,121.5,244.3,128.4));hatch(s,c,C,label_gap=None if mutation in ('old_C_hatch','old_both_O_hatch') else (238.8,244.5,243.3,251.4))
  if mutation=='B_full_view':outline(s,b['full'],B)
  if mutation=='C_full_view':outline(s,c['full'],C)
  outline(s,g,G)
@@ -56,7 +63,8 @@ def render(step,pdf,mutation=None):
  s.hd(45,61,42,58,58,w('head_length','8±0,1','9±0,1'))
  s.hd(61,89,42,58,74,w('square_length','14±0,1','15±0,1'))
  s.leader(F((29,7)),(132,62),(156,62),w('pin_d','⌀18±0,1','⌀19±0,1'))
- rough_lead(s,F((14,8)),(85,57),w('square_ra','3,2','1,6'))
+ if mutation=='local_old_defect':rough_lead(s,F((14,8)),(85,57),'3,2')
+ else:draw_local(s,'square','Ra '+w('square_ra','3,2','1,6'),{'local_other_surface':'other_surface','local_off_surface':'off_surface','local_float':'floating_V','local_merged':'merged_stroke','local_missing_shelf':'no_lower_shelf','local_dup_shelf':'duplicate_shelf','local_missing_arrow':'missing_arrow','local_wrong_arrow':'wrong_arrow','local_crossing':'extra_crossing','local_duplicate_leg':'extra_coincident_leg','local_wrong_method':'wrong_method'}.get(mutation))
  # Axial centerline follows the actual eccentric shaft, not the square center.
  for fn in (F,A):
   p0=fn((22,-2));p1=fn((70,-2));s.center((p0[0]-7,p0[1]),(p1[0]+5,p1[1]),anchors=[p0,p1]+([fn((58,-2))] if fn==A else []))
@@ -76,7 +84,7 @@ def render(step,pdf,mutation=None):
  s.hd(415,430,86,102.5,102.5,w('notch_width','6±0,1','7±0,1'))
  s.vd(423,102.5,112.5,415,415,w('notch_depth','4±0,1','5±0,1'))
  s.leader(A((69.5,6.5)),(515,84),(550,84),w('chamfer','1±0,1×45°','2±0,1×45°'))
- rough_lead(s,A((30,7)),(390,73),w('pin_ra','1,6','3,2'))
+ draw_local(s,'pin','Ra '+w('pin_ra','1,6','3,2'))
  s.center((465,95),(465,154),anchors=[(465,125)])
  # Square removed section, only true cross-section material.
  s.hd(225,265,94,110,110,w('square_af','16±0,1','17±0,1'))

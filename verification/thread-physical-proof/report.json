@@ -1,0 +1,247 @@
+{
+  "status": "passed",
+  "cad": {
+    "external": {
+      "cylinders": [
+        [
+          14.0,
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          45.0,
+          60.0
+        ],
+        [
+          10.0,
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          1.5,
+          45.0
+        ]
+      ],
+      "cones": [
+        [
+          0.785398163397,
+          0.0,
+          1.5000000000000002
+        ]
+      ],
+      "step_sha256": "5be427d955d8ee3b58cfa4e549ece5bd414b44cb02e4bd9cfc8444d64cad2eba",
+      "helical_geometry_proved": false
+    },
+    "blind": {
+      "cylinders": [
+        [
+          6.9175,
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          1.5,
+          34.0
+        ]
+      ],
+      "cones": [
+        [
+          0.785398163397,
+          0.0,
+          1.5000000000000002
+        ],
+        [
+          1.029744258677,
+          34.0,
+          38.156453332123185
+        ]
+      ],
+      "step_sha256": "32bb24cb08be1c8a0934ace13af80fb0b8242a2078c87c9e99b808ebdde6a6e7",
+      "helical_geometry_proved": false
+    },
+    "pipe": {
+      "cylinders": [
+        [
+          9.3155,
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          0.0,
+          32.0
+        ]
+      ],
+      "cones": [],
+      "step_sha256": "3fc21fde251248be2fc5cdd5a5f12c76aeff72eab4a38e7eedb53d176efe8902",
+      "helical_geometry_proved": false
+    }
+  },
+  "pdf": {
+    "arc_groups": {
+      "external_end": [
+        {
+          "radius_mm": 10,
+          "width_mm": 0.6,
+          "actual_span_deg": 360.0,
+          "visible_ink_probes": 24,
+          "white_gap_probes": 0,
+          "raster_median_width_mm": 0.6000000000000001
+        },
+        {
+          "radius_mm": 8.773,
+          "width_mm": 0.3,
+          "actual_span_deg": 269.999804807346,
+          "visible_ink_probes": 19,
+          "white_gap_probes": 5,
+          "raster_median_width_mm": 0.275
+        },
+        {
+          "radius_mm": 14,
+          "width_mm": 0.6,
+          "actual_span_deg": 359.99999999999994,
+          "visible_ink_probes": 24,
+          "white_gap_probes": 0,
+          "raster_median_width_mm": 0.6000000000000001
+        }
+      ],
+      "external_section": [
+        {
+          "radius_mm": 10,
+          "width_mm": 0.6,
+          "actual_span_deg": 360.0,
+          "visible_ink_probes": 24,
+          "white_gap_probes": 0,
+          "raster_median_width_mm": null
+        },
+        {
+          "radius_mm": 8.773,
+          "width_mm": 0.3,
+          "actual_span_deg": 269.9997858781569,
+          "visible_ink_probes": 19,
+          "white_gap_probes": 0,
+          "raster_median_width_mm": null
+        }
+      ],
+      "blind_end": [
+        {
+          "radius_mm": 6.9175,
+          "width_mm": 0.6,
+          "actual_span_deg": 360.0,
+          "visible_ink_probes": 24,
+          "white_gap_probes": 0,
+          "raster_median_width_mm": 0.6000000000000001
+        },
+        {
+          "radius_mm": 8,
+          "width_mm": 0.3,
+          "actual_span_deg": 269.9999666066116,
+          "visible_ink_probes": 19,
+          "white_gap_probes": 5,
+          "raster_median_width_mm": 0.275
+        }
+      ],
+      "pipe_end": [
+        {
+          "radius_mm": 9.3155,
+          "width_mm": 0.6,
+          "actual_span_deg": 360.0,
+          "visible_ink_probes": 24,
+          "white_gap_probes": 0,
+          "raster_median_width_mm": 0.6000000000000001
+        },
+        {
+          "radius_mm": 10.4775,
+          "width_mm": 0.3,
+          "actual_span_deg": 269.9999096875873,
+          "visible_ink_probes": 19,
+          "white_gap_probes": 5,
+          "raster_median_width_mm": 0.30000000000000004
+        }
+      ]
+    },
+    "hatch_gap_ink_counts": [
+      36,
+      20,
+      20
+    ],
+    "actual_hidden_equal_width_mm": 0.3,
+    "addressed_dimension_count": 7,
+    "thread_parameters_from_step": false
+  },
+  "glyph": {
+    "dpi": 600,
+    "glyph_source_identity": true,
+    "exact_painting_paths_and_clips_identity": true,
+    "all_text_runs": 22,
+    "overlap_cases": [],
+    "new_only_cases": [],
+    "total_added_pixels": 0,
+    "manufacturing_release_allowed": false
+  },
+  "positive_alternate_gap": true,
+  "pdf_negatives": {
+    "external_full_arc": "('end actual radius, width, arc coverage', (210, 74), 8.773, 0.3, 270, [(14.00195008729381, 0.5999998400608698, 359.99999999999994), (10.001421499270862, 0.5999998400608698, 360.0), (8.77423607316485, 0.30000010927518206, 360.00000000000006)])",
+    "external_half_arc": "('end actual radius, width, arc coverage', (210, 74), 8.773, 0.3, 270, [(14.00195008729381, 0.5999998400608698, 359.99999999999994), (10.001421499270862, 0.5999998400608698, 360.0), (8.774269875991969, 0.30000010927518206, 179.99935839523766)])",
+    "external_short_arc": "('end actual radius, width, arc coverage', (210, 74), 8.773, 0.3, 270, [(14.00195008729381, 0.5999998400608698, 359.99999999999994), (10.001421499270862, 0.5999998400608698, 360.0), (8.773409945498958, 0.30000010927518206, 224.99945736230623)])",
+    "external_missing_arc": "('no extra end circles, ordinary chamfer omitted', (210, 74), [(14.00195008729381, 0.5999998400608698, 359.99999999999994), (10.001421499270862, 0.5999998400608698, 360.0)])",
+    "external_swap_end": "('end actual radius, width, arc coverage', (210, 74), 10, 0.6, 360, [(14.00195008729381, 0.5999998400608698, 359.99999999999994), (8.774230855513615, 0.5999998400608698, 360.0), (10.001410796144471, 0.30000010927518206, 269.9998122270159)])",
+    "external_swap_width": "('end actual radius, width, arc coverage', (210, 74), 10, 0.6, 360, [(14.00195008729381, 0.5999998400608698, 359.99999999999994), (10.001421499270862, 0.30000010927518206, 360.0), (8.77422420516851, 0.5999998400608698, 269.999804807346)])",
+    "external_chamfer_end": "('no extra end circles, ordinary chamfer omitted', (210, 74), [(14.00195008729381, 0.5999998400608698, 359.99999999999994), (10.001421499270862, 0.5999998400608698, 360.0), (8.77422420516851, 0.30000010927518206, 269.999804807346), (8.501203596423135, 0.5999998400608698, 360.0)])",
+    "external_wrong_flank_radius": "('physical vector line, width and type', (85, 65.227), (113, 65.227), 0.3, False)",
+    "external_no_chamfer_cross": "('physical vector line, width and type', (85, 65.227), (113, 65.227), 0.3, False)",
+    "external_flank_thick": "('physical vector line, width and type', (85, 65.227), (113, 65.227), 0.3, False)",
+    "external_full_includes_runout": "('physical vector line, width and type', (85, 65.227), (113, 65.227), 0.3, False)",
+    "missing_runout": "('physical vector line, width and type', (113, 65.227), (116, 64), 0.3, False)",
+    "external_missing_boundary": "('physical vector line, width and type', (113, 64), (113, 84), 0.6, False)",
+    "external_boundary_minor": "('physical vector line, width and type', (113, 64), (113, 84), 0.6, False)",
+    "external_boundary_thin": "('physical vector line, width and type', (113, 64), (113, 84), 0.6, False)",
+    "metric_to_minor_external": "('physical vector line, width and type', (64, 64), (64, 84), 0.3, False)",
+    "external_section_swap_end": "('end actual radius, width, arc coverage', (310, 74), 10, 0.6, 360, [(8.774231364022803, 0.5999998400608698, 360.0), (10.001410548864047, 0.30000010927518206, 269.9999024608676)])",
+    "external_hatch_to_minor": "shaft hatch reaches major line, not thin minor",
+    "blind_full_arc": "('end actual radius, width, arc coverage', (210, 200), 8, 0.3, 270, [(6.918485010878747, 0.5999998400608698, 360.0), (8.001136635685963, 0.30000010927518206, 360.0)])",
+    "blind_swap_end": "('end actual radius, width, arc coverage', (210, 200), 6.9175, 0.6, 360, [(8.001139374913297, 0.5999998400608698, 360.0), (6.9184660254811545, 0.30000010927518206, 269.99965248397837)])",
+    "blind_swap_width": "('end actual radius, width, arc coverage', (210, 200), 6.9175, 0.6, 360, [(6.918485010878747, 0.30000010927518206, 360.0), (8.001133117613275, 0.5999998400608698, 269.9999666066116)])",
+    "blind_chamfer_end": "('no extra end circles, ordinary chamfer omitted', (210, 200), [(6.918485010878747, 0.5999998400608698, 360.0), (8.001133117613275, 0.30000010927518206, 269.9999666066116), (6.318393463491782, 0.5999998400608698, 360.0)])",
+    "blind_minor_thin": "('physical vector line, width and type', (86.5, 193.0825), (119, 193.0825), 0.6, False)",
+    "blind_major_thick": "('physical vector line, width and type', (85.4175, 192), (107, 192), 0.3, False)",
+    "blind_thread_to_drill": "('physical vector line, width and type', (85.4175, 192), (107, 192), 0.3, False)",
+    "blind_missing_boundary": "('physical vector line, width and type', (107, 192), (107, 208), 0.6, False)",
+    "blind_boundary_minor": "('physical vector line, width and type', (107, 192), (107, 208), 0.6, False)",
+    "metric_to_minor_internal": "('physical vector line, width and type', (63, 192), (63, 208), 0.3, False)",
+    "blind_depth_to_tip": "('physical vector line, width and type', (85, 250), (119, 250), 0.3, False)",
+    "blind_hatch_to_major": "hole hatch reaches minor line through thin-major region",
+    "hidden_swapped_width": "('physical vector line, width and type', (301.5, 193.0825), (334, 193.0825), 0.3, True)",
+    "hidden_missing_major": "('physical vector line, width and type', (300.4175, 192), (322, 192), 0.3, True)",
+    "hidden_solid_major": "('physical vector line, width and type', (300.4175, 192), (322, 192), 0.3, True)",
+    "hidden_missing_boundary": "('physical vector line, width and type', (322, 192), (322, 208), 0.3, True)",
+    "pipe_full_arc": "('end actual radius, width, arc coverage', (210, 330), 10.4775, 0.3, 270, [(9.316811941078921, 0.5999998400608698, 360.0), (10.478989594403647, 0.30000010927518206, 360.0)])",
+    "pipe_swap_end": "('end actual radius, width, arc coverage', (210, 330), 9.3155, 0.6, 360, [(10.478978078366344, 0.5999998400608698, 360.0), (9.31680794887665, 0.30000010927518206, 269.999946895119)])",
+    "pipe_major_thick": "('physical vector line, width and type', (85, 319.5225), (117, 319.5225), 0.3, False)",
+    "pipe_wrong_diameter_label": "('physical vector line, width and type', (103, 320.6845), (135, 332), 0.3, False)",
+    "pipe_wrong_anchor": "('physical vector line, width and type', (103, 320.6845), (135, 332), 0.3, False)",
+    "masked_arc": "('visible actual arc ink', (210, 74), 10, 130)",
+    "masked_boundary": "('raster visible line', (107, 192), (107, 208))",
+    "masked_g_label": "('raster visible line', (135, 332), (180, 332))"
+  },
+  "pdf_negative_count": 42,
+  "authority_negatives": {
+    "missing_authority": "rejected before output",
+    "wrong_edition": "rejected before output",
+    "wrong_hash": "rejected before output",
+    "wrong_designation": "rejected before output",
+    "unknown_field": "rejected before output",
+    "duplicate_record": "rejected before output",
+    "wrong_pitch": "rejected before output",
+    "manufacturing_true": "rejected before output"
+  },
+  "authority_negative_count": 8,
+  "exact_pdf_replay": true,
+  "pdf_sha256": "3df49d17c94f2ee8541dd2ef5853479421e91ce7d1cd2cfaee358c4aa6a4c2b4",
+  "requirements_sha256": "097d5f10ef5d19be49359497d7e69571b00b0fc485acc9585fec47584a55654c",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false
+}

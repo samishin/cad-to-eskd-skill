@@ -1,0 +1,267 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 16,
+    "cylinder_addresses": [
+      [
+        6.0,
+        -30.0,
+        6.0,
+        0.0,
+        100.0,
+        240.00000000001612
+      ],
+      [
+        4.0,
+        -30.0,
+        6.0,
+        0.0,
+        100.0,
+        239.9999999999874
+      ],
+      [
+        6.0,
+        30.0,
+        8.0,
+        0.0,
+        40.0,
+        230.00000000000244
+      ],
+      [
+        6.0,
+        30.0,
+        8.0,
+        58.0,
+        100.0,
+        230.00000000000244
+      ],
+      [
+        8.0,
+        30.0,
+        8.0,
+        0.0,
+        40.0,
+        230.00000000002626
+      ],
+      [
+        8.0,
+        30.0,
+        8.0,
+        58.0,
+        100.0,
+        230.00000000002626
+      ]
+    ],
+    "normal_thickness_mm": 2,
+    "true_normal_surface_points": 90,
+    "max_surface_error_mm": 5.329070518200751e-15,
+    "actual_open_end_gaps": [
+      {
+        "end_face_x": [
+          0.0,
+          100.0
+        ],
+        "center": [
+          50.0,
+          -25.66987298107475,
+          8.499999999999567
+        ],
+        "actual_clearance_mm": 6.0,
+        "normal_gauge_mm": 2,
+        "scope": "selected actual terminal face versus panel plane, not global functional gap"
+      },
+      {
+        "end_face_x": [
+          0.0,
+          40.0
+        ],
+        "center": [
+          20.0,
+          24.637688898166754,
+          12.499513267805206
+        ],
+        "actual_clearance_mm": 9.856725658119,
+        "normal_gauge_mm": 2,
+        "scope": "selected actual terminal face versus panel plane, not global functional gap"
+      },
+      {
+        "end_face_x": [
+          58.0,
+          100.0
+        ],
+        "center": [
+          79.0,
+          24.637688898166754,
+          12.499513267805206
+        ],
+        "actual_clearance_mm": 9.856725658119,
+        "normal_gauge_mm": 2,
+        "scope": "selected actual terminal face versus panel plane, not global functional gap"
+      }
+    ],
+    "material_void_probes": 1260,
+    "independent_volume_mm3": 20581.157561752218,
+    "actual_volume_mm3": 20581.157561752818
+  },
+  "pdf": {
+    "native_vector_raster_segments": [
+      260,
+      405,
+      496,
+      214,
+      496
+    ],
+    "addressed_dimension_spans": 7,
+    "actual_extension_checks": 14,
+    "section_arrows": 6,
+    "removed_sections": 3,
+    "details": [
+      {
+        "segments": 213,
+        "true_circular_arc_segments": 210
+      },
+      {
+        "segments": 285,
+        "true_circular_arc_segments": 282
+      }
+    ],
+    "table_cells": 18,
+    "material_hatch_fractions": [
+      0.10796992481203008,
+      0.10935613682092556,
+      0.11327967806841047,
+      0.10356949702541915,
+      0.11600865332612223,
+      0.11225820473810041
+    ],
+    "void_ink_fractions": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "negatives": [
+    [
+      "thickness",
+      "independent constant-thickness sector volumes"
+    ],
+    [
+      "length",
+      "independent constant-thickness sector volumes"
+    ],
+    [
+      "left_radius",
+      "independent constant-thickness sector volumes"
+    ],
+    [
+      "right_radius",
+      "independent constant-thickness sector volumes"
+    ],
+    [
+      "same_radius",
+      "independent constant-thickness sector volumes"
+    ],
+    [
+      "left_angle",
+      "independent constant-thickness sector volumes"
+    ],
+    [
+      "right_angle",
+      "independent constant-thickness sector volumes"
+    ],
+    [
+      "same_angle",
+      "independent constant-thickness sector volumes"
+    ],
+    [
+      "almost_closed",
+      "one true body, 16 faces"
+    ],
+    [
+      "left_missing",
+      "one true body, 16 faces"
+    ],
+    [
+      "right_missing",
+      "one true body, 16 faces"
+    ],
+    [
+      "notch_missing",
+      "one true body, 16 faces"
+    ],
+    [
+      "notch_shift",
+      "all distinct analytic rolling surfaces, axial interruptions and actual angle spans"
+    ],
+    [
+      "notch_width",
+      "independent constant-thickness sector volumes"
+    ],
+    [
+      "notch_depth",
+      "independent constant-thickness sector volumes"
+    ],
+    [
+      "wrong_side",
+      "independent constant-thickness sector volumes"
+    ],
+    [
+      "wrong_length",
+      "('addressed text', '100', 200, 346)"
+    ],
+    [
+      "wrong_notch_position",
+      "('addressed text', '40', 140, 141)"
+    ],
+    [
+      "wrong_notch_width",
+      "('addressed text', '18', 198, 151)"
+    ],
+    [
+      "wrong_notch_depth",
+      "('addressed text', '54', 694, 141)"
+    ],
+    [
+      "wrong_cut",
+      "section shaft"
+    ],
+    [
+      "wrong_radius",
+      "('addressed text', 'R4', 660.0, 282)"
+    ],
+    [
+      "wrong_thickness",
+      "('addressed text', '2', 700, 310)"
+    ],
+    [
+      "wrong_angle",
+      "('addressed text', '230°', 470, 465)"
+    ],
+    [
+      "wrong_gap",
+      "('addressed text', '9,857', 470, 475)"
+    ],
+    [
+      "wrong_scope",
+      "('TT identity', '    технология, развертка и нагрузки не заданы.')"
+    ],
+    [
+      "detail_missing",
+      "authentic local curl contour"
+    ],
+    [
+      "no_hatch",
+      "('actual material hatch', [0.0, 0.0, 0.0, 0.10356949702541915, 0.11600865332612223, 0.11225820473810041])"
+    ]
+  ],
+  "exact_replay": true,
+  "sha256": {
+    "SPURV-0297.step": "10d354d15d4e6c9d4bb30fbe657645f6a6b96dc164c57333379676322c216b63",
+    "SPURV-0297.pdf": "642a4b273e24d570279fd2b6bf77a8c3405f966c864a80a18da86344f482faf3",
+    "requirements.json": "3b939bd6d7433aad076f06c05cfb383bffa8b9e602f0321ec0708af22c9e5c20"
+  },
+  "physical_audit_sha256": "851c425e160677d001bd6584ad165db09bf38612cf950652769cb05dd419fb6b"
+}

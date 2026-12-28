@@ -81,8 +81,9 @@ def dimensions_84(trace,spans,arrows,page,req,api):
    vv=[(v.x/api.U,v.y/api.U) for it in dr['items'] if it[0]=='l' for v in it[1:]]
    if all(any(same(p,q,.055) for q in vv) for p in vertices):return
   raise AssertionError('datum triangle missing')
- triangle([(511,143),(509.3,146.1),(512.7,146.1)]);triangle([(431.3,42),(434.7,42),(433,39)])
+ triangle([(509.3,143),(512.7,143),(511,146.1)]);triangle([(431.3,42),(434.7,42),(433,39)])
  objects.append(free('datum_A','datum','A-A',[F('А',(507,151,515,158))],['/upper_base_parallelism'],{'datum':'А','element':'plane'},'base underside Z0',shape=[507,143,515,158]))
+ objects[-1]['datum_triangle_vertices_mm']=[[509.3,143],[512.7,143],[511,146.1]]
  objects.append(free('datum_V','datum','A-A',[F('В',(429,27,437,34))],['/left_bore'],{'datum':'В','element':'derived_axis'},'left bore axis Y32 Z40',shape=[429,27,437,47]))
  for id,t,view,r in [('section_A','А-А','A-A',(425,9,446,19)),('section_B','Б-Б','B-B',(397,193,420,204))]:objects.append(free(id,'view_label',view,[F(t,r)]))
  for k,(tip,label,r) in enumerate([((50,269),'А',(45,257,53,268)),((260,269),'А',(260,275,270,284)),((73,193),'Б',(80,190,90,199)),((73,340),'Б',(80,338,90,346))]):

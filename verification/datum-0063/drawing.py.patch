@@ -1,0 +1,11 @@
+--- a/examples/hlr-0063/drawing.py
++++ b/examples/hlr-0063/drawing.py
+@@ -86,7 +86,7 @@
+     # Triangle attached to an extension below the base, not inside part.
+     # Datum A at base and parallelism on both top lands; remove redundant rotated text.
+     bx=BX+75;by=BZ
+-    s.poly([(bx,by),(bx-1.7,by+3.1),(bx+1.7,by+3.1)],fill=1)
++    s.poly([(bx,by),(bx-1.7,by+3.1),(bx+1.7,by+3.1)] if mutation=='datum_old_orientation' else [(bx-1.7,by),(bx+1.7,by),(bx,by+3.1)],fill=1)
+     s.line((bx,by+3.1),(bx,by+8),.22);s.rect(bx-4,by+8,bx+4,by+15,.24);s.text(bx,by+13.5,'А',3.5)
+     fx,fy=494,65
+     s.rect(fx,fy,fx+29,fy+7,.24);s.line((fx+7,fy),(fx+7,fy+7),.24);s.line((fx+22,fy),(fx+22,fy+7),.24)

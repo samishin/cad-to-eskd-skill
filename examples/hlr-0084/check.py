@@ -53,7 +53,7 @@ def check_pdf(path,s,geo):
   assert txt((423,8,448,21))=='А-А' and txt((395,193,421,206))=='Б-Б','cut captions'
   assert txt((540,400,588,414))=='','graph 9 unconfirmed, must remain empty'
   assert txt((475,12,499,22))=='4±0,1','counterbore depth address'
-  assert txt((418,93,444,104))=='Ra1,6','left Ra address'
+  assert txt((348,63.5,370,72.5))=='Ra1,6','left Ra address'
   assert txt((517,50,544,61))=='Ra1,6','right Ra address'
   assert txt((516,104,545,115))=='Ra3,2','counterbore Ra address'
   a1=check_unilateral(p,'⌀16H7',(431.2,73.845),'(+0,018)',(0,-1),upper=True);a2=check_unilateral(p,'⌀20H8',(555.2,74.309),'(+0,033)',(0,-1),upper=True)
@@ -73,8 +73,38 @@ def check_pdf(path,s,geo):
    expected=[t,(a-.55*dy,b+.55*dx),(a+.55*dy,b-.55*dx)]
    assert any(all(any(math.dist(q,v)<.065 for v in vv) for q in expected) for vv in arrows),('arrow',t,d)
   for tip,direction in [((50,269),(0,-1)),((260,269),(0,-1)),((73,193),(-1,0)),((73,340),(-1,0)),((557,83),(0,-1))]:arrow_at(tip,direction)
-  leads=[(A((22.25,48.25)),(357,31)),(A((34,32)),(417,104)),(A((65,50)),(516,61)),(A((75,28)),(515,115)),(B((59,12)),(488,229)),((245,119),(270,78.5))]
+  leads=[(A((22.25,48.25)),(357,31)),(A((34,32)),(373,72.5)),(A((65,50)),(516,61)),(A((75,28)),(515,115)),(B((59,12)),(488,229)),((245,119),(270,78.5))]
   for t,b in leads:assert exact(t,b,thin),('leader',t,b);arrow_at(t,(t[0]-b[0],t[1]-b[1]))
+  # Exact physical local finish symbols, shelves, text, and original cylindrical BRep addresses.
+  finish=[('left',1.6,(345,72.5),(373,72.5),(345,72.5),(34,32,32),8,1),
+          ('right',1.6,(516,61),(516,61),(543,61),(65,32,50),10,-1),
+          ('counterbore',3.2,(515,115),(515,115),(544,115),(75,32,28),12,1)]
+  witnesses=[]
+  for ident,val,anchor,el,end,point,r,void_sign in finish:
+   x,y=anchor
+   seg=[((x-2.5,y-4),(x,y)),((x,y),(x+4.5,y-7.8)),((x+4.5,y-7.8),(x+24,y-7.8))]
+   assert all(exact(a,b,thin) for a,b in seg),'local roughness sign strokes'
+   assert exact(el,end,thin),'local roughness horizontal shelf'
+   tip=A((point[0],point[2]));arrow_at(tip,(tip[0]-el[0],tip[1]-el[1]))
+   faces=[f for f in s.Faces() if f.geomType()=='CYLINDER' and abs(f._geomAdaptor().Cylinder().Radius()-r)<1e-6 and f.distance(cq.Vertex.makeVertex(*point))<1e-6]
+   assert len(faces)==1,'physical same cylindrical surface address'
+   x0,y0,z0=point;assert s.isInside(cq.Vector(x0,y0,z0-void_sign*.1),1e-6) and not s.isInside(cq.Vector(x0,y0,z0+void_sign*.1),1e-6),'material and void opposite sides of same physical surface'
+   # The upward or downward arrow and all V/bar/shelf lines must be actually visible, not just vector operators under a white mask.
+   clip=fitz.Rect(*[q*U for q in (min(x-3,el[0],end[0])-.5,y-8.5,max(x+25,el[0],end[0])+.5,y+.7)])
+   pix0=p.get_pixmap(dpi=600,clip=clip,colorspace=fitz.csGRAY,alpha=False);buf0=pix0.samples_mv
+   def black0(q):
+    xx,yy=round(q[0]*600/25.4)-pix0.x,round(q[1]*600/25.4)-pix0.y
+    return any(0<=xx+i<pix0.width and 0<=yy+j<pix0.height and buf0[(yy+j)*pix0.stride+xx+i]<145 for i in (-1,0,1) for j in (-1,0,1))
+   checks=0
+   for a,b in seg+[(el,end)]:
+    for k in (.15,.3,.45,.6,.75,.9):
+     pp=tuple(a[j]+k*(b[j]-a[j]) for j in range(2));assert black0(pp),('physical roughness leg/bar/shelf ink missing',ident,pp);checks+=1
+   assert abs(el[1]-end[1])<1e-7,'horizontal shelf'
+   witnesses.append({'surface':ident,'point_xyz_mm':point,'symbol_anchor_mm':anchor,'shelf_mm':[el,end],'arrow_direction':[(tip[0]-el[0])/math.dist(tip,el),(tip[1]-el[1])/math.dist(tip,el)],'physical_sign_ink_witnesses':checks})
+  # The changed leader approaches its original lower wall from inside the through-bore, not hatch.
+  for k in (.05,.15,.3,.5,.65,.75):
+   xx=403+(373-403)*k;yy=79+(72.5-79)*k;world=((xx-335)/2,32,(143-yy)/2)
+   assert not s.isInside(cq.Vector(*world),1e-6),'left roughness leader crosses section material'
   dims=[((53,173),(253,173)),((53,26),(97,26)),((97,26),(137,26)),((137,26),(169,26)),((169,26),(209,26)),((33,31),(33,143)),((268,119),(268,143)),((31,205),(31,333)),((44,231),(44,307)),((44,307),(44,333)),((73,347),(233,347)),((274,229),(274,309)),((274,309),(274,333)),((285,269),(285,333)),((319,63),(319,143)),((433,47),(433,79)),((557,43),(557,83)),((578,39),(578,87)),((359,287),(377,287))]
   for l,r in dims:
    assert exact(l,r,thin),('dimension',l,r);v=(r[0]-l[0],r[1]-l[1]);arrow_at(l,(-v[0],-v[1]));arrow_at(r,v)
@@ -104,23 +134,52 @@ def check_pdf(path,s,geo):
   for x,y in [(389,56),(465,56),(438,92),(365,260),(441,260)]:assert frac(x,y)<.04,('void hatched',x,y)
   crosses=[check_cross(p,top((x,y))) for x in (10,90) for y in (12,52)]
   assert all(check_raster_cross(p,v['center_mm']) for v in crosses)
-  return {'true_HLR_samples':[len(q) for q in allpts],'fit_deviations':[a1,a2],'dimension_lines':len(dims)+2,'leader_addresses':len(leads),'centre_crosses':len(crosses),'stamp':stamp}
+  return {'true_HLR_samples':[len(q) for q in allpts],'fit_deviations':[a1,a2],'dimension_lines':len(dims)+2,'leader_addresses':len(leads),'centre_crosses':len(crosses),'stamp':stamp,'local_roughness_witnesses':witnesses}
 def reject(fn,label):
  try:fn()
  except (AssertionError,ValueError) as e:return (label,str(e)[:200])
  raise AssertionError('accepted wrong case: '+label)
 def main():
+ from datum_planar_witness import check as datum_check
  step=ROOT/'SPURV-0084.step';pdf=ROOT/'SPURV-0084.pdf';s,g=check_model(step);e=check_pdf(pdf,s,g);neg=[];volumes={}
+ from glyph_locality import local_address,verify_visual
+ with fitz.open(str(pdf)) as doc:e['local_glyph_addresses']=local_address(doc[0])
+ e['physical_glyph_screen']=verify_visual(pdf)
+ with fitz.open(str(pdf)) as doc:e['planar_datum_witness']=datum_check(doc[0],'0084')
  with tempfile.TemporaryDirectory() as td:
   tmp=Path(td)
   for label in ('ear_shift','ear_width','axis_shift','left_dia','bore_swap','cb_depth','chamfer','mount_shift','countersink'):
    p=tmp/(label+'.step');m=make_model(p,label);volumes[label]=m.Volume()-s.Volume();neg.append(reject(lambda:check_model(p),label))
-  for label in ('removed_A','removed_B','caption','gap','reverse_A','swap_fit','left_fit','step_depth','chamfer_size','left_ra','wrong_datum','mount_dia','stamp_divider','stamp_org','general_unscaled','bracket_oversized','general_wrong_value'):
+  for label in ('removed_A','removed_B','caption','gap','reverse_A','swap_fit','left_fit','step_depth','chamfer_size','left_ra','wrong_datum','mount_dia','stamp_divider','stamp_org','general_unscaled','bracket_oversized','general_wrong_value','roughness_old_overlap','roughness_wrong_surface','roughness_reverse_arrow'):
    p=tmp/(label+'.pdf');render(step,p,label);neg.append(reject(lambda:check_pdf(p,s,g),label))
   masked=tmp/'masked_hatch.pdf'
   with fitz.open(str(pdf)) as doc:
    doc[0].draw_rect(fitz.Rect(*[q*U for q in (383,33,391,43)]),color=(1,1,1),fill=(1,1,1),overlay=True);doc.save(str(masked))
   neg.append(reject(lambda:check_pdf(masked,s,g),'masked_hatch'))
+  masked_sign=tmp/'masked_roughness_sign.pdf'
+  with fitz.open(str(pdf)) as doc:
+   doc[0].draw_rect(fitz.Rect(*[q*U for q in (342,64.2,351,73.2)]),color=(1,1,1),fill=(1,1,1),overlay=True);doc.save(str(masked_sign))
+  neg.append(reject(lambda:check_pdf(masked_sign,s,g),'masked_roughness_sign'))
+  for label in ('glyph_old_40','glyph_old_fit','glyph_old_mount','glyph_wrong_mount_address'):
+   gp=tmp/(label+'.pdf');render(step,gp,label)
+   def bad():
+    check_pdf(gp,s,g)
+    with fitz.open(str(gp)) as doc:local_address(doc[0])
+   neg.append(reject(bad,label))
+   if label!='glyph_wrong_mount_address':
+    neg.append(reject(lambda:verify_visual(gp),label+'_physical'))
+  masked_label=tmp/'masked_dimension_label.pdf'
+  with fitz.open(str(pdf)) as doc:
+   doc[0].draw_rect(fitz.Rect(*[q*U for q in (386,281,405,286)]),color=(1,1,1),fill=(1,1,1),overlay=True);doc.save(str(masked_label))
+  neg.append(reject(lambda:verify_visual(masked_label),'masked_dimension_label'))
+  old=tmp/'datum-old.pdf';render(step,old,'datum_old_orientation')
+  def bad_datum(q):
+      with fitz.open(str(q)) as doc:datum_check(doc[0],'0084')
+  neg.append(reject(lambda:bad_datum(old),'datum_old_orientation'))
+  mask=tmp/'datum-mask.pdf'
+  with fitz.open(str(pdf)) as doc:
+      doc[0].draw_rect(fitz.Rect(*[v*U for v in (509,143.3,513,146.4)]),color=(1,1,1),fill=(1,1,1),overlay=True);doc.save(str(mask))
+  neg.append(reject(lambda:bad_datum(mask),'datum_white_mask'))
   regenerated=tmp/'regenerated.step';rep_pdf=tmp/'regenerated.pdf';make_model(regenerated);q,g2=check_model(regenerated);render(regenerated,rep_pdf);e2=check_pdf(rep_pdf,q,g2);assert abs(q.Volume()-s.Volume())<1e-6 and sha(rep_pdf)==sha(pdf),'reproducibility'
   regen={'pdf_byte_identical':True,'step_byte_identical':sha(regenerated)==sha(step),'step_semantically_rechecked':True,'regenerated_step_sha256':sha(regenerated)}
  report={'status':'educational_verified_only','design_release':False,'geometry':g,'pdf':e,'mutations_rejected':neg,'volume_deltas_mm3':volumes,'reproducibility':regen,'sha256':{p.name:sha(p) for p in (step,pdf,ROOT/'requirements.json')}}

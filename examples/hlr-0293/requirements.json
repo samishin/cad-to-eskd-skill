@@ -1,0 +1,16 @@
+{
+ "designation":"СПУРВ.0293","revision":"01","name":"Блок пазовый",
+ "profile":"civil_combined_fixture_block_three_dovetail_slots_one_changes_cross_section",
+ "source":"Собственная учебная геометрия; согласованные конструктором рабочие требования отсутствуют.",
+ "envelope_mm":[120,90,32],
+ "slots":[
+  {"address":"П1","direction":"X","extent":[0,68],"center":20,"mouth":8,"root":16,"depth":8},
+  {"address":"П2","direction":"Y","extent":[0,40],"center":95,"mouth":12,"root":20,"depth":10},
+  {"address":"П3а","direction":"X","extent":[80,106],"center":70,"mouth":10,"root":22,"depth":12},
+  {"address":"П3б","direction":"X","extent":[106,120],"center":70,"mouth":10,"root":18,"depth":8}
+ ],
+ "stepped_section":{"direction":"-X","x_planes":[35,98],"join_y":45},
+ "transverse_section":{"direction":"-Y","y":20},
+ "additional_removed_section":{"direction":"-X","x":110},
+ "material":null,"fits":null,"roughness":null,"tolerances":null,"technology":null,"manufacturing_release_allowed":false
+}

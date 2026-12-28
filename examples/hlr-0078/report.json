@@ -1,300 +1,395 @@
 {
-  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
-  "verified": {
-    "pdf_sha256": "6d38b87a0e50b84f4279fbe599c50718d2728911ee124f2597f3806725173dd0",
-    "audit": "occt_hlr_and_raster_fixed_fixture",
-    "shape_signature": "tangent_arc_adjustment_cam_fixed_nominal_01",
-    "evidence": {
-      "full_HLR_sample_counts": [
-        900,
-        2309,
-        1203,
-        842
-      ],
-      "table_cells": 8,
-      "checked_centres": 3,
-      "checked_dim_lines": 10,
-      "checked_leaders": 6,
-      "deviations": [
-        {
-          "nominal": "⌀36",
-          "deviation": "+0,2",
-          "origin_mm": [
-            426.352,
-            61.3
-          ],
-          "baseline_offset_mm": -2.1,
-          "size_ratio": 0.714
-        },
-        {
-          "nominal": "⌀8H7",
-          "deviation": "(+0,015)",
-          "origin_mm": [
-            529.579,
-            61.3
-          ],
-          "baseline_offset_mm": -2.1,
-          "size_ratio": 0.714
-        },
-        {
-          "nominal": "⌀24H7",
-          "deviation": "(+0,021)",
-          "origin_mm": [
-            426.648,
-            143.3
-          ],
-          "baseline_offset_mm": -2.1,
-          "size_ratio": 0.714
-        },
-        {
-          "nominal": "⌀6,5",
-          "deviation": "+0,15",
-          "origin_mm": [
-            466.313,
-            184.3
-          ],
-          "baseline_offset_mm": -2.1,
-          "size_ratio": 0.714
-        },
-        {
-          "nominal": "⌀12",
-          "deviation": "+0,2",
-          "origin_mm": [
-            465.986,
-            250.3
-          ],
-          "baseline_offset_mm": -2.1,
-          "size_ratio": 0.714
-        }
-      ],
-      "checked_tangents": 2,
-      "material_fill_density": [
-        0.09457209457209458,
-        0.09451019066403682,
-        0.08658008658008658,
-        0.07725607725607726
-      ],
-      "void_density": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "geometry": {
-        "faces": 15,
-        "cylinder_edge_records": [
-          [
-            [
-              34.0,
-              5.329070518201e-15,
-              1.7763568394e-15,
-              0.0
-            ],
-            [
-              34.0,
-              5.329070518201e-15,
-              1.7763568394e-15,
-              16.0
-            ]
-          ],
-          [
-            [
-              20.0,
-              52.0,
-              0.0,
-              0.0
-            ],
-            [
-              20.0,
-              52.0,
-              0.0,
-              16.0
-            ]
-          ],
-          [
-            [
-              6.0,
-              20.0,
-              15.0,
-              0.0
-            ],
-            [
-              6.0,
-              20.0,
-              15.0,
-              4.0
-            ]
-          ],
-          [
-            [
-              4.0,
-              52.0,
-              0.0,
-              6.0
-            ],
-            [
-              4.0,
-              52.0,
-              0.0,
-              16.0
-            ]
-          ],
-          [
-            [
-              18.0,
-              0.0,
-              0.0,
-              13.0
-            ],
-            [
-              18.0,
-              0.0,
-              0.0,
-              16.0
-            ]
-          ],
-          [
-            [
-              3.25,
-              20.0,
-              15.0,
-              4.0
-            ],
-            [
-              3.25,
-              20.0,
-              15.0,
-              16.0
-            ]
-          ],
-          [
-            [
-              12.0,
-              0.0,
-              0.0,
-              0.8
-            ],
-            [
-              12.0,
-              0.0,
-              0.0,
-              13.0
-            ]
-          ]
-        ],
-        "cone_records": [
-          [
-            44.999999999974314,
-            [
-              [
-                12.0,
-                0.0,
-                0.0,
-                0.8
-              ],
-              [
-                12.8,
-                0.0,
-                0.0,
-                0.0
-              ]
-            ]
-          ]
-        ],
-        "true_arcs": [
-          {
-            "radius": 34,
-            "center": [
-              0,
-              0,
-              16
-            ],
-            "length_mm": 125.35055712270469,
-            "endpoints": [
-              [
-                9.153846153846153,
-                -32.74457360528178,
-                16
-              ],
-              [
-                9.153846153846153,
-                32.74457360528178,
-                16
-              ]
-            ]
-          },
-          {
-            "radius": 20,
-            "center": [
-              52,
-              0,
-              16
-            ],
-            "length_mm": 51.92808430670689,
-            "endpoints": [
-              [
-                57.38461538461539,
-                19.26151388545987,
-                16
-              ],
-              [
-                57.38461538461539,
-                -19.26151388545987,
-                16
-              ]
-            ]
-          }
-        ],
-        "true_tangents": [
-          {
-            "length_mm": 50.07993610219547,
-            "endpoints": [
-              [
-                9.153846153846153,
-                32.74457360528178,
-                16
-              ],
-              [
-                57.38461538461539,
-                19.26151388545987,
-                16
-              ]
-            ]
-          },
-          {
-            "length_mm": 50.07993610219493,
-            "endpoints": [
-              [
-                57.38461538461539,
-                -19.26151388545987,
-                16
-              ],
-              [
-                9.153846153846153,
-                -32.74457360528178,
-                16
-              ]
-            ]
-          }
-        ],
-        "cut_loops": [
-          2,
-          2
-        ],
-        "volume_mm3": 75360.31567967123
-      }
-    }
-  },
+  "status": "educational_verified_only",
   "manufacturing_release_allowed": false,
-  "exact_pdf_repeat": true,
-  "historical_profile_report": {
-    "sha256": "cfca10fc0aa92ac46056f46759b28ce4c630da11c44bfc91273ff97664630dcb",
-    "pdf_sha256": "27af0150917201961359b3a5a04ed5a69ddd4f3c0cdecb99611c9e3a60af5bfa",
-    "negative_cases_not_relabelled_current": true
+  "geometry": {
+    "faces": 15,
+    "cylinder_edge_records": [
+      [
+        [
+          34.0,
+          5.329070518201e-15,
+          1.7763568394e-15,
+          0.0
+        ],
+        [
+          34.0,
+          5.329070518201e-15,
+          1.7763568394e-15,
+          16.0
+        ]
+      ],
+      [
+        [
+          20.0,
+          52.0,
+          0.0,
+          0.0
+        ],
+        [
+          20.0,
+          52.0,
+          0.0,
+          16.0
+        ]
+      ],
+      [
+        [
+          6.0,
+          20.0,
+          15.0,
+          0.0
+        ],
+        [
+          6.0,
+          20.0,
+          15.0,
+          4.0
+        ]
+      ],
+      [
+        [
+          4.0,
+          52.0,
+          0.0,
+          6.0
+        ],
+        [
+          4.0,
+          52.0,
+          0.0,
+          16.0
+        ]
+      ],
+      [
+        [
+          18.0,
+          0.0,
+          0.0,
+          13.0
+        ],
+        [
+          18.0,
+          0.0,
+          0.0,
+          16.0
+        ]
+      ],
+      [
+        [
+          3.25,
+          20.0,
+          15.0,
+          4.0
+        ],
+        [
+          3.25,
+          20.0,
+          15.0,
+          16.0
+        ]
+      ],
+      [
+        [
+          12.0,
+          0.0,
+          0.0,
+          0.8
+        ],
+        [
+          12.0,
+          0.0,
+          0.0,
+          13.0
+        ]
+      ]
+    ],
+    "cone_records": [
+      [
+        44.999999999974314,
+        [
+          [
+            12.0,
+            0.0,
+            0.0,
+            0.8
+          ],
+          [
+            12.8,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ]
+    ],
+    "true_arcs": [
+      {
+        "radius": 34,
+        "center": [
+          0,
+          0,
+          16
+        ],
+        "length_mm": 125.35055712270469,
+        "endpoints": [
+          [
+            9.153846153846153,
+            -32.74457360528178,
+            16
+          ],
+          [
+            9.153846153846153,
+            32.74457360528178,
+            16
+          ]
+        ]
+      },
+      {
+        "radius": 20,
+        "center": [
+          52,
+          0,
+          16
+        ],
+        "length_mm": 51.92808430670689,
+        "endpoints": [
+          [
+            57.38461538461539,
+            19.26151388545987,
+            16
+          ],
+          [
+            57.38461538461539,
+            -19.26151388545987,
+            16
+          ]
+        ]
+      }
+    ],
+    "true_tangents": [
+      {
+        "length_mm": 50.07993610219547,
+        "endpoints": [
+          [
+            9.153846153846153,
+            32.74457360528178,
+            16
+          ],
+          [
+            57.38461538461539,
+            19.26151388545987,
+            16
+          ]
+        ]
+      },
+      {
+        "length_mm": 50.07993610219493,
+        "endpoints": [
+          [
+            57.38461538461539,
+            -19.26151388545987,
+            16
+          ],
+          [
+            9.153846153846153,
+            -32.74457360528178,
+            16
+          ]
+        ]
+      }
+    ],
+    "cut_loops": [
+      2,
+      2
+    ],
+    "volume_mm3": 75360.31567967123
+  },
+  "pdf": {
+    "full_HLR_sample_counts": [
+      900,
+      2309,
+      1203,
+      842
+    ],
+    "table_cells": 8,
+    "checked_centres": 3,
+    "checked_dim_lines": 10,
+    "checked_leaders": 6,
+    "deviations": [
+      {
+        "nominal": "⌀36",
+        "deviation": "+0,2",
+        "origin_mm": [
+          426.352,
+          61.3
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      },
+      {
+        "nominal": "⌀8H7",
+        "deviation": "(+0,015)",
+        "origin_mm": [
+          529.579,
+          61.3
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      },
+      {
+        "nominal": "⌀24H7",
+        "deviation": "(+0,021)",
+        "origin_mm": [
+          426.648,
+          143.3
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      },
+      {
+        "nominal": "⌀6,5",
+        "deviation": "+0,15",
+        "origin_mm": [
+          466.313,
+          184.3
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      },
+      {
+        "nominal": "⌀12",
+        "deviation": "+0,2",
+        "origin_mm": [
+          465.986,
+          250.3
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      }
+    ],
+    "checked_tangents": 2,
+    "material_fill_density": [
+      0.09457209457209458,
+      0.09451019066403682,
+      0.08658008658008658,
+      0.07725607725607726
+    ],
+    "void_density": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "planar_datum_orientation": "full_element_base_on_contour"
+  },
+  "mutations_rejected": [
+    [
+      "major_radius",
+      "bounds"
+    ],
+    [
+      "radius_swap",
+      "bounds"
+    ],
+    [
+      "arc_center",
+      "bounds"
+    ],
+    [
+      "pivot_shift",
+      "('cylinder address or physical axial depth', ((12, 0, 0, 0.8), (12, 0, 0, 13)), [((6.0, 20.0, 15.0, 0.0), (6.0, 20.0, 15.0, 4.0)), ((4.0, 52.0, 0.0, 6.0), (4.0, 52.0, 0.0, 16.0)), ((18.0, 0.4, 0.0, 13.0), (18.0, 0.4, 0.0, 16.0)), ((3.25, 20.0, 15.0, "
+    ],
+    [
+      "pin_shift",
+      "('cylinder address or physical axial depth', ((4, 52, 0, 6), (4, 52, 0, 16)), [((6.0, 20.0, 15.0, 0.0), (6.0, 20.0, 15.0, 4.0)), ((4.0, 52.0, 0.4, 6.0), (4.0, 52.0, 0.4, 16.0)), ((3.25, 20.0, 15.0, 4.0), (3.25, 20.0, 15.0, 16.0))])"
+    ],
+    [
+      "pin_depth",
+      "('cylinder address or physical axial depth', ((4, 52, 0, 6), (4, 52, 0, 16)), [((6.0, 20.0, 15.0, 0.0), (6.0, 20.0, 15.0, 4.0)), ((4.0, 52.0, 0.0, 5.5), (4.0, 52.0, 0.0, 16.0)), ((3.25, 20.0, 15.0, 4.0), (3.25, 20.0, 15.0, 16.0))])"
+    ],
+    [
+      "aux_mirror",
+      "('cylinder address or physical axial depth', ((3.25, 20, 15, 4), (3.25, 20, 15, 16)), [((6.0, 20.0, -15.0, 0.0), (6.0, 20.0, -15.0, 4.0)), ((3.25, 20.0, -15.0, 4.0), (3.25, 20.0, -15.0, 16.0))])"
+    ],
+    [
+      "counterbore_side",
+      "('cylinder address or physical axial depth', ((3.25, 20, 15, 4), (3.25, 20, 15, 16)), [((3.25, 20.0, 15.0, 0.0), (3.25, 20.0, 15.0, 12.0)), ((6.0, 20.0, 15.0, 12.0), (6.0, 20.0, 15.0, 16.0))])"
+    ],
+    [
+      "chamfer",
+      "('cylinder address or physical axial depth', ((12, 0, 0, 0.8), (12, 0, 0, 13)), [((6.0, 20.0, 15.0, 0.0), (6.0, 20.0, 15.0, 4.0)), ((4.0, 52.0, 0.0, 6.0), (4.0, 52.0, 0.0, 16.0)), ((18.0, 0.0, 0.0, 13.0), (18.0, 0.0, 0.0, 16.0)), ((3.25, 20.0, 15.0, "
+    ],
+    [
+      "no_hatch",
+      "cut hatching missing"
+    ],
+    [
+      "cut_ref",
+      "cut labels"
+    ],
+    [
+      "wrong_radius",
+      "['R34±0,1']"
+    ],
+    [
+      "wrong_radius_target",
+      "('leader path', (77.9089778679095, 138.29044254131531), (61.056000119291994, 124.14911512821145))"
+    ],
+    [
+      "wrong_ctr",
+      "['52±0,05']"
+    ],
+    [
+      "reverse_cut_arrow",
+      "('arrow tip/direction', (51, 182), (0, -1))"
+    ],
+    [
+      "wrong_fit",
+      "['⌀24H7(+0,021)']"
+    ],
+    [
+      "pin_depth_label",
+      "['10±0,1']"
+    ],
+    [
+      "rough_swap",
+      "pivot wall roughness"
+    ],
+    [
+      "aux_depth_label",
+      "bottom counterbore depth label address"
+    ],
+    [
+      "wrong_coord",
+      "('coordinate table', 1, 2)"
+    ],
+    [
+      "centre mask",
+      "центр (130, 182): разрыв в фактической печати"
+    ],
+    [
+      "inverted_planar_datum",
+      "planar datum base on real contour, apex to frame"
+    ],
+    [
+      "masked_planar_datum",
+      "('actual filled triangle physical orientation', [0.0, 0.0, 0.0], [0.0, 0.0])"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "major_radius": 1412.9960756975634,
+    "radius_swap": 823.4314893329429,
+    "arc_center": 416.20349102449836,
+    "pivot_shift": 4.307366907596588e-09,
+    "pin_shift": 4.307366907596588e-09,
+    "pin_depth": -25.13274122439907,
+    "aux_mirror": 4.307366907596588e-09,
+    "counterbore_side": 4.307366907596588e-09,
+    "chamfer": -14.0827126641816
   },
   "sha256": {
     "SPURV-0078.step": "fb6959d9c30fd7379c1e9a18aff9f414575134ac77d296364ee129387cdf299f",
-    "SPURV-0078.pdf": "6d38b87a0e50b84f4279fbe599c50718d2728911ee124f2597f3806725173dd0",
+    "SPURV-0078.pdf": "d9e25e59b3df6efcd7b06bb5a58b486dbbc202b6ad53c6147900417b5b920307",
     "requirements.json": "421e72f4315422242372431067492afbec6426602533bd68a00b8e1490f47ee6"
   }
 }

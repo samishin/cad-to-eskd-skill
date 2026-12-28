@@ -39,6 +39,8 @@ def dist(q,a,b):
     t=max(0,min(1,((q[0]-a[0])*dx+(q[1]-a[1])*dy)/r)) if r else 0
     return math.hypot(q[0]-a[0]-t*dx,q[1]-a[1]-t*dy)
 def check_pdf(path,s,geo):
+    from planar_datum_witness import check_planar_datum
+    check_planar_datum(path,388,130,1.7,3.1,8,'А')
     with fitz.open(str(path)) as d:
         assert len(d)==1;p=d[0]
         verify_form1(p,page_format='А2',designation=R['designation'],name='Крышка редуктора',scale='2:1',material=R['material'],revision='01',mass_contract=mass_contract(s))
@@ -128,6 +130,11 @@ def main():
     neg=[];deltas={}
     with tempfile.TemporaryDirectory() as td:
         tmp=Path(td)
+        dd=tmp/'old-planar-datum.pdf';render(step,dd,'old_planar_datum');neg.append(reject(lambda:check_pdf(dd,s,g),'old inverted planar datum'))
+        dd=tmp/'masked-planar-datum.pdf'
+        with fitz.open(str(pdf)) as doc:
+            doc[0].draw_rect(fitz.Rect(*[q*U for q in (386.5,130.4,389.5,131.1)]),color=(1,1,1),fill=(1,1,1),overlay=True);doc.save(str(dd))
+        neg.append(reject(lambda:check_pdf(dd,s,g),'masked planar datum base'))
         for label in ('pocket_shift','pocket_depth','corner_radius','rib1_width','rib2_shift','rib2_height','hole3_shift','hole4_diameter','cb_depth','cb_swap','chamfer_width'):
             p=tmp/(label+'.step');m=make_model(p,label);deltas[label]=m.Volume()-s.Volume();neg.append(reject(lambda:check_model(p),label))
         for label in ('local_no_hatch','local_thick_break','long_rib_hatched','B_long_rib_hatched','wrong_fit','wrong_cb','wrong_coord','wrong_floor_ra','wrong_chamfer','reverse_A','wrong_caption','wrong_rib_height','wrong_rib_width','wrong_pocket_depth','small_labels','old_tt_header'):

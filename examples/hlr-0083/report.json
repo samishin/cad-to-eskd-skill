@@ -1,100 +1,275 @@
 {
-  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
-  "verified": {
-    "pdf_sha256": "75029f1279554afb122b9d5c56c7ae8fff35ddb7fbf2bac1515c2d516ab55117",
-    "audit": "occt_hlr_and_raster_fixed_fixture",
-    "shape_signature": "slotted_adjustment_nut_fixed_nominal_01",
-    "evidence": {
-      "HLR_sample_counts": [
-        1146,
-        1655,
-        1032,
-        255
-      ],
-      "dimension_lines": 6,
-      "slot_detail_scale": 5,
-      "unilateral": {
-        "nominal": "6",
-        "deviation": "+0,1",
-        "origin_mm": [
-          456.1,
-          246.175
-        ],
-        "baseline_offset_mm": -2.1,
-        "size_ratio": 0.714
-      },
-      "thread_arc": {
-        "radius_mm": 28,
-        "sweep_deg": 269.9999,
-        "fixed_start_deg": 40.0001,
-        "line_mm": 0.22
-      },
-      "form1_organization_blank": true,
-      "TT_above_stamp_without_heading": true,
-      "geometry": {
-        "faces": 31,
-        "cylinders": [
-          [
-            27.0,
-            0.0,
-            0.0,
-            1.0,
-            28.0
-          ],
-          [
-            13.0,
-            0.0,
-            0.0,
-            1.5,
-            26.5
-          ]
-        ],
-        "cones": [
-          [
-            44.999999999974314,
-            0.0,
-            0.0,
-            -26.000000000023316,
-            0.0,
-            1.0000000000000002
-          ],
-          [
-            44.999999999974314,
-            0.0,
-            0.0,
-            14.500000000013003,
-            0.0,
-            1.5000000000000002
-          ],
-          [
-            44.999999999974314,
-            0.0,
-            0.0,
-            13.499999999988342,
-            26.5,
-            28.0
-          ]
-        ],
-        "slots_checked": 6,
-        "slot_faces": 24,
-        "slot_floor_area_mm2": 53.66604664455511,
-        "volume_mm3": 46731.57129141703,
-        "analytical_volume_mm3": 46731.57129141533,
-        "section_loops": 2,
-        "symbolic_thread_only": true
-      }
-    }
-  },
+  "status": "educational_verified_only",
   "manufacturing_release_allowed": false,
-  "exact_pdf_repeat": true,
-  "historical_profile_report": {
-    "sha256": "86b2074d3223935adb287aa26b7070b25d36987fcc97cb1504879fe507ea3146",
-    "pdf_sha256": "d4da7bcd6c57e340d2da0b15ae7bb9ccaec5d48375db0981f1fabd2077cac0cb",
-    "negative_cases_not_relabelled_current": true
+  "geometry": {
+    "faces": 31,
+    "cylinders": [
+      [
+        27.0,
+        0.0,
+        0.0,
+        1.0,
+        28.0
+      ],
+      [
+        13.0,
+        0.0,
+        0.0,
+        1.5,
+        26.5
+      ]
+    ],
+    "cones": [
+      [
+        44.999999999974314,
+        0.0,
+        0.0,
+        -26.000000000023316,
+        0.0,
+        1.0000000000000002
+      ],
+      [
+        44.999999999974314,
+        0.0,
+        0.0,
+        14.500000000013003,
+        0.0,
+        1.5000000000000002
+      ],
+      [
+        44.999999999974314,
+        0.0,
+        0.0,
+        13.499999999988342,
+        26.5,
+        28.0
+      ]
+    ],
+    "slots_checked": 6,
+    "slot_faces": 24,
+    "slot_floor_area_mm2": 53.66604664455511,
+    "volume_mm3": 46731.57129141703,
+    "analytical_volume_mm3": 46731.57129141533,
+    "section_loops": 2,
+    "symbolic_thread_only": true
+  },
+  "pdf": {
+    "HLR_sample_counts": [
+      1146,
+      1655,
+      1032,
+      255
+    ],
+    "dimension_lines": 6,
+    "slot_detail_scale": 5,
+    "unilateral": {
+      "nominal": "6",
+      "deviation": "+0,1",
+      "origin_mm": [
+        456.1,
+        246.175
+      ],
+      "baseline_offset_mm": -2.1,
+      "size_ratio": 0.714
+    },
+    "thread_arc": {
+      "radius_mm": 28,
+      "sweep_deg": 269.9999,
+      "fixed_start_deg": 40.0001,
+      "line_mm": 0.22
+    },
+    "form1_organization_blank": true,
+    "TT_above_stamp_without_heading": true
+  },
+  "mutations_rejected": [
+    [
+      "old inverted planar datum",
+      "wrong actual planar datum triangle orientation"
+    ],
+    [
+      "masked planar datum base",
+      "physical datum triangle masked at base"
+    ],
+    [
+      "outer_diameter",
+      "bounds"
+    ],
+    [
+      "height",
+      "bounds"
+    ],
+    [
+      "outside_bevel",
+      "diameter, centre, cylinder heights"
+    ],
+    [
+      "bore",
+      "diameter, centre, cylinder heights"
+    ],
+    [
+      "entry_bevel",
+      "diameter, centre, cylinder heights"
+    ],
+    [
+      "slot_width",
+      "slot radial root plane/phase"
+    ],
+    [
+      "slot_depth",
+      "end planes"
+    ],
+    [
+      "slot_root",
+      "slot radial root plane/phase"
+    ],
+    [
+      "slot_count",
+      "face count"
+    ],
+    [
+      "slot_phase",
+      "slot radial root plane/phase"
+    ],
+    [
+      "show_entry_circle",
+      "ordinary entry mouth drawn on end view"
+    ],
+    [
+      "missing_arc",
+      "thread major arc missing or duplicated"
+    ],
+    [
+      "full_arc",
+      "fixed profile arc signed extent"
+    ],
+    [
+      "wrong_hatch",
+      "('section void ink', (400, 68))"
+    ],
+    [
+      "small_label",
+      "image labels"
+    ],
+    [
+      "wrong_outer",
+      "('addressed text', (134, 128, 156, 135), '⌀53±0,15', '⌀54±0,15')"
+    ],
+    [
+      "wrong_root_dim",
+      "('addressed text', (138, 312, 152, 319), '35±0,1', '36±0,1')"
+    ],
+    [
+      "wrong_cut_direction",
+      "('arrow', (76, 242), (0, -1))"
+    ],
+    [
+      "wrong_pitch",
+      "('addressed text', (200, 195, 219, 218), '65°±0,5°', '60°±0,5°')"
+    ],
+    [
+      "wrong_width",
+      "6: expected +0,1, found +0,2"
+    ],
+    [
+      "wrong_thread_anchor",
+      "('dimension line', (385, 38), (441, 38))"
+    ],
+    [
+      "wrong_thread",
+      "('addressed text', (403, 32, 423, 39), 'M28×1,5-6H', 'M28×2-6H')"
+    ],
+    [
+      "wrong_depth",
+      "('addressed text', (514, 60, 521, 72), '8±0,1', '7±0,1')"
+    ],
+    [
+      "wrong_ra",
+      "('addressed text', (489, 66, 504, 73), 'Ra6,3', 'Ra3,2')"
+    ],
+    [
+      "TT_heading",
+      "unconfirmed organization or redundant TT header"
+    ],
+    [
+      "thread label masked",
+      "addressed label raster invisible"
+    ],
+    [
+      "detail contour masked",
+      "raster HLR contour"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "outer_diameter": 1129.1052594458597,
+    "height": 879.6459430034738,
+    "outside_bevel": -57.27437566927256,
+    "bore": -580.8019418341064,
+    "entry_bevel": 69.61141001653596,
+    "slot_width": -111.1860402282473,
+    "slot_depth": -96.59888396188762,
+    "slot_root": 50.39999999830616,
+    "slot_count": 375.66232651019527,
+    "slot_phase": -1.709850039333105e-09
+  },
+  "reproducibility": {
+    "STEP_same_except_FILE_NAME_time": true,
+    "PDF_byte_identical": true
   },
   "sha256": {
     "SPURV-0083.step": "526d22b0957e4011aef497d81d473dfc35ed690ac92943c0a815b1f96e5522ef",
-    "SPURV-0083.pdf": "75029f1279554afb122b9d5c56c7ae8fff35ddb7fbf2bac1515c2d516ab55117",
+    "SPURV-0083.pdf": "a4c65dad40e0dc6a6d97a40a05c394422de1eb1e5d5bcd8993721bd49f6f10b3",
     "requirements.json": "3733ce5748d460257b4892504eac21e8c22721e145754d1b74c5f496783f47d0"
+  },
+  "planar_datum_local_repair": {
+    "prior_report_sha256": "dd7e49ee31fdb02d79f9a2fe0ee11e0bd1fe4ae303e4fc58ea3a8e54e10ef687",
+    "prior_pdf_sha256": "75029f1279554afb122b9d5c56c7ae8fff35ddb7fbf2bac1515c2d516ab55117",
+    "locality_report_sha256": "a2a8d3b525705a893f666027f2f9757c23713a8223bd3ee9eff71a02358807c7",
+    "actual_witness": {
+      "base_mm": [
+        [
+          373.3,
+          115
+        ],
+        [
+          376.7,
+          115
+        ]
+      ],
+      "apex_mm": [
+        375,
+        118.1
+      ],
+      "stem_mm": [
+        [
+          375,
+          118.1
+        ],
+        [
+          375,
+          123
+        ]
+      ],
+      "actual_support_segments": [
+        [
+          [
+            384.0000322129991,
+            114.99995727539061
+          ],
+          [
+            360.99997185601126,
+            114.99995727539061
+          ]
+        ]
+      ],
+      "label": "В",
+      "physical_black_points": 4,
+      "physical_white_points": 2,
+      "dpi": 600,
+      "scope": "selected planar full-element datum only"
+    },
+    "old_source_exact_replay": true,
+    "new_pdf_exact_replay": true,
+    "no_other_vector_text_changed": true,
+    "scope": "selected planar full-element datum triangle only, not global conformity"
   }
 }

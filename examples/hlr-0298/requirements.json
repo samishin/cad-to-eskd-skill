@@ -1,0 +1,14 @@
+{
+ "designation":"СПУРВ.0298","revision":"01","name":"Кожух формованный",
+ "profile":"civil_formed_rectangular_shell_three_corner_relief_groups_distinct_heights",
+ "source":"Собственная учебная геометрия только формованного состояния; материал и технология не заданы.",
+ "base_tangent_rectangle_mm":[120,85],"normal_thickness_mm":2,
+ "walls":[
+  {"address":"П1","side":"+Y","span":[18,104],"total_height":34,"inner_radius":3,"bend_angle_degree":90},
+  {"address":"П2","side":"+X","span":[8,72],"total_height":26,"inner_radius":5,"bend_angle_degree":90},
+  {"address":"П3","side":"-X","span":[15,62],"total_height":20,"inner_radius":4,"bend_angle_degree":90}
+ ],
+ "corner_reliefs":{"north_east_tangent_setbacks_mm":[16,13],"north_west_tangent_setbacks_mm":[18,23],"open_front_setbacks_mm":[8,15]},
+ "sections":[{"axis":"X","coordinate":55,"observer":-1},{"axis":"Y","coordinate":40,"observer":-1},{"axis":"Y","coordinate":12,"observer":-1,"type":"removed"}],
+ "material":null,"fits":null,"roughness":null,"tolerances":null,"flat_pattern":null,"k_factor":null,"technology":null,"manufacturing_release_allowed":false
+}

@@ -1,0 +1,68 @@
+REJECT missing_surface missing or duplicate addressed physical line ((22.0, 50.0), (80.0, 50.0))
+REJECT wrong_surface missing or duplicate addressed physical line ((22.0, 50.0), (80.0, 50.0))
+REJECT wrong_witness missing or duplicate addressed physical line ((80.0, 50.0), (99.0, 50.0))
+REJECT wrong_dimension_line missing or duplicate addressed physical line ((97.0, 50.0), (97.0, 80.0))
+REJECT missing_start_arrow missing, inverted or displaced actual triangle
+REJECT reverse_start_arrow missing, inverted or displaced actual triangle
+REJECT wrong_size_value addressed label or dimension text mismatch ⌀30
+REJECT wrong_size_kind addressed label or dimension text mismatch ⌀30
+REJECT swap_size_labels addressed label or dimension text mismatch ⌀30
+REJECT extension_gap missing or duplicate addressed physical line ((97, 80), (97, 88))
+REJECT extension_off_axis missing or duplicate addressed physical line ((97, 80), (97, 88))
+REJECT reverse_triangle missing, inverted or displaced actual triangle
+REJECT triangle_displaced missing, inverted or displaced actual triangle
+REJECT stem_gap physical ink absent/masked or foreign ink at (97.0, 91.55)
+REJECT stem_crosses_contour physical ink absent/masked or foreign ink at (96.4, 94.0)
+REJECT swap_datum_labels addressed label or dimension text mismatch А
+REJECT wrong_datum_letter addressed label or dimension text mismatch А
+REJECT extra_datum_label unexpected physical text content of addressed frame cell ['А', 'В']
+REJECT wrong_relation_partition common versus ordered physical cell partition mismatch
+REJECT extra_cell_separator common versus ordered physical cell partition mismatch
+REJECT wrong_relation_text addressed label or dimension text mismatch А-Б
+REJECT extra_relation_label unexpected physical text content of addressed frame cell ['А-Б', 'В']
+REJECT shelf_shelf_gap missing or duplicate addressed physical line ((97, 90), (112, 90))
+REJECT shelf_shelf_tilt missing or duplicate addressed physical line ((97, 90), (112, 90))
+REJECT shelf_extension_gap missing or duplicate addressed physical line ((97, 80), (97, 90))
+REJECT shelf_reverse_triangle missing, inverted or displaced actual triangle
+REJECT shelf_stem_crosses_contour physical ink absent/masked or foreign ink at (106.4, 96.0)
+REJECT shelf_wrong_relation_partition missing or duplicate addressed physical line ((47.5, 165), (47.5, 172))
+REJECT replacement_duplicate_replaced_arrow ordinary arrow must be replaced, not duplicated
+REJECT replacement_duplicate_replaced_reverse_arrow ordinary arrow must be replaced, not duplicated
+REJECT replacement_reverse_triangle missing, inverted or displaced actual triangle
+REJECT replacement_missing_start_arrow missing, inverted or displaced actual triangle
+REJECT replacement_wrong_relation_partition missing or duplicate addressed physical line ((47.5, 165), (47.5, 172))
+REJECT replacement_missing_reservation addressed label or dimension text mismatch ПОЛЕ ЗАНЯТО
+REJECT mask_triangle physical ink absent/masked or foreign ink at (96.1, 88.55)
+REJECT mask_extension_gap physical ink absent/masked or foreign ink at (97.0, 84.444)
+REJECT mask_datum_letter actual text glyph masked А
+REJECT mask_size_text actual text glyph masked ⌀
+REJECT mask_actual_surface physical ink absent/masked or foreign ink at (39.085, 50.0)
+REJECT mask_other_arrow physical ink absent/masked or foreign ink at (97.0, 51.343)
+REJECT mask_shelf physical ink absent/masked or foreign ink at (102.294, 90.0)
+REJECT mask_stem physical ink absent/masked or foreign ink at (107.0, 95.583)
+REJECT mask_ordered_divider physical ink absent/masked or foreign ink at (47.5, 166.75)
+REJECT mask_replacement_triangle physical ink absent/masked or foreign ink at (96.1, 80.55)
+REJECT mask_reserved_field actual text glyph masked Е
+REJECT missing_role unknown or missing feature fields
+REJECT unknown_role unsupported or unconfirmed derived role
+REJECT full_plane_unsupported unsupported or unconfirmed derived role
+REJECT unknown_form unsupported §6.6 form
+REJECT missing_authority explicit limited authority only
+REJECT unbound_revision PDF revision binding
+REJECT wrong_revision PDF revision mismatch
+REJECT wrong_size_nominal nominal size vs addressed boundaries
+REJECT unknown_scale bounded nominal and scale
+REJECT wrong_surface_address witness starts on exact matching feature end
+REJECT wrong_axis_median_substitution selected common base requires confirmed coaxial cylinder roles
+REJECT common_to_ordered_without_cells selected relation fixture width
+REJECT ordered_labels_reversed explicit common/ordered association
+REJECT unknown_common_base_role selected common base requires confirmed coaxial cylinder roles
+REJECT release_claim explicit limited authority only
+REJECT duplicate_label distinct explicit datum label
+REJECT duplicate_feature distinct confirmed feature address
+REJECT missing_feature_source distinct confirmed feature address
+REJECT shelf_disconnected_authority continuation must not carry a shelf
+REJECT replacement_no_shortage_authority replacement requires explicit insufficient-space authority and dimension endpoint
+REJECT replacement_sufficient_space bounded reserved annotation space excludes normal continuation layout
+REJECT replacement_impossible_space bounded reserved annotation space excludes normal continuation layout
+PASS 3 45 22

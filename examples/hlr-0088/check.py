@@ -44,6 +44,8 @@ def check_model(path):
 def dist(q,a,b):
  dx,dy=b[0]-a[0],b[1]-a[1];r=dx*dx+dy*dy;t=max(0,min(1,((q[0]-a[0])*dx+(q[1]-a[1])*dy)/r)) if r else 0;return math.hypot(q[0]-a[0]-t*dx,q[1]-a[1]-t*dy)
 def check_pdf(path,s,geo):
+ from datum_orientation_gate import check as check_planar_datum
+ datum_orientation=check_planar_datum(path,517,135,'А',9)
  with fitz.open(str(path)) as d:
   assert len(d)==1;p=d[0];stamp=verify_form1(p,page_format='А2',designation='СПУРВ.0088',name='Корпус направляющей',scale='2:1',material=R['material'],revision='01',mass_contract=mass_contract(s))
   def txt(rect):return re.sub(r'\s+','',p.get_text(clip=fitz.Rect(*[q*U for q in rect])))
@@ -118,7 +120,7 @@ def check_pdf(path,s,geo):
   for x,y in [(340,119),(500,120),(355,225),(440,226),(350,320)]:assert frac(x,y)>.025,('material hatch missing',x,y)
   for x,y in [(445,95),(360,201.1),(404,203),(350,300.5)]:assert frac(x,y)<.055,('void hatched',x,y)
   crosses=[check_cross(p,front((x,z))) for x,z in [(55,19),(95,13)]];assert all(check_raster_cross(p,v['center_mm']) for v in crosses)
-  return {'true_HLR_samples':[len(q) for q in allpts],'dimension_lines':len(dims)+2,'leader_addresses':len(leads),'centre_crosses':2,'table_cells':15,'stamp':stamp,'section_letter_cap_height_mm':scaps,'dimension_cap_height_mm':dcap,'trace_letters_double_height':True}
+  return {'datum_orientation':datum_orientation,'true_HLR_samples':[len(q) for q in allpts],'dimension_lines':len(dims)+2,'leader_addresses':len(leads),'centre_crosses':2,'table_cells':15,'stamp':stamp,'section_letter_cap_height_mm':scaps,'dimension_cap_height_mm':dcap,'trace_letters_double_height':True}
 def reject(fn,label):
  try:fn()
  except (AssertionError,ValueError) as e:return (label,str(e)[:200])
@@ -141,6 +143,12 @@ def main():
    neg.append(reject(lambda:check_pdf(p,s,g),name))
   regen=tmp/'regen.step';regenpdf=tmp/'regen.pdf';make_model(regen);q,g2=check_model(regen);render(regen,regenpdf);check_pdf(regenpdf,q,g2);assert abs(q.Volume()-s.Volume())<1e-6 and sha(regenpdf)==sha(pdf),'reproducibility'
   recheck={'pdf_byte_identical':True,'step_byte_identical':sha(regen)==sha(step),'step_semantically_rechecked':True,'regenerated_step_sha256':sha(regen)}
+  old=tmp/'old_datum_orientation.pdf';render(step,old,'old_datum_orientation');neg.append(reject(lambda:check_pdf(old,s,g),'old planar datum apex to contour'))
+  masked=tmp/'masked_datum_triangle.pdf'
+  with fitz.open(str(pdf)) as doc:
+   doc[0].draw_rect(fitz.Rect(*[v*U for v in (516.05,135.35,516.32,135.7)]),color=None,fill=(1,1,1),overlay=True);doc.save(str(masked))
+  neg.append(reject(lambda:check_pdf(masked,s,g),'physical datum base interior masked'))
+  same=tmp/'datum_exact_replay.pdf';render(step,same);assert sha(same)==sha(pdf),'datum exact replay mismatch'
  report={'status':'educational_verified_only','manufacturing_release_allowed':False,'geometry':g,'pdf':e,'mutations_rejected':neg,'volume_deltas_mm3':volumes,'reproducibility':recheck,'sha256':{p.name:sha(p) for p in (step,pdf,ROOT/'requirements.json')}}
  (ROOT/'report.json').write_text(json.dumps(report,indent=2,ensure_ascii=False)+'\n');print(json.dumps(report,indent=2,ensure_ascii=False))
 if __name__=='__main__':main()

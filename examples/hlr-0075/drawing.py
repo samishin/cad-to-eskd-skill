@@ -118,7 +118,7 @@ def render(step,pdf,mutation=None):
     s.text(479,141,'3 отв. сквозные',3.3)
     # Flange's upper face parallel to underside datum A; separate face and Ra.
     dx,dy=350,118
-    s.poly([(dx,dy),(dx-1.7,dy+3.1),(dx+1.7,dy+3.1)],fill=1)
+    s.poly([(dx,dy),(dx-1.7,dy+3.1),(dx+1.7,dy+3.1)] if mutation=='old_datum_orientation' else [(dx,dy+3.1),(dx-1.7,dy),(dx+1.7,dy)],fill=1)
     s.line((dx,dy+3.1),(dx,dy+8),.22);s.rect(dx-4,dy+8,dx+4,dy+15,.24);s.text(dx,dy+13.5,'А' if mutation=='repeat_datum' else 'Б',3.5)
     # Parallelism frame; symbol is geometric strokes, not arbitrary Unicode.
     x,y=518,76

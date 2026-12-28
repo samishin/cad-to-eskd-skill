@@ -43,7 +43,9 @@ def exact_paths(page):
  return out
 def observed(page):
  return any(t=='re' and abs(q[0]-8)<.06 and abs(q[2]-20)<.06 for t,q,w in exact_paths(page)) or any(text(t) in ('Перв. примен.','Справ. №') for t in page.get_texttrace())
-def review(pdf,designation,*,required=True,document_form='1',field26_width_mode='digital'):
+def review(pdf,designation,*,required=True,document_form='1',field26_width_mode='digital',paper_format_mode='landscape_a3_a2_a1'):
+ need(paper_format_mode in {'landscape_a3_a2_a1','a0_paper06'},'FORM1_AUX_SCOPE','explicit supported paper format mode required')
+ need(paper_format_mode!='a0_paper06' or field26_width_mode=='paper_06','FORM1_AUX_SCOPE','A0 mode requires explicit paper .60 graph26 source')
  need(field26_width_mode in {'digital','paper_06'},'FORM1_AUX_SCOPE','explicit supported graph26 line profile required')
  need(document_form=='1','FORM1_AUX_SCOPE','Form2/other forms excluded')
  need(isinstance(designation,str) and designation.strip()==designation and designation,'FORM1_AUX_AUTHORITY','full authorized designation required')
@@ -53,7 +55,9 @@ def review(pdf,designation,*,required=True,document_form='1',field26_width_mode=
   page=d[0];need(page.rotation==0 and page.cropbox==page.mediabox,'FORM1_AUX_FORMAT','unrotated physical full page required')
   W,H=mm((page.rect.width,page.rect.height));wh=(round(W),round(H))
   if not required and not observed(page):return {'status':'NOT_OBSERVED','pdf_sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'manufacturing_release_allowed':False,'complete_normative_review':False}
-  need(wh in SUPPORTED and close((W,H),wh,.12),'FORM1_AUX_SCOPE','only verified landscape A3/A2/A1; others require separate review')
+  if paper_format_mode=='landscape_a3_a2_a1':
+   need(wh in SUPPORTED and close((W,H),wh,.12),'FORM1_AUX_SCOPE','only verified landscape A3/A2/A1; others require separate review')
+  else:need(wh==(1189,841) and close((W,H),wh,.12),'FORM1_AUX_SCOPE','only explicitly selected landscape A0 paper_06; other formats require separate review')
   paths=exact_paths(page);trs=page.get_texttrace();select=[];tg=[];n_lines=n_glyph=0
   def unique(kind,box,allowed_width):
    found=[(i,x) for i,x in enumerate(paths) if x[0]==kind and close(x[1],box)]
@@ -81,4 +85,6 @@ def review(pdf,designation,*,required=True,document_form='1',field26_width_mode=
   need(touch[0]['dir']==(-1.,0.),'FORM1_AUX_FIELD26','orientation must be 180 degrees')
   n_glyph+=glyphs(page,touch[0])
   for a,c in (((20,5),(90,5)),((20,19),(90,19)),((20,5),(20,19)),((90,5),(90,19))):n_lines+=line_ink(page,a,c)
-  return {'status':'CHECKED_SELECTED_GRAPH19_26','paper_mm':list(wh),'full_designation':designation,'graph26_direction':[-1,0],'field26_width_mode':field26_width_mode,'register_cells':7,'register_gap_mm':22,'ink_glyph_witnesses':n_glyph,'ink_line_witnesses':n_lines,'pdf_sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'manufacturing_release_allowed':False,'complete_normative_review':False,'scope':'selected physical graph19–26 address and visible ink only; not full glyph/manual/normative review'}
+  result={'status':'CHECKED_SELECTED_GRAPH19_26','paper_mm':list(wh),'full_designation':designation,'graph26_direction':[-1,0],'field26_width_mode':field26_width_mode,'register_cells':7,'register_gap_mm':22,'ink_glyph_witnesses':n_glyph,'ink_line_witnesses':n_lines,'pdf_sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'manufacturing_release_allowed':False,'complete_normative_review':False,'scope':'selected physical graph19–26 address and visible ink only; not full glyph/manual/normative review'}
+  if paper_format_mode=='a0_paper06':result['paper_format_mode']=paper_format_mode
+  return result

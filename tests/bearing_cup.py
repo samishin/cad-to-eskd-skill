@@ -137,6 +137,25 @@ with tempfile.TemporaryDirectory() as td:
         else:
             raise AssertionError(f"Векторная подмена {flag} принята.")
 
+    # §6.6: actual rear Ø60 dimension continuation, orientation, physical occlusion.
+    assert result["derived_axis_datum"]["role"]=="derived_axis" and result["derived_axis_datum"]["diameter_mm"]==60
+    for case in ("legacy_detached","detached","inverted"):
+        bad=out/("datum-"+case+".pdf")
+        drawing(bad,g,datum_mutation=case)
+        assert words(a)==words(bad)
+        try:verify(bad,g,meta)
+        except ValueError as exc:assert str(exc).startswith("PDF_DATUM_TARGET:"),exc
+        else:raise AssertionError(case+" принят.")
+    for case,bb in (("masked_bridge",(253.7,201.3,254.3,202.7)),("masked_triangle",(252.2,203.2,255.8,205.7)),("masked_stem",(253.7,207.5,254.3,213.5))):
+        bad=out/(case+".pdf")
+        with fitz.open(a) as doc:
+            page=doc[0];page.draw_rect(fitz.Rect(*[v*72/25.4 for v in bb]),color=None,fill=(1,1,1),overlay=True);doc.save(bad)
+        assert words(a)==words(bad)
+        try:verify(bad,g,meta)
+        except ValueError as exc:assert str(exc).startswith("PDF_DATUM_TARGET:"),exc
+        else:raise AssertionError(case+" принят.")
+    print("PASS: шесть отрицательных проверок производной базы §6.6.")
+
 # Две идеальные параллельные оси: диаметр отверстия и ориентация
 # переднего торца одинаковы. Только отдельное требование к оси их различает.
 limit=Decimal("0.08")  # Только учебная цилиндрическая зона, не ТТ листа.

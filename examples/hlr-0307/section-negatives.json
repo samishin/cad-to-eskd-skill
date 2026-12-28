@@ -1,0 +1,92 @@
+{
+  "step_sha256": "7d7c9963bcd68445af12410c886461cbdd05137be019bfc0e9afa9eff87b34f3",
+  "actual_negative_sections": {
+    "oblique_first": {
+      "actual_normal": [
+        0.984807753012208,
+        0.17364817766693033,
+        0.0
+      ],
+      "actual_center": [
+        37.5,
+        0.0,
+        0.0
+      ],
+      "expected_index": 0,
+      "actual_max_locus_errors_mm": [
+        0.36203866957855,
+        0.29600157882232647
+      ]
+    },
+    "oblique_second": {
+      "actual_normal": [
+        0.17364817766693033,
+        0.984807753012208,
+        0.0
+      ],
+      "actual_center": [
+        90.0,
+        67.5,
+        0.0
+      ],
+      "expected_index": 2,
+      "actual_max_locus_errors_mm": [
+        0.3166917137752199,
+        0.26015132323034074
+      ]
+    },
+    "shifted_first": {
+      "actual_normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "actual_center": [
+        40.0,
+        0.0,
+        0.0
+      ],
+      "expected_index": 0,
+      "actual_max_locus_errors_mm": [
+        0.28108237947542225,
+        0.28102045734876935
+      ]
+    },
+    "shifted_second": {
+      "actual_normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "actual_center": [
+        90.0,
+        70.0,
+        0.0
+      ],
+      "expected_index": 2,
+      "actual_max_locus_errors_mm": [
+        0.22219903143566988,
+        0.22202797313273148
+      ]
+    },
+    "connector_substituted": {
+      "actual_normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "actual_center": [
+        90.0,
+        42.5,
+        0.0
+      ],
+      "expected_index": 0,
+      "actual_max_locus_errors_mm": [
+        1.6054683071451432,
+        1.6055503796187267
+      ]
+    }
+  },
+  "negative_count": 5,
+  "manufacturing_release_allowed": false
+}

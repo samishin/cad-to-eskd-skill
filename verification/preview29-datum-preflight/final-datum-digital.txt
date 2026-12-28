@@ -1,0 +1,21 @@
+POSITIVE 0012 89
+POSITIVE 0013 89
+POSITIVE 0018 89
+POSITIVE 0052 89
+POSITIVE 0059 89
+POSITIVE 0074 93
+POSITIVE 0241 89
+POSITIVE 0245 89
+NEGATIVE missing assembly suffix FORM1_AUX_AUTHORITY: authorized graph2 designation absent/ambiguous
+NEGATIVE wrong identity FORM1_AUX_AUTHORITY: authorized graph2 designation absent/ambiguous
+NEGATIVE Form2 excluded FORM1_AUX_SCOPE: Form2/other forms excluded
+NEGATIVE absent required FORM1_AUX_GRID: missing/duplicate exact physical address (8, 127.99994506835935, 20, 187.99994506835935)
+NEGATIVE unsupported A4 full register context FORM1_AUX_SCOPE: only verified landscape A3/A2/A1; others require separate review
+NEGATIVE rotated-page FORM1_AUX_FORMAT: unrotated physical full page required
+NEGATIVE multipage FORM1_AUX_INPUT: single valid PDF page required
+NEGATIVE extra-register-cell FORM1_AUX_GRID: extra register cell/divider
+NEGATIVE hidden-field26 FORM1_AUX_INK: masked glyph
+NEGATIVE hidden-upper-label FORM1_AUX_INK: masked glyph
+NEGATIVE hidden-line FORM1_AUX_INK: hidden cell line
+NEGATIVE foreign-text FORM1_AUX_FIELD26: exact designation absent or foreign text/collision
+PASS: 8 exact positives, 12 rejection cases, explicit absent diagnostic; no production claim.

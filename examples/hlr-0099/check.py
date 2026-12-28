@@ -112,6 +112,16 @@ def check_pdf(path,s,geo):
         assert exact((398,233),(398,251),thin),'slot depth dimension line';arrow_at((398,240),(0,1));arrow_at((398,244),(0,-1))
         assert exact((464,32),(490,32),thin),'axis tolerance attached to actual bore diameter'
         assert txt((499,28,512,36))=='⌀0,03' and txt((513,28,519,36))=='И','datum formation'
+        # ГОСТ Р 2.308-2023 §6.4: triangle base on the real surface.
+        assert exact((348,90),(382,90),thick),'datum receiving plane contour'
+        assert any(all(any(math.dist(q,v)<.065 for v in vv) for q in [(363.4,90),(366.6,90),(365,93)]) for vv in arrows),'datum triangle base contact'
+        assert exact((365,93),(365,99),thin),'datum leader from tip away from surface'
+        def datum_ink(q):
+            f=600/72;pt=[v*U for v in q]
+            pix=p.get_pixmap(matrix=fitz.Matrix(f,f),clip=fitz.Rect(pt[0]-.12*U,pt[1]-.12*U,pt[0]+.12*U,pt[1]+.12*U),colorspace=fitz.csGRAY,alpha=False)
+            return min(pix.samples)<120
+        assert all(datum_ink(q) for q in [(363.5,90),(366.5,90),(364.1,90.7),(365.9,90.7),(365,92),(365,96)]),'datum physical fill'
+        assert not any(datum_ink(q) for q in [(363.4,92.4),(366.6,92.4),(364.1,95),(365.9,95)]),'datum triangle clear exterior'
         q=A((32-math.sqrt(2),14-math.sqrt(2)));assert exact(q,(521,58),thin),'fillet address';arrow_at(q,(q[0]-521,q[1]-58))
         for yy in (215,185,137,253,293):
             for xx in (34,266):arrow_at((xx,yy),(0,-1))
@@ -202,7 +212,7 @@ def main():
         tmp=Path(td)
         for label in ('ring_diameter','base_height','boss_diameter','height','fillet','through_diameter','recess_diameter','recess_depth','chamfer','ear1_x','ear2_height','ear3_diameter','ear4_hole_diameter','ear1_hole_depth','swap_hole_depths','shift_hole','slot_x','slot_y','slot_length','slot_width','slot_depth'):
             p=tmp/(label+'.step');m=make_model(p,label);deltas[label]=m.Volume()-s.Volume();neg.append(reject(lambda:check_model(p),label))
-        for label in ('wrong_hatch','small_label','wrong_bore_tol','wrong_recess_depth','wrong_fillet_dim','wrong_datum','wrong_section_direction','wrong_ear_leader','wrong_removed_section','wrong_slot_depth','wrong_slot_width','wrong_ear_depth_table','wrong_hole_upper','wrong_slot_position','b_section_only','old_cut_label_overlap'):
+        for label in ('wrong_hatch','small_label','wrong_bore_tol','wrong_recess_depth','wrong_fillet_dim','wrong_datum','wrong_section_direction','wrong_ear_leader','wrong_removed_section','wrong_slot_depth','wrong_slot_width','wrong_ear_depth_table','wrong_hole_upper','wrong_slot_position','b_section_only','old_cut_label_overlap','old_datum_tip'):
             p=tmp/(label+'.pdf');render(step,p,label);neg.append(reject(lambda:check_pdf(p,s,g),label))
         p=tmp/'floor-mask.pdf'
         with fitz.open(pdf) as doc:
@@ -212,6 +222,10 @@ def main():
         with fitz.open(pdf) as doc:
             doc[0].draw_rect(fitz.Rect(*[q*U for q in (363,156,367,158)]),color=None,fill=(1,1,1),overlay=True);doc.save(p)
         neg.append(reject(lambda:check_pdf(p,s,g),'B_B rear-only mask'))
+        p=tmp/'datum-mask.pdf'
+        with fitz.open(pdf) as doc:
+            doc[0].draw_rect(fitz.Rect(*[q*U for q in (363.7,90.4,366.3,92.7)]),color=None,fill=(1,1,1),overlay=True);doc.save(p)
+        neg.append(reject(lambda:check_pdf(p,s,g),'datum triangle mask'))
         p=tmp/'repeat.pdf';render(step,p);assert p.read_bytes()==pdf.read_bytes(),'PDF deterministic'
         t=tmp/'repeat.step';subprocess.run([sys.executable,'-c','from geometry import make_model;import sys;make_model(sys.argv[1])',str(t)],cwd=ROOT,check=True)
         s2,g2=check_model(t)

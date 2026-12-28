@@ -86,7 +86,7 @@ def render(step,pdf,mutation=None):
     s.leader((AX(50),Z(18)),(427,51),(452,51),'',arrow=True);s.rough(427,51,'3,2')
     # Datum bottom and face parallelism relative to A; frame not a size tolerance.
     dx,dy=510,111
-    s.poly([(dx,dy),(dx-1.7,dy+3.1),(dx+1.7,dy+3.1)],fill=1)
+    s.poly([(dx,dy),(dx-1.7,dy+3.1),(dx+1.7,dy+3.1)] if mutation=='old_datum_orientation' else [(dx,dy+3.1),(dx-1.7,dy),(dx+1.7,dy)],fill=1)
     s.line((dx,dy+3.1),(dx,dy+8),.22);s.rect(dx-4,dy+8,dx+4,dy+15,.24);s.text(dx,dy+13.5,'А',3.5)
     s.rect(500,21,529,28,.24);s.line((507,21),(507,28));s.line((522,21),(522,28))
     s.line((502,26),(504,23),.24);s.line((504.5,26),(506.5,23),.24);s.text(514.5,26.35,'0,05',3.3);s.text(525.5,26.35,'А',3.3)

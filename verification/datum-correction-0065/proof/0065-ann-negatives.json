@@ -1,0 +1,87 @@
+{
+  "status": "exact_final_pdf_educational_annotation_only",
+  "source_pdf_sha256": "24deb92d7237a6ddf5d4f11d9df8566e9f7711d3c4892f21eb6a1113ef69125f",
+  "counts": {
+    "objects": 90,
+    "ocr_spans": 94,
+    "ocr_eligible": 94,
+    "ocr_overlapping": 0,
+    "structured_ocr_groups": 4,
+    "arrows": 46,
+    "yolo_rows": 136
+  },
+  "negative_mutations": [
+    {
+      "mutation": "pdf_hash",
+      "rejected": true,
+      "reason": "source hashes mismatch"
+    },
+    {
+      "mutation": "requirement_address",
+      "rejected": true,
+      "reason": "requirement source mismatch"
+    },
+    {
+      "mutation": "arrow_direction",
+      "rejected": true,
+      "reason": "arrow tip/direction changed"
+    },
+    {
+      "mutation": "arrow_owner",
+      "rejected": true,
+      "reason": "wrong arrow role or object"
+    },
+    {
+      "mutation": "ocr_bbox",
+      "rejected": true,
+      "reason": "text bbox altered"
+    },
+    {
+      "mutation": "ocr_crop",
+      "rejected": true,
+      "reason": "OCR crop changed"
+    },
+    {
+      "mutation": "yolo_bbox",
+      "rejected": true,
+      "reason": "YOLO label mismatch"
+    },
+    {
+      "mutation": "general_ra_anchor",
+      "rejected": true,
+      "reason": "general roughness physical address"
+    },
+    {
+      "mutation": "datum_inverted",
+      "rejected": true,
+      "reason": "datum orientation annotation"
+    },
+    {
+      "mutation": "table_wrong_address",
+      "rejected": true,
+      "reason": "table coordinate address"
+    },
+    {
+      "mutation": "thread_pitch",
+      "rejected": true,
+      "reason": "internal thread designation"
+    },
+    {
+      "mutation": "depth_swap",
+      "rejected": true,
+      "reason": "mixed pilot and thread depth"
+    },
+    {
+      "mutation": "seat_ra_anchor",
+      "rejected": true,
+      "reason": "addressed seat roughness shelf"
+    },
+    {
+      "mutation": "seat_ra_wrong_tip",
+      "rejected": true,
+      "reason": "addressed seat roughness shelf"
+    }
+  ],
+  "manufacturing_release_allowed": false,
+  "model_training_run": false
+}

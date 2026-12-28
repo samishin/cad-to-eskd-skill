@@ -40,10 +40,19 @@ def audit(root,profile,step,pdf,passport):
         report=json.loads((folder/"report.json").read_text());glyph=json.loads((folder/"glyph-audit.json").read_text())
         if report["pdf"]["pdf_sha256"]!=sha(pdf) or glyph["pdf_sha256"]!=sha(pdf) or glyph["overlap_cases"] or report["negative_count"]!=42 or report["exact_pdf_replay"] is not True:
             raise ValueError("Invalid exact current graphic verification evidence")
-    if sid in {"0060","0061","0063","0066","0068","0069","0071","0072","0073","0076","0077","0081"}:
+    if sid in {"0060","0061","0063","0064","0066","0067","0068","0069","0071","0072","0073","0075","0076","0077","0078","0081"}:
         # Corrected legacy sheets explicitly bind their revised PDF.
         # The exact expected hash is mandatory, not an optional weaker check.
         expected["pdf_sha256"]=sha(pdf)
+    if sid=="0065":
+        from datum0065_glyph_gate import validate as validate_0065
+        expected=validate_0065(root,folder,step,pdf,req,p,expected)
+    if sid=="0063":
+        from datum0063_gate import validate as validate_0063
+        expected=validate_0063(root,folder,step,pdf,req,p,expected)
+    if sid=="0084":
+        from fork0084_datum_gate import validate as validate_0084
+        expected=validate_0084(root,folder,step,pdf,req,p,expected)
     if p!=expected:
         raise ValueError("Не совпала привязка паспорта к STEP/требованиям; запрет выпуска обязателен.")
     sys.path.insert(0,str(folder))

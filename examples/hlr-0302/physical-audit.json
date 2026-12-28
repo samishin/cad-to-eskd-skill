@@ -1,0 +1,48 @@
+{
+  "aux_grid_raster_witnesses": 351,
+  "actual_contour_raster_samples": 153,
+  "actual_arrow_tips": 12,
+  "actual_axis_strokes": 26,
+  "selected_outer_spacing_mm": [
+    39.99998630947537,
+    38.000027635362414
+  ],
+  "dpi": 600,
+  "negative_cases": [
+    {
+      "mutation": "graph26_mask",
+      "rejected": "masked graph26"
+    },
+    {
+      "mutation": "aux_grid_mask",
+      "rejected": "masked auxiliary grid"
+    },
+    {
+      "mutation": "contour_mask",
+      "rejected": "CAD contour white mask"
+    },
+    {
+      "mutation": "arrow_mask",
+      "rejected": "masked dimension or address arrow"
+    },
+    {
+      "mutation": "axis_mask",
+      "rejected": "masked axis stroke"
+    },
+    {
+      "mutation": "closed_circle_mask",
+      "rejected": "masked solder sign or seam"
+    },
+    {
+      "mutation": "solder_arc_mask",
+      "rejected": "masked solder sign or seam"
+    },
+    {
+      "mutation": "solder_line_mask",
+      "rejected": "masked solder sign or seam"
+    }
+  ],
+  "negative_count": 8,
+  "pdf_sha256": "32ce33b595a570384c629849793cbc5bcc2483d836d96e714fff5c061e1df0ee",
+  "manufacturing_release_allowed": false
+}

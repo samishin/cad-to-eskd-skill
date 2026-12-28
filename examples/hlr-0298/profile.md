@@ -1,0 +1,3 @@
+# civil_formed_rectangular_shell_three_corner_relief_groups_distinct_heights
+Один собственный учебный гражданский формованный кожух с тремя неполными стенками разной высоты. Реальные цилиндрические сгибы, физическая нормальная толщина, раздельные угловые группы, два полных разреза и отдельное вынесенное сечение. Не универсальный формообразующий расчёт и не выпуск КД/ТД.
+API: geometry.read(path); check_model.check_model(path) -> solid,report; drawing.actual(str(step.resolve()),sha(step)) -> tuple f,t,l,a,b,c; drawing.render(step,pdf); check.verify_pdf(pdf,gs); address_audit.audit(step); tangent_audit.audit(step); corner_negative_audit.audit(step).

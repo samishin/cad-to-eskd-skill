@@ -38,6 +38,13 @@ def rough_lead(s,tip,end,val):
     d=(tip[0]-b[0],tip[1]-b[1]);m=math.hypot(*d);s.arrow(*tip,d[0]/m,d[1]/m);rough(s,*end,val)
 def mass_contract(s):
     return {'designation':R['designation'],'revision':R['revision'],'stage':'prototype','drawing_kind':'part','source':'calculated','context_ref':'Авторское учебное задание СПУРВ.0101','volume_ref':'STEP, мм³','density_ref':'Учебное значение 7850 кг/м³','volume_mm3':f'{s.Volume():.6f}','density_kg_m3':'7850','display_unit':'кг','decimal_places':3}
+def local_vd(s,x,a,b,xa,xb,t,dev=None,*,label_y,extend=None):
+    # Preserve witnessed endpoints and arrows; only position the dimension number
+    # off the centerline or beyond the short interval (ГОСТ 2.307-2011 5.24,5.30,5.31).
+    for y,q in [(a,xa),(b,xb)]:s.line((q,y),(x+(-2 if x<q else 2),y),.22)
+    s.line((x,a),(x,b),.22);s.arrow(x,a,0,-1);s.arrow(x,b,0,1)
+    if extend is not None:s.line((x,b),(x,extend),.22)
+    s.dtext(x-1.8,label_y,t,True,dev)
 def render(step,pdf,mutation=None):
     s=S(pdf);s.c.setTitle('СПУРВ.0101 - Шпиндель полый')
     solid=cq.importers.importStep(str(step)).val();f,t,a,b=views(solid)
@@ -57,7 +64,9 @@ def render(step,pdf,mutation=None):
     s.vd(38,Z(24),Z(-24),X(0),X(0),'⌀48±0,1')
     s.vd(273,Z(17),Z(-17),X(100),X(100),'⌀34±0,1')
     # Fit diameter dimension across middle cylindrical section in top view.
-    s.vd(182,T(20),T(-20),182,182,'⌀40h6',dev(0,-.025 if mutation=='wrong_fit' else -.016,True))
+    fitdev=dev(0,-.025 if mutation=='wrong_fit' else -.016,True)
+    if mutation in ('old_40_text','old_all_text_collisions'):s.vd(182,T(20),T(-20),182,182,'⌀40h6',fitdev)
+    else:local_vd(s,182,T(20),T(-20),182,182,'⌀40h6',fitdev,label_y=253)
     # Cut marks on the actual views, projected as viewing arrows.
     for xx in (45,286):mark(s,xx,T(0),'А',1 if mutation=='reverse_A' else -1,True,label)
     for yy in (65,155):mark(s,X(82),yy,'Б',-1,False,label)
@@ -67,14 +76,16 @@ def render(step,pdf,mutation=None):
     s.hd(X(0),X(43),177,T(24),T(0),'43±0,1')
     s.hd(X(65),X(70),297,T(-17),T(-3),'5±0,1',short=True)
     s.hd(X(70),X(94),309,T(-3),T(-3),'24±0,1' if mutation!='wrong_slot_length' else '23±0,1')
-    s.vd(268,T(3),T(-3),X(91),X(91),'6±0,05')
+    if mutation in ('old_6_text','old_all_text_collisions'):s.vd(268,T(3),T(-3),X(91),X(91),'6±0,05')
+    else:local_vd(s,268,T(3),T(-3),X(91),X(91),'6±0,05',label_y=252,extend=260)
     # Semicircular rounded ends are defined by width and the shape note; radius R3 is not a redundant independent dimension.
     s.text(48,323,'Паз симметричен относительно осевой плоскости отверстия ⌀5.',3.5,False)
     s.text(48,331,'Полукруглые концы паза; дно плоское.',3.5,False)
     # Axial section: cone endpoints, axial depth and stepped bore.
     xa=lambda x:329+2*x;za=lambda z:110-2*z
     s.vd(314,za(15),za(-15),xa(0),xa(0),'⌀30±0,05')
-    s.vd(xa(31),za(10),za(-10),xa(31),xa(31),'⌀20±0,05')
+    if mutation in ('old_20_text','old_all_text_collisions'):s.vd(xa(31),za(10),za(-10),xa(31),xa(31),'⌀20±0,05')
+    else:local_vd(s,xa(31),za(10),za(-10),xa(31),xa(31),'⌀20±0,05',label_y=120)
     s.vd(554,za(7),za(-7),xa(100),xa(100),'⌀14H7',dev(.027 if mutation=='wrong_bore' else .018,0,True))
     s.hd(xa(0),xa(28),166,za(-15),za(-10),'28±0,1' if mutation!='wrong_cone_length' else '29±0,1')
     s.hd(xa(0),xa(52),178,za(-15),za(-7),'52±0,1')
@@ -83,8 +94,16 @@ def render(step,pdf,mutation=None):
     # Middle locating diameter Ra and cylindricity, actual exterior at x54.
     rough_lead(s,front((52,20)),(163,62),'0,8' if mutation!='wrong_seat_ra' else '1,6')
     # Datum A applies to explicitly dimensioned axis of the locating cylinder; attach to the same diameter dimension extension.
-    s.datum(192,278,'А')
-    s.line((182,278),(192,278),.22)
+    if mutation=='old_axis_datum':
+        s.datum(192,278,'А')
+        s.line((182,278),(192,278),.22)
+    else:
+        # ГОСТ Р 2.308-2023 §6.6 Fig.25: actual diameter-line continuation,
+        # base across its axis and apex towards frame; no offset to a surface.
+        s.line((182,198),(182,192),.22)
+        s.poly([(180.3,192),(183.7,192),(182,188.9)],fill=1)
+        s.line((182,188.9),(182,184),.22)
+        s.rect(178,177,186,184,.24);s.text(182,182.5,'А',3.5)
     fx,fy=112,157
     s.rect(fx,fy,fx+22,fy+7,.24);s.line((fx+7,fy),(fx+7,fy+7),.24)
     s.arc(fx+3.5,fy+3.5,1.25,0,360,.22);s.line((fx+.7,fy+4.9),(fx+3.3,fy+.6),.22);s.line((fx+3.7,fy+6.4),(fx+6.3,fy+2.1),.22)

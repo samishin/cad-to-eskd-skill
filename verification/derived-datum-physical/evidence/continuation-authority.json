@@ -1,0 +1,217 @@
+{
+  "schema": "spurv_derived_datum_physical_v1",
+  "source": "explicit_authorial_educational",
+  "purpose": "civil_selected_projection_fixture",
+  "pdf_sha256": "dfcb222ff2fd8760e4e922da745eba54c9a3946761999cf52fb726c54a42888e",
+  "page": 0,
+  "items": [
+    {
+      "feature_id": "journal_A",
+      "label": "А",
+      "role": "derived_cylinder_axis",
+      "source": "AUTHOR-CIVIL-EDU: selected explicit size feature, no functional load",
+      "size_mm": 30,
+      "scale": 1,
+      "form": "continuation",
+      "surfaces": [
+        [
+          [
+            22,
+            50
+          ],
+          [
+            80,
+            50
+          ]
+        ],
+        [
+          [
+            22,
+            80
+          ],
+          [
+            80,
+            80
+          ]
+        ]
+      ],
+      "witnesses": [
+        [
+          [
+            80,
+            50
+          ],
+          [
+            99,
+            50
+          ]
+        ],
+        [
+          [
+            80,
+            80
+          ],
+          [
+            99,
+            80
+          ]
+        ]
+      ],
+      "dimension": [
+        [
+          97,
+          50
+        ],
+        [
+          97,
+          80
+        ]
+      ],
+      "continuation": [
+        [
+          97,
+          80
+        ],
+        [
+          97,
+          88
+        ]
+      ],
+      "shelf": null,
+      "base_center": [
+        97,
+        88
+      ],
+      "frame": [
+        93.5,
+        96.5,
+        100.5,
+        103.5
+      ],
+      "stem_end": [
+        97,
+        96.5
+      ],
+      "size_text": "⌀30",
+      "size_anchor": [
+        95.2,
+        65.0
+      ],
+      "size_rotation": 90,
+      "placement_authority": "normal_space_confirmed",
+      "reserved_limit_y": null
+    },
+    {
+      "feature_id": "journal_B",
+      "label": "Б",
+      "role": "derived_cylinder_axis",
+      "source": "AUTHOR-CIVIL-EDU: selected explicit size feature, no functional load",
+      "size_mm": 20,
+      "scale": 1,
+      "form": "continuation",
+      "surfaces": [
+        [
+          [
+            152,
+            55
+          ],
+          [
+            210,
+            55
+          ]
+        ],
+        [
+          [
+            152,
+            75
+          ],
+          [
+            210,
+            75
+          ]
+        ]
+      ],
+      "witnesses": [
+        [
+          [
+            210,
+            55
+          ],
+          [
+            229,
+            55
+          ]
+        ],
+        [
+          [
+            210,
+            75
+          ],
+          [
+            229,
+            75
+          ]
+        ]
+      ],
+      "dimension": [
+        [
+          227,
+          55
+        ],
+        [
+          227,
+          75
+        ]
+      ],
+      "continuation": [
+        [
+          227,
+          75
+        ],
+        [
+          227,
+          83
+        ]
+      ],
+      "shelf": null,
+      "base_center": [
+        227,
+        83
+      ],
+      "frame": [
+        223.5,
+        91.5,
+        230.5,
+        98.5
+      ],
+      "stem_end": [
+        227,
+        91.5
+      ],
+      "size_text": "⌀20",
+      "size_anchor": [
+        225.2,
+        65.0
+      ],
+      "size_rotation": 90,
+      "placement_authority": "normal_space_confirmed",
+      "reserved_limit_y": null
+    }
+  ],
+  "relation": {
+    "mode": "common",
+    "labels": [
+      "А",
+      "Б"
+    ],
+    "frame": [
+      20,
+      165,
+      54,
+      172
+    ],
+    "tolerance": "0,05",
+    "symbol": "parallelism_educational"
+  },
+  "manufacturing_release_allowed": false
+}

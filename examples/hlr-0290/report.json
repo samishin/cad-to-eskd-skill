@@ -1,0 +1,238 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 15,
+    "two_cones": [
+      {
+        "side": -1,
+        "center": [
+          69.98384882425557,
+          -12.990882765124562,
+          1.1101215653672029e-12
+        ],
+        "angle_deg": 24.443954780423635,
+        "apex": [
+          112.79999999998265,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "side": 1,
+        "center": [
+          69.98384882425734,
+          12.990882765123613,
+          -2.273744622025339e-13
+        ],
+        "angle_deg": 24.443954780423635,
+        "apex": [
+          112.79999999998265,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "cylinder_addresses": [
+      [
+        20.0,
+        0.0,
+        0.0,
+        28.0,
+        60.0
+      ],
+      [
+        18.0,
+        0.0,
+        0.0,
+        0.0,
+        28.0
+      ],
+      [
+        3.5,
+        4.0,
+        -6.0,
+        0.0,
+        18.0
+      ]
+    ],
+    "slot_walls_y_mm": [
+      -1.5,
+      1.5
+    ],
+    "flat_blind_floor": [
+      [
+        18.0,
+        4.0,
+        -6.0
+      ]
+    ],
+    "material_void_probes": 1371,
+    "independent_volume_mm3": 90801.5768894318,
+    "actual_volume_mm3": 90801.5768894363
+  },
+  "pdf": {
+    "native_vector_raster_segments": [
+      1026,
+      2033,
+      1436,
+      144,
+      299,
+      1504
+    ],
+    "addressed_dimension_spans": 13,
+    "actual_extension_checks": 24,
+    "section_arrows": 6,
+    "transverse_section_loops": 2,
+    "transverse_full_cut": true,
+    "eccentric_hole_diameter_leader": 1,
+    "material_hatch_fractions": [
+      0.10998650472334683,
+      0.11464708282333741,
+      0.11464708282333741,
+      0.11416490486257928,
+      0.1202135774218154,
+      0.11560302866414278,
+      0.10370470524607896
+    ],
+    "void_ink_fractions": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "negatives": [
+    [
+      "left_diameter",
+      "independent analytical volume minus axial strip and eccentric hole"
+    ],
+    [
+      "mid_diameter",
+      "independent analytical volume minus axial strip and eccentric hole"
+    ],
+    [
+      "cone_root",
+      "independent analytical volume minus axial strip and eccentric hole"
+    ],
+    [
+      "cone_tip",
+      "independent analytical volume minus axial strip and eccentric hole"
+    ],
+    [
+      "shoulder",
+      "independent analytical volume minus axial strip and eccentric hole"
+    ],
+    [
+      "cone_start",
+      "independent analytical volume minus axial strip and eccentric hole"
+    ],
+    [
+      "total_length",
+      "independent analytical volume minus axial strip and eccentric hole"
+    ],
+    [
+      "slot_width",
+      "independent analytical volume minus axial strip and eccentric hole"
+    ],
+    [
+      "slot_start",
+      "independent analytical volume minus axial strip and eccentric hole"
+    ],
+    [
+      "slot_shift",
+      "independent analytical volume minus axial strip and eccentric hole"
+    ],
+    [
+      "slot_missing",
+      "single true BRep body 15 faces"
+    ],
+    [
+      "one_cone_missing",
+      "single true BRep body 15 faces"
+    ],
+    [
+      "hole_mirror_y",
+      "true eccentric flat blind floor"
+    ],
+    [
+      "hole_mirror_z",
+      "true eccentric flat blind floor"
+    ],
+    [
+      "hole_coaxial",
+      "true eccentric flat blind floor"
+    ],
+    [
+      "hole_swap_xy",
+      "true eccentric flat blind floor"
+    ],
+    [
+      "hole_depth",
+      "independent analytical volume minus axial strip and eccentric hole"
+    ],
+    [
+      "hole_radius",
+      "independent analytical volume minus axial strip and eccentric hole"
+    ],
+    [
+      "hole_through",
+      "independent analytical volume minus axial strip and eccentric hole"
+    ],
+    [
+      "hole_missing",
+      "single true BRep body 15 faces"
+    ],
+    [
+      "wrong_length",
+      "('addressed text', '82*', 162, 166)"
+    ],
+    [
+      "wrong_depth",
+      "('addressed text', '18', 608, 170)"
+    ],
+    [
+      "wrong_cut",
+      "section shaft"
+    ],
+    [
+      "reverse_B",
+      "section shaft"
+    ],
+    [
+      "reverse_C",
+      "section shaft"
+    ],
+    [
+      "wrong_hole_y",
+      "('addressed text', '4', 126, 386)"
+    ],
+    [
+      "wrong_hole_z",
+      "('addressed text', '6', 56, 326)"
+    ],
+    [
+      "wrong_hole_dia",
+      "('addressed text', '⌀7', 178, 369)"
+    ],
+    [
+      "wrong_slot",
+      "('addressed text', '3', 570, 386)"
+    ],
+    [
+      "wrong_scope",
+      "('TT identity', '3. Разрез Б-Б проходит через ось глухого')"
+    ],
+    [
+      "no_hatch",
+      "('actual material hatch', [0.0, 0.0, 0.0, 0.0, 0.016170861937452326, 0.0, 0.0])"
+    ]
+  ],
+  "exact_replay": true,
+  "sha256": {
+    "SPURV-0290.step": "d22e2b8fc18ad1095ec8ad5143209ce389ef6bd24d082fe06926fe9ba224c575",
+    "SPURV-0290.pdf": "45599f4f3e1b3e9fa3a1510db8c9eeea5e67ba26dcdbeff2fa7eec266e09808e",
+    "requirements.json": "9e103153407cdf7dc5b7dff73e620717f4526415e83c35136e3c9c647bc58175"
+  },
+  "physical_audit_sha256": "376e6d1e5cfeaa5be88ae3659af0f4dd3d7ecf79de240ac197a63e7895d11355"
+}

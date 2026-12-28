@@ -1,0 +1,243 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 18,
+    "cylinders": [
+      [
+        0,
+        13.0,
+        58.0,
+        30.0,
+        11.0,
+        16.0
+      ],
+      [
+        0,
+        4.25,
+        20.0,
+        50.0,
+        0.0,
+        16.0
+      ],
+      [
+        0,
+        4.25,
+        80.0,
+        50.0,
+        0.0,
+        16.0
+      ],
+      [
+        1,
+        4.25,
+        20.0,
+        28.0,
+        0.0,
+        12.0
+      ],
+      [
+        0,
+        8.0,
+        58.0,
+        30.0,
+        0.8,
+        11.0
+      ]
+    ],
+    "cones": [
+      [
+        44.999999999974314,
+        58.0,
+        30.0,
+        8.800000000007891
+      ],
+      [
+        59.0000000000198,
+        20.0,
+        14.553657630865132,
+        28.0
+      ]
+    ],
+    "A_cut_section_z_mm": 16,
+    "A_full_view_z_mm": 40,
+    "volume_mm3": 118139.96864979752
+  },
+  "pdf": {
+    "full_HLR_sample_counts": [
+      834,
+      1939,
+      1130,
+      830
+    ],
+    "rear_upright_visible_unhatched": true,
+    "table_cells": 16,
+    "checked_crosses": 4,
+    "checked_dim_lines": 6,
+    "checked_positional_leaders": 3,
+    "fit": {
+      "nominal": "⌀16H7",
+      "deviation": "(+0,018)",
+      "origin_mm": [
+        425.053,
+        139.3
+      ],
+      "baseline_offset_mm": -2.1,
+      "size_ratio": 0.714
+    },
+    "planar_datum_witness": {
+      "case": "0065",
+      "datum": "А",
+      "base_support_mm": [
+        [
+          418.3,
+          265
+        ],
+        [
+          421.7,
+          265
+        ]
+      ],
+      "apex_mm": [
+        420,
+        268.1
+      ],
+      "fixed_stem_mm": [
+        [
+          420,
+          268.1
+        ],
+        [
+          420,
+          273
+        ]
+      ],
+      "physical_ink_stations": 8,
+      "geometry_ref": "bottom plane Z0",
+      "scope": "one addressed planar datum only"
+    }
+  },
+  "mutations_rejected": [
+    [
+      "boss_shift",
+      "face count"
+    ],
+    [
+      "boss_height",
+      "bounds"
+    ],
+    [
+      "seat_shift",
+      "cylinder address or depth"
+    ],
+    [
+      "counterbore_reverse",
+      "cylinder address or depth"
+    ],
+    [
+      "mount_shift",
+      "cylinder address or depth"
+    ],
+    [
+      "blind_depth",
+      "cylinder address or depth"
+    ],
+    [
+      "blind_axis",
+      "cylinder address or depth"
+    ],
+    [
+      "section_not_cut",
+      "('full HLR missing or shifted', 2)"
+    ],
+    [
+      "ref",
+      "['Б-Б']"
+    ],
+    [
+      "depth_label",
+      "['5±0,1']"
+    ],
+    [
+      "wrong_fit",
+      "['⌀16H7(+0,018)']"
+    ],
+    [
+      "wrong_ra",
+      "['Ra1,6']"
+    ],
+    [
+      "wrong_table",
+      "('coordinate table', 1, 1)"
+    ],
+    [
+      "reverse_cut_arrow",
+      "('arrow', (43, 244), (0, 1))"
+    ],
+    [
+      "thread_arc_missing",
+      "thread major arc missing or duplicated"
+    ],
+    [
+      "missing_detail",
+      "['118°±1°']"
+    ],
+    [
+      "bad_thread_designation",
+      "thread major diameter extension"
+    ],
+    [
+      "roman_detail",
+      "['В(5:1)']"
+    ],
+    [
+      "tt_header",
+      "TT header or unit"
+    ],
+    [
+      "general_unscaled",
+      "roughness short leg"
+    ],
+    [
+      "bracket_oversized",
+      "roughness short leg"
+    ],
+    [
+      "general_wrong_value",
+      "roughness parameter text"
+    ],
+    [
+      "rear boss masked",
+      "raster contour"
+    ],
+    [
+      "datum_old_orientation",
+      "('addressed planar datum triangle missing/wrong orientation', ((418.3, 265), (421.7, 265), (420, 268.1)))"
+    ],
+    [
+      "datum_white_mask",
+      "physical datum triangle/stem masked"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "boss_shift": 170.2350519166066,
+    "boss_height": -215.99999999979627,
+    "seat_shift": 1.8917489796876907e-10,
+    "counterbore_reverse": 2.1827872842550278e-10,
+    "mount_shift": 1.8917489796876907e-10,
+    "blind_depth": -28.372508652537363,
+    "blind_axis": 2.0372681319713593e-10
+  },
+  "sha256": {
+    "SPURV-0065.step": "4556b8184a518ad0075edaf9cffa7b2408fac92aaec93c38a64212a5d7796d37",
+    "SPURV-0065.pdf": "0dc0bdf44a25e34ac419b1e9111e79864b60c73483fddc1cda2f9a09b2ca47e8",
+    "requirements.json": "dd35f636b0ce1a0e487aec3c4c000c42feb5d205923c776c36ae24363e5d2bf2"
+  },
+  "exact_pdf_repeat": true,
+  "datum_orientation_correction": {
+    "supersedes_pdf_sha256": "790acfbb45f7b0513c55c59d55e15945d6846cfbae22fda61903cb0cbc987799",
+    "physical_locality_report_sha256": "67a6343997d278330e4bba4010ba9f553f26c3afa6f7bd677200713a8698dd81",
+    "exact_previous_source_replay": true,
+    "manufacturing_release_allowed": false
+  }
+}

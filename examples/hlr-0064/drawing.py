@@ -89,7 +89,7 @@ def render(step,pdf,mutation=None):
     s.text(438,215,'4 отв. 3–6 сквозные',3.5)
     # bottom projection designation from section B-B, datum A symbol to middle lower plane.
     arrow(s,(456,293),(456,279));s.text(462,291,'В',7)
-    bx,by=420,219 if mutation=='datum_wrong' else 267;s.poly([(bx,by),(bx-1.7,by+3.1),(bx+1.7,by+3.1)],fill=1)
+    bx,by=420,219 if mutation=='datum_wrong' else 267;s.poly([(bx,by),(bx-1.7,by+3.1),(bx+1.7,by+3.1)] if mutation=='old_datum_orientation' else [(bx,by+3.1),(bx-1.7,by),(bx+1.7,by)],fill=1)
     s.line((bx,by+3.1),(bx,by+8),.22);s.rect(bx-4,by+8,bx+4,by+15,.24);s.text(bx,by+13.5,'А',3.5)
     fx,fy=470,190
     s.rect(fx,fy,fx+29,fy+7,.24);s.line((fx+7,fy),(fx+7,fy+7),.24);s.line((fx+22,fy),(fx+22,fy+7),.24)

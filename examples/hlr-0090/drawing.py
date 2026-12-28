@@ -100,7 +100,7 @@ def render(step,pdf,mutation=None):
     rough_lead(s,A((-52.5,0)),(345,137),'3,2')
     s.rough(383,34,'3,2')
     # Bottom plane datum and explicit seat-axis perpendicularity.
-    dx,dy=361,110;s.poly([(dx,dy),(dx-1.6,dy+3),(dx+1.6,dy+3)],fill=1);s.line((dx,dy+3),(dx,dy+9),.22);s.rect(dx-4,dy+9,dx+4,dy+16,.24);s.text(dx,dy+14.5,'Е',3.5)
+    dx,dy=361,110;s.poly(([(dx,dy),(dx-1.6,dy+3),(dx+1.6,dy+3)] if mutation=='old_planar_datum' else [(dx-1.6,dy),(dx+1.6,dy),(dx,dy+3)]),fill=1);s.line((dx,dy+3),(dx,dy+9),.22);s.rect(dx-4,dy+9,dx+4,dy+16,.24);s.text(dx,dy+14.5,'Е',3.5)
     if mutation!='wrong_frame':rframe(s)
     else:s.text(520,70,'0,5',3.5)
     # C-C full projection has true extra pocket depth. Source detail selection

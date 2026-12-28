@@ -30,6 +30,16 @@ def check(bundle,root):
  sc=doc['page']['dpi']/72
  with fitz.open(str(pdf)) as d:
   p=d[0];px=p.get_pixmap(matrix=fitz.Matrix(sc,sc),alpha=False);assert im.size==(px.width,px.height) and im.tobytes()==px.samples,'sheet image not final PDF'
+  if case=='0063':
+   assert src.get('supersedes_pdf_sha256')=='c3dd3779131ee450486f7778f7c81c7f8a1e4d6954dce628b0b83c6017aec12d','previous exact revision binding'
+   assert src['generator_sha256']['datum_planar_witness.py']==sha(root/'datum_planar_witness.py'),'datum witness source changed'
+   sys.path.insert(0,str(root))
+   from datum_planar_witness import check as datum_check
+   local=[o for o in objects if o['id']=='datum_A'];assert len(local)==1 and local[0].get('datum_orientation_witness')==datum_check(p,'0063'),'actual datum orientation metadata'
+   expected_box=[403,279,411,294]
+   assert local[0]['symbol_bbox_mm']==expected_box and approx(local[0]['bbox_mm'],expected_box),'actual datum complete symbol bbox'
+   x0,y0,x1,y1=[v*U*sc for v in expected_box];expected_px=[math.floor(x0),math.floor(y0),math.ceil(x1),math.ceil(y1)]
+   assert local[0]['bbox_px']==expected_px,'actual datum pixel bbox'
   traces=p.get_texttrace();assert len(traces)==len(ss)
   for i,(s,t) in enumerate(zip(ss,traces)):
    assert s['id']==i and s['text']==''.join(chr(c[0]) for c in t['chars']) and s['seqno']==t['seqno'],'text trace mismatch'

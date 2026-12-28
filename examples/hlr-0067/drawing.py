@@ -55,7 +55,7 @@ def render(step,pdf,mutation=None):
     s.vd(269,Z(12),Z(0),F(100),F(100),'12±0,1')
     # Datum and addressed left sidewall normal to datum A.
     x,y=190,110
-    s.poly([(x,y),(x-1.7,y+3.1),(x+1.7,y+3.1)],fill=1)
+    s.poly([(x,y),(x-1.7,y+3.1),(x+1.7,y+3.1)] if mutation=='inverted_planar_datum' else [(x,y+3.1),(x-1.7,y),(x+1.7,y)],fill=1)
     s.line((x,y+3.1),(x,y+8),.22);s.rect(x-4,y+8,x+4,y+15,.24);s.text(x,y+13.5,'А',3.5)
     # V-groove angular dimension, exact vertex and rays along the two planar flanks.
     vx,vy=front((50,16));r=34

@@ -69,6 +69,8 @@ def dist(q,a,b):
     t=max(0,min(1,((q[0]-a[0])*dx+(q[1]-a[1])*dy)/r)) if r else 0
     return math.hypot(q[0]-a[0]-t*dx,q[1]-a[1]-t*dy)
 def check_pdf(path,s,geo):
+    from planar_datum import verify as verify_planar_datum
+    verify_planar_datum(path,"0078")
     with fitz.open(str(path)) as d:
         assert len(d)==1;p=d[0]
         verify_form1(p,page_format='А2',designation=R['designation'],name=NAME,scale='2:1',material=R['material'],revision='01',mass_contract=mass_contract(s))
@@ -186,6 +188,17 @@ def main():
         neg.append(reject(lambda:check_pdf(q,s,g),'centre mask'))
         candidate=tmp/'same.pdf';render(step,candidate)
         assert sha(candidate)==sha(pdf),'PDF not reproducible'
+        # Specific old orientation and physical suppression, independent of the legacy profile checks.
+        q=tmp/'inverted_planar_datum.pdf';render(step,q,'inverted_planar_datum')
+        neg.append(reject(lambda:check_pdf(q,s,g),'inverted_planar_datum'))
+        from planar_datum import XY
+        x,y=XY['0078'];q=tmp/'masked_planar_datum.pdf'
+        with fitz.open(str(pdf)) as d:
+            d[0].draw_rect(fitz.Rect(*[v*U for v in (x-1.6,y+.4,x+1.6,y+2.8)]),fill=(1,1,1),color=None,overlay=True);d.save(q)
+        neg.append(reject(lambda:check_pdf(q,s,g),'masked_planar_datum'))
+        candidate=tmp/'exact_datum_repeat.pdf';render(step,candidate)
+        assert sha(candidate)==sha(pdf),'datum PDF exact replay'
+    e['planar_datum_orientation']='full_element_base_on_contour'
     result={'status':'educational_verified_only','manufacturing_release_allowed':False,'geometry':g,'pdf':e,'mutations_rejected':neg,'volume_deltas_mm3':volume_deltas,'sha256':{p.name:sha(p) for p in (step,pdf,ROOT/'requirements.json')}}
     (ROOT/'report.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');print(json.dumps(result,ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

@@ -97,7 +97,7 @@ def render(step,pdf,mutation=None):
     s.vd(567,za(12),za(6),xa(96),xa(96),'6±0,1' if mutation!='wrong_rib_height' else '5±0,1')
     # Datum underside, roughness on the actual pocket bottom.
     dx,dy=388,130
-    s.poly([(dx,dy),(dx-1.7,dy+3.1),(dx+1.7,dy+3.1)],fill=1);s.line((dx,dy+3.1),(dx,dy+8),.22);s.rect(dx-4,dy+8,dx+4,dy+15,.24);s.text(dx,dy+13.5,'А',3.5)
+    s.poly(([(dx,dy),(dx-1.7,dy+3.1),(dx+1.7,dy+3.1)] if mutation=='old_planar_datum' else [(dx-1.7,dy),(dx+1.7,dy),(dx,dy+3.1)]),fill=1);s.line((dx,dy+3.1),(dx,dy+8),.22);s.rect(dx-4,dy+8,dx+4,dy+15,.24);s.text(dx,dy+13.5,'А',3.5)
     rough_lead(s,(xa(45),za(0)),(450,147),'1,6')
     # B-B: actual transverse rib R1 and longitudinal rib R2; R2 must be
     # excluded from hatch (cut parallel to its own axis).

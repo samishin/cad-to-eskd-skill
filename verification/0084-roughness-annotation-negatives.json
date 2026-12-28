@@ -1,0 +1,74 @@
+{
+  "status": "exact_final_pdf_educational_annotation_only",
+  "source_pdf_sha256": "5d7296c0bddcfad5e9a4a18396178cd64949e83ba1ee0b10c85ac73922396f01",
+  "counts": {
+    "objects": 74,
+    "ocr_spans": 80,
+    "ocr_eligible": 80,
+    "ocr_overlapping": 0,
+    "structured_ocr_groups": 5,
+    "arrows": 52,
+    "raw_arrow_emissions": 53,
+    "coincident_arrow_overprints": 1,
+    "yolo_rows": 126
+  },
+  "negative_mutations": [
+    {
+      "mutation": "source_hash",
+      "rejected": true,
+      "reason": "pinned source identity"
+    },
+    {
+      "mutation": "swapped_fit",
+      "rejected": true,
+      "reason": "('semantic address', 'left_bore')"
+    },
+    {
+      "mutation": "swapped_equal_dimension_address",
+      "rejected": true,
+      "reason": "('semantic address', 'left_ear_width')"
+    },
+    {
+      "mutation": "arrow_direction",
+      "rejected": true,
+      "reason": "arrow tip/direction changed"
+    },
+    {
+      "mutation": "ocr_bbox",
+      "rejected": true,
+      "reason": "text bbox altered"
+    },
+    {
+      "mutation": "ocr_crop",
+      "rejected": true,
+      "reason": "OCR crop changed"
+    },
+    {
+      "mutation": "overprint_lost",
+      "rejected": true,
+      "reason": "all raw arrow emissions represented"
+    },
+    {
+      "mutation": "yolo_bbox",
+      "rejected": true,
+      "reason": "YOLO label mismatch"
+    },
+    {
+      "mutation": "stamp_value",
+      "rejected": true,
+      "reason": "stamp semantic fields"
+    },
+    {
+      "mutation": "roughness_stale_anchor",
+      "rejected": true,
+      "reason": "roughness physical symbol or requirement address"
+    },
+    {
+      "mutation": "roughness_wrong_surface",
+      "rejected": true,
+      "reason": "roughness surface arrow association"
+    }
+  ],
+  "manufacturing_release_allowed": false,
+  "model_training_run": false
+}

@@ -53,6 +53,8 @@ def dist(q,a,b):
     dx,dy=b[0]-a[0],b[1]-a[1];r=dx*dx+dy*dy;t=max(0,min(1,((q[0]-a[0])*dx+(q[1]-a[1])*dy)/r)) if r else 0
     return math.hypot(q[0]-a[0]-t*dx,q[1]-a[1]-t*dy)
 def check_pdf(path,s,geo):
+    from planar_datum_witness import check_planar_datum
+    check_planar_datum(path,361,110,1.6,3,9,'Е')
     with fitz.open(str(path)) as d:
         assert len(d)==1;p=d[0]
         stamp=verify_form1(p,page_format='А2',designation=R['designation'],name='Корпус подшипниковый',scale='2:1',material=R['material'],revision='01',mass_contract=mass_contract(s))
@@ -149,6 +151,11 @@ def main():
     neg=[];deltas={}
     with tempfile.TemporaryDirectory() as td:
         tmp=Path(td)
+        dd=tmp/'old-planar-datum.pdf';render(step,dd,'old_planar_datum');neg.append(reject(lambda:check_pdf(dd,s,g),'old inverted planar datum'))
+        dd=tmp/'masked-planar-datum.pdf'
+        with fitz.open(str(pdf)) as doc:
+            doc[0].draw_rect(fitz.Rect(*[q*U for q in (359.5,110.4,362.5,111.1)]),color=(1,1,1),fill=(1,1,1),overlay=True);doc.save(str(dd))
+        neg.append(reject(lambda:check_pdf(dd,s,g),'masked planar datum base'))
         for label in ('rib2_angle','rib3_width','rib1_slope','rib2_toe','pocket_x','pocket_y','pocket_depth','counterbore_depth','seat_depth','seat_diameter','mount_shift','base_height'):
             p=tmp/(label+'.step');m=make_model(p,label);deltas[label]=m.Volume()-s.Volume();neg.append(reject(lambda:check_model(p),label))
         for label in ('rib_hatched','B_full','wrong_rib_label','wrong_frame','wrong_pocket_depth','wrong_rib_angle'):

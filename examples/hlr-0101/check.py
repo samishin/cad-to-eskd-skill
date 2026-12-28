@@ -47,6 +47,10 @@ def dist(q,a,b):
     t=max(0,min(1,((q[0]-a[0])*dx+(q[1]-a[1])*dy)/r)) if r else 0
     return math.hypot(q[0]-a[0]-t*dx,q[1]-a[1]-t*dy)
 def check_pdf(path,s,geo):
+    from axis_datum_witness import check_axis_datum
+    from dimension_glyph_witness import check_dimension_glyphs
+    glyph_witness=check_dimension_glyphs(path)
+    check_axis_datum(path,s)
     with fitz.open(str(path)) as d:
         assert len(d)==1;p=d[0]
         verify_form1(p,page_format='А2',designation=R['designation'],name='Шпиндель полый',scale='2:1',material=R['material'],revision='01',mass_contract=mass_contract(s))
@@ -54,7 +58,7 @@ def check_pdf(path,s,geo):
         traces=[]
         for tr in p.get_texttrace():
             xx0,yy0,xx1,yy1=tr['bbox'];traces.append((''.join(chr(c[0]) for c in tr['chars']),((xx0+xx1)/(2*U),(yy0+yy1)/(2*U))))
-        addresses=[('100±0,2',(154.002,25.498)),('24±0,1',(78.003,42.498)),('41±0,1',(143.001,42.498)),('⌀48±0,1',(35.298,109.997)),('⌀34±0,1',(270.298,109.999)),('⌀40h6',(179.298,243.162)),('(-0,016)',(180.206,232.14)),('⌀5+0,1',(161.999,202.598)),('43±0,1',(97.001,174.498)),('5±0,1',(189,294.098)),('24±0,1',(218.003,306.498)),('6±0,05',(265.298,237.998)),('⌀30±0,05',(311.298,109.998)),('⌀20±0,05',(388.298,109.997)),('⌀14H7',(551.298,115.197)),('(+0,018)',(549.456,104.207)),('28±0,1',(357.003,163.498)),('52±0,1',(381.001,175.498)),('31±0,05',(465.298,260)),('Ra 1,6',(375.519,53.398)),('Ra 0,8',(173.845,58.398)),('А',(192,267.598)),('0,02',(126.502,161.5)),('Ra 3,2',(470.764,209.398)),('Ra 6,3',(545.825,16.398)),('Паз симметричен относительно осевой плоскости отверстия ⌀5.',(106.336,322.098)),('Полукруглые концы паза; дно плоское.',(83.045,330.098))]
+        addresses=[('100±0,2',(154.002,25.498)),('24±0,1',(78.003,42.498)),('41±0,1',(143.001,42.498)),('⌀48±0,1',(35.298,109.997)),('⌀34±0,1',(270.298,109.999)),('⌀40h6',(179.298,258.162)),('(-0,016)',(180.206,247.14)),('⌀5+0,1',(161.999,202.598)),('43±0,1',(97.001,174.498)),('5±0,1',(189,294.098)),('24±0,1',(218.003,306.498)),('6±0,05',(265.298,251.998)),('⌀30±0,05',(311.298,109.998)),('⌀20±0,05',(388.298,119.997)),('⌀14H7',(551.298,115.197)),('(+0,018)',(549.456,104.207)),('28±0,1',(357.003,163.498)),('52±0,1',(381.001,175.498)),('31±0,05',(465.298,260)),('Ra 1,6',(375.519,53.398)),('Ra 0,8',(173.845,58.398)),('А',(182,181.598)),('0,02',(126.502,161.5)),('Ra 3,2',(470.764,209.398)),('Ra 6,3',(545.825,16.398)),('Паз симметричен относительно осевой плоскости отверстия ⌀5.',(106.336,322.098)),('Полукруглые концы паза; дно плоское.',(83.045,330.098))]
         for text,xy in addresses:assert any(q==text and math.dist(qxy,xy)<.24 for q,qxy in traces),('addressed text',text,xy)
         TT=[('1. Неуказанные предельные отклонения:',316),('   линейных ±0,2 мм, углов ±1°.',322),('2. Отверстие ⌀5 сообщается с расточкой.',328),('3. Поверхность ⌀14H7: Ra 1,6.',334),('4. Заусенцы удалить.',340),('5. Конус авторский; без стандартной посадки.',346),('6. Не для производства.',352)]
         textnorm=check_text_norm(p,[('А-А',(429,38)),('Б-Б',(386,198)),('А',(45,255)),('А',(286,255)),('Б',(233,67)),('Б',(233,157))],('100±0,2',(154,26.4)),TT)
@@ -105,16 +109,34 @@ def check_pdf(path,s,geo):
             z=p.get_pixmap(matrix=fitz.Matrix(5,5),clip=fitz.Rect(*[v*U for v in rect]),colorspace=fitz.csGRAY,alpha=False);return sum(v<150 for v in z.samples)/len(z.samples)
         dark={k:darkness(v) for k,v in {'A_material':(341,68,353,77),'A_bore':(343,97,360,104),'A_channel':(412,75,418,88),'B_material':(368,274,378,281),'B_bore':(379,249,382,253),'B_slot':(382,224.1,384.4,228)}.items()}
         assert dark['A_material']>.025 and dark['B_material']>.025 and all(dark[k]<.02 for k in ('A_bore','A_channel','B_bore','B_slot')),('hatch or void',dark)
-        return {'HLR_sample_counts':[len(q) for q in pts],'raster_dark_fractions':dark,'dimension_lines':16,'addressed_texts':len(addresses),'crosses':2,'actual_text_layout':textnorm}
+        return {'HLR_sample_counts':[len(q) for q in pts],'raster_dark_fractions':dark,'dimension_lines':16,'addressed_texts':len(addresses),'crosses':2,'actual_text_layout':textnorm,'selected_dimension_glyphs':glyph_witness}
 def reject(fn,label):
     try:fn()
     except (AssertionError,ValueError) as e:return (label,str(e)[:230])
     raise AssertionError('accepted wrong case '+label)
 def main():
     step=ROOT/'SPURV-0101.step';pdf=ROOT/'SPURV-0101.pdf';s,g=check_model(step);e=check_pdf(pdf,s,g)
-    neg=[];deltas={}
+    from pdf_glyph_collision_screen import review
+    screen=review(pdf);assert screen['all_text_runs']==73 and not screen['findings'],'actual glyph overlap'
+    e['full_glyph_screen']=screen
+    neg=[];deltas={};old_collisions={}
     with tempfile.TemporaryDirectory() as td:
         tmp=Path(td)
+        for label,t in [('old_40_text','⌀40h6'),('old_6_text','6±0,05'),('old_20_text','⌀20±0,05')]:
+            pp=tmp/(label+'.pdf');render(step,pp,label)
+            old=review(pp);assert [f['text'] for f in old['findings']]==[t],('target physical collision absent',label,old)
+            old_collisions[label]=old['findings'];neg.append(reject(lambda:check_pdf(pp,s,g),label))
+        for label,rect in [('masked relocated fit text',(176.5,252,181.9,264.5)),('masked relocated slot width',(262.5,246,267.9,258)),('masked relocated bore dimension',(385.6,111.5,390.9,128.5)),('masked slot width continuation',(267.6,249,268.4,255))]:
+            pp=tmp/(label+'.pdf')
+            with fitz.open(str(pdf)) as doc:
+                doc[0].draw_rect(fitz.Rect(*[v*U for v in rect]),color=(1,1,1),fill=(1,1,1),overlay=True);doc.save(str(pp))
+            neg.append(reject(lambda:check_pdf(pp,s,g),label))
+        pp=tmp/'old-axis-datum.pdf';render(step,pp,'old_axis_datum');neg.append(reject(lambda:check_pdf(pp,s,g),'old offset derived datum'))
+        for label,rect in [('masked axis datum triangle',(180.5,190,183.5,191.7)),('masked axis datum extension',(181.5,194,182.5,196)),('masked axis datum stem',(181.5,185,182.5,187))]:
+            pp=tmp/(label+'.pdf')
+            with fitz.open(str(pdf)) as doc:
+                doc[0].draw_rect(fitz.Rect(*[v*U for v in rect]),color=(1,1,1),fill=(1,1,1),overlay=True);doc.save(str(pp))
+            neg.append(reject(lambda:check_pdf(pp,s,g),label))
         for label in ('seat_diameter','shoulder1','shoulder2','cone_entry','cone_end','cone_depth','bore_step','bore_diameter','channel_x','channel_diameter','channel_side','slot_x','slot_width','slot_floor'):
             p=tmp/(label+'.step');m=make_model(p,label);deltas[label]=m.Volume()-s.Volume();neg.append(reject(lambda:check_model(p),label))
         for label in ('no_A_hatch','no_B_hatch','wrong_caption','wrong_shoulder','wrong_fit','reverse_A','wrong_channel','wrong_slot_length','wrong_bore','wrong_cone_length','wrong_cone_ra','wrong_seat_ra','wrong_floor','wrong_floor_ra','small_labels','old_tt_header'):
@@ -122,6 +144,6 @@ def main():
         q=tmp/'white-B.pdf'
         with fitz.open(pdf) as d:d[0].draw_rect(fitz.Rect(*[x*U for x in (367.9,273.9,378.1,281.1)]),fill=(1,1,1),color=(1,1,1),overlay=True);d.save(q)
         neg.append(reject(lambda:check_pdf(q,s,g),'B hatch masked'))
-    result={'status':'educational_verified_only','manufacturing_release_allowed':False,'geometry':g,'pdf':e,'mutations_rejected':neg,'volume_deltas_mm3':deltas,'sha256':{p.name:sha(p) for p in (step,pdf,ROOT/'requirements.json')}}
+    result={'status':'educational_verified_only','manufacturing_release_allowed':False,'geometry':g,'pdf':e,'mutations_rejected':neg,'individual_old_glyph_collision_witnesses':old_collisions,'volume_deltas_mm3':deltas,'sha256':{p.name:sha(p) for p in (step,pdf,ROOT/'requirements.json')}}
     (ROOT/'report.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');print(json.dumps(result,ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

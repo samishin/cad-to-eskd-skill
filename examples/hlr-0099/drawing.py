@@ -90,7 +90,7 @@ def render(step,pdf,mutation=None):
     s.leader(A((17.5,21.5)),(492,43),(537,43),'1±0,1×45°')
     rough_lead(s,A((-17,14)),(337,57),'1,6')
     # Actual lower receiving plane datum I (Russian И), not unknown developer.
-    dx,dy=365,90;s.poly([(dx,dy),(dx-1.6,dy+3),(dx+1.6,dy+3)],fill=1);s.line((dx,dy+3),(dx,dy+9),.22);s.rect(dx-4,dy+9,dx+4,dy+16,.24);s.text(dx,dy+14.5,'И',3.5);frame(s,mutation)
+    dx,dy=365,90;s.poly([(dx,dy+3),(dx-1.6,dy),(dx+1.6,dy)] if mutation!='old_datum_tip' else [(dx,dy),(dx-1.6,dy+3),(dx+1.6,dy+3)],fill=1);s.line((dx,dy+3),(dx,dy+9),.22);s.rect(dx-4,dy+9,dx+4,dy+16,.24);s.text(dx,dy+14.5,'И',3.5);frame(s,mutation)
     rough(s,548,17,'6,3');s.text(577.5,13,'(',4);s.text(587,13,')',4);s.line((579.5,10),(582,14),.22);s.line((582,14),(586,7),.22)
     # Coordinate plan (X,Y,O) with each cut marked and addressed ears.
     s.center((38,215),(263,215),anchors=[(150,215)]);s.center((150,108),(150,321),anchors=[(150,215)])

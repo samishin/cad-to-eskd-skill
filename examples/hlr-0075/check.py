@@ -57,6 +57,8 @@ def dist(q,a,b):
     t=max(0,min(1,((q[0]-a[0])*dx+(q[1]-a[1])*dy)/r)) if r else 0
     return math.hypot(q[0]-a[0]-t*dx,q[1]-a[1]-t*dy)
 def check_pdf(path,s,geo):
+    from datum_orientation_gate import check as check_planar_datum
+    datum_orientation=check_planar_datum(path,350,118,'Б',8)
     roughness=check_general_finish(path)
     with fitz.open(str(path)) as d:
         assert len(d)==1;p=d[0]
@@ -175,7 +177,7 @@ def check_pdf(path,s,geo):
             a,b,c0,d0=map(lambda n:round(n*U*4),rect)
             assert sum(buf[yy*pix.stride+xx]<125 for yy in range(b,d0) for xx in range(a,c0))>100,'addressed label raster invisible'
         assert all(ink((x,90),1) for x in (397,405,425,433)),'boundary raster missing'
-        return {'roughness':roughness,'full_HLR_sample_counts':[len(q) for q in allpts],'table_cells':8,'checked_dim_lines':11,'checked_positional_leaders':len(leads),'unilateral':fits,'thread_arc':arc,'ordinary_entry_contour_suppressed':True,'major_runout_boundary_hatch_witnesses':True,'pitch_three_center_strokes':True,'image_label_size_ratio':2,'TT_above_stamp_without_heading':True,'text_pcd_unit_mm':True}
+        return {'datum_orientation':datum_orientation,'roughness':roughness,'full_HLR_sample_counts':[len(q) for q in allpts],'table_cells':8,'checked_dim_lines':11,'checked_positional_leaders':len(leads),'unilateral':fits,'thread_arc':arc,'ordinary_entry_contour_suppressed':True,'major_runout_boundary_hatch_witnesses':True,'pitch_three_center_strokes':True,'image_label_size_ratio':2,'TT_above_stamp_without_heading':True,'text_pcd_unit_mm':True}
 def reject(fn,label):
     try:fn()
     except (AssertionError,ValueError) as e:return (label,str(e)[:240])
@@ -195,6 +197,12 @@ def main():
             with fitz.open(str(pdf)) as d:
                 d[0].draw_rect(fitz.Rect(*[v*U for v in rect]),color=(1,1,1),fill=(1,1,1),overlay=True);d.save(str(q))
             neg.append(reject(lambda:check_pdf(q,s,g),lab))
+        old=tmp/'old_datum_orientation.pdf';render(step,old,'old_datum_orientation');neg.append(reject(lambda:check_pdf(old,s,g),'old planar datum apex to contour'))
+        masked=tmp/'masked_datum_triangle.pdf'
+        with fitz.open(str(pdf)) as doc:
+            doc[0].draw_rect(fitz.Rect(*[v*U for v in (349.05,118.35,349.32,118.7)]),color=None,fill=(1,1,1),overlay=True);doc.save(str(masked))
+        neg.append(reject(lambda:check_pdf(masked,s,g),'physical datum base interior masked'))
+        same=tmp/'datum_exact_replay.pdf';render(step,same);assert sha(same)==sha(pdf),'datum exact replay mismatch'
     result={'status':'educational_verified_only','manufacturing_release_allowed':False,'geometry':g,'pdf':e,'mutations_rejected':neg,'volume_deltas_mm3':volume_deltas,'sha256':{p.name:sha(p) for p in (step,pdf,ROOT/'requirements.json')}}
     (ROOT/'report.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');print(json.dumps(result,ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

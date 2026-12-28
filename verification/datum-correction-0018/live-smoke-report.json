@@ -1,0 +1,25 @@
+{
+  "positive": [
+    {
+      "case": "original",
+      "step_sha256": "69f15281a9726e8d11f184027d6a28ffb9e7a3ccb2d96259c80166a5fb0fa026",
+      "pdf_sha256": "eb7ef2f62b2d59b1ea8229dc538018fc73ecd8ec8b91736ee345497b0d55aca6",
+      "requirement_sha256": "251d3630ae11f428942c53aa584e05b1f44d5e6dcf317694a4681d87ed9ff831",
+      "historical_same": false,
+      "current_unchanged_baseline_exact": true
+    },
+    {
+      "case": "demo",
+      "pdf_sha256": "ddff17022a19bf96435bebfa5fd65d5bd0e1cc79bc71a2fc36f0a6c329c28874",
+      "historical_same": false,
+      "current_unchanged_baseline_exact": true
+    }
+  ],
+  "negative": [
+    "missing_requirements_prepare",
+    "unknown_gdt"
+  ],
+  "manufacturing_release_allowed": false,
+  "scope": "existing live profile no GD&T/HT unchanged",
+  "current_unchanged_baseline_pdf_outputs_byte_exact": true
+}

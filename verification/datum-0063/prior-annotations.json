@@ -1,0 +1,8291 @@
+{
+  "schema_version": 1,
+  "profile": "0063",
+  "designation": "СПУРВ.0063",
+  "revision": "01",
+  "part_group_id": "СПУРВ.0063",
+  "split": "unassigned",
+  "training_only": true,
+  "manufacturing_release_allowed": false,
+  "source": {
+    "pdf_sha256": "c3dd3779131ee450486f7778f7c81c7f8a1e4d6954dce628b0b83c6017aec12d",
+    "requirements_sha256": "d325064442c0a72fc09a4babf1c3e431540fde066f25ed6c223eed22bf384694",
+    "related_specification_sha256": null,
+    "step_sha256": {
+      "SPURV-0063.step": "78fb561ae65d5c0c36ddb4488016cbdfe9c0f448ab310a1c0b0bfe31c62326a0"
+    },
+    "generator_sha256": {
+      "drawing.py": "c07e5387a7206f34b8f7aaadadb5c45f989059b26b7c448f01f9e093f34b9d76",
+      "sheet_style.py": "f412e5982cc6e4a37de1eccbbdcbd106c640f4b124960d2b16b9a6a7319d995f",
+      "geometry.py": "8b4d65ac2c5e5fc0881bd272fafe2652a73371b11a4ffa40f44a1344531e7c16",
+      "form1_layout.py": "4d94e0991d7f186361cdffc51cda80377dd5b4855ce36e0f77173b70209e7985",
+      "assembly_sheet.py": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+      "check.py": "9fb7a9dbf3942ed49918dcb8afbff368d4fb12187b16c4fd6a5ca38072eac8aa",
+      "projection.py": "0b944ca4b1170445a36478d9fce8b9e255636af3faf33fa42e943c8c3f67db81",
+      "drawing_numbers.py": "968368a21e019c328557eb2d0ea6a20e2871a2abce66fdc4bb970accdb3f1587",
+      "centerlines.py": "205a2e032dfc554440c58c0e72c198395c62a3d47f985867a40c0d5c2ad1230e",
+      "roughness_symbol.py": "96b4dda746b03648ddc13ad4463865bcaea30c1cceb6295f9472e57287747d61",
+      "pdf_roughness_witness.py": "8edce348eafd523829ef9017bffbf0ee3ca2f358b485bf0eedfca319020ec076",
+      "annotate_roughness_0063_0073.py": "5f2973ef6426b7d77ec133fa68eb1fd958916084cd30dd858a8ac7667358cd04",
+      "verify_bundle_roughness_0063.py": "247340093ccc796242384bb4159109b655cd08887939d4b03d1fc9af274d11e4",
+      "trace_draw.py": "deca1fab2c1f475a19486ac649e0b70e2dd049660af8e8a9c2b5d9d0d3a27278"
+    },
+    "regenerated_pdf_exact": true,
+    "supersedes_pdf_sha256": "e1e8ed2e5733d45fb15050a5af7e1d833a4d41e153d93ff0df64d4594bbfa646"
+  },
+  "page": {
+    "index": 0,
+    "physical_mm": [
+      594.000177,
+      419.999945
+    ],
+    "dpi": 180,
+    "pixel_size": [
+      4210,
+      2977
+    ],
+    "coordinate_origin": "top-left; mm physical PDF; pixels after render matrix",
+    "sheet_image_sha256": "16b657bee107dc672b17e6eb29aa9e3a68e74cc4d942b1f6a88d184bb8b31ea0"
+  },
+  "objects": [
+    {
+      "id": "overall_length",
+      "kind": "dimension",
+      "view": "top",
+      "span_ids": [
+        0
+      ],
+      "arrow_ids": [
+        0,
+        1
+      ],
+      "fields": {
+        "nominal": 100,
+        "unit": "mm",
+        "upper_deviation": 0.2,
+        "lower_deviation": -0.2,
+        "requirement_status": "author_educational"
+      },
+      "requirement_refs": [
+        "/stock/0",
+        "/requirements/overall/0"
+      ],
+      "geometry_ref": "stock X extent",
+      "emitter": "hd",
+      "emitter_args": [
+        62,
+        262,
+        25,
+        40,
+        40,
+        "100±0,2"
+      ],
+      "emitter_kwargs": {},
+      "text_bbox_mm": [
+        155.617708,
+        20.124996,
+        168.38548,
+        24.872018
+      ],
+      "text_bbox_px": [
+        1102,
+        142,
+        1194,
+        177
+      ],
+      "printed_text_parts": [
+        "100±0,2"
+      ],
+      "source_values": {
+        "/stock/0": 100,
+        "/requirements/overall/0": 0.2
+      },
+      "bbox_mm": [
+        155.617708,
+        20.124996,
+        168.38548,
+        24.872018
+      ],
+      "bbox_px": [
+        1102,
+        142,
+        1194,
+        177
+      ]
+    },
+    {
+      "id": "overall_width",
+      "kind": "dimension",
+      "view": "top",
+      "span_ids": [
+        1
+      ],
+      "arrow_ids": [
+        2,
+        3
+      ],
+      "fields": {
+        "nominal": 70,
+        "unit": "mm",
+        "upper_deviation": 0.15,
+        "lower_deviation": -0.15,
+        "requirement_status": "author_educational"
+      },
+      "requirement_refs": [
+        "/stock/1",
+        "/requirements/overall/1"
+      ],
+      "geometry_ref": "stock Y extent",
+      "emitter": "vd",
+      "emitter_args": [
+        38,
+        40,
+        180,
+        62,
+        62,
+        "70±0,15"
+      ],
+      "emitter_kwargs": {},
+      "text_bbox_mm": [
+        32.924885,
+        103.527692,
+        37.671904,
+        116.470303
+      ],
+      "text_bbox_px": [
+        233,
+        733,
+        267,
+        826
+      ],
+      "printed_text_parts": [
+        "70±0,15"
+      ],
+      "source_values": {
+        "/stock/1": 70,
+        "/requirements/overall/1": 0.15
+      },
+      "bbox_mm": [
+        32.924885,
+        103.527692,
+        37.671904,
+        116.470303
+      ],
+      "bbox_px": [
+        233,
+        733,
+        267,
+        826
+      ]
+    },
+    {
+      "id": "hole1_x",
+      "kind": "dimension",
+      "view": "top",
+      "span_ids": [
+        2
+      ],
+      "arrow_ids": [
+        4,
+        5
+      ],
+      "fields": {
+        "nominal": 20,
+        "unit": "mm",
+        "upper_deviation": 0.1,
+        "lower_deviation": -0.1,
+        "requirement_status": "author_educational"
+      },
+      "requirement_refs": [
+        "/holes/x/0",
+        "/requirements/hole_position"
+      ],
+      "geometry_ref": "hole 1 cylinder X",
+      "emitter": "hd",
+      "emitter_args": [
+        62,
+        102,
+        192,
+        180,
+        156,
+        "20±0,1"
+      ],
+      "emitter_kwargs": {},
+      "text_bbox_mm": [
+        76.644525,
+        187.12484,
+        87.360586,
+        191.871859
+      ],
+      "text_bbox_px": [
+        543,
+        1326,
+        620,
+        1360
+      ],
+      "printed_text_parts": [
+        "20±0,1"
+      ],
+      "source_values": {
+        "/holes/x/0": 20,
+        "/requirements/hole_position": 0.1
+      },
+      "bbox_mm": [
+        76.644525,
+        187.12484,
+        87.360586,
+        191.871859
+      ],
+      "bbox_px": [
+        543,
+        1326,
+        620,
+        1360
+      ]
+    },
+    {
+      "id": "hole2_x",
+      "kind": "dimension",
+      "view": "top",
+      "span_ids": [
+        3
+      ],
+      "arrow_ids": [
+        6,
+        7
+      ],
+      "fields": {
+        "nominal": 80,
+        "unit": "mm",
+        "upper_deviation": 0.1,
+        "lower_deviation": -0.1,
+        "requirement_status": "author_educational"
+      },
+      "requirement_refs": [
+        "/holes/x/1",
+        "/requirements/hole_position"
+      ],
+      "geometry_ref": "hole 2 cylinder X",
+      "emitter": "hd",
+      "emitter_args": [
+        62,
+        222,
+        204,
+        180,
+        156,
+        "80±0,1"
+      ],
+      "emitter_kwargs": {},
+      "text_bbox_mm": [
+        136.537919,
+        199.124818,
+        147.467603,
+        203.871837
+      ],
+      "text_bbox_px": [
+        967,
+        1411,
+        1046,
+        1445
+      ],
+      "printed_text_parts": [
+        "80±0,1"
+      ],
+      "source_values": {
+        "/holes/x/1": 80,
+        "/requirements/hole_position": 0.1
+      },
+      "bbox_mm": [
+        136.537919,
+        199.124818,
+        147.467603,
+        203.871837
+      ],
+      "bbox_px": [
+        967,
+        1411,
+        1046,
+        1445
+      ]
+    },
+    {
+      "id": "hole_row_offset",
+      "kind": "dimension",
+      "view": "top",
+      "span_ids": [
+        4
+      ],
+      "arrow_ids": [
+        8,
+        9
+      ],
+      "fields": {
+        "nominal": 12,
+        "unit": "mm",
+        "upper_deviation": 0.1,
+        "lower_deviation": -0.1,
+        "requirement_status": "author_educational"
+      },
+      "requirement_refs": [
+        "/stock/1",
+        "/holes/y",
+        "/requirements/hole_position"
+      ],
+      "geometry_ref": "Y -23 from Y -35",
+      "emitter": "vd",
+      "emitter_args": [
+        287,
+        156,
+        180,
+        222,
+        262,
+        "12±0,1"
+      ],
+      "emitter_kwargs": {},
+      "text_bbox_mm": [
+        281.924867,
+        162.921386,
+        286.671886,
+        173.077291
+      ],
+      "text_bbox_px": [
+        1997,
+        1154,
+        2032,
+        1227
+      ],
+      "printed_text_parts": [
+        "12±0,1"
+      ],
+      "source_values": {
+        "/stock/1": 70,
+        "/holes/y": -23,
+        "/requirements/hole_position": 0.1
+      },
+      "bbox_mm": [
+        281.924867,
+        162.921386,
+        286.671886,
+        173.077291
+      ],
+      "bbox_px": [
+        1997,
+        1154,
+        2032,
+        1227
+      ]
+    },
+    {
+      "id": "mouth_left_offset",
+      "kind": "dimension",
+      "view": "A-A",
+      "span_ids": [
+        12
+      ],
+      "arrow_ids": [
+        14,
+        15
+      ],
+      "fields": {
+        "nominal": 31,
+        "unit": "mm",
+        "upper_deviation": 0.1,
+        "lower_deviation": -0.1,
+        "requirement_status": "author_educational"
+      },
+      "requirement_refs": [
+        "/stock/1",
+        "/slot/mouth_y/0",
+        "/requirements/mouth_origin"
+      ],
+      "geometry_ref": "Y -4 from Y -35",
+      "emitter": "hd",
+      "emitter_args": [
+        357.5,
+        435.0,
+        43,
+        95.0,
+        105.0,
+        "31±0,1"
+      ],
+      "emitter_kwargs": {},
+      "text_bbox_mm": [
+        391.142447,
+        38.124759,
+        401.355347,
+        42.87178
+      ],
+      "text_bbox_px": [
+        2771,
+        270,
+        2845,
+        304
+      ],
+      "printed_text_parts": [
+        "31±0,1"
+      ],
+      "source_values": {
+        "/stock/1": 70,
+        "/slot/mouth_y/0": -4,
+        "/requirements/mouth_origin": 0.1
+      },
+      "bbox_mm": [
+        391.142447,
+        38.124759,
+        401.355347,
+        42.87178
+      ],
+      "bbox_px": [
+        2771,
+        270,
+        2845,
+        304
+      ]
+    },
+    {
+      "id": "mouth_width",
+      "kind": "dimension",
+      "view": "A-A",
+      "span_ids": [
+        13,
+        14
+      ],
+      "arrow_ids": [
+        16,
+        17
+      ],
+      "fields": {
+        "nominal": 14,
+        "unit": "mm",
+        "upper_deviation": 0.043,
+        "lower_deviation": 0,
+        "requirement_status": "author_educational",
+        "fit": "H9"
+      },
+      "requirement_refs": [
+        "/slot/mouth_y",
+        "/requirements/mouth_width"
+      ],
+      "geometry_ref": "straight throat walls excluding chamfers",
+      "emitter": "hd",
+      "emitter_args": [
+        435.0,
+        470.0,
+        56,
+        105.0,
+        105.0,
+        "14H9",
+        [
+          "(+0,043)",
+          ""
+        ]
+      ],
+      "emitter_kwargs": {},
+      "text_bbox_mm": [
+        442.809233,
+        49.960748,
+        461.792097,
+        55.87202
+      ],
+      "text_bbox_px": [
+        3138,
+        354,
+        3273,
+        396
+      ],
+      "printed_text_parts": [
+        "14H9",
+        "(+0,043)"
+      ],
+      "source_values": {
+        "/slot/mouth_y": [
+          -4,
+          10
+        ],
+        "/requirements/mouth_width": [
+          0.043,
+          0
+        ]
+      },
+      "grouped_ocr": {
+        "file": "ocr_groups/mouth_width.png",
+        "sha256": "839289974db3cb99bd67d8b530666caa32ef421a20d0def27c956c097228965f",
+        "crop_bbox_px": [
+          3137,
+          353,
+          3274,
+          397
+        ],
+        "rotation_deg": 0,
+        "printed_parts": [
+          "14H9",
+          "(+0,043)"
+        ],
+        "eligible_as_structured_text": true,
+        "overlapping_other_spans": []
+      },
+      "bbox_mm": [
+        442.809233,
+        49.960748,
+        461.792097,
+        55.87202
+      ],
+      "bbox_px": [
+        3138,
+        354,
+        3273,
+        396
+      ]
+    },
+    {
+      "id": "undercut_left_offset",
+      "kind": "dimension",
+      "view": "A-A",
+      "span_ids": [
+        15
+      ],
+      "arrow_ids": [
+        18,
+        19
+      ],
+      "fields": {
+        "nominal": 25,
+        "unit": "mm",
+        "upper_deviation": 0.1,
+        "lower_deviation": -0.1,
+        "requirement_status": "author_educational"
+      },
+      "requirement_refs": [
+        "/stock/1",
+        "/slot/undercut_y/0",
+        "/requirements/lower_origin"
+      ],
+      "geometry_ref": "Y -10 from Y -35",
+      "emitter": "hd",
+      "emitter_args": [
+        357.5,
+        420.0,
+        178,
+        155.0,
+        140.0,
+        "25±0,1"
+      ],
+      "emitter_kwargs": {},
+      "text_bbox_mm": [
+        383.330952,
+        173.124812,
+        394.170471,
+        177.87183
+      ],
+      "text_bbox_px": [
+        2716,
+        1226,
+        2794,
+        1261
+      ],
+      "printed_text_parts": [
+        "25±0,1"
+      ],
+      "source_values": {
+        "/stock/1": 70,
+        "/slot/undercut_y/0": -10,
+        "/requirements/lower_origin": 0.1
+      },
+      "bbox_mm": [
+        383.330952,
+        173.124812,
+        394.170471,
+        177.87183
+      ],
+      "bbox_px": [
+        2716,
+        1226,
+        2794,
+        1261
+      ]
+    },
+    {
+      "id": "undercut_width",
+      "kind": "dimension",
+      "view": "A-A",
+      "span_ids": [
+        16
+      ],
+      "arrow_ids": [
+        20,
+        21
+      ],
+      "fields": {
+        "nominal": 30,
+        "unit": "mm",
+        "upper_deviation": 0.1,
+        "lower_deviation": -0.1,
+        "requirement_status": "author_educational"
+      },
+      "requirement_refs": [
+        "/slot/undercut_y",
+        "/requirements/lower_width"
+      ],
+      "geometry_ref": "lower walls",
+      "emitter": "hd",
+      "emitter_args": [
+        420.0,
+        495.0,
+        166,
+        140.0,
+        140.0,
+        "30±0,1"
+      ],
+      "emitter_kwargs": {},
+      "text_bbox_mm": [
+        452.114264,
+        161.124834,
+        462.887293,
+        165.871852
+      ],
+      "text_bbox_px": [
+        3203,
+        1141,
+        3281,
+        1176
+      ],
+      "printed_text_parts": [
+        "30±0,1"
+      ],
+      "source_values": {
+        "/slot/undercut_y": [
+          -10,
+          20
+        ],
+        "/requirements/lower_width": 0.1
+      },
+      "bbox_mm": [
+        452.114264,
+        161.124834,
+        462.887293,
+        165.871852
+      ],
+      "bbox_px": [
+        3203,
+        1141,
+        3281,
+        1176
+      ]
+    },
+    {
+      "id": "overall_thickness",
+      "kind": "dimension",
+      "view": "A-A",
+      "span_ids": [
+        17
+      ],
+      "arrow_ids": [
+        22,
+        23
+      ],
+      "fields": {
+        "nominal": 24,
+        "unit": "mm",
+        "upper_deviation": 0.1,
+        "lower_deviation": -0.1,
+        "requirement_status": "author_educational"
+      },
+      "requirement_refs": [
+        "/stock/2",
+        "/requirements/overall/2"
+      ],
+      "geometry_ref": "stock Z extent",
+      "emitter": "vd",
+      "emitter_args": [
+        340,
+        95.0,
+        155.0,
+        357.5,
+        357.5,
+        "24±0,1"
+      ],
+      "emitter_kwargs": {},
+      "text_bbox_mm": [
+        334.924862,
+        119.537191,
+        339.671902,
+        130.45739
+      ],
+      "text_bbox_px": [
+        2373,
+        847,
+        2408,
+        925
+      ],
+      "printed_text_parts": [
+        "24±0,1"
+      ],
+      "source_values": {
+        "/stock/2": 24,
+        "/requirements/overall/2": 0.1
+      },
+      "bbox_mm": [
+        334.924862,
+        119.537191,
+        339.671902,
+        130.45739
+      ],
+      "bbox_px": [
+        2373,
+        847,
+        2408,
+        925
+      ]
+    },
+    {
+      "id": "lip_depth",
+      "kind": "dimension",
+      "view": "A-A",
+      "span_ids": [
+        18
+      ],
+      "arrow_ids": [
+        24,
+        25
+      ],
+      "fields": {
+        "nominal": 8,
+        "unit": "mm",
+        "upper_deviation": 0.1,
+        "lower_deviation": -0.1,
+        "requirement_status": "author_educational"
+      },
+      "requirement_refs": [
+        "/stock/2",
+        "/slot/lip_z",
+        "/requirements/lip_depth"
+      ],
+      "geometry_ref": "Z 24 to Z 16",
+      "emitter": "vd",
+      "emitter_args": [
+        552,
+        95.0,
+        115.0,
+        532.5,
+        495.0,
+        "8±0,1"
+      ],
+      "emitter_kwargs": {},
+      "text_bbox_mm": [
+        546.924842,
+        100.560959,
+        551.671882,
+        109.435224
+      ],
+      "text_bbox_px": [
+        3875,
+        712,
+        3910,
+        776
+      ],
+      "printed_text_parts": [
+        "8±0,1"
+      ],
+      "source_values": {
+        "/stock/2": 24,
+        "/slot/lip_z": 16,
+        "/requirements/lip_depth": 0.1
+      },
+      "bbox_mm": [
+        546.924842,
+        100.560959,
+        551.671882,
+        109.435224
+      ],
+      "bbox_px": [
+        3875,
+        712,
+        3910,
+        776
+      ]
+    },
+    {
+      "id": "floor_thickness",
+      "kind": "dimension",
+      "view": "A-A",
+      "span_ids": [
+        19
+      ],
+      "arrow_ids": [
+        26,
+        27
+      ],
+      "fields": {
+        "nominal": 6,
+        "unit": "mm",
+        "upper_deviation": 0.1,
+        "lower_deviation": -0.1,
+        "requirement_status": "author_educational"
+      },
+      "requirement_refs": [
+        "/slot/floor_z",
+        "/requirements/floor_height"
+      ],
+      "geometry_ref": "Z 0 to floor Z 6",
+      "emitter": "vd",
+      "emitter_args": [
+        552,
+        140.0,
+        155.0,
+        495.0,
+        532.5,
+        "6±0,1"
+      ],
+      "emitter_kwargs": {},
+      "text_bbox_mm": [
+        546.924842,
+        143.109568,
+        551.671839,
+        151.888877
+      ],
+      "text_bbox_px": [
+        3875,
+        1014,
+        3910,
+        1077
+      ],
+      "printed_text_parts": [
+        "6±0,1"
+      ],
+      "source_values": {
+        "/slot/floor_z": 6,
+        "/requirements/floor_height": 0.1
+      },
+      "bbox_mm": [
+        546.924842,
+        143.109568,
+        551.671839,
+        151.888877
+      ],
+      "bbox_px": [
+        3875,
+        1014,
+        3910,
+        1077
+      ]
+    },
+    {
+      "id": "entry_chamfers",
+      "kind": "chamfer",
+      "view": "A-A",
+      "span_ids": [
+        20
+      ],
+      "arrow_ids": [
+        28
+      ],
+      "fields": {
+        "nominal": 0.5,
+        "unit": "mm",
+        "upper_deviation": 0.1,
+        "lower_deviation": -0.1,
+        "requirement_status": "author_educational",
+        "quantity": 2,
+        "angle_deg": 45
+      },
+      "requirement_refs": [
+        "/slot/entry_chamfer",
+        "/requirements/chamfer"
+      ],
+      "geometry_ref": "two sloped entrance edges",
+      "emitter": "leader",
+      "emitter_args": [
+        [
+          434.375,
+          95.625
+        ],
+        [
+          406,
+          77
+        ],
+        [
+          368,
+          77
+        ],
+        "2 фаски 0,5±0,1×45°"
+      ],
+      "emitter_kwargs": {},
+      "text_bbox_mm": [
+        368.875374,
+        72.224834,
+        405.125272,
+        76.971852
+      ],
+      "text_bbox_px": [
+        2614,
+        511,
+        2871,
+        546
+      ],
+      "printed_text_parts": [
+        "2 фаски 0,5±0,1×45°"
+      ],
+      "source_values": {
+        "/slot/entry_chamfer": 0.5,
+        "/requirements/chamfer": 0.1
+      },
+      "bbox_mm": [
+        368.875374,
+        72.224834,
+        405.125272,
+        76.971852
+      ],
+      "bbox_px": [
+        2614,
+        511,
+        2871,
+        546
+      ]
+    },
+    {
+      "id": "throat_roughness",
+      "kind": "roughness",
+      "view": "A-A",
+      "span_ids": [
+        21
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "nominal": 1.6,
+        "unit": "um",
+        "upper_deviation": null,
+        "lower_deviation": null,
+        "requirement_status": "author_educational"
+      },
+      "requirement_refs": [
+        "/requirements/roughness/mouth_walls"
+      ],
+      "geometry_ref": "right throat; TT applies both walls",
+      "emitter": "rough",
+      "emitter_args": [
+        470.0,
+        102.5,
+        "1,6"
+      ],
+      "emitter_kwargs": {
+        "rot": 90
+      },
+      "symbol_bbox_mm": [
+        462.2,
+        78.5,
+        470.0,
+        105.0
+      ],
+      "symbol_anchor_mm": [
+        470.0,
+        102.5
+      ],
+      "text_bbox_mm": [
+        464.024648,
+        86.462939,
+        468.771731,
+        97.499949
+      ],
+      "text_bbox_px": [
+        3288,
+        612,
+        3323,
+        691
+      ],
+      "printed_text_parts": [
+        "Ra 1,6"
+      ],
+      "source_values": {
+        "/requirements/roughness/mouth_walls": 1.6
+      },
+      "bbox_mm": [
+        462.2,
+        78.5,
+        470.0,
+        105.0
+      ],
+      "bbox_px": [
+        3275,
+        556,
+        3331,
+        745
+      ]
+    },
+    {
+      "id": "undercut_roughness",
+      "kind": "roughness",
+      "view": "A-A",
+      "span_ids": [
+        22
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "nominal": 3.2,
+        "unit": "um",
+        "upper_deviation": null,
+        "lower_deviation": null,
+        "requirement_status": "author_educational"
+      },
+      "requirement_refs": [
+        "/requirements/roughness/undercut_surfaces"
+      ],
+      "geometry_ref": "underside cavity floor; TT group",
+      "emitter": "rough",
+      "emitter_args": [
+        457.5,
+        140.0,
+        "3,2"
+      ],
+      "emitter_kwargs": {},
+      "symbol_bbox_mm": [
+        455.0,
+        132.2,
+        481.5,
+        140.0
+      ],
+      "symbol_anchor_mm": [
+        457.5,
+        140.0
+      ],
+      "text_bbox_mm": [
+        462.499849,
+        134.024819,
+        474.028645,
+        138.771837
+      ],
+      "text_bbox_px": [
+        3277,
+        949,
+        3360,
+        984
+      ],
+      "printed_text_parts": [
+        "Ra 3,2"
+      ],
+      "source_values": {
+        "/requirements/roughness/undercut_surfaces": 3.2
+      },
+      "bbox_mm": [
+        455.0,
+        132.2,
+        481.5,
+        140.0
+      ],
+      "bbox_px": [
+        3224,
+        936,
+        3413,
+        993
+      ]
+    },
+    {
+      "id": "through_holes",
+      "kind": "diameter",
+      "view": "B-B",
+      "span_ids": [
+        23,
+        24
+      ],
+      "arrow_ids": [
+        29,
+        30
+      ],
+      "fields": {
+        "nominal": 8.5,
+        "unit": "mm",
+        "upper_deviation": 0.1,
+        "lower_deviation": 0,
+        "requirement_status": "author_educational",
+        "quantity": 2
+      },
+      "requirement_refs": [
+        "/holes/diameter",
+        "/requirements/hole_diameter"
+      ],
+      "geometry_ref": "two addressed through cylinders",
+      "emitter": "hd",
+      "emitter_args": [
+        363.5,
+        380.5,
+        230,
+        243,
+        243,
+        "⌀8,5",
+        [
+          "+0,1",
+          ""
+        ]
+      ],
+      "emitter_kwargs": {
+        "short": true
+      },
+      "text_bbox_mm": [
+        364.940989,
+        223.560557,
+        378.660048,
+        229.471824
+      ],
+      "text_bbox_px": [
+        2586,
+        1584,
+        2684,
+        1627
+      ],
+      "printed_text_parts": [
+        "⌀8,5",
+        "+0,1"
+      ],
+      "source_values": {
+        "/holes/diameter": 8.5,
+        "/requirements/hole_diameter": [
+          0.1,
+          0
+        ]
+      },
+      "grouped_ocr": {
+        "file": "ocr_groups/through_holes.png",
+        "sha256": "3c042f155fc883e52f7cb6804ad90dae44b6877d8e929222eadc0d2a6671d1fb",
+        "crop_bbox_px": [
+          2585,
+          1583,
+          2685,
+          1628
+        ],
+        "rotation_deg": 0,
+        "printed_parts": [
+          "⌀8,5",
+          "+0,1"
+        ],
+        "eligible_as_structured_text": true,
+        "overlapping_other_spans": []
+      },
+      "bbox_mm": [
+        364.940989,
+        223.560557,
+        378.660048,
+        229.471824
+      ],
+      "bbox_px": [
+        2586,
+        1584,
+        2684,
+        1627
+      ]
+    },
+    {
+      "id": "counterbores",
+      "kind": "diameter",
+      "view": "B-B",
+      "span_ids": [
+        25,
+        26
+      ],
+      "arrow_ids": [
+        31,
+        32
+      ],
+      "fields": {
+        "nominal": 14,
+        "unit": "mm",
+        "upper_deviation": 0.2,
+        "lower_deviation": 0,
+        "requirement_status": "author_educational",
+        "quantity": 2
+      },
+      "requirement_refs": [
+        "/holes/counterbore_diameter",
+        "/requirements/counterbore_diameter"
+      ],
+      "geometry_ref": "two lower counterbores",
+      "emitter": "hd",
+      "emitter_args": [
+        478,
+        506,
+        295,
+        279,
+        279,
+        "⌀14",
+        [
+          "+0,2",
+          ""
+        ]
+      ],
+      "emitter_kwargs": {},
+      "text_bbox_mm": [
+        485.595984,
+        288.960592,
+        498.00539,
+        294.871859
+      ],
+      "text_bbox_px": [
+        3441,
+        2047,
+        3530,
+        2090
+      ],
+      "printed_text_parts": [
+        "⌀14",
+        "+0,2"
+      ],
+      "source_values": {
+        "/holes/counterbore_diameter": 14,
+        "/requirements/counterbore_diameter": [
+          0.2,
+          0
+        ]
+      },
+      "grouped_ocr": {
+        "file": "ocr_groups/counterbores.png",
+        "sha256": "f987d56cfe9c14aacab7557b5362035702084ed2de1744a264436e4fa0ab8e77",
+        "crop_bbox_px": [
+          3440,
+          2046,
+          3531,
+          2091
+        ],
+        "rotation_deg": 0,
+        "printed_parts": [
+          "⌀14",
+          "+0,2"
+        ],
+        "eligible_as_structured_text": true,
+        "overlapping_other_spans": []
+      },
+      "bbox_mm": [
+        485.595984,
+        288.960592,
+        498.00539,
+        294.871859
+      ],
+      "bbox_px": [
+        3441,
+        2047,
+        3530,
+        2090
+      ]
+    },
+    {
+      "id": "counterbore_depth",
+      "kind": "dimension",
+      "view": "B-B",
+      "span_ids": [
+        27
+      ],
+      "arrow_ids": [
+        33,
+        34
+      ],
+      "fields": {
+        "nominal": 4,
+        "unit": "mm",
+        "upper_deviation": 0.1,
+        "lower_deviation": -0.1,
+        "requirement_status": "author_educational",
+        "quantity": 2
+      },
+      "requirement_refs": [
+        "/holes/counterbore_depth",
+        "/requirements/counterbore_depth"
+      ],
+      "geometry_ref": "lower face to shoulder",
+      "emitter": "vd",
+      "emitter_args": [
+        554,
+        271,
+        279,
+        506,
+        532,
+        "4±0,1"
+      ],
+      "emitter_kwargs": {},
+      "text_bbox_mm": [
+        548.924763,
+        270.563373,
+        553.671803,
+        279.432901
+      ],
+      "text_bbox_px": [
+        3890,
+        1917,
+        3924,
+        1981
+      ],
+      "printed_text_parts": [
+        "4±0,1"
+      ],
+      "source_values": {
+        "/holes/counterbore_depth": 4,
+        "/requirements/counterbore_depth": 0.1
+      },
+      "bbox_mm": [
+        548.924763,
+        270.563373,
+        553.671803,
+        279.432901
+      ],
+      "bbox_px": [
+        3890,
+        1917,
+        3924,
+        1981
+      ]
+    },
+    {
+      "id": "general_roughness",
+      "kind": "roughness",
+      "view": "sheet",
+      "span_ids": [
+        33
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "nominal": 6.3,
+        "unit": "um",
+        "upper_deviation": null,
+        "lower_deviation": null,
+        "requirement_status": "author_educational"
+      },
+      "requirement_refs": [
+        "/requirements/roughness/other"
+      ],
+      "geometry_ref": "all unspecified surfaces",
+      "emitter": "draw_parameter_symbol",
+      "emitter_args": [
+        [
+          524,
+          22
+        ]
+      ],
+      "emitter_kwargs": {
+        "value": "Ra 6,3",
+        "scale": 1.5,
+        "style": {
+          "h": 4.0,
+          "H": 7.8,
+          "short_x": 2.5,
+          "long_x": 4.5,
+          "shelf_end": 24.0,
+          "width": 0.22,
+          "text_h": 3.5
+        },
+        "kind": "unspecified",
+        "process_authority": null,
+        "stroke_override": null
+      },
+      "symbol_bbox_mm": [
+        520.25,
+        10.3,
+        560.0,
+        22.0
+      ],
+      "symbol_anchor_mm": [
+        524,
+        22
+      ],
+      "text_bbox_mm": [
+        531.499944,
+        14.674941,
+        543.150697,
+        19.421961
+      ],
+      "text_bbox_px": [
+        3766,
+        103,
+        3850,
+        138
+      ],
+      "printed_text_parts": [
+        "Ra 6,3"
+      ],
+      "source_values": {
+        "/requirements/roughness/other": 6.3
+      },
+      "bbox_mm": [
+        520.25,
+        10.3,
+        560.0,
+        22.0
+      ],
+      "bbox_px": [
+        3686,
+        72,
+        3969,
+        156
+      ]
+    },
+    {
+      "id": "parallelism",
+      "kind": "feature_control_frame",
+      "view": "A-A",
+      "span_ids": [
+        31,
+        32
+      ],
+      "arrow_ids": [
+        36
+      ],
+      "fields": {
+        "control": "parallelism",
+        "tolerance_mm": 0.05,
+        "datum": "А",
+        "requirement_status": "author_educational"
+      },
+      "requirement_refs": [
+        "/requirements/parallelism_bottom_to_top"
+      ],
+      "geometry_ref": "upper lands relative to lower support plane",
+      "symbol_bbox_mm": [
+        494,
+        65,
+        523,
+        72
+      ],
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        505.056769,
+        67.261953,
+        520.773036,
+        71.737713
+      ],
+      "text_bbox_px": [
+        3579,
+        476,
+        3691,
+        509
+      ],
+      "printed_text_parts": [
+        "0,05",
+        "А"
+      ],
+      "source_values": {
+        "/requirements/parallelism_bottom_to_top": 0.05
+      },
+      "grouped_ocr": {
+        "file": "ocr_groups/parallelism.png",
+        "sha256": "ecb91b3a07e6f8b29fe59ab9ec8f39012a10a2fce4ca365028f05258af23af74",
+        "crop_bbox_px": [
+          3578,
+          475,
+          3692,
+          510
+        ],
+        "rotation_deg": 0,
+        "printed_parts": [
+          "0,05",
+          "А"
+        ],
+        "eligible_as_structured_text": true,
+        "overlapping_other_spans": []
+      },
+      "bbox_mm": [
+        494.0,
+        65.0,
+        523.0,
+        72.0
+      ],
+      "bbox_px": [
+        3500,
+        460,
+        3707,
+        511
+      ]
+    },
+    {
+      "id": "datum_A",
+      "kind": "datum",
+      "view": "B-B",
+      "span_ids": [
+        30
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "datum": "А"
+      },
+      "requirement_refs": [
+        "/requirements/parallelism_bottom_to_top"
+      ],
+      "geometry_ref": "lower support surface Z0",
+      "symbol_bbox_mm": [
+        403,
+        279,
+        411,
+        294
+      ],
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        405.650003,
+        289.224831,
+        408.350355,
+        293.971849
+      ],
+      "text_bbox_px": [
+        2874,
+        2049,
+        2894,
+        2084
+      ],
+      "printed_text_parts": [
+        "А"
+      ],
+      "source_values": {
+        "/requirements/parallelism_bottom_to_top": 0.05
+      },
+      "bbox_mm": [
+        403.0,
+        279.0,
+        411.0,
+        294.0
+      ],
+      "bbox_px": [
+        2855,
+        1977,
+        2913,
+        2084
+      ]
+    },
+    {
+      "id": "view_bottom",
+      "kind": "view_label",
+      "view": "bottom",
+      "span_ids": [
+        9
+      ],
+      "arrow_ids": [],
+      "fields": {},
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        151.430464,
+        231.449697,
+        172.558266,
+        240.943734
+      ],
+      "text_bbox_px": [
+        1073,
+        1640,
+        1223,
+        1708
+      ],
+      "printed_text_parts": [
+        "В (1:1)"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        151.430464,
+        231.449697,
+        172.558266,
+        240.943734
+      ],
+      "bbox_px": [
+        1073,
+        1640,
+        1223,
+        1708
+      ]
+    },
+    {
+      "id": "section_A",
+      "kind": "view_label",
+      "view": "A-A",
+      "span_ids": [
+        10
+      ],
+      "arrow_ids": [],
+      "fields": {},
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        425.747742,
+        21.44972,
+        464.249656,
+        30.943759
+      ],
+      "text_bbox_px": [
+        3017,
+        152,
+        3290,
+        220
+      ],
+      "printed_text_parts": [
+        "А-А (2,5:1)"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        425.747742,
+        21.44972,
+        464.249656,
+        30.943759
+      ],
+      "bbox_px": [
+        3017,
+        152,
+        3290,
+        220
+      ]
+    },
+    {
+      "id": "section_B",
+      "kind": "view_label",
+      "view": "B-B",
+      "span_ids": [
+        11
+      ],
+      "arrow_ids": [],
+      "fields": {},
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        423.044075,
+        209.449705,
+        436.958341,
+        218.943742
+      ],
+      "text_bbox_px": [
+        2997,
+        1484,
+        3097,
+        1552
+      ],
+      "printed_text_parts": [
+        "Б-Б"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        423.044075,
+        209.449705,
+        436.958341,
+        218.943742
+      ],
+      "bbox_px": [
+        2997,
+        1484,
+        3097,
+        1552
+      ]
+    },
+    {
+      "id": "trace_0",
+      "kind": "section_trace_label",
+      "view": "top",
+      "span_ids": [
+        5
+      ],
+      "arrow_ids": [
+        10
+      ],
+      "fields": {
+        "symbol": "А"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        175.299658,
+        27.449784,
+        180.700318,
+        36.943823
+      ],
+      "text_bbox_px": [
+        1242,
+        194,
+        1281,
+        262
+      ],
+      "printed_text_parts": [
+        "А"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        175.299658,
+        27.449784,
+        180.700318,
+        36.943823
+      ],
+      "bbox_px": [
+        1242,
+        194,
+        1281,
+        262
+      ]
+    },
+    {
+      "id": "trace_1",
+      "kind": "section_trace_label",
+      "view": "top",
+      "span_ids": [
+        6
+      ],
+      "arrow_ids": [
+        11
+      ],
+      "fields": {
+        "symbol": "А"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        175.299658,
+        182.449716,
+        180.700318,
+        191.943753
+      ],
+      "text_bbox_px": [
+        1242,
+        1292,
+        1281,
+        1361
+      ],
+      "printed_text_parts": [
+        "А"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        175.299658,
+        182.449716,
+        180.700318,
+        191.943753
+      ],
+      "bbox_px": [
+        1242,
+        1292,
+        1281,
+        1361
+      ]
+    },
+    {
+      "id": "trace_2",
+      "kind": "section_trace_label",
+      "view": "top",
+      "span_ids": [
+        7
+      ],
+      "arrow_ids": [
+        12
+      ],
+      "fields": {
+        "symbol": "Б"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        48.543032,
+        157.449692,
+        53.456938,
+        166.943729
+      ],
+      "text_bbox_px": [
+        344,
+        1115,
+        379,
+        1184
+      ],
+      "printed_text_parts": [
+        "Б"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        48.543032,
+        157.449692,
+        53.456938,
+        166.943729
+      ],
+      "bbox_px": [
+        344,
+        1115,
+        379,
+        1184
+      ]
+    },
+    {
+      "id": "trace_3",
+      "kind": "section_trace_label",
+      "view": "top",
+      "span_ids": [
+        8
+      ],
+      "arrow_ids": [
+        13
+      ],
+      "fields": {
+        "symbol": "Б"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        263.543065,
+        157.449692,
+        268.456977,
+        166.943729
+      ],
+      "text_bbox_px": [
+        1867,
+        1115,
+        1903,
+        1184
+      ],
+      "printed_text_parts": [
+        "Б"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        263.543065,
+        157.449692,
+        268.456977,
+        166.943729
+      ],
+      "bbox_px": [
+        1867,
+        1115,
+        1903,
+        1184
+      ]
+    },
+    {
+      "id": "trace_4",
+      "kind": "view_label",
+      "view": "B-B",
+      "span_ids": [
+        29
+      ],
+      "arrow_ids": [
+        35
+      ],
+      "fields": {
+        "symbol": "В"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        441.492216,
+        290.449713,
+        446.508103,
+        299.94375
+      ],
+      "text_bbox_px": [
+        3128,
+        2058,
+        3165,
+        2126
+      ],
+      "printed_text_parts": [
+        "В"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        441.492216,
+        290.449713,
+        446.508103,
+        299.94375
+      ],
+      "bbox_px": [
+        3128,
+        2058,
+        3165,
+        2126
+      ]
+    },
+    {
+      "id": "text_028",
+      "kind": "technical_note",
+      "view": "sheet",
+      "span_ids": [
+        28
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "2 отв. одинаковые; цековки со стороны В."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        397.533616,
+        302.724825,
+        474.445373,
+        307.471844
+      ],
+      "text_bbox_px": [
+        2817,
+        2145,
+        3363,
+        2179
+      ],
+      "printed_text_parts": [
+        "2 отв. одинаковые; цековки со стороны В."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        397.533616,
+        302.724825,
+        474.445373,
+        307.471844
+      ],
+      "bbox_px": [
+        2817,
+        2145,
+        3363,
+        2179
+      ]
+    },
+    {
+      "id": "text_034",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        34
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "("
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        564.364346,
+        13.256997,
+        565.635888,
+        18.682161
+      ],
+      "text_bbox_px": [
+        3999,
+        93,
+        4009,
+        133
+      ],
+      "printed_text_parts": [
+        "("
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        564.364346,
+        13.256997,
+        565.635888,
+        18.682161
+      ],
+      "bbox_px": [
+        3999,
+        93,
+        4009,
+        133
+      ]
+    },
+    {
+      "id": "text_035",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        35
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": ")"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        585.364184,
+        13.256997,
+        586.635726,
+        18.682161
+      ],
+      "text_bbox_px": [
+        4148,
+        93,
+        4158,
+        133
+      ],
+      "printed_text_parts": [
+        ")"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        585.364184,
+        13.256997,
+        586.635726,
+        18.682161
+      ],
+      "bbox_px": [
+        4148,
+        93,
+        4158,
+        133
+      ]
+    },
+    {
+      "id": "text_036",
+      "kind": "technical_note",
+      "view": "sheet",
+      "span_ids": [
+        36
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "1. Паз Т-образный, сквозной по всей длине, нестандартный."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        404.999827,
+        311.911969,
+        509.876156,
+        316.387729
+      ],
+      "text_bbox_px": [
+        2870,
+        2210,
+        3614,
+        2243
+      ],
+      "printed_text_parts": [
+        "1. Паз Т-образный, сквозной по всей длине, нестандартный."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        404.999827,
+        311.911969,
+        509.876156,
+        316.387729
+      ],
+      "bbox_px": [
+        2870,
+        2210,
+        3614,
+        2243
+      ]
+    },
+    {
+      "id": "text_037",
+      "kind": "technical_note",
+      "view": "sheet",
+      "span_ids": [
+        37
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "    Ra боковых стенок горловины 1,6; поднутрения 3,2."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        412.071574,
+        318.311966,
+        500.68757,
+        322.787726
+      ],
+      "text_bbox_px": [
+        2920,
+        2255,
+        3549,
+        2288
+      ],
+      "printed_text_parts": [
+        "    Ra боковых стенок горловины 1,6; поднутрения 3,2."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        412.071574,
+        318.311966,
+        500.68757,
+        322.787726
+      ],
+      "bbox_px": [
+        2920,
+        2255,
+        3549,
+        2288
+      ]
+    },
+    {
+      "id": "text_038",
+      "kind": "technical_note",
+      "view": "sheet",
+      "span_ids": [
+        38
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "2. Ra нижней опорной плоскости 1,6."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        404.999827,
+        324.711984,
+        468.752955,
+        329.187745
+      ],
+      "text_bbox_px": [
+        2870,
+        2301,
+        3322,
+        2333
+      ],
+      "printed_text_parts": [
+        "2. Ra нижней опорной плоскости 1,6."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        404.999827,
+        324.711984,
+        468.752955,
+        329.187745
+      ],
+      "bbox_px": [
+        2870,
+        2301,
+        3322,
+        2333
+      ]
+    },
+    {
+      "id": "text_039",
+      "kind": "technical_note",
+      "view": "sheet",
+      "span_ids": [
+        39
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "    Допуск параллельности распространяется на обе площадки."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        412.071574,
+        331.111981,
+        513.524038,
+        335.587742
+      ],
+      "text_bbox_px": [
+        2920,
+        2346,
+        3640,
+        2379
+      ],
+      "printed_text_parts": [
+        "    Допуск параллельности распространяется на обе площадки."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        412.071574,
+        331.111981,
+        513.524038,
+        335.587742
+      ],
+      "bbox_px": [
+        2920,
+        2346,
+        3640,
+        2379
+      ]
+    },
+    {
+      "id": "text_040",
+      "kind": "technical_note",
+      "view": "sheet",
+      "span_ids": [
+        40
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "3. Неуказанные предельные отклонения: линейных ±0,2 мм,"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        404.999827,
+        337.511957,
+        509.127795,
+        341.987717
+      ],
+      "text_bbox_px": [
+        2870,
+        2391,
+        3608,
+        2424
+      ],
+      "printed_text_parts": [
+        "3. Неуказанные предельные отклонения: линейных ±0,2 мм,"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        404.999827,
+        337.511957,
+        509.127795,
+        341.987717
+      ],
+      "bbox_px": [
+        2870,
+        2391,
+        3608,
+        2424
+      ]
+    },
+    {
+      "id": "text_041",
+      "kind": "technical_note",
+      "view": "sheet",
+      "span_ids": [
+        41
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "    углов ±1°. Заусенцы удалить."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        412.071574,
+        343.111959,
+        461.93636,
+        347.58772
+      ],
+      "text_bbox_px": [
+        2920,
+        2431,
+        3274,
+        2464
+      ],
+      "printed_text_parts": [
+        "    углов ±1°. Заусенцы удалить."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        412.071574,
+        343.111959,
+        461.93636,
+        347.58772
+      ],
+      "bbox_px": [
+        2920,
+        2431,
+        3274,
+        2464
+      ]
+    },
+    {
+      "id": "text_042",
+      "kind": "technical_note",
+      "view": "sheet",
+      "span_ids": [
+        42
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "    Учебное задание. Не для производства."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        412.071574,
+        351.111966,
+        479.543985,
+        355.587727
+      ],
+      "text_bbox_px": [
+        2920,
+        2488,
+        3399,
+        2520
+      ],
+      "printed_text_parts": [
+        "    Учебное задание. Не для производства."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        412.071574,
+        351.111966,
+        479.543985,
+        355.587727
+      ],
+      "bbox_px": [
+        2920,
+        2488,
+        3399,
+        2520
+      ]
+    },
+    {
+      "id": "text_043",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        43
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Изм."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        405.802061,
+        382.051056,
+        409.197977,
+        384.151057
+      ],
+      "text_bbox_px": [
+        2875,
+        2707,
+        2900,
+        2723
+      ],
+      "printed_text_parts": [
+        "Изм."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        405.802061,
+        382.051056,
+        409.197977,
+        384.151057
+      ],
+      "bbox_px": [
+        2875,
+        2707,
+        2900,
+        2723
+      ]
+    },
+    {
+      "id": "text_044",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        44
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Лист"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        413.814319,
+        381.844091,
+        418.184983,
+        384.244074
+      ],
+      "text_bbox_px": [
+        2932,
+        2705,
+        2964,
+        2723
+      ],
+      "printed_text_parts": [
+        "Лист"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        413.814319,
+        381.844091,
+        418.184983,
+        384.244074
+      ],
+      "bbox_px": [
+        2932,
+        2705,
+        2964,
+        2723
+      ]
+    },
+    {
+      "id": "text_045",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        45
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "№ докум."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        428.212234,
+        381.844091,
+        436.787594,
+        384.244074
+      ],
+      "text_bbox_px": [
+        3034,
+        2705,
+        3096,
+        2723
+      ],
+      "printed_text_parts": [
+        "№ докум."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        428.212234,
+        381.844091,
+        436.787594,
+        384.244074
+      ],
+      "bbox_px": [
+        3034,
+        2705,
+        3096,
+        2723
+      ]
+    },
+    {
+      "id": "text_046",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        46
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Подп."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        449.02509,
+        381.844091,
+        453.974099,
+        384.244074
+      ],
+      "text_bbox_px": [
+        3182,
+        2705,
+        3218,
+        2723
+      ],
+      "printed_text_parts": [
+        "Подп."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        449.02509,
+        381.844091,
+        453.974099,
+        384.244074
+      ],
+      "bbox_px": [
+        3182,
+        2705,
+        3218,
+        2723
+      ]
+    },
+    {
+      "id": "text_047",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        47
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Дата"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        461.805533,
+        381.844091,
+        466.193594,
+        384.244074
+      ],
+      "text_bbox_px": [
+        3272,
+        2705,
+        3304,
+        2723
+      ],
+      "printed_text_parts": [
+        "Дата"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        461.805533,
+        381.844091,
+        466.193594,
+        384.244074
+      ],
+      "bbox_px": [
+        3272,
+        2705,
+        3304,
+        2723
+      ]
+    },
+    {
+      "id": "text_048",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        48
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Разраб."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        409.310761,
+        386.878582,
+        415.688839,
+        389.228567
+      ],
+      "text_bbox_px": [
+        2900,
+        2741,
+        2946,
+        2759
+      ],
+      "printed_text_parts": [
+        "Разраб."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        409.310761,
+        386.878582,
+        415.688839,
+        389.228567
+      ],
+      "bbox_px": [
+        2900,
+        2741,
+        2946,
+        2759
+      ]
+    },
+    {
+      "id": "text_049",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        49
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Пров."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        410.196581,
+        391.878578,
+        414.802717,
+        394.228564
+      ],
+      "text_bbox_px": [
+        2906,
+        2777,
+        2940,
+        2794
+      ],
+      "printed_text_parts": [
+        "Пров."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        410.196581,
+        391.878578,
+        414.802717,
+        394.228564
+      ],
+      "bbox_px": [
+        2906,
+        2777,
+        2940,
+        2794
+      ]
+    },
+    {
+      "id": "text_050",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        50
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Т. контр."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        408.630269,
+        396.878617,
+        416.368944,
+        399.228603
+      ],
+      "text_bbox_px": [
+        2895,
+        2812,
+        2951,
+        2830
+      ],
+      "printed_text_parts": [
+        "Т. контр."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        408.630269,
+        396.878617,
+        416.368944,
+        399.228603
+      ],
+      "bbox_px": [
+        2895,
+        2812,
+        2951,
+        2830
+      ]
+    },
+    {
+      "id": "text_051",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        51
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Н. контр."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        408.501164,
+        406.87861,
+        416.49835,
+        409.228596
+      ],
+      "text_bbox_px": [
+        2894,
+        2883,
+        2952,
+        2901
+      ],
+      "printed_text_parts": [
+        "Н. контр."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        408.501164,
+        406.87861,
+        416.49835,
+        409.228596
+      ],
+      "bbox_px": [
+        2894,
+        2883,
+        2952,
+        2901
+      ]
+    },
+    {
+      "id": "text_052",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        52
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Утв."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        410.85524,
+        411.878606,
+        414.143068,
+        414.228592
+      ],
+      "text_bbox_px": [
+        2911,
+        2918,
+        2935,
+        2936
+      ],
+      "printed_text_parts": [
+        "Утв."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        410.85524,
+        411.878606,
+        414.143068,
+        414.228592
+      ],
+      "bbox_px": [
+        2911,
+        2918,
+        2935,
+        2936
+      ]
+    },
+    {
+      "id": "text_053",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        53
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Вер."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        582.212094,
+        362.178582,
+        585.786596,
+        364.528568
+      ],
+      "text_bbox_px": [
+        4125,
+        2566,
+        4152,
+        2584
+      ],
+      "printed_text_parts": [
+        "Вер."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        582.212094,
+        362.178582,
+        585.786596,
+        364.528568
+      ],
+      "bbox_px": [
+        4125,
+        2566,
+        4152,
+        2584
+      ]
+    },
+    {
+      "id": "text_054",
+      "kind": "title_value",
+      "view": "sheet",
+      "span_ids": [
+        54
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "01",
+        "field": "revision"
+      },
+      "requirement_refs": [
+        "/revision"
+      ],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        582.765591,
+        369.723169,
+        585.235424,
+        373.023183
+      ],
+      "text_bbox_px": [
+        4129,
+        2620,
+        4148,
+        2644
+      ],
+      "printed_text_parts": [
+        "01"
+      ],
+      "source_values": {
+        "/revision": "01"
+      },
+      "bbox_mm": [
+        582.765591,
+        369.723169,
+        585.235424,
+        373.023183
+      ],
+      "bbox_px": [
+        4129,
+        2620,
+        4148,
+        2644
+      ]
+    },
+    {
+      "id": "text_055",
+      "kind": "title_value",
+      "view": "sheet",
+      "span_ids": [
+        55
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "СПУРВ.0063",
+        "field": "designation"
+      },
+      "requirement_refs": [
+        "/designation"
+      ],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        512.647865,
+        366.412303,
+        535.357977,
+        371.612287
+      ],
+      "text_bbox_px": [
+        3632,
+        2596,
+        3794,
+        2634
+      ],
+      "printed_text_parts": [
+        "СПУРВ.0063"
+      ],
+      "source_values": {
+        "/designation": "СПУРВ.0063"
+      },
+      "bbox_mm": [
+        512.647865,
+        366.412303,
+        535.357977,
+        371.612287
+      ],
+      "bbox_px": [
+        3632,
+        2596,
+        3794,
+        2634
+      ]
+    },
+    {
+      "id": "text_056",
+      "kind": "title_value",
+      "view": "sheet",
+      "span_ids": [
+        56
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Планка с Т-образным пазом",
+        "field": "name"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        478.701788,
+        387.257241,
+        529.287159,
+        391.957256
+      ],
+      "text_bbox_px": [
+        3392,
+        2744,
+        3751,
+        2778
+      ],
+      "printed_text_parts": [
+        "Планка с Т-образным пазом"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        478.701788,
+        387.257241,
+        529.287159,
+        391.957256
+      ],
+      "bbox_px": [
+        3392,
+        2744,
+        3751,
+        2778
+      ]
+    },
+    {
+      "id": "text_057",
+      "kind": "title_value",
+      "view": "sheet",
+      "span_ids": [
+        57
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Сталь 45 ГОСТ 1050-2013",
+        "field": "material"
+      },
+      "requirement_refs": [
+        "/material"
+      ],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        486.770891,
+        407.085187,
+        521.22964,
+        410.585188
+      ],
+      "text_bbox_px": [
+        3449,
+        2884,
+        3694,
+        2910
+      ],
+      "printed_text_parts": [
+        "Сталь 45 ГОСТ 1050-2013"
+      ],
+      "source_values": {
+        "/material": "Сталь 45 ГОСТ 1050-2013"
+      },
+      "bbox_mm": [
+        486.770891,
+        407.085187,
+        521.22964,
+        410.585188
+      ],
+      "bbox_px": [
+        3449,
+        2884,
+        3694,
+        2910
+      ]
+    },
+    {
+      "id": "text_058",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        58
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Лит."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        544.405271,
+        377.009589,
+        548.594981,
+        379.459569
+      ],
+      "text_bbox_px": [
+        3857,
+        2671,
+        3888,
+        2690
+      ],
+      "printed_text_parts": [
+        "Лит."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        544.405271,
+        377.009589,
+        548.594981,
+        379.459569
+      ],
+      "bbox_px": [
+        3857,
+        2671,
+        3888,
+        2690
+      ]
+    },
+    {
+      "id": "text_059",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        59
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Масса"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        559.980031,
+        377.009589,
+        565.018096,
+        379.459569
+      ],
+      "text_bbox_px": [
+        3968,
+        2671,
+        4005,
+        2690
+      ],
+      "printed_text_parts": [
+        "Масса"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        559.980031,
+        377.009589,
+        565.018096,
+        379.459569
+      ],
+      "bbox_px": [
+        3968,
+        2671,
+        4005,
+        2690
+      ]
+    },
+    {
+      "id": "text_060",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        60
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Масштаб"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        576.217326,
+        377.009589,
+        583.780689,
+        379.459569
+      ],
+      "text_bbox_px": [
+        4083,
+        2671,
+        4138,
+        2690
+      ],
+      "printed_text_parts": [
+        "Масштаб"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        576.217326,
+        377.009589,
+        583.780689,
+        379.459569
+      ],
+      "bbox_px": [
+        4083,
+        2671,
+        4138,
+        2690
+      ]
+    },
+    {
+      "id": "text_061",
+      "kind": "title_value",
+      "view": "sheet",
+      "span_ids": [
+        61
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "2:1",
+        "field": "scale"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        578.241234,
+        387.447195,
+        581.761519,
+        391.147227
+      ],
+      "text_bbox_px": [
+        4097,
+        2745,
+        4123,
+        2772
+      ],
+      "printed_text_parts": [
+        "2:1"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        578.241234,
+        387.447195,
+        581.761519,
+        391.147227
+      ],
+      "bbox_px": [
+        4097,
+        2745,
+        4123,
+        2772
+      ]
+    },
+    {
+      "id": "text_062",
+      "kind": "title_value",
+      "view": "sheet",
+      "span_ids": [
+        62
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "0,968",
+        "field": "mass",
+        "unit": "kg",
+        "source": "calculated from reopened STEP and author density; not nominal geometry only"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        559.125949,
+        387.72319,
+        565.876269,
+        391.023204
+      ],
+      "text_bbox_px": [
+        3962,
+        2747,
+        4011,
+        2772
+      ],
+      "printed_text_parts": [
+        "0,968"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        559.125949,
+        387.72319,
+        565.876269,
+        391.023204
+      ],
+      "bbox_px": [
+        3962,
+        2747,
+        4011,
+        2772
+      ]
+    },
+    {
+      "id": "text_063",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        63
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Лист  1"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        545.341519,
+        396.975123,
+        552.65761,
+        399.4751
+      ],
+      "text_bbox_px": [
+        3864,
+        2813,
+        3917,
+        2831
+      ],
+      "printed_text_parts": [
+        "Лист  1"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        545.341519,
+        396.975123,
+        552.65761,
+        399.4751
+      ],
+      "bbox_px": [
+        3864,
+        2813,
+        3917,
+        2831
+      ]
+    },
+    {
+      "id": "text_064",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        64
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Листов  1"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        569.341691,
+        396.975123,
+        578.655248,
+        399.4751
+      ],
+      "text_bbox_px": [
+        4034,
+        2813,
+        4101,
+        2831
+      ],
+      "printed_text_parts": [
+        "Листов  1"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        569.341691,
+        396.975123,
+        578.655248,
+        399.4751
+      ],
+      "bbox_px": [
+        4034,
+        2813,
+        4101,
+        2831
+      ]
+    },
+    {
+      "id": "text_065",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        65
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Формат А2"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        565.983283,
+        416.744114,
+        576.016822,
+        419.144097
+      ],
+      "text_bbox_px": [
+        4010,
+        2953,
+        4083,
+        2971
+      ],
+      "printed_text_parts": [
+        "Формат А2"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        565.983283,
+        416.744114,
+        576.016822,
+        419.144097
+      ],
+      "bbox_px": [
+        4010,
+        2953,
+        4083,
+        2971
+      ]
+    },
+    {
+      "id": "text_066",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        66
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Перв. примен."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        10.209659,
+        151.450456,
+        12.65966,
+        164.55082
+      ],
+      "text_bbox_px": [
+        72,
+        1073,
+        90,
+        1167
+      ],
+      "printed_text_parts": [
+        "Перв. примен."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        10.209659,
+        151.450456,
+        12.65966,
+        164.55082
+      ],
+      "bbox_px": [
+        72,
+        1073,
+        90,
+        1167
+      ]
+    },
+    {
+      "id": "text_067",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        67
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Справ. №"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        10.20967,
+        213.615859,
+        12.659671,
+        222.386749
+      ],
+      "text_bbox_px": [
+        72,
+        1513,
+        90,
+        1576
+      ],
+      "printed_text_parts": [
+        "Справ. №"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        10.20967,
+        213.615859,
+        12.659671,
+        222.386749
+      ],
+      "bbox_px": [
+        72,
+        1513,
+        90,
+        1576
+      ]
+    },
+    {
+      "id": "text_068",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        68
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Подп. и дата"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        10.20967,
+        281.228398,
+        12.659671,
+        293.773283
+      ],
+      "text_bbox_px": [
+        72,
+        1992,
+        90,
+        2082
+      ],
+      "printed_text_parts": [
+        "Подп. и дата"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        10.20967,
+        281.228398,
+        12.659671,
+        293.773283
+      ],
+      "bbox_px": [
+        72,
+        1992,
+        90,
+        2082
+      ]
+    },
+    {
+      "id": "text_069",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        69
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Инв. № дубл."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        10.20967,
+        311.236622,
+        12.659671,
+        323.76609
+      ],
+      "text_bbox_px": [
+        72,
+        2205,
+        90,
+        2295
+      ],
+      "printed_text_parts": [
+        "Инв. № дубл."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        10.20967,
+        311.236622,
+        12.659671,
+        323.76609
+      ],
+      "bbox_px": [
+        72,
+        2205,
+        90,
+        2295
+      ]
+    },
+    {
+      "id": "text_070",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        70
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Взам. инв. №"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        10.20967,
+        336.054315,
+        12.659671,
+        348.948554
+      ],
+      "text_bbox_px": [
+        72,
+        2381,
+        90,
+        2473
+      ],
+      "printed_text_parts": [
+        "Взам. инв. №"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        10.20967,
+        336.054315,
+        12.659671,
+        348.948554
+      ],
+      "bbox_px": [
+        72,
+        2381,
+        90,
+        2473
+      ]
+    },
+    {
+      "id": "text_071",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        71
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Подп. и дата"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        10.20967,
+        366.228378,
+        12.659649,
+        378.773262
+      ],
+      "text_bbox_px": [
+        72,
+        2595,
+        90,
+        2685
+      ],
+      "printed_text_parts": [
+        "Подп. и дата"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        10.20967,
+        366.228378,
+        12.659649,
+        378.773262
+      ],
+      "bbox_px": [
+        72,
+        2595,
+        90,
+        2685
+      ]
+    },
+    {
+      "id": "text_072",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        72
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Инв. № подл."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        10.20967,
+        396.109801,
+        12.659649,
+        408.89412
+      ],
+      "text_bbox_px": [
+        72,
+        2807,
+        90,
+        2898
+      ],
+      "printed_text_parts": [
+        "Инв. № подл."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        10.20967,
+        396.109801,
+        12.659649,
+        408.89412
+      ],
+      "bbox_px": [
+        72,
+        2807,
+        90,
+        2898
+      ]
+    },
+    {
+      "id": "text_073",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        73
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "СПУРВ.0063"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        43.641996,
+        8.387514,
+        66.352146,
+        13.587514
+      ],
+      "text_bbox_px": [
+        309,
+        59,
+        471,
+        97
+      ],
+      "printed_text_parts": [
+        "СПУРВ.0063"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        43.641996,
+        8.387514,
+        66.352146,
+        13.587514
+      ],
+      "bbox_px": [
+        309,
+        59,
+        471,
+        97
+      ]
+    }
+  ],
+  "ocr_spans": [
+    {
+      "id": 0,
+      "text": "100±0,2",
+      "bbox_pt": [
+        441.121063,
+        57.047234,
+        477.313171,
+        70.503357
+      ],
+      "baseline_mm": [
+        155.61770841810437,
+        23.4001220703125
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": 0,
+      "seqno": 1755,
+      "bbox_px": [
+        1102,
+        142,
+        1194,
+        177
+      ],
+      "bbox_mm": [
+        155.617708,
+        20.124996,
+        168.38548,
+        24.872018
+      ],
+      "crop_bbox_px": [
+        1101,
+        141,
+        1195,
+        178
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-000.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "06ad4cef0bc6ccfaf2414b304fe93bb60bfee6f0508c6b49147566fb3de90cf9"
+    },
+    {
+      "id": 1,
+      "text": "70±0,15",
+      "bbox_pt": [
+        93.330383,
+        293.464325,
+        106.786499,
+        330.152039
+      ],
+      "baseline_mm": [
+        36.20000830756293,
+        116.47030249701605
+      ],
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "font": "osifont-italic",
+      "group": 1,
+      "seqno": 1761,
+      "bbox_px": [
+        233,
+        733,
+        267,
+        826
+      ],
+      "bbox_mm": [
+        32.924885,
+        103.527692,
+        37.671904,
+        116.470302
+      ],
+      "crop_bbox_px": [
+        232,
+        732,
+        268,
+        827
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-001.png",
+      "crop_rotation_deg": -90,
+      "crop_sha256": "c0989e2fa5be6eb54f704615418ee009a80205ee76ac6963020528a046c061b5"
+    },
+    {
+      "id": 2,
+      "text": "20±0,1",
+      "bbox_pt": [
+        217.260071,
+        530.432617,
+        247.636307,
+        543.888733
+      ],
+      "baseline_mm": [
+        76.64452497694226,
+        190.39996303982204
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": 2,
+      "seqno": 1767,
+      "bbox_px": [
+        543,
+        1326,
+        620,
+        1360
+      ],
+      "bbox_mm": [
+        76.644525,
+        187.12484,
+        87.360586,
+        191.871859
+      ],
+      "crop_bbox_px": [
+        542,
+        1325,
+        621,
+        1361
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-002.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "721d1945876a3b1b445c8a8bcd6ac6877692b317f943457aa33e2891c10a6560"
+    },
+    {
+      "id": 3,
+      "text": "80±0,1",
+      "bbox_pt": [
+        387.036621,
+        564.448303,
+        418.018402,
+        577.904419
+      ],
+      "baseline_mm": [
+        136.5379191080729,
+        202.39994116889105
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": 3,
+      "seqno": 1773,
+      "bbox_px": [
+        967,
+        1411,
+        1046,
+        1445
+      ],
+      "bbox_mm": [
+        136.537919,
+        199.124818,
+        147.467603,
+        203.871837
+      ],
+      "crop_bbox_px": [
+        966,
+        1410,
+        1047,
+        1446
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-003.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "aad8947225b3f85b1e6963524eaaf9abb35f083edb221179df713103c74dad9a"
+    },
+    {
+      "id": 4,
+      "text": "12±0,1",
+      "bbox_pt": [
+        799.157104,
+        461.824402,
+        812.61322,
+        490.612793
+      ],
+      "baseline_mm": [
+        285.19999050564235,
+        173.07726932101778
+      ],
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "font": "osifont-italic",
+      "group": 4,
+      "seqno": 1779,
+      "bbox_px": [
+        1997,
+        1154,
+        2032,
+        1227
+      ],
+      "bbox_mm": [
+        281.924867,
+        162.921386,
+        286.671886,
+        173.077291
+      ],
+      "crop_bbox_px": [
+        1996,
+        1153,
+        2033,
+        1228
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-004.png",
+      "crop_rotation_deg": -90,
+      "crop_sha256": "1dbc57d72fac169df348438dfebf7e0bd596e7a1a40b5064b9c8207ccc589d4a"
+    },
+    {
+      "id": 5,
+      "text": "А",
+      "bbox_pt": [
+        496.912415,
+        77.81041,
+        512.221375,
+        104.722649
+      ],
+      "baseline_mm": [
+        175.29965735541447,
+        34.000034925672736
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1783,
+      "bbox_px": [
+        1242,
+        194,
+        1281,
+        262
+      ],
+      "bbox_mm": [
+        175.299657,
+        27.449783,
+        180.700318,
+        36.943823
+      ],
+      "crop_bbox_px": [
+        1241,
+        193,
+        1282,
+        263
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-005.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "31c644eb6d9d784662595570cfa9044dcb0e7669843b31c38adbe0d67eda899e"
+    },
+    {
+      "id": 6,
+      "text": "А",
+      "bbox_pt": [
+        496.912415,
+        517.180298,
+        512.221375,
+        544.092529
+      ],
+      "baseline_mm": [
+        175.29965735541447,
+        188.99996236165362
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1787,
+      "bbox_px": [
+        1242,
+        1292,
+        1281,
+        1361
+      ],
+      "bbox_mm": [
+        175.299657,
+        182.449716,
+        180.700318,
+        191.943753
+      ],
+      "crop_bbox_px": [
+        1241,
+        1291,
+        1282,
+        1362
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-006.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "407208cbbd34d5e7b36d7bfa95842c68a35e6f5c55666dc9d318d9d4333fc421"
+    },
+    {
+      "id": 7,
+      "text": "Б",
+      "bbox_pt": [
+        137.602295,
+        446.314087,
+        151.531479,
+        473.226318
+      ],
+      "baseline_mm": [
+        48.54303181966145,
+        163.99993794759112
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1791,
+      "bbox_px": [
+        344,
+        1115,
+        379,
+        1184
+      ],
+      "bbox_mm": [
+        48.543032,
+        157.449692,
+        53.456938,
+        166.943729
+      ],
+      "crop_bbox_px": [
+        343,
+        1114,
+        380,
+        1185
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-007.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "518b8ab38012c8162e7e87fc04f5b9979e289b003e876f9c81b58e29d1b185f3"
+    },
+    {
+      "id": 8,
+      "text": "Б",
+      "bbox_pt": [
+        747.051208,
+        446.314087,
+        760.980408,
+        473.226318
+      ],
+      "baseline_mm": [
+        263.5430652194553,
+        163.99993794759112
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1795,
+      "bbox_px": [
+        1867,
+        1115,
+        1903,
+        1184
+      ],
+      "bbox_mm": [
+        263.543065,
+        157.449692,
+        268.456977,
+        166.943729
+      ],
+      "crop_bbox_px": [
+        1866,
+        1114,
+        1904,
+        1185
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-008.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "31a29de12caa2c8381a6a18196eccc0b57745008717bc5b86da00ffcfd7fec47"
+    },
+    {
+      "id": 9,
+      "text": "В (1:1)",
+      "bbox_pt": [
+        429.251709,
+        656.077881,
+        489.141541,
+        682.990112
+      ],
+      "baseline_mm": [
+        151.43046400282117,
+        237.99994303385415
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1796,
+      "bbox_px": [
+        1073,
+        1640,
+        1223,
+        1708
+      ],
+      "bbox_mm": [
+        151.430464,
+        231.449697,
+        172.558266,
+        240.943734
+      ],
+      "crop_bbox_px": [
+        1072,
+        1639,
+        1224,
+        1709
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-009.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "40bd26dc3a58dc597490d2551e0c0fcf615dfd98bce6908485184bf71ec94e87"
+    },
+    {
+      "id": 10,
+      "text": "А-А (2,5:1)",
+      "bbox_pt": [
+        1206.843994,
+        60.802357,
+        1315.983276,
+        87.714592
+      ],
+      "baseline_mm": [
+        425.7477423773871,
+        27.999970499674475
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1797,
+      "bbox_px": [
+        3017,
+        152,
+        3290,
+        220
+      ],
+      "bbox_mm": [
+        425.747742,
+        21.44972,
+        464.249656,
+        30.943759
+      ],
+      "crop_bbox_px": [
+        3016,
+        151,
+        3291,
+        221
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-010.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "93fe95610b2b3a9faf2e5553768cc6103a20c4298f73c3ebbb7a60e5dab27e0d"
+    },
+    {
+      "id": 11,
+      "text": "Б-Б",
+      "bbox_pt": [
+        1199.180054,
+        593.715698,
+        1238.62207,
+        620.62793
+      ],
+      "baseline_mm": [
+        423.0440745035807,
+        215.99995083279077
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1798,
+      "bbox_px": [
+        2997,
+        1484,
+        3097,
+        1552
+      ],
+      "bbox_mm": [
+        423.044075,
+        209.449705,
+        436.958341,
+        218.943742
+      ],
+      "crop_bbox_px": [
+        2996,
+        1483,
+        3098,
+        1553
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-011.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "908dda25129440a23177c481230b99082f434aba4e5a16b3495b8d3b7968dfca"
+    },
+    {
+      "id": 12,
+      "text": "31±0,1",
+      "bbox_pt": [
+        1108.750244,
+        108.070183,
+        1137.700195,
+        121.526306
+      ],
+      "baseline_mm": [
+        391.1424472384982,
+        41.39988471137152
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": 5,
+      "seqno": 1804,
+      "bbox_px": [
+        2771,
+        270,
+        2845,
+        304
+      ],
+      "bbox_mm": [
+        391.142447,
+        38.124759,
+        401.355347,
+        42.87178
+      ],
+      "crop_bbox_px": [
+        2770,
+        269,
+        2846,
+        305
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-012.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "24938a26c3116c4ed23db5555ad5445464da24ed436426f0fb66a15ec905bc23"
+    },
+    {
+      "id": 13,
+      "text": "14H9",
+      "bbox_pt": [
+        1255.207275,
+        144.921265,
+        1279.453003,
+        158.37738
+      ],
+      "baseline_mm": [
+        442.8092332628038,
+        54.400124782986104
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": 6,
+      "seqno": 1810,
+      "bbox_px": [
+        3138,
+        362,
+        3199,
+        396
+      ],
+      "bbox_mm": [
+        442.809233,
+        51.125002,
+        451.362587,
+        55.87202
+      ],
+      "crop_bbox_px": [
+        3137,
+        361,
+        3200,
+        397
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-013.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "ed43ef85a346e44b02195144387751c829a4708760f46e84d34f516a333738ab"
+    },
+    {
+      "id": 14,
+      "text": "(+0,043)",
+      "bbox_pt": [
+        1281.159302,
+        141.621017,
+        1309.016968,
+        151.232529
+      ],
+      "baseline_mm": [
+        451.9645314534505,
+        52.3001237657335
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": 6,
+      "seqno": 1811,
+      "bbox_px": [
+        3202,
+        354,
+        3273,
+        379
+      ],
+      "bbox_mm": [
+        451.964531,
+        49.960748,
+        461.792097,
+        53.351475
+      ],
+      "crop_bbox_px": [
+        3201,
+        353,
+        3274,
+        380
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-014.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "ccf2ef0e71d8339818dc1f8a6adaea150721430b62dbd45571cf40bfff39e699"
+    },
+    {
+      "id": 15,
+      "text": "25±0,1",
+      "bbox_pt": [
+        1086.607422,
+        490.747498,
+        1117.333618,
+        504.203613
+      ],
+      "baseline_mm": [
+        383.3309516059027,
+        176.3999347262912
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": 7,
+      "seqno": 1817,
+      "bbox_px": [
+        2716,
+        1226,
+        2794,
+        1261
+      ],
+      "bbox_mm": [
+        383.330952,
+        173.124812,
+        394.170471,
+        177.87183
+      ],
+      "crop_bbox_px": [
+        2715,
+        1225,
+        2795,
+        1262
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-015.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "d82b02446f2dde64c4342091779d49d318b47fd1551ee82727a0bdfd68505de0"
+    },
+    {
+      "id": 16,
+      "text": "30±0,1",
+      "bbox_pt": [
+        1281.58374,
+        456.731812,
+        1312.12146,
+        470.187927
+      ],
+      "baseline_mm": [
+        452.1142639160156,
+        164.3999565972222
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": 8,
+      "seqno": 1823,
+      "bbox_px": [
+        3203,
+        1141,
+        3281,
+        1176
+      ],
+      "bbox_mm": [
+        452.114264,
+        161.124834,
+        462.887293,
+        165.871852
+      ],
+      "crop_bbox_px": [
+        3202,
+        1140,
+        3282,
+        1177
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-016.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "7bf4a1adc082d949e270e1f33703221dc2d5dfa345790cc37db8dbcde5623d48"
+    },
+    {
+      "id": 17,
+      "text": "24±0,1",
+      "bbox_pt": [
+        949.393311,
+        338.845581,
+        962.849487,
+        369.800476
+      ],
+      "baseline_mm": [
+        338.2000069512261,
+        130.45737940470377
+      ],
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "font": "osifont-italic",
+      "group": 9,
+      "seqno": 1829,
+      "bbox_px": [
+        2373,
+        847,
+        2408,
+        925
+      ],
+      "bbox_mm": [
+        334.924862,
+        119.537191,
+        339.671902,
+        130.45739
+      ],
+      "crop_bbox_px": [
+        2372,
+        846,
+        2409,
+        926
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-017.png",
+      "crop_rotation_deg": -90,
+      "crop_sha256": "640b261be7caae577f3aff0f7752066afdcbe98edd9494e5456f1f80ecaa5b0c"
+    },
+    {
+      "id": 18,
+      "text": "8±0,1",
+      "bbox_pt": [
+        1550.338135,
+        285.054688,
+        1563.794312,
+        310.210083
+      ],
+      "baseline_mm": [
+        550.1999650743272,
+        109.43520219590928
+      ],
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "font": "osifont-italic",
+      "group": 10,
+      "seqno": 1835,
+      "bbox_px": [
+        3875,
+        712,
+        3910,
+        776
+      ],
+      "bbox_mm": [
+        546.924842,
+        100.560959,
+        551.671882,
+        109.435224
+      ],
+      "crop_bbox_px": [
+        3874,
+        711,
+        3911,
+        777
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-018.png",
+      "crop_rotation_deg": -90,
+      "crop_sha256": "c5ed36360f58bbc94247c4514d664ad1aaf6d16a11bd913b46f8ac7063e1dee2"
+    },
+    {
+      "id": 19,
+      "text": "6±0,1",
+      "bbox_pt": [
+        1550.338135,
+        405.664917,
+        1563.794189,
+        430.551147
+      ],
+      "baseline_mm": [
+        550.1999650743272,
+        151.88886625501843
+      ],
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "font": "osifont-italic",
+      "group": 11,
+      "seqno": 1841,
+      "bbox_px": [
+        3875,
+        1014,
+        3910,
+        1077
+      ],
+      "bbox_mm": [
+        546.924842,
+        143.109568,
+        551.671839,
+        151.888877
+      ],
+      "crop_bbox_px": [
+        3874,
+        1013,
+        3911,
+        1078
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-019.png",
+      "crop_rotation_deg": -90,
+      "crop_sha256": "da25943e85e24909041c32610d37dba44b16dbcc544bfee428cfae9745e04297"
+    },
+    {
+      "id": 20,
+      "text": "2 фаски 0,5±0,1×45°",
+      "bbox_pt": [
+        1045.630981,
+        204.731812,
+        1148.386597,
+        218.187927
+      ],
+      "baseline_mm": [
+        368.8753740098741,
+        75.49995659722221
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": 12,
+      "seqno": 1845,
+      "bbox_px": [
+        2614,
+        511,
+        2871,
+        546
+      ],
+      "bbox_mm": [
+        368.875374,
+        72.224834,
+        405.125272,
+        76.971852
+      ],
+      "crop_bbox_px": [
+        2613,
+        510,
+        2872,
+        547
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-020.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "74852359b4b2dccb45922eb9d82e07f1c36176ac52c84d13c35304d2c6d8d448"
+    },
+    {
+      "id": 21,
+      "text": "Ra 1,6",
+      "bbox_pt": [
+        1315.345459,
+        245.091797,
+        1328.801758,
+        276.377808
+      ],
+      "baseline_mm": [
+        467.2998141818576,
+        97.49994879828559
+      ],
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "font": "osifont-italic",
+      "group": 13,
+      "seqno": 1849,
+      "bbox_px": [
+        3288,
+        612,
+        3323,
+        691
+      ],
+      "bbox_mm": [
+        464.024648,
+        86.462939,
+        468.771731,
+        97.499949
+      ],
+      "crop_bbox_px": [
+        3287,
+        611,
+        3324,
+        692
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-021.png",
+      "crop_rotation_deg": -90,
+      "crop_sha256": "a0c9ea2bf484b81a04a464354bfcb470f18ab1040a6c375a79e42ad91657f8b5"
+    },
+    {
+      "id": 22,
+      "text": "Ra 3,2",
+      "bbox_pt": [
+        1311.023193,
+        379.912872,
+        1343.703247,
+        393.368988
+      ],
+      "baseline_mm": [
+        462.49984876844616,
+        137.2999419318305
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": 14,
+      "seqno": 1853,
+      "bbox_px": [
+        3277,
+        949,
+        3360,
+        984
+      ],
+      "bbox_mm": [
+        462.499849,
+        134.024819,
+        474.028645,
+        138.771837
+      ],
+      "crop_bbox_px": [
+        3276,
+        948,
+        3361,
+        985
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-022.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "d2cdd367cb535d23f3aea96fe2d6d735dde73ab39ea51659d63683c40f04a9f1"
+    },
+    {
+      "id": 23,
+      "text": "⌀8,5",
+      "bbox_pt": [
+        1034.478394,
+        637.015198,
+        1058.288696,
+        650.471313
+      ],
+      "baseline_mm": [
+        364.9409888373481,
+        227.99992896185978
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": 15,
+      "seqno": 1877,
+      "bbox_px": [
+        2586,
+        1592,
+        2646,
+        1627
+      ],
+      "bbox_mm": [
+        364.940989,
+        224.724806,
+        373.340735,
+        229.471824
+      ],
+      "crop_bbox_px": [
+        2585,
+        1591,
+        2647,
+        1628
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-023.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "4dbee31de2b4bfdb21c7a24eb1c53b7e8bfb893e340f89551aebdd125ab323e5"
+    },
+    {
+      "id": 24,
+      "text": "+0,1",
+      "bbox_pt": [
+        1059.983643,
+        633.714966,
+        1073.367065,
+        643.326477
+      ],
+      "baseline_mm": [
+        373.93867390950516,
+        225.89992794460719
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": 15,
+      "seqno": 1878,
+      "bbox_px": [
+        2649,
+        1584,
+        2684,
+        1609
+      ],
+      "bbox_mm": [
+        373.938674,
+        223.560557,
+        378.660048,
+        226.951285
+      ],
+      "crop_bbox_px": [
+        2648,
+        1583,
+        2685,
+        1610
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-024.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "5e11135cd229f426008770da2c32e39216c948a72ab1a7c558af459f216ef270"
+    },
+    {
+      "id": 25,
+      "text": "⌀14",
+      "bbox_pt": [
+        1376.492554,
+        822.401123,
+        1395.460083,
+        835.857239
+      ],
+      "baseline_mm": [
+        485.5959842258029,
+        293.39996371799043
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": 16,
+      "seqno": 1884,
+      "bbox_px": [
+        3441,
+        2056,
+        3489,
+        2090
+      ],
+      "bbox_mm": [
+        485.595984,
+        290.124841,
+        492.287307,
+        294.871859
+      ],
+      "crop_bbox_px": [
+        3440,
+        2055,
+        3490,
+        2091
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-025.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "f31822b21704ba87042f65ee280e4bbd5539af20e1b9de97f4a4db4cd2be11e9"
+    },
+    {
+      "id": 26,
+      "text": "+0,2",
+      "bbox_pt": [
+        1397.168579,
+        819.100891,
+        1411.668823,
+        828.712402
+      ],
+      "baseline_mm": [
+        492.8900265163845,
+        291.2999627007378
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": 16,
+      "seqno": 1885,
+      "bbox_px": [
+        3492,
+        2047,
+        3530,
+        2072
+      ],
+      "bbox_mm": [
+        492.890027,
+        288.960592,
+        498.00539,
+        292.35132
+      ],
+      "crop_bbox_px": [
+        3491,
+        2046,
+        3531,
+        2073
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-026.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "af42550475ec571d5f602eaabfcbdfff8ac61c5d3266ffb01ca87baea79a96a9"
+    },
+    {
+      "id": 27,
+      "text": "4±0,1",
+      "bbox_pt": [
+        1556.007202,
+        766.951294,
+        1569.463379,
+        792.093262
+      ],
+      "baseline_mm": [
+        552.1998860677082,
+        279.4329221937391
+      ],
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "font": "osifont-italic",
+      "group": 17,
+      "seqno": 1891,
+      "bbox_px": [
+        3890,
+        1917,
+        3924,
+        1981
+      ],
+      "bbox_mm": [
+        548.924763,
+        270.563373,
+        553.671803,
+        279.432901
+      ],
+      "crop_bbox_px": [
+        3889,
+        1916,
+        3925,
+        1982
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-027.png",
+      "crop_rotation_deg": -90,
+      "crop_sha256": "ecd168bb9a3d2371fe6913303ca4412659aacae7d3413b61833f6a26f61c6df5"
+    },
+    {
+      "id": 28,
+      "text": "2 отв. одинаковые; цековки со стороны В.",
+      "bbox_pt": [
+        1126.866943,
+        858.117615,
+        1344.884521,
+        871.57373
+      ],
+      "baseline_mm": [
+        397.53361612955723,
+        305.99994828965924
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1892,
+      "bbox_px": [
+        2817,
+        2145,
+        3363,
+        2179
+      ],
+      "bbox_mm": [
+        397.533616,
+        302.724825,
+        474.445373,
+        307.471844
+      ],
+      "crop_bbox_px": [
+        2816,
+        2144,
+        3364,
+        2180
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-028.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "45b4b650287286730e89cc34736842ed672685a135dbbc25f455e3e132c0e1c2"
+    },
+    {
+      "id": 29,
+      "text": "В",
+      "bbox_pt": [
+        1251.473999,
+        823.322021,
+        1265.692261,
+        850.234253
+      ],
+      "baseline_mm": [
+        441.49221632215705,
+        296.9999593098958
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1895,
+      "bbox_px": [
+        3128,
+        2058,
+        3165,
+        2126
+      ],
+      "bbox_mm": [
+        441.492216,
+        290.449713,
+        446.508103,
+        299.94375
+      ],
+      "crop_bbox_px": [
+        3127,
+        2057,
+        3166,
+        2127
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-029.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "e639c9c5e5cd21bf4c488458c650b407968386c7adbb0995cc98a493ec5b2fc4"
+    },
+    {
+      "id": 30,
+      "text": "А",
+      "bbox_pt": [
+        1149.874023,
+        819.849915,
+        1157.528564,
+        833.30603
+      ],
+      "baseline_mm": [
+        405.6500027126736,
+        292.49995405409067
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1899,
+      "bbox_px": [
+        2874,
+        2049,
+        2894,
+        2084
+      ],
+      "bbox_mm": [
+        405.650003,
+        289.224831,
+        408.350355,
+        293.97185
+      ],
+      "crop_bbox_px": [
+        2873,
+        2048,
+        2895,
+        2085
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-030.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "cbf89ce7e2d2b20c5b66ba05ed1cdad807114739bced4e5dc03c2e4524b00577"
+    },
+    {
+      "id": 31,
+      "text": "0,05",
+      "bbox_pt": [
+        1431.656982,
+        190.663803,
+        1451.188599,
+        203.350998
+      ],
+      "baseline_mm": [
+        505.05676879882805,
+        70.34992641872829
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1905,
+      "bbox_px": [
+        3579,
+        476,
+        3628,
+        509
+      ],
+      "bbox_mm": [
+        505.056769,
+        67.261953,
+        511.947089,
+        71.737713
+      ],
+      "crop_bbox_px": [
+        3578,
+        475,
+        3629,
+        510
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-031.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "58d6efeba5af78e8ba740bdecd152f5de1eb5c28bf9906b70be6b6441a90fa5d"
+    },
+    {
+      "id": 32,
+      "text": "А",
+      "bbox_pt": [
+        1468.98999,
+        190.663803,
+        1476.207031,
+        203.350998
+      ],
+      "baseline_mm": [
+        518.2270243326823,
+        70.34992641872829
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1906,
+      "bbox_px": [
+        3672,
+        476,
+        3691,
+        509
+      ],
+      "bbox_mm": [
+        518.227024,
+        67.261953,
+        520.773036,
+        71.737713
+      ],
+      "crop_bbox_px": [
+        3671,
+        475,
+        3692,
+        510
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-032.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "44c266fc893b5c51aa8b72b0fa56eabb4693035a2bece59b6b4260777999f0b2"
+    },
+    {
+      "id": 33,
+      "text": "Ra 6,3",
+      "bbox_pt": [
+        1506.614014,
+        41.598259,
+        1539.639771,
+        55.054379
+      ],
+      "baseline_mm": [
+        531.4999437120225,
+        17.950067138671873
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": 18,
+      "seqno": 1913,
+      "bbox_px": [
+        3766,
+        103,
+        3850,
+        138
+      ],
+      "bbox_mm": [
+        531.499944,
+        14.674941,
+        543.150697,
+        19.421961
+      ],
+      "crop_bbox_px": [
+        3765,
+        102,
+        3851,
+        139
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-033.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "bc1ece266df78255d988615f4afd5e07645fa29e58a94d5c4238c0b9eeb17f93"
+    },
+    {
+      "id": 34,
+      "text": "(",
+      "bbox_pt": [
+        1599.772949,
+        37.578888,
+        1603.377319,
+        52.957306
+      ],
+      "baseline_mm": [
+        564.3643459743923,
+        16.99999593098958
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1914,
+      "bbox_px": [
+        3999,
+        93,
+        4009,
+        133
+      ],
+      "bbox_mm": [
+        564.364346,
+        13.256997,
+        565.635888,
+        18.682161
+      ],
+      "crop_bbox_px": [
+        3998,
+        92,
+        4010,
+        134
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-034.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "c30c6fa925a9ef199245791fc3ca33e6af3e3b6f43ec411c876509d5b65e855b"
+    },
+    {
+      "id": 35,
+      "text": ")",
+      "bbox_pt": [
+        1659.300049,
+        37.578888,
+        1662.904419,
+        52.957306
+      ],
+      "baseline_mm": [
+        585.3641838921441,
+        16.99999593098958
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1915,
+      "bbox_px": [
+        4148,
+        93,
+        4158,
+        133
+      ],
+      "bbox_mm": [
+        585.364184,
+        13.256997,
+        586.635726,
+        18.682161
+      ],
+      "crop_bbox_px": [
+        4147,
+        92,
+        4159,
+        134
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-035.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "5f15fa7c153cc9bca15f34a0568e30fcd221a694095004bbcc78ccca7080dd0c"
+    },
+    {
+      "id": 36,
+      "text": "1. Паз Т-образный, сквозной по всей длине, нестандартный.",
+      "bbox_pt": [
+        1148.031006,
+        884.159912,
+        1445.318237,
+        896.847107
+      ],
+      "baseline_mm": [
+        404.99982706705725,
+        314.99993726942273
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1918,
+      "bbox_px": [
+        2870,
+        2210,
+        3614,
+        2243
+      ],
+      "bbox_mm": [
+        404.999827,
+        311.911969,
+        509.876156,
+        316.387729
+      ],
+      "crop_bbox_px": [
+        2869,
+        2209,
+        3615,
+        2244
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-036.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "de0c87fb06ca43573850538486e8ba9a14aa125d9934e9aa0b7fe05dca10fce4"
+    },
+    {
+      "id": 37,
+      "text": "    Ra боковых стенок горловины 1,6; поднутрения 3,2.",
+      "bbox_pt": [
+        1168.076904,
+        902.301636,
+        1419.271851,
+        914.988831
+      ],
+      "baseline_mm": [
+        404.99982706705725,
+        321.3999342176649
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1919,
+      "bbox_px": [
+        2920,
+        2255,
+        3549,
+        2288
+      ],
+      "bbox_mm": [
+        412.071575,
+        318.311966,
+        500.68757,
+        322.787726
+      ],
+      "crop_bbox_px": [
+        2919,
+        2254,
+        3550,
+        2289
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-037.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "02bcda50a8730d836d79677c2f68a6f6ffb03a09c2c9beb823a549e3bf17525d"
+    },
+    {
+      "id": 38,
+      "text": "2. Ra нижней опорной плоскости 1,6.",
+      "bbox_pt": [
+        1148.031006,
+        920.44342,
+        1328.748535,
+        933.130615
+      ],
+      "baseline_mm": [
+        404.99982706705725,
+        327.7999526977539
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1920,
+      "bbox_px": [
+        2870,
+        2301,
+        3322,
+        2333
+      ],
+      "bbox_mm": [
+        404.999827,
+        324.711984,
+        468.752955,
+        329.187745
+      ],
+      "crop_bbox_px": [
+        2869,
+        2300,
+        3323,
+        2334
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-038.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "54631ad72f99dc0b8a4f19c232cc87e63877b836b2be49bdaac987a2fc839ffd"
+    },
+    {
+      "id": 39,
+      "text": "    Допуск параллельности распространяется на обе площадки.",
+      "bbox_pt": [
+        1168.076904,
+        938.585144,
+        1455.658691,
+        951.272339
+      ],
+      "baseline_mm": [
+        404.99982706705725,
+        334.19994964599607
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1921,
+      "bbox_px": [
+        2920,
+        2346,
+        3640,
+        2379
+      ],
+      "bbox_mm": [
+        412.071575,
+        331.111981,
+        513.524038,
+        335.587742
+      ],
+      "crop_bbox_px": [
+        2919,
+        2345,
+        3641,
+        2380
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-039.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "c4c90293376da7ef6c6e110f18215bbd9316cf00e3e0d1927de67f6c0e9e1de3"
+    },
+    {
+      "id": 40,
+      "text": "3. Неуказанные предельные отклонения: линейных ±0,2 мм,",
+      "bbox_pt": [
+        1148.031006,
+        956.726807,
+        1443.196899,
+        969.414001
+      ],
+      "baseline_mm": [
+        404.99982706705725,
+        340.59992506239143
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1922,
+      "bbox_px": [
+        2870,
+        2391,
+        3608,
+        2424
+      ],
+      "bbox_mm": [
+        404.999827,
+        337.511957,
+        509.127795,
+        341.987717
+      ],
+      "crop_bbox_px": [
+        2869,
+        2390,
+        3609,
+        2425
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-040.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "65b49e71e1c8a0db04d84dcd367c76567d6012aec22e7e51bd5a8ae857a378a6"
+    },
+    {
+      "id": 41,
+      "text": "    углов ±1°. Заусенцы удалить.",
+      "bbox_pt": [
+        1168.076904,
+        972.60083,
+        1309.425903,
+        985.288025
+      ],
+      "baseline_mm": [
+        404.99982706705725,
+        346.1999277750651
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1923,
+      "bbox_px": [
+        2920,
+        2431,
+        3274,
+        2464
+      ],
+      "bbox_mm": [
+        412.071575,
+        343.111959,
+        461.93636,
+        347.58772
+      ],
+      "crop_bbox_px": [
+        2919,
+        2430,
+        3275,
+        2465
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-041.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "52e608bb93114d05c23201843e5f1f8f9e5fb20ef3e6b8a143b6b5677b89d8ae"
+    },
+    {
+      "id": 42,
+      "text": "    Учебное задание. Не для производства.",
+      "bbox_pt": [
+        1168.076904,
+        995.278015,
+        1359.33728,
+        1007.96521
+      ],
+      "baseline_mm": [
+        404.99982706705725,
+        354.1999347262912
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1924,
+      "bbox_px": [
+        2920,
+        2488,
+        3399,
+        2520
+      ],
+      "bbox_mm": [
+        412.071575,
+        351.111966,
+        479.543985,
+        355.587727
+      ],
+      "crop_bbox_px": [
+        2919,
+        2487,
+        3400,
+        2521
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-042.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "cdad5f45f44a2e0ccfe7756adf1e9d759a98e1f15bc4137b704b7b4536f2387a"
+    },
+    {
+      "id": 43,
+      "text": "Изм.",
+      "bbox_pt": [
+        1150.305054,
+        1082.97937,
+        1159.931274,
+        1088.932129
+      ],
+      "baseline_mm": [
+        405.8020606146918,
+        383.4999335394965
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1941,
+      "bbox_px": [
+        2875,
+        2707,
+        2900,
+        2723
+      ],
+      "bbox_mm": [
+        405.802061,
+        382.051056,
+        409.197977,
+        384.151057
+      ],
+      "crop_bbox_px": [
+        2874,
+        2706,
+        2901,
+        2724
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-043.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "e892a1be579af7c726383eb21b16056229964fa4e687f219e8f5f3b9236e2d97"
+    },
+    {
+      "id": 44,
+      "text": "Лист",
+      "bbox_pt": [
+        1173.016968,
+        1082.3927,
+        1185.40625,
+        1089.195801
+      ],
+      "baseline_mm": [
+        413.8143191867404,
+        383.4999335394965
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1942,
+      "bbox_px": [
+        2932,
+        2705,
+        2964,
+        2723
+      ],
+      "bbox_mm": [
+        413.814319,
+        381.844091,
+        418.184983,
+        384.244074
+      ],
+      "crop_bbox_px": [
+        2931,
+        2704,
+        2965,
+        2724
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-044.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "da4b1111433afa9d509257db217a7204fb5bb7e00dfcf92bf0680d8ad4ed09ea"
+    },
+    {
+      "id": 45,
+      "text": "№ докум.",
+      "bbox_pt": [
+        1213.829956,
+        1082.3927,
+        1238.138062,
+        1089.195801
+      ],
+      "baseline_mm": [
+        428.21223449707026,
+        383.4999335394965
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1943,
+      "bbox_px": [
+        3034,
+        2705,
+        3096,
+        2723
+      ],
+      "bbox_mm": [
+        428.212234,
+        381.844091,
+        436.787594,
+        384.244074
+      ],
+      "crop_bbox_px": [
+        3033,
+        2704,
+        3097,
+        2724
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-045.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "a36a05b68fa8a05a75a25e87acc3c46f711b8b28480b61f686d6dab275db431d"
+    },
+    {
+      "id": 46,
+      "text": "Подп.",
+      "bbox_pt": [
+        1272.827026,
+        1082.3927,
+        1286.855713,
+        1089.195801
+      ],
+      "baseline_mm": [
+        449.02508985731333,
+        383.4999335394965
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1944,
+      "bbox_px": [
+        3182,
+        2705,
+        3218,
+        2723
+      ],
+      "bbox_mm": [
+        449.02509,
+        381.844091,
+        453.974099,
+        384.244074
+      ],
+      "crop_bbox_px": [
+        3181,
+        2704,
+        3219,
+        2724
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-046.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "c92920722979f0ef8dab5e594ba7c06f113d836c43c1c7f5fb0679f95a3be0f1"
+    },
+    {
+      "id": 47,
+      "text": "Дата",
+      "bbox_pt": [
+        1309.055054,
+        1082.3927,
+        1321.493652,
+        1089.195801
+      ],
+      "baseline_mm": [
+        461.80553283691404,
+        383.4999335394965
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1945,
+      "bbox_px": [
+        3272,
+        2705,
+        3304,
+        2723
+      ],
+      "bbox_mm": [
+        461.805533,
+        381.844091,
+        466.193594,
+        384.244074
+      ],
+      "crop_bbox_px": [
+        3271,
+        2704,
+        3305,
+        2724
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-047.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "c54411af448faec3a67482bf9a37a920bf80d9cb792e84aa33b39e6ee3bb073d"
+    },
+    {
+      "id": 48,
+      "text": "Разраб.",
+      "bbox_pt": [
+        1160.250977,
+        1096.663696,
+        1178.330566,
+        1103.325073
+      ],
+      "baseline_mm": [
+        409.31076117621524,
+        388.4999298095703
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1946,
+      "bbox_px": [
+        2900,
+        2741,
+        2946,
+        2759
+      ],
+      "bbox_mm": [
+        409.310761,
+        386.878582,
+        415.688839,
+        389.228568
+      ],
+      "crop_bbox_px": [
+        2899,
+        2740,
+        2947,
+        2760
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-048.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "d5e3d2d53c72ea7d5a4ec3c1b2e8030e67dabbb36c4367d7cddd46be3f15abef"
+    },
+    {
+      "id": 49,
+      "text": "Пров.",
+      "bbox_pt": [
+        1162.761963,
+        1110.836914,
+        1175.818726,
+        1117.498291
+      ],
+      "baseline_mm": [
+        410.19658135308157,
+        393.49992607964407
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1947,
+      "bbox_px": [
+        2906,
+        2777,
+        2940,
+        2794
+      ],
+      "bbox_mm": [
+        410.196581,
+        391.878578,
+        414.802717,
+        394.228564
+      ],
+      "crop_bbox_px": [
+        2905,
+        2776,
+        2941,
+        2795
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-049.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "8b749141e0c95c845cfc9b536b667175c03024270953d0dbf4ae2e52277b7db6"
+    },
+    {
+      "id": 50,
+      "text": "Т. контр.",
+      "bbox_pt": [
+        1158.322021,
+        1125.010254,
+        1180.258423,
+        1131.671631
+      ],
+      "baseline_mm": [
+        408.63026869032115,
+        398.4999654134114
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1948,
+      "bbox_px": [
+        2895,
+        2812,
+        2951,
+        2830
+      ],
+      "bbox_mm": [
+        408.630269,
+        396.878617,
+        416.368944,
+        399.228603
+      ],
+      "crop_bbox_px": [
+        2894,
+        2811,
+        2952,
+        2831
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-050.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "26634d93db159366586d8c7ab8f5e6102a4f51aa41ad2825ef81b05b4ad37b67"
+    },
+    {
+      "id": 51,
+      "text": "Н. контр.",
+      "bbox_pt": [
+        1157.956055,
+        1153.356689,
+        1180.625244,
+        1160.018066
+      ],
+      "baseline_mm": [
+        408.50116373697915,
+        408.499957953559
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1949,
+      "bbox_px": [
+        2894,
+        2883,
+        2952,
+        2901
+      ],
+      "bbox_mm": [
+        408.501164,
+        406.87861,
+        416.49835,
+        409.228596
+      ],
+      "crop_bbox_px": [
+        2893,
+        2882,
+        2953,
+        2902
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-051.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "aa74fda84589661da678a544beaf5908c7a3352d9951de6854b7f18a48ad1378"
+    },
+    {
+      "id": 52,
+      "text": "Утв.",
+      "bbox_pt": [
+        1164.629028,
+        1167.529907,
+        1173.948853,
+        1174.191284
+      ],
+      "baseline_mm": [
+        410.8552405463324,
+        413.49995422363276
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1950,
+      "bbox_px": [
+        2911,
+        2918,
+        2935,
+        2936
+      ],
+      "bbox_mm": [
+        410.855241,
+        411.878606,
+        414.143067,
+        414.228592
+      ],
+      "crop_bbox_px": [
+        2910,
+        2917,
+        2936,
+        2937
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-052.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "9d7b41f7aa1683bee60a83a0741e168f0350decd85657fe47621675588f521b8"
+    },
+    {
+      "id": 53,
+      "text": "Вер.",
+      "bbox_pt": [
+        1650.36499,
+        1026.647949,
+        1660.497437,
+        1033.309326
+      ],
+      "baseline_mm": [
+        582.2120937771267,
+        363.7999301486545
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1963,
+      "bbox_px": [
+        4125,
+        2566,
+        4152,
+        2584
+      ],
+      "bbox_mm": [
+        582.212094,
+        362.178582,
+        585.786596,
+        364.528568
+      ],
+      "crop_bbox_px": [
+        4124,
+        2565,
+        4153,
+        2585
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-053.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "455a5ed304e8252bf5b3e88eaec942914a179d58df779a9be4c1ba044661f7c4"
+    },
+    {
+      "id": 54,
+      "text": "01",
+      "bbox_pt": [
+        1651.93396,
+        1048.03418,
+        1658.935059,
+        1057.38855
+      ],
+      "baseline_mm": [
+        582.765591430664,
+        371.99994642469613
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1964,
+      "bbox_px": [
+        4129,
+        2620,
+        4148,
+        2644
+      ],
+      "bbox_mm": [
+        582.765591,
+        369.723169,
+        585.235423,
+        373.023183
+      ],
+      "crop_bbox_px": [
+        4128,
+        2619,
+        4149,
+        2645
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-054.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "d37f01da66e2a2b14d5094c51d543877f0e314e9ae863d33ee5d18a4dd937a68"
+    },
+    {
+      "id": 55,
+      "text": "СПУРВ.0063",
+      "bbox_pt": [
+        1453.175049,
+        1038.649048,
+        1517.550171,
+        1053.38916
+      ],
+      "baseline_mm": [
+        512.6478644476996,
+        369.99993930392793
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1965,
+      "bbox_px": [
+        3632,
+        2596,
+        3794,
+        2634
+      ],
+      "bbox_mm": [
+        512.647864,
+        366.412303,
+        535.357977,
+        371.612287
+      ],
+      "crop_bbox_px": [
+        3631,
+        2595,
+        3795,
+        2635
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-055.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "cce5fd34d139d179c7c07cc5b60210b13a23df30ac11086c9251bec871ce0f5f"
+    },
+    {
+      "id": 56,
+      "text": "Планка с Т-образным пазом",
+      "bbox_pt": [
+        1356.949951,
+        1097.737061,
+        1500.341553,
+        1111.059937
+      ],
+      "baseline_mm": [
+        478.7017883300781,
+        390.4999369303385
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1966,
+      "bbox_px": [
+        3392,
+        2744,
+        3751,
+        2778
+      ],
+      "bbox_mm": [
+        478.701788,
+        387.257241,
+        529.287159,
+        391.957255
+      ],
+      "crop_bbox_px": [
+        3391,
+        2743,
+        3752,
+        2779
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-056.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "d4bf39fc62d18a858f212f6c5e3cb962cdf6927c0eb3dfd5c93cbdd50a2251ad"
+    },
+    {
+      "id": 57,
+      "text": "Сталь 45 ГОСТ 1050-2013",
+      "bbox_pt": [
+        1379.822998,
+        1153.942261,
+        1477.501343,
+        1163.863525
+      ],
+      "baseline_mm": [
+        486.7708909776475,
+        409.4999399820963
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1967,
+      "bbox_px": [
+        3449,
+        2884,
+        3694,
+        2910
+      ],
+      "bbox_mm": [
+        486.770891,
+        407.085186,
+        521.22964,
+        410.585188
+      ],
+      "crop_bbox_px": [
+        3448,
+        2883,
+        3695,
+        2911
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-057.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "714d13f3937204ca30957a42e6cc55b0f1e1438e2d52f7676f6287777842840a"
+    },
+    {
+      "id": 58,
+      "text": "Лит.",
+      "bbox_pt": [
+        1543.196045,
+        1068.688599,
+        1555.072388,
+        1075.633423
+      ],
+      "baseline_mm": [
+        544.4052714029947,
+        378.69992506239146
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1968,
+      "bbox_px": [
+        3857,
+        2671,
+        3888,
+        2690
+      ],
+      "bbox_mm": [
+        544.405271,
+        377.009589,
+        548.594981,
+        379.459569
+      ],
+      "crop_bbox_px": [
+        3856,
+        2670,
+        3889,
+        2691
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-058.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "c2af247d84717ff8e5442c467dc9bdf22f014dd002041df3c8a22bc3ca44cfb1"
+    },
+    {
+      "id": 59,
+      "text": "Масса",
+      "bbox_pt": [
+        1587.344971,
+        1068.688599,
+        1601.626099,
+        1075.633423
+      ],
+      "baseline_mm": [
+        559.9800313313801,
+        378.69992506239146
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1969,
+      "bbox_px": [
+        3968,
+        2671,
+        4005,
+        2690
+      ],
+      "bbox_mm": [
+        559.980031,
+        377.009589,
+        565.018096,
+        379.459569
+      ],
+      "crop_bbox_px": [
+        3967,
+        2670,
+        4006,
+        2691
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-059.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "abb9c9403074fb50c5f6cb44543b2074ae193afe32ce0baf7fb59d3f2358c69b"
+    },
+    {
+      "id": 60,
+      "text": "Масштаб",
+      "bbox_pt": [
+        1633.371948,
+        1068.688599,
+        1654.811401,
+        1075.633423
+      ],
+      "baseline_mm": [
+        576.2173261854383,
+        378.69992506239146
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1970,
+      "bbox_px": [
+        4083,
+        2671,
+        4138,
+        2690
+      ],
+      "bbox_mm": [
+        576.217326,
+        377.009589,
+        583.780689,
+        379.459569
+      ],
+      "crop_bbox_px": [
+        4082,
+        2670,
+        4139,
+        2691
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-060.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "9f8c5eef1116cad95911b97f1b78768e2d14c838ba7d1e503e036189767188fc"
+    },
+    {
+      "id": 61,
+      "text": "2:1",
+      "bbox_pt": [
+        1639.109009,
+        1098.275513,
+        1649.087769,
+        1108.763794
+      ],
+      "baseline_mm": [
+        578.2412336561414,
+        389.9999674479166
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1971,
+      "bbox_px": [
+        4097,
+        2745,
+        4123,
+        2772
+      ],
+      "bbox_mm": [
+        578.241234,
+        387.447195,
+        581.761518,
+        391.147227
+      ],
+      "crop_bbox_px": [
+        4096,
+        2744,
+        4124,
+        2773
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-061.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "9419b794003743755fc87727cb2d6176c38bdcbcea050a2cdcea081659a01462"
+    },
+    {
+      "id": 62,
+      "text": "0,968",
+      "bbox_pt": [
+        1584.92395,
+        1099.057861,
+        1604.058716,
+        1108.412231
+      ],
+      "baseline_mm": [
+        559.1259490966796,
+        389.9999674479166
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1972,
+      "bbox_px": [
+        3962,
+        2747,
+        4011,
+        2772
+      ],
+      "bbox_mm": [
+        559.125949,
+        387.72319,
+        565.876269,
+        391.023204
+      ],
+      "crop_bbox_px": [
+        3961,
+        2746,
+        4012,
+        2773
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-062.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "7100956245ebce7520c2040138e9a3040d0b17fc562dfc26798d014a5b4395ff"
+    },
+    {
+      "id": 63,
+      "text": "Лист  1",
+      "bbox_pt": [
+        1545.849976,
+        1125.283813,
+        1566.588501,
+        1132.370361
+      ],
+      "baseline_mm": [
+        545.341519165039,
+        398.69995320638014
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1973,
+      "bbox_px": [
+        3864,
+        2813,
+        3917,
+        2831
+      ],
+      "bbox_mm": [
+        545.341519,
+        396.975123,
+        552.65761,
+        399.4751
+      ],
+      "crop_bbox_px": [
+        3863,
+        2812,
+        3918,
+        2832
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-063.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "81de3bccb55a33b843d333aa4d7233193a312ea538111287a79fdd07dc3ffb69"
+    },
+    {
+      "id": 64,
+      "text": "Листов  1",
+      "bbox_pt": [
+        1613.881958,
+        1125.283813,
+        1640.282593,
+        1132.370361
+      ],
+      "baseline_mm": [
+        569.3416907416449,
+        398.69995320638014
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1974,
+      "bbox_px": [
+        4034,
+        2813,
+        4101,
+        2831
+      ],
+      "bbox_mm": [
+        569.341691,
+        396.975123,
+        578.655248,
+        399.4751
+      ],
+      "crop_bbox_px": [
+        4033,
+        2812,
+        4102,
+        2832
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-064.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "f359a5636bfffe43f4c4f19c5ba9ddaedffacf8fda519043ba744ada9fb9b1c6"
+    },
+    {
+      "id": 65,
+      "text": "Формат А2",
+      "bbox_pt": [
+        1604.362061,
+        1181.321899,
+        1632.803589,
+        1188.125
+      ],
+      "baseline_mm": [
+        565.9832824707031,
+        418.3999565972222
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1975,
+      "bbox_px": [
+        4010,
+        2953,
+        4083,
+        2971
+      ],
+      "bbox_mm": [
+        565.983282,
+        416.744115,
+        576.016822,
+        419.144097
+      ],
+      "crop_bbox_px": [
+        4009,
+        2952,
+        4084,
+        2972
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-065.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "1f11c8e599ede766b84ce4675880dee77414580f08ebf51c53f56ff49ac822cf"
+    },
+    {
+      "id": 66,
+      "text": "Перв. примен.",
+      "bbox_pt": [
+        28.940765,
+        429.30838,
+        35.885651,
+        466.443268
+      ],
+      "baseline_mm": [
+        11.899999035729302,
+        164.5508194817437
+      ],
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1978,
+      "bbox_px": [
+        72,
+        1073,
+        90,
+        1167
+      ],
+      "bbox_mm": [
+        10.209659,
+        151.450456,
+        12.65966,
+        164.550819
+      ],
+      "crop_bbox_px": [
+        71,
+        1072,
+        91,
+        1168
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-066.png",
+      "crop_rotation_deg": -90,
+      "crop_sha256": "dd2814c139bd4e68790f427b2680f043232d420525a5af8055babac5899fd314"
+    },
+    {
+      "id": 67,
+      "text": "Справ. №",
+      "bbox_pt": [
+        28.940796,
+        605.525269,
+        35.885681,
+        630.387634
+      ],
+      "baseline_mm": [
+        11.899999035729302,
+        222.3867487589518
+      ],
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1981,
+      "bbox_px": [
+        72,
+        1513,
+        90,
+        1576
+      ],
+      "bbox_mm": [
+        10.20967,
+        213.615859,
+        12.659671,
+        222.386749
+      ],
+      "crop_bbox_px": [
+        71,
+        1512,
+        91,
+        1577
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-067.png",
+      "crop_rotation_deg": -90,
+      "crop_sha256": "c629a20010fee6fcd9d05142807b2c860d97a6b2e591bdf789c5ae7c2255861c"
+    },
+    {
+      "id": 68,
+      "text": "Подп. и дата",
+      "bbox_pt": [
+        28.940796,
+        797.182861,
+        35.885681,
+        832.743164
+      ],
+      "baseline_mm": [
+        11.899999035729302,
+        293.7732828776041
+      ],
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1984,
+      "bbox_px": [
+        72,
+        1992,
+        90,
+        2082
+      ],
+      "bbox_mm": [
+        10.20967,
+        281.228398,
+        12.659671,
+        293.773283
+      ],
+      "crop_bbox_px": [
+        71,
+        1991,
+        91,
+        2083
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-068.png",
+      "crop_rotation_deg": -90,
+      "crop_sha256": "9d13ad53305840c9288caeeac285d186373494ed7169119a48d60ab23d6291fd"
+    },
+    {
+      "id": 69,
+      "text": "Инв. № дубл.",
+      "bbox_pt": [
+        28.940796,
+        882.245544,
+        35.885681,
+        917.762146
+      ],
+      "baseline_mm": [
+        11.899999035729302,
+        323.76609039306635
+      ],
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1987,
+      "bbox_px": [
+        72,
+        2205,
+        90,
+        2295
+      ],
+      "bbox_mm": [
+        10.20967,
+        311.236623,
+        12.659671,
+        323.76609
+      ],
+      "crop_bbox_px": [
+        71,
+        2204,
+        91,
+        2296
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-069.png",
+      "crop_rotation_deg": -90,
+      "crop_sha256": "8f8ed97b6ae6a004bc983d12da3a679c49beeb11211c1e3086bcdfc38a87eda3"
+    },
+    {
+      "id": 70,
+      "text": "Взам. инв. №",
+      "bbox_pt": [
+        28.940796,
+        952.59491,
+        35.885681,
+        989.145508
+      ],
+      "baseline_mm": [
+        11.899999035729302,
+        348.9485541449652
+      ],
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1990,
+      "bbox_px": [
+        72,
+        2381,
+        90,
+        2473
+      ],
+      "bbox_mm": [
+        10.20967,
+        336.054315,
+        12.659671,
+        348.948554
+      ],
+      "crop_bbox_px": [
+        71,
+        2380,
+        91,
+        2474
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-070.png",
+      "crop_rotation_deg": -90,
+      "crop_sha256": "2ba1f3ff50bd0dfbd9ddba6870bdadf58d7d4b39004d1e0116a339e5d83047c3"
+    },
+    {
+      "id": 71,
+      "text": "Подп. и дата",
+      "bbox_pt": [
+        28.940796,
+        1038.127686,
+        35.88562,
+        1073.687988
+      ],
+      "baseline_mm": [
+        11.899999035729302,
+        378.77326253255205
+      ],
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1993,
+      "bbox_px": [
+        72,
+        2595,
+        90,
+        2685
+      ],
+      "bbox_mm": [
+        10.20967,
+        366.228378,
+        12.659649,
+        378.773263
+      ],
+      "crop_bbox_px": [
+        71,
+        2594,
+        91,
+        2686
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-071.png",
+      "crop_rotation_deg": -90,
+      "crop_sha256": "4297d0ad79206ab4eb0057460ebb057111cdc689f662d1344d60fadd682ea10b"
+    },
+    {
+      "id": 72,
+      "text": "Инв. № подл.",
+      "bbox_pt": [
+        28.940796,
+        1122.830933,
+        35.88562,
+        1159.069946
+      ],
+      "baseline_mm": [
+        11.899999035729302,
+        408.8941199408637
+      ],
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1996,
+      "bbox_px": [
+        72,
+        2807,
+        90,
+        2898
+      ],
+      "bbox_mm": [
+        10.20967,
+        396.109801,
+        12.659649,
+        408.89412
+      ],
+      "crop_bbox_px": [
+        71,
+        2806,
+        91,
+        2899
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-072.png",
+      "crop_rotation_deg": -90,
+      "crop_sha256": "23706dd24b73aaaec03ed4158d06f3542dfda910c526c25e45d2f463cc95f344"
+    },
+    {
+      "id": 73,
+      "text": "СПУРВ.0063",
+      "bbox_pt": [
+        123.709595,
+        23.775631,
+        188.084824,
+        38.515789
+      ],
+      "baseline_mm": [
+        66.3521461062961,
+        9.999863349066839
+      ],
+      "direction": [
+        -1.0,
+        0.0
+      ],
+      "font": "osifont-italic",
+      "group": null,
+      "seqno": 1998,
+      "bbox_px": [
+        309,
+        59,
+        471,
+        97
+      ],
+      "bbox_mm": [
+        43.641996,
+        8.387514,
+        66.352146,
+        13.587514
+      ],
+      "crop_bbox_px": [
+        308,
+        58,
+        472,
+        98
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-073.png",
+      "crop_rotation_deg": 180,
+      "crop_sha256": "9ce1ec0ef52c1fe8f39253b087c0a6825cfe655cda04fcfc206007169cddda90"
+    }
+  ],
+  "arrow_tips": [
+    {
+      "id": 0,
+      "group": 0,
+      "tip_mm": [
+        61.999989,
+        24.999938
+      ],
+      "direction": [
+        -1.0,
+        0.0
+      ],
+      "bbox_pt": [
+        175.748001,
+        69.307007,
+        183.401596,
+        72.425049
+      ],
+      "seqno": 1753,
+      "bbox_px": [
+        439,
+        173,
+        459,
+        182
+      ],
+      "bbox_mm": [
+        61.999989,
+        24.449972,
+        64.700008,
+        25.549948
+      ],
+      "tip_px": [
+        439.370001,
+        177.164915
+      ]
+    },
+    {
+      "id": 1,
+      "group": 0,
+      "tip_mm": [
+        262.000007,
+        24.999938
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "bbox_pt": [
+        735.023621,
+        69.307007,
+        742.677185,
+        72.425049
+      ],
+      "seqno": 1754,
+      "bbox_px": [
+        1837,
+        173,
+        1857,
+        182
+      ],
+      "bbox_mm": [
+        259.299999,
+        24.449972,
+        262.000007,
+        25.549948
+      ],
+      "tip_px": [
+        1856.692963,
+        177.164915
+      ]
+    },
+    {
+      "id": 2,
+      "group": 1,
+      "tip_mm": [
+        37.999987,
+        40.000056
+      ],
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "bbox_pt": [
+        106.157501,
+        113.385986,
+        109.275597,
+        121.039062
+      ],
+      "seqno": 1759,
+      "bbox_px": [
+        265,
+        283,
+        274,
+        303
+      ],
+      "bbox_mm": [
+        37.450007,
+        40.000056,
+        38.550002,
+        42.699891
+      ],
+      "tip_px": [
+        269.291246,
+        283.464964
+      ]
+    },
+    {
+      "id": 3,
+      "group": 1,
+      "tip_mm": [
+        37.999987,
+        179.99993
+      ],
+      "direction": [
+        0.0,
+        1.0
+      ],
+      "bbox_pt": [
+        106.157501,
+        502.58252,
+        109.275597,
+        510.236023
+      ],
+      "seqno": 1760,
+      "bbox_px": [
+        265,
+        1256,
+        274,
+        1276
+      ],
+      "bbox_mm": [
+        37.450007,
+        177.299944,
+        38.550002,
+        179.99993
+      ],
+      "tip_px": [
+        269.291246,
+        1275.590055
+      ]
+    },
+    {
+      "id": 4,
+      "group": 2,
+      "tip_mm": [
+        61.999989,
+        191.999952
+      ],
+      "direction": [
+        -1.0,
+        0.0
+      ],
+      "bbox_pt": [
+        175.748001,
+        542.692749,
+        183.401596,
+        545.810852
+      ],
+      "seqno": 1765,
+      "bbox_px": [
+        439,
+        1356,
+        459,
+        1365
+      ],
+      "bbox_mm": [
+        61.999989,
+        191.449942,
+        64.700008,
+        192.549939
+      ],
+      "tip_px": [
+        439.370001,
+        1360.629581
+      ]
+    },
+    {
+      "id": 5,
+      "group": 2,
+      "tip_mm": [
+        102.000019,
+        191.999952
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "bbox_pt": [
+        281.480286,
+        542.692749,
+        289.133911,
+        545.810852
+      ],
+      "seqno": 1766,
+      "bbox_px": [
+        703,
+        1356,
+        723,
+        1365
+      ],
+      "bbox_mm": [
+        99.29999,
+        191.449942,
+        102.000019,
+        192.549939
+      ],
+      "tip_px": [
+        722.83478,
+        1360.629581
+      ]
+    },
+    {
+      "id": 6,
+      "group": 3,
+      "tip_mm": [
+        61.999989,
+        203.99993
+      ],
+      "direction": [
+        -1.0,
+        0.0
+      ],
+      "bbox_pt": [
+        175.748001,
+        576.708496,
+        183.401596,
+        579.826599
+      ],
+      "seqno": 1771,
+      "bbox_px": [
+        439,
+        1441,
+        459,
+        1450
+      ],
+      "bbox_mm": [
+        61.999989,
+        203.449942,
+        64.700008,
+        204.549939
+      ],
+      "tip_px": [
+        439.370001,
+        1445.668795
+      ]
+    },
+    {
+      "id": 7,
+      "group": 3,
+      "tip_mm": [
+        221.999994,
+        203.99993
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "bbox_pt": [
+        621.637817,
+        576.708496,
+        629.291321,
+        579.826599
+      ],
+      "seqno": 1772,
+      "bbox_px": [
+        1554,
+        1441,
+        1574,
+        1450
+      ],
+      "bbox_mm": [
+        219.300008,
+        203.449942,
+        221.999994,
+        204.549939
+      ],
+      "tip_px": [
+        1573.228304,
+        1445.668795
+      ]
+    },
+    {
+      "id": 8,
+      "group": 4,
+      "tip_mm": [
+        286.999988,
+        155.999931
+      ],
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "bbox_pt": [
+        811.984314,
+        442.204529,
+        815.102417,
+        449.858154
+      ],
+      "seqno": 1777,
+      "bbox_px": [
+        2029,
+        1105,
+        2038,
+        1125
+      ],
+      "bbox_mm": [
+        286.450022,
+        155.999931,
+        287.550019,
+        158.69996
+      ],
+      "tip_px": [
+        2033.858183,
+        1105.511322
+      ]
+    },
+    {
+      "id": 9,
+      "group": 4,
+      "tip_mm": [
+        286.999988,
+        179.99993
+      ],
+      "direction": [
+        0.0,
+        1.0
+      ],
+      "bbox_pt": [
+        811.984314,
+        502.58252,
+        815.102417,
+        510.236023
+      ],
+      "seqno": 1778,
+      "bbox_px": [
+        2029,
+        1256,
+        2038,
+        1276
+      ],
+      "bbox_mm": [
+        286.450022,
+        177.299944,
+        287.550019,
+        179.99993
+      ],
+      "tip_px": [
+        2033.858183,
+        1275.590055
+      ]
+    },
+    {
+      "id": 10,
+      "group": null,
+      "tip_mm": [
+        161.999995,
+        32.999881
+      ],
+      "direction": [
+        -1.0,
+        0.0
+      ],
+      "bbox_pt": [
+        459.212585,
+        91.984009,
+        466.866089,
+        95.102051
+      ],
+      "seqno": 1782,
+      "bbox_px": [
+        1148,
+        229,
+        1168,
+        238
+      ],
+      "bbox_mm": [
+        161.999995,
+        32.449914,
+        164.699981,
+        33.54989
+      ],
+      "tip_px": [
+        1148.031461,
+        233.857424
+      ]
+    },
+    {
+      "id": 11,
+      "group": null,
+      "tip_mm": [
+        161.999995,
+        184.999948
+      ],
+      "direction": [
+        -1.0,
+        0.0
+      ],
+      "bbox_pt": [
+        459.212585,
+        522.85022,
+        466.866089,
+        525.968323
+      ],
+      "seqno": 1786,
+      "bbox_px": [
+        1148,
+        1307,
+        1168,
+        1315
+      ],
+      "bbox_mm": [
+        161.999995,
+        184.449939,
+        164.699981,
+        185.549936
+      ],
+      "tip_px": [
+        1148.031461,
+        1311.023254
+      ]
+    },
+    {
+      "id": 12,
+      "group": null,
+      "tip_mm": [
+        54.999997,
+        155.999931
+      ],
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "bbox_pt": [
+        154.346497,
+        442.204529,
+        157.4646,
+        449.858154
+      ],
+      "seqno": 1790,
+      "bbox_px": [
+        385,
+        1105,
+        394,
+        1125
+      ],
+      "bbox_mm": [
+        54.450014,
+        155.999931,
+        55.550012,
+        158.69996
+      ],
+      "tip_px": [
+        389.763758,
+        1105.511322
+      ]
+    },
+    {
+      "id": 13,
+      "group": null,
+      "tip_mm": [
+        269.999992,
+        155.999931
+      ],
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "bbox_pt": [
+        763.795288,
+        442.204529,
+        766.913391,
+        449.858154
+      ],
+      "seqno": 1794,
+      "bbox_px": [
+        1909,
+        1105,
+        1918,
+        1125
+      ],
+      "bbox_mm": [
+        269.450004,
+        155.999931,
+        270.550002,
+        158.69996
+      ],
+      "tip_px": [
+        1913.38577,
+        1105.511322
+      ]
+    },
+    {
+      "id": 14,
+      "group": 5,
+      "tip_mm": [
+        357.500056,
+        43.000089
+      ],
+      "direction": [
+        -1.0,
+        0.0
+      ],
+      "bbox_pt": [
+        1013.385986,
+        120.331055,
+        1021.039001,
+        123.448975
+      ],
+      "seqno": 1802,
+      "bbox_px": [
+        2533,
+        300,
+        2553,
+        309
+      ],
+      "bbox_mm": [
+        357.500056,
+        42.450122,
+        360.19987,
+        43.550055
+      ],
+      "tip_px": [
+        2533.464964,
+        304.72504
+      ]
+    },
+    {
+      "id": 15,
+      "group": 5,
+      "tip_mm": [
+        435.000063,
+        43.000089
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "bbox_pt": [
+        1225.416992,
+        120.331055,
+        1233.071045,
+        123.448975
+      ],
+      "seqno": 1803,
+      "bbox_px": [
+        3063,
+        300,
+        3083,
+        309
+      ],
+      "bbox_mm": [
+        432.299883,
+        42.450122,
+        435.000063,
+        43.550055
+      ],
+      "tip_px": [
+        3082.677612,
+        304.72504
+      ]
+    },
+    {
+      "id": 16,
+      "group": 6,
+      "tip_mm": [
+        435.000063,
+        55.999941
+      ],
+      "direction": [
+        -1.0,
+        0.0
+      ],
+      "bbox_pt": [
+        1233.071045,
+        157.18103,
+        1240.723999,
+        160.299072
+      ],
+      "seqno": 1808,
+      "bbox_px": [
+        3082,
+        392,
+        3102,
+        401
+      ],
+      "bbox_mm": [
+        435.000063,
+        55.449975,
+        437.699855,
+        56.54995
+      ],
+      "tip_px": [
+        3082.677612,
+        396.849976
+      ]
+    },
+    {
+      "id": 17,
+      "group": 6,
+      "tip_mm": [
+        469.999822,
+        55.999941
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "bbox_pt": [
+        1324.630005,
+        157.18103,
+        1332.282959,
+        160.299072
+      ],
+      "seqno": 1809,
+      "bbox_px": [
+        3311,
+        392,
+        3331,
+        401
+      ],
+      "bbox_mm": [
+        467.30003,
+        55.449975,
+        469.999822,
+        56.54995
+      ],
+      "tip_px": [
+        3330.7074,
+        396.849976
+      ]
+    },
+    {
+      "id": 18,
+      "group": 7,
+      "tip_mm": [
+        357.500056,
+        177.999923
+      ],
+      "direction": [
+        -1.0,
+        0.0
+      ],
+      "bbox_pt": [
+        1013.385986,
+        503.007751,
+        1021.039001,
+        506.125854
+      ],
+      "seqno": 1815,
+      "bbox_px": [
+        2533,
+        1257,
+        2553,
+        1266
+      ],
+      "bbox_mm": [
+        357.500056,
+        177.449957,
+        360.19987,
+        178.549954
+      ],
+      "tip_px": [
+        2533.464964,
+        1261.416777
+      ]
+    },
+    {
+      "id": 19,
+      "group": 7,
+      "tip_mm": [
+        419.999945,
+        177.999923
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "bbox_pt": [
+        1182.897949,
+        503.007751,
+        1190.551025,
+        506.125854
+      ],
+      "seqno": 1816,
+      "bbox_px": [
+        2957,
+        1257,
+        2977,
+        1266
+      ],
+      "bbox_mm": [
+        417.30011,
+        177.449957,
+        419.999945,
+        178.549954
+      ],
+      "tip_px": [
+        2976.377563,
+        1261.416777
+      ]
+    },
+    {
+      "id": 20,
+      "group": 8,
+      "tip_mm": [
+        419.999945,
+        165.999945
+      ],
+      "direction": [
+        -1.0,
+        0.0
+      ],
+      "bbox_pt": [
+        1190.551025,
+        468.991943,
+        1198.204956,
+        472.110107
+      ],
+      "seqno": 1821,
+      "bbox_px": [
+        2976,
+        1172,
+        2996,
+        1181
+      ],
+      "bbox_mm": [
+        419.999945,
+        165.449936,
+        422.700082,
+        166.549955
+      ],
+      "tip_px": [
+        2976.377563,
+        1176.377563
+      ]
+    },
+    {
+      "id": 21,
+      "group": 8,
+      "tip_mm": [
+        495.000148,
+        165.999945
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "bbox_pt": [
+        1395.495972,
+        468.991943,
+        1403.150024,
+        472.110107
+      ],
+      "seqno": 1822,
+      "bbox_px": [
+        3488,
+        1172,
+        3508,
+        1181
+      ],
+      "bbox_mm": [
+        492.299968,
+        165.449936,
+        495.000148,
+        166.549955
+      ],
+      "tip_px": [
+        3507.875065,
+        1176.377563
+      ]
+    },
+    {
+      "id": 22,
+      "group": 9,
+      "tip_mm": [
+        339.999983,
+        94.999951
+      ],
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "bbox_pt": [
+        962.22052,
+        269.291199,
+        965.338623,
+        276.944702
+      ],
+      "seqno": 1827,
+      "bbox_px": [
+        2405,
+        673,
+        2414,
+        693
+      ],
+      "bbox_mm": [
+        339.450017,
+        94.999951,
+        340.550014,
+        97.699937
+      ],
+      "tip_px": [
+        2409.448698,
+        673.227999
+      ]
+    },
+    {
+      "id": 23,
+      "group": 9,
+      "tip_mm": [
+        339.999983,
+        154.999949
+      ],
+      "direction": [
+        0.0,
+        1.0
+      ],
+      "bbox_pt": [
+        962.22052,
+        431.716431,
+        965.338623,
+        439.369934
+      ],
+      "seqno": 1828,
+      "bbox_px": [
+        2405,
+        1079,
+        2414,
+        1099
+      ],
+      "bbox_mm": [
+        339.450017,
+        152.299963,
+        340.550014,
+        154.999949
+      ],
+      "tip_px": [
+        2409.448698,
+        1098.424835
+      ]
+    },
+    {
+      "id": 24,
+      "group": 10,
+      "tip_mm": [
+        551.999855,
+        94.999951
+      ],
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "bbox_pt": [
+        1563.165039,
+        269.291199,
+        1566.282959,
+        276.944702
+      ],
+      "seqno": 1833,
+      "bbox_px": [
+        3907,
+        673,
+        3916,
+        693
+      ],
+      "bbox_mm": [
+        551.449889,
+        94.999951,
+        552.549822,
+        97.699937
+      ],
+      "tip_px": [
+        3911.809996,
+        673.227999
+      ]
+    },
+    {
+      "id": 25,
+      "group": 10,
+      "tip_mm": [
+        551.999855,
+        114.999957
+      ],
+      "direction": [
+        0.0,
+        1.0
+      ],
+      "bbox_pt": [
+        1563.165039,
+        318.330505,
+        1566.282959,
+        325.984131
+      ],
+      "seqno": 1834,
+      "bbox_px": [
+        3907,
+        795,
+        3916,
+        815
+      ],
+      "bbox_mm": [
+        551.449889,
+        112.299928,
+        552.549822,
+        114.999957
+      ],
+      "tip_px": [
+        3911.809996,
+        814.960325
+      ]
+    },
+    {
+      "id": 26,
+      "group": 11,
+      "tip_mm": [
+        551.999855,
+        139.999939
+      ],
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "bbox_pt": [
+        1563.165039,
+        396.85022,
+        1566.282959,
+        404.503845
+      ],
+      "seqno": 1839,
+      "bbox_px": [
+        3907,
+        992,
+        3916,
+        1012
+      ],
+      "bbox_mm": [
+        551.449889,
+        139.999939,
+        552.549822,
+        142.699968
+      ],
+      "tip_px": [
+        3911.809996,
+        992.125552
+      ]
+    },
+    {
+      "id": 27,
+      "group": 11,
+      "tip_mm": [
+        551.999855,
+        154.999949
+      ],
+      "direction": [
+        0.0,
+        1.0
+      ],
+      "bbox_pt": [
+        1563.165039,
+        431.716431,
+        1566.282959,
+        439.369934
+      ],
+      "seqno": 1840,
+      "bbox_px": [
+        3907,
+        1079,
+        3916,
+        1099
+      ],
+      "bbox_mm": [
+        551.449889,
+        152.299963,
+        552.549822,
+        154.999949
+      ],
+      "tip_px": [
+        3911.809996,
+        1098.424835
+      ]
+    },
+    {
+      "id": 28,
+      "group": 12,
+      "tip_mm": [
+        434.374907,
+        95.624934
+      ],
+      "direction": [
+        0.835995,
+        0.548737
+      ],
+      "bbox_pt": [
+        1224.045044,
+        265.559753,
+        1231.29895,
+        271.062805
+      ],
+      "seqno": 1844,
+      "bbox_px": [
+        3060,
+        663,
+        3079,
+        678
+      ],
+      "bbox_mm": [
+        431.815891,
+        93.68358,
+        434.374907,
+        95.624934
+      ],
+      "tip_px": [
+        3078.247372,
+        677.657013
+      ]
+    },
+    {
+      "id": 29,
+      "group": 15,
+      "tip_mm": [
+        363.500121,
+        229.999936
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "bbox_pt": [
+        1022.73999,
+        650.409302,
+        1030.394043,
+        653.527405
+      ],
+      "seqno": 1875,
+      "bbox_px": [
+        2556,
+        1626,
+        2576,
+        1634
+      ],
+      "bbox_mm": [
+        360.799941,
+        229.449948,
+        363.500121,
+        230.549946
+      ],
+      "tip_px": [
+        2575.985109,
+        1629.920806
+      ]
+    },
+    {
+      "id": 30,
+      "group": 15,
+      "tip_mm": [
+        380.500117,
+        229.999936
+      ],
+      "direction": [
+        -1.0,
+        0.0
+      ],
+      "bbox_pt": [
+        1078.583008,
+        650.409302,
+        1086.235962,
+        653.527405
+      ],
+      "seqno": 1876,
+      "bbox_px": [
+        2696,
+        1626,
+        2716,
+        1634
+      ],
+      "bbox_mm": [
+        380.500117,
+        229.449948,
+        383.199909,
+        230.549946
+      ],
+      "tip_px": [
+        2696.457522,
+        1629.920806
+      ]
+    },
+    {
+      "id": 31,
+      "group": 16,
+      "tip_mm": [
+        478.000152,
+        294.999952
+      ],
+      "direction": [
+        -1.0,
+        0.0
+      ],
+      "bbox_pt": [
+        1354.96106,
+        834.661255,
+        1362.614014,
+        837.779297
+      ],
+      "seqno": 1882,
+      "bbox_px": [
+        3387,
+        2086,
+        3407,
+        2095
+      ],
+      "bbox_mm": [
+        478.000152,
+        294.449943,
+        480.699944,
+        295.549919
+      ],
+      "tip_px": [
+        3387.402652,
+        2090.550841
+      ]
+    },
+    {
+      "id": 32,
+      "group": 16,
+      "tip_mm": [
+        506.000122,
+        294.999952
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "bbox_pt": [
+        1426.677002,
+        834.661255,
+        1434.331055,
+        837.779297
+      ],
+      "seqno": 1883,
+      "bbox_px": [
+        3566,
+        2086,
+        3586,
+        2095
+      ],
+      "bbox_mm": [
+        503.299942,
+        294.449943,
+        506.000122,
+        295.549919
+      ],
+      "tip_px": [
+        3585.827636,
+        2090.550841
+      ]
+    },
+    {
+      "id": 33,
+      "group": 17,
+      "tip_mm": [
+        554.000121,
+        270.999953
+      ],
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "bbox_pt": [
+        1568.834961,
+        768.188843,
+        1571.953003,
+        775.842285
+      ],
+      "seqno": 1889,
+      "bbox_px": [
+        3922,
+        1920,
+        3930,
+        1940
+      ],
+      "bbox_mm": [
+        553.450111,
+        270.999953,
+        554.550087,
+        273.699917
+      ],
+      "tip_px": [
+        3925.985109,
+        1920.472108
+      ]
+    },
+    {
+      "id": 34,
+      "group": 17,
+      "tip_mm": [
+        554.000121,
+        278.99996
+      ],
+      "direction": [
+        0.0,
+        1.0
+      ],
+      "bbox_pt": [
+        1568.834961,
+        783.212402,
+        1571.953003,
+        790.866028
+      ],
+      "seqno": 1890,
+      "bbox_px": [
+        3922,
+        1958,
+        3930,
+        1978
+      ],
+      "bbox_mm": [
+        553.450111,
+        276.299931,
+        554.550087,
+        278.99996
+      ],
+      "tip_px": [
+        3925.985109,
+        1977.165071
+      ]
+    },
+    {
+      "id": 35,
+      "group": null,
+      "tip_mm": [
+        438.000052,
+        286.999924
+      ],
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "bbox_pt": [
+        1240.015991,
+        813.543091,
+        1243.134033,
+        821.196716
+      ],
+      "seqno": 1894,
+      "bbox_px": [
+        3100,
+        2033,
+        3108,
+        2053
+      ],
+      "bbox_mm": [
+        437.450086,
+        286.999924,
+        438.550062,
+        289.699953
+      ],
+      "tip_px": [
+        3103.937376,
+        2033.857729
+      ]
+    },
+    {
+      "id": 36,
+      "group": null,
+      "tip_mm": [
+        522.000007,
+        94.999951
+      ],
+      "direction": [
+        -0.289005,
+        0.957328
+      ],
+      "bbox_pt": [
+        1479.685059,
+        261.513611,
+        1483.389038,
+        269.291199
+      ],
+      "seqno": 1909,
+      "bbox_px": [
+        3699,
+        653,
+        3709,
+        674
+      ],
+      "bbox_mm": [
+        522.000007,
+        92.25619,
+        523.306688,
+        94.999951
+      ],
+      "tip_px": [
+        3699.212648,
+        673.227999
+      ]
+    }
+  ],
+  "counts": {
+    "objects": 70,
+    "ocr_spans": 74,
+    "ocr_eligible": 74,
+    "ocr_overlapping": 0,
+    "structured_ocr_groups": 4,
+    "arrows": 37,
+    "yolo_rows": 107
+  }
+}

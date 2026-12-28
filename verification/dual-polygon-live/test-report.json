@@ -1,0 +1,300 @@
+{
+  "positive": [
+    {
+      "geometry": {
+        "faces": 55,
+        "wall_and_relief_witnesses": 504,
+        "volume_mm3": 244457.5996282866,
+        "sections": [
+          2,
+          2,
+          2
+        ]
+      },
+      "native_contour_segments": [
+        1224,
+        1212,
+        74,
+        1196,
+        1196
+      ],
+      "full_cut_rear_raster": 155,
+      "hatch": [
+        {
+          "counts": [
+            569,
+            447
+          ],
+          "ratios": [
+            0.1827768014059754,
+            1.0
+          ]
+        },
+        {
+          "counts": [
+            308,
+            1020
+          ],
+          "ratios": [
+            0.08116883116883117,
+            1.0
+          ]
+        },
+        {
+          "counts": [
+            336,
+            982
+          ],
+          "ratios": [
+            0.08928571428571429,
+            1.0
+          ]
+        }
+      ],
+      "local_roughness_crops": 4,
+      "addressed_nominal_text": 24,
+      "auxiliary": {
+        "status": "CHECKED_SELECTED_GRAPH19_26",
+        "paper_mm": [
+          841,
+          594
+        ],
+        "full_designation": "СПУРВ.LIVE.01",
+        "graph26_direction": [
+          -1,
+          0
+        ],
+        "field26_width_mode": "digital",
+        "register_cells": 7,
+        "register_gap_mm": 22,
+        "ink_glyph_witnesses": 95,
+        "ink_line_witnesses": 351,
+        "pdf_sha256": "fb04aaeacc90f909862e019d56ee6b0437a361fc06f2897369a85f42b81eae3b",
+        "manufacturing_release_allowed": false,
+        "complete_normative_review": false,
+        "scope": "selected physical graph19–26 address and visible ink only; not full glyph/manual/normative review"
+      },
+      "glyph": {
+        "pdf_sha256": "fb04aaeacc90f909862e019d56ee6b0437a361fc06f2897369a85f42b81eae3b",
+        "scope": "source-separated flat vector page; candidate intersections require contextual review",
+        "state": "NO_SELECTED_INK_OVERLAP",
+        "dpi": 600,
+        "all_text_runs": 107,
+        "findings": [],
+        "manufacturing_release_allowed": false
+      },
+      "pdf_sha256": "fb04aaeacc90f909862e019d56ee6b0437a361fc06f2897369a85f42b81eae3b",
+      "step_sha256": "b6f59e68c21c0fff4cef59c700d3cb3eae5286437529c2a233be11b2a8c4919d",
+      "manufacturing_release_allowed": false,
+      "counts_toward_target": false
+    },
+    {
+      "geometry": {
+        "faces": 54,
+        "wall_and_relief_witnesses": 495,
+        "volume_mm3": 257290.04323148896,
+        "sections": [
+          2,
+          2,
+          2
+        ]
+      },
+      "native_contour_segments": [
+        1242,
+        1228,
+        68,
+        1210,
+        1217
+      ],
+      "full_cut_rear_raster": 154,
+      "hatch": [
+        {
+          "counts": [
+            609,
+            478
+          ],
+          "ratios": [
+            0.03284072249589491,
+            1.0
+          ]
+        },
+        {
+          "counts": [
+            343,
+            1069
+          ],
+          "ratios": [
+            0.0058309037900874635,
+            1.0
+          ]
+        },
+        {
+          "counts": [
+            377,
+            1009
+          ],
+          "ratios": [
+            0.002652519893899204,
+            1.0
+          ]
+        }
+      ],
+      "local_roughness_crops": 2,
+      "addressed_nominal_text": 24,
+      "auxiliary": {
+        "status": "CHECKED_SELECTED_GRAPH19_26",
+        "paper_mm": [
+          841,
+          594
+        ],
+        "full_designation": "СПУРВ.LIVE.02",
+        "graph26_direction": [
+          -1,
+          0
+        ],
+        "field26_width_mode": "digital",
+        "register_cells": 7,
+        "register_gap_mm": 22,
+        "ink_glyph_witnesses": 95,
+        "ink_line_witnesses": 351,
+        "pdf_sha256": "39c663a1f7a73cc8939ce9036cd92ba369ad9805982582269d6815a44b3c75a1",
+        "manufacturing_release_allowed": false,
+        "complete_normative_review": false,
+        "scope": "selected physical graph19–26 address and visible ink only; not full glyph/manual/normative review"
+      },
+      "glyph": {
+        "pdf_sha256": "39c663a1f7a73cc8939ce9036cd92ba369ad9805982582269d6815a44b3c75a1",
+        "scope": "source-separated flat vector page; candidate intersections require contextual review",
+        "state": "NO_SELECTED_INK_OVERLAP",
+        "dpi": 600,
+        "all_text_runs": 102,
+        "findings": [],
+        "manufacturing_release_allowed": false
+      },
+      "pdf_sha256": "39c663a1f7a73cc8939ce9036cd92ba369ad9805982582269d6815a44b3c75a1",
+      "step_sha256": "249f28aedae70c64fa31371ca2da61744a8b7752732984c5c059a2821fc74fed",
+      "manufacturing_release_allowed": false,
+      "counts_toward_target": false
+    }
+  ],
+  "negative": [
+    {
+      "mutation": "release",
+      "rejection": "release/material"
+    },
+    {
+      "mutation": "unknown material",
+      "rejection": "release/material"
+    },
+    {
+      "mutation": "normative engagement",
+      "rejection": "functional scope"
+    },
+    {
+      "mutation": "wrong orientation",
+      "rejection": "orientation"
+    },
+    {
+      "mutation": "missing nominal",
+      "rejection": "nominal/deviation completeness"
+    },
+    {
+      "mutation": "missing deviation",
+      "rejection": "nominal/deviation completeness"
+    },
+    {
+      "mutation": "negative dev",
+      "rejection": "deviation A_phase"
+    },
+    {
+      "mutation": "nan diameter",
+      "rejection": "bounded nominal outer_diameter"
+    },
+    {
+      "mutation": "count fractional",
+      "rejection": "integer count"
+    },
+    {
+      "mutation": "count outside",
+      "rejection": "bounded nominal B_count"
+    },
+    {
+      "mutation": "wall out of range",
+      "rejection": "bounded nominal flat_x"
+    },
+    {
+      "mutation": "station out of range",
+      "rejection": "bounded nominal A_end"
+    },
+    {
+      "mutation": "phase outside bounded",
+      "rejection": "bounded nominal A_phase"
+    },
+    {
+      "mutation": "missing roughness",
+      "rejection": "roughness scope completeness"
+    },
+    {
+      "mutation": "unknown parameter",
+      "rejection": "explicit roughness belt_A"
+    },
+    {
+      "mutation": "unconfirmed process",
+      "rejection": "explicit roughness belt_A"
+    },
+    {
+      "mutation": "missing roughness source",
+      "rejection": "roughness authority belt_A"
+    },
+    {
+      "mutation": "roughness zero",
+      "rejection": "explicit roughness belt_B"
+    },
+    {
+      "mutation": "general conflicts with unregulated",
+      "rejection": "general conflicts with unregulated"
+    },
+    {
+      "mutation": "missing roughness reason",
+      "rejection": "explicit unregulated belt_B"
+    },
+    {
+      "mutation": "missing STEP binding",
+      "rejection": "STEP binding"
+    },
+    {
+      "mutation": "real STEP A_phase",
+      "rejection": "actual addressed profile plane"
+    },
+    {
+      "mutation": "real STEP B_phase",
+      "rejection": "actual addressed profile plane"
+    },
+    {
+      "mutation": "real STEP A_inner_r",
+      "rejection": "independent analytical volume"
+    },
+    {
+      "mutation": "unbound wrong STEP digest",
+      "rejection": "STEP revision hash"
+    },
+    {
+      "mutation": "actual PDF mask roughness shelf",
+      "rejection": "actual shelf crop collision relief"
+    },
+    {
+      "mutation": "actual PDF mask section hatch",
+      "rejection": "actual hatch material/void distinction"
+    },
+    {
+      "mutation": "actual PDF mask rear cut",
+      "rejection": "actual full cut rear-only ink"
+    },
+    {
+      "mutation": "actual PDF mask table",
+      "rejection": "canonical PDF replay mismatch"
+    }
+  ],
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false
+}

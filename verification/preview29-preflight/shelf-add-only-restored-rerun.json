@@ -1,0 +1,102 @@
+{
+  "positive_cases": 4,
+  "actual_pdf_negatives": 55,
+  "authority_negatives": 29,
+  "same_text_multiset_rejected": [
+    "wrong_tip",
+    "off_surface_tip",
+    "tip_on_other_surface",
+    "wrong_elbow",
+    "anchor_shift",
+    "floating_V",
+    "V_below_shelf",
+    "merged_stroke",
+    "tilted_shelf",
+    "short_shelf",
+    "shelf_wrong_width",
+    "no_lower_shelf",
+    "duplicated_shelf",
+    "no_shaft",
+    "arrow_missing",
+    "arrow_reversed",
+    "arrow_wrong_tip",
+    "extra_crossing",
+    "extra_vertical_crossing",
+    "extra_coincident_leg",
+    "method_swap",
+    "missing_bar",
+    "bar_wrong_height",
+    "missing_ring",
+    "ring_detached",
+    "ring_big",
+    "wrong_angle",
+    "wrong_h",
+    "wrong_H",
+    "thin_symbol",
+    "missing_shelf",
+    "range_inverted",
+    "range_same_line",
+    "extra_bar",
+    "wrong_symbol_scale",
+    "missing_hatch",
+    "swap_local_addresses",
+    "swap_parameters",
+    "masked_arrow_fill",
+    "masked_baseline",
+    "masked_upper_shelf",
+    "masked_lower_leg",
+    "masked_circle",
+    "masked_closure",
+    "masked_parameter",
+    "general_wrong_location",
+    "general_scale",
+    "general_on_leader",
+    "bracket_missing",
+    "extra_bracket",
+    "uniform_extra_bracket"
+  ],
+  "masks": [
+    {
+      "mutation": "masked_arrow_fill",
+      "rejection": "masked/erased physical roughness or arrow stroke: S1:arrow-fill",
+      "mutated_pdf_sha256": "3736b4ffd266013fe0359ec21013fffc9b64852333f24915e49f1c3a9e0733d6",
+      "retained_file": "negative/masked_arrow_fill.pdf"
+    },
+    {
+      "mutation": "masked_baseline",
+      "rejection": "masked/erased physical roughness or arrow stroke: S1:leader-baseline",
+      "mutated_pdf_sha256": "fea2c553a5fe7eb8c1cfb11e9f88c2cf483cf2d283492781b95459ffabb34012",
+      "retained_file": "negative/masked_baseline.pdf"
+    },
+    {
+      "mutation": "masked_upper_shelf",
+      "rejection": "masked/erased physical roughness or arrow stroke: S1:shelf",
+      "mutated_pdf_sha256": "223afd63b2034f65efa568b7341a9476e3981bcc0f544847282495a5cc7e3321",
+      "retained_file": "negative/masked_upper_shelf.pdf"
+    },
+    {
+      "mutation": "masked_lower_leg",
+      "rejection": "masked/erased physical roughness or arrow stroke: S1:short",
+      "mutated_pdf_sha256": "80fb64f3b486abfd7e41e57dab89c75c08051538ed815263a257ee4ece1a9876",
+      "retained_file": "negative/masked_lower_leg.pdf"
+    },
+    {
+      "mutation": "masked_circle",
+      "rejection": "masked/erased physical roughness or arrow stroke: S5:ring",
+      "mutated_pdf_sha256": "b909c25ae739913ee67d6c579775d354278076c6c3a78bbdad7ed471d00afe80",
+      "retained_file": "negative/masked_circle.pdf"
+    },
+    {
+      "mutation": "masked_closure",
+      "rejection": "masked/erased physical roughness or arrow stroke: S3:closure-at-h",
+      "mutated_pdf_sha256": "ef0377f1ba5a3cc4d16a8458a4ab6ac5eef09d62d2a2630e629a8e7c9c538d74",
+      "retained_file": "negative/masked_closure.pdf"
+    },
+    {
+      "mutation": "masked_parameter",
+      "rejection": "masked/erased glyph ink",
+      "mutated_pdf_sha256": "c707afb3087d605b1222090b4a2d6717598550c3af7d8934a5c8569b143edb6b",
+      "retained_file": "negative/masked_parameter.pdf"
+    }
+  ]
+}
