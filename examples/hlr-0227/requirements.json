@@ -1,0 +1,28 @@
+{
+  "designation":"СПУРВ.0227",
+  "drawing_designation":"СПУРВ.0227 СБ",
+  "revision":"01",
+  "name":"Опора образца",
+  "source":"Авторская учебная гражданская сборка измерительной оснастки; номинальное статическое расположение.",
+  "manufacturing_release_allowed":false,
+  "parts":[
+    {"position":1,"designation":"СПУРВ.0227.001","name":"Плита","quantity":1,"occurrences":["P1_BASE"]},
+    {"position":2,"designation":"СПУРВ.0227.002","name":"Проставка","quantity":2,"occurrences":["P2_PAD_L","P2_PAD_R"]},
+    {"position":3,"designation":"СПУРВ.0227.003","name":"Стойка левая","quantity":1,"occurrences":["P3_POST_L"]},
+    {"position":4,"designation":"СПУРВ.0227.004","name":"Стойка правая","quantity":1,"occurrences":["P4_POST_R"]},
+    {"position":5,"designation":"СПУРВ.0227.005","name":"Планка","quantity":1,"occurrences":["P5_BRIDGE"]},
+    {"position":6,"designation":"СПУРВ.0227.006","name":"Штифт условный","quantity":4,"occurrences":["P6_PIN_L1","P6_PIN_L2","P6_PIN_R1","P6_PIN_R2"]}
+  ],
+  "base":{"dimensions_mm":[120,72,12],"mount_centres":[[10,10],[110,10],[10,62],[110,62]],"through_d":8,"counterbore_d":14,"counterbore_depth":4,"window":[40,20,40,32]},
+  "pin_centres":[[28,28],[28,44],[93,28],[93,44]],
+  "pin_nominal_d":5,
+  "pin_bore_d":5.4,
+  "pin_length":16,
+  "section_A":{"axis":"Y","coord":28,"observer":-1},
+  "section_B":{"axis":"X","coord":93,"observer":1},
+  "reference_dimensions_mm":{"length":120,"width":72,"height":60},
+  "mount_tolerance_authority":null,
+  "fit_authority":null,
+  "mass_material_authority":null,
+  "release_blockers":["Материал, масса, посадки и функциональные требования не утверждены.","Деталировочные чертежи отсутствуют. Условные штифты не стандартные изделия.","Не подтверждены нагрузка, способ закрепления, технологичность и порядок сборки.","Нативный КОМПАС/CDW и независимый нормоконтроль не подтверждены."]
+}

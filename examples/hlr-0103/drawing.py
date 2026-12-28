@@ -8,7 +8,7 @@ from form1_layout import form1
 from form1_mass import check_mass
 def F(p):return(50+4*p[1],130-4*p[0])
 def T(p):return(487+4*p[0],130-4*p[1])
-def A(p):return(475+4*p[0],277-4*p[1])
+def A(p):return(475+2*p[0],277-2*p[1])
 def D(p):return(175+10*(p[1]-33.5),276-10*(p[0]-10.25))
 def ordinary_end(row):return len(row)>4 and all(abs(math.hypot(*p)-10.5)<1e-4 for p in row)
 def outline(s,g,fn,suppress_end=False,mutation=None):
@@ -25,7 +25,7 @@ def outline_local(s,g,fn,center,radius):
             if disc<0:continue
             root=math.sqrt(max(0,disc));lo=max(0,(-B-root)/(2*A));hi=min(1,(-B+root)/(2*A))
             if hi-lo>1e-9:s.line(fn((a[0]+lo*dx,a[1]+lo*dy)),fn((a[0]+hi*dx,a[1]+hi*dy)),.6)
-def cut(s,g,fn,wrong=False):
+def cut(s,g,fn,wrong=False,removed=False):
     loops=closed_loops(g['section']);path=s.c.beginPath()
     for row in loops:
         p=[fn(q) for q in row];path.moveTo(*s.p(*p[0]))
@@ -39,8 +39,10 @@ def cut(s,g,fn,wrong=False):
     s.c.saveState();s.c.clipPath(path,stroke=0,fill=0,fillMode=0)
     for k in range(0,1015,4):s.line((k,0),(k-420,420),.22)
     s.c.restoreState()
-    for row in loops:
-        for a,b in zip(row,row[1:]):s.line(fn(a),fn(b),.6)
+    if removed:
+        for row in loops:
+            for a,b in zip(row,row[1:]):s.line(fn(a),fn(b),.6)
+    else:outline(s,g['full'],fn)
 def mass_contract(s):
     return {'designation':R['designation'],'revision':R['revision'],'stage':'prototype','drawing_kind':'part','source':'calculated','context_ref':'Авторское учебное задание СПУРВ.0103','volume_ref':'STEP, мм³','density_ref':'Учебное значение 7850 кг/м³','volume_mm3':f'{s.Volume(1e-10):.6f}','density_kg_m3':str(R['density_kg_m3']),'display_unit':'кг','decimal_places':3}
 def cut_mark(s,x,y,t,direction):
@@ -55,7 +57,7 @@ def frame(s,mutation=None):
 def render(step,pdf,mutation=None):
     solid=cq.importers.importStep(str(step)).val();f,t,a=views(solid);s=S(pdf);s.c.setTitle('СПУРВ.0103 - Винт регулировочный')
     s.rect(20,5,589,415,.6)
-    outline(s,f,F);outline(s,t,T,suppress_end=True,mutation=mutation);cut(s,a,A,wrong=mutation=='wrong_hatch')
+    outline(s,f,F);outline(s,t,T,suppress_end=True,mutation=mutation);cut(s,a,A,wrong=mutation=='wrong_hatch',removed=mutation=='removed_A')
     # Thread convention; graphic minor radius 46.4 mm on sheet, no inferred actual root.
     if mutation!='missing_thread':
         y0,y1=(83.6,176.4) if mutation!='wrong_thread_offset' else (85.6,174.4)
@@ -85,8 +87,8 @@ def render(step,pdf,mutation=None):
     s.dtext(322,70.5,'⌀5',dev=('+0,1','') if mutation!='wrong_hole_tol' else ('+0,2',''))
     s.hd(358,386,215,140,158,'7±0,1' if mutation!='wrong_hole_offset' else '8±0,1')
     for yy in (88,174):cut_mark(s,358,yy,'А',1 if mutation=='wrong_cut_direction' else -1)
-    s.text(475,237,'А-А',4 if mutation=='small_label' else 7)
-    s.center((439,277),(511,277),anchors=[(475,277)]);s.center((475,241),(475,313),anchors=[(475,277)])
+    s.text(467,237,'А-А',4 if mutation=='small_label' else 7);s.text(489,237,'(2:1)' if mutation!='wrong_cut_scale' else '(4:1)',3.5)
+    s.center((439,277),(511,277),anchors=[(475,277)]);s.center((475,240),(475,314),anchors=[(475,277)])
     # Thread end view shows actual hex and conditional 3/4 minor arc.
     s.center((412,130),(562,130),anchors=[(487,130)]);s.center((487,56),(487,204),anchors=[(487,130)])
     s.hd(427,547,220,130+4*15/math.sqrt(3),130+4*15/math.sqrt(3),'S30±0,1')

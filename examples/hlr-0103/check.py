@@ -75,7 +75,7 @@ def check_pdf(path,s,geo):
               ((28,119,35,141),'M24×2-6g'),((177,118,184,142),'⌀20,5±0,05'),((268,118,276,142),'⌀20h6(-0,013)'),((398,120,405,140),'⌀16±0,05'),
               ((72,58,96,66),'1,5±0,1×45°'),((394,70,414,78),'1±0,1×45°'),((314,65,329,73),'⌀5+0,1'),((365,208,379,216),'7±0,1'),((477,213,497,221),'S30±0,1'),((167,226,183,234),'3±0,05'),((95,288,129,296),'2скр.R0,4±0,05')]
         for box,v in data:assert txt(box)==v,('addressed size',box,txt(box),v)
-        assert all(q in norm for q in ['А-А','Б(10:1)','Резьбаправая,однозаходная.Массапоусловноймоделибезвитков.','Проточканестандартная;Ra3,2-проточкаиотверстие.','Ra1,6','Ra6,3','прочностиирабочаянагрузканеподтверждены.','Учебноезадание.Недляпроизводства.']),'explicit special profile, no production'
+        assert all(q in norm for q in ['А-А(2:1)','Б(10:1)','Резьбаправая,однозаходная.Массапоусловноймоделибезвитков.','Проточканестандартная;Ra3,2-проточкаиотверстие.','Ra1,6','Ra6,3','прочностиирабочаянагрузканеподтверждены.','Учебноезадание.Недляпроизводства.']),'explicit special profile, no production'
         stack=[check_unilateral(p,nom,q,v,di,upper=upper) for nom,q,v,di,upper in [('⌀20h6',(273.2,140.8),'(-0,013)',(0,-1),False),('⌀5',(316.6,70.5),'+0,1',(1,0),True)]]
         paths=p.get_drawings();thick=[];thin=[];arrows=[]
         for dr in paths:
@@ -111,6 +111,7 @@ def check_pdf(path,s,geo):
         spans=[v for b in p.get_text('dict')['blocks'] for l in b.get('lines',[]) for v in l['spans']]
         dim=next(v['size'] for v in spans if v['text']=='84±0,1')
         labs=[v for v in spans if v['text'] in ('А-А','А','Б','Б (10:1)')]
+        scales=[v for v in spans if v['text']=='(2:1)'];assert len(scales)==1 and abs(scales[0]['size']/dim-1)<.03,'actual cut scale label size'
         assert len(labs)==5 and all(abs(v['size']/dim-2)<.03 for v in labs),'actual letter size ratio'
         # Actual physical contours of two HLR views, transverse section and
         # enlarged top groove. The only omitted physical edge is the end
@@ -126,7 +127,7 @@ def check_pdf(path,s,geo):
                         v=(i+.39)/n;q=(a[0]+(b[0]-a[0])*v,a[1]+(b[1]-a[1])*v)
                         if not clip or math.dist(q,(175,276))<48.5:out.append(q)
             return out
-        pts=[samples(f['sharp']+f['silhouette'],F),samples(t['sharp']+t['silhouette'],T,True),samples(a['section'],A),samples(f['sharp']+f['silhouette'],D,False,True)]
+        pts=[samples(f['sharp']+f['silhouette'],F),samples(t['sharp']+t['silhouette'],T,True),samples(a['section'],A),samples(a['full']['sharp']+a['full']['silhouette'],A),samples(f['sharp']+f['silhouette'],D,False,True)]
         grid={}
         for a,b in thick:
             for i in range(math.floor(min(a[0],b[0])/5),math.floor(max(a[0],b[0])/5)+1):
@@ -134,6 +135,10 @@ def check_pdf(path,s,geo):
         def cand(q):
             i,j=map(lambda x:math.floor(x/5),q);return [r for u in (-1,0,1) for v in (-1,0,1) for r in grid.get((i+u,j+v),())]
         for j,pp in enumerate(pts):assert pp and all(any(dist(q,a,b)<.06 for a,b in cand(q)) for q in pp),('physical HLR vector',j)
+        # Separate witness of the retained hex behind the cutting plane:
+        # 60 mm across flats at the declared 2:1, not part of section loops.
+        h=30/math.sqrt(3);hexagon=[(475,277-2*h),(505,277-h),(505,277+h),(475,277+2*h),(445,277+h),(445,277-h)]
+        assert all(exact(a,b,thick) for a,b in zip(hexagon,hexagon[1:]+hexagon[:1])),'actual retained hex rear contour at 2:1'
         for deg in (15,35,55,75,105,125,155,205,225,245,275,305,335):
             q=(487+42*math.cos(math.radians(deg)),130-42*math.sin(math.radians(deg)))
             assert not any(dist(q,a,b)<.06 for a,b in cand(q)),'physical bevel circle wrongly visible in thread end view'
@@ -147,9 +152,9 @@ def check_pdf(path,s,geo):
             q=[A((x,-7.2+14.4*k/30)) for k in range(1,30)];assert sum(map(ink,q))/len(q)>.95,'pin hole sectional wall raster'
         def frac(box):
             z=p.get_pixmap(matrix=fitz.Matrix(5,5),clip=fitz.Rect(*[v*U for v in box]),colorspace=fitz.csGRAY,alpha=False);return sum(v<160 for v in z.samples)/len(z.samples)
-        assert frac((469,258,472,268))<.012,'through hole empty section hatched'
-        assert .025<frac((452,265,462,273))<.30,'section material hatch absent'
-        return {'stamp_graph9_blank':True,'actual_HLR_and_section_samples':[len(q) for q in pts],'dimension_lines_checked':11,'unilateral_stacks':stack,'actual_letter_size_ratio':2,'thread_convention':arc,'pin_hole_true_section_loops':2,'pin_hole_wall_raster_checked':True}
+        assert frac((472.5,269,474.5,273))<.012,'through hole empty section hatched'
+        assert .025<frac((463,269,467,273))<.30,'section material hatch absent'
+        return {'stamp_graph9_blank':True,'actual_HLR_and_section_samples':[len(q) for q in pts],'dimension_lines_checked':11,'unilateral_stacks':stack,'actual_letter_size_ratio':2,'thread_convention':arc,'pin_hole_true_section_loops':2,'full_cut_scale':'2:1','full_cut_HLR_samples':len(pts[3]),'retained_hex_rear_edges':6,'pin_hole_wall_raster_checked':True}
 def reject(fn,label):
     try:fn()
     except (AssertionError,ValueError) as e:return(label,str(e)[:250])
@@ -161,11 +166,11 @@ def main():
         tmp=Path(td)
         for label in ('thread_major','thread_extent','thread_chamfer','groove_diameter','groove_width','groove_radius','hex_flats','hex_length','hex_phase','journal_diameter','journal_length','pin_end_diameter','total_length','pin_chamfer','pin_hole_diameter','pin_hole_position','pin_hole_axis','pin_hole_offset','pin_hole_blind'):
             p=tmp/(label+'.step');m=make_model(p,label);deltas[label]=m.Volume(1e-10)-s.Volume(1e-10);neg.append(reject(lambda:check_model(p),label))
-        for label in ('wrong_hatch','missing_thread','wrong_thread_offset','full_thread_arc','show_end_chamfer','wrong_journal_length','wrong_thread','wrong_groove_dim','wrong_fit_limit','wrong_datum','wrong_hole_tol','wrong_hole_offset','wrong_cut_direction','small_label','wrong_groove_width','wrong_fillet_dim'):
+        for label in ('wrong_hatch','missing_thread','wrong_thread_offset','full_thread_arc','show_end_chamfer','wrong_journal_length','wrong_thread','wrong_groove_dim','wrong_fit_limit','wrong_datum','wrong_hole_tol','wrong_hole_offset','wrong_cut_direction','small_label','wrong_groove_width','wrong_fillet_dim','removed_A','wrong_cut_scale'):
             p=tmp/(label+'.pdf');render(step,p,label);neg.append(reject(lambda:check_pdf(p,s,g),label))
         p=tmp/'wall-mask.pdf'
         with fitz.open(pdf) as doc:
-            doc[0].draw_rect(fitz.Rect(*[q*U for q in (463,251,467,303)]),color=None,fill=(1,1,1),overlay=True);doc.save(p)
+            doc[0].draw_rect(fitz.Rect(*[q*U for q in (469,263,471,291)]),color=None,fill=(1,1,1),overlay=True);doc.save(p)
         neg.append(reject(lambda:check_pdf(p,s,g),'pin hole wall mask'))
         p=tmp/'repeat.pdf';render(step,p);assert p.read_bytes()==pdf.read_bytes(),'PDF deterministic'
         t=tmp/'repeat.step';subprocess.run([sys.executable,'-c','from geometry import make_model;import sys;make_model(sys.argv[1])',str(t)],cwd=ROOT,check=True)
