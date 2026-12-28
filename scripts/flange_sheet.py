@@ -7,10 +7,12 @@ import tempfile
 
 from academic_audit import Gray,pdf_words,to_words,PT_PER_MM,sha
 from assembly_sheet import Sheet
+from form1_layout import form1,verify_form1
+from pdf_early_label_height import check_labels
 
 CX,CY,SX,BACK=105,106,291,132
 
-def fmt(x):return f"{x:.5f}".rstrip("0").rstrip(".").replace(".",",")
+from drawing_numbers import number_text as fmt
 
 def annotations(g):
     d=g["diameters"]
@@ -24,7 +26,7 @@ def annotations(g):
     a["back_ra"]="Ra "+fmt(r["back_ra"])
     return a
 
-def drawing(out,g):
+def drawing(out,g,*,label_factor=1):
     s=Sheet(out,420,297); a=annotations(g); w={}
     d=g["diameters"]; ro,rh,rb,rr,rp=(d[k]/2 for k in ("outer","hub","bore","holes","pcd"))
     face=BACK-g["total"]; shoulder=BACK-g["plate"]
@@ -65,7 +67,7 @@ def drawing(out,g):
     for x in (CX-ro-8,CX+ro+8):
         s.line((x-3,CY),(x+3,CY),.65)
         s.line((x,CY+8),(x,CY),.42);s.arrow(x,CY,0,-1)
-        s.text(x,CY+14,"А",4.1)
+        s.text(x,CY+15,"А",6.9*label_factor)
     p=(CX+rp/sqrt(2),CY-rp/sqrt(2))
     leader(p,(160,42),(230,42))
     text("pcd",195,40)
@@ -73,14 +75,18 @@ def drawing(out,g):
     q=(CX+x+rr/sqrt(2),CY-y+rr/sqrt(2))
     leader(q,(159,168),(216,168))
     text("holes",187,166)
-    text("equal",162,185,"Отверстия на окружности расположены равномерно.",3.25)
+    tt="1. Отверстия на окружности расположены равномерно."
+    s.text(235,216,tt,3.25,False)
+    w["equal"]={"text":tt,"box":[234,211,414,218]}
+    s.text(235,225,"2. Учебный лист. Не для производства.",3.1,False)
     for sign in (-1,1):
         m=lambda x:SX+sign*x
         # Полость крепёжного отверстия исключена из материала разреза.
         for poly in ([(m(rb),face),(m(rh),face),(m(rh),shoulder),(m(rp-rr),shoulder),(m(rp-rr),BACK),(m(rb),BACK)],
                      [(m(rp+rr),shoulder),(m(ro),shoulder),(m(ro),BACK),(m(rp+rr),BACK)]):
             s.hatch(poly,1,4);s.poly(poly,.45)
-    text("section",SX,52,"А–А",4.5)
+    text("section",SX,52,"А–А",6.9*label_factor)
+    w["section"]["box"]=[SX-15,44,SX+15,54]
     hx(rh,face,70,"hub")
     hx(rb,face,89,"bore")
     hx(ro,BACK,163,"outer")
@@ -94,18 +100,10 @@ def drawing(out,g):
         return x,y
     rb_tip=rough("bore_ra",SX-rb,117,SX-rb+7,111)
     end_tip=rough("back_ra",SX-13-rb,BACK,SX-51,148)
-    # Основная надпись учебного PDF; выпуск не разрешён.
-    s.rect(230,242,415,292,.45)
-    for y in (254,269,282):s.line((230,y),(415,y),.25)
-    for x in (376,394):s.line((x,269),(x,292),.25)
-    text("designation",322,250,g["requirements"]["designation"],4.5)
-    text("title",322,264,"Фланец со ступицей",4.4)
-    text("material",300,278,g["requirements"]["material"],3.55)
-    text("scale",385,278,"1:1",3.3)
-    text("sheet",405,278,"А3",3.3)
-    s.text(299,289,"Учебный лист. Не для производства.",3.1)
-    s.text(385,289,"1",3.1)
-    s.text(404,289,"1",3.1)
+    # ГОСТ Р 2.104-2023, форма 1; организация/масса/версия не подтверждены.
+    form1(s,designation=g["requirements"]["designation"],name="Фланец со ступицей",
+          material=g["requirements"]["material"],scale="1:1",page_format="А3",
+          revision=None,blank_organization=True,auxiliary=False)
     s.finish()
     return w, (p,q,rb_tip,end_tip)
 
@@ -134,6 +132,13 @@ def check(pdf,g,meta):
         raise ValueError("Толщина ступицы по рабочей цепи не подтверждена.")
     with fitz.open(pdf) as doc:
         page=doc[0];paths=page.get_drawings()
+        stamp=verify_form1(page,page_format="А3",designation=g["requirements"]["designation"],
+                           name="Фланец со ступицей",scale="1:1",material=g["requirements"]["material"],
+                           revision=None,blank_organization=True)
+        ro=g["diameters"]["outer"]/2
+        label_height=check_labels(page,(SX-20,62,SX+20,70),
+            [("А",(CX-ro-13,CY+7,CX-ro-3,CY+17)),("А",(CX+ro+3,CY+7,CX+ro+13,CY+17)),
+             ("А",(SX-15,44,SX,54)),("А",(SX,44,SX+15,54))])
         circles=[]
         for path in paths:
             if len(path["items"])!=4 or any(i[0]!="c" for i in path["items"]):continue
@@ -157,7 +162,7 @@ def check(pdf,g,meta):
     if any(raster.ratio((x-2,BACK-10,x+2,BACK-3))<.025 for x in (SX-34,SX+34)):
         raise ValueError("В разрезе не видна штриховка материала.")
     return {"annotations_checked":len(zones),"circles_checked":len(expected),"leader_tips_checked":len(tips),
-            "section_checks":5,"derived_axial":{"hub_projection":hub_projection},"pdf_sha256":sha(pdf),"release_allowed":False}
+            "section_checks":5,"label_height":label_height,"form1":stamp,"derived_axial":{"hub_projection":hub_projection},"pdf_sha256":sha(pdf),"release_allowed":False}
 
 if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)

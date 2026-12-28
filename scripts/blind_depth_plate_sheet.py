@@ -8,7 +8,9 @@ from assembly_sheet import Sheet,U
 from blind_depth_plate_geometry import validate
 from form1_layout import form1,verify_form1
 from partial_datum_sheet import vertical
-from slot_datum_plate_sheet import center,circle,ra
+from slot_datum_plate_sheet import center,circle
+from early_roughness import draw_basic,general,S40
+from math import hypot
 from z_bracket_sheet import dim
 
 PAGE={"page_format":"А3","scale":"2:1"}
@@ -31,7 +33,7 @@ def draw(path,g,req,defect=""):
     s=Sheet(path,420,297)
     s.c.setTitle(req["designation"]+" • "+req["name"])
     s.rect(20,5,415,292,.5)
-    s.text(155,24,"А–А",4.55)
+    s.text(155,24,"А–А",7.36)
     z=SECTION_TOP
     x0,x1=X,X+180
     pairs=[(X+2*x,z+2*d) for x,y,_,_,d in expected if y==15]
@@ -60,7 +62,7 @@ def draw(path,g,req,defect=""):
         s.line((xx-3,y),(xx+3,y),.6)
         s.line((xx,y+8),(xx,y),.38)
         s.arrow(xx,y,0,-1)
-        s.text(xx,y+14,"А",4.1)
+        s.text(xx,y+16,"А",7.36)
     dim(s,(X,Y-130),(X+180,Y-130),(X,88),(X+180,88),"90 ±0,20")
     vertical(s,40,Y-130,Y,X,X+10,"65 ±0,20")
     vertical(s,49,Y-14,Y,X,X+10,"7 ±0,20",short=True)
@@ -82,7 +84,6 @@ def draw(path,g,req,defect=""):
     for top,cells in zip(ROWS,[counts,*rows]):
         for left,right,text in zip(COLUMNS,COLUMNS[1:],cells):
             s.text((left+right)/2,top+7.5,text,3.55)
-    s.text(263,178,"Технические требования",4.05,False)
     notes=[
         "1. X от левой грани; Y от нижней грани на плане.",
         "2. Диаметры, координаты и глубины: ±0,10 мм.",
@@ -92,9 +93,15 @@ def draw(path,g,req,defect=""):
     ]
     for i,t in enumerate(notes):
         s.text(263,186+i*7,t,3.4,False)
-    ra(s,379,26,"Ra 6,3")
-    s.text(400,25.5,"(",5);s.text(411,25.5,")",5)
-    s.line((402,22),(404,25),.25);s.line((404,25),(408,18),.25)
+    # Both hole surface groups already specified by req.ra_um and TT #4.
+    # Separate actual wall and flat floor witnesses; no new Ra or process type.
+    for target,knee,tip in [((97,41),(101,30),(79,24)),((189,59),(189,30),(205,24))]:
+        if defect=="ra_target" and target==(97,41):target=(99,41)
+        s.line(target,knee,.22);s.line(knee,tip,.22)
+        dx,dy=target[0]-knee[0],target[1]-knee[1];m=hypot(dx,dy)
+        s.arrow(*target,dx/m,dy/m)
+        draw_basic(s,tip,S40,value="Ra 3,2")
+    general(s,(359,26),S40,value="Ra 6,3",bracket_tip=(402,26),brackets=(395,410,25),bracket_size=5)
     s.text(92,272,"Учебный образец. Не для производства.",3.7)
     form1(s,**metadata(req),auxiliary=False)
     s.finish()
@@ -120,10 +127,12 @@ def audit(path,g,req):
             for box,code in ((WIDE,"DEPTH_PDF_SECTION"),
                              ((36,81,257,242),"DEPTH_PDF_PLAN"),
                              ((261,100,405,222),"DEPTH_PDF_TABLE_VISIBILITY"),
-                             ((371,13,414,30),"DEPTH_PDF_GENERAL_FINISH")):
+                             ((351,12,414,30),"DEPTH_PDF_GENERAL_FINISH")):
                 args={"clip":fitz.Rect(*(v*U for v in box)),
                       "matrix":fitz.Matrix(3,3),"colorspace":fitz.csGRAY}
                 if page.get_pixmap(**args).samples!=b[0].get_pixmap(**args).samples:
                     raise ValueError(code)
+            from pdf_roughness_0042_0045_0055 import check_rough
+            check_rough(page,"0042")
     return {"pdf_sha256":sha256(path.read_bytes()).hexdigest(),"sheet":"А3",
             "checked_rows":[h["id"] for h in req["holes"]],"manufacturing_release_allowed":False}

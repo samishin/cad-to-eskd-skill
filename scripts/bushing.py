@@ -155,5 +155,40 @@ def build_dimensions(doc, page, section, solid, section_y, declared):
             ref(end, vertical * radius)
             marks.append(mark_at(doc, page, section, name, feature, parameter, declared[field],
                                  step, end, radius, vertical))
+            # TechDraw alignment can snap a new SVG to a coincident axis
+            # symbol in another view. Lock only this profile's linked mark,
+            # to prevent accidental movement; its existing expressions remain.
+            symbol=doc.getObject(name)
+            symbol.LockPosition=True
     doc.recompute()
     return {"nominals_mm": out, "counterbore_end": "xmin" if datum_left else "xmax", "surface_marks": marks}
+
+
+def add_end_centerlines(doc, page, view, profile):
+    """Native position-linked vector strokes, not the coloured UI axis flags."""
+    # The validated profile gives the outside diameter and a circular end view.
+    # Work in physical paper millimetres, extending three mm beyond the outline.
+    r = profile["nominals_mm"]["OuterDiameter"] * view.Scale / 2
+    from centerlines import center_segments
+    half = r + 3
+    lines = (center_segments((-half, 0), (half, 0), anchors=((0, 0),)),
+             center_segments((0, -half), (0, half), anchors=((0, 0),)))
+    path = " ".join(f"M {1.067*a[0]:.6f} {1.067*a[1]:.6f} L {1.067*b[0]:.6f} {1.067*b[1]:.6f}"
+                    for axis in lines for a,b in axis)
+    sym = doc.addObject("TechDraw::DrawViewSymbol", "BushingEndAxes")
+    sym.Label = "Центровые линии торцевого вида"
+    # The measured scale of the native SVG (Custom 1) is 0.9373.
+    # Compensate path lengths and stroke width, not the view position.
+    sym.Symbol = ('<svg xmlns="http://www.w3.org/2000/svg" width="70mm" height="70mm" viewBox="-35 -35 70 70">'
+                  f'<path d="{path}" fill="none" stroke="#181818" stroke-width=".267"/></svg>')
+    page.addView(sym)
+    sym.ScaleType, sym.Scale = "Custom", 1
+    sym.X, sym.Y = view.X, view.Y
+    sym.setExpression("X", f"{view.Name}.X")
+    sym.setExpression("Y", f"{view.Name}.Y")
+    sym.LockPosition=True
+    doc.recompute()
+    return {"view": view.Name, "center_page_mm_top": [view.X.Value,297-view.Y.Value],
+            "outer_radius_paper_mm":r,"centerline_half_length_paper_mm":half,
+            "paper_segments":lines, "view_scale":view.Scale,
+            "representation":"native_position_linked_svg_strokes"}

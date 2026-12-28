@@ -51,7 +51,7 @@ def draw(path,g,req,defect=""):
         for j in (0,1):sections[2][j]+=2
     xr=[(125+2*x[0],125+2*x[1]) for x in sections]
     walls=[[(x[i],BOTTOM-2*z) for x,z in zip(xr,Z)] for i in (0,1)]
-    s.text(93,39,"А–А",4.7)
+    s.text(93,39,"А–А",7.7)
     for i,wiggle in enumerate(walls):
         edge=LEFT+140*i
         points=[(edge,BOTTOM),*wiggle,(edge,TOP)] if defect=="kink" else [(edge,BOTTOM),wiggle[0],wiggle[-1],(edge,TOP)]
@@ -100,7 +100,7 @@ def draw(path,g,req,defect=""):
     for k in (47,203):
         s.line((k-3,Y0),(k+3,Y0),.74)
         s.line((k,Y0+9),(k,Y0),.3);s.arrow(k,Y0,0,-1)
-        s.text(k,Y0+15,"А",4)
+        s.text(k,Y0+17,"А",7.7)
     dash(s,(57,Y0),(163,Y0));dash(s,(174,Y0),(193,Y0))
     dash(s,(upper,Y0-15),(upper,Y0+15))
     for x in (ca,cb):
@@ -123,7 +123,6 @@ def draw(path,g,req,defect=""):
         s.line((x,Y0+49),(x,272),.22)
     hline(s,55,195,269,"70 ±0,20")
 
-    s.text(231,66,"Технические требования",4.5,False)
     tt=(
         "1. Окно сквозное. Верхнее устье смещено",
         "    вправо относительно нижнего, см. А–А.",

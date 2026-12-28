@@ -70,7 +70,7 @@ def draw(path,geometry,req,mutation="",alternate=None):
   s.line((lo,trace),(hi,trace),.75)
   s.line((a,trace),(a,trace+sign*8),.25)
   s.arrow(a,trace+sign*8,0,sign)
-  s.text(a+(5 if a>172 else -5),trace+9,"Б" if mutation=="wrong_trace_label" and a==270 else "А",4.1)
+  s.text(a+(5 if a>172 else -5),trace+9,"Б" if mutation=="wrong_trace_label" and a==270 else "А",7.6)
  tip,(dx,dy)=entry(mutation=="wrong_mouth")
  elbow=(268,85)
  s.line(tip,elbow,.24);s.line(elbow,(305,85),.24)
@@ -90,7 +90,7 @@ def draw(path,geometry,req,mutation="",alternate=None):
    for i in range(0,len(q)-1,2):s.line(q[i],q[i+1],.17)
   s.poly(pp,.55)
  chain(s,(300,257),(300,267));chain(s,(300,274),(300,333))
- s.text(300,248,"А–А (5:1)",4.6)
+ s.text(300,248,"А–А (5:1)",7.6)
  width_dim(s,210,390,343,324,"⌀36")
  width_dim(s,90,510,352,324,"⌀84")
  width_dim(s,195,405,273,268,"⌀42")
@@ -124,7 +124,7 @@ def audit(path,geometry,req,linked=True):
               has(g,tip,(x-.55*dy,y+.55*dx)) and
               has(g,(x-.55*dy,y+.55*dx),(x+.55*dy,y-.55*dx)) for g in paths)
   def label(x,y,t,left=6,right=6):
-   box=fitz.Rect((x-left)*U,(y-4.5)*U,(x+right)*U,(y+1.5)*U)
+   box=fitz.Rect((x-left)*U,(y-(8.5 if t.startswith("А") else 4.5))*U,(x+right)*U,(y+1.5)*U)
    return " ".join(p.get_textbox(box).split())==t
   if linked:
    for a,lo,hi in TRACE:
@@ -132,7 +132,7 @@ def audit(path,geometry,req,linked=True):
             and filled_triangle((a,142),(0,1))
             and label(a+(5 if a>172 else -5),143,"А")):
      raise ValueError("RING_PDF_TRACE")
-   if not label(300,248,"А–А (5:1)",20,20):
+   if not label(300,248,"А–А (5:1)",27,27):
     raise ValueError("RING_PDF_TRACE")
    tip,(dx,dy)=entry()
    if not (vector(tip,(268,85),.24) and vector((268,85),(305,85),.24)

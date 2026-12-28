@@ -1,0 +1,190 @@
+{
+  "status": "pass",
+  "step": "e22d5f3baec30a39dd393b0bf2dab82c63314d3e573787bf3fa2215432362ebc",
+  "pdf": "acafbb623417eeae3a83cba46c9f3c9c6f9606d6ef265dba04078f16ec70e63e",
+  "requirements": "5f203a26c2bc1086345de910f93e982c17379101cc4cf1ebcb61eec361324266",
+  "cad": {
+    "faces": 16,
+    "torus_surfaces": [
+      [
+        24.0,
+        6.0,
+        -4.0,
+        115.00000000000078,
+        90.0000000000059,
+        381.74517141746895
+      ],
+      [
+        48.0,
+        4.0,
+        6.0,
+        114.99999999999623,
+        90.00000000000595,
+        637.4497948367008
+      ],
+      [
+        48.0,
+        6.0,
+        6.0,
+        114.9999999999962,
+        90.00000000000588,
+        980.2602359325522
+      ],
+      [
+        24.0,
+        4.0,
+        -4.0,
+        115.00000000000003,
+        90.00000000000593,
+        270.55381006331027
+      ]
+    ],
+    "lip_cylinders": [
+      [
+        18.0,
+        0.0,
+        0.0,
+        115.00000000000078,
+        -12.0,
+        -4.0,
+        289.026524130192
+      ],
+      [
+        52.0,
+        0.0,
+        0.0,
+        114.99999999999356,
+        6.0,
+        18.0,
+        1252.4482712308318
+      ],
+      [
+        54.0,
+        0.0,
+        0.0,
+        114.99999999999254,
+        6.0,
+        18.0,
+        1300.6193585858641
+      ],
+      [
+        20.0,
+        0.0,
+        0.0,
+        115.00000000000003,
+        -12.0,
+        -4.0,
+        321.1405823668801
+      ]
+    ],
+    "through_holes": [
+      [
+        2.5,
+        27.712812921102,
+        16.0,
+        1.7763568394e-15,
+        2.0,
+        31.415926535899974
+      ],
+      [
+        3.0,
+        6.945927106677,
+        39.392310120488,
+        1.7763568394e-15,
+        2.0,
+        37.69911184307996
+      ]
+    ],
+    "volume_mm3": 8805.743462196815,
+    "theoretical_mm3": 8805.743462193717,
+    "section_loops": 1,
+    "toroidal_gauge_stations": 32,
+    "flat_gauge_stations": 12,
+    "lip_gauge_stations": 16
+  },
+  "pdf_proof": {
+    "form1": {
+      "format": "А2",
+      "page_mm": [
+        594.0,
+        420.0
+      ],
+      "frame_margins_mm": [
+        20,
+        5,
+        5,
+        5
+      ],
+      "form1_mm": [
+        185,
+        55
+      ],
+      "fields_checked": [
+        "1",
+        "2",
+        "6",
+        "8",
+        "10",
+        "35"
+      ],
+      "approval_checked": false
+    },
+    "view_segments": {
+      "front": 1152,
+      "top": 1551,
+      "bottom_aux": 1262,
+      "removed_section": 168
+    },
+    "analytic_arc_max_errors_paper_mm": [
+      0.00018639259081669552,
+      0.0001794482981758839,
+      0.0005313370054632552,
+      0.004743569998093132,
+      0.0029127677719803634,
+      0.004863758914441365,
+      0.0029792161952802497
+    ],
+    "hatch_pixels": 327,
+    "section_and_aux_label_height_mm": 7,
+    "general_ra": "3,2",
+    "addressed_table_cells": 12
+  },
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false,
+  "repeat_pdf_exact": true,
+  "negative_cases": {
+    "PDF:sector": "('addressed text', '115°±0,5°', 188, 151, [])",
+    "PDF:inner_tangent": "('addressed text', '24±0,1', 373, 78, [])",
+    "PDF:outer_tangent": "('addressed text', '48±0,1', 421, 243, [])",
+    "PDF:inner_bend": "('addressed text', 'R4±0,1', 455, 191, [])",
+    "PDF:outer_bend": "('addressed text', 'R4±0,1', 489, 127, [])",
+    "PDF:gauge": "('addressed text', '2±0,1', 476.5, 147, [])",
+    "PDF:inner_lip": "('addressed text', '8±0,2', 375, 199, [])",
+    "PDF:outer_lip": "('addressed text', '12±0,2', 565, 119, [])",
+    "PDF:hole_r1": "('addressed text', '32', 86.5, 336, [])",
+    "PDF:hole_a1": "('addressed text', '30°', 143, 336, [])",
+    "PDF:hole_d1": "('addressed text', '⌀5±0,1', 211.5, 336, [])",
+    "PDF:hole_r2": "('addressed text', '40', 86.5, 346, [])",
+    "PDF:hole_a2": "('addressed text', '80°', 143, 346, [])",
+    "PDF:hole_d2": "('addressed text', '⌀6±0,1', 211.5, 346, [])",
+    "PDF:swap_holes": "('addressed text', '1', 147.4, 216, [])",
+    "PDF:wrong_A": "('addressed text', 'А-А', 454, 58, [])",
+    "PDF:omit_hatch": "actual hatch absent",
+    "PDF:rough_value": "('addressed text', 'Ra 3,2', 552, 20, [])",
+    "PDF:rough_scale": "general Ra physical symbol",
+    "STEP:thickness": "actual formed sector extents",
+    "STEP:angle": "actual formed sector extents",
+    "STEP:inner_tangent": "four actual quarter torus surfaces/major/minor radii/sweep",
+    "STEP:outer_tangent": "actual formed sector extents",
+    "STEP:inner_bend_r": "actual formed sector extents",
+    "STEP:outer_bend_r": "actual formed sector extents",
+    "STEP:inner_lip": "actual formed sector extents",
+    "STEP:outer_lip": "actual formed sector extents",
+    "STEP:hole1_r": "polar through-hole axes and thickness",
+    "STEP:hole1_theta": "polar through-hole axes and thickness",
+    "STEP:hole1_diameter": "polar through-hole axes and thickness",
+    "STEP:hole2_r": "polar through-hole axes and thickness",
+    "STEP:hole2_theta": "polar through-hole axes and thickness",
+    "STEP:hole2_diameter": "polar through-hole axes and thickness"
+  }
+}

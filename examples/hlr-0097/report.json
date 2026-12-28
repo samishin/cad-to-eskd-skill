@@ -1,0 +1,490 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "occurrences": {
+      "P1_FORK": {
+        "bbox_mm": [
+          0.0,
+          100.0,
+          0.0,
+          60.0,
+          0.0,
+          56.0
+        ],
+        "volume_mm3": 95785.92828426741,
+        "cylinders": [
+          [
+            "Z",
+            3.5,
+            20.0,
+            5.0,
+            0.0,
+            10.0,
+            219.91148575129998
+          ],
+          [
+            "Z",
+            3.5,
+            80.0,
+            5.0,
+            0.0,
+            10.0,
+            219.91148575129998
+          ],
+          [
+            "Z",
+            3.5,
+            20.0,
+            55.0,
+            0.0,
+            10.0,
+            219.91148575129998
+          ],
+          [
+            "Z",
+            3.5,
+            80.0,
+            55.0,
+            0.0,
+            10.0,
+            219.91148575129998
+          ],
+          [
+            "X",
+            20.0,
+            30.0,
+            36.0,
+            0.0,
+            12.0,
+            753.9822368613601
+          ],
+          [
+            "X",
+            20.0,
+            30.0,
+            36.0,
+            88.0,
+            100.0,
+            753.9822368613601
+          ],
+          [
+            "X",
+            6.0,
+            30.0,
+            36.0,
+            0.0,
+            12.0,
+            452.38934211695994
+          ],
+          [
+            "X",
+            6.0,
+            30.0,
+            36.0,
+            88.0,
+            100.0,
+            452.38934211695994
+          ]
+        ],
+        "position": 1
+      },
+      "P2_ROLLER": {
+        "bbox_mm": [
+          15.0,
+          85.0,
+          10.0,
+          50.0,
+          16.0,
+          56.0
+        ],
+        "volume_mm3": 71175.9231597317,
+        "cylinders": [
+          [
+            "X",
+            20.0,
+            30.0,
+            36.0,
+            15.0,
+            85.0,
+            8796.459430052
+          ],
+          [
+            "X",
+            10.0,
+            30.0,
+            36.0,
+            73.0,
+            85.0,
+            753.9822368616001
+          ],
+          [
+            "X",
+            10.0,
+            30.0,
+            36.0,
+            15.0,
+            27.0,
+            753.9822368615007
+          ],
+          [
+            "X",
+            8.0,
+            30.0,
+            36.0,
+            27.0,
+            73.0,
+            2312.2121930419353
+          ]
+        ],
+        "position": 2
+      },
+      "P3_AXLE": {
+        "bbox_mm": [
+          -5.0,
+          105.0,
+          20.5,
+          39.5,
+          25.030344885395333,
+          46.96965511460467
+        ],
+        "volume_mm3": 13438.39608440069,
+        "cylinders": [
+          [
+            "X",
+            6.0,
+            30.0,
+            36.0,
+            0.0,
+            105.0,
+            3958.4067435233997
+          ]
+        ],
+        "position": 3
+      },
+      "P4_BUSH_L": {
+        "bbox_mm": [
+          15.0,
+          27.0,
+          20.0,
+          40.0,
+          26.0,
+          46.0
+        ],
+        "volume_mm3": 2412.7431579570143,
+        "cylinders": [
+          [
+            "X",
+            10.0,
+            30.0,
+            36.0,
+            15.0,
+            27.0,
+            753.9822368616001
+          ],
+          [
+            "X",
+            6.0,
+            30.0,
+            36.0,
+            15.0,
+            27.0,
+            452.38934211695994
+          ]
+        ],
+        "position": 4
+      },
+      "P4_BUSH_R": {
+        "bbox_mm": [
+          73.0,
+          85.0,
+          20.0,
+          40.0,
+          26.0,
+          46.0
+        ],
+        "volume_mm3": 2412.7431579570143,
+        "cylinders": [
+          [
+            "X",
+            10.0,
+            30.0,
+            36.0,
+            73.0,
+            85.0,
+            753.9822368616001
+          ],
+          [
+            "X",
+            6.0,
+            30.0,
+            36.0,
+            73.0,
+            85.0,
+            452.38934211695994
+          ]
+        ],
+        "position": 4
+      },
+      "P5_NUT": {
+        "bbox_mm": [
+          100.0,
+          105.0,
+          20.5,
+          39.5,
+          25.030344885395333,
+          46.96965511460467
+        ],
+        "volume_mm3": 997.6891761846433,
+        "cylinders": [
+          [
+            "X",
+            6.0,
+            30.0,
+            36.0,
+            100.0,
+            105.0,
+            188.4955592154
+          ]
+        ],
+        "position": 5
+      }
+    },
+    "quantities": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 2,
+      "5": 1
+    },
+    "pairwise_overlap_mm3": {
+      "P1_FORK P2_ROLLER": 0.0,
+      "P1_FORK P3_AXLE": 0.0,
+      "P1_FORK P4_BUSH_L": 0.0,
+      "P1_FORK P4_BUSH_R": 0.0,
+      "P1_FORK P5_NUT": 0.0,
+      "P2_ROLLER P3_AXLE": 0.0,
+      "P2_ROLLER P4_BUSH_L": 0.0,
+      "P2_ROLLER P4_BUSH_R": 0.0,
+      "P2_ROLLER P5_NUT": 0.0,
+      "P3_AXLE P4_BUSH_L": 0.0,
+      "P3_AXLE P4_BUSH_R": 0.0,
+      "P3_AXLE P5_NUT": 0.0,
+      "P4_BUSH_L P4_BUSH_R": 0.0,
+      "P4_BUSH_L P5_NUT": 0.0,
+      "P4_BUSH_R P5_NUT": 0.0
+    },
+    "nominal_clearances_mm": {
+      "left_end": 3.0,
+      "right_end": 3.0,
+      "roller_to_base": 6.0
+    },
+    "repeated_bushings_equal_shape": true
+  },
+  "pdf": {
+    "HLR_samples": [
+      2254,
+      2906,
+      2938,
+      2117
+    ],
+    "position_dots": 6,
+    "dimension_lines": 7,
+    "center_crosses": 5,
+    "section_hatching": true,
+    "embedded_glyph_heights_mm": {
+      "А-А": [
+        7.014,
+        7.014
+      ],
+      "Б-Б": [
+        6.977,
+        6.977
+      ],
+      "110*": [
+        3.488,
+        3.488,
+        3.5
+      ],
+      "70±0,1": [
+        3.5,
+        3.5,
+        3.5,
+        3.488
+      ],
+      "56*": [
+        3.5,
+        3.5
+      ],
+      "60±0,2": [
+        3.5,
+        3.5,
+        3.5,
+        3.5
+      ],
+      "20±0,1": [
+        3.5,
+        3.5,
+        3.5,
+        3.488
+      ],
+      "60*": [
+        3.5,
+        3.5
+      ],
+      "⌀40±0,1": [
+        3.505,
+        3.5,
+        3.5,
+        3.488
+      ]
+    },
+    "separate_A4": true,
+    "five_positions": true,
+    "six_occurrences": true,
+    "form2": {
+      "form2_mm": [
+        185,
+        40
+      ],
+      "checked_graphs": [
+        "1",
+        "2",
+        "4",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "graph9": "unknown_blank_blocker",
+      "graph35": "not_inserted_without_authority",
+      "required_segments": 24,
+      "organization_verified": false,
+      "release_allowed": false
+    }
+  },
+  "mutations_rejected": [
+    [
+      "mount_shift",
+      "('cylinder address', 'P1_FORK', [('Z', 3.5, 21.0, 5.0, 0.0, 10.0, 219.91148575129998), ('Z', 3.5, 81.0, 5.0, 0.0, 10.0, 219.91148575129998), ('Z', 3.5, 21.0, 55.0, 0.0, 10.0, 219.91148575129998), ('Z'"
+    ],
+    [
+      "ear_axis",
+      "('cylinder address', 'P1_FORK', [('Z', 3.5, 20.0, 5.0, 0.0, 10.0, 219.91148575129998), ('Z', 3.5, 80.0, 5.0, 0.0, 10.0, 219.91148575129998), ('Z', 3.5, 20.0, 55.0, 0.0, 10.0, 219.91148575129998), ('Z'"
+    ],
+    [
+      "seat_depth",
+      "('volume', 'P2_ROLLER')"
+    ],
+    [
+      "roller_shift",
+      "('bounds', 'P2_ROLLER')"
+    ],
+    [
+      "bush_missing",
+      "XCAF occurrence names/count"
+    ],
+    [
+      "bush_swap",
+      "('bounds', 'P4_BUSH_L')"
+    ],
+    [
+      "bush_shift",
+      "('bounds', 'P4_BUSH_R')"
+    ],
+    [
+      "nut_shift",
+      "('bounds', 'P5_NUT')"
+    ],
+    [
+      "hatched_axle",
+      "('fastener or void hatched', 420, 88)"
+    ],
+    [
+      "missing_bush_hatch",
+      "('material hatch missing', 422, 221)"
+    ],
+    [
+      "wrong_length",
+      "('text', '110*')"
+    ],
+    [
+      "reverse_cut",
+      "('arrow', (38, 250), (0, -1))"
+    ],
+    [
+      "wrong_position",
+      "('position', 'P4_BUSH_R')"
+    ],
+    [
+      "wrong_note",
+      "('text', 'Осевойзазорпо3мм;дооснования6мм.')"
+    ],
+    [
+      "wrong_section_ref",
+      "('text', 'Б-Б')"
+    ],
+    [
+      "wrong_section_size",
+      "section label B"
+    ],
+    [
+      "wrong_name",
+      "spec designation/name"
+    ],
+    [
+      "wrong_quantity",
+      "spec count"
+    ],
+    [
+      "form2_old_height",
+      "FORM2_GRID_MISSING"
+    ],
+    [
+      "form2_litera_missing",
+      "FORM2_GRID_MISSING"
+    ],
+    [
+      "form2_org_split",
+      "FORM2_GRID_EXTRA"
+    ],
+    [
+      "form2_wrong_designation",
+      "FORM2_FIELD_2: 'СПУРВ.0097 СБ'"
+    ],
+    [
+      "form2_missing_count",
+      "FORM2_FIELD_8: ''"
+    ],
+    [
+      "form2_wrong_count",
+      "FORM2_FIELD_8: '2'"
+    ],
+    [
+      "form2_org_placeholder",
+      "FORM2_FIELD_9: 'Учебный образец'"
+    ],
+    [
+      "form2_fake_version",
+      "FORM2_GRID_EXTRA"
+    ],
+    [
+      "quantity masked",
+      "spec position or quantity masked"
+    ],
+    [
+      "dot masked",
+      "masked dot"
+    ]
+  ],
+  "sha256": {
+    "SPURV-0097.step": "ba822146c597fb3bf94d928844c37741a0b90981a67b07003af6beffdc99d51e",
+    "SPURV-0097.pdf": "20d73d5281ffa74d8a24528c9ad66043e57dc1760ef8f52c1c11d0ce7003653b",
+    "specification.pdf": "f22b1b60f212d86e4308d676722307d05628c4941b106ad0f7a12be7288bee13",
+    "specification.csv": "68b3eced66101217fbdc62a8c0dddcf5e77d5b97f4fdd5fc2339426172ea6b11",
+    "requirements.json": "008c86d112764f7b52fab17272d0f7d669245b94f4edf6ebaefd6047d7b6feec"
+  }
+}

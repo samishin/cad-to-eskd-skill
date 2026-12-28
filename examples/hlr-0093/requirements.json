@@ -1,0 +1,11 @@
+{
+ "designation":"СПУРВ.0093","revision":"01","source":"Авторское учебное задание: шкив промышленного ремённого привода с двумя различными кольцевыми канавками. Нестандартные профили, без утверждения совместимости с серийными ремнями.","manufacturing_release_allowed":false,
+ "material":"Сталь 45 ГОСТ 1050-2013","density_kg_m3":7850,
+ "body":{"outer_diameter_mm":120,"outer_diameter_pm":0.2,"width_mm":34,"width_pm":0.1,"edge_chamfer_mm":1,"edge_chamfer_pm":0.1},
+ "grooves":[{"start_z_mm":4,"mouth_width_mm":12,"root_width_mm":4,"root_diameter_mm":104},{"start_z_mm":19,"mouth_width_mm":10,"root_width_mm":6,"root_diameter_mm":112}],
+ "groove_tolerance_mm":0.1,"groove_Ra":3.2,
+ "bore":{"diameter_mm":32,"fit":"H7","upper_mm":0.025,"lower_mm":0,"entry_chamfer_mm":0.5,"entry_chamfer_pm":0.1,"Ra":1.6},
+ "keyway":{"width_mm":10,"width_pm":0.05,"opposite_bore_to_floor_mm":35,"height_pm":0.1,"max_midplane_offset_mm":0.05,"Ra":3.2},
+ "requirements":{"general_Ra":6.3,"face_Ra":3.2,"runout_mm":0.1,"datum":"В","general_tolerances":"ГОСТ 30893.1-2002, m"},
+ "notes":"Геометрия условного учебного ременного сопряжения, не ГОСТ-типоразмер. Режимы работы, прочность, балансировка, ремни, материал и технология требуют отдельного согласования."
+}

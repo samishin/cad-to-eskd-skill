@@ -3,6 +3,7 @@
 import hashlib
 import json
 import os
+import sys
 from pathlib import Path
 import tempfile
 import shutil
@@ -45,6 +46,8 @@ def make_draft(source, destination, section_y=None, bushing=False, declared=None
     if destination.exists() or destination.is_symlink():
         raise ValueError("Папка результата уже существует. Выбери новую.")
     digest = sha256(source)
+    if "step_sha256" in declared and declared["step_sha256"] != digest:
+        raise ValueError("SHA-256 требований не совпадает с исходным STEP.")
     shape = Part.read(str(source))
     if shape.isNull() or not shape.isValid():
         raise ValueError("CAD не подтвердил корректность геометрии.")
@@ -160,12 +163,16 @@ def make_draft(source, destination, section_y=None, bushing=False, declared=None
             verification["section"] = {"symbol": "А–А", "through": stepped_round["id"], "step_y_mm": section_y}
     finish_pages = []
     layout_tmp = tempfile.TemporaryDirectory(prefix=".templates-", dir=destination.parent) if (is_covered or house_ok) else None
-    template_path = Path(__file__).resolve().parents[1] / "assets" / "a4-form1.svg"
+    template_path = Path(__file__).resolve().parents[1] / "assets" / ("a4-shaft-form1.svg" if shaft_ok else "a4-form1.svg")
     doc = App.newDocument("SpurvDraft")
     colors = App.ParamGet("User parameter:BaseApp/Preferences/Mod/TechDraw/Colors")
     old_face = next((value for kind, name, value in (colors.GetContents() or ()) if name == "FaceColor" and kind == "Unsigned Long"), None)
     if section_y is not None or house_ok:
         colors.SetUnsigned("FaceColor", 0xFFFFFFFF)
+    snap_prefs = App.ParamGet("User parameter:BaseApp/Preferences/Mod/TechDraw/General")
+    old_snap = next((value for kind,name,value in (snap_prefs.GetContents() or ()) if name=="SnapViews"), None)
+    if bushing:
+        snap_prefs.SetBool("SnapViews", False)
     saved_locale = None
     if shaft_ok:
         try:
@@ -199,7 +206,7 @@ def make_draft(source, destination, section_y=None, bushing=False, declared=None
             finish_pages = house_helper["add_pages"](doc, part, house, fields, layout_tmp.name)
             fields["sheets"] = str(1 + len(finish_pages) + int(bool(house["section_candidate"])))
         if not one_sheet:
-            notes["add_form_text"](doc, page, fields)
+            notes["add_shaft_form_text" if shaft_ok else "add_form_text"](doc, page, fields)
         if housing and not one_sheet:
             msg = "Координаты по входным граням: см. последующие листы." if house_ok else "КАНАЛЫ НЕ ПОДТВЕРЖДЕНЫ · см. отчёт"
             notes["add_text"](doc, page, "HousingStatus", msg, 105, 84, 3.2)
@@ -220,6 +227,12 @@ def make_draft(source, destination, section_y=None, bushing=False, declared=None
         views = []
         if shaft_ok:
             layout = (("ShaftFront", (0, -1, 0), (1, 0, 0), 112.5, 161),)
+        if bushing:
+            # Profile verifies three coaxial cylinders and planar ends.
+            # The two longitudinal exterior views are identical for this family.
+            # Preserve Top as the section base, with transverse end view aligned.
+            layout = (("Right", (1, 0, 0), (0, 0, -1), 75, 224),
+                      ("Top", (0, 0, 1), (1, 0, 0), 157, 224))
         if one_sheet:
             views = house_sheet["new_views"](doc, page, part, house, layout_tmp.name, fields)
             layout = ()
@@ -325,7 +338,22 @@ def make_draft(source, destination, section_y=None, bushing=False, declared=None
         if shaft_ok:
             shaft_data["native_dimensions"] = shaft_helper["add_dims"](
                 doc, page, views[0], single, shaft_data, declared)
+        # Create axes before the native dimensions/roughness features. FreeCAD
+        # can move an earlier SVG symbol while recomputing a later symbol.
+        # No artifact is published until build_dimensions verifies the profile.
+        end_axes=None
+        if bushing:
+            end_axes = helper["add_end_centerlines"](doc, page, views[0], {"nominals_mm":{"OuterDiameter":box.YLength}})
         nominal = helper["build_dimensions"](doc, page, section, single, section_y, declared) if bushing else None
+        if bushing:
+            if abs(end_axes["outer_radius_paper_mm"] - nominal["nominals_mm"]["OuterDiameter"]*views[0].Scale/2)>1e-5:
+                raise RuntimeError("Centring diameter mismatch.")
+            nominal["end_view_centerlines"] = end_axes
+        native_style=None
+        if house_ok:
+            native_style=runpy.run_path(str(Path(__file__).with_name("native_techdraw_style.py")))
+            house["native_print_role_properties"]=native_style["apply"](doc)
+            doc.recompute()
         Gui.updateGui()
         report = {
             "status": "draft_not_for_manufacturing",
@@ -358,6 +386,7 @@ def make_draft(source, destination, section_y=None, bushing=False, declared=None
                                  "шероховатость, материал и технические требования нужной ревизии",
                                  "нормоконтроль по полному комплекту КД"],
                 "coordinate_table_is_not_eskd_verification": is_covered,
+                **({"organization_field_9":"blank_unconfirmed","release_blocker":"organization_not_confirmed"} if shaft_ok else {}),
             },
             "declared": declared,
             "missing": sorted(({"designation", "title", "material"} | (bore_fields if bushing else set())) - declared.keys()),
@@ -371,12 +400,25 @@ def make_draft(source, destination, section_y=None, bushing=False, declared=None
             stage = Path(tmp)
             pdf, native = stage / "drawing.pdf", stage / "drawing.FCStd"
             doc.saveAs(str(native))
-            if house_ok or shaft_ok or is_covered or (nominal and nominal["surface_marks"]):
+            if shaft_ok:
+                # A fresh Qt process avoids the known same-process reopen/export
+                # hang in the headless FreeCAD 1.0 route; it checks reopened
+                # NativeDimensions against the BRep-bound values before export.
+                App.closeDocument(doc.Name)
+                doc=None
+                profile_path=stage/"shaft-profile.json"
+                profile_path.write_text(json.dumps(shaft_data,ensure_ascii=False),encoding="utf-8")
+                lib=next((Path(q) for q in sys.path if q and (Path(q)/"FreeCAD.so").is_file()),None)
+                if lib is None:raise RuntimeError("Не определена библиотека нативного экспорта FreeCAD.")
+                shaft_data["native_export_attempts"]=runpy.run_path(str(Path(__file__).with_name("shaft_export_worker.py")))["export"](native,pdf,profile_path,lib)
+            elif house_ok or is_covered or (nominal and nominal["surface_marks"]):
                 # В FreeCAD 1.0 первый показ нового символа может обогнать пересчёт X/Y.
                 page_names = [p.Name for p in finish_pages]
                 App.closeDocument(doc.Name)
                 doc = None
                 doc = App.openDocument(str(native))
+                if native_style:
+                    native_style["check"](doc,house["native_print_role_properties"])
                 page = doc.DraftPage
                 finish_pages = [doc.getObject(name) for name in page_names]
                 doc.recompute()
@@ -405,7 +447,7 @@ def make_draft(source, destination, section_y=None, bushing=False, declared=None
                 process = subprocess.run(["pdfunite", *paths, str(pdf)], check=False, capture_output=True, timeout=30)
                 if process.returncode:
                     raise RuntimeError("Не удалось объединить листы PDF.")
-            else:
+            elif not shaft_ok:
                 TechDrawGui.exportPageAsPdf(page, str(pdf))
             if not pdf.is_file() or pdf.stat().st_size < 500 or not native.is_file():
                 raise RuntimeError("CAD не вернул оба выходных файла.")
@@ -414,6 +456,19 @@ def make_draft(source, destination, section_y=None, bushing=False, declared=None
                     raise RuntimeError("Полученный файл не является PDF.")
             if house_ok:
                 house_helper["verify_pdf"](pdf, house)
+                color_findings=native_style["chromatic_areas"](pdf)
+                if color_findings:
+                    raise RuntimeError("TECHDRAW_CHROMATIC_EXPORT: "+json.dumps(color_findings[:10],ensure_ascii=False))
+                house["native_pdf_color_guard"]="selected_svg_rgb_styles_no_chromatic_color"
+                house["native_pdf_width_normative_status"]="requires_role_addressed_vector_check"
+            if bushing:
+                audit = runpy.run_path(str(Path(__file__).with_name("bushing_pdf.py")))["verify_axes"]
+                sec=doc.SectionAA
+                targets=[(sec.X.Value+ux*sec.Scale,297-sec.Y.Value-uy*sec.Scale)
+                         for ux,uy in (mark["tip_in_view_mm"] for mark in nominal["surface_marks"])]
+                report["bushing"]["end_view_centerlines"]["pdf_check"] = audit(pdf, nominal["end_view_centerlines"], targets)
+                if set(edge_counts) != {"Right","Top","SectionAA"}:
+                    raise RuntimeError("BUSHING_VIEWS: неожиданное число изображений.")
             if shaft_ok:
                 audit = runpy.run_path(str(Path(__file__).with_name("shaft_pdf.py")))["verify"]
                 report["eskd_review"]["pdf_checks"] = audit(pdf, shaft_data)
@@ -433,6 +488,9 @@ def make_draft(source, destination, section_y=None, bushing=False, declared=None
         finally:
             if saved_locale is not None:
                 QtCore.QLocale.setDefault(saved_locale)
+            if bushing:
+                if old_snap is None:snap_prefs.RemBool("SnapViews")
+                else:snap_prefs.SetBool("SnapViews",old_snap)
             if layout_tmp is not None:
                 layout_tmp.cleanup()
             if section_y is not None or house_ok:

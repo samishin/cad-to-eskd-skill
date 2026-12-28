@@ -12,7 +12,7 @@ import fitz
 
 root=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(root/"scripts"))
-from bearing_cup_sheet import drawing,verify
+from bearing_cup_sheet import drawing,verify,verify_detail_labels
 from bearing_cup_dimensions import verify_dimensions
 from verify_corpus import checked,digest
 from roughness_trace import MECHANICAL, OPTICAL, check_length, ra_base
@@ -74,8 +74,8 @@ with tempfile.TemporaryDirectory() as td:
     except ValueError as exc:
         assert "185×55" in str(exc)
     else:raise AssertionError("Лист без граф основной надписи принят.")
-    assert [(r["view"],r["printed_scale"]) for r in result["drawing_scales"]]==[("Торец","2:1"),("А–А","2:1"),("I","5:1")]
-    for field,factor,view in (("front_factor",1.8,"Торец"),("detail_xfactor",4,"I")):
+    assert [(r["view"],r["printed_scale"]) for r in result["drawing_scales"]]==[("Торец","2:1"),("А–А","2:1"),("Б","5:1")]
+    for field,factor,view in (("front_factor",1.8,"Торец"),("detail_xfactor",4,"Б")):
         bad=out/(field+".pdf")
         drawing(bad,g,**{field:factor})
         assert words(a)==words(bad)
@@ -94,7 +94,22 @@ with tempfile.TemporaryDirectory() as td:
     assert words(a)==words(hidden_scale)
     try: verify(hidden_scale,g,meta)
     except ValueError as exc: assert "обозначение масштаба не видно" in str(exc), exc
-    else: raise AssertionError("Скрытый масштаб I принят.")
+    else: raise AssertionError("Скрытый масштаб Б принят.")
+    for case in ("roman","mismatch","small","wrong_circle","missing_shelf","tt_header"):
+        bad=out/("detail-"+case+".pdf")
+        drawing(bad,g,detail_mutation=case)
+        with fitz.open(bad) as doc:
+            try:verify_detail_labels(doc[0],g)
+            except ValueError as exc:assert str(exc).startswith("PDF_DETAIL:"),exc
+            else:raise AssertionError("Принята неверная выноска: "+case)
+    with fitz.open(a) as doc:
+        page=doc[0];u=72/25.4
+        w=next(w for w in page.get_text("words") if w[4]=="Б" and w[0]/u<450)
+        page.draw_rect(fitz.Rect(w[:4]),color=None,fill=(1,1,1),overlay=True)
+        try:verify_detail_labels(page,g)
+        except ValueError as exc:assert str(exc).startswith("PDF_DETAIL:"),exc
+        else:raise AssertionError("Принята скрытая буква выноски.")
+    print("PASS: семь подмен обозначения/геометрии/заголовка/видимости выносного элемента отклонены.")
     wrong_trace=out/"wrong-trace.pdf"
     drawing(wrong_trace,g,section_shift=18)
     assert words(a)==words(wrong_trace)

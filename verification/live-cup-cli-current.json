@@ -1,0 +1,130 @@
+{
+  "scope": "limited bearing cup educational draft without GD&T/HT",
+  "positive": [
+    {
+      "case": "original",
+      "step_sha256": "69f15281a9726e8d11f184027d6a28ffb9e7a3ccb2d96259c80166a5fb0fa026",
+      "pdf_sha256": "426bfdb671ec21b486fa7144f2d6746c4ae4bbb6d420f535dc4ff21b33e4815f",
+      "requirement_sha256": "251d3630ae11f428942c53aa584e05b1f44d5e6dcf317694a4681d87ed9ff831",
+      "nominals": {
+        "rear": 60.0,
+        "front": 90.0,
+        "small": 36.0,
+        "seat": 44.0,
+        "groove": 48.0,
+        "length": 58.0,
+        "flange_thickness": 20.0,
+        "shoulder": 24.0,
+        "groove_width": 4.0,
+        "groove_from_front": 10.0,
+        "hole": 7.0,
+        "pcd": 74.0,
+        "hole_angle": 90
+      },
+      "volume_mm3": 154315.03114433071,
+      "BRep_delta": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "novel",
+      "step_sha256": "7db4f7efa614058f9b047bce4aff3185e14cae0ac18458f7d454d2664a783508",
+      "pdf_sha256": "bf4ac8761249ee0590ce24e12dc99f343a31cd7432f7c6829cd5429020cb7007",
+      "requirement_sha256": "ef93177e2ef2df48e69bdf817082e7fb8a823db2abee09b3e408a85ec2ce4800",
+      "nominals": {
+        "rear": 59.0,
+        "front": 89.0,
+        "small": 36.0,
+        "seat": 45.0,
+        "groove": 49.0,
+        "length": 57.0,
+        "flange_thickness": 20.0,
+        "shoulder": 23.0,
+        "groove_width": 4.0,
+        "groove_from_front": 10.0,
+        "hole": 7.0,
+        "pcd": 74.0,
+        "hole_angle": 90
+      },
+      "volume_mm3": 143833.89265379176,
+      "BRep_delta": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "boundary",
+      "step_sha256": "261d41e9fdd40803b873c460336bd04a63871bd71774bc93970aac7cf4bf0687",
+      "pdf_sha256": "5b90b3542da4538db1d5eb4082e25941ccddae9c2ece6251b5cbb7c1544f9a23",
+      "requirement_sha256": "73e9683b96be98483ad091f87db14c15347178803442eed13d44ab7b1055647d",
+      "nominals": {
+        "rear": 61.0,
+        "front": 92.0,
+        "small": 38.0,
+        "seat": 46.0,
+        "groove": 50.0,
+        "length": 59.0,
+        "flange_thickness": 20.0,
+        "shoulder": 25.0,
+        "groove_width": 5.0,
+        "groove_from_front": 9.0,
+        "hole": 7.5,
+        "pcd": 76.0,
+        "hole_angle": 90
+      },
+      "volume_mm3": 157028.5817988688,
+      "BRep_delta": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "demo",
+      "pdf_sha256": "82e1d8c4ae3c594e664f4200e7df6576ff5efc733e9ec227a32d1c08884c3e66"
+    }
+  ],
+  "negative": [
+    "stale_hash",
+    "wrong_orient",
+    "unknown_gdt",
+    "unknown_ht",
+    "missing_scope",
+    "wrong_scope",
+    "unknown_fit",
+    "wrong_h7",
+    "missing_dev",
+    "extra_dev",
+    "missing_ra",
+    "invalid_angle",
+    "wrong_ra",
+    "reversed_dev",
+    "no_requirements",
+    "designation_overflow",
+    "material_overflow",
+    "unequal_seat",
+    "missing_groove",
+    "missing_hole",
+    "unequal_offsets",
+    "unequal_diameter",
+    "blind",
+    "extra_hole",
+    "extra_flat",
+    "shift",
+    "tilt",
+    "clocked",
+    "wide_groove",
+    "outer_range",
+    "pdf_hole",
+    "pdf_cut",
+    "pdf_section",
+    "pdf_dimension",
+    "pdf_detail_marker",
+    "pdf_ra",
+    "pdf_masked_seat",
+    "tamper_pdf"
+  ],
+  "positive_count": 4,
+  "negative_count": 38,
+  "manufacturing_release_allowed": false
+}

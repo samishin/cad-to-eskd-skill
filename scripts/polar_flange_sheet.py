@@ -88,9 +88,9 @@ def draw(path,g,r,*,wrong_group=False,wrong_cut=False,omit_tolerance=False,wrong
     for x in (X-151,X+151):
         s.line((x-3,Y),(x+3,Y),.8)
         s.line((x,Y+9),(x,Y),.34);s.arrow(x,Y,0,-1)
-        s.text(x,Y+15,"А",4.2)
+        s.text(x,Y+17,"А",8)
     s.text(X+20,389,"Вид сверху",4.1,False)
-    s.text(X,43,"А–А",5)
+    s.text(X,43,"А–А",8)
     t=g["height"]
     base=Z+2*t
     for lo,hi in ((-70,-15),(15,19.5 if not wrong_cut else 18.5),(24.5,70)):
@@ -139,13 +139,12 @@ def draw(path,g,r,*,wrong_group=False,wrong_cut=False,omit_tolerance=False,wrong
         (229,"Углы: «+» против часовой стрелки на виде сверху."),
         (240,"Допуск угла относится к каждому отверстию от его номинала."),
         (249,"* Размеры для справок."),
-        (275,"1. Прочие поверхности: Ra "+r["general_ra"]+"."),
-        (286,"2. Заусенцы удалить."),
-        (305,"Учебный лист. Не для производства."),
+        (315,"1. Прочие поверхности: Ra "+r["general_ra"]+"."),
+        (326,"2. Заусенцы удалить."),
+        (349,"Учебный лист. Не для производства."),
     ]
-    s.text(343,263,"Технические требования",4.5,False)
     for y,label in notes:
-        s.text(343,y,label,4.0,False)
+        s.text(343 if y<300 else 408,y,label,4.0,False)
     form1(s,designation=r["designation"],name=NAME,material=r["material"],scale="2:1",
           page_format="А2",revision=r["revision"],auxiliary=False)
     s.finish()
@@ -178,11 +177,11 @@ def audit(path,g,r):
             (229,"Углы: «+» против часовой стрелки на виде сверху."),
             (240,"Допуск угла относится к каждому отверстию от его номинала."),
             (249,"* Размеры для справок."),
-            (275,"1. Прочие поверхности: Ra "+r["general_ra"]+"."),
-            (286,"2. Заусенцы удалить."),
-            (305,"Учебный лист. Не для производства."),
+            (315,"1. Прочие поверхности: Ra "+r["general_ra"]+"."),
+            (326,"2. Заусенцы удалить."),
+            (349,"Учебный лист. Не для производства."),
         ):
-            cells(342,y-6,583,y+2,label,"POLAR_PDF_REQUIREMENTS")
+            cells(342 if y<300 else 407,y-8,588,y+2,label,"POLAR_PDF_REQUIREMENTS")
         cells(110,9,230,20,"⌀140 "+r["outer_dev"],"POLAR_PDF_DIM")
         cells(23,69,29,95,"18 "+r["height_dev"],"POLAR_PDF_DIM")
         cells(142,104,208,112,"⌀30 "+r["central_dev"],"POLAR_PDF_DIM")
@@ -232,8 +231,8 @@ def audit(path,g,r):
             if (normal((x-3,Y),(x+3,Y)) not in segments or
                 not any(dist(a,(x,Y))<.06 for a in arrows)):
                 raise ValueError("POLAR_PDF_TRACE: разрез не привязан к линии через У.")
-            cells(x-3,Y+9,x+3,Y+17,"А","POLAR_PDF_TRACE")
-        cells(X-15,37,X+15,45,"А–А","POLAR_PDF_TRACE")
+            cells(x-5,Y+8,x+5,Y+19,"А","POLAR_PDF_TRACE")
+        cells(X-18,33,X+18,45,"А–А","POLAR_PDF_TRACE")
         if normal((X+49,Y),(X+70,Y+10)) not in thin:
             raise ValueError("POLAR_PDF_LEADER: установочное отверстие не связано с У.")
         cells(X+70,Y+3,X+83,Y+10,"У","POLAR_PDF_LEADER")

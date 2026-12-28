@@ -1,0 +1,12 @@
+{
+ "designation":"СПУРВ.0064","revision":"01","source":"Авторское учебное задание, не утверждённые требования изделия","manufacturing_release_allowed":false,
+ "material":"Сталь 45 ГОСТ 1050-2013","density_kg_m3":7850,
+ "stock":[120,70,24],"overall_limits":[0.2,0.2,0.1],
+ "seats":[
+  {"id":"1","x":30,"y":35,"diameter":20,"fit":"H7","deviation_mm":[0.021,0],"counterbore_diameter":32,"depth":4,"entry":"top","Ra":0.8,"chamfer":0.5},
+  {"id":"2","x":90,"y":35,"diameter":20,"fit":"H8","deviation_mm":[0.033,0],"counterbore_diameter":32,"depth":6,"entry":"bottom","Ra":1.6,"chamfer":0.5}
+ ],
+ "mounts":[{"id":"3","x":12,"y":10},{"id":"4","x":108,"y":10},{"id":"5","x":12,"y":60},{"id":"6","x":108,"y":60}],
+ "requirements":{"mount_diameter":7,"mount_deviation_mm":[0.1,0],"position_pm_mm":0.1,"counterbore_deviation_mm":[0.2,0],"counterbore_depth_pm_mm":0.1,"chamfer_pm_mm":0.1,"chamfer_angle_deg":45,"chamfer_angle_pm_deg":1,"Ra_lower_face":1.6,"Ra_other":6.3,"parallelism_top_to_bottom":0.05},
+ "notes":"Посадочные места одинакового номинала, не одинакового допуска. Базы и требования назначены для этого учебного задания; метод контроля и выпуск КД не утверждены."
+}

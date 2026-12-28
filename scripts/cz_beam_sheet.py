@@ -43,7 +43,7 @@ def draw(path,g,r,defect=""):
     validate(r)
     if g["pads_x_mm"]!=r["pads_x_mm"]:raise ValueError("PDF_INTAKE")
     s=Sheet(path,594,420);s.c.setTitle(r["designation"]+" • Общее поле плоскостности")
-    s.rect(20,5,589,415,.5);s.text(224,18,"Б–Б",4.8)
+    s.rect(20,5,589,415,.5);s.text(224,18,"Б–Б",7.3)
     poly=[(64,136),(64,88)]
     for a,b in PADS:poly.extend(((sx(a),88),(sx(a),72),(sx(b),72),(sx(b),88)))
     poly.extend(((384,88),(384,136)))
@@ -65,7 +65,7 @@ def draw(path,g,r,defect=""):
     for x in (56,392):
         s.line((x-3,sy(40)),(x+3,sy(40)),.62)
         s.line((x,sy(40)+12),(x,sy(40)),.42);s.arrow(x,sy(40),0,-1)
-        s.text(x,sy(40)+18,"Б",4.2)
+        s.text(x,sy(40)+20,"Б",7.3)
     s.line((42,370),(54,370),.26);s.arrow(54,370,1,0);s.text(57,371,"X",3.5)
     s.line((42,370),(42,358),.26);s.arrow(42,358,0,-1);s.text(42,355,"Y",3.5)
     s.text(62,362,"0",3.55)
@@ -73,7 +73,6 @@ def draw(path,g,r,defect=""):
     vertical(s,407,175,355,384,384,"90 ±0,20")
 
 
-    s.text(429,19,"Технические требования",4.45,False)
     for j,t in enumerate(("1. Площадки П1–П3: Ra ≤ 0,8 мкм.",
             "2. Отверстие III: Ra ≤ 1,6 мкм.",
             "3. Остальные поверхности: Ra ≤ 6,3 мкм.",
@@ -100,7 +99,8 @@ def draw(path,g,r,defect=""):
 
     # Сечение одного типового отверстия: фактический масштаб 4:1.
     cx=499;top=249;step=269;bottom=345
-    s.text(cx,227,"В (4:1). Сечение отверстий I и II",3.8)
+    s.text(467,228,"В (4:1)",7.3)
+    s.text(487,228,"Сечение отверстий I и II",3.8,False)
     for side in (-1,1):
         poly=[(cx+side*a,y) for a,y in ((42,top),(30,top),(30,step),(18,step),(18,bottom),(42,bottom))]
         z=cx+side*42
@@ -139,7 +139,7 @@ def audit(path,g,r):
                 if not sx(a[0])<x<sx(a[1]) or ((x,52),(x,72)) not in lines:
                     raise ValueError("PDF_CZ_TARGET")
             for x0,y0,x1,y1,code in ((112,28,335,77,"PDF_CZ_VISIBILITY"),(33,81,406,142,"PDF_SECTION"),
-                   (37,167,414,398,"PDF_PLAN"),(425,12,575,222,"PDF_REQUIREMENTS"),(447,223,575,358,"PDF_COUNTERBORE")):
+                   (37,167,414,398,"PDF_PLAN"),(425,12,575,222,"PDF_REQUIREMENTS"),(445,221,575,358,"PDF_COUNTERBORE")):
                 args={"clip":fitz.Rect(*(v*U for v in (x0,y0,x1,y1))),"matrix":fitz.Matrix(3,3),
                       "colorspace":fitz.csGRAY}
                 if page.get_pixmap(**args).samples!=b[0].get_pixmap(**args).samples:raise ValueError(code)

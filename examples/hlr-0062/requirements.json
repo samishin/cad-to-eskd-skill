@@ -1,0 +1,20 @@
+{
+  "designation":"СПУРВ.0062",
+  "revision":"01",
+  "source":"Авторский учебный образец, не утверждённые требования изделия",
+  "manufacturing_release_allowed":false,
+  "thickness_mm":2,
+  "width_mm":40,
+  "inner_radius_mm":8,
+  "outer_radius_mm":10,
+  "bend_angle_deg":90,
+  "flange_from_tangent_mm":[36,28],
+  "window":{"y0":-4,"y1":4,"start_x":-5,"end_angle_deg":45,"cut_type":"wrapped radial, end cut perpendicular to local neutral-surface tangent"},
+  "virtual_neutral_factor":0.4,
+  "neutral_factor_source":"Авторское допущение для демонстрации; не измерено в цехе",
+  "material":"Лист 2 ГОСТ 19904-90\nК270В-5-IIIа-Н-08пс ГОСТ 16523-97",
+  "density_kg_m3":7850,
+  "tolerances":{"sheet":0.1,"width":0.2,"legs":0.15,"bend_radius":0.2,"bend_angle":0.5,"window_width":0.1,"window_length":0.1,"window_position":0.15,"general_linear":0.2,"general_angle":1},
+  "roughness":{"sheet_surfaces":3.2,"cut_edges":6.3},
+  "note":"No shop tooling validated; nominal neutral-line pattern only; DXF is not NC."
+}

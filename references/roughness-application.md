@@ -9,7 +9,7 @@
 
 ## Исполняемая проверка
 
-`python scripts/roughness_application.py drawing.pdf manifest.json`
+`python scripts/spurv.py roughness-review drawing.pdf manifest.json`
 
 Манифест должен происходить из независимого перечня поверхностей STEP/требований и сверки их конкретных адресов. Координаты в физических мм листа, от верхнего левого угла; проверка связывает точный SHA256 PDF с выбранными штрихами и надписью. Полный пример с учебными PDF создаёт `python tests/roughness_application.py <новый каталог>`.
 

@@ -81,7 +81,7 @@ def draw(path,req,defect=None):
     for i,(ox,side) in enumerate(zip(CX,sides)):
         letter="АБ"[i]
         s.text(ox,38,f"Рис. {i+1}",5.3)
-        s.text(ox,72,f"{letter}–{letter}",4.6)
+        s.text(ox,72,f"{letter}–{letter}",7.8)
         for pp in CUT:
             poly=[(ox+2*x*side,B-2*z) for x,z in pp]
             s.hatch(poly,1,4)
@@ -102,7 +102,7 @@ def draw(path,req,defect=None):
         for x in (ox-69,ox+69):
             s.line((x-3,PY),(x+3,PY),.72)
             s.line((x,PY+8),(x,PY),.3);s.arrow(x,PY,0,-1)
-            s.text(x,PY+14,letter,4)
+            s.text(x,PY+17,letter,7.8)
         if i==0:
             vd(s,B-20,B,90,90,71,"10 ±0,10")
             hd(s,ox-60,ox+60,248,248,263,"60 ±0,20")
@@ -140,7 +140,6 @@ def draw(path,req,defect=None):
         s.c.setFillColorRGB(1,1,1)
         s.c.rect(*s.p(x2+.6,ROWS[2]+.5),(x3-x2-1.2)*U,U,stroke=0,fill=1)
         s.c.setFillColorRGB(0,0,0)
-    s.text(326,274,"Технические требования",4.6,False)
     lines=(
         "1. Все четыре отверстия сквозные.",
         "2. Цековка с нижней стороны: ⌀10 +0,10 мм;",
@@ -154,7 +153,7 @@ def draw(path,req,defect=None):
         "8. Цековка соосна указанному отверстию ⌀6;",
         "    смещение центра цековки не более 0,05 мм.",
     )
-    for i,line in enumerate(lines):s.text(326,285+i*7,line,3.85,False)
+    for i,line in enumerate(lines):s.text(408,285+i*7,line,3.85,False)
     s.text(57,375,"Учебный образец. Не для производства.",3.8,False)
     form1(s,designation=req["designation"],name=req["name"],material=req["material"],
           scale="2:1",page_format="А2",revision=req["revision"],auxiliary=False)
@@ -231,7 +230,7 @@ def audit(path,g,req):
             ((133,255,170,263),"60 ±0,20"),((50,187,56.9,220),"44 ±0,15"),
             ((65,94,70.9,116),"10 ±0,10"),((232,224,238.9,248),"12 ±0,10"),
             ((256,199,262.9,235),"32 ±0,10"),
-            ((325,288,565,302),"2. Цековка с нижней стороны: ⌀10 +0,10 мм; глубина 2 ±0,10 мм от нижней плоскости."),
+            ((407,288,585,302),"2. Цековка с нижней стороны: ⌀10 +0,10 мм; глубина 2 ±0,10 мм от нижней плоскости."),
         )
         for coords,label in required_labels:
             if words(*coords)!=label:

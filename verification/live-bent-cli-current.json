@@ -1,0 +1,195 @@
+{
+  "scope": "limited two nonparallel radial cuts; educational numerical draft only",
+  "positive": [
+    {
+      "case": "original",
+      "step_sha256": "236b47eed5ddb224328e11659211e7cfaa141631dc4b07a1f6b887a6c11cef78",
+      "pdf_sha256": "89eaf614d7a0e948c4a249b4ed4a399aade58d1cd449f537d4b281c8e8edc93e",
+      "requirement_sha256": "53bd2d1fef4027c874625cdb4318665da9fbb12740f58909cdb963610687afc2",
+      "size": [
+        140.0,
+        24.0
+      ],
+      "ports": [
+        {
+          "id": "P1",
+          "termination": "through",
+          "radius": 30.0,
+          "angle_deg": 180.0,
+          "bore": 10.0,
+          "depth": 24.0
+        },
+        {
+          "id": "P2",
+          "termination": "blind",
+          "radius": 50.0,
+          "angle_deg": 36.869898,
+          "bore": 12.0,
+          "depth": 15.0,
+          "counter": 20.0,
+          "counter_depth": 5.0
+        }
+      ],
+      "section_areas_mm2": [
+        1440.0,
+        1460.0
+      ],
+      "BRep_delta": [
+        0.0,
+        0.0
+      ],
+      "analytic_volume_delta_mm3": 5.820766091346741e-11,
+      "behind_projection_exclusion_clearance_mm": [
+        30.0,
+        19.0
+      ]
+    },
+    {
+      "case": "novel",
+      "step_sha256": "66c6c4d24583c8049d94eb7b3110790e93bad77a5f84e14ab9cfbe6d21da73ab",
+      "pdf_sha256": "4f52347a8acb3454e2429a6332c2bde9557b751a081a71d072e8ddff7c00649e",
+      "requirement_sha256": "cc059e7c7e4cab8b9281674b33d2c5aaa390bfeef6018f71050fd720e6366330",
+      "size": [
+        138.0,
+        28.0
+      ],
+      "ports": [
+        {
+          "id": "P1",
+          "termination": "through",
+          "radius": 31.0,
+          "angle_deg": 180.0,
+          "bore": 12.0,
+          "depth": 28.0
+        },
+        {
+          "id": "P2",
+          "termination": "blind",
+          "radius": 50.477718,
+          "angle_deg": 33.690068,
+          "bore": 12.0,
+          "depth": 19.0,
+          "counter": 22.0,
+          "counter_depth": 6.0
+        }
+      ],
+      "section_areas_mm2": [
+        1595.9999999999995,
+        1644.0
+      ],
+      "BRep_delta": [
+        0.0,
+        0.0
+      ],
+      "analytic_volume_delta_mm3": -5.820766091346741e-11,
+      "behind_projection_exclusion_clearance_mm": [
+        31.0,
+        19.793559124473155
+      ]
+    },
+    {
+      "case": "boundary",
+      "step_sha256": "dd0c0331328030047d888cf8d31f374a58c8344972e6822db306c641bd2b4ae6",
+      "pdf_sha256": "d8665b07335ace2b7c49efe77d7cd83bfbde5dd6453cd6f2b9796ac7c66562cf",
+      "requirement_sha256": "78de52206ad5fa7a4d084015347b0d07fb50cec976568a76c35c2c6289441f08",
+      "size": [
+        132.0,
+        32.0
+      ],
+      "ports": [
+        {
+          "id": "P1",
+          "termination": "through",
+          "radius": 33.0,
+          "angle_deg": 180.0,
+          "bore": 10.0,
+          "depth": 32.0
+        },
+        {
+          "id": "P2",
+          "termination": "blind",
+          "radius": 46.010868,
+          "angle_deg": 42.357455,
+          "bore": 15.0,
+          "depth": 23.0,
+          "counter": 24.0,
+          "counter_depth": 7.0
+        }
+      ],
+      "section_areas_mm2": [
+        1792.0,
+        1704.0000000000005
+      ],
+      "BRep_delta": [
+        0.0,
+        0.0
+      ],
+      "analytic_volume_delta_mm3": 2.3283064365386963e-10,
+      "behind_projection_exclusion_clearance_mm": [
+        22.0,
+        19.38554284913987
+      ]
+    },
+    {
+      "case": "demo",
+      "pdf_sha256": "fa9bb5730f33786ae32affed35f6eda6d224c6a0eee432767b16240c6810f2d7"
+    }
+  ],
+  "negative": [
+    "stale_hash",
+    "unknown_gdt",
+    "unknown_fit",
+    "missing_scope",
+    "wrong_scope",
+    "wrong_orientation",
+    "missing_orientation",
+    "wrong_angle",
+    "wrong_address",
+    "swap_roles",
+    "missing_port",
+    "missing_dev",
+    "wrong_axis_dev",
+    "extra_through_depth",
+    "missing_ra",
+    "wrong_ra",
+    "python_optimization_cannot_disable_audit",
+    "no_requirements",
+    "designation_overflow",
+    "material_overflow",
+    "geometry_missing",
+    "geometry_wrong_angle",
+    "geometry_wrong_direction",
+    "geometry_wrong_branch",
+    "geometry_close",
+    "geometry_lost_floor",
+    "geometry_swap_endings",
+    "geometry_unstepped",
+    "geometry_extra_pocket",
+    "geometry_extra_hole",
+    "geometry_flat",
+    "geometry_tilt",
+    "geometry_shift",
+    "geometry_extra_root",
+    "same_volume_new_sha_wrong_confirmed_station_angle",
+    "valid_geometry_layout_collision",
+    "pdf_drift",
+    "pdf_swap_id",
+    "pdf_angle",
+    "pdf_reverse",
+    "pdf_angle_arc",
+    "pdf_section",
+    "pdf_false_seam",
+    "pdf_ra",
+    "pdf_rough_id",
+    "pdf_rough_general",
+    "pdf_table",
+    "pdf_rough_table",
+    "pdf_masked_angle_cell",
+    "pdf_masked_cut_arrow",
+    "tamper_pdf",
+    "rehashed_masked_pdf_reaudit"
+  ],
+  "positive_count": 4,
+  "negative_count": 52,
+  "manufacturing_release_allowed": false
+}

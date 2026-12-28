@@ -80,7 +80,7 @@ def verify_trace(page, *, axis, marker_boxes, label_boxes, section_box,
 def cup_trace(page,g):
     expected=[(142-2*g["p"],141),(142+2*g["p"],141),(142,141-2*g["p"]),(142,141+2*g["p"])]
     result=verify_trace(page,axis=1,marker_boxes=((110,37,181,49),(110,232,181,245)),
-                        label_boxes=((104,39,156,46),(104,235,156,242)),section_box=(316,16,341,25),
+                        label_boxes=((118,32,134,46),(118,229,134,243)),section_box=(315,12,342,25),
                         direction=(1,0),outline_limits=(141-2*g["front"],141+2*g["front"]),
                         expected_station=142)
     centers=[]
@@ -127,6 +127,6 @@ def cup_trace(page,g):
 def pocket_trace(page,d):
     y=59+d["width"]-d["offset_y"]-d["pocket_width"]/2
     return {**verify_trace(page,axis=0,marker_boxes=((49,70,59,149),(215,70,222,149)),
-                           label_boxes=((50,80,58,158),(215,80,221,158)), section_box=(126,190,145,198),
+                           label_boxes=((50,80,58,160),(215,80,221,160)), section_box=(121,187,151,198),
                            direction=(0,-1), outline_limits=(61,61+d["length"]),expected_station=y),
             "features":["середина глухого кармана"]}

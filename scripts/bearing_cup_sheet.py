@@ -1,8 +1,8 @@
-"""А2 учебного стакана: торец, А–А, канавка I и схема цементации."""
+"""А2 учебного стакана: торец, А–А, канавка Б и схема цементации."""
 import argparse
 from hashlib import sha256
 import json
-from math import hypot
+from math import hypot,sqrt
 from pathlib import Path
 import tempfile
 
@@ -18,7 +18,7 @@ from pdf_sections import cup_trace
 def n(v):
     return f"{v:g}".replace(".",",")
 
-def drawing(path,g,shift=False,*,wrong_face=False,wrong_datum=False,front_factor=2,detail_xfactor=5,section_shift=0):
+def drawing(path,g,shift=False,*,wrong_face=False,wrong_datum=False,front_factor=2,detail_xfactor=5,section_shift=0,detail_mutation=None):
     s=Sheet(path,594,420)
     s.rect(20,5,589,415,.70)
     from reportlab.pdfbase import pdfmetrics
@@ -31,7 +31,7 @@ def drawing(path,g,shift=False,*,wrong_face=False,wrong_datum=False,front_factor
     def hatch(pts,pitch=5):
         s.c.saveState();s.c.clipPath(s.path(pts),stroke=0,fill=0)
         for k in range(0,1020,pitch):
-            s.line((k,0),(k-420,420),.18)
+            s.line((k,0),(k-420,420),.24)
         s.c.restoreState()
     def dash(a,b,style=(7,2,1,2),width=.22):
         s.c.setDash([k*U for k in style]);s.line(a,b,width);s.c.setDash()
@@ -97,7 +97,7 @@ def drawing(path,g,shift=False,*,wrong_face=False,wrong_datum=False,front_factor
     for yy in (cy-98,cy+98):
         cut=cx+section_shift
         s.line((cut,yy-3),(cut,yy+3),.65);s.line((cut-10,yy),(cut,yy),.35)
-        s.arrow(cut,yy,1,0);label(cx-13,yy+1,"А",4.2)
+        s.arrow(cut,yy,1,0);label(cx-15,yy+1,"А",8.4)
     # Четыре отверстия одного массива: размер, тип и положение раздельно.
     t=(cx-5,cy-2*p-5); bend=(103,39)
     s.line(t,bend);s.line(bend,(43,39))
@@ -134,7 +134,7 @@ def drawing(path,g,shift=False,*,wrong_face=False,wrong_datum=False,front_factor
         sec(main,sign);sec(lip,sign)
     for lo,hi in ((ox-11,288),(298,394),(404,410)):
         dash((lo,oy),(hi,oy))
-    label(328,22,"А–А",5.5)
+    label(328,23,"А–А",8.4)
     hdim(ox,ox+2*e,37,(oy-2*ro,oy-2*rf),f"{n(e)} ±0,15")
     hdim(ox+2*b,ox+2*e,45,(oy-2*rf,oy-2*rf),f"{n(e-b)} ±0,10")
     hdim(ox,ox+2*a,242,(oy+2*ro,oy+2*rs),f"{n(a)} ±0,10")
@@ -176,10 +176,17 @@ def drawing(path,g,shift=False,*,wrong_face=False,wrong_datum=False,front_factor
     ra(ox+2*a+4,oy-2*rs,1,"Ra 0,8")
     ra(ox+2*d+5,oy-2*rs,1,"Ra 0,8")
     # Выносной элемент: фактический участок разреза, а не вновь заданная геометрия.
-    circ(ox+g["g0"]+g["g1"],oy-2*rg,11,.25)
-    s.line((ox+c+d+8,oy-2*rg-8),(ox+c+d+19,oy-2*rg-21))
-    label(ox+c+d+20,oy-2*rg-22,"I",4.2)
-    label(513,72,"I (5:1)",5.5)
+    # Б — буквенное обозначение в порядке после разреза А–А.
+    # Окружность, выноска и полка адресуются фактическому пазу.
+    gx,gy=ox+g["g0"]+g["g1"],oy-2*rg
+    circ(gx+(3 if detail_mutation=="wrong_circle" else 0),gy,11,.25)
+    k=11/sqrt(2)
+    s.line((gx+k,gy-k),(gx+19,gy-21))
+    if detail_mutation!="missing_shelf":s.line((gx+19,gy-21),(gx+35,gy-21))
+    marker="I" if detail_mutation=="roman" else "Б"
+    title="В" if detail_mutation=="mismatch" else marker
+    label(gx+27,gy-22.6,marker,4.2 if detail_mutation=="small" else 8.4)
+    label(513,73,title+" (5:1)",8.4)
     mx,my=497,131
     w=(d-c)*5; depth=(rg-rs)*5
     poly=[(mx-23,my-31),(mx+w+23,my-31),(mx+w+23,my),(mx+w,my),
@@ -199,17 +206,17 @@ def drawing(path,g,shift=False,*,wrong_face=False,wrong_datum=False,front_factor
     line=(tx+2*a,tx+2*c)
     if shift:dash((tx,ty-2*ri+.9),(tx+2*a,ty-2*ri+.9),(8,2,1,2),.55)
     else:dash((line[0],y+.9),(line[1],y+.9),(8,2,1,2),.55)
-    leader("Участок С",(sum(line)/2,y+.9),(135,371),(176,371),3.1)
-    label(411,280,"Технические требования",4.8)
-    for yy,t in ((291,"1. Цементировать только участок С по схеме."),
+    leader("Участок В",(sum(line)/2,y+.9),(135,371),(176,371),3.1)
+    if detail_mutation=="tt_header":label(478,280,"Технические требования",4.8)
+    for yy,t in ((291,"1. Цементировать только участок В по схеме."),
                  (300,"2. После шлифования: h 0,70…0,90 мм; 58…62 HRC."),
                  (309,"3. h — эффективная глубина слоя."),
                  (316,"    Метод контроля не утверждён."),
-                 (325,"4. ⌀44 +0,025 относится к обоим посадочным пояскам."),
+                 (325,"4. ⌀44 +0,025 мм относится к обоим посадочным пояскам."),
                  (334,"5. Остальные обрабатываемые поверхности: Ra 6,3."),
                  (342,"6. Заусенцы удалить."),
                  (353,"Учебные допуски. Не для производства.")):
-        s.text(306,yy,t,3.9,False)
+        s.text(407,yy,t,3.9,False)
         labels.append((None,yy,t.strip()))
     form1(s,designation="СПУРВ.0018",name="Стакан подшипника",
           material="Сталь 20Х",scale="2:1",page_format="А2",revision="03")
@@ -300,6 +307,86 @@ def verify_gdt(page,g):
         raise ValueError("PDF_GDT_TARGET: не подтверждены рамка положения осей отверстий или точные размеры.")
 
 
+def verify_detail_labels(page,g):
+    """Independent PDF geometry + label glyph witnesses for this fixed profile."""
+    from fontTools.ttLib import TTFont
+    EPS=.07
+    gx,gy=270+g["g0"]+g["g1"],141-2*g["groove"]
+    paths=page.get_drawings()
+    circle=[]
+    for p in paths:
+        if p["type"]=="s" and len(p["items"])==4 and all(i[0]=="c" for i in p["items"]):
+            x,y,X,Y=[q/U for q in p["rect"]]
+            if max(abs(x-gx+11),abs(X-gx-11),abs(y-gy+11),abs(Y-gy-11))<EPS and .15<(p["width"] or 0)/U<.35 and p["dashes"]=="[] 0":circle.append(p)
+    if len(circle)!=1:raise ValueError("PDF_DETAIL: неверная замкнутая окружность выноски.")
+    k=11/sqrt(2);expected=[((gx+k,gy-k),(gx+19,gy-21)),((gx+19,gy-21),(gx+35,gy-21))]
+    lines=[(tuple((v.x/U,v.y/U) for v in i[1:])) for p in paths if p["type"]=="s" for i in p["items"] if i[0]=="l"]
+    def near(a,b):return hypot(a[0]-b[0],a[1]-b[1])<EPS
+    if not all(any(near(a,p) and near(b,q) or near(a,q) and near(b,p) for p,q in lines) for a,b in expected):
+        raise ValueError("PDF_DETAIL: нет связи окружности и полки выносного элемента.")
+    # Raw character records with their actual font identity and point size.
+    chars=[(ch,sp["size"],sp["font"]) for block in page.get_text("rawdict")["blocks"] if block["type"]==0
+           for line in block["lines"] for sp in line["spans"] for ch in sp["chars"]]
+    def in_zone(ch,box):
+        x,y,X,Y=ch["bbox"];a,b,c,d=box
+        return a<(x+X)/2/U<c and b<(y+Y)/2/U<d
+    dims=[(ch,sz,font) for ch,sz,font in chars if ch["c"]=="5" and in_zone(ch,(318,29,323,37))]
+    if len(dims)!=1:raise ValueError("PDF_DETAIL: нет свидетеля размерной цифры 5.")
+    def glyph_h(ch,sz,font):
+        path=("/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Oblique.ttf" if "Obli" in font
+              else "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf")
+        with TTFont(path) as tt:
+            glyph=tt["glyf"][tt.getBestCmap()[ord(ch["c"])]]
+            return (glyph.yMax-glyph.yMin)/tt["head"].unitsPerEm*sz/U
+    dim_h=glyph_h(*dims[0])
+    def raster_h(ch,sz,font):
+        # Restrict to cap region of the witness glyph, excluding its shelf/nearby geometry.
+        h=glyph_h(ch,sz,font); baseline=ch["origin"][1]/U
+        clip=fitz.Rect(ch["bbox"][0],(baseline-h-.25)*U,ch["bbox"][2],(baseline+.15)*U)
+        scale=8
+        px=page.get_pixmap(matrix=fitz.Matrix(scale,scale),clip=clip,colorspace=fitz.csGRAY,alpha=False)
+        buf=px.samples_mv
+        rows=[i for i in range(px.height) if any(v<145 for v in buf[i*px.stride:i*px.stride+px.width])]
+        if not rows:return 0.0
+        return (max(rows)-min(rows)+1)/(U*scale)
+    dim_raster=raster_h(*dims[0])
+    if not abs(dim_raster-dim_h)<.25:raise ValueError("PDF_DETAIL: несоответствие фактической высоты размерной цифры.")
+    zones=[("Б", (gx+19,gy-33,gx+35,gy-21)),("Б",(487,61,512,76)),
+           ("А",(118,32,134,46)),("А",(118,229,134,243)),("А",(315,12,328,25)),("А",(328,12,342,25))]
+    result=[]
+    for letter,box in zones:
+        matches=[(ch,sz,font) for ch,sz,font in chars if ch["c"]==letter and in_zone(ch,box)]
+        if len(matches)!=1:raise ValueError("PDF_DETAIL: отсутствует или не связана буква "+letter)
+        ch,sz,font=matches[0];h=glyph_h(ch,sz,font)
+        if not 1.8<=h/dim_h<=2.2:raise ValueError("PDF_DETAIL: высота буквы не приблизительно вдвое размерной цифры.")
+        clip=fitz.Rect(ch["bbox"])
+        pix=page.get_pixmap(matrix=fitz.Matrix(5,5),clip=clip,colorspace=fitz.csGRAY,alpha=False)
+        if not any(v<145 for v in pix.samples_mv):raise ValueError("PDF_DETAIL: буква невидима.")
+        actual=raster_h(ch,sz,font)
+        if abs(actual-h)>.25 or not 1.8<=actual/dim_raster<=2.2:
+            raise ValueError("PDF_DETAIL: фактическая растровая высота буквы не подтверждена.")
+        result.append({"letter":letter,"glyph_height_mm":round(h,3),
+                       "raster_height_mm":round(actual,3),"ratio_to_dimension":round(actual/dim_raster,3)})
+    if "Б (5:1)" not in page.get_text() or "Технические требования" in page.get_text():
+        raise ValueError("PDF_DETAIL: неправильное обозначение/заголовок ТТ.")
+    # Confirm all numbered clauses and the reserve immediately above stamp; no invented material.
+    import re
+    numbered=[]
+    for block in page.get_text("dict")["blocks"]:
+        if block.get("type")!=0:continue
+        for line in block["lines"]:
+            text="".join(sp["text"] for sp in line["spans"]).strip()
+            if re.match(r"^[1-6]\. ",text):
+                x,y,X,Y=[q/U for q in line["bbox"]]
+                if not (404<=x<X<=589 and 280<=y<Y<=355):
+                    raise ValueError("PDF_DETAIL: ТТ не над штампом.")
+                numbered.append(text)
+    if [t[:2] for t in numbered]!=["1.","2.","3.","4.","5.","6."] or "⌀44 +0,025 мм" not in numbered[3]:
+        raise ValueError("PDF_DETAIL: неполные ТТ или единицы.")
+    return {"designation":"Б","source_center_mm":[gx,gy],"shelf_checked":True,
+            "dimension_digit_height_mm":round(dim_h,3),"dimension_digit_raster_height_mm":round(dim_raster,3),
+            "letters":result,"TT_over_stamp":True,"TT_numbered_clauses":6}
+
 def verify(pdf,g,meta):
     labels,dimlabels,zone=meta
     issue=graphic_zone(pdf,**zone)
@@ -313,11 +400,12 @@ def verify(pdf,g,meta):
             def in_zone(r):
                 u=(r[0]+r[2])/2/U
                 return y-5<(r[1]+r[3])/2/U<y and (
-                    305<u<584 if x is None else abs(u-x)<max(len(t)*1.3,9))
+                    406<u<587 if x is None else abs(u-x)<(24 if t=="Б (5:1)" else max(len(t)*1.3,9)))
             ordered=sorted(filter(in_zone,words),key=lambda r:r[0])
             if " ".join(r[4] for r in ordered)!=t:
                 raise ValueError(f"PDF: отсутствует или пересекается надпись {t!r}.")
         scales=verify_cup_scales(page,g)
+        detail=verify_detail_labels(page,g)
         trace=cup_trace(page,g)
         coverage=verify_dimensions(page,g)
         verify_gdt(page,g)
@@ -328,7 +416,7 @@ def verify(pdf,g,meta):
                 raise ValueError(f"PDF: размер или отклонение отсутствует в зоне {t!r}.")
     return {"pdf_sha256":sha256(pdf.read_bytes()).hexdigest(),"labels_checked":len(labels)+len(dimlabels),
             "section_treatment_zone":zone,"geometry_gap_mm3":g["gap_mm3"],
-            "sheet_format":form,"drawing_scales":scales,"section_trace":trace,"dimension_coverage":coverage,"roughness_trace":cup_roughness_trace(g),"release_allowed":False}
+            "sheet_format":form,"drawing_scales":scales,"detail_labels":detail,"section_trace":trace,"dimension_coverage":coverage,"roughness_trace":cup_roughness_trace(g),"release_allowed":False}
 
 if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)

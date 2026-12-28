@@ -74,7 +74,7 @@ def views(s):
         for y in (70,156):
             s.line((x,y-4),(x,y+4),.6)
             s.line((x-9,y),(x,y),.33);s.arrow(x,y,1,0)
-            s.text(x-12,y+1.4,letter,4.2)
+            s.text(x-13,71.4 if y==70 else 164,letter,7.88)
 
 TT=("1. Обе лыски: Ra не более 1,6 мкм; цилиндры ⌀24: Ra не более 0,8 мкм.",
     "2. Остальные обработанные поверхности: Ra не более 6,3 мкм.",
@@ -95,13 +95,13 @@ def draw(path,g,r,defect=""):
         s.hatch(poly,1,4);s.poly(poly,.6)
         ax(s,(cx-45,YC),(cx+45,YC))
         ax(s,(cx,YC-45),(cx,YC+45))
-        s.text(cx,66,header,5)
+        s.text(cx,66,header,7.88)
         if i==0:
             vd(s,cx+49,YC-30,YC,cx,"15 ±0,05")
         else:
             hd(s,cx-30,cx,175,(YC+2*sqrt(175),YC+43),"15 ±0,05")
     for i,line in enumerate(TT):
-        s.text(326,221+9*i,line,3.9,False)
+        s.text(408,272+9*i,line,3.9,False)
     form1(s,designation=r["designation"],name=r["name"],material=r["material"],scale="2:1",
           page_format="А2",revision=r["revision"],auxiliary=False)
     s.finish()

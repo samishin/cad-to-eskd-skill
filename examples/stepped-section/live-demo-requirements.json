@@ -1,0 +1,61 @@
+{
+  "step_sha256": "e5456e9ebfa34929631fd4a2fdb6ba09e66ebe2901ed4284ec8bd5968d8dc94e",
+  "designation": "LIVE.STEPSEC.DEMO",
+  "revision": "01",
+  "source": "Отдельное авторское учебное задание для live-demo: не ревизия СПУРВ.0019",
+  "title": "Плита переходная",
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "functional_scope": "educational_numeric_only_no_fit_gdt_or_treatment",
+  "size_deviations": {
+    "length": "±0,1",
+    "width": "±0,1",
+    "thickness": "±0,1"
+  },
+  "port_nominals": {
+    "P1": {
+      "termination": "through",
+      "depth": 34.0,
+      "x": 32.0,
+      "y": 22.0,
+      "bore": 10.0,
+      "counter": 24.0,
+      "counter_depth": 6.0
+    },
+    "P2": {
+      "termination": "blind",
+      "depth": 22.0,
+      "x": 84.0,
+      "y": 50.0,
+      "bore": 14.0,
+      "counter": 28.0,
+      "counter_depth": 9.0
+    }
+  },
+  "port_deviations": {
+    "P1": {
+      "x": "±0,1",
+      "y": "±0,1",
+      "bore": "±0,1",
+      "counter": "±0,1",
+      "counter_depth": "±0,1"
+    },
+    "P2": {
+      "x": "±0,1",
+      "y": "±0,1",
+      "bore": "±0,1",
+      "counter": "±0,1",
+      "counter_depth": "±0,1",
+      "depth": "±0,1"
+    }
+  },
+  "roughness": {
+    "P1_bore": "3,2",
+    "P1_counter": "3,2",
+    "P1_shoulder": "3,2",
+    "P2_bore": "3,2",
+    "P2_counter": "3,2",
+    "P2_shoulder": "3,2",
+    "P2_floor": "1,6",
+    "general": "6,3"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "designation": "СПУРВ.0074",
+  "drawing_designation": "СПУРВ.0074 СБ",
+  "revision": "01",
+  "source": "Авторский учебный узел регулируемой опоры измерительной рамы",
+  "manufacturing_release_allowed": false,
+  "assembly_state": "nominal midpoint",
+  "parts": [
+    {
+      "position": 1,
+      "designation": "СПУРВ.0074.001",
+      "name": "Плита",
+      "quantity": 1,
+      "section": "Детали",
+      "material": "Сталь 45 ГОСТ 1050-2013"
+    },
+    {
+      "position": 2,
+      "designation": "СПУРВ.0074.002",
+      "name": "Ползун",
+      "quantity": 1,
+      "section": "Детали",
+      "material": "Сталь 45 ГОСТ 1050-2013"
+    },
+    {
+      "position": 3,
+      "designation": "",
+      "name": "Болт М8-6g×20.58",
+      "standard": "ГОСТ 7798-70",
+      "quantity": 2,
+      "section": "Стандартные изделия"
+    },
+    {
+      "position": 4,
+      "designation": "",
+      "name": "Шайба А.8.01.08кп.016",
+      "standard": "ГОСТ 11371-78",
+      "quantity": 2,
+      "section": "Стандартные изделия"
+    }
+  ],
+  "base": {
+    "dimensions": [
+      120,
+      72,
+      18
+    ],
+    "mount_xy": [
+      [
+        10,
+        10
+      ],
+      [
+        110,
+        10
+      ],
+      [
+        10,
+        62
+      ],
+      [
+        110,
+        62
+      ]
+    ],
+    "mount_dia": 9,
+    "thread_xy": [
+      [
+        30,
+        36
+      ],
+      [
+        90,
+        36
+      ]
+    ],
+    "thread": "M8-6H",
+    "nominal_model_dia": 8,
+    "bore_depth": 12
+  },
+  "slider": {
+    "x": [
+      15,
+      105
+    ],
+    "y": [
+      16,
+      56
+    ],
+    "z": [
+      18,
+      28
+    ],
+    "boss_x": [
+      45,
+      75
+    ],
+    "boss_y": [
+      21,
+      51
+    ],
+    "boss_z": [
+      28,
+      52
+    ],
+    "slot_x_centers": [
+      30,
+      90
+    ],
+    "slot_y_center": 36,
+    "slot_center_span": 16,
+    "slot_width": 9,
+    "permitted_motion_x": [
+      -8,
+      8
+    ]
+  },
+  "bolt": {
+    "thread": "M8-6g",
+    "underhead_length": 20,
+    "shank_envelope_dia": 8,
+    "head_af": 13,
+    "head_height": 5.3
+  },
+  "washer": {
+    "id": 8.4,
+    "od": 16,
+    "thickness": 1.6
+  },
+  "density_kg_m3": 7850,
+  "notes": "Резьбы номинальными цилиндрами, без витков; фаски и покрытия стандартных изделий не моделированы. Размеры деталей в сборочный лист не переносить. Ход учебный, предельная работоспособность и затяжка не подтверждены.",
+  "assembly_mount_tolerances_mm": {
+    "center_spacing_pm": 0.2,
+    "edge_offset_pm": 0.1,
+    "hole_diameter_pm": 0.1
+  }
+}

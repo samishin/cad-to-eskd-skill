@@ -1,0 +1,49 @@
+{
+  "designation": "СПУРВ.0127",
+  "revision": "01",
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "density_kg_m3": 7850,
+  "body": {
+    "diameter": 32,
+    "length": 36,
+    "seat_diameter": 28,
+    "seat_length": 14,
+    "overall_length": 50,
+    "bore_diameter": 18
+  },
+  "groove": {
+    "geometry": "actual round-tool sweep on outer cylinder; open channel, not thread",
+    "centerline_radius": 16,
+    "tool_radius": 1.2,
+    "depth_radial": 1.2,
+    "pitch": 16,
+    "height": 24,
+    "start_z": 8,
+    "phase_deg": 0,
+    "hand": "right",
+    "turns": 1.5
+  },
+  "radial_hole": {
+    "diameter": 2.5,
+    "axis": "X",
+    "z": 24,
+    "opens_to_inner_bore_and_groove": true
+  },
+  "requirements_authority": "authored educational geometry only; no operating pressure, force, speed or manufacturing approval",
+  "manufacturing_release_allowed": false,
+  "author_training_dimensions": {
+    "bore_fit": "H7",
+    "bore_deviation_mm": [
+      0,
+      0.018
+    ],
+    "seat_fit": "h6",
+    "seat_deviation_mm": [
+      0,
+      -0.013
+    ],
+    "nominal_other_tolerance_mm": 0.1,
+    "groove_depth_tolerance_mm": 0.05,
+    "groove_pitch_tolerance_mm": 0.1
+  }
+}

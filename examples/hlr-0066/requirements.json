@@ -1,0 +1,70 @@
+{
+  "designation": "СПУРВ.0066",
+  "revision": "02",
+  "source": "Авторское учебное задание: шпилька стяжки рамы гражданского измерительного стенда",
+  "manufacturing_release_allowed": false,
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "density_kg_m3": 7850,
+  "length": 620,
+  "shank": {
+    "diameter": 30,
+    "x": [
+      53,
+      565
+    ],
+    "limits_mm": [
+      0,
+      -0.05
+    ],
+    "Ra": 3.2
+  },
+  "left": {
+    "diameter": 24,
+    "thread": "M24×2-6g",
+    "x": [
+      0,
+      50
+    ],
+    "chamfer": 1,
+    "symbolic_minor_diameter": 21.55,
+    "relief": {
+      "diameter": 21,
+      "x": [
+        50,
+        53
+      ],
+      "Ra": 3.2
+    },
+    "enlarged_graphical_gap_mm": 1.5
+  },
+  "right": {
+    "diameter": 20,
+    "thread": "M20×1,5-6g",
+    "x": [
+      570,
+      620
+    ],
+    "chamfer": 1,
+    "symbolic_minor_diameter": 18.16,
+    "relief": {
+      "diameter": 17.5,
+      "x": [
+        565,
+        570
+      ],
+      "Ra": 3.2
+    },
+    "enlarged_graphical_gap_mm": 1.2
+  },
+  "requirements": {
+    "length_pm": 0.3,
+    "end_length_pm": 0.1,
+    "relief_width_pm": 0.1,
+    "relief_diameter_pm": 0.1,
+    "chamfer_pm": 0.1,
+    "angle_pm": 1,
+    "general_linear_pm": 0.2,
+    "general_Ra": 6.3
+  },
+  "notes": "Резьбы правые; STEP имеет гладкую цилиндрическую условную поверхность без винтовых витков; графические тонкие линии не являются размером впадин. Учебные канавки по авторскому заданию, не проверены на прочность или стандарт проточки. Рев.02: обозначения метрической резьбы по фиг.21 ГОСТ 2.311-68, интервалы тонких линий обрезаны по фактической границе фаски; геометрия и рабочие размеры без изменения."
+}

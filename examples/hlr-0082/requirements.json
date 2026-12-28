@@ -1,0 +1,58 @@
+{
+  "designation": "СПУРВ.0082",
+  "revision": "01",
+  "source": "Авторское учебное задание: плечевой винт с внутренним шестигранником для гражданского станочного приспособления",
+  "manufacturing_release_allowed": false,
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "density_kg_m3": 7850,
+  "head": {
+    "diameter": 34,
+    "length": 18,
+    "outer_chamfer": 1,
+    "outer_chamfer_angle_deg": 45
+  },
+  "socket": {
+    "across_flats": 12,
+    "depth": 10,
+    "mouth_chamfer": 1,
+    "mouth_chamfer_angle_deg": 45,
+    "flat_bottom": true
+  },
+  "shoulder": {
+    "diameter": 25,
+    "length": 30,
+    "fit": "h6",
+    "lower_deviation": -0.013,
+    "Ra": 1.6
+  },
+  "groove": {
+    "diameter": 18.4,
+    "width": 4
+  },
+  "thread": {
+    "designation": "M22×2-6g",
+    "major_diameter": 22,
+    "pitch": 2,
+    "full_extent": 31,
+    "end_chamfer": 1,
+    "chamfer_angle_deg": 45,
+    "symbolic_minor_diameter": 20,
+    "symbolic_only": true,
+    "hand": "right",
+    "thread_length_without_runout": 32
+  },
+  "requirements": {
+    "linear_general_pm": 0.2,
+    "angle_general_pm_deg": 1,
+    "head_diameter_pm": 0.15,
+    "socket_af_pm": 0.1,
+    "length_pm": 0.1,
+    "groove_dia_pm": 0.1,
+    "chamfer_pm": 0.1,
+    "face_Ra": 3.2,
+    "general_Ra": 6.3,
+    "datum_axis": "А",
+    "seat_perpendicularity": 0.05
+  },
+  "notes": "Гладкая STEP-оболочка номинального наружного диаметра без винтовых поверхностей. Тонкий диаметр условен для графики, не предельный размер резьбы. Угол входной фаски гнезда задан в плоскости нормальной каждой грани. Не для производства. Длина резьбы без сбега от торца до границы 32; номинальный цилиндр 31 и фаска 1."
+}

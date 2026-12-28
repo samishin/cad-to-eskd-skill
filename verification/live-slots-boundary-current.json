@@ -1,0 +1,59 @@
+{
+  "positive": {
+    "case": "max_boundary_six_features",
+    "step_sha256": "87d8389521b55b1e6135ef26ffbc98559f92c48fdb6cdaeee1ecabd2530f2d85",
+    "pdf_sha256": "d9d91945fb8cee7126a3e81cb3b0ae805f124b90db7d15db22d826024b008bf7",
+    "features_checked": 6,
+    "layout": {
+      "scope": "conservative_A3_layout_subset",
+      "limits_mm": {
+        "length_x": [
+          120,
+          148
+        ],
+        "length_y": [
+          80,
+          92
+        ],
+        "thickness_z": [
+          18,
+          24
+        ],
+        "slot_length": [
+          28,
+          66
+        ],
+        "slot_width": [
+          12,
+          20
+        ],
+        "hole_diameter": [
+          6,
+          10
+        ],
+        "min_edge_clearance": 10,
+        "min_pair_bbox_gap": 6,
+        "min_blind_floor": 4,
+        "min_Ra_leader_spacing": 46
+      },
+      "nominal_precision_decimals": 2
+    }
+  },
+  "negative": [
+    {
+      "case": "extra_output_directory",
+      "returncode": 2
+    },
+    {
+      "case": "seven",
+      "returncode": 2,
+      "reason": "Не помещается в проверенный профиль однолистовой плиты с пазами."
+    },
+    {
+      "case": "outside_contour",
+      "returncode": 2,
+      "reason": "Наружный контур отличается от прямоугольника: нужен другой маршрут размеров."
+    }
+  ],
+  "manufacturing_release_allowed": false
+}

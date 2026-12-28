@@ -1,0 +1,171 @@
+{
+  "designation": "СПУРВ.0080",
+  "drawing_designation": "СПУРВ.0080 СБ",
+  "revision": "01",
+  "source": "Авторский учебный узел консольной роликовой каретки ручной измерительной направляющей",
+  "manufacturing_release_allowed": false,
+  "assembly_state": "nominal",
+  "parts": [
+    {
+      "position": 1,
+      "designation": "СПУРВ.0080.001",
+      "name": "Плита",
+      "quantity": 1,
+      "section": "Детали",
+      "material": "Сталь 45 ГОСТ 1050-2013"
+    },
+    {
+      "position": 2,
+      "designation": "СПУРВ.0080.002",
+      "name": "Ролик",
+      "quantity": 1,
+      "section": "Детали",
+      "material": "Сталь 45 ГОСТ 1050-2013"
+    },
+    {
+      "position": 3,
+      "designation": "СПУРВ.0080.003",
+      "name": "Ось",
+      "quantity": 1,
+      "section": "Детали",
+      "material": "Сталь 45 ГОСТ 1050-2013"
+    },
+    {
+      "position": 4,
+      "designation": "СПУРВ.0080.004",
+      "name": "Втулка распорная",
+      "quantity": 1,
+      "section": "Детали",
+      "material": "Сталь 45 ГОСТ 1050-2013"
+    },
+    {
+      "position": 5,
+      "designation": "",
+      "name": "Подшипник 201",
+      "standard": "ГОСТ 520-2011",
+      "quantity": 2,
+      "section": "Стандартные изделия"
+    }
+  ],
+  "base": {
+    "dimensions_xyz": [
+      12,
+      72,
+      60
+    ],
+    "mount_yz": [
+      [
+        10,
+        10
+      ],
+      [
+        62,
+        10
+      ],
+      [
+        10,
+        50
+      ],
+      [
+        62,
+        50
+      ]
+    ],
+    "mount_dia": 7,
+    "axis_yz": [
+      36,
+      30
+    ],
+    "thread": "M10-6H",
+    "nominal_model_dia": 10,
+    "bore_x": [
+      1,
+      12
+    ],
+    "nominal_bottom_clearance_mm": 1
+  },
+  "roller": {
+    "x": [
+      16,
+      44
+    ],
+    "axis_yz": [
+      36,
+      30
+    ],
+    "outside_dia": 46,
+    "bore_center_dia": 24,
+    "bearing_seats_x": [
+      [
+        16,
+        26
+      ],
+      [
+        34,
+        44
+      ]
+    ],
+    "bearing_seat_dia": 32
+  },
+  "axle": {
+    "axis_yz": [
+      36,
+      30
+    ],
+    "thread": "M10-6g",
+    "stem_x": [
+      2,
+      12
+    ],
+    "stem_dia": 10,
+    "rear_shoulder_x": [
+      12,
+      16
+    ],
+    "rear_shoulder_dia": 16,
+    "bearing_journal_x": [
+      16,
+      44
+    ],
+    "journal_dia": 12,
+    "front_shoulder_x": [
+      44,
+      46
+    ],
+    "front_shoulder_dia": 16,
+    "hex_x": [
+      46,
+      51
+    ],
+    "hex_af": 17
+  },
+  "spacer": {
+    "id": 12,
+    "od": 16,
+    "x": [
+      26,
+      34
+    ]
+  },
+  "bearing": {
+    "catalog_designation": "201 ГОСТ 520-2011",
+    "d": 12,
+    "D": 32,
+    "B": 10,
+    "outer_envelope_only": true,
+    "mass_kg_catalog": 0.037,
+    "dimensions_source": "ГОСТ 8338-2022, таблица 6, исполнение 00; обозначение заказа п.5.1.2",
+    "reference_mass_source": "0,037 кг назначено справочно по исторической таблице 5 ГОСТ 8338-75, не действующему гражданскому стандарту; масса конкретного поставляемого изделия не подтверждена."
+  },
+  "density_kg_m3_nonbearing": 7850,
+  "assembly_mount_tolerances_mm": {
+    "center_spacing_pm": 0.2,
+    "edge_offset_pm": 0.1,
+    "hole_diameter_pm": 0.1,
+    "axis_yz_pm": 0.1,
+    "roller_axis_x_mid_pm": 0.1,
+    "roller_axial_width_pm": 0.1,
+    "roller_dia_pm": 0.1
+  },
+  "notes": "Подшипники STEP оболочки без дорожек, колец, шариков, фасок. Ось условная резьба номинальным цилиндром, сопряжённое отверстие не размер сверления. Размеры деталей в сборочный лист не переносить. Осевые контактные поверхности, посадки и нагрузка не подтверждены."
+}

@@ -1,0 +1,79 @@
+{
+  "designation": "СПУРВ.0144",
+  "revision": "01",
+  "material": "Сталь 20 ГОСТ 1050-2013",
+  "density_kg_m3": 7850,
+  "flange": {
+    "width": 68,
+    "length": 52,
+    "height": 6,
+    "r": 5
+  },
+  "inner": {
+    "diameter": 24,
+    "width": 32,
+    "length": 24,
+    "r": 4
+  },
+  "outer": {
+    "diameter": 36,
+    "width": 44,
+    "length": 36,
+    "r": 10
+  },
+  "stations": {
+    "lower": 10,
+    "upper": 28,
+    "height": 34
+  },
+  "holes": {
+    "left_x": -27,
+    "left_y": [
+      -14,
+      14
+    ],
+    "left_d": 5,
+    "right_x": 27,
+    "right_y": 0,
+    "right_d": 7,
+    "slot_x": 23,
+    "slot_y": -18,
+    "slot_width": 5,
+    "slot_length": 10
+  },
+  "authority": "Авторское учебное задание. Материал и допуски условные. Не для производства.",
+  "dimension_requirements": {
+    "flange_width_length_height_mm": {
+      "symmetric": 0.1
+    },
+    "inner_outer_profile_width_length_diameter_mm": {
+      "symmetric": 0.1
+    },
+    "stations_mm": {
+      "symmetric": 0.1
+    },
+    "left_holes_mm": {
+      "upper": 0.1,
+      "lower": 0
+    },
+    "right_d_and_mount_positions_slot_width_length_mm": {
+      "symmetric": 0.05
+    },
+    "rounded_profile_radii": "nominal only; general tolerance not assigned",
+    "slot_radius": "derived reference only"
+  },
+  "roughness": {
+    "flange_bottom_Ra_um": 3.2,
+    "other_surfaces_Ra_um": 6.3
+  },
+  "edge_break_max_mm": 0.2,
+  "release_blockers": [
+    "unconfirmed_organization_and_signatures",
+    "author_educational_geometry_and_tolerances_only",
+    "general_tolerances_for_corner_radii_not_assigned",
+    "guard_material_supply_and_blank_unvalidated",
+    "native_kompas_not_checked",
+    "no_manufacturing_approval"
+  ],
+  "manufacturing_release_allowed": false
+}

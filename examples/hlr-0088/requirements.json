@@ -1,0 +1,10 @@
+{
+ "designation":"СПУРВ.0088","revision":"01","source":"Авторский учебный фрезерованный корпус направляющей измерительного станочного стенда, глухая продольная смазочная канавка",
+ "manufacturing_release_allowed":false,"material":"Сталь 45 ГОСТ 1050-2013","density_kg_m3":7850,
+ "blank_xyz":[110,68,34],"guide_steps":[{"y":[10,18],"floor_z":29},{"y":[18,50],"floor_z":22},{"y":[50,58],"floor_z":26}],
+ "groove":{"x":[20,90],"y_center":34,"width":10,"end_radius":5,"floor_z":16,"entry_z":22,"Ra":3.2,"origin_x":20},
+ "communicating_bore":{"center_xz":[55,19],"diameter":5,"entry_y":0,"opening_y":29,"chamfer":0.5,"Ra":3.2},
+ "blind_bore":{"center_xz":[95,13],"diameter":8,"entry_y":0,"cyl_depth":18,"drill_angle_deg":118,"chamfer":0.5,"Ra":3.2},
+ "requirements":{"overall_pm":0.2,"steps_pm":0.1,"groove_pm":0.1,"bore_location_pm":0.1,"bore_diameter_pm":0.1,"blind_depth_pm":0.1,"chamfer_pm":0.1,"angle_pm_deg":1,"guide_Ra":1.6,"step_Ra":3.2,"general_Ra":6.3,"base_datum":"А","guide_parallelism_mm":0.05},
+ "notes":"Номинальная геометрия, инженерные требования назначены для учебного задания. Закрытость канавки по торцам, её открытость сверху и выход отверстия 1 заданы; функциональность смазки, прочность, способ изготовления и выпуск не подтверждены."
+}

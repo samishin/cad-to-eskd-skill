@@ -1,0 +1,10 @@
+{
+ "designation":"СПУРВ.0072","revision":"01","source":"Авторское учебное задание: стакан опоры ролика гражданского конвейера",
+ "manufacturing_release_allowed":false,"material":"Сталь 45 ГОСТ 1050-2013","density_kg_m3":7850,
+ "base":[100,64,14],"boss":{"center":[43,32],"diameter":46,"total_height":40},
+ "seat":{"diameter":26,"deviations":[0.021,0],"counterbore":36,"counterbore_depth":12,"bottom_chamfer":0.8,"Ra":1.6,"counterbore_Ra":3.2},
+ "slots":[{"id":"П1","x":[8,22],"y":[8,16],"depth":4,"width_limits":[0.05,0],"Ra":3.2},{"id":"П2","x":[8,26],"y":[48,56],"depth":6,"width_limits":[0.1,0],"Ra":6.3}],
+ "mounts":[{"id":"О1","center":[84,12],"diameter":8,"deviations":[0.015,0],"Ra":1.6},{"id":"О2","center":[84,52],"diameter":8,"deviations":[0.2,0],"Ra":3.2}],
+ "requirements":{"linear_general_pm":0.2,"angle_general_pm_deg":1,"depth_pm":0.1,"position_pm":0.1,"bottom_Ra":3.2,"general_Ra":6.3,"bottom_datum":"А","boss_top_parallelism":0.05},
+ "notes":"Все номиналы и требования авторские учебные; не для производства."
+}

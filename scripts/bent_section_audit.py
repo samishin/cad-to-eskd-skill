@@ -146,16 +146,16 @@ def training_requirements(page,g,req):
     for interval,row in zip(((150,163),(163,179),(179,195)),rows):
         for a,b,word in zip(cols,cols[1:],row):
             box(a,interval[0],b,interval[1],word,"PDF_BENT_TABLE")
-    box(343,265,580,275,"2. Прочие поверхности: Ra "+req["general_ra"]+".","PDF_BENT_ROUGHNESS")
-    box(343,307,580,319,"Учебный лист. Не для производства.","PDF_BENT_STATUS")
+    box(407,318,588,328,"2. Прочие поверхности: Ra "+req["general_ra"]+".","PDF_BENT_ROUGHNESS")
+    box(407,341,588,352,"Учебный лист. Не для производства.","PDF_BENT_STATUS")
     for foot,limits in (
         ("За начало X, Y принят центр наружного диаметра.",(203,213)),
         ("Отверстие 1 задаёт направление −X; Y=0 по определению.",(214,223)),
         ("Глубины отсчитывать от верхней плоскости.",(224,233)),
-        ("1. Дно глухого отверстия 2 плоское.",(254,264)),
-        ("3. Заусенцы удалить.",(276,286)),
+        ("1. Дно глухого отверстия 2 плоское.",(307,317)),
+        ("3. Заусенцы удалить.",(329,339)),
     ):
-        box(343,limits[0],580,limits[1],foot,"PDF_BENT_NOTE")
+        box(343 if limits[0]<250 else 407,limits[0],588,limits[1],foot,"PDF_BENT_NOTE")
     xb=OX+2*hypot(x2,y2)
     box(xb+21,36,xb+42,44,"Ra "+req["bottom_ra"],"PDF_BENT_ROUGHNESS")
     target=(xb+3,TOP+2*(t-q[1]))

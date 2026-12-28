@@ -1,0 +1,320 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 34,
+    "cylinder_count": 17,
+    "torus": [
+      32.0,
+      2.0,
+      0.0,
+      0.0,
+      14.0,
+      12.0,
+      14.0
+    ],
+    "cone": [
+      44.999999999974314,
+      0.0,
+      0.0,
+      21.0,
+      22.0,
+      18.0
+    ],
+    "planes": 15,
+    "four_ear_centres": [
+      [
+        42,
+        15
+      ],
+      [
+        -20,
+        39
+      ],
+      [
+        -40,
+        -19
+      ],
+      [
+        21,
+        -39
+      ]
+    ],
+    "four_hole_floor_z": [
+      9,
+      9,
+      8.5,
+      9
+    ],
+    "slot_center_mm": [
+      8,
+      35.5
+    ],
+    "slot_length_width_depth_mm": [
+      14,
+      5,
+      4
+    ],
+    "analytical_fillet_volume_mm3": 164.21545723969538,
+    "volume_mm3": 81761.92007966622,
+    "analytical_volume_mm3": 81761.92007967252,
+    "casting_blank_inferred": false
+  },
+  "pdf": {
+    "stamp_graph9_blank": true,
+    "actual_HLR_and_section_samples": [
+      1676,
+      4741,
+      1448,
+      424,
+      171,
+      357,
+      167,
+      197,
+      313
+    ],
+    "dimension_lines_checked": 10,
+    "unilateral_stacks": [
+      {
+        "nominal": "⌀34",
+        "deviation": "+0,05",
+        "origin_mm": [
+          430.415,
+          28.3
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      },
+      {
+        "nominal": "⌀48",
+        "deviation": "+0,08",
+        "origin_mm": [
+          430.463,
+          100.3
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      },
+      {
+        "nominal": "6",
+        "deviation": "+0,1",
+        "origin_mm": [
+          220.825,
+          355.9
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      },
+      {
+        "nominal": "8",
+        "deviation": "+0,1",
+        "origin_mm": [
+          220.871,
+          366.9
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      },
+      {
+        "nominal": "7",
+        "deviation": "+0,1",
+        "origin_mm": [
+          220.789,
+          377.9
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      },
+      {
+        "nominal": "5",
+        "deviation": "+0,1",
+        "origin_mm": [
+          220.83,
+          388.9
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      }
+    ],
+    "ear_table_cells": 35,
+    "blind_floor_vectors": 4,
+    "actual_letter_size_ratio": 2,
+    "casting_blank_not_inferred": true
+  },
+  "mutations_rejected": [
+    [
+      "ring_diameter",
+      "four physical ring arcs"
+    ],
+    [
+      "base_height",
+      "real torus fillet"
+    ],
+    [
+      "boss_diameter",
+      "real torus fillet"
+    ],
+    [
+      "height",
+      "envelope"
+    ],
+    [
+      "fillet",
+      "real torus fillet"
+    ],
+    [
+      "through_diameter",
+      "actual bore chamfer"
+    ],
+    [
+      "recess_diameter",
+      "('cylinder radius, centre, depth and height', (24, 0, 0, 0, 5))"
+    ],
+    [
+      "recess_depth",
+      "('cylinder radius, centre, depth and height', (24, 0, 0, 0, 5))"
+    ],
+    [
+      "chamfer",
+      "actual bore chamfer"
+    ],
+    [
+      "ear1_x",
+      "envelope"
+    ],
+    [
+      "ear2_height",
+      "('cylinder radius, centre, depth and height', (10, -20, 39, 0, 18))"
+    ],
+    [
+      "ear3_diameter",
+      "envelope"
+    ],
+    [
+      "ear4_hole_diameter",
+      "('cylinder radius, centre, depth and height', (2.5, 21, -39, 9, 17))"
+    ],
+    [
+      "ear1_hole_depth",
+      "('cylinder radius, centre, depth and height', (3, 42, 15, 9, 16))"
+    ],
+    [
+      "swap_hole_depths",
+      "('cylinder radius, centre, depth and height', (3, 42, 15, 9, 16))"
+    ],
+    [
+      "shift_hole",
+      "('cylinder radius, centre, depth and height', (4, -20, 39, 9, 18))"
+    ],
+    [
+      "slot_x",
+      "('cylinder radius, centre, depth and height', (2.5, 3.5, 35.5, 8, 12))"
+    ],
+    [
+      "slot_y",
+      "('cylinder radius, centre, depth and height', (2.5, 3.5, 35.5, 8, 12))"
+    ],
+    [
+      "slot_length",
+      "('cylinder radius, centre, depth and height', (2.5, 3.5, 35.5, 8, 12))"
+    ],
+    [
+      "slot_width",
+      "('cylinder radius, centre, depth and height', (2.5, 3.5, 35.5, 8, 12))"
+    ],
+    [
+      "slot_depth",
+      "('cylinder radius, centre, depth and height', (2.5, 3.5, 35.5, 8, 12))"
+    ],
+    [
+      "wrong_hatch",
+      "central bore void hatched"
+    ],
+    [
+      "small_label",
+      "actual letter size ratio"
+    ],
+    [
+      "wrong_bore_tol",
+      "('addressed size', (417, 25, 444, 33), '⌀34+0,1', '⌀34+0,05')"
+    ],
+    [
+      "wrong_recess_depth",
+      "('addressed size', (550, 80, 559, 90.5), '6±0,1', '5±0,1')"
+    ],
+    [
+      "wrong_fillet_dim",
+      "('addressed size', (527, 51, 551, 59), 'R3±0,1', 'R2±0,1')"
+    ],
+    [
+      "wrong_datum",
+      "datum formation"
+    ],
+    [
+      "wrong_section_direction",
+      "('arrow', (34, 137), (0, -1))"
+    ],
+    [
+      "wrong_ear_leader",
+      "ear-leader physical address"
+    ],
+    [
+      "wrong_removed_section",
+      "removed section shows rear material"
+    ],
+    [
+      "wrong_slot_depth",
+      "('addressed size', (400, 224, 418, 234), '5±0,1', '4±0,1')"
+    ],
+    [
+      "wrong_slot_width",
+      "('addressed size', (556, 252, 565, 274), '6±0,1', '5±0,1')"
+    ],
+    [
+      "wrong_ear_depth_table",
+      "('ear table cell', 2, 6, '9±0,1')"
+    ],
+    [
+      "wrong_hole_upper",
+      "('ear table cell', 4, 5, '5+0,1')"
+    ],
+    [
+      "wrong_slot_position",
+      "explicit requirement text"
+    ],
+    [
+      "blind floor mask",
+      "('blind floor raster masked', 0)"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "ring_diameter": 448.91172476881184,
+    "base_height": 637.3199935320154,
+    "boss_diameter": 379.3264619838883,
+    "height": 575.8539334094094,
+    "fillet": 72.94873271156393,
+    "through_diameter": -365.93271228374215,
+    "recess_diameter": -151.42476589664875,
+    "recess_depth": -360.6548366257193,
+    "chamfer": -38.10437728901161,
+    "ear1_x": 70.3342765095149,
+    "ear2_height": 125.66370614999323,
+    "ear3_diameter": 148.05518938825116,
+    "ear4_hole_diameter": -26.13805087149376,
+    "ear1_hole_depth": -11.30973354652815,
+    "swap_hole_depths": -5.105088055701344,
+    "shift_hole": 6.373738870024681e-09,
+    "slot_x": 6.388290785253048e-09,
+    "slot_y": 6.373738870024681e-09,
+    "slot_length": -7.999999993611709,
+    "slot_width": -14.147521293212776,
+    "slot_depth": -25.853981627558824
+  },
+  "deterministic_pdf": true,
+  "STEP_same_except_FILE_NAME_time": true,
+  "sha256": {
+    "SPURV-0099.step": "cd15a9575fa59fdff883da43644cefdfa4f4153229d113656560e59b4371e2dc",
+    "SPURV-0099.pdf": "fe360ecb33b757482dc4e1af3df30e773aca8f179f27378b2880a5e0691a27ae",
+    "requirements.json": "9a715733a8a8b92b353890522a3b944f3a0a809b1712ae675b09e3504d463255"
+  }
+}

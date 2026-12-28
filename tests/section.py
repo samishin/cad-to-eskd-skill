@@ -88,6 +88,10 @@ with tempfile.TemporaryDirectory() as tmp:
         assert result.returncode == 0, result.stderr
         report = json.loads((dest / "report.json").read_text(encoding="utf-8"))
         assert report["section_y_mm"] == y and report["visible_edges"]["SectionAA"] > 0
+        assert set(report["visible_edges"]) == {"Right","Top","SectionAA"}
+        axes=report["bushing"]["end_view_centerlines"]
+        assert axes["pdf_check"]["raster_verified"]
+        assert .2 <= axes["pdf_check"]["actual_paper_stroke_width_mm"] <= .3
         assert report["bushing"]["counterbore_end"] == side
         assert report["bushing"]["nominals_mm"] == (
             {"OuterDiameter": 110, "BoreDiameter": 40, "CounterboreDiameter": 60,
@@ -144,10 +148,15 @@ with tempfile.TemporaryDirectory() as tmp:
             doc.FieldTitle.Text = ["Втулка пробная"]
         else:
             assert not any(doc.FieldTitle.Text) and not any(doc.FieldMaterial.Text)
-        assert len([item for item in doc.DraftPage.Views if item.TypeId == "TechDraw::DrawViewSymbol"]) == len(expected_rel)
+        assert doc.getObject("Front") is None
+        assert doc.BushingEndAxes.X.Value == doc.Right.X.Value and doc.BushingEndAxes.Y.Value == doc.Right.Y.Value
+        assert len([item for item in doc.DraftPage.Views if item.TypeId == "TechDraw::DrawViewSymbol"
+                    and item.Name != "BushingEndAxes"]) == len(expected_rel)
         if extra:
             doc.SectionAA.X = 87
             doc.SectionAA.Y = 129
+            doc.Right.X = 60
+            doc.Right.Y = 215
             doc.recompute()
             updated = dest / "moved.FCStd"
             doc.saveAs(str(updated))
@@ -161,6 +170,11 @@ with tempfile.TemporaryDirectory() as tmp:
             moved = dest / "moved.pdf"
             TechDrawGui.exportPageAsPdf(doc.DraftPage, str(moved))
             assert_tips(pdf_svg(moved), [(x+12, y+5) for x, y in expected_page])
+            import runpy
+            verify_axes=runpy.run_path(str(root/"scripts"/"bushing_pdf.py"))["verify_axes"]
+            center=[doc.Right.X.Value,297-doc.Right.Y.Value]
+            assert math.dist(center,axes["center_page_mm_top"])>2,center
+            assert verify_axes(moved,{**axes,"center_page_mm_top":center})["raster_verified"]
             assert doc.FieldTitle.Text == ["Втулка пробная"]
             def bbox_text(file, words):
                 xml = subprocess.check_output(["pdftotext", "-bbox", str(file), "-"], encoding="utf-8")

@@ -1,0 +1,11 @@
+{
+ "designation":"СПУРВ.0149","revision":"01","name":"Планка направляющая",
+ "source":"Авторский учебный образец гражданской фрезерованной направляющей оснастки",
+ "manufacturing_release_allowed":false,
+ "blank_mm":[100,45,24],
+ "inclined_slot":{"closed_end_center_xy":[35,31],"width_mm":8,"closed_end_radius_mm":4,"azimuth_from_x_deg":-10,"floor_depth_at_center_mm":7,"floor_slope_down_deg":5,"exit":"X=100 and Z=24"},
+ "side_stepped_groove":{"closed_end_center_xz":[45,8],"outer_width_mm":12,"outer_radius_mm":6,"outer_depth_from_y0_mm":3,"inner_width_mm":6,"inner_radius_mm":3,"inner_depth_from_y0_mm":8,"exit":"X=0 and Y=0"},
+ "holes":[{"id":"1","xy":[12,30],"diameter_mm":6},{"id":"2","xy":[85,7],"diameter_mm":5}],
+ "educational_tolerance":{"linear_mm":0.1,"angular_deg":0.5},
+ "release_blockers":["Материал, шероховатость, сопряжения и технологические переходы не утверждены.","Нагрузки, прочность, ресурс, режимы обработки и производственный выпуск не рассчитаны."]
+}

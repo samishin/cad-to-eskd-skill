@@ -29,11 +29,20 @@ def audit(pdf):
         if fmt:
             for label,box in (("А–А",(272,45,296,54)),("Б–Б",(101,178,125,188))):
                 record(label,local_words(to_words(p),box)==label)
+            from form1_layout import verify_form1
+            import fitz
+            try:
+                with fitz.open(pdf) as doc:
+                    form=verify_form1(doc[0],page_format="А3",designation="СПУРВ.0006",
+                        name="Кронштейн с ребром",scale="1:1", material="",blank_organization=True)
+                record("form1",True,details=form)
+            except ValueError as exc:
+                record("form1",False,reason=str(exc))
             raster=Gray(pdf)
             for key,(box,limits) in PROBES.items():
                 ratio=raster.ratio(box)
                 record(key,limits[0]<=ratio<=limits[1],ink_ratio=round(ratio,5))
-    return {"verdict":"reference_pass" if all(f["pass"] for f in findings) and len(findings)==11 else "fail",
+    return {"verdict":"reference_pass" if all(f["pass"] for f in findings) and len(findings)==12 else "fail",
             "checks":findings,"release_allowed":False,"pdf_sha256":sha(pdf)}
 
 if __name__=="__main__":

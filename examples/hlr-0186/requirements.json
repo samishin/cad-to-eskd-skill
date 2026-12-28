@@ -1,0 +1,77 @@
+{
+  "designation": "СПУРВ.0186",
+  "revision": "01",
+  "title": "Фланец со смещённым поясом",
+  "manufacturing_release_allowed": false,
+  "authority": "Авторское учебное задание: присоединительный фланец измерительной оснастки, неизвестное реальное сопряжение.",
+  "material": null,
+  "nominal": {
+    "base": {
+      "half_straight": 24,
+      "end_radius": 32,
+      "thickness": 12
+    },
+    "boss": {
+      "x": 14,
+      "y": -3,
+      "radius": 23,
+      "height": 14
+    },
+    "bore": {
+      "radius": 10,
+      "counterbore_radius": 14,
+      "counterbore_depth": 5
+    },
+    "groove": {
+      "r_inner": 16,
+      "r_outer": 20,
+      "start_angle": 35,
+      "sweep": 90,
+      "depth": 2
+    },
+    "holes": [
+      {
+        "x": -30,
+        "y": 15,
+        "diameter": 6
+      },
+      {
+        "x": -30,
+        "y": -15,
+        "diameter": 8
+      },
+      {
+        "x": 43,
+        "y": 8,
+        "diameter": 5
+      }
+    ],
+    "slot": {
+      "x": -35,
+      "y": 2,
+      "length": 16,
+      "width": 6
+    }
+  },
+  "tolerances": {
+    "base": 0.2,
+    "boss_radius": 0.1,
+    "boss_height": 0.1,
+    "boss_address": 0.1,
+    "bore_radius": 0.1,
+    "counterbore_depth": 0.1,
+    "groove_radii": 0.1,
+    "groove_angles": 0.5,
+    "groove_depth": 0.1,
+    "hole_address": 0.1,
+    "hole_size": 0.1,
+    "slot_address": 0.1,
+    "slot_size": 0.1
+  },
+  "roughness": {
+    "general": "Ra 3,2"
+  },
+  "unknown": [
+    "Материал, масса, посадки и нагрузка не назначены; функция канавки, сопряжённая деталь и технология не подтверждены."
+  ]
+}

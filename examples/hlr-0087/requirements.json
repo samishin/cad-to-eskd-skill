@@ -1,0 +1,10 @@
+{
+ "designation":"СПУРВ.0087","revision":"01","source":"Авторское учебное задание: сферическая опорная шайба юстировочного узла станочного приспособления. Не стандартное изделие.","manufacturing_release_allowed":false,
+ "material":"Сталь 40Х ГОСТ 4543-2016","density_kg_m3":7850,
+ "body":{"outer_diameter":60,"diameter_pm":0.15,"overall_height":14,"height_pm":0.1,"lower_rim_reference_height":6,"outer_bottom_chamfer":0.8,"chamfer_pm":0.1},
+ "sphere":{"radius":50,"radius_pm":0.1,"upper_boundary_diameter":28,"boundary_diameter_pm":0.1,"nominal_center_z":-34,"max_center_offset_mm":0.05,"Ra":0.8},
+ "bore":{"diameter":22,"fit":"H7","limits_mm":[0.021,0],"upper_chamfer":1,"chamfer_pm":0.1,"Ra":1.6},
+ "lower_counterbore":{"diameter":30,"diameter_pm":0.1,"depth":4,"depth_pm":0.1,"entry_chamfer":0.5,"chamfer_pm":0.1},
+ "requirements":{"bottom_Ra":3.2,"general_Ra":6.3,"base":"В","top_plane_parallelism":0.05,"general_tolerances":"ГОСТ 30893.1-2002, m"},
+ "notes":"Сфера аналитическая; нижняя величина 6* справочная. Нагрузка, контактная пара, термообработка и технология не подтверждены. Не для производства."
+}

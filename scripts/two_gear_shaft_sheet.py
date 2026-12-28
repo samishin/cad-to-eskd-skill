@@ -176,8 +176,8 @@ def draw(path,g,r,mode=""):
         s.line((at-3,Y),(at+3,Y),.85)
         s.line((at,Y-9),(at,Y))
         s.arrow(at,Y,0,1)
-        s.text(at,Y-12,"В",4.2)
-    s.text(182,227,"В–В",4.7)
+        s.text(at,Y-13,"В",7.35)
+    s.text(182,227,"В–В",7.35)
     for l,y,end in ((8,72,30),(24,60,d),(62,48,d),(98,36,40),(110,24,32)):
         hdim(s,X,x(l),y,Y-30,Y-end,label_position(r)[str(l)])
     hdim(s,x(24),x(38),219,Y+d,Y+d,"14 ±"+r["deviations"]["bA"])
@@ -196,7 +196,6 @@ def draw(path,g,r,mode=""):
     for y,vals in zip(ys,rows(r,g,mode)):
         for j,(l,u) in enumerate(zip(TABLE_X,TABLE_X[1:])):
             s.text((l+u)/2 if j else l+3,y+8.1,vals[j],3.7,center=bool(j))
-    s.text(344,207,"Технические требования",4.1,False)
     notes=[
         "1. Исходный профиль: αₙ = 20°, hₐ* = 1, hꜰ* = 1,25.",
         "2. Боковые поверхности зубьев венцов А и Б: Ra "+r["tooth_ra"]+".",
@@ -205,7 +204,7 @@ def draw(path,g,r,mode=""):
         "5. W задан для отдельного измерения, не для среднего по венцу.",
         "Учебный лист. Не для производства.",
     ]
-    for i,n in enumerate(notes):s.text(344,221+9*i,n,3.6,False)
+    for i,n in enumerate(notes):s.text(408,302+9*i,n,3.6,False)
     form1(s,designation=r["designation"],name=NAME,material=r["material"],
           page_format="А2",scale="2:1",revision=r["revision"],auxiliary=False)
     s.finish()

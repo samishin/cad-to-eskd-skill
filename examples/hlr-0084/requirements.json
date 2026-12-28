@@ -1,0 +1,77 @@
+{
+  "designation": "СПУРВ.0084",
+  "revision": "01",
+  "source": "Авторская учебная вильчатая опора измерительной оснастки",
+  "manufacturing_release_allowed": false,
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "density_kg_m3": 7850,
+  "base": [
+    100,
+    64,
+    12
+  ],
+  "ear_height": 56,
+  "ear_x_left": [
+    22,
+    42
+  ],
+  "ear_x_right": [
+    58,
+    78
+  ],
+  "ear_y": [
+    13,
+    51
+  ],
+  "axis_yz": [
+    32,
+    40
+  ],
+  "left_bore": {
+    "diameter": 16,
+    "fit": "H7",
+    "upper": 0.018,
+    "Ra": 1.6
+  },
+  "right_bore": {
+    "diameter": 20,
+    "fit": "H8",
+    "upper": 0.033,
+    "Ra": 1.6
+  },
+  "right_counterbore": {
+    "diameter": 24,
+    "depth": 4,
+    "Ra": 3.2
+  },
+  "mouth_chamfer": 0.5,
+  "bolt_holes": {
+    "diameter": 9,
+    "top_countersink_diameter": 14,
+    "angle_deg": 90,
+    "centers": [
+      [
+        10,
+        12
+      ],
+      [
+        10,
+        52
+      ],
+      [
+        90,
+        12
+      ],
+      [
+        90,
+        52
+      ]
+    ]
+  },
+  "general_linear_pm": 0.2,
+  "general_angular_pm": 1,
+  "notes": "Материал, допуски и Ra заданы для учебного задания; STEP номинальный. Не для производства.",
+  "upper_base_parallelism": 0.05,
+  "right_bore_coaxiality_to_left_diameter_zone": 0.05,
+  "counterbore_coaxiality_to_right_diameter_zone": 0.05
+}

@@ -71,9 +71,9 @@ def draw(path,g,r,defect=""):
     for tr in (CY-83,CY+83):
         s.line((CX,tr-3),(CX,tr+3),.65)
         s.line((CX-10,tr),(CX,tr),.38);s.arrow(CX,tr,1,0)
-        s.text(CX-11,tr-2,"Б",4.1)
+        s.text(CX-15,tr-2+(6 if tr>CY else 0),"Б",7.33)
 
-    s.text(351,21,"Б–Б",4.4)
+    s.text(351,21,"Б–Б",7.33)
     contour=[xy(x,radius) for x,radius in [*OUTER,*BORE[:-1],
         *[(x,-radius) for x,radius in reversed(BORE[:-1])],
         *[(x,-radius) for x,radius in reversed(OUTER)]]]
@@ -105,17 +105,17 @@ def draw(path,g,r,defect=""):
     frame(s,defect)
     finish(s,xy(37,15),"Ra 0,8")
     # Ra на плоском кольце привязана текстом, чтобы не перекрывать рамку биения.
-    s.text(35,244,"Технические требования",4.55,False)
     notes=(
         ("1. Допуск в рамке относится к торцевому биению рабочего кольца на окружности "
-         +("⌀48" if defect=="wrong_text" else "⌀60")+" относительно базы А."),
+         +("⌀48" if defect=="wrong_text" else "⌀60")),
+        "    относительно базы А.",
         "2. Окружность штрихпунктирная, показана только для контроля. Уступ по ней не выполнять.",
         "3. Рабочее торцевое кольцо — Ra 1,6; стенка и дно глухого отверстия ⌀12 — Ra 3,2.",
         "4. Остальные поверхности — Ra 6,3, кроме поверхности с отдельным обозначением.",
         "5. Глубина отверстия ⌀12 от дна расточки ⌀44: 32 ±0,10 мм. Дно отверстия плоское.",
         "6. Острые кромки притупить, не более 0,15 мм.",
     )
-    for i, t in enumerate(notes):s.text(35,257+i*8,t,3.65,False)
+    for i, t in enumerate(notes):s.text(405,270+i*8,t,3.65,False)
     s.text(35,309,"Предельные размеры базовой шейки, мм",4,False)
     s.rect(35,316,230,340,.25)
     for x in (100,165): s.line((x,316),(x,340),.22)
@@ -150,10 +150,11 @@ def audit(path,g,r):
                 if (page.get_text("words",clip=rec)!=b[0].get_text("words",clip=rec)
                         or page.get_pixmap(**args).samples!=b[0].get_pixmap(**args).samples):
                     raise ValueError(code)
-            compare((36,34,197,210),"PDF_RUNOUT_VIEW")
+            compare((36,24,197,216),"PDF_RUNOUT_VIEW")
             compare((427,58,499,82),"PDF_RUNOUT_FRAME")
             compare((263,145,338,175),"PDF_RUNOUT_DATUM")
             compare((235,15,563,229),"PDF_RUNOUT_SECTION")
-            compare((31,236,520,345),"PDF_RUNOUT_REQUIREMENTS")
+            compare((404,260,588,325),"PDF_RUNOUT_REQUIREMENTS")
+            compare((31,303,234,345),"PDF_RUNOUT_REQUIREMENTS")
     return {"pdf_sha256":sha256(path.read_bytes()).hexdigest(),"sheet":"А2",
             "manufacturing_release_allowed":False,"path_diameter_mm":60}

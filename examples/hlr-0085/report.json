@@ -1,0 +1,280 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "occurrences": {
+      "P1_BODY": {
+        "bbox_mm": [
+          0.0,
+          35.0,
+          0.0,
+          60.0,
+          0.0,
+          50.0
+        ],
+        "volume_mm3": 45494.334967505485,
+        "cylinders": [
+          [
+            3.5,
+            52.0,
+            25.0,
+            0.0,
+            10.0
+          ],
+          [
+            3.5,
+            8.0,
+            25.0,
+            0.0,
+            10.0
+          ],
+          [
+            17.0,
+            30.0,
+            25.0,
+            10.0,
+            35.0
+          ],
+          [
+            8.0,
+            30.0,
+            25.0,
+            3.0,
+            35.0
+          ]
+        ],
+        "position": 1
+      },
+      "P2_SCREW": {
+        "bbox_mm": [
+          15.0,
+          71.0,
+          19.0,
+          41.0,
+          12.298294077825673,
+          37.70170592217433
+        ],
+        "volume_mm3": 11928.4738352495,
+        "cylinders": [
+          [
+            8.0,
+            30.0,
+            25.0,
+            15.0,
+            57.0
+          ],
+          [
+            5.0,
+            30.0,
+            25.0,
+            64.0,
+            71.0
+          ]
+        ],
+        "position": 2
+      },
+      "P3_LOCKNUT": {
+        "bbox_mm": [
+          35.0,
+          43.0,
+          16.5,
+          43.5,
+          9.411542731877077,
+          40.58845726812292
+        ],
+        "volume_mm3": 3442.1647162326362,
+        "cylinders": [
+          [
+            8.0,
+            30.0,
+            25.0,
+            35.0,
+            43.0
+          ]
+        ],
+        "position": 3
+      },
+      "P4_FOOT": {
+        "bbox_mm": [
+          64.0,
+          79.0,
+          15.0,
+          45.0,
+          10.0,
+          40.0
+        ],
+        "volume_mm3": 10053.096491487471,
+        "cylinders": [
+          [
+            15.0,
+            30.0,
+            25.0,
+            64.0,
+            79.0
+          ],
+          [
+            5.0,
+            30.0,
+            25.0,
+            64.0,
+            71.0
+          ]
+        ],
+        "position": 4
+      }
+    },
+    "quantities": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    },
+    "pairwise_overlap_mm3": {
+      "P1_BODY P2_SCREW": 0.0,
+      "P1_BODY P3_LOCKNUT": 0.0,
+      "P1_BODY P4_FOOT": 0.0,
+      "P2_SCREW P3_LOCKNUT": 0.0,
+      "P2_SCREW P4_FOOT": 0.0,
+      "P3_LOCKNUT P4_FOOT": 0.0
+    },
+    "nominal_bottom_gap_mm": 12
+  },
+  "pdf": {
+    "HLR_samples": [
+      1323,
+      1813,
+      1495
+    ],
+    "position_dots": 4,
+    "dimension_lines": 6,
+    "center_crosses": 3,
+    "section_hatching": true,
+    "form2": {
+      "form2_mm": [
+        185,
+        40
+      ],
+      "checked_graphs": [
+        "1",
+        "2",
+        "4",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "graph9": "unknown_blank_blocker",
+      "graph35": "not_inserted_without_authority",
+      "required_segments": 24,
+      "organization_verified": false,
+      "release_allowed": false
+    },
+    "separate_A4": true,
+    "four_positions": true,
+    "four_occurrences": true
+  },
+  "mutations_rejected": [
+    [
+      "hole_shift",
+      "('cylinders', 'P1_BODY')"
+    ],
+    [
+      "depth",
+      "('volume', 'P4_FOOT')"
+    ],
+    [
+      "missing",
+      "XCAF occurrence names/count"
+    ],
+    [
+      "name",
+      "XCAF occurrence names/count"
+    ],
+    [
+      "foot_shift",
+      "('bounds', 'P4_FOOT')"
+    ],
+    [
+      "hatched_screw",
+      "('fastener hatched', 145, 280)"
+    ],
+    [
+      "hatched_nut",
+      "('fastener hatched', 184, 309)"
+    ],
+    [
+      "wrong_length",
+      "('text', '79*')"
+    ],
+    [
+      "reverse_cut",
+      "('arrow', (125, 57), (1, 0))"
+    ],
+    [
+      "wrong_position",
+      "('position', 'P3_LOCKNUT')"
+    ],
+    [
+      "wrong_note",
+      "('text', 'Учебноезадание.Недляпроизводства.')"
+    ],
+    [
+      "wrong_name",
+      "spec designation/name"
+    ],
+    [
+      "wrong_quantity",
+      "spec count"
+    ],
+    [
+      "form2_old_height",
+      "FORM2_GRID_MISSING"
+    ],
+    [
+      "form2_litera_missing",
+      "FORM2_GRID_MISSING"
+    ],
+    [
+      "form2_org_split",
+      "FORM2_GRID_EXTRA"
+    ],
+    [
+      "form2_wrong_designation",
+      "FORM2_FIELD_2: 'СПУРВ.0085 СБ'"
+    ],
+    [
+      "form2_missing_count",
+      "FORM2_FIELD_8: ''"
+    ],
+    [
+      "form2_wrong_count",
+      "FORM2_FIELD_8: '2'"
+    ],
+    [
+      "form2_org_placeholder",
+      "FORM2_FIELD_9: 'Учебный образец'"
+    ],
+    [
+      "form2_fake_version",
+      "FORM2_GRID_EXTRA"
+    ],
+    [
+      "quantity masked",
+      "spec position or quantity masked"
+    ],
+    [
+      "dot masked",
+      "masked dot"
+    ]
+  ],
+  "sha256": {
+    "SPURV-0085.step": "3c3f910c8c2c25de47778fc8227d10d721852e68467434c0b1dfb9dc2906a505",
+    "SPURV-0085.pdf": "5e37a60c1c3e0f1205be44eecbd8c0dee805abd1392b12314a72e9742cd14363",
+    "specification.pdf": "483bd949dcded32850fd497b6a631de63873bc438ec537796aefb8ecd2ff9f19",
+    "specification.csv": "88b8dfdd5503eacead6682e00467ab80581319a42f3445ddf2c32d02791e5d78",
+    "requirements.json": "1fb6b540803e40f21e4327c44a92d8cd3d063d02c429bfd81fd830596394a94a"
+  }
+}

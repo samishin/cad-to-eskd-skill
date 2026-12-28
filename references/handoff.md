@@ -27,17 +27,16 @@ python3 "$SKILL_ROOT/scripts/check_bundle.py"
 
 Передавай инженеру исходный STEP, файл требований, PDF, FCStd и протокол вместе, без подмены ревизии. Для незнакомой детали применяй отдельную инженерную проверку и заполняй пробелы, а не подгоняй эталон.
 
+## Актуальный выпуск и проверка большого корпуса
 
-## Адресные проверки размеров и шероховатости
-
-- [Интервалы размерных линий](dimension-spacing.md): сверяются выбранные внешние ортогональные линейные размеры на конечном векторном PDF. Проверка не распознаёт все размеры автоматически.
-- [Адресность шероховатости](roughness-application.md): сверяются независимо подтверждённый перечень поверхностей, отдельные обозначения и остаточная область общей шероховатости. Резьбовой профиль не подменять соседней гладкой поверхностью.
+`check_bundle.py` проверяет отдельный исторический комплект из пяти учебных образцов и его доказательства; не использовать его для подсчёта современного корпуса. Для текущей версии из чистой копии скилла:
 
 ```bash
-python3 scripts/pdf_dimension_spacing.py drawing.pdf dimension-spacing.json
-python3 scripts/roughness_application.py drawing.pdf roughness-application.json
-python3 tests/pdf_dimension_spacing.py
-python3 tests/roughness_application.py
+python3 scripts/spurv.py doctor
+python3 tests/user_entrypoint.py
+python3 scripts/verify_corpus_parallel.py --freecad-lib /usr/lib/freecad/lib --jobs 3 > verification/full-corpus-current.json
+python3 scripts/pdf_form1_normcheck.py . verification/stamp-current.json
+python3 scripts/release_status.py --root . --verification verification/full-corpus-current.json --stamp-screen verification/stamp-current.json
 ```
 
-Для этих проверок нужен PyMuPDF, для учебного фрагмента шероховатости также ReportLab и шрифт из окружения рендерера. Оба модуля требуют явной адресной ведомости и SHA-256 конкретного листа; не назначают отсутствующие требования и не разрешают изготовление.
+Параллельная команда повторяет те же профильные проверки и сверяет исходные байты, а не только PDF. `release_status` отдельно сообщает профильные листы, замечания оформления, пустые обязательные реквизиты и статус ввода. Проверенный учебный выпуск скилла возможен при явно отмеченных нерешённых требованиях; рабочий документ и автоматический производственный выпуск — нет. Смотрите [RELEASE.md](../RELEASE.md) и актуальные отчёты, не подменяйте хеши или старые разметки новыми без повторного экспорта.

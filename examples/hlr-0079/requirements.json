@@ -1,0 +1,73 @@
+{
+  "designation": "СПУРВ.0079",
+  "revision": "01",
+  "source": "Авторское учебное задание: палец фиксации измерительной рамы",
+  "manufacturing_release_allowed": false,
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "density_kg_m3": 7850,
+  "head": {
+    "diameter": 34,
+    "length": 10,
+    "flats_across": 28,
+    "flats_deviation_mm": [
+      0,
+      -0.2
+    ],
+    "flats_axis": "Y"
+  },
+  "neck": {
+    "diameter": 24,
+    "fit": "h6",
+    "limits_mm": [
+      0,
+      -0.013
+    ],
+    "start_x": 10,
+    "shoulder_x": 42,
+    "chamfer": 0.8,
+    "Ra": 1.6
+  },
+  "seat": {
+    "diameter": 18,
+    "fit": "h6",
+    "limits_mm": [
+      0,
+      -0.011
+    ],
+    "start_x": 42,
+    "end_x": 96,
+    "tip_chamfer": 1,
+    "Ra": 0.8
+  },
+  "groove": {
+    "diameter": 14,
+    "diameter_deviation_mm": [
+      0,
+      -0.1
+    ],
+    "start_x": 70,
+    "end_x": 74,
+    "Ra": 3.2
+  },
+  "cross_hole": {
+    "center_x": 88,
+    "axis": "Y",
+    "center_z": 0,
+    "diameter": 5,
+    "upper_deviation": 0.1,
+    "through": true
+  },
+  "requirements": {
+    "overall_pm": 0.2,
+    "head_diameter_pm": 0.2,
+    "axial_pm": 0.1,
+    "chamfer_pm": 0.1,
+    "head_seat_datum": "В",
+    "shoulder_parallelism": 0.05,
+    "general_Ra": 6.3,
+    "hole_orientation_pm_deg": 1,
+    "general_tolerance_class": "ГОСТ 30893.1-2002, m",
+    "cross_axis_offset_max_mm": 0.1
+  },
+  "notes": "Ось поперечного отверстия перпендикулярна лыскам головки. Номиналы и допуски учебные. Не для производства."
+}

@@ -1,0 +1,129 @@
+{
+  "designation": "СПУРВ.0108",
+  "revision": "01",
+  "name": "Палец установочный",
+  "source": "Авторское учебное задание: палец фиксации гражданского измерительного приспособления",
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "density_kg_m3": 7850,
+  "manufacturing_release_allowed": false,
+  "axis_segments": [
+    {
+      "id": "head",
+      "x": [
+        0,
+        16
+      ],
+      "diameter": 34,
+      "diameter_deviation": [
+        -0.15,
+        0.15
+      ],
+      "length_deviation": 0.1
+    },
+    {
+      "id": "seat1",
+      "x": [
+        16,
+        38
+      ],
+      "diameter": 28,
+      "diameter_deviation": [
+        -0.02,
+        0
+      ],
+      "length_deviation": 0.1,
+      "Ra": "0,8"
+    },
+    {
+      "id": "groove1",
+      "x": [
+        38,
+        41
+      ],
+      "diameter": 22,
+      "diameter_deviation": [
+        -0.1,
+        0.1
+      ],
+      "length_deviation": 0.1,
+      "Ra": "3,2"
+    },
+    {
+      "id": "seat2",
+      "x": [
+        41,
+        65
+      ],
+      "diameter": 26,
+      "diameter_deviation": [
+        -0.03,
+        0
+      ],
+      "length_deviation": 0.1,
+      "Ra": "1,6"
+    },
+    {
+      "id": "groove2",
+      "x": [
+        65,
+        70
+      ],
+      "diameter": 20,
+      "diameter_deviation": [
+        -0.1,
+        0.1
+      ],
+      "length_deviation": 0.1,
+      "Ra": "3,2"
+    },
+    {
+      "id": "tail",
+      "x": [
+        70,
+        84
+      ],
+      "diameter": 24,
+      "diameter_deviation": [
+        -0.1,
+        0.1
+      ],
+      "length_deviation": 0.1
+    }
+  ],
+  "external_chamfers": {
+    "head": 1,
+    "tail": 1,
+    "angle_deviation_deg": 1,
+    "length_deviation": 0.1
+  },
+  "bore": {
+    "diameter": 10.2,
+    "diameter_deviation": [
+      0,
+      0.1
+    ],
+    "depth": 23,
+    "depth_deviation": 0.1,
+    "mouth_chamfer": 1,
+    "flat_bottom": true
+  },
+  "thread": {
+    "designation": "M12×1,75-6H",
+    "major_diameter": 12,
+    "pitch": 1.75,
+    "full_profile_length": 18,
+    "length_deviation": 0.1,
+    "hand": "right",
+    "model": "author nominal tapped-hole pilot cylinder ⌀10,2; no helical flank; thread supplied by authored requirement"
+  },
+  "general_ra": "6,3",
+  "general_linear_deviation_mm": 0.2,
+  "general_angular_deviation_deg": 1,
+  "release_blockers": [
+    "Учебное назначение; не проверены нагрузка, сопряжения, припуски, термообработка и режимы контроля.",
+    "Резьба условная: профиль, сбег и инструмент не подтверждены фактической 3D-геометрией.",
+    "Материал, допуски и Ra заданы для учебного примера; нет независимой подписи и производственного выпуска."
+  ],
+  "groove_root_radius_max_mm": 0.15,
+  "unshown_edge_break_max_mm": 0.15
+}

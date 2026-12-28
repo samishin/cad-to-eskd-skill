@@ -1,0 +1,11 @@
+{
+ "designation":"СПУРВ.0104","revision":"01","material":"Сталь 45 ГОСТ 1050-2013","density_kg_m3":7850,
+ "purpose":"Учебная гражданская опора измерительного стенда; без расчёта нагрузок.",
+ "stations":[0,32,62,106],"diameters":[40,48,34],
+ "fit1":{"value":"h6","upper":0,"lower":-0.016,"ra":0.8},"fit2":{"value":"h7","upper":0,"lower":-0.025,"ra":1.6},
+ "flat1":{"start":4,"end":28,"floor_z":16,"ra":3.2},"flat2":{"start":68,"end":102,"floor_y":-13,"ra":1.6},
+ "pocket":{"start":39,"end":55,"width_z":10,"floor_y":-19,"ra":3.2},
+ "hole":{"x":86,"z":4,"diameter":6,"depth":8,"entry_y":-13,"floor_y":-5,"blind":true},
+ "requirements":{"linear_pm":0.2,"angle_pm_deg":1,"datum":"А","face1_parallelism":0.05,"general_Ra":6.3},
+ "manufacturing_release_allowed":false
+}

@@ -1,0 +1,76 @@
+{
+  "designation": "СПУРВ.0067",
+  "revision": "01",
+  "source": "Авторское учебное задание: призматическая опора для измерения цилиндрических деталей",
+  "manufacturing_release_allowed": false,
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "density_kg_m3": 7850,
+  "base": [
+    100,
+    100,
+    12
+  ],
+  "prism": {
+    "y": [
+      22,
+      78
+    ],
+    "z": [
+      12,
+      38
+    ]
+  },
+  "v_groove": {
+    "apex_yz": [
+      50,
+      16
+    ],
+    "included_angle_deg": 90,
+    "Ra": 1.6
+  },
+  "relief": {
+    "x": [
+      46,
+      54
+    ],
+    "bottom_z": 26
+  },
+  "mounts": {
+    "centers_xy": [
+      [
+        18,
+        11
+      ],
+      [
+        82,
+        11
+      ],
+      [
+        18,
+        89
+      ],
+      [
+        82,
+        89
+      ]
+    ],
+    "diameter": 8.5,
+    "deviation_upper": 0.1,
+    "counterbore": 15,
+    "counterbore_depth": 5,
+    "counterbore_upper": 0.2,
+    "exit_chamfer": 0.6
+  },
+  "requirements": {
+    "height_pm": 0.1,
+    "position_pm": 0.1,
+    "groove_angle_pm_deg": 0.5,
+    "chamfer_pm": 0.1,
+    "bottom_Ra": 3.2,
+    "general_Ra": 6.3,
+    "bottom_datum": "А",
+    "left_wall_perpendicularity": 0.05,
+    "general_tolerance_class": "ГОСТ 30893.1-2002, m"
+  },
+  "notes": "Номиналы и допуски учебные. Не для производства."
+}

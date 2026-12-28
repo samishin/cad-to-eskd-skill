@@ -1,0 +1,17 @@
+{
+ "designation":"СПУРВ.0180","drawing_designation":"СПУРВ.0180 СБ","revision":"01",
+ "source":"Авторское учебное задание: две раздельные призмы измерительной оснастки гражданского механообрабатывающего стенда",
+ "manufacturing_release_allowed":false,
+ "parts":[
+  {"position":1,"designation":"СПУРВ.0180.001","name":"Направляющая","quantity":1,"section":"Детали"},
+  {"position":2,"designation":"СПУРВ.0180.002","name":"Призма малая","quantity":1,"section":"Детали"},
+  {"position":3,"designation":"СПУРВ.0180.003","name":"Призма большая","quantity":1,"section":"Детали"},
+  {"position":4,"designation":"СПУРВ.0180.004","name":"Палец малый","quantity":1,"section":"Детали"},
+  {"position":5,"designation":"СПУРВ.0180.005","name":"Палец большой","quantity":1,"section":"Детали"}
+ ],
+ "base":{"size":[128,68,10],"guide":{"bounds":[6,122,22,46,10,16]},"mount_centers":[[6,8],[122,8],[6,60],[122,60]],"mount_d":6.5,"pin_holes":[[31,16,5.4],[96,54.5,7.4]]},
+ "prisms":[{"x":[14,48],"y":[8,60],"z":[10,40],"guide_slot_y":[21.8,46.2],"guide_slot_top":16.3,"v_mouth_y":[22,46],"v_apex_yz":[34,28],"pin_xy":[31,16],"pin_bore_d":5.6},
+           {"x":[78,114],"y":[8,60],"z":[10,44],"guide_slot_y":[21.8,46.2],"guide_slot_top":16.3,"v_mouth_y":[19,49],"v_apex_yz":[34,34],"pin_xy":[96,54.5],"pin_bore_d":7.6}],
+ "pins":[{"xy":[31,16],"z":[0,40],"d":5,"head_d":9,"head_h":4},{"xy":[96,54.5],"z":[0,44],"d":7,"head_d":10,"head_h":4}],
+ "scope":"Nominal reference assembly position only. The prisms have true differing V profiles and clearances at the common rail; no working motion, support load, clamping, thread, fastening, fit, treatment, material, mass or manufacturing assigned. No detail drawings issued."
+}

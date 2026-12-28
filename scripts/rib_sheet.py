@@ -6,6 +6,8 @@ import tempfile
 
 U=72/25.4
 W,H=420,297
+# Physical glyph height ≈ 5.0 mm versus dimension digits ≈2.49 mm.
+SECTION_LABEL_SIZE=6.85
 PLAN=(44,138)
 PLACEMENT={"А–А":(224,146),"Б–Б":(72,249)}
 
@@ -78,11 +80,11 @@ def render(report,pdf):
     for q in (px(-8),px(128)):
         ln(q-3,y_a,q+3,y_a,.62)
         ln(q,y_a+9,q,y_a,.48);arrow((q,y_a),0,-1)
-        text(q,y_a+15,"А",4)
+        text(q,y_a+15,"А",SECTION_LABEL_SIZE)
     for q in (py(87),py(-7)):
         ln(x_b,q-3,x_b,q+3,.62)
         ln(x_b+9,q,x_b,q,.48);arrow((x_b,q),-1,0)
-        text(x_b+14,q+1.4,"Б",4)
+        text(x_b+14,q+1.4,"Б",SECTION_LABEL_SIZE)
     for sec in report["sections"]:
         x,y=PLACEMENT[sec["label"]]
         def page(seq):return [(x+u,y-v) for u,v in seq]
@@ -94,7 +96,7 @@ def render(report,pdf):
             # Граница нормируемой зоны отделяет продольное незаштрихованное ребро.
             ln(x+geo["rib_x0"],y-geo["base"],x+geo["upright_x0"],y-geo["base"],.45)
             ln(x+geo["upright_x0"],y-geo["base"],x+geo["upright_x0"],y-geo["rib_z1"],.45)
-            text(x+60,52,sec["label"],4.6)
+            text(x+60,52,sec["label"],SECTION_LABEL_SIZE)
             hy(x+110,y-82,x+120,y,358,"82")
             hy(x+94,y-65,x,y,191,"65")
             hy(x,y-12,x,y,209,"12")
@@ -102,25 +104,23 @@ def render(report,pdf):
             hx(px(0),py(0),px(94),py(0),173,"94")
             hx(x+94,y-82,x+110,y-82,57,"16")
         else:
-            text(x+40,185,sec["label"],4.6)
+            text(x+40,185,sec["label"],SECTION_LABEL_SIZE)
             z=max(v for _,v in sec["geometry"]["rib"])
             hx(x+35,y-z,x+45,y-z,196,"10")
             hx(x,y,x+35,y,262,"35")
-    text(225,182,"Проверка направления разреза",4.4,False)
-    text(225,194,"А–А: плоскость вдоль ребра, ребро без штриховки.",3.35,False)
-    text(225,205,"Б–Б: плоскость поперёк ребра, ребро заштриховано.",3.35,False)
-    text(225,216,"Основание и стойка штрихуются там, где рассечены.",3.35,False)
-    text(225,234,"УЧЕБНЫЙ ЛИСТ. НЕ ДЛЯ ПРОИЗВОДСТВА",3.3,False)
-    rect(230,241,415,292)
-    ln(230,253,415,253,.3);ln(230,272,415,272,.3)
-    ln(353,253,353,292,.3);ln(383,253,383,292,.3)
-    text(322,249,"СПУРВ.0006",4.4)
-    text(291,265,"Кронштейн с ребром",4.2)
-    text(290,284,"Учебный пример двух разрезов",3.5)
-    text(368,260,"Масштаб",2.8);text(368,268,"1:1",3.4)
-    text(399,260,"Формат",2.8);text(399,268,"А3",3.4)
-    text(368,279,"Лист",2.8);text(368,287,"1",3.4)
-    text(399,279,"Листов",2.8);text(399,287,"1",3.4)
+    # Сохраняем учебные пояснения и размещаем их над основной надписью.
+    text(230,189,"1. А–А: плоскость вдоль ребра, ребро без штриховки.",3.35,False)
+    text(230,200,"2. Б–Б: плоскость поперёк ребра, ребро заштриховано.",3.35,False)
+    text(230,211,"3. Основание и стойка штрихуются там, где рассечены.",3.35,False)
+    text(230,229,"4. УЧЕБНЫЙ ЛИСТ. НЕ ДЛЯ ПРОИЗВОДСТВА",3.3,False)
+    from assembly_sheet import Sheet
+    from form1_layout import form1
+    # Используем тот же векторный canvas; не накладываем новый штамп поверх старого PDF.
+    sheet=Sheet.__new__(Sheet)
+    sheet.c,sheet.w,sheet.h=c,W,H
+    form1(sheet,designation="СПУРВ.0006",name="Кронштейн с ребром",material="",
+          scale="1:1",page_format="А3",revision=None,auxiliary=False,
+          blank_organization=True)
     c.showPage();c.save()
 
 def main():

@@ -1,0 +1,89 @@
+{
+  "scope": "selected actual trimmed analytic curves; separate diagnostic only",
+  "cases": [
+    {
+      "case": "same_arc",
+      "state": "possible_coincident_manual_review",
+      "endpoint_gap_mm": 0.0,
+      "a_to_b_max_mm": 5.0242958677880805e-15,
+      "b_to_a_max_mm": 5.0242958677880805e-15,
+      "length_gap_mm": 0.0,
+      "samples_each_direction": 16,
+      "screen_tolerance_mm": 0.0001,
+      "may_remove": false
+    },
+    {
+      "case": "reversed_arc",
+      "state": "possible_coincident_manual_review",
+      "endpoint_gap_mm": 1.7763568394002505e-15,
+      "a_to_b_max_mm": 5.687116766346677e-15,
+      "b_to_a_max_mm": 5.687116766346677e-15,
+      "length_gap_mm": 0.0,
+      "samples_each_direction": 16,
+      "screen_tolerance_mm": 0.0001,
+      "may_remove": false
+    },
+    {
+      "case": "shared_ends_opposite_curvature",
+      "state": "distinct_keep_both",
+      "endpoint_gap_mm": 3.552713678800501e-15,
+      "a_to_b_max_mm": 5.973405773843279,
+      "b_to_a_max_mm": 5.973405773843279,
+      "length_gap_mm": 0.0,
+      "samples_each_direction": 16,
+      "screen_tolerance_mm": 0.0001,
+      "may_remove": false
+    },
+    {
+      "case": "shared_ends_near_curvature",
+      "state": "distinct_keep_both",
+      "endpoint_gap_mm": 2.5121479338940403e-15,
+      "a_to_b_max_mm": 0.01992884830190097,
+      "b_to_a_max_mm": 0.01992879580350643,
+      "length_gap_mm": 0.015407149462262737,
+      "samples_each_direction": 16,
+      "screen_tolerance_mm": 0.0001,
+      "may_remove": false
+    },
+    {
+      "case": "line_same_ends",
+      "state": "distinct_keep_both",
+      "endpoint_gap_mm": 3.972054645195637e-15,
+      "a_to_b_max_mm": 2.9893214270987105,
+      "b_to_a_max_mm": 2.988597008800969,
+      "length_gap_mm": 1.1791937320583443,
+      "samples_each_direction": 16,
+      "screen_tolerance_mm": 0.0001,
+      "may_remove": false
+    },
+    {
+      "case": "partial_arc_same_path",
+      "state": "distinct_keep_both",
+      "endpoint_gap_mm": 4.226250010050418,
+      "a_to_b_max_mm": 2.986630121204185,
+      "b_to_a_max_mm": 4.440892098500626e-15,
+      "length_gap_mm": 6.353758119617503,
+      "samples_each_direction": 16,
+      "screen_tolerance_mm": 0.0001,
+      "may_remove": false
+    },
+    {
+      "case": "translated_parallel_line",
+      "state": "distinct_keep_both",
+      "endpoint_gap_mm": 0.001,
+      "a_to_b_max_mm": 0.001,
+      "b_to_a_max_mm": 0.001,
+      "length_gap_mm": 0.0,
+      "samples_each_direction": 16,
+      "screen_tolerance_mm": 0.0001,
+      "may_remove": false
+    },
+    {
+      "case": "two_closed_circles",
+      "state": "closed_seam_manual_review",
+      "may_remove": false
+    }
+  ],
+  "invalid_parameters_rejected": 4,
+  "manufacturing_release_allowed": false
+}

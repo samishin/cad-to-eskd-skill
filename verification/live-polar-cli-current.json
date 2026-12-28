@@ -1,0 +1,260 @@
+{
+  "scope": "limited two distinct PCD draft; no manufacturing",
+  "positive": [
+    {
+      "case": "original",
+      "step_sha256": "1b1c643af071e32ab8e6963bef759146bf354c5c29c466e45686d75a38878755",
+      "pdf_sha256": "2cbe0ec1ef393445907b7daeaa04da39f0e5bcd3ad90a14d4d62160b773cf931",
+      "requirement_sha256": "f0a79b52d24a5cb1abe8914ddd8b3623bc94dbd0e1d44ad265ee6474e9e81bfe",
+      "groups": {
+        "G1": {
+          "diameter_mm": 8.0,
+          "pcd_mm": 100.0,
+          "count": 6,
+          "phase_deg": 12.0,
+          "step_deg": 60.0,
+          "centers_mm": [
+            [
+              48.90738,
+              10.395585
+            ],
+            [
+              15.45085,
+              47.552826
+            ],
+            [
+              -33.45653,
+              37.157241
+            ],
+            [
+              -48.90738,
+              -10.395585
+            ],
+            [
+              -15.45085,
+              -47.552826
+            ],
+            [
+              33.45653,
+              -37.157241
+            ]
+          ]
+        },
+        "G2": {
+          "diameter_mm": 6.0,
+          "pcd_mm": 64.0,
+          "count": 4,
+          "phase_deg": -18.0,
+          "step_deg": 90.0,
+          "centers_mm": [
+            [
+              30.433809,
+              -9.888544
+            ],
+            [
+              9.888544,
+              30.433809
+            ],
+            [
+              -30.433809,
+              9.888544
+            ],
+            [
+              -9.888544,
+              -30.433809
+            ]
+          ]
+        }
+      },
+      "volume_mm3": 256547.16848112282,
+      "BRep_delta": 0.0
+    },
+    {
+      "case": "novel",
+      "step_sha256": "17a0cafe9beb8fcd843196575b4f898acaab8f41e338a8070b298a8ad10b9d3e",
+      "pdf_sha256": "d792058103e6a52b65558d7401d67c5dac58d9bd49011147ddb0eaf8bc8c6970",
+      "requirement_sha256": "e2cd5e3af1dafe4bbc8c8848a9a2ab54211e335b1bce461c8eefcc1d4112a791",
+      "groups": {
+        "G1": {
+          "diameter_mm": 8.5,
+          "pcd_mm": 98.0,
+          "count": 6,
+          "phase_deg": 14.0,
+          "step_deg": 60.0,
+          "centers_mm": [
+            [
+              47.544491,
+              11.854173
+            ],
+            [
+              13.50623,
+              47.101823
+            ],
+            [
+              -34.03826,
+              35.24765
+            ],
+            [
+              -47.544491,
+              -11.854173
+            ],
+            [
+              -13.50623,
+              -47.101823
+            ],
+            [
+              34.03826,
+              -35.24765
+            ]
+          ]
+        },
+        "G2": {
+          "diameter_mm": 6.5,
+          "pcd_mm": 62.0,
+          "count": 4,
+          "phase_deg": -20.0,
+          "step_deg": 90.0,
+          "centers_mm": [
+            [
+              29.130471,
+              -10.602624
+            ],
+            [
+              10.602624,
+              29.130471
+            ],
+            [
+              -29.130471,
+              10.602624
+            ],
+            [
+              -10.602624,
+              -29.130471
+            ]
+          ]
+        }
+      },
+      "volume_mm3": 234727.43305515597,
+      "BRep_delta": 0.0
+    },
+    {
+      "case": "boundary",
+      "step_sha256": "e4a2c3fccb528bc63d0871a1fd52e395bc7e1a92c859c1402cf4bb565d035a9c",
+      "pdf_sha256": "5fef78720266481b2305e8ac52b4f27ae03c82b86482bf74cb4e0d681bf95fbd",
+      "requirement_sha256": "c89a3e32431b1e4db25851201722c9e88299ab65f72dfeb7f1009d0866ed5d59",
+      "groups": {
+        "G1": {
+          "diameter_mm": 8.0,
+          "pcd_mm": 104.0,
+          "count": 8,
+          "phase_deg": 16.0,
+          "step_deg": 45.0,
+          "centers_mm": [
+            [
+              49.985608,
+              14.333143
+            ],
+            [
+              25.2101,
+              45.480225
+            ],
+            [
+              -14.333143,
+              49.985608
+            ],
+            [
+              -45.480225,
+              25.2101
+            ],
+            [
+              -49.985608,
+              -14.333143
+            ],
+            [
+              -25.2101,
+              -45.480225
+            ],
+            [
+              14.333143,
+              -49.985608
+            ],
+            [
+              45.480225,
+              -25.2101
+            ]
+          ]
+        },
+        "G2": {
+          "diameter_mm": 6.5,
+          "pcd_mm": 66.0,
+          "count": 4,
+          "phase_deg": -24.0,
+          "step_deg": 90.0,
+          "centers_mm": [
+            [
+              30.147,
+              -13.422309
+            ],
+            [
+              13.422309,
+              30.147
+            ],
+            [
+              -30.147,
+              13.422309
+            ],
+            [
+              -13.422309,
+              -30.147
+            ]
+          ]
+        }
+      },
+      "volume_mm3": 275944.3432720903,
+      "BRep_delta": 0.0
+    },
+    {
+      "case": "demo",
+      "pdf_sha256": "99f58a3055c29b86e74ba1ef74ced045523309b855c6582e6645f258eea33734"
+    }
+  ],
+  "negative": [
+    "stale_hash",
+    "wrong_orient",
+    "unknown_field",
+    "missing_group_tol",
+    "extra_group_tol",
+    "wrong_ra",
+    "missing_ra",
+    "asymmetric_angle",
+    "large_angle",
+    "no_requirements",
+    "missing",
+    "nonuniform",
+    "blind",
+    "extra_hole",
+    "extra_flat",
+    "tilt",
+    "shift",
+    "mirror",
+    "cut_hits",
+    "ambiguous",
+    "count_5",
+    "equal_diameter",
+    "same_volume_phase_other_stale_revision",
+    "same_volume_phase_other_updated_hash_wrong_confirmed_nominal",
+    "geometry_valid_but_leader_collision",
+    "pdf_circle",
+    "pdf_pcd",
+    "pdf_group",
+    "pdf_reverse_cut",
+    "pdf_section",
+    "pdf_ra",
+    "pdf_table",
+    "pdf_masked_phase_cell",
+    "tamper_pdf"
+  ],
+  "positive_count": 4,
+  "negative_count": 34,
+  "manufacturing_release_allowed": false
+}

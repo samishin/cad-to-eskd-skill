@@ -1,0 +1,318 @@
+{
+  "status": "pass",
+  "step_sha256": "9ab913a0330770439b586cebd83ce6c24374d8a720ea048737c1febf8b077f12",
+  "pdf_sha256": "c8506292be435d16a32a6b47ada449e680e888e9620549378598fd61e3e8a1d1",
+  "geometry": {
+    "faces": 14,
+    "cylinder_addresses": [
+      [
+        16.0,
+        0.0,
+        0.0,
+        66.0,
+        80.0,
+        1407.4335088082266
+      ],
+      [
+        12.0,
+        0.0,
+        0.0,
+        62.0,
+        66.0,
+        301.59289474462014
+      ],
+      [
+        10.0,
+        0.0,
+        0.0,
+        34.0,
+        52.0,
+        1130.973355292325
+      ],
+      [
+        18.0,
+        0.0,
+        0.0,
+        -1e-07,
+        18.0000001,
+        1929.7876955031918
+      ]
+    ],
+    "cones": [
+      [
+        10.0,
+        30.963756532097353,
+        0.0,
+        0.0,
+        1.0,
+        52.0,
+        62.0,
+        952.5607330867897
+      ],
+      [
+        18.0,
+        26.5650511770891,
+        0.0,
+        0.0,
+        -1.0,
+        18.0,
+        34.0,
+        1573.5584997529481
+      ]
+    ],
+    "rounded_slot_wall": [
+      [
+        4.0,
+        10.0,
+        0.0,
+        9.9999999,
+        14.0000001,
+        -4.0000001,
+        4.0000001,
+        12.9999999,
+        18.0000001,
+        60.01292264211171
+      ]
+    ],
+    "plane_count": 7,
+    "slot_void_volume_mm3": 510.9124396519682,
+    "analytic_volume_mm3": 52058.40463041724,
+    "adaptive_BRep_volume_mm3": 52058.404630273166
+  },
+  "pdf": {
+    "actual_HLR_segments": [
+      1086,
+      1139,
+      182,
+      146
+    ],
+    "full_sections": 2,
+    "hatch_solid_ink": [
+      0.09027777777777778,
+      0.06944444444444445,
+      0.09027777777777778,
+      0.09722222222222222
+    ],
+    "hatch_void_ink": [
+      0.0,
+      0.0
+    ],
+    "table_rows": 7,
+    "dimension_lines": 3,
+    "cap_heights_mm": {
+      "А-А": [
+        [
+          7.013907403488539,
+          7.013907403488539
+        ]
+      ],
+      "Б-Б": [
+        [
+          6.9768213101455725,
+          6.9768213101455725
+        ]
+      ],
+      "80*": [
+        [
+          3.5023179400763986,
+          3.5000000592424634
+        ]
+      ],
+      "R4*": [
+        [
+          3.5046358209103343
+        ]
+      ],
+      "14*": [
+        [
+          3.4884106550727862,
+          3.5046358209103343
+        ]
+      ],
+      "8±0,1": [
+        [
+          3.5023179400763986,
+          3.5000000592424634,
+          3.4884106550727862
+        ]
+      ]
+    },
+    "general_roughness_not_assigned": true,
+    "release_allowed": false
+  },
+  "negatives": [
+    {
+      "case": "STEP cone1_extent",
+      "rejected": true,
+      "reason": "independent volume"
+    },
+    {
+      "case": "STEP cone2_extent",
+      "rejected": true,
+      "reason": "independent volume"
+    },
+    {
+      "case": "STEP cone2_end",
+      "rejected": true,
+      "reason": "independent volume"
+    },
+    {
+      "case": "STEP large_radius",
+      "rejected": true,
+      "reason": "overall bounds"
+    },
+    {
+      "case": "STEP small_radius",
+      "rejected": true,
+      "reason": "independent volume"
+    },
+    {
+      "case": "STEP right_radius",
+      "rejected": true,
+      "reason": "independent volume"
+    },
+    {
+      "case": "STEP relief_radius",
+      "rejected": true,
+      "reason": "independent volume"
+    },
+    {
+      "case": "STEP relief_width",
+      "rejected": true,
+      "reason": "independent volume"
+    },
+    {
+      "case": "STEP key_width",
+      "rejected": true,
+      "reason": "independent volume"
+    },
+    {
+      "case": "STEP key_length",
+      "rejected": true,
+      "reason": "independent volume"
+    },
+    {
+      "case": "STEP key_depth",
+      "rejected": true,
+      "reason": "independent volume"
+    },
+    {
+      "case": "STEP key_offset",
+      "rejected": true,
+      "reason": "independent volume"
+    },
+    {
+      "case": "STEP key_mirror",
+      "rejected": true,
+      "reason": "independent volume"
+    },
+    {
+      "case": "PDF no_hatch",
+      "rejected": true,
+      "reason": "('actual material hatch', [0.0, 0.0, 0.0, 0.09722222222222222])"
+    },
+    {
+      "case": "PDF swap_cut",
+      "rejected": true,
+      "reason": "('native HLR contour', 'B', (0.0, 18.0), (0.0, -18.0))"
+    },
+    {
+      "case": "PDF small_label",
+      "rejected": true,
+      "reason": "('physical cap', 'А-А', [3.5069537017442696, 3.5069537017442696])"
+    },
+    {
+      "case": "PDF wrong_label",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'Б-Б', 'А-А')"
+    },
+    {
+      "case": "PDF wrong_length",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '80*', '81*')"
+    },
+    {
+      "case": "PDF wrong_slot_radius",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'R4*', 'R5*')"
+    },
+    {
+      "case": "PDF wrong_slot_width",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '8±0,1', '9±0,1')"
+    },
+    {
+      "case": "PDF wrong_cut_direction",
+      "rejected": true,
+      "reason": "('arrow', (28, 225), (0.0, -1.0))"
+    },
+    {
+      "case": "PDF missing_axis",
+      "rejected": true,
+      "reason": "section mark"
+    },
+    {
+      "case": "PDF wrong_cone1_ra",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'Ra1,6', 'Ra3,2')"
+    },
+    {
+      "case": "PDF wrong_cone2_ra",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'Ra3,2', 'Ra1,6')"
+    },
+    {
+      "case": "PDF wrong_cone1_angle",
+      "rejected": true,
+      "reason": "('table cell', 2, 5, '26,565')"
+    },
+    {
+      "case": "PDF wrong_cone2_angle",
+      "rejected": true,
+      "reason": "('table cell', 4, 5, '30,964')"
+    },
+    {
+      "case": "PDF wrong_cone1_dia",
+      "rejected": true,
+      "reason": "('table cell', 2, 3, '36')"
+    },
+    {
+      "case": "PDF wrong_cone2_end",
+      "rejected": true,
+      "reason": "('table cell', 4, 2, '62')"
+    },
+    {
+      "case": "PDF wrong_relief",
+      "rejected": true,
+      "reason": "('table cell', 5, 3, '24')"
+    },
+    {
+      "case": "PDF wrong_slot_depth",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'ДноZ=13мм;открытыйторецX=0.', 'ДноZ=14мм;открытыйторецX=0.')"
+    },
+    {
+      "case": "PDF wrong_tt",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '4.Учебныеотклонения±0,1мм.', '4.Учебныеотклонения±0,2мм.')"
+    },
+    {
+      "case": "PDF unapproved_general_ra",
+      "rejected": true,
+      "reason": "unapproved general roughness"
+    },
+    {
+      "case": "PDF bad_local_scale",
+      "rejected": true,
+      "reason": "physical local roughness geometry and stroke"
+    },
+    {
+      "case": "PDF bad_local_stroke",
+      "rejected": true,
+      "reason": "physical local roughness geometry and stroke"
+    }
+  ],
+  "negative_count": 34,
+  "exact_repeat": true,
+  "manufacturing_release_allowed": false
+}

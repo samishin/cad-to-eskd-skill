@@ -1,0 +1,158 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 186,
+    "bore_and_hub": [
+      [
+        25.0,
+        0.0,
+        0.0,
+        14.0,
+        24.0
+      ],
+      [
+        10.0,
+        0.0,
+        0.0,
+        1.0,
+        23.0
+      ]
+    ],
+    "chamfers": [
+      [
+        44.999999999974314,
+        0.0,
+        0.0,
+        0.0,
+        1.0000000000002256,
+        11.000000000009864
+      ],
+      [
+        44.999999999974314,
+        0.0,
+        0.0,
+        22.999999999999773,
+        24.0,
+        12.999999999991033
+      ]
+    ],
+    "three_profile_sections": [
+      {
+        "z_mm": 1,
+        "flanks": 88,
+        "root_and_tip_arcs": 88,
+        "profile_points": 2024,
+        "max_polar_tangential_residual_mm": 1.7865767795921174e-06,
+        "ideal_contact_radius_mm": 43.62068591854198,
+        "model_span_5_mm": 27.801670271728387,
+        "analytic_span_5_mm": 27.80167038614164
+      },
+      {
+        "z_mm": 7,
+        "flanks": 88,
+        "root_and_tip_arcs": 88,
+        "profile_points": 2024,
+        "max_polar_tangential_residual_mm": 1.7865767795921174e-06,
+        "ideal_contact_radius_mm": 43.62068591854198,
+        "model_span_5_mm": 27.801670271728387,
+        "analytic_span_5_mm": 27.80167038614164
+      },
+      {
+        "z_mm": 13,
+        "flanks": 88,
+        "root_and_tip_arcs": 88,
+        "profile_points": 2024,
+        "max_polar_tangential_residual_mm": 1.7865767795921174e-06,
+        "ideal_contact_radius_mm": 43.62068591854198,
+        "model_span_5_mm": 27.801670271728387,
+        "analytic_span_5_mm": 27.80167038614164
+      }
+    ],
+    "volume_mm3": 96112.93821164078
+  },
+  "pdf": {
+    "three_conventional_radii": true,
+    "three_thick_table_boundaries": true,
+    "table_cells": 28,
+    "checked_dim_lines": 7,
+    "profile_section_detail_sample_counts": [
+      1518,
+      1578,
+      188
+    ],
+    "tooth_hatching_excluded": true
+  },
+  "mutations_rejected": [
+    [
+      "not_involute",
+      "('involute polar residual in mm', 0.06448866438695773)"
+    ],
+    [
+      "opposite_key",
+      "key floor address"
+    ],
+    [
+      "hub_short",
+      "envelope"
+    ],
+    [
+      "wrong_teeth",
+      "('gear table row', 1)"
+    ],
+    [
+      "wrong_alpha",
+      "('gear table row', 2)"
+    ],
+    [
+      "pitch_continuous",
+      "('conventional gear circle', 88, 0.22, True)"
+    ],
+    [
+      "hatched_tooth",
+      "axial teeth incorrectly hatched"
+    ],
+    [
+      "wrong_trace",
+      "('arrow', (145, 40), (1, 0))"
+    ],
+    [
+      "wrong_fit",
+      "['⌀20H7(+0,021)']"
+    ],
+    [
+      "wrong_ra",
+      "tooth flank Ra address"
+    ],
+    [
+      "detail_wrong_scale",
+      "('true profile/section/detail missing or shifted', 2)"
+    ],
+    [
+      "rough_general_unscaled",
+      "roughness short leg"
+    ],
+    [
+      "rough_bracket_oversized",
+      "roughness short leg"
+    ],
+    [
+      "rough_wrong_value",
+      "roughness parameter text"
+    ],
+    [
+      "tooth flank masked",
+      "raster contour"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "not_involute": 231.46097537199967,
+    "opposite_key": -1.4551915228366852e-11,
+    "hub_short": -1602.2043615309085
+  },
+  "sha256": {
+    "SPURV-0081.step": "b29bb789c8557c9521922ca9eefc72883f9f340677317a4ab62ec28dded46c2e",
+    "SPURV-0081.pdf": "860ca26c0ca7117420623dc48d7c1b89b8204b460095e7ea348463e4c4645f9f",
+    "requirements.json": "1aa7789083bf5650b6c4a24f5ef3de731e1958e568dd17450548d0d87b47e5ec"
+  }
+}

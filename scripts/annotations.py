@@ -57,3 +57,23 @@ def add_form_text(doc, page, fields, dx=0):
         ("sheets", "SheetTotal", "Листов", 198, 269.2, 2.8, 10),
     ):
         add_text(doc, page, "Field" + name, fields[key], x+dx, 297 - top, field_size(fields[key], width, size), label)
+
+
+def add_shaft_form_text(doc,page,fields):
+    """Shaft-only grid, explicit confirmed fields. Organization/signatures blank."""
+    for name,value,x,top in (
+        ("Rev","Изм.",23.5,260.5),("RevSheet","Лист",32,260.5),
+        ("RevDoc","№ докум.",48.5,260.5),("RevSignature","Подп.",67.5,260.5),("RevDate","Дата",80,260.5),
+        ("Author","Разраб.",28.5,265.5),("Reviewer","Пров.",28.5,270.5),
+        ("TechnicalReview","Т. контр.",28.5,275.5),("StandardsReview","Н. контр.",28.5,285.5),("Approver","Утв.",28.5,290.5),
+        ("Letter","Лит.",162.5,255.7),("Mass","Масса",178.5,255.7),("ScaleLabel","Масштаб",196,255.7),
+        ("SheetLabel","Лист  1",165,275.7),("SheetsLabel","Листов  "+fields["sheets"],190,275.7),
+        ("VersionLabel","Вер.",200,240.7)):
+        add_text(doc,page,"Form"+name,value,x,297-top,2.1)
+    add_text(doc,page,"DraftWarning","СПУРВ · ЧЕРНОВИК. НЕ ДЛЯ ПРОИЗВОДСТВА",70,65,2.7)
+    for key,name,label,x,top,size,width in (
+        ("designation","Designation","Обозначение",140,244.5,4,110),
+        ("title","Title","Наименование",120,264.5,3,64),
+        ("material","Material","Материал",120,284.5,3,64),
+        ("scale","Scale","Масштаб",196,264.5,2.8,15)):
+        add_text(doc,page,"Field"+name,fields[key],x,297-top,field_size(fields[key],width,size),label)

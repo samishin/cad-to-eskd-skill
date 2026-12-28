@@ -1,0 +1,18 @@
+{
+ "designation":"СПУРВ.0097","drawing_designation":"СПУРВ.0097 СБ","revision":"01","source":"Авторский учебный узел двусторонней вилочной роликовой опоры конвейерного стенда","manufacturing_release_allowed":false,"assembly_state":"nominal",
+ "parts":[
+ {"position":1,"designation":"СПУРВ.0097.001","name":"Вилка","quantity":1,"section":"Детали"},
+ {"position":2,"designation":"СПУРВ.0097.002","name":"Ролик","quantity":1,"section":"Детали"},
+ {"position":3,"designation":"СПУРВ.0097.003","name":"Ось","quantity":1,"section":"Детали"},
+ {"position":4,"designation":"СПУРВ.0097.004","name":"Втулка","quantity":2,"section":"Детали"},
+ {"position":5,"designation":"СПУРВ.0097.005","name":"Гайка","quantity":1,"section":"Детали"}
+ ],
+ "fork":{"base_xyz":[100,60,10],"ear_x":[[0,12],[88,100]],"ear_y":[10,50],"ear_z":[10,56],"ear_round_radius":20,"mount_xy":[[20,5],[80,5],[20,55],[80,55]],"mount_dia":7,"axle_dia":12},
+ "axis_yz":[30,36],
+ "roller":{"x":[15,85],"dia":40,"central_bore_dia":16,"bushing_seats_x":[[15,27],[73,85]],"seat_dia":20},
+ "axle":{"stem_x":[0,105],"stem_dia":12,"head_x":[-5,0],"head_af":19},
+ "bushing":{"local_x":[0,12],"od":20,"id":12,"instance_x":[15,73]},
+ "nut":{"x":[100,105],"af":19,"bore_dia":12},
+ "nominal_clearance_mm":{"left_end":3,"right_end":3,"roller_to_base":6},
+ "notes":"Резьбовые огибающие и сопряжения условные. Гайка и ось авторские номинальные геометрии, не идентифицированные стандартные изделия; нагрузка, рабочий ход, материал, масса, допуски посадок и работоспособность не утверждены."
+}

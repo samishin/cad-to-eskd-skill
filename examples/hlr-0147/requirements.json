@@ -1,0 +1,63 @@
+{
+  "designation": "СПУРВ.0147",
+  "revision": "01",
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "density_kg_m3": 7850,
+  "hex": {
+    "across_flats": 30,
+    "height": 13
+  },
+  "crown": {
+    "diameter": 25,
+    "total_height": 24,
+    "slot_width": 4,
+    "slot_depth": 6,
+    "count": 6,
+    "first_angle_deg": 0,
+    "pitch_angle_deg": 60
+  },
+  "bore": {
+    "clearance_d": 19.5,
+    "step_z": 14,
+    "symbolic_minor_d": 16.5,
+    "entry_chamfer": 1,
+    "thread_designation": "M18×1,5",
+    "thread_start_z": 1,
+    "thread_end_z": 13,
+    "thread_tolerance": "unassigned"
+  },
+  "authority": "Авторское учебное задание. Материал, номинальное условное резьбовое изображение и допуски учебные. Не для производства.",
+  "dimension_requirements": {
+    "hex_across_flats_total_height_crown_d_mm": {
+      "symmetric": 0.1
+    },
+    "hex_height_slot_width_depth_clearance_d_bore_step_mm": {
+      "symmetric": 0.05
+    },
+    "slot_angular_pitch_deg": {
+      "symmetric": 0.5
+    },
+    "thread_full_profile_boundary_from_face_mm": 13,
+    "thread_pitch_mm": 1.5,
+    "thread_field_and_runout": "unassigned, blocks release",
+    "entry_chamfer_mm_deg": [
+      1,
+      45
+    ]
+  },
+  "roughness": {
+    "base_plane_Ra_um": 1.6,
+    "other_surfaces_Ra_um": 6.3
+  },
+  "edge_break_max_mm": 0.2,
+  "release_blockers": [
+    "unconfirmed_organization_and_signatures",
+    "author_educational_geometry_and_tolerances_only",
+    "unassigned_thread_tolerance_field_runout_chamfer_general_tolerance",
+    "symbolic_cylindrical_thread_not_helical",
+    "material_supply_retention_and_load_unvalidated",
+    "native_kompas_not_checked",
+    "no_manufacturing_approval"
+  ],
+  "manufacturing_release_allowed": false
+}

@@ -1,0 +1,107 @@
+{
+  "designation": "СПУРВ.0173",
+  "revision": "01",
+  "name": "Корпус переходной",
+  "source": "Авторское учебное задание: корпус датчика гражданского испытательного стенда, не расчёт давления или прочности",
+  "manufacturing_release_allowed": false,
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "body": {
+    "size": [
+      108,
+      72,
+      40
+    ],
+    "top_pad": {
+      "bounds": [
+        12,
+        54,
+        16,
+        52,
+        40,
+        48
+      ]
+    },
+    "side_pad": {
+      "bounds": [
+        108,
+        116,
+        16,
+        52,
+        3,
+        27
+      ]
+    },
+    "open_step": {
+      "bounds": [
+        68,
+        108,
+        0,
+        20,
+        22,
+        40
+      ]
+    }
+  },
+  "channel": {
+    "y": 34,
+    "top_x": 32,
+    "top_z": 48,
+    "side_x": 116,
+    "side_z": 12,
+    "bend_center_xz": [
+      50,
+      30
+    ],
+    "bend_radius": 18,
+    "diameter": 10,
+    "top_counterbore": {
+      "diameter": 20,
+      "depth": 5,
+      "chamfer": 0.8
+    },
+    "side_counterbore": {
+      "diameter": 16,
+      "depth": 4,
+      "chamfer": 0.5
+    }
+  },
+  "mounting": [
+    {
+      "x": 12,
+      "y": 10,
+      "diameter": 7,
+      "top_chamfer": 0.5
+    },
+    {
+      "x": 94,
+      "y": 62,
+      "diameter": 7,
+      "top_chamfer": 0.5
+    }
+  ],
+  "tolerances": {
+    "body": "±0,2",
+    "pad": "±0,1",
+    "step": "±0,2",
+    "channel": "±0,1",
+    "seat": "±0,05",
+    "mount": "±0,1",
+    "chamfer": "±0,1",
+    "angle": "±1°"
+  },
+  "roughness": {
+    "general": "6,3",
+    "top_plane": "1,6",
+    "side_plane": "1,6",
+    "top_seat": "0,8",
+    "side_seat": "1,6",
+    "channel": "3,2"
+  },
+  "scope": "Nominal geometry, dimensions and roughness are authored educational inputs. No pressure/strength, sensor fit or mating function, process, mass, certification, or native CAD release assigned.",
+  "gdt": {
+    "datum": "А",
+    "datum_surface": "top_pad_z48",
+    "target": "side_pad_x116",
+    "perpendicularity_mm": 0.1
+  }
+}

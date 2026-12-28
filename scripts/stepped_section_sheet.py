@@ -70,7 +70,7 @@ def draw(path,g,req,*,wrong_step=False,wrong_bore=False,wrong_table=False,swap_a
         lo,hi=(x-2.5,x+6) if side==-1 else (x-6,x+2.5)
         s.line((lo,y),(hi,y),.76)
         s.line((x,y+9),(x,y),.34);s.arrow(x,y,0,-1)
-        s.text(x,y+15,"А",4.2)
+        s.text(x,y+17,"А",7.8)
     s.line((xm-left_arm,y1),(xm,y1),.76);s.line((xm,y1),(xm,y1-7),.76)
     s.line((xm,y2+7),(xm,y2),.76);s.line((xm,y2),(xm+right_arm,y2),.76)
     # Начало табличных координат совпадает с левым нижним углом вида.
@@ -104,7 +104,7 @@ def draw(path,g,req,*,wrong_step=False,wrong_bore=False,wrong_table=False,swap_a
     for outline in [left,middle]+([[(x2+br,bottom),(x2+br,bd),(x2+bc,bd),(x2+bc,TOP),(right,TOP),(right,bottom)]] if wrong_bore else []):
         s.hatch(outline,1,4);s.poly(outline,.60)
     for x in (x1,x2):axis((x,TOP-5),(x,bottom+5))
-    s.text((X+right)/2,26,"А–А",5)
+    s.text((X+right)/2,26,"А–А",7.8)
     for i,(x,y) in enumerate(((x1,TOP+42),(x2,TOP+31)),1):s.text(x+4.5,y,str(i),3.7)
     # Локальная шероховатость плоского дна глухой ступени.
     tip=(x2+8,TOP+2*b["depth"])
@@ -136,12 +136,11 @@ def draw(path,g,req,*,wrong_step=False,wrong_bore=False,wrong_table=False,swap_a
                 s.text(origin,y,nom,3.9,False)
                 s.text(origin+w+.5,y-1.6,dev,2.65,False)
     s.text(458,132,"Глубины от верхней плоскости",3.7)
-    s.text(458,177,"Технические требования",4.5)
-    for y,line in ((188,"1. Дно глухого отверстия 2 плоское."),
-                   (199,"2. Прочие обработанные поверхности: Ra "+req["general_machined_ra"]+"."),
-                   (210,"3. Заусенцы удалить."),
-                   (230,"Учебный лист. Не для производства.")):
-        s.text(331,y,line,3.8,False)
+    for y,line in ((315,"1. Дно глухого отверстия 2 плоское."),
+                   (326,"2. Прочие обработанные поверхности: Ra "+req["general_machined_ra"]+"."),
+                   (337,"3. Заусенцы удалить."),
+                   (349,"Учебный лист. Не для производства.")):
+        s.text(408,y,line,3.8,False)
     form1(s,designation=req["designation"],name="Плита переходная",material=req["material"],
           scale="2:1",page_format="А2",revision=req["revision"],auxiliary=False)
     s.finish()

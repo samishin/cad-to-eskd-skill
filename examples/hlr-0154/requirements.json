@@ -1,0 +1,18 @@
+{
+  "designation":"СПУРВ.0154","drawing_designation":"СПУРВ.0154 СБ","revision":"01",
+  "source":"Авторское учебное задание: кондукторная плита гражданской станочной оснастки с двумя сменными втулками",
+  "manufacturing_release_allowed":false,
+  "parts":[
+    {"position":1,"designation":"СПУРВ.0154.001","name":"Плита","quantity":1,"section":"Детали"},
+    {"position":2,"designation":"СПУРВ.0154.002","name":"Втулка малая","quantity":1,"section":"Детали"},
+    {"position":3,"designation":"СПУРВ.0154.003","name":"Втулка большая","quantity":1,"section":"Детали"},
+    {"position":4,"designation":"СПУРВ.0154.004","name":"Упор боковой","quantity":1,"section":"Детали"},
+    {"position":5,"designation":"СПУРВ.0154.005","name":"Стяжной элемент","quantity":2,"section":"Детали"}
+  ],
+  "plate":{"size":[124,74,14],"mount_centers":[[12,12],[112,12],[12,62],[112,62]],"mount_diameter":7,"seat_centers":[[32,37],[86,37]],"seat_diameters":[18.2,24.2],"fastener_centers":[[112,31],[112,43]],"fastener_clearance_diameter":6.4},
+  "bushings":[{"position":2,"axis":[32,37],"body_diameter":18,"bore_diameter":8,"flange_diameter":26,"body_length":14,"flange_thickness":3},
+              {"position":3,"axis":[86,37],"body_diameter":24,"bore_diameter":12,"flange_diameter":32,"body_length":14,"flange_thickness":4}],
+  "stop":{"bounds":[104,120,27,47,14,29],"hole_diameter":6.4,"hole_centers":[[112,31],[112,43]]},
+  "fastener":{"shank_diameter":6,"head_diameter":10,"shank_z":[2,29],"head_z":[29,32],"instances":[[112,31],[112,43]],"representation":"nominal plain envelope; thread, retention and standard not assigned"},
+  "nominal_scope":"All pictured assembly sizes reference only. Distinct seats have 18.2/18 and 24.2/24 mm nominal pairs; actual fits, limits, retention, material, mass, Ra, loads, strength, fastening, thread, machining process and function are not confirmed. No detail drawings issued."
+}

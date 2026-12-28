@@ -88,7 +88,7 @@ def draw(path,g,req,mutation=""):
   for k,(u,lo,hi,d) in enumerate(trace(x,j)):
    s.line((u,lo),(u,hi),.75)
    s.line((u+8,d),(u,d),.25);s.arrow(u,d,-1,0)
-   s.text(u+12,d+1.6,h["id"],4.6)
+   s.text(u+12,d+1.6,h["id"],7.6)
  for (x,y),t in {(371,a):b for a,b in NOTE}.items():s.text(x,y,t,3.55,False)
  h0=("Сечение","X","Z","Отв.","Цековка","Глубина")
  rows=[h0]+[table_values(h,7 if i==0 else 10) if mutation=="table_swap" else table_values(h)
@@ -105,11 +105,11 @@ def draw(path,g,req,mutation=""):
    s.c.saveState()
    s.c.clipPath(s.path(pp),stroke=0,fill=0)
    for k in range(0,900,7):
-    s.line((k,0),(k-420,420),.18)
+    s.line((k,0),(k-420,420),.24)
    s.c.restoreState()
    s.poly(pp[:-1],.55)
   x,z=origin
-  s.text(x+80,z-4,real["id"]+"–"+real["id"]+f" ({MS})",4.2)
+  s.text(x+80,z-4,real["id"]+"–"+real["id"]+f" ({MS})",7.6)
   chain(s,(x-4,z+30),(x+164,z+30))
   s.text(x+160,z+66,"Y=64",3.6)
   s.text(x,z+66,"Y=0",3.6)
@@ -135,7 +135,7 @@ def audit(path,g,req):
   def vec(a,b,width):
    return any(g["width"] is not None and abs(g["width"]/U-width)<.03 and has(g,a,b) for g in paths)
   def txt(x,y,l,r):
-   return " ".join(p.get_textbox(fitz.Rect((x-l)*U,(y-5)*U,(x+r)*U,(y+1.75)*U)).split())
+   return " ".join(p.get_textbox(fitz.Rect((x-l)*U,(y-8.5 if y in (66.1,246.1,273) else y-5)*U,(x+r)*U,(y+1.75)*U)).split())
   X,Y,lines=main_coords()
   if not all(vec(a,b,.55) for a,b in lines):raise ValueError("HOLDER_PDF_SLOT")
   endx=X(45+math.sqrt(15**2-1.5**2))
@@ -148,10 +148,10 @@ def audit(path,g,req):
    for u,lo,hi,dy in trace(X(h["x"])):
     if not vec((u,lo),(u,hi),.75) or not vec((u+8,dy),(u,dy),.25):
      raise ValueError("HOLDER_PDF_TRACE")
-    if not any(j["type"]=="f" and has(j,(u,dy),(u+2.7,dy-.55)) for j in paths) or txt(u+12,dy+1.6,3,3)!=h["id"]:
+    if not any(j["type"]=="f" and has(j,(u,dy),(u+2.7,dy-.55)) for j in paths) or txt(u+12,dy+1.6,4,4)!=h["id"]:
      raise ValueError("HOLDER_PDF_TRACE_DIRECTION")
    origin=SEC[i]
-   if txt(origin[0]+80,origin[1]-4,20,20)!=h["id"]+"–"+h["id"]+f" ({MS})":
+   if txt(origin[0]+80,origin[1]-4,30,30)!=h["id"]+"–"+h["id"]+f" ({MS})":
     raise ValueError("HOLDER_PDF_TITLE")
    for wire in h["wires"]:
     pp=poly(wire,origin)

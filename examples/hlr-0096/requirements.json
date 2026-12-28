@@ -1,0 +1,13 @@
+{
+ "designation":"СПУРВ.0096","revision":"01","source":"Авторская учебная лабиринтная втулка промышленного насоса/редуктора; условная демонстрация кольцевых ступеней и канавок, не функциональное уплотнение.","manufacturing_release_allowed":false,
+ "material":"Сталь 40Х ГОСТ 4543-2016","density_kg_m3":7850,
+ "body":{"outer_diameter_mm":80,"upper_diameter_mm":70,"step_z_mm":22,"width_mm":42,"diameter_pm":0.1,"length_pm":0.1,"end_chamfer_mm":1,"chamfer_pm":0.1},
+ "outer_grooves":[{"start_z_mm":6,"width_mm":4,"root_diameter_mm":72,"lower_corner_radius_mm":1},{"start_z_mm":14,"width_mm":4,"root_diameter_mm":70}],
+ "bore":{"diameter_mm":44,"fit":"H7","upper_mm":0.025,"entry_chamfer_mm":0.5,"chamfer_pm":0.1,"upper_diameter_mm":48,"counterbore_depth_mm":12,"Ra":1.6},
+ "inner_grooves":[{"start_z_mm":12,"width_mm":4,"diameter_mm":50},{"start_z_mm":22,"width_mm":4,"diameter_mm":52}],
+ "inner_groove_axial_reference":{"datum":"upper_bore_shoulder","distances_to_lower_groove_edges_mm":[18,8],"distance_pm":0.1,"note":"start_z_mm of inner grooves is nominal only; axial tolerance assigned relative to shoulder, not bottom face"},
+ "outer_groove_axial_reference":"lower_end_face",
+ "groove_pm":0.1,"outer_and_inner_grooves_Ra":3.2,
+ "requirements":{"general_Ra":6.3,"face_Ra":3.2,"runout_mm":0.1,"datum":"В","general_tolerances":"ГОСТ 30893.1-2002, m"},
+ "notes":"Герметичность, зазоры сопряжения, температура, рабочая среда, кинематика, нагрузки и технологическая применимость не подтверждены. Не для производства."
+}

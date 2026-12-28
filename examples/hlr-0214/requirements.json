@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "designation": "СПУРВ.0214",
+ "name": "Упор измерительный",
+ "material": "Сталь 45 ГОСТ 1050-2013",
+ "revision": "01",
+ "authority": "Авторское учебное задание. Номиналы геометрии STEP; отклонения и Ra назначены отдельно только для примера, не производственная КД.",
+ "manufacturing_release_allowed": false,
+ "body": {"L":100,"W":70,"H":38,"deviation_mm":0.2},
+ "long_slot":{"y_start":20,"width":16,"depth":10,"x_open_both":true,"deviation_mm":0.1,"floor_Ra":1.6},
+ "cross_slot":{"x_start":55,"width":20,"depth":18,"y_center":48,"radius":10,"y_open_front":true,"deviation_mm":0.1,"floor_Ra":3.2},
+ "holes":[{"id":"П1","x":18,"y":54,"through_diameter":10,"counterbore_diameter":18,"counterbore_depth":8,"deviation_mm":0.1},
+          {"id":"П2","x":88,"y":54,"blind_diameter":8,"cylindrical_depth":12,"tip_angle":118,"deviation_mm":0.1,"angle_deviation_deg":1}],
+ "hole_cylindrical_Ra":3.2,
+ "general_Ra":6.3,
+ "general_scope":"Все остальные поверхности нормируются Ra 6,3; локальные исключения — дно продольного паза, дно поперечного паза, цилиндрические стенки П1 и П2. Ненормируемых поверхностей нет.",
+ "no_invented_GDT_or_process":true,
+ "organization_confirmed":false,"mass_confirmed":false
+}

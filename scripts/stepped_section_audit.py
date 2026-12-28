@@ -79,14 +79,14 @@ def features(page,g,req):
     if not all(has(thin,p,q) for p,q in (
         ((75,324),(75+2*L,324)),((44,309-2*W),(44,309)),((52,47),(52,47+2*T)))):
         raise ValueError("PDF_STEPPED_SIZE: размерная линия не совпала с номиналом STEP.")
-    text((180,19,201,30),"А–А")
+    text((175,16,207,30),"А–А")
     # Схема чтения зафиксирована независимо от генератора и чисел в строках.
     headers=("№","X","Y","⌀ отв.","Глубина отв.","⌀ ступени","Глубина ступ.")
     for j,(a,b,header) in enumerate(zip(GRID,GRID[1:],headers),1):
         visible_table_text((a+1,77,b-1,88),header,label=f"заголовок столбца {j}")
     visible_table_text((428,126,488,134),"Глубины от верхней плоскости",label="отсчёт глубин")
     text((305,96,330,104),"Ra "+req["blind_bottom_ra"])
-    text((330,196,540,201),"2. Прочие обработанные поверхности: Ra "+req["general_machined_ra"]+".")
+    text((407,322,588,328),"2. Прочие обработанные поверхности: Ra "+req["general_machined_ra"]+".")
     envelope=[]
     counters=[]
     for i,(p,t) in enumerate(zip(g["ports"],req["ports"])):

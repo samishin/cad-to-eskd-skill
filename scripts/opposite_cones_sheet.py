@@ -50,11 +50,11 @@ def draw(path,g,req,mutation=''):
     for x in (xx(0)-10,xx(80)+10):
         y=yy(27)
         s.line((x-3,y),(x+3,y),.7);s.line((x,y+9),(x,y),.25);s.arrow(x,y,0,-1)
-        s.text(x,y+15,'А',4)
+        s.text(x,y+15,'А',7.6)
     width_dim(s,xx(0),xx(80),42,yy(54),'80')
     height_dim(s,yy(54),yy(0),35,xx(0),'54')
     s.text(143,177,'Вид сверху',4)
-    s.text(143,187,'А–А (2:1)',4.4)
+    s.text(143,187,'А–А (2:1)',7.6)
     for loop in outlines(g):
         poly=[(xx(x),zz(z)) for x,z in loop]
         s.hatch(poly,1,5)

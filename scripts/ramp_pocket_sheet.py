@@ -5,6 +5,8 @@ import math
 import fitz
 from assembly_sheet import Sheet,U
 from form1_layout import form1,verify_form1
+from early_roughness import EarlyStyle,draw_basic,general
+RA55=EarlyStyle(2.9,5.8,.22,34,3.8,.9)
 from coating_address_sheet import h,v,leader,segs
 from ramp_pocket_geometry import ID,validate
 NAME="Плита с уклоном"
@@ -42,11 +44,19 @@ def ra(s,tip,elbow,end,value):
     s.line((x,y),(x-3,y-4),.22);s.line((x,y),(x+3.5,y-8),.22)
     s.line((x+3.5,y-8),(end,y-8),.22)
     s.text((x+3.5+end)/2,y-9.5,value,3.8)
-def cutmark(s,x,y,dx,dy,t):
+def ra55(s,tip,elbow,end,value):
+    # Inclined leader attached to the target, with zigzag and a shelf.
+    s.line(tip,elbow,.22)
+    dx,dy=tip[0]-elbow[0],tip[1]-elbow[1];m=math.hypot(dx,dy)
+    if m:s.arrow(*tip,dx/m,dy/m)
+    x,y=elbow
+    style=EarlyStyle(RA55.h,RA55.H,RA55.width,end-x,RA55.text_size,RA55.offset)
+    draw_basic(s,(x,y),style,value=value)
+def cutmark(s,x,y,dx,dy,t,label_dy=0):
     # Thick terminal segment (perpendicular to the arrow direction).
     s.line((x-3*dy,y+3*dx),(x+3*dy,y-3*dx),.65)
     s.line((x-9*dx,y-9*dy),(x,y),.25)
-    s.arrow(x,y,dx,dy);s.text(x-14*dx,y-14*dy+1,t,4)
+    s.arrow(x,y,dx,dy);s.text(x-14*dx,y-14*dy+1+label_dy,t,7.8)
 def draw(path,g,r,mode=""):
     validate(r)
     if len(g["floor_points"])!=5:raise ValueError("RAMP_GEOMETRY")
@@ -68,8 +78,8 @@ def draw(path,g,r,mode=""):
     c.setDash([7*U,1.3*U,1*U,1.3*U])
     s.line((65,135),(255,135),.18);s.line((160,77),(160,193),.18);c.setDash()
     for x in (60,260):cutmark(s,x,135,0,1 if mode=="cut_reverse" else -1,"А")
-    for y in (77,193):cutmark(s,160,y,-1,0,"Б")
-    s.text(160,235,"А–А",4.9);s.text(405,228,"Б–Б",4.9)
+    for y in (77,193):cutmark(s,160,y,-1,0,"Б",5 if y==193 else 0)
+    s.text(160,235,"А–А",7.8);s.text(405,228,"Б–Б",7.8)
     aa=A if mode!="reverse" else [(70,320),(250,320),(250,260),(220,260),(220,276),(100,300),(100,260),(70,260)]
     bb=B if mode!="transverse" else [(350,320),(460,320),(460,260),(435,260),(435,300),(375,276),(375,260),(350,260)]
     for p in (aa,bb):
@@ -79,15 +89,13 @@ def draw(path,g,r,mode=""):
     # End depths measured vertically from the same upper surface, not normal to the ramp.
     v(s,260,276,115,100,DIMS[7][0] if mode!="swap_text" else "20 ±0,1")
     v(s,260,300,268,220,DIMS[8][0] if mode!="swap_text" else "8 ±0,1")
-    ra(s,(180,292) if mode!="ra_swap" else (250,260),(195,246),229,"Ra 1,6")
-    ra(s,(375,275),(399,246),436,"Ra 3,2")
+    ra55(s,(180,292) if mode!="ra_swap" else (250,260),(195,246),229,"Ra 1,6")
+    ra55(s,(375,275),(399,246),436,"Ra 3,2")
     # Other surfaces: general requirement, separate exception from the two addressed zones.
-    s.line((515,23),(519.5,29),.33);s.line((519.5,29),(524.75,17),.33)
-    s.line((524.75,17),(559,17),.33);s.text(541,15,"Ra 6,3",5.2)
-    s.text(565,19.5,"(",5.4);s.text(582,19.5,")",5.4)
-    s.line((570,17),(573,21),.22);s.line((573,21),(576.5,13),.22)
-    s.text(333,66,"Технические требования",4.8,False)
-    for i,t in enumerate(NOTES):s.text(333,81+9*i,t,3.65,False)
+    # Preserve the authored text height; main symbol geometry/stroke 1.5x.
+    main_style=EarlyStyle(RA55.h,RA55.H,RA55.width,25,RA55.text_size,RA55.offset)
+    general(s,(522,26),main_style,value="Ra 6,3",bracket_tip=(574,26),brackets=(567,582,25),bracket_size=5.4,general_text_size=5.2)
+    for i,t in enumerate(NOTES):s.text(405,327+6*i,t,3.65,False)
     form1(s,designation=ID,name=NAME,material="Не задан",scale="2:1",page_format="А2",revision=r["revision"])
     s.finish()
 
@@ -132,15 +140,13 @@ def audit(path,g,r):
             raise ValueError("RAMP_RADIUS_LEADER")
         if not has((180,292),(195,246),.22) or not has((375,275),(399,246),.22):
             raise ValueError("RAMP_RA_ADDRESS")
-        for box,value in [((195,230,232,238),"Ra 1,6"),((400,230,438,238),"Ra 3,2"),((524,7,560,17),"Ra 6,3")]:
-            if value not in txt(box):raise ValueError("RAMP_RA_VALUE")
-        for a,b,w in [((515,23),(519.5,29),.33),((519.5,29),(524.75,17),.33),
-                      ((524.75,17),(559,17),.33),((570,17),(573,21),.22),((573,21),(576.5,13),.22),
-                      ((100,115),(100,60.5),.20),((220,115),(220,60.5),.20),
+        from pdf_roughness_0042_0045_0055 import check_rough
+        check_rough(p,"0055")
+        for a,b,w in [((100,115),(100,60.5),.20),((220,115),(220,60.5),.20),
                       ((100,155),(100,212.5),.20),((210,165),(296.5,165),.20)]:
             if not has(a,b,w):raise ValueError("RAMP_ANNOTATION_ATTACHMENT")
         for i,t in enumerate(NOTES):
-            if t.strip()!=txt((331,73+i*9,580,82+i*9)):raise ValueError("RAMP_NOTES")
+            if t.strip()!=txt((404,322+i*6,588,328+i*6)):raise ValueError("RAMP_NOTES")
         def ink(box):
             pix=p.get_pixmap(matrix=fitz.Matrix(4,4),clip=fitz.Rect(*(x*U for x in box)),colorspace=fitz.csGRAY)
             return sum(k<110 for k in pix.samples)/len(pix.samples)

@@ -1,0 +1,10 @@
+{
+ "designation":"СПУРВ.0119","revision":"01","material":"СЧ20 ГОСТ 1412-85","density_kg_m3":7100,
+ "purpose":"Учебная гражданская чистовая геометрия крышки опоры: симметричная кольцевая посадочная плоскость, косые интегральные ребра, радиальный выступ. Не утверждены припуски, уклоны, технология литья и нагрузки.",
+ "base":{"diameter":100,"height":12},"boss":{"diameter":38,"height_total":28},"bore":{"diameter":20,"fit":"H7","upper":0.021,"counterbore":30,"depth":4},
+ "lug":{"axis":"X","end_x":62,"center_z":12,"diameter":20,"blind_diameter":8,"blind_depth":10},
+ "ribs":[{"id":"Р1","angle_deg":30,"end_r":42,"width":8,"end_z":16,"rise_run":[2,5]},{"id":"Р2","angle_deg":145,"end_r":44,"width":6,"end_z":14,"rise_run":[3,8]}],
+ "holes":[{"id":"1","x":25,"y":-30,"diameter":6,"upper":0.15},{"id":"2","x":-25,"y":30,"diameter":6,"upper":0.15}],
+ "requirements":{"linear_pm":0.2,"angle_pm_deg":1,"position_pm":0.1,"base_Ra":1.6,"bore_Ra":0.8,"counterbore_Ra":1.6,"lug_hole_Ra":3.2,"general_Ra":6.3,"bottom_flatness":0.05},
+ "manufacturing_release_allowed":false
+}

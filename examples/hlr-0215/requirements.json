@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0215",
+  "name": "Плита контрольная",
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "revision": "01",
+  "authority": "Авторское учебное задание. Номиналы CAD, толерансы и Ra назначены отдельно только для демонстрации; не утверждённая КД.",
+  "manufacturing_release_allowed": false,
+  "body": {
+    "L": 120,
+    "W": 80,
+    "H": 28,
+    "deviation_mm": 0.2
+  },
+  "slots": [
+    {
+      "id": "П1",
+      "x": 32,
+      "y": 35,
+      "angle_deg": 30,
+      "center_spacing": 28,
+      "outer_width": 14,
+      "outer_depth": 8,
+      "inner_width": 8,
+      "inner_depth": 14,
+      "dimension_deviation_mm": 0.1,
+      "angle_deviation_deg": 0.5,
+      "outer_floor_Ra": 3.2,
+      "inner_floor_Ra": 1.6,
+      "outer_width_deviations_mm": [
+        0.1,
+        -0.05
+      ],
+      "dimension_deviation_mm_applies_except": "outer_width"
+    },
+    {
+      "id": "П2",
+      "x": 90,
+      "y": 26,
+      "angle_deg": -35,
+      "center_spacing": 28,
+      "width": 12,
+      "depth": 10,
+      "dimension_deviation_mm": 0.1,
+      "angle_deviation_deg": 0.5,
+      "floor_Ra": 3.2
+    }
+  ],
+  "holes": [
+    {
+      "id": "О1",
+      "x": 22,
+      "y": 68,
+      "through_diameter": 8,
+      "deviation_mm": 0.1
+    },
+    {
+      "id": "О2",
+      "x": 61,
+      "y": 67,
+      "through_diameter": 10,
+      "counterbore_diameter": 18,
+      "counterbore_depth": 6,
+      "deviation_mm": 0.1
+    }
+  ],
+  "general_Ra": 6.3,
+  "general_scope": "Все поверхности нормированы: местные исключения три дна пазов, на остальных Ra 6,3.",
+  "organization_confirmed": false,
+  "mass_confirmed": false,
+  "no_invented_GDT_or_process": true
+}

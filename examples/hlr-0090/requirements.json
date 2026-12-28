@@ -1,0 +1,17 @@
+{
+  "designation":"СПУРВ.0090","revision":"01","source":"Авторское учебное задание: литой корпус подшипникового узла гражданской лабораторной машины, чистовая номинальная геометрия.",
+  "manufacturing_release_allowed":false,"material":"СЧ20 ГОСТ 1412-85","density_kg_m3":7100,
+  "base":{"length":110,"width":90,"height":12,"envelope_pm":0.3,"height_pm":0.1,"bottom_Ra":3.2},
+  "boss":{"outer_diameter":64,"height":38,"outer_pm":0.3,"height_pm":0.1,"top_Ra":3.2},
+  "bore":{"through_diameter":28,"upper_deviation":0.1,"seat_diameter":42,"seat_upper_deviation":0.025,"seat_depth":9,"depth_pm":0.1,"entry_chamfer":1,"chamfer_pm":0.1,"seat_Ra":1.6,"through_Ra":3.2},
+  "ribs":[
+    {"id":"1","azimuth":0,"toe_radius":50,"width":8,"slope":45,"azimuth_pm":0.5,"toe_pm":0.3,"width_pm":0.2,"slope_pm":1},
+    {"id":"2","azimuth":125,"toe_radius":47,"width":6,"slope":35,"azimuth_pm":0.5,"toe_pm":0.3,"width_pm":0.2,"slope_pm":1},
+    {"id":"3","azimuth":265,"toe_radius":43,"width":10,"slope":50,"azimuth_pm":0.5,"toe_pm":0.3,"width_pm":0.2,"slope_pm":1}
+  ],
+  "mounts":{"centers":[[-44,-34],[-44,34],[44,-34],[44,34]],"diameter":7,"upper_deviation":0.2,"pitch_x":88,"pitch_y":68,"pitch_pm":0.1,"Ra":6.3},
+  "pocket":{"center":[35,24],"center_pm":0.1,"diameter":14,"diameter_upper":0.1,"depth":6,"counterbore_diameter":18,"counterbore_upper":0.1,"counterbore_depth":2,"depth_pm":0.1,"Ra":3.2},
+  "requirements":{"cast_Ra":12.5,"bottom_base":"Е","seat_axis_perpendicularity":0.05,"edge_break_max":0.3,"general_tolerance":"Только обработанные размеры: ГОСТ 30893.1-2002, m"},
+  "form1_graph9":{"organization":null,"status":"blocked_unconfirmed"},
+  "notes":"Готовая номинальная деталь; уклоны, припуски, литейные радиусы, класс точности отливки и форма заготовки не подтверждены. Не для производства."
+}

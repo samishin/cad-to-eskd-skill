@@ -62,10 +62,10 @@ def draw(path,g,r,defect=""):
         x,y=pt(84,z)
         s.line((x,y-2.8),(x,y+2.8),.66)
         s.line((x-10,y),(x,y),.30);s.arrow(x,y,1,0)
-        s.text(x-12,y-2,"А",4.1)
+        s.text(x-5,y-2+(.5 if z<0 else 0),"А",7.36)
     # Вынесенное поперечное сечение на сверлении, не условный осевой вырез.
     cx,cy=340,112
-    s.text(cx,66,"А–А",4.5)
+    s.text(cx,66,"А–А",7.36)
     from math import cos,sin,tau
     arcs=[[(cx+r0*cos(tau*i/96),cy+r0*sin(tau*i/96)) for i in range(96)] for r0 in (28,10)]
     s.hatch(arcs[0],1,4)
@@ -76,7 +76,6 @@ def draw(path,g,r,defect=""):
     for p,q in (((cx-33,cy),(cx+33,cy)),((cx,cy-33),(cx,cy+33))):s.line(p,q,.22)
     s.c.setDash()
     vertical(s,379,102,122,340,340,"⌀10 +0,10/0",True)
-    s.text(28,192,"Технические требования",4.25,False)
     rows=(
       "1. Зона Z: от 11,10 до 12,90 мм от левого торца. Границы условные.",
       "2. В зоне Z модуль угла винтового следа не более "+("0,08°" if defect=="angle" else "0,05°")+".",
@@ -86,7 +85,7 @@ def draw(path,g,r,defect=""):
     )
     for k,t in enumerate(rows):
         if defect=="drop_control" and k==2:continue
-        s.text(28,201+8*k,t,3.55,False)
+        s.text(231,192+8*k,t,3.55,False)
     s.text(28,278,"Учебный образец. Не для производства.",3.7,False)
     form1(s,designation=r["designation"],name=r["name"],material=r["material"],scale="2:1",
           page_format="А3",revision=r["revision"],auxiliary=False)
@@ -100,7 +99,7 @@ def audit(path,g,r):
             page,=a
             verify_form1(page,page_format="А3",designation=r["designation"],name=r["name"],
                          material=r["material"],scale="2:1",revision=r["revision"])
-            for box,code in (((57,61,151,78),"PDF_ZONE"),((27,192,409,237),"PDF_TT"),
+            for box,code in (((57,61,151,78),"PDF_ZONE"),((230,185,414,226),"PDF_TT"),
                              ((22,7,410,191),"PDF_VIEWS_AND_DIMENSIONS")):
                 c=fitz.Rect(*(v*U for v in box));m=fitz.Matrix(3,3)
                 args={"clip":c,"matrix":m,"colorspace":fitz.csGRAY}

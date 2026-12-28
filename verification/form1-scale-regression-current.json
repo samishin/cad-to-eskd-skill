@@ -1,0 +1,226 @@
+{
+  "cases": [
+    {
+      "case": "control",
+      "expected": null,
+      "errors": [],
+      "review": [
+        "RELEASE_REQUISITES_UNVERIFIED",
+        "MASS_CONTEXT_UNKNOWN"
+      ],
+      "pass": true
+    },
+    {
+      "case": "wrong designation",
+      "expected": "DESIGNATION_MISMATCH",
+      "errors": [
+        "DESIGNATION_MISMATCH"
+      ],
+      "review": [
+        "RELEASE_REQUISITES_UNVERIFIED",
+        "MASS_CONTEXT_UNKNOWN"
+      ],
+      "pass": true
+    },
+    {
+      "case": "wrong legitimate scale",
+      "expected": "SCALE_MISMATCH",
+      "errors": [
+        "SCALE_MISMATCH"
+      ],
+      "review": [
+        "RELEASE_REQUISITES_UNVERIFIED",
+        "MASS_CONTEXT_UNKNOWN"
+      ],
+      "pass": true
+    },
+    {
+      "case": "malformed scale",
+      "expected": "SCALE_SYNTAX",
+      "errors": [
+        "SCALE_SYNTAX"
+      ],
+      "review": [
+        "RELEASE_REQUISITES_UNVERIFIED",
+        "MASS_CONTEXT_UNKNOWN"
+      ],
+      "pass": true
+    },
+    {
+      "case": "nonstandard scale even if expected",
+      "expected": "SCALE_OUTSIDE_GOST_SERIES",
+      "errors": [
+        "SCALE_OUTSIDE_GOST_SERIES"
+      ],
+      "review": [
+        "RELEASE_REQUISITES_UNVERIFIED",
+        "MASS_CONTEXT_UNKNOWN"
+      ],
+      "pass": true
+    },
+    {
+      "case": "conditional enlargement",
+      "expected": "SCALE_CONDITIONAL_ENLARGEMENT",
+      "errors": [],
+      "review": [
+        "SCALE_CONDITIONAL_ENLARGEMENT",
+        "RELEASE_REQUISITES_UNVERIFIED",
+        "MASS_CONTEXT_UNKNOWN"
+      ],
+      "pass": true
+    },
+    {
+      "case": "standard decimal scale",
+      "expected": null,
+      "errors": [],
+      "review": [
+        "RELEASE_REQUISITES_UNVERIFIED",
+        "MASS_CONTEXT_UNKNOWN"
+      ],
+      "pass": true
+    },
+    {
+      "case": "masked real scale with text layer",
+      "expected": "SCALE_GLYPH_VISIBILITY",
+      "errors": [
+        "SCALE_GLYPH_VISIBILITY"
+      ],
+      "review": [
+        "RELEASE_REQUISITES_UNVERIFIED",
+        "MASS_CONTEXT_UNKNOWN"
+      ],
+      "pass": true
+    },
+    {
+      "case": "wrong material",
+      "expected": "MATERIAL_MISMATCH",
+      "errors": [
+        "MATERIAL_MISMATCH"
+      ],
+      "review": [
+        "RELEASE_REQUISITES_UNVERIFIED",
+        "MASS_CONTEXT_UNKNOWN"
+      ],
+      "pass": true
+    },
+    {
+      "case": "missing material",
+      "expected": "MATERIAL_MISMATCH",
+      "errors": [
+        "MATERIAL_MISMATCH"
+      ],
+      "review": [
+        "RELEASE_REQUISITES_UNVERIFIED",
+        "MASS_CONTEXT_UNKNOWN"
+      ],
+      "pass": true
+    },
+    {
+      "case": "wrong number of sheets",
+      "expected": "SHEET_COUNT",
+      "errors": [
+        "SHEET_COUNT"
+      ],
+      "review": [
+        "RELEASE_REQUISITES_UNVERIFIED",
+        "MASS_CONTEXT_UNKNOWN"
+      ],
+      "pass": true
+    },
+    {
+      "case": "empty number of sheets",
+      "expected": "SHEET_COUNT",
+      "errors": [
+        "SHEET_COUNT"
+      ],
+      "review": [
+        "RELEASE_REQUISITES_UNVERIFIED",
+        "MASS_CONTEXT_UNKNOWN"
+      ],
+      "pass": true
+    },
+    {
+      "case": "optional number of single sheet empty",
+      "expected": null,
+      "errors": [],
+      "review": [
+        "RELEASE_REQUISITES_UNVERIFIED",
+        "MASS_CONTEXT_UNKNOWN"
+      ],
+      "pass": true
+    },
+    {
+      "case": "shifted stamp",
+      "expected": "STAMP_LOCATION",
+      "errors": [],
+      "review": [
+        "STAMP_LOCATION",
+        "GRID_MISSING",
+        "LEGACY_MATERIAL_PRESENT",
+        "RELEASE_REQUISITES_UNVERIFIED",
+        "MASS_CONTEXT_UNKNOWN"
+      ],
+      "pass": true
+    },
+    {
+      "case": "unexpected divider inside graph 9",
+      "expected": "GRID_ORG_SPLIT",
+      "errors": [
+        "GRID_ORG_SPLIT"
+      ],
+      "review": [
+        "RELEASE_REQUISITES_UNVERIFIED",
+        "MASS_CONTEXT_UNKNOWN"
+      ],
+      "pass": true
+    },
+    {
+      "case": "empty developer organization",
+      "expected": "EMPTY_9",
+      "errors": [
+        "EMPTY_9"
+      ],
+      "review": [
+        "RELEASE_REQUISITES_UNVERIFIED",
+        "MASS_CONTEXT_UNKNOWN"
+      ],
+      "pass": true
+    },
+    {
+      "case": "training status in organization",
+      "expected": "ORG_PLACEHOLDER",
+      "errors": [
+        "ORG_PLACEHOLDER"
+      ],
+      "review": [
+        "RELEASE_REQUISITES_UNVERIFIED",
+        "MASS_CONTEXT_UNKNOWN"
+      ],
+      "pass": true
+    },
+    {
+      "case": "empty name",
+      "expected": "EMPTY_1",
+      "errors": [
+        "EMPTY_1"
+      ],
+      "review": [
+        "RELEASE_REQUISITES_UNVERIFIED",
+        "MASS_CONTEXT_UNKNOWN"
+      ],
+      "pass": true
+    },
+    {
+      "case": "assembly with no material",
+      "expected": null,
+      "errors": [],
+      "review": [
+        "RELEASE_REQUISITES_UNVERIFIED",
+        "MASS_CONTEXT_UNKNOWN"
+      ],
+      "pass": true
+    }
+  ],
+  "passed": 19,
+  "total": 19
+}

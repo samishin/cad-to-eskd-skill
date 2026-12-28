@@ -6,6 +6,9 @@ from decimal import Decimal as D
 import fitz
 from assembly_sheet import Sheet, U
 from form1_layout import form1, verify_form1
+from early_roughness import EarlyStyle,draw_basic
+# No local graphic sign in this profile. Base sign height selected from actual dimension glyphs; base stroke half S=.6.
+RA44=EarlyStyle(2.8,5.6,.30,22,3.8,.9)
 
 W, H, S = 594, 420, 5
 NAME = "Гидроблок учебный"
@@ -80,7 +83,7 @@ def height_dim(s,a,b,x,sx,text):
 def mark(s,x,y,t):
     s.line((x,y-3),(x,y+3),.85)
     s.line((x+10,y),(x,y),.30);s.arrow(x,y,-1,0)
-    s.text(x+12,y-2,t,4.2)
+    s.text(x+13,y-2,t,7.68)
 
 
 def port_mark(s,x,y,t,shift):
@@ -126,7 +129,7 @@ def plot_section(s,x0,y0,depth,title):
             s.line(p(x1,x1+i),p(x2,x2+i),.2)
     for a,b,c,d in section_lines(depth): s.line(p(a,b),p(c,d),.60)
     chain(s,p(-.8,10),p(30.8,10));chain(s,p(20,20.8),p(20,20-depth-.8))
-    s.text(x0+100,y0-14,title,4.9)
+    s.text(x0+100,y0-14,title,7.68)
 
 
 def draw(path,cad,r,mode=""):
@@ -148,8 +151,8 @@ def draw(path,cad,r,mode=""):
     plot_section(s,340,43,depths[0],"А–А")
     plot_section(s,340,170,depths[1],"Б–Б")
     if mode!="missing_rough":
-        s.text(580,22,"Ra "+number(r["roughness_general_um"]),3.8)
-        s.line((568,24),(570,28),.3);s.line((570,28),(574,23),.3);s.line((574,23),(587,23),.3)
+        # All surfaces have the same author requirement; no exception bracket.
+        draw_basic(s,(548,27),RA44,value="Ra "+number(r["roughness_general_um"]),scale=1.5)
     s.text(274,273,"Координаты и связи каналов",4,False)
     for x in COLS:s.line((x,276),(x,324),.28)
     for y in (276,284,294,304,314,324):s.line((COLS[0],y),(COLS[-1],y),.28)
@@ -161,10 +164,10 @@ def draw(path,cad,r,mode=""):
     for y,row in zip(ROWS,data):
         for a,b,t in zip(COLS,COLS[1:],row):s.text((a+b)/2,y,t,3.7)
     if mode!="missing_bottom":
-        s.text(274,333,"1. Глубины Г — от входного торца, В — от верхней плоскости. Дно плоское.",3.35,False)
-    s.text(274,340,"2. Отсчёт X и Z — от входного торца и низа; Y — от правой грани вида.",3.35,False)
-    s.text(274,347,"3. Притупить наружные кромки до 0,1. Заусенцы в каналах не допускаются.",3.35,False)
-    s.text(274,354,"4. Учебный чертёж. Для изготовления не применять.",3.35,False)
+        s.text(408,333,"1. Глубины Г — от входного торца, В — от верхней плоскости. Дно плоское.",3.35,False)
+    s.text(408,340,"2. Отсчёт X и Z — от входного торца и низа; Y — от правой грани вида.",3.35,False)
+    s.text(408,347,"3. Притупить наружные кромки до 0,1 мм. Заусенцы в каналах не допускаются.",3.35,False)
+    s.text(408,354,"4. Учебный чертёж. Для изготовления не применять.",3.35,False)
     form1(s,designation=r["designation"],name=NAME,material=r["material"],scale="5:1",
           page_format="А2",revision=r["revision"],auxiliary=False)
     s.finish()
@@ -183,9 +186,11 @@ def audit(path,cad,r):
             for a,b,t in zip(COLS,COLS[1:],row):
                 if cell(page,a,y-6,b,y+2)!=t:
                     raise ValueError("HYDRO_PDF_TABLE: значение не привязано к исходной строке.")
-        if cell(page,565,14,589,24)!="Ra 6,3" or "Дно плоское." not in cell(page,272,326,588,335):
+        if "Дно плоское." not in cell(page,272,326,588,335):
             raise ValueError("HYDRO_PDF_REQUIREMENTS: потеряно указание поверхности или дна.")
-        for t,box in (("А–А",(425,20,460,36)),("Б–Б",(425,149,460,161)),
+        from pdf_roughness_0044 import check_rough
+        check_rough(page)
+        for t,box in (("А–А",(423,19,460,36)),("Б–Б",(423,146,460,162)),
                       ("Г1",(210,48,230,63)),("Г2",(130,48,150,63)),
                       ("В1",(210,233,230,249)),("В2",(130,233,150,249))):
             if cell(page,*box)!=t: raise ValueError("HYDRO_PDF_ADDRESS: потеряна метка "+t)

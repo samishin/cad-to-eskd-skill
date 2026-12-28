@@ -1,0 +1,204 @@
+{
+  "input": {
+    "step_sha256": "4556b8184a518ad0075edaf9cffa7b2408fac92aaec93c38a64212a5d7796d37",
+    "pdf_sha256": "56b184d6654252ca24c938ddb302381309e4addac719a9a3a147ff6add9b4349",
+    "sheet_mm": [
+      594,
+      420
+    ],
+    "main": "front",
+    "candidates": [
+      {
+        "id": "front",
+        "kind": "view",
+        "bbox_mm": [
+          26,
+          20,
+          270,
+          145
+        ]
+      },
+      {
+        "id": "top",
+        "kind": "view",
+        "bbox_mm": [
+          26,
+          146,
+          270,
+          315
+        ]
+      },
+      {
+        "id": "A",
+        "kind": "cut",
+        "requires": [
+          "top"
+        ],
+        "bbox_mm": [
+          300,
+          10,
+          542,
+          144
+        ]
+      },
+      {
+        "id": "B",
+        "kind": "cut",
+        "requires": [
+          "top"
+        ],
+        "bbox_mm": [
+          274,
+          145,
+          516,
+          297
+        ]
+      },
+      {
+        "id": "detail_V",
+        "kind": "detail",
+        "requires": [
+          "B"
+        ],
+        "bbox_mm": [
+          517,
+          158,
+          585,
+          255
+        ]
+      }
+    ],
+    "reserved": [
+      [
+        20,
+        320,
+        270,
+        365
+      ],
+      [
+        404,
+        317,
+        589,
+        415
+      ]
+    ],
+    "targets": [
+      {
+        "id": "upright_height_and_thread_entry",
+        "accepted_witnesses": [
+          "visible"
+        ]
+      },
+      {
+        "id": "hole_pattern_and_position",
+        "accepted_witnesses": [
+          "visible"
+        ]
+      },
+      {
+        "id": "counterbored_seat_and_far_upright",
+        "accepted_witnesses": [
+          "full_cut"
+        ]
+      },
+      {
+        "id": "blind_thread_depth",
+        "accepted_witnesses": [
+          "full_cut"
+        ]
+      },
+      {
+        "id": "enlarged_drill_angle",
+        "accepted_witnesses": [
+          "detail"
+        ]
+      }
+    ],
+    "witnesses": [
+      {
+        "candidate": "front",
+        "target": "upright_height_and_thread_entry",
+        "status": "pass",
+        "step_sha256": "4556b8184a518ad0075edaf9cffa7b2408fac92aaec93c38a64212a5d7796d37",
+        "pdf_sha256": "56b184d6654252ca24c938ddb302381309e4addac719a9a3a147ff6add9b4349",
+        "witness_type": "visible",
+        "address": "front 40±0,1 and thread-entry arc centre (90,64)"
+      },
+      {
+        "candidate": "top",
+        "target": "hole_pattern_and_position",
+        "status": "pass",
+        "step_sha256": "4556b8184a518ad0075edaf9cffa7b2408fac92aaec93c38a64212a5d7796d37",
+        "pdf_sha256": "56b184d6654252ca24c938ddb302381309e4addac719a9a3a147ff6add9b4349",
+        "witness_type": "visible",
+        "address": "table 16 cells, leaders 1/2/3 and four edges"
+      },
+      {
+        "candidate": "A",
+        "target": "counterbored_seat_and_far_upright",
+        "status": "pass",
+        "step_sha256": "4556b8184a518ad0075edaf9cffa7b2408fac92aaec93c38a64212a5d7796d37",
+        "pdf_sha256": "56b184d6654252ca24c938ddb302381309e4addac719a9a3a147ff6add9b4349",
+        "witness_type": "full_cut",
+        "address": "A full HLR z=40 vs section z=16, Ø16H7, Ø26, depth5"
+      },
+      {
+        "candidate": "B",
+        "target": "blind_thread_depth",
+        "status": "pass",
+        "step_sha256": "4556b8184a518ad0075edaf9cffa7b2408fac92aaec93c38a64212a5d7796d37",
+        "pdf_sha256": "56b184d6654252ca24c938ddb302381309e4addac719a9a3a147ff6add9b4349",
+        "witness_type": "full_cut",
+        "address": "B full HLR, core cylinder and 8/12 depth, M10×1,5-6H major diameter line, symbolic major boundary"
+      },
+      {
+        "candidate": "detail_V",
+        "target": "enlarged_drill_angle",
+        "status": "pass",
+        "step_sha256": "4556b8184a518ad0075edaf9cffa7b2408fac92aaec93c38a64212a5d7796d37",
+        "pdf_sha256": "56b184d6654252ca24c938ddb302381309e4addac719a9a3a147ff6add9b4349",
+        "witness_type": "detail",
+        "address": "actual two cone slopes and arc at 5:1"
+      }
+    ],
+    "profile_report_sha256": "38d4d3a574f7b6dc07ab2445d616269d7b82108688160787d00c015dee4eb331"
+  },
+  "result": {
+    "status": "selected_declared_minimum",
+    "selected": [
+      "A",
+      "B",
+      "detail_V",
+      "front",
+      "top"
+    ],
+    "coverage": {
+      "A": [
+        "counterbored_seat_and_far_upright"
+      ],
+      "B": [
+        "blind_thread_depth"
+      ],
+      "detail_V": [
+        "enlarged_drill_angle"
+      ],
+      "front": [
+        "upright_height_and_thread_entry"
+      ],
+      "top": [
+        "hole_pattern_and_position"
+      ]
+    },
+    "target_count": 5,
+    "rejected_witnesses": [],
+    "missing_targets": [],
+    "release_allowed": false,
+    "scope": "minimum among declared evidenced candidates with declared bounding boxes only"
+  },
+  "negative_cases": [
+    "section substituted for full cut",
+    "wrong PDF hash for enlarged element"
+  ],
+  "manufacturing_release_allowed": false,
+  "scope": "selected fixed addressed witnesses, not universal dimension coverage"
+}
