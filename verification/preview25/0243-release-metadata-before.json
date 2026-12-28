@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "mode": "training",
+  "manufacturing_release_allowed": false,
+  "release_status": "BLOCKED",
+  "scope": "training and draft software evidence only; never manufacturing release",
+  "platform": {
+    "tested": "Linux only",
+    "windows": "UNKNOWN",
+    "macos": "UNKNOWN"
+  },
+  "capabilities": {
+    "draft_generators": [
+      "flange",
+      "pocket",
+      "shaft",
+      "bushing",
+      "slotted_plate",
+      "eccentric_bush",
+      "conical_sleeve",
+      "polar_flange",
+      "bearing_cup",
+      "dovetail_guide",
+      "stepped_section",
+      "bent_section",
+      "arc_slot_plate",
+      "spherical_plate",
+      "dual_cone_shaft"
+    ],
+    "draft_generator_count": 15,
+    "draft_scope": "documented constrained profiles; not universal generation or current fresh-run evidence",
+    "experimental_manifold": {
+      "available_only_explicitly": true,
+      "status": "EXPERIMENTAL",
+      "default_blocked": true,
+      "warning": "FreeCAD headless exports may hang"
+    },
+    "corpus_fixtures_are_generators": false
+  },
+  "confirmed_manufacturing_blockers": [
+    {
+      "code": "TRAINING_ONLY",
+      "detail": "registered corpus and draft outputs never authorize KD release"
+    }
+  ],
+  "unknown_manufacturing_requisites": [
+    "approved engineering requirements and manufacturing process for arbitrary detail",
+    "human normative and visual review",
+    "authenticated identity/signatures/authorization",
+    "native KOMPAS and physical shop validation"
+  ],
+  "errors": [
+    {
+      "area": "registry",
+      "reason": "СПУРВ.0243: companion requirements identity or release claim"
+    }
+  ],
+  "corpus": {
+    "status": "BLOCKED",
+    "registered_count": null,
+    "verified_training_sheets": null,
+    "target": 500
+  }
+}

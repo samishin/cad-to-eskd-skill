@@ -43,6 +43,22 @@ def sections(solid):
     return [section(solid,(k['section_x'],0,0),(1,0,0)) for k in R["keyways"]]
 def arrow(s,a,b):
     s.line(a,b,.3);dx,dy=b[0]-a[0],b[1]-a[1];m=math.hypot(dx,dy);s.arrow(*b,dx/m,dy/m)
+def view_arrow(s,a,b,mutation=None):
+    m=math.dist(a,b);ux,uy=(b[0]-a[0])/m,(b[1]-a[1])/m
+    head=2.7 if mutation=='old_view_arrow' else 5.5
+    half=.55 if mutation=='old_view_arrow' else head*math.tan(math.radians(17.5/2))
+    if mutation=='reverse_view_arrow':ux,uy=-ux,-uy
+    if mutation=='short_view_stem':m=8
+    tail=(b[0]-m*ux,b[1]-m*uy);base=(b[0]-head*ux,b[1]-head*uy)
+    s.line(tail,b,.22);s.poly([b,(base[0]-half*uy,base[1]+half*ux),(base[0]+half*uy,base[1]-half*ux)],fill=1)
+def axis_datum(s,x,y,t,mutation=None):
+    # §6.6 and fig25a: base edge on diameter line extension.
+    if mutation=='old_axis_triangle':return s.datum(x,y,t)
+    if mutation=='axis_off_dimension':x+=5
+    h=3.1 if mutation=='old_triangle_size' else 3.5
+    half=1.7 if mutation=='old_triangle_size' else h*math.tan(math.pi/6)
+    s.poly([(x-half,y),(x+half,y),(x,y-h)],fill=1)
+    s.line((x,y-h),(x,y-8),.22);s.rect(x-3.5,y-15,x+3.5,y-8,.24);s.text(x,y-9.75,t,3.5)
 def cutmark(s,x,y,letter):
     # Section viewed along -X, consistently for A and B.
     for sign in (-1,1):
@@ -72,7 +88,7 @@ def xy(fn,u,t,a):
     q=v(0,u,t,a);return fn((q.x,q.y,q.z))
 def fmt(x):return ('%g'%x).replace('.',',')
 def dev(x):return tuple(('+' if q>0 else '')+fmt(q) for q in x)
-def angle(s,center,ang,wrong=False):
+def angle(s,center,ang,wrong=False,mutation=None):
     a=math.radians(ang);cx,cy=center;r=93
     # Real reference: A slot pointing upwards, B points clockwise-left in end view.
     s.center((cx,cy),(cx,cy-101))
@@ -81,7 +97,7 @@ def angle(s,center,ang,wrong=False):
     s.arc(cx,cy,r,90,ang,.22)
     s.arrow(cx,cy-r,1,0)
     s.arrow(*tip,-math.cos(a),math.sin(a))
-    s.text(cx-44,cy-87,('77°' if wrong else '67°')+'±0,5°',3.6)
+    s.text(cx-44,cy-87,('77°' if wrong else '67°')+'±0,5°',3.6 if mutation=='wrong_angle_font' else 3.5)
 def mass_contract(solid):
     return {"designation":R["designation"],"revision":R["revision"],"stage":"prototype","drawing_kind":"part",
             "source":"calculated","context_ref":"Авторский учебный образец СПУРВ.0061",
@@ -99,13 +115,13 @@ def render(step,pdf,mutation=None):
     s.hd(X(0),X(45),32,PYM-28,PYM-30,'45±0,05')
     s.vd(45,PYM-30,PYM+30,X(6),X(6),'⌀30h6',bound_dev(0,-.013,True,mutation))
     s.vd(268,PYM-32,PYM+32,X(88),X(88),'⌀32h6',bound_dev(0,-.016,True,mutation))
-    s.datum(45,PYM-30,'А')
+    axis_datum(s,45,PYM-30,'А',mutation)
     s.leader((X(.5),PYM-29),(58,43),(95,43),'1×45°')
     s.leader((X(89.5),PYM-31),(254,42),(285,42),'1×45°')
     s.leader((X(45.2),PYM-31.8),(177,38),(215,38),'0,4×45°')
     s.rough(63,128,'0,8');s.line((49,128),(63,128),.22);s.line((49,128),(X(4),PYM+30),.22);s.rough(X(53),PYM-32,'1,6')
     # View V from slot A, direction on main; G from slot B, direction on section B.
-    arrow(s,(103,36),(103,49));s.text(107,40,'В',7)
+    view_arrow(s,(103,36),(103,49),mutation);s.text(107,40,'В',7)
     s.text(PX+90,134,'В',7)
     s.hd(X(0),X(10),215,PYA+28,PYA,'10±0,10')
     s.hd(X(10),X(38),226,PYA,PYA,'28H15',bound_dev(.84,0,True,mutation))
@@ -143,10 +159,10 @@ def render(step,pdf,mutation=None):
     tip=xy(Bproj,11+.3-.3/math.sqrt(2),5-.3+.3/math.sqrt(2),67)
     s.leader(tip,(367,305),(319,305),'R0,3±0,05')
     # Distinct signed angle verified against source normal, independent of projected volume.
-    angle(s,CB,67,wrong=(mutation=='angle'))
+    angle(s,CB,67,wrong=(mutation=='angle'),mutation=mutation)
     # Arrow V on B section, normal to slot opening, matching auxiliary HLR direction.
     a=xy(Bproj,27,0,67);bb=xy(Bproj,24,0,67)
-    arrow(s,a,bb);s.text(a[0]-5,a[1]+7,'Г',7)
+    view_arrow(s,a,bb,mutation);s.text(a[0]-5,a[1]+7,'Г',7)
     if mutation=='duplicate':
         s.text(421,337,'5 +0,2',3.5)
     # Ra grouping and inspection requirements tied to geometric surface classes of both slots.
@@ -163,8 +179,8 @@ def render(step,pdf,mutation=None):
         (407,'    Учебное задание. Не для производства.')]:
         s.text(455,98+(yy-346)*.85,txt,3.5,False)
     # Radial runout and shoulder perpendicularity authored in request, not from STEP.
-    s.frame(205,123,'0,04',(X(87),PYM+32),(250,119),kind='runout')
-    s.frame(164,117,'0,05',(X(45),PYM+30),(160,120),kind='perp')
+    s.frame(205,123,'0,04',(X(87),PYM+32),(250,119),kind='runout',mutation=mutation)
+    s.frame(164,117,'0,05',(X(45),PYM+(30 if mutation=='old_shoulder_corner' else 30.6)),(160,120),kind='perp',mutation=mutation)
     # Title block uses cap-height corrected text scaling.
     t=s.text
     def st(x,y,w,k=3.45,center=True):t(x,y,w,k*CAP,center)

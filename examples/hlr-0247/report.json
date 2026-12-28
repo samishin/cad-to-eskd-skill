@@ -1,0 +1,295 @@
+{
+  "status": "pass",
+  "model": {
+    "contacts": [
+      [
+        "P1_RAIL_NEAR",
+        "P2_CROSS_LEFT",
+        600.0
+      ],
+      [
+        "P1_RAIL_NEAR",
+        "P2_CROSS_RIGHT",
+        600.0
+      ],
+      [
+        "P1_RAIL_FAR",
+        "P2_CROSS_LEFT",
+        600.0
+      ],
+      [
+        "P1_RAIL_FAR",
+        "P2_CROSS_RIGHT",
+        600.0
+      ]
+    ],
+    "volume_mm3": 318988.67282886757,
+    "XCAF_leaf_count": 4,
+    "XCAF_definition_count": 2,
+    "analytic_holes": 8,
+    "joint_probes": 90,
+    "pair_count": 6
+  },
+  "pdf": {
+    "contour_points": [
+      266,
+      1572,
+      1184,
+      722,
+      266
+    ],
+    "paper_widths_mm": {
+      "0.6": 1397,
+      "0.3": 1265,
+      "0.8": 2,
+      "0.55": 1,
+      "0.52": 4,
+      "0.35": 7,
+      "0.48": 1
+    },
+    "section_hatch_groups": 3,
+    "physical_weld_shelf_addresses": 4,
+    "hidden_seam_dash_groups": 6,
+    "vector_single_half_arrows": 4,
+    "mount_centers": 10,
+    "dimension_labels": 6,
+    "mount_weld_table_cells": 40,
+    "extensions_mm": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "selected_contour_and_dimension_gaps_mm": [
+      35,
+      15,
+      25,
+      17,
+      16
+    ],
+    "mount_leader_count": 2
+  },
+  "specification": {
+    "format": "A4",
+    "positions": 2,
+    "quantity": [
+      2,
+      2
+    ]
+  },
+  "glyph": {
+    "SPURV-0247.pdf": {
+      "dpi": 600,
+      "glyph_source_identity": true,
+      "exact_painting_paths_and_clips_identity": true,
+      "all_text_runs": 121,
+      "overlap_cases": [],
+      "new_only_cases": [],
+      "total_added_pixels": 0,
+      "manufacturing_release_allowed": false
+    },
+    "specification.pdf": {
+      "dpi": 600,
+      "glyph_source_identity": true,
+      "exact_painting_paths_and_clips_identity": true,
+      "all_text_runs": 40,
+      "overlap_cases": [],
+      "new_only_cases": [],
+      "total_added_pixels": 0,
+      "manufacturing_release_allowed": false
+    }
+  },
+  "exact_pdf_spec_and_csv_replay": true,
+  "negative_count": 36,
+  "negative_results": [
+    {
+      "test": "CAD_rail_hole_d",
+      "status": "rejected",
+      "reason": "volume"
+    },
+    {
+      "test": "CAD_rail_hole_x",
+      "status": "rejected",
+      "reason": "('analytic hole', 'P1_RAIL_NEAR', (4, 15, 50, 1, 0, 6, 150.79644737231007))"
+    },
+    {
+      "test": "CAD_cross_hole_d",
+      "status": "rejected",
+      "reason": "volume"
+    },
+    {
+      "test": "CAD_cross_hole_y",
+      "status": "rejected",
+      "reason": "('analytic hole', 'P2_CROSS_LEFT', (5, 50, 25, 1, 42, 48, 188.49555921538757))"
+    },
+    {
+      "test": "CAD_missing_rail",
+      "status": "rejected",
+      "reason": "XCAF hierarchy/count"
+    },
+    {
+      "test": "CAD_rail_shift",
+      "status": "rejected",
+      "reason": "('occurrence address', 'P1_RAIL_FAR')"
+    },
+    {
+      "test": "CAD_missing_crossbar",
+      "status": "rejected",
+      "reason": "XCAF hierarchy/count"
+    },
+    {
+      "test": "CAD_swap_crossbars",
+      "status": "rejected",
+      "reason": "('occurrence address', 'P2_CROSS_LEFT')"
+    },
+    {
+      "test": "CAD_cross_shift",
+      "status": "rejected",
+      "reason": "('occurrence address', 'P2_CROSS_RIGHT')"
+    },
+    {
+      "test": "CAD_cross_lift",
+      "status": "rejected",
+      "reason": "('occurrence address', 'P2_CROSS_RIGHT')"
+    },
+    {
+      "test": "CAD_extra_bead",
+      "status": "rejected",
+      "reason": "XCAF hierarchy/count"
+    },
+    {
+      "test": "PDF_wrong_weld_address",
+      "status": "rejected",
+      "reason": "weld address/shelf"
+    },
+    {
+      "test": "PDF_swap_weld_texts",
+      "status": "rejected",
+      "reason": "full seam code"
+    },
+    {
+      "test": "PDF_merge_group",
+      "status": "rejected",
+      "reason": "('group no/side', 1, '№2')"
+    },
+    {
+      "test": "PDF_wrong_face_side",
+      "status": "rejected",
+      "reason": "('group no/side', 1, '')"
+    },
+    {
+      "test": "PDF_wrong_reverse_side",
+      "status": "rejected",
+      "reason": "('group no/side', 2, '')"
+    },
+    {
+      "test": "PDF_double_arrow",
+      "status": "rejected",
+      "reason": "one-sided leader arrow"
+    },
+    {
+      "test": "PDF_wrong_type",
+      "status": "rejected",
+      "reason": "full seam code"
+    },
+    {
+      "test": "PDF_wrong_leg",
+      "status": "rejected",
+      "reason": "full seam code"
+    },
+    {
+      "test": "PDF_wrong_pitch_length",
+      "status": "rejected",
+      "reason": "full seam code"
+    },
+    {
+      "test": "PDF_wrong_chain_symbol",
+      "status": "rejected",
+      "reason": "chain intermittent slash"
+    },
+    {
+      "test": "PDF_wrong_pitch",
+      "status": "rejected",
+      "reason": "full seam code"
+    },
+    {
+      "test": "PDF_missing_segment",
+      "status": "rejected",
+      "reason": "('unbroken/hidden seam pattern', 488, [(174.9999986436632, 178.7500281439887), (180.25006578233504, 184.00009528266057), (185.50008985731336, 189.25011935763888), (190.75011393229164, 194.50014343261716), (196.00018107096352, 199.75021057128905), (20"
+    },
+    {
+      "test": "PDF_continuous_hidden",
+      "status": "rejected",
+      "reason": "('unbroken/hidden seam pattern', 488, [(174.9999986436632, 178.93347947862412), (180.43351711697048, 184.36695488823784), (185.86699252658417, 189.80008578830294), (191.3001234266493, 195.23356119791666), (196.733598836263, 200.66669209798175), (202."
+    },
+    {
+      "test": "PDF_ghost_segment",
+      "status": "rejected",
+      "reason": "('unbroken/hidden seam pattern', 488, [(174.9999986436632, 178.7500281439887), (180.25006578233504, 184.00009528266057), (185.50008985731336, 189.25011935763888), (190.75011393229164, 194.50014343261716), (196.00018107096352, 199.75021057128905), (20"
+    },
+    {
+      "test": "PDF_wrong_tt_group",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "PDF_wrong_face_authority",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "PDF_wrong_gabarit",
+      "status": "rejected",
+      "reason": "('dimension', '180*', '181*')"
+    },
+    {
+      "test": "PDF_wrong_position",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "PDF_missing_hatch",
+      "status": "rejected",
+      "reason": "3 actual section hatches"
+    },
+    {
+      "test": "PDF_wrong_origin",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "spec_wrong_quantity",
+      "status": "rejected",
+      "reason": "('spec row', 1, '2', '4')"
+    },
+    {
+      "test": "spec_fake_weld_part",
+      "status": "rejected",
+      "reason": "phantom part rows"
+    },
+    {
+      "test": "spec_form2_org_placeholder",
+      "status": "rejected",
+      "reason": "FORM2_FIELD_9: 'Учебный образец'"
+    },
+    {
+      "test": "spec_form2_wrong_count",
+      "status": "rejected",
+      "reason": "FORM2_FIELD_8: '2'"
+    },
+    {
+      "test": "authority_merge_same_type_leg_different_TT",
+      "status": "rejected",
+      "reason": "do not merge differing technical requirements even with same type/leg"
+    }
+  ],
+  "manufacturing_release_allowed": false
+}

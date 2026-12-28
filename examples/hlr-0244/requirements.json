@@ -1,0 +1,12 @@
+{
+  "schema":1,"designation":"СПУРВ.0244","name":"Плита контрольная","revision":"01","material":"",
+  "authority":"Авторское гражданское учебное задание. Аналитические номиналы CAD; отклонения и Ra заданы отдельно для учебного примера; не утверждённая КД.",
+  "manufacturing_release_allowed":false,
+  "body":{"length":126,"width":80,"height":24,"deviation_mm":0.2},
+  "holes":[{"id":"О1","center":[42,28],"through_d":10,"major_d":24,"included_angle_deg":90,"entry":"top"},{"id":"О2","center":[94,57],"through_d":12,"major_d":30,"included_angle_deg":120,"entry":"bottom"}],
+  "hole_diameter_deviation_mm":0.1,"hole_center_deviation_mm":0.1,"cone_angle_deviation_deg":0.5,
+  "slot":{"open_from":"left","center_y":42,"overall_length":70,"width":10,"depth":10,"reference_end_radius":5,"deviation_mm":0.1,"communicates_with":"O1 cone only"},
+  "datums":{"Г":"bottom face","Д":"left end face","Е":"front face"},
+  "local_Ra":{"both_conical_surfaces":1.6,"cylindrical_hole_walls_and_slot_floor_walls":3.2},"general_Ra":6.3,
+  "no_independent_cone_axial_depth_tolerance":true,"organization_confirmed":false,"mass_confirmed":false,"no_load_or_process_claim":true
+}

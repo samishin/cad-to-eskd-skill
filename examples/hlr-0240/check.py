@@ -129,8 +129,12 @@ def check_pdf(path,s,g=None,*,physical_spacing=True):
         for a,b in [((50,193),(290,193)),((35,146),(35,170)),((430,152),(510,152)),((608,90),(608,106)),((608,218),(608,246)),((608,346),(608,386))]:
             assert exact(a,b,thin),'dimension physical line'
             arrow_at(a,(a[0]-b[0],a[1]-b[1]));arrow_at(b,(b[0]-a[0],b[1]-a[1]))
-        triangle([(388,130),(392,130),(390,133)]);assert exact((390,133),(390,139),thin)
-        triangle([(517,150),(517,154),(520,152)]);assert exact((510,152),(517,152),thin) and exact((520,152),(528,152),thin)
+        w=3.5/math.sqrt(3)
+        triangle([(390-w,130),(390+w,130),(390,133.5)]);assert exact((390,133.5),(390,139),thin)
+        triangle([(517,152-w),(517,152+w),(520.5,152)]);assert exact((510,152),(517,152),thin) and exact((520.5,152),(528,152),thin)
+        rects=[tuple(v/U for v in it[1]) for dr0 in dr if dr0.get('color')==(0.,0.,0.) and .295<=(dr0.get('width') or 0)/U<=.305 for it in dr0['items'] if it[0]=='re']
+        for target in ((386.5,139,393.5,146),(528,148.5,535,155.5)):
+            assert any(all(abs(a-b)<.05 for a,b in zip(target,q)) for q in rects),'datum frame height 7 mm'
         assert txt((385,139,395,147))=='А' and txt((528,148,536,156))=='Б'
         for q in ((170,350),(244,350),(170,264)):
             for ux,uy in ((1,0),(0,1)):
@@ -197,7 +201,7 @@ def main():
         qq=Path(td)
         for label in ('OD','ID','base_t','ri1','ro1','a1','b1','h1','ri2','ro2','a2','b2','h2','ri3','ro3','a3','b3','h3','missing_P3','r1','angle1','d1','depth1','r2','angle2','d2','depth2','missing_O1','missing_O2','extra_O3'):
             out=qq/(label+'.step');model(out,label);neg.append(reject(lambda:check_model(out),'STEP:'+label))
-        for label in ('old_width','no_A_hatch','no_B_hatch','no_C_hatch','wrong_label','wrong_OD','wrong_ID','reverse_C','swap_P1','swap_O1','swap_base','swap_axis_datum','wrong_h1','wrong_h2','wrong_h3','wrong_land_ra','wrong_P3_end','wrong_O2_depth','wrong_scope','missing_ra'):
+        for label in ('old_width','no_A_hatch','no_B_hatch','no_C_hatch','wrong_label','wrong_OD','wrong_ID','reverse_C','swap_P1','swap_O1','swap_base','swap_axis_datum','old_datum_size','wrong_h1','wrong_h2','wrong_h3','wrong_land_ra','wrong_P3_end','wrong_O2_depth','wrong_scope','missing_ra'):
             out=qq/(label+'.pdf');render(step,out,label,body=s,view_data=cached_views(s));neg.append(reject(lambda:check_pdf(out,s,g,physical_spacing=False),'PDF:'+label))
         out=qq/'repeat.pdf';render(step,out,body=s,view_data=cached_views(s));assert sha(out)==sha(pdf),'PDF exact repeat'
     p['hatch_raster_width_witnesses']=hatch_raster_widths(pdf)

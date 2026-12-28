@@ -14,12 +14,12 @@ for mode in ('reverse','edge'):
     p=subprocess.run(['/usr/bin/python3','-c',probe,sys.argv[1],str(ROOT/'scripts'),str(base),mode],capture_output=True,text=True)
     assert p.returncode and 'CONE_ADDRESS_' in p.stderr,p.stderr
 from opposite_cones_sheet import draw,audit
-for mode,code in [('wrong_edge','CONE_PDF_TARGET'),('swap_face','CONE_PDF_TABLE'),('filled_view','CONE_PDF_VIEW')]:
+for mode,code in [('wrong_edge','CONE_PDF_TARGET'),('swap_face','CONE_PDF_TABLE'),('filled_view','CONE_PDF_VIEW'),('old_aux_overlap','PDF_FORM1_AUX_GRID')]:
     p=base/(mode+'.pdf');draw(p,g,req,mode)
     from fitz import open as pdf
-    if mode=='wrong_edge':
+    if mode in ('wrong_edge','old_aux_overlap'):
         assert pdf(p)[0].get_text()==pdf(base/'drawing.pdf')[0].get_text()
     try:audit(p,g,req)
-    except ValueError as e:assert str(e)==code,e
+    except ValueError as e:assert str(e)==code or str(e).startswith(code+':'),e
     else:raise AssertionError(mode)
-print('5 controlled negatives rejected')
+print('6 controlled negatives rejected')

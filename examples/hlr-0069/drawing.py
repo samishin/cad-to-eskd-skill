@@ -82,10 +82,18 @@ def render(step,pdf,mutation=None):
     s.leader((xa(26.5),za(31.5)),(499,56),(530,56),'1±0,1×45°')
     # Datum A, target is the actual bottom flat, avoid dimensional chains.
     dx,dy=350,130
-    s.poly([(dx,dy),(dx-1.7,dy+3.1),(dx+1.7,dy+3.1)],fill=1)
-    s.line((dx,dy+3.1),(dx,dy+8),.22);s.rect(dx-4,dy+8,dx+4,dy+15,.24);s.text(dx,dy+13.5,'А',3.5)
+    # ГОСТ Р 2.308-2023 п.6.4 рис.24а: основание на поверхности,
+    # вершина направлена наружу к соединительной линии рамки.
+    bx=dx+5 if mutation=='datum_displaced' else dx
+    h=3.1 if mutation=='datum_old_scale' else 3.5;half=1.7 if mutation=='datum_old_scale' else h/math.sqrt(3)
+    tri=[(bx-half,dy),(bx+half,dy),(bx,dy+h)]
+    if mutation=='datum_tip':tri=[(dx,dy),(dx-half,dy+h),(dx+half,dy+h)]
+    s.poly(tri,fill=1)
+    s.line((dx,dy+h+(1 if mutation=='datum_stem_gap' else 0)),(dx,dy+8),.22)
+    fw=4 if mutation=='datum_old_frame' else 3.5
+    s.rect(dx-fw,dy+8,dx+fw,dy+15,.24);s.text(dx,dy+13.5,'Б' if mutation=='datum_label' else 'А',3.5)
     # Perpendicularity of flange flat to bottom datum, address is the flat x=40.
-    s.frame(535,83,'0,05',(xa(40),za(6)),(526,112),kind='perp')
+    s.frame(535,83,'0,05',(xa(40),za(6)),(526,112),kind='perp',old_symbol=mutation=='gdt_old_symbol',old_font=mutation=='gdt_old_font')
     # B-B section: different actual mounting hole from A-A, plus bore and boss.
     xb=lambda x:433+2*x;zb=lambda z:266-2*z
     s.center((xb(0),zb(32)-6),(xb(0),zb(0)+7),anchors=[(xb(0),zb(16))])

@@ -1,0 +1,130 @@
+{
+  "designation": "СПУРВ.0242",
+  "status": "author_civilian_educational_geometry_not_manufacturing",
+  "profile": "two_oblique_blind_channels_separate_curved_chamber_housing",
+  "body": {
+    "x": 116,
+    "y": 80,
+    "z": 44
+  },
+  "chamber": {
+    "type": "top_open_blind_stadium_flat_floor",
+    "centres_xy": [
+      [
+        42,
+        48
+      ],
+      [
+        78,
+        48
+      ]
+    ],
+    "radius": 10,
+    "depth_from_z44": 16,
+    "floor_z": 28
+  },
+  "P1": {
+    "entry_xyz": [
+      45,
+      0,
+      17
+    ],
+    "d": [
+      0,
+      0.8660254037844387,
+      0.49999999999999994
+    ],
+    "diameter": 8,
+    "depth_axial_from_face": 36,
+    "cap_xyz": [
+      45,
+      31.176914536239792,
+      35.0
+    ],
+    "inclination_deg": 30,
+    "entry_face": "y=0",
+    "gap_lower_bound_to_chamber_y": 4.823085463760208,
+    "negative_depth_connects": 44
+  },
+  "P2": {
+    "entry_xyz": [
+      116,
+      50,
+      10
+    ],
+    "d": [
+      -0.7071067811865476,
+      0,
+      0.7071067811865475
+    ],
+    "diameter": 7,
+    "depth_axial_from_face": 28,
+    "cap_xyz": [
+      96.20101012677667,
+      50,
+      29.798989873223327
+    ],
+    "inclination_deg": 45,
+    "entry_face": "x=116",
+    "gap_lower_bound_to_chamber_x": 5.726136392623744,
+    "negative_depth_connects": 42
+  },
+  "nominal_analytic_volume_mm3": 388886.3281056073,
+  "sections": {
+    "A-A": {
+      "axis": "X",
+      "coord": 45,
+      "observer": 1,
+      "xdir": [
+        0,
+        1,
+        0
+      ]
+    },
+    "B-B": {
+      "axis": "Y",
+      "coord": 50,
+      "observer": -1,
+      "xdir": [
+        1,
+        0,
+        0
+      ]
+    }
+  },
+  "aux_views": {
+    "V": {
+      "normal": [
+        0,
+        -0.8660254037844387,
+        -0.49999999999999994
+      ],
+      "xdir": [
+        1,
+        0,
+        0
+      ]
+    },
+    "G": {
+      "normal": [
+        0.7071067811865476,
+        0,
+        -0.7071067811865475
+      ],
+      "xdir": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "manufacturing_release_allowed": false,
+  "revision": "01",
+  "name": "Корпус (учебный)",
+  "material": null,
+  "linear_deviation_mm": 0.1,
+  "angular_deviation_deg": 0.5,
+  "ra_chamber_floor": "3,2",
+  "ra_P1": "1,6",
+  "ra_P2": "3,2"
+}

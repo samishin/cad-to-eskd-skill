@@ -101,7 +101,7 @@ def check_cross(page,xy,*,solid=False,radius=2.0):
         intervals=[]
         for d in page.get_drawings():
             w=(d.get('width') or 0)/U
-            if not .18<=w<=.30 or d.get('dashes') not in ('[] 0',None):continue
+            if not .18<=w<=.30001 or d.get('dashes') not in ('[] 0',None):continue
             for obj in d['items']:
                 if obj[0]!='l':continue
                 a,b=[(v.x/U,v.y/U) for v in obj[1:]]

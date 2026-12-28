@@ -32,12 +32,15 @@ def mark(s,tip,d,t):
     else:s.text(x-16*dx,y-16*dy-1,t,7)
 def rough(s,tip,bend,value):
     s.line(bend,tip,s.thin);d=(tip[0]-bend[0],tip[1]-bend[1]);n=math.hypot(*d);s.arrow(*tip,d[0]/n,d[1]/n);draw_symbol(s,bend,value='Ra '+value,style=SymbolStyle(width=s.thin))
-def datum_bottom(s,x,y,t):
-    s.poly([(x-2,y),(x+2,y),(x,y+3)],fill=1);s.line((x,y+3),(x,y+9),s.thin);s.rect(x-4,y+9,x+4,y+17,s.thin);s.text(x,y+15,t,3.5)
-def datum_axis(s,x,y,t):
-    # horizontal continuation of through-bore diameter dimension, filled triangle base at x+7.
-    s.line((x,y),(x+7,y),s.thin);s.poly([(x+7,y-2),(x+7,y+2),(x+10,y)],fill=1)
-    s.line((x+10,y),(x+18,y),s.thin);s.rect(x+18,y-4,x+26,y+4,s.thin);s.text(x+22,y+2,t,3.5)
+def datum_bottom(s,x,y,t,legacy=False):
+    # ГОСТ Р 2.308-2023 прил. А: h equals dimension letter height; apex 60°.
+    h=3 if legacy else 3.5;w=2 if legacy else h/math.sqrt(3);f=4 if legacy else 3.5
+    s.poly([(x-w,y),(x+w,y),(x,y+h)],fill=1);s.line((x,y+h),(x,y+9),s.thin);s.rect(x-f,y+9,x+f,y+9+2*f,s.thin);s.text(x,y+15 if legacy else y+14.25,t,3.5)
+def datum_axis(s,x,y,t,legacy=False):
+    # Horizontal continuation of diameter dimension; base midpoint is at x+7.
+    h=3 if legacy else 3.5;w=2 if legacy else h/math.sqrt(3);f=4 if legacy else 3.5
+    s.line((x,y),(x+7,y),s.thin);s.poly([(x+7,y-w),(x+7,y+w),(x+7+h,y)],fill=1)
+    s.line((x+7+h,y),(x+18,y),s.thin);s.rect(x+18,y-f,x+18+2*f,y+f,s.thin);s.text(x+18+f,y+2 if legacy else y+1.75,t,3.5)
 def table(s,cols,y,rows,title):
     s.text((cols[0]+cols[-1])/2,y-5,title,4.2)
     for x in cols:s.line((x,y),(x,y+9*len(rows)),s.thin)
@@ -70,8 +73,8 @@ def render(step,pdf,mut=None,*,body=None,view_data=None):
     s.leader((170+8/math.sqrt(2),264-8/math.sqrt(2)),(200,218),(223,218),'О2')
     # Bore size and datums on actual A-A; datum Б specifically on continuation of diameter line.
     s.hd(430,510,152,130,130,'⌀40±0,1' if mut!='wrong_ID' else '⌀41±0,1')
-    datum_bottom(s,390,130,'А' if mut!='swap_base' else 'Б')
-    datum_axis(s,510,152,'Б' if mut!='swap_axis_datum' else 'А')
+    datum_bottom(s,390,130,'А' if mut!='swap_base' else 'Б',mut=='old_datum_size')
+    datum_axis(s,510,152,'Б' if mut!='swap_axis_datum' else 'А',mut=='old_datum_size')
     for fn,base_y,h,ro,letter in ((A,130,8,49,'П1'),(B,270,14,55,'П2'),(C,410,20,46,'П3')):
         # Height from top of base (z=12) to each distinct sector land.
         x=fn((ro,0))[0];yy=base_y-24;top=yy-2*h

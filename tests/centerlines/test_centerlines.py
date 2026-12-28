@@ -12,7 +12,7 @@ def draw(p,mutation=None):
         c.setLineWidth(.6*U);c.circle(x*U,(90-y)*U,r*U)
     def line(a,b):
         c.line(a[0]*U,(90-a[1])*U,b[0]*U,(90-b[1])*U)
-    c.setLineWidth(.2*U)
+    c.setLineWidth((.30 if mutation=='paper_030' else .31 if mutation=='too_thick' else .2)*U)
     for x,y,r in [(30,30,10),(25,66,3.5),(65,66,3.5)]:
         for i in [0,1]:
             a,b=((x-r-3,y),(x+r+3,y)) if i==0 else ((x,y-r-3),(x,y+r+3))
@@ -43,7 +43,8 @@ def main():
         report['positive'].append({'length':l,'anchors':a,'strokes':len(segs)})
     with tempfile.TemporaryDirectory() as td:
         t=Path(td);p=t/'good.pdf';draw(p);report['positive'].append({'actual_pdf':verify(p)})
-        for m in ['legacy','missing_axis','shifted_center','small_dashed']:
+        p=t/'paper.pdf';draw(p,'paper_030');report['positive'].append({'actual_paper_030_pdf':verify(p)})
+        for m in ['legacy','missing_axis','shifted_center','small_dashed','too_thick']:
             p=t/(m+'.pdf');draw(p,m)
             try:verify(p)
             except AssertionError as e:report['negative'].append({'case':m,'reason':str(e)})

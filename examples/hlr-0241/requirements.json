@@ -1,0 +1,10 @@
+{
+  "designation": "СПУРВ.0241", "name": "Втулка с двумя профилями канала", "revision": "01",
+  "purpose": "Гражданская учебная модель втулки измерительной оснастки; функциональность не доказана",
+  "outer": {"diameter_mm": 90, "length_mm": 36, "Ra": "3,2"},
+  "elliptical_channel": {"major_mm":28, "minor_mm":18, "depth_from_z0_mm":16, "axis":"X", "Ra":"3,2"},
+  "circular_channel": {"diameter_mm":34, "lower_z_mm":16, "Ra":"1,6"},
+  "spherical_relief": {"radius_mm":10, "center_mm":[30,0,40],"Ra":"1,6"},
+  "tolerances": {"outer_diameter":"±0,1", "channel_diameter":"±0,05", "ellipse_major":"±0,1", "ellipse_minor":"±0,1", "sphere_radius":"±0,1", "linear_general":"±0,2 мм", "angle_general":"±1°"},
+  "material":null,"manufacturing_release_allowed":false
+}

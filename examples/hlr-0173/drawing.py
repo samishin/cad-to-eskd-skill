@@ -25,8 +25,8 @@ def section(s,g,fn,wrong=False):
  s.c.saveState();s.c.clipPath(path,stroke=0,fill=0,fillMode=0)
  for k in range(0,1450,4):s.line((k,0),(k-594,594),.22)
  s.c.restoreState();outline(s,g['full'],fn)
-def mark(s,x,y,t,direction):
- s.line((x-2.5,y),(x+2.5,y),.8);q=(x,y-direction*9);s.line(q,(x,y),.22);s.arrow(x,y,0,direction);s.text(x,y-direction*13,t,7)
+def mark(s,x,y,t,direction,label_offset=20):
+ s.line((x-2.5,y),(x+2.5,y),.8);q=(x,y-direction*9);s.line(q,(x,y),.22);s.arrow(x,y,0,direction);s.text(x,y-direction*label_offset,t,7)
 def mark_side(s,x,y,t,direction):
  s.line((x,y-2.5),(x,y+2.5),.8);q=(x-direction*9,y);s.line(q,(x,y),.22);s.arrow(x,y,direction,0);s.text(x-direction*14,y+3,t,7)
 def rough(s,tip,bend,value):
@@ -58,7 +58,7 @@ def render(step,pdf,mutation=None):
  s.rect(20,5,836,589,.6);outline(s,f,front);outline(s,t,top);outline(s,g,G);section(s,a,A,wrong=mutation=='wrong_hatch');section(s,b,B);section(s,c,C)
  s.text(432,64,'Г',7);s.text(666,31,'А–А' if mutation!='wrong_section_ref' else 'Б–Б',7 if mutation!='small_label' else 3.5);s.text(432,291,'Б–Б',7);s.text(642,291,'В–В',7)
  # True section trace marks on plan, and independent side-view arrow.
- for xx in (59,313):mark(s,xx,342,'А',-1 if mutation!='reverse_cut' else 1)
+ for xx in (59,313):mark(s,xx,342,'А',-1 if mutation!='reverse_cut' else 1,13 if mutation=='old_section_A_label' else 20)
  for yy in (251,423):mark_side(s,134,yy,'Б',-1)
  for yy in (251,423):mark_side(s,250,yy,'В',-1)
  s.line((320,126),(309,126),.22);s.arrow(309,126,-1,0);s.text(326,118,'Г',7)
@@ -81,7 +81,12 @@ def render(step,pdf,mutation=None):
  # Actual top/side counterbore diameter and depth.
  s.hd(594,634,47,85.6,85.6,'⌀20±0,05' if mutation!='wrong_seat' else '⌀16±0,05')
  s.line((634,84),(677,84),.22);s.line((634,94),(677,94),.22);s.line((675,77),(675,101),.22);s.arrow(675,84,0,1);s.arrow(675,94,0,-1);s.line((675,77),(717,77),.22);s.text(696,75.5,'5±0,1',3.5)
- s.hd(774,782,207,140,140,'4±0,1',short=True)
+ if mutation=='old_short_dim_text':s.hd(774,782,207,140,140,'4±0,1',short=True)
+ else:
+  # Narrow external-arrow dimension: extend the same dimension line to a clear text location.
+  for x in (774,782):s.line((x,140),(x,209),.22)
+  s.line((769,207),(787,207),.22);s.arrow(774,207,1,0);s.arrow(782,207,-1,0)
+  s.line((787,207),(816,207),.22);s.dtext(801.5,205,'4±0,1')
  s.vd(796,140,172,778,778,'⌀16±0,05' if mutation!='wrong_seat' else '⌀20±0,05')
  s.leader(A((42.4,47.6)),(660,69),(715,69),'0,8±0,1×45°±1°',3.5)
  s.leader(A((115.75,20.25)),(754,55),(827,55),'0,5±0,1×45°±1°',3.5)
@@ -115,8 +120,17 @@ def render(step,pdf,mutation=None):
  rough(s,G((45,25)),(481,111),'1,6')
  general_finish(s,tip=(765,29),bracket_tip=(821,27),value='Ra 6,3',brackets=(809,834,24),main_scale=1 if mutation=='small_general' else 1.5)
  # The top seating plane as datum А; perpendicularity of second planar seat.
- s.datum(*front((30,48)),'А')
- s.frame(795,101,'0,1' if mutation!='wrong_gdt' else '0,2',A((116,24)),(789,110),kind='perp')
+ # ГОСТ Р 2.308-2023 п.6.4 рис.24а: основание на поверхности,
+ # вершина направлена наружу к соединительной линии рамки.
+ dx,dy=front((30,48));bx=dx+5 if mutation=='datum_displaced' else dx
+ h=3.1 if mutation=='datum_old_scale' else 3.5;half=1.7 if mutation=='datum_old_scale' else h/math.sqrt(3)
+ tri=[(bx-half,dy),(bx+half,dy),(bx,dy-h)]
+ if mutation=='datum_tip':tri=[(dx,dy),(dx-half,dy-h),(dx+half,dy-h)]
+ s.poly(tri,fill=1)
+ s.line((dx,dy-h-(1 if mutation=='datum_stem_gap' else 0)),(dx,dy-8),.22)
+ fw=4 if mutation=='datum_old_frame' else 3.5
+ s.rect(dx-fw,dy-15,dx+fw,dy-8,.24);s.text(dx,dy-9.5,'Б' if mutation=='datum_label' else 'А',3.5)
+ s.frame(795,101,'0,1' if mutation!='wrong_gdt' else '0,2',A((116,24)),(789,110),kind='perp',old_symbol=mutation=='gdt_old_symbol',old_font=mutation=='gdt_old_font')
  # Address table, no inferred functional fit.
  cols=(45,75,120,165,210,310);rows_y=[450,462,474,486,498,510]
  s.text(178,445,'Координаты осей, мм',5)
