@@ -1,0 +1,397 @@
+{
+  "status": "PASS",
+  "norm": "ГОСТ 2.309-73 п.2.9 черт.15",
+  "source": "СГАУ 2014 Рыжкова/Комаровская стр.21 рис.40",
+  "positive": [
+    {
+      "geometry": {
+        "cylindrical_faces": [
+          [
+            12.0,
+            0.0,
+            70.0,
+            5277.875658031199
+          ],
+          [
+            5.0,
+            0.0,
+            20.0,
+            628.318530718
+          ]
+        ],
+        "planar_faces": [
+          [
+            70.0,
+            70.0,
+            452.3893421169303
+          ],
+          [
+            0.0,
+            0.0,
+            373.84952577718553
+          ],
+          [
+            20.0,
+            20.0,
+            78.53981633974483
+          ]
+        ],
+        "volume_mm3": 30096.457621390673,
+        "boundary_mm": 30,
+        "outer_shape_continuous_across_boundary": true
+      },
+      "section": false,
+      "boundary_paper_x_mm": 115,
+      "boundary_mm": 30,
+      "width_mm": 0.22,
+      "roughness_witnesses": [
+        {
+          "interval_mm": [
+            0,
+            30
+          ],
+          "sign_anchor_paper_mm": [
+            75,
+            76
+          ],
+          "outer_face_x_mm": 10.0,
+          "value_um": "0,4",
+          "cap_mm": [
+            3.5000000592424634,
+            3.5046358209103343
+          ]
+        },
+        {
+          "interval_mm": [
+            30,
+            70
+          ],
+          "sign_anchor_paper_mm": [
+            150,
+            76
+          ],
+          "outer_face_x_mm": 47.5,
+          "value_um": "3,2",
+          "cap_mm": [
+            3.5000000592424634,
+            3.5000000592424634
+          ]
+        }
+      ],
+      "release_allowed": false
+    },
+    {
+      "geometry": {
+        "cylindrical_faces": [
+          [
+            12.0,
+            0.0,
+            70.0,
+            5277.875658031199
+          ],
+          [
+            5.0,
+            0.0,
+            20.0,
+            628.318530718
+          ]
+        ],
+        "planar_faces": [
+          [
+            70.0,
+            70.0,
+            452.3893421169303
+          ],
+          [
+            0.0,
+            0.0,
+            373.84952577718553
+          ],
+          [
+            20.0,
+            20.0,
+            78.53981633974483
+          ]
+        ],
+        "volume_mm3": 30096.457621390673,
+        "boundary_mm": 30,
+        "outer_shape_continuous_across_boundary": true
+      },
+      "section": true,
+      "boundary_paper_x_mm": 115,
+      "boundary_mm": 30,
+      "width_mm": 0.22,
+      "roughness_witnesses": [
+        {
+          "interval_mm": [
+            0,
+            30
+          ],
+          "sign_anchor_paper_mm": [
+            75,
+            76
+          ],
+          "outer_face_x_mm": 10.0,
+          "value_um": "0,4",
+          "cap_mm": [
+            3.5000000592424634,
+            3.5046358209103343
+          ]
+        },
+        {
+          "interval_mm": [
+            30,
+            70
+          ],
+          "sign_anchor_paper_mm": [
+            150,
+            76
+          ],
+          "outer_face_x_mm": 47.5,
+          "value_um": "3,2",
+          "cap_mm": [
+            3.5000000592424634,
+            3.5000000592424634
+          ]
+        }
+      ],
+      "release_allowed": false
+    }
+  ],
+  "negative_count": 45,
+  "negatives": [
+    {
+      "case": "view:swap_ra",
+      "rejected": true,
+      "reason": "Ra assigned to correct physical interval, not merely matching bag of text"
+    },
+    {
+      "case": "view:boundary_shift",
+      "rejected": true,
+      "reason": "addressed boundary: exact physical position, extent, continuous thin"
+    },
+    {
+      "case": "view:missing_boundary",
+      "rejected": true,
+      "reason": "addressed boundary: exact physical position, extent, continuous thin"
+    },
+    {
+      "case": "view:dashed_boundary",
+      "rejected": true,
+      "reason": "addressed boundary: exact physical position, extent, continuous thin"
+    },
+    {
+      "case": "view:thick_boundary",
+      "rejected": true,
+      "reason": "addressed boundary: exact physical position, extent, continuous thin"
+    },
+    {
+      "case": "view:missing_dim",
+      "rejected": true,
+      "reason": "boundary locating dimension"
+    },
+    {
+      "case": "view:missing_dim_text",
+      "rejected": true,
+      "reason": "boundary size shown 30"
+    },
+    {
+      "case": "view:wrong_dim_value",
+      "rejected": true,
+      "reason": "boundary size shown 30"
+    },
+    {
+      "case": "view:dim_wrong_end",
+      "rejected": true,
+      "reason": "boundary locating dimension"
+    },
+    {
+      "case": "view:wrong_dim_arrow",
+      "rejected": true,
+      "reason": "dimension arrow addresses"
+    },
+    {
+      "case": "view:misplaced_sign",
+      "rejected": true,
+      "reason": "roughness geometry / true contour address"
+    },
+    {
+      "case": "view:off_contour",
+      "rejected": true,
+      "reason": "roughness geometry / true contour address"
+    },
+    {
+      "case": "view:missing_sign",
+      "rejected": true,
+      "reason": "two addressed roughness inscriptions, no duplication"
+    },
+    {
+      "case": "view:missing_ra_text",
+      "rejected": true,
+      "reason": "two addressed roughness inscriptions, no duplication"
+    },
+    {
+      "case": "view:bad_symbol_stroke",
+      "rejected": true,
+      "reason": "roughness geometry / true contour address"
+    },
+    {
+      "case": "view:small_ra_font",
+      "rejected": true,
+      "reason": "physical roughness font cap"
+    },
+    {
+      "case": "view:extra_same_ra",
+      "rejected": true,
+      "reason": "two addressed roughness inscriptions, no duplication"
+    },
+    {
+      "case": "section:swap_ra",
+      "rejected": true,
+      "reason": "Ra assigned to correct physical interval, not merely matching bag of text"
+    },
+    {
+      "case": "section:boundary_shift",
+      "rejected": true,
+      "reason": "addressed boundary: exact physical position, extent, continuous thin"
+    },
+    {
+      "case": "section:missing_boundary",
+      "rejected": true,
+      "reason": "addressed boundary: exact physical position, extent, continuous thin"
+    },
+    {
+      "case": "section:dashed_boundary",
+      "rejected": true,
+      "reason": "addressed boundary: exact physical position, extent, continuous thin"
+    },
+    {
+      "case": "section:thick_boundary",
+      "rejected": true,
+      "reason": "addressed boundary: exact physical position, extent, continuous thin"
+    },
+    {
+      "case": "section:missing_dim",
+      "rejected": true,
+      "reason": "boundary locating dimension"
+    },
+    {
+      "case": "section:missing_dim_text",
+      "rejected": true,
+      "reason": "boundary size shown 30"
+    },
+    {
+      "case": "section:wrong_dim_value",
+      "rejected": true,
+      "reason": "boundary size shown 30"
+    },
+    {
+      "case": "section:dim_wrong_end",
+      "rejected": true,
+      "reason": "boundary locating dimension"
+    },
+    {
+      "case": "section:wrong_dim_arrow",
+      "rejected": true,
+      "reason": "dimension arrow addresses"
+    },
+    {
+      "case": "section:misplaced_sign",
+      "rejected": true,
+      "reason": "roughness geometry / true contour address"
+    },
+    {
+      "case": "section:off_contour",
+      "rejected": true,
+      "reason": "roughness geometry / true contour address"
+    },
+    {
+      "case": "section:missing_sign",
+      "rejected": true,
+      "reason": "two addressed roughness inscriptions, no duplication"
+    },
+    {
+      "case": "section:missing_ra_text",
+      "rejected": true,
+      "reason": "two addressed roughness inscriptions, no duplication"
+    },
+    {
+      "case": "section:bad_symbol_stroke",
+      "rejected": true,
+      "reason": "roughness geometry / true contour address"
+    },
+    {
+      "case": "section:small_ra_font",
+      "rejected": true,
+      "reason": "physical roughness font cap"
+    },
+    {
+      "case": "section:extra_same_ra",
+      "rejected": true,
+      "reason": "two addressed roughness inscriptions, no duplication"
+    },
+    {
+      "case": "section:cross_hatch",
+      "rejected": true,
+      "reason": "addressed boundary: exact physical position, extent, continuous thin"
+    },
+    {
+      "case": "section:partial_hatch_intrusion",
+      "rejected": true,
+      "reason": "boundary intrudes into hatched section"
+    },
+    {
+      "case": "section:missing_hatch",
+      "rejected": true,
+      "reason": "material hatch / bore void"
+    },
+    {
+      "case": "requirements:swapped_ra",
+      "rejected": true,
+      "reason": "authorial interval/value association"
+    },
+    {
+      "case": "requirements:shifted_boundary",
+      "rejected": true,
+      "reason": "fixture dimension authority"
+    },
+    {
+      "case": "requirements:wrong_face",
+      "rejected": true,
+      "reason": "authorial interval/value association"
+    },
+    {
+      "case": "requirements:release",
+      "rejected": true,
+      "reason": "fixture dimension authority"
+    },
+    {
+      "case": "requirements:tampered_metadata",
+      "rejected": true,
+      "reason": "exact authority hash"
+    },
+    {
+      "case": "STEP:wrong_length",
+      "rejected": true,
+      "reason": "unique continuous outer face / bore extent"
+    },
+    {
+      "case": "STEP:wrong_bore",
+      "rejected": true,
+      "reason": "unique continuous outer face / bore extent"
+    },
+    {
+      "case": "STEP:groove",
+      "rejected": true,
+      "reason": "unique continuous outer face / bore extent"
+    }
+  ],
+  "exact_pdf_repeat": true,
+  "step_sha256": "a089c2a87f911eaec18aeab59e486258b008b8dc05101916f6b5afff06606c54",
+  "pdf_sha256": {
+    "view": "4eb16027e1db476add9fa161ceaccbd770686a63dea3aa3f2067fc0cfa37e05b",
+    "section": "a4ebb0f66338df638e3be7348489fcd2ab40677ef3502eb8bd969ec8797934b8"
+  },
+  "requirements_sha256": "0e26fef84bff36464bd692da828e4b9d1441215768cb56450e23270bdfac4c8b",
+  "release_allowed": false
+}

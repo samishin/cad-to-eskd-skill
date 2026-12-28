@@ -5673,7 +5673,7 @@
     },
     {
       "id": "СПУРВ.0132",
-      "pdf_sha256": "efc921144dff59600cb021964dd11e005f9dc6554e9738a16856d71fca116a13",
+      "pdf_sha256": "88b5a461e14c36e3c5a062a6663c2fe3acfd087ced6120097dca14f866d82d73",
       "labels": [
         {
           "page": 1,
@@ -10019,12 +10019,67 @@
           "scope": "physical embedded glyph outline from text trace; selected local letter raster ink separately; numerical screen threshold is internal, not ЕСКД tolerance"
         }
       ]
+    },
+    {
+      "id": "СПУРВ.0216",
+      "pdf_sha256": "07d6287cc24ad6873ac749a5b8e917d942f46bf959ee7340f746ea007b8b7707",
+      "labels": []
+    },
+    {
+      "id": "СПУРВ.0217",
+      "pdf_sha256": "087d04227ac77561163a89cdf607aeaa5760c1b5397e21bb7e620676fbcc2325",
+      "labels": [
+        {
+          "page": 1,
+          "label": "А-А",
+          "bbox_mm": [
+            188.557,
+            271.45,
+            203.442,
+            280.944
+          ],
+          "letter_dark_pixels": [
+            1273,
+            1290
+          ],
+          "selected_letter_ink_visible": true,
+          "label_outline_h_mm": 7.013907403488539,
+          "median_dimension_digit_outline_h_mm": 3.5000000592424634,
+          "dimension_samples": 6,
+          "ratio": 2.003973509933775,
+          "classification": "selected_ratio_screen_ok",
+          "table_reference_witness": null,
+          "scope": "physical embedded glyph outline from text trace; selected local letter raster ink separately; numerical screen threshold is internal, not ЕСКД tolerance"
+        },
+        {
+          "page": 1,
+          "label": "Б-Б",
+          "bbox_mm": [
+            422.044,
+            125.45,
+            435.958,
+            134.944
+          ],
+          "letter_dark_pixels": [
+            1323,
+            1340
+          ],
+          "selected_letter_ink_visible": true,
+          "label_outline_h_mm": 6.9768213101455725,
+          "median_dimension_digit_outline_h_mm": 3.5000000592424634,
+          "dimension_samples": 6,
+          "ratio": 1.9933774834437086,
+          "classification": "selected_ratio_screen_ok",
+          "table_reference_witness": null,
+          "scope": "physical embedded glyph outline from text trace; selected local letter raster ink separately; numerical screen threshold is internal, not ЕСКД tolerance"
+        }
+      ]
     }
   ],
   "counts": {
     "unknown_embedded_metrics_or_sample": 45,
     "requires_font_review": 2,
-    "selected_ratio_screen_ok": 328,
+    "selected_ratio_screen_ok": 330,
     "confirmed_table_reference_not_image_label": 15
   }
 }

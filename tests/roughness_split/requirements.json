@@ -1,0 +1,13 @@
+{
+  "purpose": "educational inspection fixture; not production drawing",
+  "part": "civilian laboratory sleeve with blind bore",
+  "outer": {"address":"outer-cylinder-unique-face", "axis":"+X", "diameter_mm":24, "interval_mm":[0,70]},
+  "bore": {"diameter_mm":10, "depth_mm":20},
+  "roughness_intervals": [
+    {"face":"outer-cylinder-unique-face","x_mm":[0,30],"parameter":"Ra","value_um":"0,4"},
+    {"face":"outer-cylinder-unique-face","x_mm":[30,70],"parameter":"Ra","value_um":"3,2"}
+  ],
+  "boundary_from_left_end_mm":30,
+  "scale":2,
+  "release_allowed":false
+}

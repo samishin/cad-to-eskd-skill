@@ -40,12 +40,55 @@ def center_segments(a,b,*,anchors=(),solid=False,long=8.,gap=1.5,short=1.2):
                 add(x,z);x=z
     return [((a[0]+u*ux,a[1]+u*uy),(a[0]+v*ux,a[1]+v*uy)) for u,v in spans]
 
-def draw_center(sheet,a,b,*,anchors=(),solid=False,width=.2):
+def center_segments_with_breaks(a,b,*,anchors=(),solid=False,width=.2,break_boxes=(),clearance=.2):
+    """Clip the exact precomputed axis strokes to explicit dimension-label boxes.
+
+    Coordinates are paper millimetres. Caller owns the independently measured
+    label boxes; this function is not collision detection or OCR. Reject a gap
+    that reaches a required center or the outer axis ends: relocate the label.
+    Clearance is an engineering layout margin, not a normative numeric value.
+    """
+    a,b=tuple(a),tuple(b);anchors=tuple(anchors);dx=b[0]-a[0];dy=b[1]-a[1]
+    L=hypot(dx,dy)
+    strokes=center_segments(a,b,anchors=anchors,solid=solid)
+    if not all(isfinite(x) for x in (width,clearance)) or width<=0 or clearance<0:raise ValueError('Некорректный зазор.')
+    ux,uy=dx/L,dy/L;pad=width/2+clearance
+    def at(t):return a[0]+t*ux,a[1]+t*uy
+    def position(p):return (p[0]-a[0])*ux+(p[1]-a[1])*uy
+    intervals=[]
+    for box in break_boxes:
+        if len(box)!=4 or not all(isfinite(v) for v in box) or not(box[0]<box[2] and box[1]<box[3]):raise ValueError('Некорректная зона надписи.')
+        lo,hi=0.,L
+        for o,u,m,M in zip(a,(ux,uy),box[:2],box[2:]):
+            m-=pad;M+=pad
+            if abs(u)<1e-12:
+                if not m<=o<=M:lo,hi=1.,0.;break
+            else:
+                x,y=sorted(((m-o)/u,(M-o)/u));lo=max(lo,x);hi=min(hi,y)
+            if hi<lo:break
+        if hi<lo:continue
+        if lo<=1e-8 or hi>=L-1e-8:raise ValueError('Перенесите надпись: разрыв достигает конца оси.')
+        if any(lo-1.0<=position(p)<=hi+1.0 for p in anchors):raise ValueError('Перенесите надпись: разрыв уничтожает обязательное пересечение.')
+        intervals.append((lo,hi))
+    out=[]
+    for p,q in strokes:
+        segs=[(position(p),position(q))]
+        for lo,hi in intervals:
+            cut=[]
+            for x,y in segs:
+                if y<=lo or x>=hi:cut.append((x,y));continue
+                if x<lo:cut.append((x,lo))
+                if y>hi:cut.append((hi,y))
+            segs=cut
+        out.extend((at(x),at(y)) for x,y in segs if y-x>1e-7)
+    return out
+
+def draw_center(sheet,a,b,*,anchors=(),solid=False,width=.2,break_boxes=()):
     # Explicit vector strokes, no uncontrolled PDF dash phase.
     sheet.c.saveState()
     try:
         sheet.c.setDash()
-        for p,q in center_segments(a,b,anchors=anchors,solid=solid):sheet.line(p,q,width)
+        for p,q in (center_segments_with_breaks(a,b,anchors=anchors,solid=solid,width=width,break_boxes=break_boxes) if break_boxes else center_segments(a,b,anchors=anchors,solid=solid)):sheet.line(p,q,width)
     finally:sheet.c.restoreState()
 
 def check_cross(page,xy,*,solid=False,radius=2.0):

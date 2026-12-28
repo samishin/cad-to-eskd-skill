@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0216",
+  "name": "Опора измерительная",
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "revision": "01",
+  "authority": "Авторское учебное задание. Номиналы определены CAD, требования назначены для примера отдельно; производственная КД не утверждена.",
+  "manufacturing_release_allowed": false,
+  "flange": {"diameter":90,"height":12,"nominal_deviation_mm":0.2,"lower_edge_chamfer":[1,45],"upper_edge_chamfer":[1,45]},
+  "boss":{"diameter":48,"total_height":50,"nominal_deviation_mm":0.2,"outer_top_chamfer":[2,45]},
+  "through_bore":{"diameter":20,"deviation_mm":0.05,"Ra":1.6},
+  "upper_counterbore":{"diameter":28,"depth":10,"deviation_mm":0.1,"entrance_chamfer":[1,45],"Ra":3.2},
+  "lower_counterbore":{"diameter":32,"depth":6,"deviation_mm":0.1,"Ra":3.2},
+  "underside_pockets":{"quantity":2,"center_x_mm":[-34,34],"center_y_mm":0,"length_x":14,"width_y":18,"corner_radius":3,"depth":5,"deviation_mm":0.1,"floor_Ra":3.2},
+  "chamfer_deviation_mm":0.1,"chamfer_angle_deviation_deg":1,"general_Ra":6.3,
+  "general_scope":"Все поверхности, кроме явно адресованных цилиндрических стенок отверстия, двух расточек и дна двух нижних карманов.",
+  "organization_confirmed":false,"mass_confirmed":false,"no_release":true
+}
