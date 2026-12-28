@@ -1,3 +1,4 @@
+from terminal_tick import draw_tick
 from geometry import *
 from sheet_style import S,U,CAP
 from paper_form1_layout import form1
@@ -45,8 +46,9 @@ def mark_oblique(s,c,th,label,lab_pts,m=None):
  e=(math.sin(math.radians(th)),math.cos(math.radians(th)));d=(-math.cos(math.radians(th)),math.sin(math.radians(th)))
  if m=='reverse_B' and th==30:d=(-d[0],-d[1])
  for sg,lp in zip((-1,1),lab_pts):
-  x,y=(c[0]+18*sg*e[0],c[1]+18*sg*e[1])
-  s.line((x-5*e[0],y-5*e[1]),(x+5*e[0],y+5*e[1]),.8)
+  dist=18 if m in ('terminal_old','relocation_missing_shift') else 19
+  x,y=(c[0]+dist*sg*e[0],c[1]+dist*sg*e[1])
+  draw_tick(s,(x,y),(sg*e[0],sg*e[1]),5,m,width=.8,first_vector=(-e[0],-e[1]))
   s.line((x-13*d[0],y-13*d[1]),(x,y),.30);bigarrow(s,x,y,*d);s.text(*lp,label,7)
 def aligned(s,q,r,offset,label):
  L=math.dist(q,r);u=((r[0]-q[0])/L,(r[1]-q[1])/L);n=(-u[1],u[0])
@@ -81,8 +83,10 @@ def render(step,pdf,m=None):
  for fn in (A,):
   x,y=fn((0,0));s.center((x-34,y),(x+34,y),anchors=[(x,y)]);s.center((x,y-34),(x,y+34),anchors=[(x,y)])
  # Actual normal plane A-A through straight 1.
- for yy in (122,158):
-  s.line((430,yy-5),(430,yy+5),.8);s.line((443,yy),(430,yy),.30);bigarrow(s,430,yy,-1,0);s.text(451,yy+2,'А',7)
+ for yy0,sg in ((122,-1),(158,1)):
+  yy=yy0 if m in ('terminal_old','relocation_missing_shift') else yy0+sg
+  xx=431 if m=='relocation_wrong_station' and sg==-1 else 430
+  draw_tick(s,(xx,yy),(0,sg),5,m,first=(sg==-1),width=.8,first_vector=(0,-1));s.line((xx+13,yy),(xx,yy),.30);bigarrow(s,xx,yy,-1,0);s.text(451,yy0+2,'А',7)
  oB=D((79,18*(1-math.sqrt(3)/2)));oC=D((p4[0]+7.5,p4[1]+15*math.sqrt(3)/2))
  mark_oblique(s,oB,30,'Б' if m=='wrong_section_label' else 'А',[(247,105),(283,174)],m)
  mark_oblique(s,oC,60,'А',[(264,72),(312,103)],m)

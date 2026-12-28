@@ -1,0 +1,377 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0357",
+  "drawing_designation": "СПУРВ.0357 СБ",
+  "name": "Панель декоративного интерьерного учебного стенда",
+  "revision": "SOURCE-PLAN-01",
+  "authority": {
+    "type": "authorial_synthetic_nominal_geometry_and_contact_only",
+    "status": "proposed_source_only_not_model_verified",
+    "scope": "Оригинальный наземный гражданский демонстратор декоративной оболочки. Не реальная деталь самолёта, ни к какому летательному аппарату не привязан, не предназначен для установки, расчета нагрузки, требований пожарной/авиационной безопасности."
+  },
+  "manufacturing_release_allowed": false,
+  "units": "mm",
+  "parts": [
+    {
+      "position": 1,
+      "definition_id": "D1_PANEL",
+      "occurrence_id": "O1_PANEL",
+      "designation": "СПУРВ.0357.001",
+      "name": "Оболочка декоративная",
+      "quantity": 1
+    },
+    {
+      "position": 2,
+      "definition_id": "D2_RAIL",
+      "occurrence_id": "O2_RAIL",
+      "designation": "СПУРВ.0357.002",
+      "name": "Планка демонстрационная",
+      "quantity": 1
+    }
+  ],
+  "shell": {
+    "local_axes": "X extrusion; YZ analytic midsurface cross section; all tangent angles measured from +Y toward +Z",
+    "x_extent": [
+      0,
+      150
+    ],
+    "normal_thickness_nominal": 2,
+    "offset_method": "two exact regular planar parallel curves ±1, normal closure at both free endpoints, extruded along X; no self-intersection allowed",
+    "main_curve": [
+      {
+        "id": "S1",
+        "type": "circle_arc",
+        "start_yz": [
+          0,
+          0
+        ],
+        "end_yz": [
+          21.458794303666345,
+          2.825103865291858
+        ],
+        "center_yz": [
+          17.101007166283434,
+          -46.98463103929542
+        ],
+        "mid_radius": 50,
+        "tangent_begin_deg": 20,
+        "tangent_end_deg": -5,
+        "physical_radius_pair": [
+          49,
+          51
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "circle_arc",
+        "start_yz": [
+          21.458794303666345,
+          2.825103865291858
+        ],
+        "end_yz": [
+          48.29579582310965,
+          -4.365849019115785
+        ],
+        "center_yz": [
+          14.486334883853692,
+          -76.87047198204777
+        ],
+        "mid_radius": 80,
+        "tangent_begin_deg": -5,
+        "tangent_end_deg": -25,
+        "physical_radius_pair": [
+          79,
+          81
+        ]
+      }
+    ],
+    "left_outward_curve_traversed_reverse_from_main_start": [
+      {
+        "id": "L1",
+        "type": "circle_arc",
+        "start_yz": [
+          0,
+          0
+        ],
+        "end_yz": [
+          -3.289899283371657,
+          -4.698463103929542
+        ],
+        "center_yz": [
+          1.7101007166283433,
+          -4.698463103929543
+        ],
+        "mid_radius": 5,
+        "tangent_begin_deg": 200,
+        "tangent_end_deg": 270,
+        "physical_radius_pair": [
+          4,
+          6
+        ]
+      },
+      {
+        "id": "L2",
+        "type": "line",
+        "start_yz": [
+          -3.289899283371657,
+          -4.698463103929542
+        ],
+        "end_yz": [
+          -3.289899283371657,
+          -12.69846310392954
+        ],
+        "mid_length": 8
+      }
+    ],
+    "right_outward_curve": [
+      {
+        "id": "R1",
+        "type": "circle_arc",
+        "start_yz": [
+          48.29579582310965,
+          -4.365849019115785
+        ],
+        "end_yz": [
+          51.76008625266545,
+          -9.803695741335684
+        ],
+        "center_yz": [
+          45.76008625266545,
+          -9.803695741335684
+        ],
+        "mid_radius": 6,
+        "tangent_begin_deg": -25,
+        "tangent_end_deg": -90,
+        "physical_radius_pair": [
+          5,
+          7
+        ]
+      },
+      {
+        "id": "R2",
+        "type": "line",
+        "start_yz": [
+          51.76008625266545,
+          -9.803695741335684
+        ],
+        "end_yz": [
+          51.76008625266545,
+          -21.803695741335684
+        ],
+        "mid_length": 12
+      },
+      {
+        "id": "R3",
+        "type": "circle_arc",
+        "start_yz": [
+          51.76008625266545,
+          -21.803695741335684
+        ],
+        "end_yz": [
+          48.76008625266545,
+          -24.803695741335684
+        ],
+        "center_yz": [
+          48.76008625266545,
+          -21.803695741335684
+        ],
+        "mid_radius": 3,
+        "tangent_begin_deg": -90,
+        "tangent_end_deg": -180,
+        "physical_radius_pair": [
+          2,
+          4
+        ]
+      },
+      {
+        "id": "R4",
+        "type": "line",
+        "start_yz": [
+          48.76008625266545,
+          -24.803695741335684
+        ],
+        "end_yz": [
+          42.76008625266545,
+          -24.803695741335684
+        ],
+        "mid_length": 6
+      }
+    ],
+    "full_mid_curve_path": "reverse left L2,L1 then S1,S2,R1,R2,R3,R4; normal thickness pair; open ends, no holes/cuts/through windows",
+    "expected_analytic_observations": {
+      "mid_curve_length_mm": 93.36970912698112,
+      "section_area_mm2": 186.73941825396224,
+      "volume_mm3": 28010.912738094336,
+      "circle_pair_radii_mm": [
+        [
+          49,
+          51
+        ],
+        [
+          79,
+          81
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "minimum_mid_radius": 3
+    }
+  },
+  "rail": {
+    "x_extent": [
+      20,
+      130
+    ],
+    "type": "authorial_annular_sector_no_fasteners",
+    "center_yz": [
+      14.486334883853692,
+      -76.87047198204777
+    ],
+    "radial_sector_angle_deg_from_positive_Y": [
+      71,
+      78
+    ],
+    "inner_radius": 75,
+    "outer_radius": 79,
+    "width_angle_deg": 7,
+    "volume_mm3": 4139.222854029752,
+    "intended_nominal_contact": {
+      "with_shell": "S2 inner surface",
+      "contact_radius": 79,
+      "contact_angles_deg": [
+        71,
+        78
+      ],
+      "contact_x": [
+        20,
+        130
+      ],
+      "contact_area_mm2": 1061.6837839881507,
+      "positive_volume_intersection_mm3": 0
+    },
+    "load_bearing": false,
+    "attachment_method": null,
+    "material": null,
+    "fixing_force": null
+  },
+  "assembly": {
+    "occurrences": 2,
+    "definitions": 2,
+    "transforms": {
+      "O1_PANEL": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "O2_RAIL": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    "geometry_is_already_in_common_coordinates": true,
+    "positive_volume_intersection_mm3": 0,
+    "total_analytic_volume_mm3": 32150.135592124087
+  },
+  "section_loci": [
+    {
+      "id": "А-А",
+      "plane": "x=10",
+      "expected": "shell only, full unequal arc return profiles; no rail in material cut but correctly include visible outlines behind section if full cut"
+    },
+    {
+      "id": "Б-Б",
+      "plane": "x=75",
+      "expected": "shell and separate rail with exact nominal curved contact, distinct hatching"
+    },
+    {
+      "id": "optional_В-В",
+      "plane": "x=140",
+      "expected": "shell only; differently addressed exit beyond rail; if needed use a longitudinal view/cut to prove finite rail instead of redundant section"
+    }
+  ],
+  "separate_specification": {
+    "document": "СПУРВ.0357",
+    "documentation": [
+      "СПУРВ.0357 СБ"
+    ],
+    "part_positions": [
+      1,
+      2
+    ],
+    "counts": [
+      1,
+      1
+    ],
+    "detail_drawings_included": false,
+    "status": "planned_Form2_not_generated"
+  },
+  "unverified_requirements": {
+    "material": null,
+    "mass": null,
+    "surface_texture": null,
+    "tolerances": null,
+    "coating": null,
+    "forming": null,
+    "flat_pattern": null,
+    "joining": null,
+    "actual_vehicle_or_aircraft_application": null,
+    "flammability": null,
+    "load": null,
+    "strength": null
+  },
+  "release_blockers": [
+    "Proposed geometry only; no actual CAD/STEP, PDF or specification, no acceptance tests.",
+    "Nominal curved-contact area is not an approved attachment, load transfer, fit or safety claim. Joining method, clearances, fasteners, integrity and end-use unspecified.",
+    "No real aircraft part, certification, material, fireworthiness, loads, environment, damage tolerance or maintenance requirement. Do not copy aircraft-specific dimensions.",
+    "No detail release, native KOMPAS/CDW, physical print, full normative review or manufacturing approval."
+  ]
+}

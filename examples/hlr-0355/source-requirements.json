@@ -1,0 +1,28 @@
+{
+  "designation": "СПУРВ.0355",
+  "revision": "01",
+  "name": "Крышка ребристая",
+  "profile": "civil_polymer_cover_drafted_open_rectangular_shell_three_asymmetric_wall_gussets_two_different_blind_bosses_one_designated_removed_material_seat",
+  "source": "Авторское учебное задание: номинальная условная геометрия открытой полимерной крышки, сравнительная проверка требований. Не производственное КД.",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "material_authority": {"family_intended": "полимер", "specific_grade": null, "state": null, "density": null, "mass": null, "shrinkage": null, "actual_material_verified": false},
+  "process_authority": {"intended_part_type": "формованная полимерная крышка, учебный сценарий", "forming_method_confirmed": false, "tooling": null, "shrinkage_compensation": null, "selected_surface_S1": "По отдельному учебному требованию с удалением слоя материала; конкретная операция, припуск, инструмент и режим не заданы."},
+  "shell": {"z_bottom": 0, "z_open": 24, "bottom_half_x": 60, "bottom_half_y": 40, "floor_thickness": 3, "wall_normal_thickness": 3, "face_draft_deg": 2},
+  "bosses": [
+    {"id":"BA", "center_xy":[-30,-15], "base_z":3, "top_z":18, "base_radius":8.5, "top_radius":7.5, "blind_bore_radius":4, "blind_bore_floor_z":7},
+    {"id":"BB", "center_xy":[25,16], "base_z":3, "top_z":15, "base_radius":7.5, "top_radius":6.5, "blind_bore_radius":3, "blind_bore_floor_z":9}
+  ],
+  "ribs": [
+    {"id":"R1", "wall":"x-", "fixed_other_axis_center":-2, "thickness":2.4, "floor_tip":-8, "wall_top_z":15},
+    {"id":"R2", "wall":"x+", "fixed_other_axis_center":-18, "thickness":2.8, "floor_tip":18, "wall_top_z":13},
+    {"id":"R3", "wall":"y+", "fixed_other_axis_center":-20, "thickness":2, "floor_tip":12, "wall_top_z":11}
+  ],
+  "explicit_educational_requirements": [
+    {"id":"DIM_S1_HEIGHT", "geometry_address":"S1=BA top annular planar face z18, relative to bottom external face z0", "nominal_mm":18, "upper_mm":0.1, "lower_mm":-0.1, "authority":"Авторское учебное задание; не функциональный расчёт и не поле посадки"},
+    {"id":"RA_S1", "geometry_address":"S1=BA top annular face z18; radius between 4 and 7.5 mm, open boundary circles excluded", "Ra_um_max":3.2, "material_removal_required":true, "authority":"Авторское учебное задание; не получено из CAD, не подтверждение достижимости"}
+  ],
+  "measurement_context": {"standard":"ГОСТ 25349-88", "reference_temperature_c":20, "reference_relative_humidity_percent":50, "stabilization_if_injection_or_pressing_h_min":16, "actual_measurement_done":false, "method_confirmed":false, "note":"Условия привязаны к стандарту; выдержка применяется при подтверждённом литье под давлением или прессовании, если не оговорено отдельно. Не объявлять испытанным."},
+  "unresolved": ["Конкретная марка/состояние полимера и его стандартизованное обозначение", "Технология формообразования и стадия обработки", "Достижимость выбранной локальной шероховатости", "Функциональные посадки и базы", "Остальные предельные отклонения и общие допуски", "Условия, методика и средства измерений", "Припуск, усадка, стеновые радиусы и технологические ограничения", "Подписи, согласование, организация и допуск КД"],
+  "general_tolerance": null
+}

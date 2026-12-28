@@ -60,7 +60,11 @@ def sample_points(edges,fn):
 def dist(p,a,b):
  dx,dy=b[0]-a[0],b[1]-a[1];r=dx*dx+dy*dy;t=max(0,min(1,((p[0]-a[0])*dx+(p[1]-a[1])*dy)/r)) if r else 0
  return math.hypot(p[0]-a[0]-t*dx,p[1]-a[1]-t*dy)
+from terminal_tick import audit_pdf
+from depth_text_gate import audit_depth_text
 def check_pdf(path,s,geo):
+ audit_pdf(path,"0064")
+ audit_depth_text(path)
  from datum_orientation_gate import check as check_planar_datum
  datum_orientation=check_planar_datum(path,420,267,'А',8)
  from pdf_roughness_witness import check_general_finish
@@ -76,7 +80,7 @@ def check_pdf(path,s,geo):
   for token in ('120±0,2','70±0,2','24±0,1','А-А','Б-Б','В(1:1)','4отв.3–6сквозные','0,05А','Ra6,3','Цековкаместа1состороныглавноговида.','Цековкаместа2состоронывидаВ.','Ra1,6нанижнейплоскостиА.','Допускпараллельностиотноситсякверхнейплоскости.','Углыуказанныхфасок±1°','Учебноезадание.Недляпроизводства.'):
    assert token in norm,token
   # Each label lives in its own region; global presence of both H7/H8 is insufficient.
-  ref=[('⌀20H7(+0,021)',(367,136,417,146)),('⌀20H8(+0,033)',(486,51,537,61)),('⌀32+0,2',(355,40,430,50)),('⌀32+0,2',(474,149,550,159)),('4±0,1',(312,75,322,87)),('6±0,1',(572,110,582,127)),('Ra0,8',(402,91,414,109)),('Ra1,6',(490,90,502,106)),('0,5±0,1×45°',(350,159,382,169)),('0,5±0,1×45°',(550,51,576,61)),('⌀7+0,1',(344,199,369,208.5))]
+  ref=[('⌀20H7(+0,021)',(367,136,417,146)),('⌀20H8(+0,033)',(486,51,537,61)),('⌀32+0,2',(355,40,430,50)),('⌀32+0,2',(474,149,550,159)),('4±0,1',(312,62,322,75)),('6±0,1',(572,110,582,127)),('Ra0,8',(402,91,414,109)),('Ra1,6',(490,90,502,106)),('0,5±0,1×45°',(350,159,382,169)),('0,5±0,1×45°',(550,51,576,61)),('⌀7+0,1',(344,199,369,208.5))]
   for token,box in ref:
    val=text(box)
    assert (val==token if token.startswith('⌀') else token in val),(token,val)
@@ -141,6 +145,7 @@ def check_pdf(path,s,geo):
     end=(q[0]+2*v[0]/m,q[1]+2*v[1]/m)
     assert exact(t,end,thin),('dimension extension origin',t,end)
    arrow_at(a,(a[0]-b[0],a[1]-b[1]));arrow_at(b,(b[0]-a[0],b[1]-a[1]))
+  assert exact((321,77),(321,62),thin),'actual contiguous dimension continuation for 4±0,1'
   # Mounting dimension deliberately short with arrows outside.
   assert exact((344,207.5),(368,207.5),thin)
   arrow_at((349,207.5),(1,0));arrow_at((363,207.5),(-1,0))

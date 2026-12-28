@@ -3,3 +3,362 @@ PROFILES={'civil_split_ring_unequal_ears_coaxial_transverse_counterbore_and_blin
 SHARED_HELPERS={'section_geometry': '652b2a7a093be9d7f3356844827979f33e12c378dd17d65915a928a7699c15d6', 'centerlines': '205a2e032dfc554440c58c0e72c198395c62a3d47f985867a40c0d5c2ad1230e', 'assembly_intake': 'b60a74b1c0cfca1887e4aa3f4906aae7922ea9d509cac622d50817e2b617e47b', 'pdf_form1_aux_gate': 'e08067e182d69cffade5f06a0f7a28a3c5532255af86b906c943495b1a287500', 'shared_spec_form2': '0230c3c716be119d040ccdce0d9937348a1a189083d79e7bfbd98f7721596b7e', 'pdf_glyph_collision_screen': 'fbedb84c3060b3558da1b186e8242230c23c521e739b80c47e02e9e844576c3d', 'pdf_paper_line_width_screen': 'e9f76e6826dfdd31403113f8a449f9f0f79033c63c4594e6268c2395ccf5225a', 'pdf_page_geometry': '6390e431b03097b482d853881c474b0be5e36464cc911d3d5439d0ca8ba8a0d0', 'form1_mass': '97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af', 'form1_layout': 'fe56e704a33717bacd8ba05646cc8bfe40c4a6bd9e7994358058bad0e0ab95c5', 'roughness_symbol': '96b4dda746b03648ddc13ad4463865bcaea30c1cceb6295f9472e57287747d61', 'assembly_sheet': 'cba5ae9332a545da51299d3928fdc015f7dc465c0aa329ceca7050eb9a5f8a38'}
 PENDING={}
 ACTIVE_PROFILES={k:v for k,v in PROFILES.items() if v["status"]=="FINAL_AUTHOR_ARCHIVE"}
+
+# WIP exact terminal transitions, old author records above retained.
+PROFILES.update({'civil_split_ring_unequal_ears_coaxial_transverse_counterbore_and_blind_hole': {'sid': '0334',
+                                                                                 'category': 'bushings',
+                                                                                 'dispatch': 'MODEL_PDF_TRI_LOCAL',
+                                                                                 'status': 'FINAL_AUTHOR_ARCHIVE',
+                                                                                 'archive_sha256': 'bd719deb98cb2e3b976fcea14085eb7e10e5c7d96a798e3ae565ad24524bae21',
+                                                                                 'archive_leaf_prefix': 'hlr-0334/',
+                                                                                 'passport_sha256': '4f72635092c04e1bf5a875702fb884544d89583a0ed580a9c1da2790b8725acf',
+                                                                                 'report_sha256': '5b56d764215034d9be88e7bfd51d0491d0521017fab6afbfe9359f10c6a517b7',
+                                                                                 'raw_requirements_sha256': '3fe82acff44777a6510b549b3ad32ec5be9d632516e62d0ea744779f37de177c',
+                                                                                 'revision': '01',
+                                                                                 'authority_schema': 'STRUCTURED_RAW',
+                                                                                 'linked_files_observed': {},
+                                                                                 'files': {'examples/hlr-0334/README.md': '1886c17c6c676ff2eb80d04d46e0c0ba9826341d84bda3251a6717266fc51040',
+                                                                                           'examples/hlr-0334/SHA256SUMS': '8bc9a386c2c77121fcfeada1c2420befc69984f4ab2ddefb6b3a9f3c94424bb8',
+                                                                                           'examples/hlr-0334/SPURV-0334.pdf': '767de91bbbf4308dfd95c346e023c6448c882b48ad91d7b4153edbc321787881',
+                                                                                           'examples/hlr-0334/SPURV-0334.step': '1738e0a12243c9402cf88b1726ebee9c7bc270118a4fc7e49c510f3ba300d55b',
+                                                                                           'examples/hlr-0334/analytic_plan.py': '616a61422a6f5396e2b9dc49300e6477ffb2f9f274ef8c81513008c0475a1764',
+                                                                                           'examples/hlr-0334/assembly_sheet.py': '49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94',
+                                                                                           'examples/hlr-0334/auxiliary_check.py': '7cd9c846f95d643c40a5b78e5f07cfda32a83cb37f46738ea99386935d4e601f',
+                                                                                           'examples/hlr-0334/centerlines.py': 'b83163961a805af6851283f8469455202c2ba0094a43ae919a4955f7c01a5d8c',
+                                                                                           'examples/hlr-0334/check.py': '40345a805d1fd321fc0db923768328a2e08eeb0238f025d809756a87030767be',
+                                                                                           'examples/hlr-0334/corpus-passport.json': '4f72635092c04e1bf5a875702fb884544d89583a0ed580a9c1da2790b8725acf',
+                                                                                           'examples/hlr-0334/drawing.py': '00bcc95343855c48432c2cd8d12b846bc989d89561bb937aab4453da17cdf765',
+                                                                                           'examples/hlr-0334/form1_layout.py': '477e9c6c440f80390e20382860f23c63aa9449f279c791e907b3b3ab73a7139d',
+                                                                                           'examples/hlr-0334/form1_mass.py': '97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af',
+                                                                                           'examples/hlr-0334/geometry.py': '3249912b858c7d45482894bf2e3c7b793e1c9c509f669eb36c1af7faa690ff69',
+                                                                                           'examples/hlr-0334/glyph_audit.py': '6d94114d99e9fe1f9f4ab2e319a278ddee36641e190bbb18c5ffe2144d432b02',
+                                                                                           'examples/hlr-0334/normcheck.json': '5ed3f4673d5b8a5d32258515fe32012a437cea1b5d7747e34623c2e0f83d3e9f',
+                                                                                           'examples/hlr-0334/paper-width-screen.json': 'fc1866e0240b0a227121acdc0d1f3643471e036f48766e14b5ede24d2bf85b28',
+                                                                                           'examples/hlr-0334/paper_form1_layout.py': '18d9d42a1a29e0e3933c5e109d64442f913d8d5388d0abc918686a893532ae39',
+                                                                                           'examples/hlr-0334/pdf_page_geometry.py': '6390e431b03097b482d853881c474b0be5e36464cc911d3d5439d0ca8ba8a0d0',
+                                                                                           'examples/hlr-0334/plan.md': 'e3a5fd0b33cc51b2a9e1398d4a0f5df83ac5837011773c53ee54baac6c69b99d',
+                                                                                           'examples/hlr-0334/preview.png': 'dff5cf3f2874cbe841929cc66a6fba884668274e251770dadd26fd5ac22b7e8e',
+                                                                                           'examples/hlr-0334/profile.md': '0bfe4fab71a40ad8bd5f977234faf5164323c4e06dc51b2a9c5669ccf1a09b52',
+                                                                                           'examples/hlr-0334/registry-row.json': 'c390c4d2da348da6940c7ccc0c2ed29b52e2d88ff43e7372a16e4443d24a981e',
+                                                                                           'examples/hlr-0334/report.json': '5b56d764215034d9be88e7bfd51d0491d0521017fab6afbfe9359f10c6a517b7',
+                                                                                           'examples/hlr-0334/requirements.json': '3fe82acff44777a6510b549b3ad32ec5be9d632516e62d0ea744779f37de177c',
+                                                                                           'examples/hlr-0334/roughness_symbol.py': '96b4dda746b03648ddc13ad4463865bcaea30c1cceb6295f9472e57287747d61',
+                                                                                           'examples/hlr-0334/section_geometry.py': '652b2a7a093be9d7f3356844827979f33e12c378dd17d65915a928a7699c15d6',
+                                                                                           'examples/hlr-0334/sheet_style.py': 'db77be004a8fce738a10f44bc40703cd400087c0afbefe4cd421087d88a446fa',
+                                                                                           'examples/hlr-0334/terminal-proof.json': 'eb0ee05c324fa93908499882ee6b409273643444ab7c768f0e3c932dbeded860',
+                                                                                           'examples/hlr-0334/terminal_tick.py': '104c850412191a82da62f4a82e730215beb8ed7c7c71dbda63be038b1771501f'},
+                                                                                 'passport': {'designation': 'СПУРВ.0334',
+                                                                                              'revision': '01',
+                                                                                              'profile': 'civil_split_ring_unequal_ears_coaxial_transverse_counterbore_and_blind_hole',
+                                                                                              'step_sha256': '1738e0a12243c9402cf88b1726ebee9c7bc270118a4fc7e49c510f3ba300d55b',
+                                                                                              'pdf_sha256': '767de91bbbf4308dfd95c346e023c6448c882b48ad91d7b4153edbc321787881',
+                                                                                              'profile_requirements_sha256': '3fe82acff44777a6510b549b3ad32ec5be9d632516e62d0ea744779f37de177c',
+                                                                                              'manufacturing_release_allowed': False,
+                                                                                              'release_blockers': ['Учебное '
+                                                                                                                   'авторское '
+                                                                                                                   'номинальное '
+                                                                                                                   'задание, '
+                                                                                                                   'не '
+                                                                                                                   'выпуск '
+                                                                                                                   'КД',
+                                                                                                                   'Не '
+                                                                                                                   'утверждены '
+                                                                                                                   'материал, '
+                                                                                                                   'Ra, '
+                                                                                                                   'допуски '
+                                                                                                                   'и '
+                                                                                                                   'технология',
+                                                                                                                   'Не '
+                                                                                                                   'установлены '
+                                                                                                                   'назначение, '
+                                                                                                                   'нагрузки, '
+                                                                                                                   'упругость, '
+                                                                                                                   'удержание, '
+                                                                                                                   'работоспособность',
+                                                                                                                   'Не '
+                                                                                                                   'подтверждены '
+                                                                                                                   'технологическое '
+                                                                                                                   'изготовление, '
+                                                                                                                   'контроль, '
+                                                                                                                   'полный '
+                                                                                                                   'независимый '
+                                                                                                                   'нормоконтроль '
+                                                                                                                   'и '
+                                                                                                                   'нативный '
+                                                                                                                   'КОМПАС/CDW'],
+                                                                                              'terminal_correction_sha256': 'eb0ee05c324fa93908499882ee6b409273643444ab7c768f0e3c932dbeded860',
+                                                                                              'terminal_correction_scope': 'selected '
+                                                                                                                           'physically '
+                                                                                                                           'verified '
+                                                                                                                           'cut-terminal '
+                                                                                                                           'length '
+                                                                                                                           'and '
+                                                                                                                           'end '
+                                                                                                                           'offset '
+                                                                                                                           'only',
+                                                                                              'terminal_strict_profile_report_sha256': '5b56d764215034d9be88e7bfd51d0491d0521017fab6afbfe9359f10c6a517b7',
+                                                                                              'terminal_new_negative_count': 11,
+                                                                                              'terminal_existing_negative_count': 53,
+                                                                                              'terminal_exact_pdf_replay': True,
+                                                                                              'terminal_preexisting_glyph_review': []},
+                                                                                 'negative_count_observed': 53,
+                                                                                 'additional_physical_negative_counts': {},
+                                                                                 'linked_sha256': {},
+                                                                                 'field26_width_mode': 'digital',
+                                                                                 'shared_resolution': 'exact_author_leaf_first_with_bound_import_finder',
+                                                                                 'shared_root_overrides': [],
+                                                                                 'author_manifest_validation': {'SHA256SUMS': 27},
+                                                                                 'external_verification_files': {},
+                                                                                 'author_external_helpers': {}},
+ 'civil_discrete_reassembled_stop_two_keyed_stations_one_bom_independent_XCAF_states': {'sid': '0348',
+                                                                                        'category': 'assemblies',
+                                                                                        'dispatch': 'ASSEMBLY_TWO_STATIC_STATES',
+                                                                                        'status': 'FINAL_AUTHOR_ARCHIVE',
+                                                                                        'archive_sha256': '8893cd1f6c1a805ecce1c6eb619d04a8f06415b1b69168e3da1dd96b085648b7',
+                                                                                        'archive_leaf_prefix': 'hlr-0348/',
+                                                                                        'passport_sha256': 'a49d492877be557e1cfbafe80e114e924503141e0255df487aecb9b5edf12e84',
+                                                                                        'report_sha256': 'e34e07868e00abef7fdc0927697e91fe11bf2ab2df2ce508e152dfa20c43a6e3',
+                                                                                        'raw_requirements_sha256': 'b43c0fe892d5f877dc56f38aa784b280cd8e13e05c12e97fd5b58a8e2fd867e6',
+                                                                                        'revision': '01',
+                                                                                        'authority_schema': 'STRUCTURED_RAW',
+                                                                                        'linked_files_observed': {'alternate-B.step': '15c49d6272d8a279b41ec89afb02f539896fa831d3e51f12603bd5adaf70f92f',
+                                                                                                                  'specification.pdf': 'a1a6bd5bcb3eaa16c4bed5edd16f5f909cc23986a00ca01fa640093b3a8783ee',
+                                                                                                                  'occurrences.csv': 'ef5e52573fd260df70f2080065241b3bc369fc6304065c998a38fcc6d810ed24',
+                                                                                                                  'specification.csv': '8e0d97d8b6018c993544dbe0050e9f7ed09a5821e3cf5e54dee98fc2e203ef8f'},
+                                                                                        'files': {'examples/hlr-0348/PLAN.md': '00ae741df98f3cd4f50d4a5cd66df8abc21a0d04fedd465b0635807b43d3be8e',
+                                                                                                  'examples/hlr-0348/README.md': '09ebfce794910545d9614c2763caee4382324deb9cbc2ac5c50135cc606ddf3a',
+                                                                                                  'examples/hlr-0348/SHA256SUMS': '50bb2370b9ff5346436b9fee04eacb40d872ded980f1dc6d5d9ca4bb0ce05d6c',
+                                                                                                  'examples/hlr-0348/SPURV-0348.pdf': '630e278620cbd10baaea8115ffed432d12726e8b25c70b1a9d423aa5115c9a17',
+                                                                                                  'examples/hlr-0348/SPURV-0348.pdf.png': 'a44ead0b87457602e7c6b668960036c09bebdb833595892042b101fafb4681d0',
+                                                                                                  'examples/hlr-0348/SPURV-0348.step': 'f0c712f0e552cf140311e1126476d9e3a42fe6357c516ddf1567d2b402d652e2',
+                                                                                                  'examples/hlr-0348/alternate-B.step': '15c49d6272d8a279b41ec89afb02f539896fa831d3e51f12603bd5adaf70f92f',
+                                                                                                  'examples/hlr-0348/assembly_intake.py': 'b60a74b1c0cfca1887e4aa3f4906aae7922ea9d509cac622d50817e2b617e47b',
+                                                                                                  'examples/hlr-0348/assembly_sheet.py': '49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94',
+                                                                                                  'examples/hlr-0348/auxiliary_check.py': '7cd9c846f95d643c40a5b78e5f07cfda32a83cb37f46738ea99386935d4e601f',
+                                                                                                  'examples/hlr-0348/centerlines.py': 'c02f891ef1f183af5cac05f0ed59a77c552c004a690e4dee9b8c9357fdbd4c0b',
+                                                                                                  'examples/hlr-0348/check.py': 'a6aba42651e15c08a6767675bf0da24fb0989ef161f947f140f331f093348292',
+                                                                                                  'examples/hlr-0348/corpus-passport.json': 'a49d492877be557e1cfbafe80e114e924503141e0255df487aecb9b5edf12e84',
+                                                                                                  'examples/hlr-0348/drawing.py': 'ca1e57e2e364d248af2ac5aa188f45eb5881ce292fa38ae31c3d7bdb48551404',
+                                                                                                  'examples/hlr-0348/form1_layout.py': '477e9c6c440f80390e20382860f23c63aa9449f279c791e907b3b3ab73a7139d',
+                                                                                                  'examples/hlr-0348/form1_mass.py': '97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af',
+                                                                                                  'examples/hlr-0348/form2_layout.py': '0b45222af95b7a717a9793a1f36d00c0ef72ba761aae90f3e60b0d9d44c3980c',
+                                                                                                  'examples/hlr-0348/geometry.py': 'b4a743879b0dbcc520ddded6d4f098e68c9a8fc05e2d7a7fa07d77a01a57b5c1',
+                                                                                                  'examples/hlr-0348/glyph_audit.py': '6d94114d99e9fe1f9f4ab2e319a278ddee36641e190bbb18c5ffe2144d432b02',
+                                                                                                  'examples/hlr-0348/normcheck.json': 'a2a50127bce4ff9b00f9f38ebe4a837fe4f784a6ab10c27f2b480f43ffa14697',
+                                                                                                  'examples/hlr-0348/occurrences.csv': 'ef5e52573fd260df70f2080065241b3bc369fc6304065c998a38fcc6d810ed24',
+                                                                                                  'examples/hlr-0348/paper-width-screen.json': '839fa998b8e3834701e9c85385dd0c3396a2ae27afbede8d703f2d6e9abef913',
+                                                                                                  'examples/hlr-0348/paper_form1_layout.py': '18d9d42a1a29e0e3933c5e109d64442f913d8d5388d0abc918686a893532ae39',
+                                                                                                  'examples/hlr-0348/pdf_page_geometry.py': '6390e431b03097b482d853881c474b0be5e36464cc911d3d5439d0ca8ba8a0d0',
+                                                                                                  'examples/hlr-0348/profile.md': '7730db654ffd003f8f5f46494f0aded12aca38cb0f036a35400b5bf1583e3a6b',
+                                                                                                  'examples/hlr-0348/registry-row.json': '42e874a132194e3f9573658de6887056a24e255e2a39f25f7539f63bc93303c9',
+                                                                                                  'examples/hlr-0348/report.json': 'e34e07868e00abef7fdc0927697e91fe11bf2ab2df2ce508e152dfa20c43a6e3',
+                                                                                                  'examples/hlr-0348/requirements.json': 'b43c0fe892d5f877dc56f38aa784b280cd8e13e05c12e97fd5b58a8e2fd867e6',
+                                                                                                  'examples/hlr-0348/section_geometry.py': '652b2a7a093be9d7f3356844827979f33e12c378dd17d65915a928a7699c15d6',
+                                                                                                  'examples/hlr-0348/sheet_style.py': 'db77be004a8fce738a10f44bc40703cd400087c0afbefe4cd421087d88a446fa',
+                                                                                                  'examples/hlr-0348/source-manifest.json': '4013a258800cd27810c633f259b4792753b67f4c2fa160f6dc8bc1d997f6ad46',
+                                                                                                  'examples/hlr-0348/source-requirements.json': 'a141f1ffd23135fea02e0ccfbfd618273d5459e8ce57df97330fccce8bdcb64a',
+                                                                                                  'examples/hlr-0348/source-transition.json': '7c441f401d2e949fb6698bd74fe80c87435da53bddde0c0ac575f8701a7d0d84',
+                                                                                                  'examples/hlr-0348/specification.csv': '8e0d97d8b6018c993544dbe0050e9f7ed09a5821e3cf5e54dee98fc2e203ef8f',
+                                                                                                  'examples/hlr-0348/specification.pdf': 'a1a6bd5bcb3eaa16c4bed5edd16f5f909cc23986a00ca01fa640093b3a8783ee',
+                                                                                                  'examples/hlr-0348/specification.pdf.png': 'b86d8a211402aceb64cec821700634b578a6e630ad6a6eab1f1248c39b7a59ee',
+                                                                                                  'examples/hlr-0348/terminal-proof.json': 'da7683eea10f372f92bffc77072b6b3101d75f83081201039352f84ee5cfc2ac',
+                                                                                                  'examples/hlr-0348/terminal_tick.py': '104c850412191a82da62f4a82e730215beb8ed7c7c71dbda63be038b1771501f'},
+                                                                                        'passport': {'designation': 'СПУРВ.0348',
+                                                                                                     'revision': '01',
+                                                                                                     'profile': 'civil_discrete_reassembled_stop_two_keyed_stations_one_bom_independent_XCAF_states',
+                                                                                                     'step_sha256': 'f0c712f0e552cf140311e1126476d9e3a42fe6357c516ddf1567d2b402d652e2',
+                                                                                                     'pdf_sha256': '630e278620cbd10baaea8115ffed432d12726e8b25c70b1a9d423aa5115c9a17',
+                                                                                                     'profile_requirements_sha256': 'b43c0fe892d5f877dc56f38aa784b280cd8e13e05c12e97fd5b58a8e2fd867e6',
+                                                                                                     'manufacturing_release_allowed': False,
+                                                                                                     'release_blockers': ['Учебное '
+                                                                                                                          'авторское '
+                                                                                                                          'номинальное '
+                                                                                                                          'задание, '
+                                                                                                                          'не '
+                                                                                                                          'выпуск '
+                                                                                                                          'КД',
+                                                                                                                          'Не '
+                                                                                                                          'утверждены '
+                                                                                                                          'материал, '
+                                                                                                                          'Ra, '
+                                                                                                                          'допуски, '
+                                                                                                                          'фактические '
+                                                                                                                          'посадки, '
+                                                                                                                          'удержание, '
+                                                                                                                          'нагрузка, '
+                                                                                                                          'масса '
+                                                                                                                          'и '
+                                                                                                                          'технология',
+                                                                                                                          'Два '
+                                                                                                                          'статических '
+                                                                                                                          'состояния '
+                                                                                                                          'не '
+                                                                                                                          'доказывают '
+                                                                                                                          'кинематическую '
+                                                                                                                          'траекторию '
+                                                                                                                          'или '
+                                                                                                                          'реальную '
+                                                                                                                          'сборку; '
+                                                                                                                          'деталировка '
+                                                                                                                          'не '
+                                                                                                                          'выпущена',
+                                                                                                                          'Полный '
+                                                                                                                          'независимый '
+                                                                                                                          'нормоконтроль, '
+                                                                                                                          'нативный '
+                                                                                                                          'КОМПАС/CDW '
+                                                                                                                          'и '
+                                                                                                                          'производственная '
+                                                                                                                          'документация '
+                                                                                                                          'не '
+                                                                                                                          'проверены'],
+                                                                                                     'linked_sha256': {'alternate-B.step': '15c49d6272d8a279b41ec89afb02f539896fa831d3e51f12603bd5adaf70f92f',
+                                                                                                                       'specification.pdf': 'a1a6bd5bcb3eaa16c4bed5edd16f5f909cc23986a00ca01fa640093b3a8783ee',
+                                                                                                                       'specification.csv': '8e0d97d8b6018c993544dbe0050e9f7ed09a5821e3cf5e54dee98fc2e203ef8f',
+                                                                                                                       'occurrences.csv': 'ef5e52573fd260df70f2080065241b3bc369fc6304065c998a38fcc6d810ed24'},
+                                                                                                     'terminal_correction_sha256': 'da7683eea10f372f92bffc77072b6b3101d75f83081201039352f84ee5cfc2ac',
+                                                                                                     'terminal_correction_scope': 'selected '
+                                                                                                                                  'physically '
+                                                                                                                                  'verified '
+                                                                                                                                  'cut-terminal '
+                                                                                                                                  'length '
+                                                                                                                                  'and '
+                                                                                                                                  'end '
+                                                                                                                                  'offset '
+                                                                                                                                  'only',
+                                                                                                     'terminal_strict_profile_report_sha256': 'e34e07868e00abef7fdc0927697e91fe11bf2ab2df2ce508e152dfa20c43a6e3',
+                                                                                                     'terminal_new_negative_count': 9,
+                                                                                                     'terminal_existing_negative_count': 45,
+                                                                                                     'terminal_exact_pdf_replay': True,
+                                                                                                     'terminal_preexisting_glyph_review': []},
+                                                                                        'negative_count_observed': 45,
+                                                                                        'additional_physical_negative_counts': {},
+                                                                                        'linked_sha256': {'alternate-B.step': '15c49d6272d8a279b41ec89afb02f539896fa831d3e51f12603bd5adaf70f92f',
+                                                                                                          'specification.pdf': 'a1a6bd5bcb3eaa16c4bed5edd16f5f909cc23986a00ca01fa640093b3a8783ee',
+                                                                                                          'specification.csv': '8e0d97d8b6018c993544dbe0050e9f7ed09a5821e3cf5e54dee98fc2e203ef8f',
+                                                                                                          'occurrences.csv': 'ef5e52573fd260df70f2080065241b3bc369fc6304065c998a38fcc6d810ed24'},
+                                                                                        'field26_width_mode': 'digital',
+                                                                                        'shared_resolution': 'exact_author_leaf_first_with_bound_import_finder',
+                                                                                        'shared_root_overrides': [],
+                                                                                        'author_manifest_validation': {'SHA256SUMS': 35},
+                                                                                        'external_verification_files': {},
+                                                                                        'author_external_helpers': {}}})
+ACTIVE_PROFILES={k:v for k,v in PROFILES.items() if v["status"]=="FINAL_AUTHOR_ARCHIVE"}
+
+# WIP cut8 exact transitions.
+PROFILES.update({'civil_single_body_two_skew_noncoaxial_rounded_ears_one_azimuthal_inclined_independent_mounting_pockets': {'sid': '0351',
+                                                                                                            'category': 'fixtures',
+                                                                                                            'dispatch': 'MODEL_PDF_TRI_LOCAL',
+                                                                                                            'status': 'FINAL_AUTHOR_ARCHIVE',
+                                                                                                            'archive_sha256': '3b2e0643ce5d219aa26429dae34469bd44e0305fcc463d80d58a1680fda516b9',
+                                                                                                            'archive_leaf_prefix': 'hlr-0351/',
+                                                                                                            'passport_sha256': '12c62f8cee9e9440273112d2bc2709bd4fb9b85715bdd6835faada90355cf8b8',
+                                                                                                            'report_sha256': '0417730b976b7abeac283ca1231fd02078309ca690b95ee94d93e57cd132dc15',
+                                                                                                            'raw_requirements_sha256': '4c75eaccaf5355fbebe9ea49525eb4e1593bf2d31eaf007afc8ce8c1929157d7',
+                                                                                                            'revision': '01',
+                                                                                                            'authority_schema': 'STRUCTURED_RAW',
+                                                                                                            'linked_files_observed': {},
+                                                                                                            'files': {'examples/hlr-0351/report.json': '0417730b976b7abeac283ca1231fd02078309ca690b95ee94d93e57cd132dc15',
+                                                                                                                      'examples/hlr-0351/paper-width-screen.json': 'bf1477bfc6c5b4bec37ef5176a3c46529b5488212689db85d4ac2f866c32180f',
+                                                                                                                      'examples/hlr-0351/form1_layout.py': '477e9c6c440f80390e20382860f23c63aa9449f279c791e907b3b3ab73a7139d',
+                                                                                                                      'examples/hlr-0351/sheet_style.py': 'db77be004a8fce738a10f44bc40703cd400087c0afbefe4cd421087d88a446fa',
+                                                                                                                      'examples/hlr-0351/roughness_symbol.py': '96b4dda746b03648ddc13ad4463865bcaea30c1cceb6295f9472e57287747d61',
+                                                                                                                      'examples/hlr-0351/terminal-proof.json': 'da478737e625338b0da3a5bb5bfb9964ab32406cd7fdff60aeef2cfd1e6d66c1',
+                                                                                                                      'examples/hlr-0351/README.md': '04df41b1ce2158e2cf855c6b170faa69477379e66181a17c4320fff4e3d04294',
+                                                                                                                      'examples/hlr-0351/check.py': '9ae7b460af56255257b5ed2a60270abf7b94121934ad2bb131944ea8052b7297',
+                                                                                                                      'examples/hlr-0351/preview.png': '37ae0c9d3ae851651c4a22b398a284a045d4379fd301245c783d36a3ecbe70c6',
+                                                                                                                      'examples/hlr-0351/pdf_page_geometry.py': '6390e431b03097b482d853881c474b0be5e36464cc911d3d5439d0ca8ba8a0d0',
+                                                                                                                      'examples/hlr-0351/auxiliary_check.py': '7cd9c846f95d643c40a5b78e5f07cfda32a83cb37f46738ea99386935d4e601f',
+                                                                                                                      'examples/hlr-0351/geometry.py': '2679358a1c5a0e82f2108ea3cd1583f3c07edb423084ed7e01cc2532cf44555e',
+                                                                                                                      'examples/hlr-0351/form1_mass.py': '97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af',
+                                                                                                                      'examples/hlr-0351/requirements.json': '4c75eaccaf5355fbebe9ea49525eb4e1593bf2d31eaf007afc8ce8c1929157d7',
+                                                                                                                      'examples/hlr-0351/normcheck.json': '54c97d2f7b05c4aafa016cd5770ea82c7a9166d02fc2b27a022295b5076ea296',
+                                                                                                                      'examples/hlr-0351/SHA256SUMS': 'ccb0f23789b2ea7e1b18e8efea127b0e1696f097c97759180d11b81ad2c76e54',
+                                                                                                                      'examples/hlr-0351/analytic_plan.py': 'f0c7d58ce3de39f00f45cc4ccc1b1c6ed72073a41e4c39c5360eea0e57444d13',
+                                                                                                                      'examples/hlr-0351/assembly_sheet.py': '49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94',
+                                                                                                                      'examples/hlr-0351/profile.md': 'e00ec89107f01e952373a3d13434bb9d20d6302dd4e95be5b2b33eda55499a43',
+                                                                                                                      'examples/hlr-0351/plan.md': '76b30b30d99a5cf22e2e311d54c6e0100fa18adc1df28b544f4631ae77019e71',
+                                                                                                                      'examples/hlr-0351/drawing.py': 'fc0e9270358ea8670c923bbbf558d21f6e833b22b47dda146c447dee46e1d111',
+                                                                                                                      'examples/hlr-0351/SPURV-0351.pdf': '155bcf084d81e0387a5f3659bda0df3bbbfe0dea0f9ae3120443303343afe369',
+                                                                                                                      'examples/hlr-0351/paper_form1_layout.py': '18d9d42a1a29e0e3933c5e109d64442f913d8d5388d0abc918686a893532ae39',
+                                                                                                                      'examples/hlr-0351/terminal_tick.py': '7627d4258c55d3dac4e2c138feaa67628b572361918ec81fedfd2bc5a5ee2b76',
+                                                                                                                      'examples/hlr-0351/centerlines.py': 'b83163961a805af6851283f8469455202c2ba0094a43ae919a4955f7c01a5d8c',
+                                                                                                                      'examples/hlr-0351/registry-row.json': '40a1bd12bf135cd9ce27b4c7b8b21ee2c6266c081b769640e1c8c713e5028c2e',
+                                                                                                                      'examples/hlr-0351/section_geometry.py': '652b2a7a093be9d7f3356844827979f33e12c378dd17d65915a928a7699c15d6',
+                                                                                                                      'examples/hlr-0351/SPURV-0351.step': '420df2f76f67dcea38e6d9c2c2319af8fc5fafdaacec692b18d00428656f13ea',
+                                                                                                                      'examples/hlr-0351/glyph_audit.py': '6d94114d99e9fe1f9f4ab2e319a278ddee36641e190bbb18c5ffe2144d432b02',
+                                                                                                                      'examples/hlr-0351/corpus-passport.json': '12c62f8cee9e9440273112d2bc2709bd4fb9b85715bdd6835faada90355cf8b8'},
+                                                                                                            'passport': {'designation': 'СПУРВ.0351',
+                                                                                                                         'revision': '01',
+                                                                                                                         'profile': 'civil_single_body_two_skew_noncoaxial_rounded_ears_one_azimuthal_inclined_independent_mounting_pockets',
+                                                                                                                         'step_sha256': '420df2f76f67dcea38e6d9c2c2319af8fc5fafdaacec692b18d00428656f13ea',
+                                                                                                                         'pdf_sha256': '155bcf084d81e0387a5f3659bda0df3bbbfe0dea0f9ae3120443303343afe369',
+                                                                                                                         'profile_requirements_sha256': '4c75eaccaf5355fbebe9ea49525eb4e1593bf2d31eaf007afc8ce8c1929157d7',
+                                                                                                                         'manufacturing_release_allowed': False,
+                                                                                                                         'release_blockers': ['Учебное '
+                                                                                                                                              'авторское '
+                                                                                                                                              'номинальное '
+                                                                                                                                              'задание, '
+                                                                                                                                              'не '
+                                                                                                                                              'выпуск '
+                                                                                                                                              'КД',
+                                                                                                                                              'Не '
+                                                                                                                                              'утверждены '
+                                                                                                                                              'материал, '
+                                                                                                                                              'Ra, '
+                                                                                                                                              'допуски '
+                                                                                                                                              'и '
+                                                                                                                                              'технология',
+                                                                                                                                              'Не '
+                                                                                                                                              'установлены '
+                                                                                                                                              'назначение, '
+                                                                                                                                              'нагрузки, '
+                                                                                                                                              'движение, '
+                                                                                                                                              'удержание, '
+                                                                                                                                              'работоспособность '
+                                                                                                                                              'и '
+                                                                                                                                              'сопряжения',
+                                                                                                                                              'Не '
+                                                                                                                                              'подтверждены '
+                                                                                                                                              'технологическое '
+                                                                                                                                              'изготовление, '
+                                                                                                                                              'контроль, '
+                                                                                                                                              'полный '
+                                                                                                                                              'независимый '
+                                                                                                                                              'нормоконтроль '
+                                                                                                                                              'и '
+                                                                                                                                              'нативный '
+                                                                                                                                              'КОМПАС/CDW'],
+                                                                                                                         'terminal_correction_sha256': 'da478737e625338b0da3a5bb5bfb9964ab32406cd7fdff60aeef2cfd1e6d66c1',
+                                                                                                                         'terminal_correction_scope': 'selected '
+                                                                                                                                                      'physically '
+                                                                                                                                                      'verified '
+                                                                                                                                                      'cut-terminal '
+                                                                                                                                                      'length, '
+                                                                                                                                                      'end '
+                                                                                                                                                      'offset '
+                                                                                                                                                      'and '
+                                                                                                                                                      'seven '
+                                                                                                                                                      'addressed '
+                                                                                                                                                      'translations '
+                                                                                                                                                      'along '
+                                                                                                                                                      'unchanged '
+                                                                                                                                                      'cutting '
+                                                                                                                                                      'planes',
+                                                                                                                         'terminal_strict_profile_report_sha256': '0417730b976b7abeac283ca1231fd02078309ca690b95ee94d93e57cd132dc15',
+                                                                                                                         'terminal_new_negative_count': 13,
+                                                                                                                         'terminal_existing_negative_count': 64,
+                                                                                                                         'terminal_exact_pdf_replay': True,
+                                                                                                                         'terminal_relocation_count': 1,
+                                                                                                                         'terminal_min_contour_clearance_mm': 1.5372984992133283,
+                                                                                                                         'terminal_preexisting_glyph_review': []},
+                                                                                                            'negative_count_observed': 64,
+                                                                                                            'additional_physical_negative_counts': {},
+                                                                                                            'linked_sha256': {},
+                                                                                                            'field26_width_mode': 'digital',
+                                                                                                            'shared_resolution': 'exact_author_leaf_first_with_bound_import_finder',
+                                                                                                            'shared_root_overrides': [],
+                                                                                                            'author_manifest_validation': {'SHA256SUMS': 27},
+                                                                                                            'external_verification_files': {},
+                                                                                                            'author_external_helpers': {}}})
+ACTIVE_PROFILES={k:v for k,v in PROFILES.items() if v["status"]=="FINAL_AUTHOR_ARCHIVE"}

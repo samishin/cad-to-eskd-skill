@@ -71,7 +71,9 @@ def dist(q,a,b):
     dx,dy=b[0]-a[0],b[1]-a[1];r=dx*dx+dy*dy
     t=max(0,min(1,((q[0]-a[0])*dx+(q[1]-a[1])*dy)/r)) if r else 0
     return math.hypot(q[0]-a[0]-t*dx,q[1]-a[1]-t*dy)
+from terminal_tick import audit_pdf
 def check_pdf(path,s,geo):
+    audit_pdf(path,"0082")
     with fitz.open(str(path)) as d:
         assert len(d)==1;p=d[0]
         verify_form1(p,page_format='А2',designation=R['designation'],name=NAME,scale='2:1',material=R['material'],revision='01',mass_contract=mass_contract(s))
@@ -116,7 +118,7 @@ def check_pdf(path,s,geo):
         right=lambda yz:(70+2*yz[0],112-2*yz[1])
         left=lambda yz:(380+2*yz[0],112-2*yz[1])
         A=lambda xz:(140+2*xz[0],253-2*xz[1])
-        for yy in (68,156):audit_cut_arrow(p,(380,yy),(-1,0),'А',(392,yy-4 if yy<112 else yy+10))
+        for yy in (68,156):audit_cut_arrow(p,(380,yy),(-1,0),'А',(392,yy-4 if yy<112 else yy+10),trace_ends=((380,yy-2.5),(380,yy+5.7)) if yy<112 else ((380,yy-5.7),(380,yy+2.5)))
         arc=audit_fixed_thread_arc(p,(70,112),20,expected_start_deg=35)
         # Ordinary end chamfer Ø20 is actual CAD circle but shall not be drawn
         # thick in this end projection; the thin symbolic ring is not geometry.

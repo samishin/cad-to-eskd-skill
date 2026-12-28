@@ -1,3 +1,4 @@
+from terminal_tick import draw_tick
 from geometry import *
 from sheet_style import S,U,CAP
 from paper_form1_layout import form1
@@ -41,12 +42,12 @@ def render(step,pdf,m=None):
   s.center((x,y-r-3),(x,y+r+3),anchors=[(x,y)],solid=sm)
  # A-A cuts y=0 from -Y: upward in plan.
  for xx in (86,334):
-  s.line((xx-5,285),(xx+5,285),.8)
+  draw_tick(s,(xx,285),((-1 if xx==86 else 1),0),5,m,first=(xx==86),width=.8,first_vector=(-1,0))
   dy=1 if m=='reverse_section' else -1
   s.line((xx,285-dy*13),(xx,285),.30);bigarrow(s,xx,285,0,dy);s.text(xx-14 if xx<210 else xx+14,283,'А',7)
  # B-B cuts x=0 from +X: leftward in plan.
  for yy in (193,377):
-  s.line((210,yy-5),(210,yy+5),.8);s.line((223,yy),(210,yy),.30);bigarrow(s,210,yy,-1,0);s.text(229,yy+2,'Б',7)
+  draw_tick(s,(210,yy),(0,(-1 if yy==193 else 1)),5,m,width=.8,first_vector=(0,-1));s.line((223,yy),(210,yy),.30);bigarrow(s,210,yy,-1,0);s.text(229,yy+2,'Б',7)
  s.text(560,65,'А-А',7);s.text(560,225,'Б-Б',7)
  # Panel envelope and reference derived rise.
  s.hd(100,320,61,121,121,'110±0,2' if m!='wrong_length' else '111±0,2')

@@ -1,0 +1,5524 @@
+{
+  "scope": "actual five independent poststrict screens; read-only exact freeze338, no CAD/production authorization",
+  "whole_manifest_sha256": "9117ee48dd980945859c97588cfff47cb972984e4f3a047b91e45a97eed83bd7",
+  "whole_files_exact": 11656,
+  "registry_sha256": "5ae59dccd5d403e759901f8febc22c4c6582eb3d9d12a043d20862a0492df911",
+  "strict_report_sha256": "2252593666f8e75b4459c2f19d88d4796a7e1a2924c1f7de27353e886ae1e18b",
+  "registered_and_checked_pdf_count": 338,
+  "report_file_sha256": {
+    "stamp-current.json": "b5617039ac3d06ce50e8b4373576606ade233dc5190ec8978a592c6ac9937300",
+    "roughness-screen-current.json": "2656e7f71d86b675d8699014fbec4bd1baed5e4c72d718a98799cc6134858ccb",
+    "paper-linewidth-current.json": "f358378eb6b39a199bd843f1045233613e2bf0a6cdf768f891cc0ce1e6bbfdee",
+    "text-screen-current.json": "c51b556e8ae21d0e29eb6d49eebfc07166500173173bc83324ad38a5e828cea2",
+    "coverage-current.json": "4a718f73e636e3f7e61184c124dab5679414226b9b01f2e9d2242907f0f5187b"
+  },
+  "source_file_sha256": {
+    "pdf_form1_normcheck.py": "12d1a260c241575d8cf2fd4976d610c2e2befcfbd8feb2f15eb33bb1b667ed4e",
+    "pdf_roughness_screen.py": "001005752bce385ca96d19c1adf44bf098d963ec30841e555d1c1d1810f94a62",
+    "pdf_paper_line_width_screen.py": "e9f76e6826dfdd31403113f8a449f9f0f79033c63c4594e6268c2395ccf5225a",
+    "pdf_text_normcheck.py": "66eeb4dec2dad08556d665d1967db2857ff4cc2d2ed8e554c7fc17304c1b5618",
+    "corpus_coverage.py": "32884be268ab0186bac4fa519ecf06de23e0f32bec746287fdedd4a45de7ca95",
+    "release_status.py": "653b0d27f45e1d30e902d791d91d624ba5a9129dd57250e5456b33b5d6f4ab53"
+  },
+  "stamp_errors": {
+    "EMPTY_9": 337
+  },
+  "stamp_review": {
+    "MATERIAL_AUTHORITY_UNKNOWN": 155,
+    "RELEASE_REQUISITES_UNVERIFIED": 338,
+    "MASS_CONTEXT_UNKNOWN": 245,
+    "GRID_MISSING": 1,
+    "LEGACY_MATERIAL_PRESENT": 1,
+    "EMPTY_8": 1,
+    "EMPTY_9": 1,
+    "SHEET_COUNT": 1,
+    "SCALE_SYNTAX": 1
+  },
+  "roughness_counts": {
+    "UNKNOWN_NO_PRINTED_RA_CANDIDATE": 190,
+    "REVIEW_AMBIGUOUS_GENERAL_SYMBOL": 18,
+    "REVIEW_LOCAL_WITNESS_NOT_IDENTIFIED": 18,
+    "WITNESS_SHARED_STYLE_RATIO": 75,
+    "REVIEW_GENERAL_OR_BRACKET_RATIO": 36,
+    "REVIEW_PROCESS_SPECIFIC_SYMBOL": 1
+  },
+  "paper_counts": {
+    "UNKNOWN_NO_BELOW_THRESHOLD_CANDIDATES": 289,
+    "REVIEW_SELECTED_STROKE_CANDIDATES": 49
+  },
+  "paper_candidate_sheets": 49,
+  "paper_candidate_paths": 39329,
+  "paper_candidates_delta": [
+    {
+      "id": "СПУРВ.0372",
+      "old": 0,
+      "new": 50
+    }
+  ],
+  "text_counts": {},
+  "coverage": {
+    "registered": 338,
+    "verified": 338,
+    "unclassified": []
+  },
+  "release_status_stamp": {
+    "status": "CURRENT_SCREEN_ONLY",
+    "sha256": "b5617039ac3d06ce50e8b4373576606ade233dc5190ec8978a592c6ac9937300",
+    "error_count": 337,
+    "review_count": 744,
+    "confirmed_blockers_by_code": {
+      "EMPTY_9": 337
+    },
+    "unknown_or_review_by_code": {
+      "MATERIAL_AUTHORITY_UNKNOWN": 155,
+      "RELEASE_REQUISITES_UNVERIFIED": 338,
+      "MASS_CONTEXT_UNKNOWN": 245,
+      "GRID_MISSING": 1,
+      "LEGACY_MATERIAL_PRESENT": 1,
+      "EMPTY_8": 1,
+      "EMPTY_9": 1,
+      "SHEET_COUNT": 1,
+      "SCALE_SYNTAX": 1
+    },
+    "confirmed_blockers": [
+      {
+        "id": "СПУРВ.0006",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0010",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0012",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0013",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0014",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0015",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0016",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0017",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0018",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0019",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0020",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0021",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0022",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0023",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0024",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0025",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0026",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0027",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0028",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0029",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0030",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0031",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0032",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0033",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0034",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0035",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0036",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0037",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0038",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0039",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0040",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0041",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0042",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0043",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0044",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0045",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0046",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0047",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0048",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0049",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0050",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0051",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0052",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0053",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0054",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0055",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0056",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0057",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0059",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0060",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0061",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0062",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0063",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0064",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0065",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0066",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0067",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0068",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0069",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0070",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0071",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0072",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0073",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0074",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0075",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0076",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0077",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0078",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0079",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0080",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0081",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0082",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0083",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0084",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0085",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0086",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0087",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0088",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0089",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0090",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0091",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0092",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0093",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0094",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0095",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0096",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0097",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0098",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0099",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0100",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0101",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0102",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0103",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0104",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0105",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0106",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0107",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0108",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0109",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0110",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0111",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0112",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0113",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0114",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0115",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0116",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0117",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0118",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0119",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0120",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0121",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0122",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0123",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0124",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0125",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0126",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0127",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0128",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0129",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0130",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0131",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0132",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0133",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0134",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0135",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0136",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0137",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0138",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0139",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0140",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0141",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0142",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0143",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0144",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0145",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0146",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0147",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0148",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0149",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0150",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0151",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0152",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0153",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0154",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0155",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0156",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0157",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0158",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0159",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0160",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0161",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0162",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0163",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0164",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0165",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0166",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0167",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0168",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0169",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0170",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0171",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0172",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0173",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0174",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0175",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0176",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0177",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0178",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0179",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0180",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0181",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0182",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0183",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0184",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0185",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0186",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0187",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0188",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0189",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0190",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0191",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0192",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0214",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0215",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0216",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0217",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0218",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0219",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0220",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0221",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0222",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0223",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0224",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0225",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0226",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0227",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0228",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0229",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0230",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0231",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0232",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0233",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0234",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0235",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0236",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0237",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0238",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0239",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0240",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0241",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0242",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0243",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0244",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0245",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0246",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0247",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0248",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0249",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0250",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0251",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0252",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0253",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0254",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0255",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0256",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0257",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0258",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0259",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0260",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0261",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0262",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0263",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0264",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0265",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0266",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0267",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0268",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0269",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0270",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0271",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0272",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0273",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0274",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0275",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0276",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0277",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0278",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0279",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0280",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0281",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0282",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0283",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0284",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0285",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0286",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0287",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0288",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0289",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0290",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0291",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0292",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0293",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0294",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0295",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0296",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0297",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0298",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0299",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0300",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0301",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0302",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0303",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0304",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0305",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0306",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0308",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0307",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0309",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0310",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0311",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0312",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0313",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0314",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0315",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0316",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0317",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0318",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0319",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0320",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0321",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0322",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0323",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0324",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0325",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0326",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0327",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0328",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0334",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0335",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0336",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0337",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0338",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0339",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0340",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0341",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0342",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0343",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0344",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0345",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0346",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0347",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0348",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0349",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0350",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0351",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0352",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0353",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0354",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0355",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0356",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0357",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0358",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0359",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0360",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0361",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0362",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0363",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0364",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0365",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0366",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0367",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0368",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0369",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0370",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0371",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0372",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0373",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      }
+    ],
+    "unknown_or_review": [
+      {
+        "id": "СПУРВ.0006",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0006",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0006",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0010",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0010",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0011",
+        "code": "GRID_MISSING",
+        "detail": [
+          "name_base",
+          "labels_base",
+          "sheet_divider",
+          "mass_left",
+          "mass_right",
+          "litera1",
+          "litera2"
+        ]
+      },
+      {
+        "id": "СПУРВ.0011",
+        "code": "LEGACY_MATERIAL_PRESENT",
+        "detail": "Expected material visible elsewhere in legacy stamp"
+      },
+      {
+        "id": "СПУРВ.0011",
+        "code": "EMPTY_8",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0011",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0011",
+        "code": "SHEET_COUNT",
+        "detail": {
+          "expected": 1,
+          "actual": ""
+        }
+      },
+      {
+        "id": "СПУРВ.0011",
+        "code": "SCALE_SYNTAX",
+        "detail": "Листов 1:1 1"
+      },
+      {
+        "id": "СПУРВ.0011",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0011",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0012",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0012",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0013",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0013",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0014",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0014",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0015",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0015",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0016",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0016",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0017",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0017",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0018",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0018",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0018",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0019",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0019",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0020",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0020",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0021",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0021",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0022",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0022",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0023",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0023",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0024",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0024",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0025",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0025",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0026",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0026",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0027",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0027",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0028",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0028",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0029",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0029",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0030",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0030",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0031",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0031",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0032",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0032",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0033",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0033",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0034",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0034",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0035",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0035",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0036",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0036",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0037",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0037",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0038",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0038",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0039",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0039",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0040",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0040",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0041",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0041",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0042",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0042",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0043",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0043",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0044",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0044",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0045",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0045",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0046",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0046",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0046",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0047",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0047",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0047",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0048",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0048",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0048",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0049",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0049",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0049",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0050",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0050",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0050",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0051",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0051",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0051",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0052",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0052",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0052",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0053",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0053",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0053",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0054",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0054",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0054",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0055",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0055",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0055",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0056",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0056",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0056",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0057",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0057",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0057",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0059",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0059",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0060",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0060",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0060",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0061",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0062",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0063",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0064",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0065",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0066",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0067",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0068",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0069",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0070",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0071",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0072",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0073",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0074",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0075",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0076",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0077",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0078",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0079",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0080",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0081",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0082",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0083",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0084",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0085",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0085",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0086",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0087",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0088",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0089",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0089",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0090",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0091",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0092",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0093",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0094",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0095",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0096",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0097",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0097",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0098",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0099",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0100",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0101",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0102",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0103",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0104",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0105",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0106",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0106",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0107",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0108",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0109",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0110",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0110",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0111",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0112",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0112",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0113",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0114",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0115",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0116",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0117",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0117",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0118",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0119",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0120",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0121",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0121",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0122",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0123",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0124",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0124",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0125",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0125",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0126",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0127",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0128",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0129",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0129",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0129",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0130",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0131",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0132",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0133",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0134",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0134",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0135",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0135",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0136",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0137",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0137",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0137",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0138",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0139",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0140",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0141",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0141",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0141",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0142",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0143",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0144",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0145",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0145",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0145",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0146",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0147",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0148",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0149",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0149",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0149",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0150",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0151",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0152",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0153",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0154",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0154",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0155",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0155",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0155",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0156",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0157",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0158",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0158",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0158",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0159",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0160",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0161",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0161",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0161",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0162",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0163",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0163",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0164",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0165",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0165",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0165",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0166",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0167",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0167",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0168",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0169",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0169",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0169",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0170",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0171",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0172",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0172",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0172",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0173",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0173",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0174",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0175",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0175",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0175",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0176",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0177",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0177",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0177",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0178",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0179",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0179",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0179",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0180",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0180",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0181",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0182",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0182",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0182",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0183",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0183",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0183",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0184",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0185",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0185",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0186",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0186",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0186",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0187",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0188",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0188",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0188",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0189",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0189",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0189",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0190",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0191",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0191",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0191",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0192",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0192",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0192",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0214",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0214",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0215",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0215",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0216",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0216",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0217",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0217",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0217",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0218",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0218",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0219",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0219",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0219",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0220",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0220",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0221",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0221",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0221",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0222",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0222",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0223",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0223",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0223",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0224",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0224",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0225",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0225",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0226",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0226",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0226",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0227",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0227",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0228",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0228",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0229",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0229",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0229",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0230",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0230",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0230",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0231",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0231",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0232",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0232",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0232",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0233",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0233",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0233",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0234",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0234",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0234",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0235",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0235",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0236",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0236",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0236",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0237",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0237",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0237",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0238",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0238",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0238",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0239",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0239",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0239",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0240",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0240",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0240",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0241",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0241",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0241",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0242",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0242",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0242",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0243",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0243",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0243",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0244",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0244",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0244",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0245",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0245",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0245",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0246",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0246",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0247",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0247",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0248",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0248",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0248",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0249",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0249",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0249",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0250",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0250",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0250",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0251",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0251",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0251",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0252",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0252",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0252",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0253",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0253",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0253",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0254",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0254",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0254",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0255",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0255",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0255",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0256",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0256",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0256",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0257",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0257",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0257",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0258",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0258",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0258",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0259",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0259",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0259",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0260",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0260",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0260",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0261",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0261",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0261",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0262",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0262",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0262",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0263",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0263",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0263",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0264",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0264",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0264",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0265",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0265",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0266",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0266",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0267",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0267",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0268",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0268",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0269",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0269",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0269",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0270",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0270",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0270",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0271",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0271",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0271",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0272",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0272",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0272",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0273",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0273",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0273",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0274",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0274",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0274",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0275",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0275",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0275",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0276",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0276",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0276",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0277",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0277",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0277",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0278",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0278",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0278",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0279",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0279",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0279",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0280",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0280",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0281",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0281",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0282",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0282",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0283",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0283",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0284",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0284",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0284",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0285",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0285",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0285",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0286",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0286",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0286",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0287",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0287",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0287",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0288",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0288",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0288",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0289",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0289",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0289",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0290",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0290",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0290",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0291",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0291",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0291",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0292",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0292",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0292",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0293",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0293",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0293",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0294",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0294",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0294",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0295",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0295",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0295",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0296",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0296",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0296",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0297",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0297",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0297",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0298",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0298",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0298",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0299",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0299",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0299",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0300",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0300",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0300",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0301",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0301",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0301",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0302",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0302",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0303",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0303",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0304",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0304",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0305",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0305",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0305",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0306",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0306",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0306",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0308",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0308",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0308",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0307",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0307",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0307",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0309",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0309",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0309",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0310",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0310",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0310",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0311",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0311",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0311",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0312",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0312",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0312",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0313",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0313",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0313",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0314",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0314",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0314",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0315",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0315",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0315",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0316",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0316",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0316",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0317",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0317",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0317",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0318",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0318",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0318",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0319",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0319",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0319",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0320",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0320",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0320",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0321",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0321",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0322",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0322",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0323",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0323",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0324",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0324",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0325",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0325",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0325",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0326",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0326",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0326",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0327",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0327",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0327",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0328",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0328",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0328",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0334",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0334",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0334",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0335",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0335",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0335",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0336",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0336",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0336",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0337",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0337",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0337",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0338",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0338",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0338",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0339",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0339",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0339",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0340",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0340",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0340",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0341",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0341",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0341",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0342",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0342",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0342",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0343",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0343",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0343",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0344",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0344",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0344",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0345",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0345",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0345",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0346",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0346",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0347",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0347",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0347",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0348",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0348",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0349",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0349",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0349",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0350",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0350",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0350",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0351",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0351",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0351",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0352",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0352",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0352",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0353",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0353",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0353",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0354",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0354",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0354",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0355",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0355",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0355",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0356",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0356",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0356",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0357",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0357",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0358",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0358",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0358",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0359",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0359",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0360",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0360",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0360",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0361",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0361",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0361",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0362",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0362",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0362",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0363",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0363",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0363",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0364",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0364",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0364",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0365",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0365",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0366",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0366",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0366",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0367",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0367",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0367",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0368",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0368",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0368",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0369",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0369",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0370",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0370",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0370",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0371",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0371",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0371",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0372",
+        "code": "MATERIAL_AUTHORITY_UNKNOWN",
+        "detail": "No verified textual requirement; do not infer from model"
+      },
+      {
+        "id": "СПУРВ.0372",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0372",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0373",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0373",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      }
+    ],
+    "release_checked": false
+  },
+  "release_status_roughness": {
+    "status": "CURRENT_SCREEN_ONLY",
+    "counts": {
+      "UNKNOWN_NO_PRINTED_RA_CANDIDATE": 190,
+      "REVIEW_AMBIGUOUS_GENERAL_SYMBOL": 18,
+      "REVIEW_LOCAL_WITNESS_NOT_IDENTIFIED": 18,
+      "WITNESS_SHARED_STYLE_RATIO": 75,
+      "REVIEW_GENERAL_OR_BRACKET_RATIO": 36,
+      "REVIEW_PROCESS_SPECIFIC_SYMBOL": 1
+    },
+    "review_count": 73,
+    "unknown_count": 190,
+    "pdf_count": 338,
+    "report_sha256": "2656e7f71d86b675d8699014fbec4bd1baed5e4c72d718a98799cc6134858ccb",
+    "scope": "paper-space screen, not proof of general finish authority or normative acceptance",
+    "manufacturing_release_allowed": false
+  },
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

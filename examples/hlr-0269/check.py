@@ -1,3 +1,4 @@
+from terminal_tick import audit_pdf
 from geometry import ROOT,R,V,sha,make_model,views
 from drawing import render,U
 from auxiliary_check import check_aux
@@ -69,6 +70,7 @@ def check_model(path):
  need(all(s.isInside(V(*q),1e-6) for q in barriers),'actual separating solid wall')
  return s,{'faces':20,'analytic_volume_mm3':vol,'adaptive_imported_volume_mm3':props.Mass(),'actual_radial_planes':6,'material_void_probes':len(probes),'open_connected_paths_witnesses':len(links),'separation_material_witnesses':len(barriers)}
 def check_pdf(path,s,gs):
+ audit_pdf(path,'0269')
  d=fitz.open(path);p=d[0];need(len(d)==1 and not p.rotation,'one page');verify_form1(p,page_format='А1',designation='СПУРВ.0269',name='Втулка с секторными пазами',scale='2:1',material='',revision='01',blank_organization=True)
  aux=check_aux(p,'СПУРВ.0269');lines=[];arrows=[]
  for dr in p.get_drawings():
@@ -136,9 +138,9 @@ def check_pdf(path,s,gs):
  for z in (32,39,50):
   y=195-2*z
   for x in (72,228):
-   need(exact((x-5,y),(x+5,y),.8) and exact((x,y-13),(x,y),.30),'actual section mark plane');arr((x,y),(0,1),True)
+   need(exact((x,y-13),(x,y),.30),'actual section mark plane');arr((x,y),(0,1),True)
  for y in (229,391):
-  need(exact((150,y-5),(150,y+5),.8) and exact((137,y),(150,y),.30),'true axial section stroke');arr((150,y),(1,0),True)
+  need(exact((137,y),(150,y),.30),'true axial section stroke');arr((150,y),(1,0),True)
  need(exact((105,225),(105,235),.30),'opposite view arrow shaft');arr((105,235),(0,1),True)
  # Each actual dimension is bound to the displayed span and extension origin.
  spans=[((40,75),(40,195)),((244,179),(244,195)),((90,57),(210,57)),((78,215),(222,215)),((245,310),(245,374)),((505,46),(585,46)),((499,214),(591,214)),((635,175),(635,195))]

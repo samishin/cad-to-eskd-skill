@@ -1,0 +1,45 @@
+CAD PASS 311 311
+PDF PASS {'actual_CAD_contour_segments': 3965, 'actual_vector_raster_samples': 3965, 'actual_component_hatch_clips': 4, 'actual_hatch_material_void_probes': 6, 'cut_mark_minimum_to_actual_outline_mm': 10.5, 'actual_cut_stroke_width_mm': 0.8, 'actual_cut_stroke_length_mm': 8, 'actual_tip_from_outer_end_mm': 2.5, 'actual_directed_arrows': 10, 'actual_centerline_cross_witnesses': 16, 'actual_enlarged_element_nominal_gap_witnesses': [(399.3147556224916, 434.4607742891702), (576.3147556224916, 434.4607742891702)], 'exact_state_table_cells': 15, 'selected_label_digit_font_ratio': 2, 'no_motion_claim': True}
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/cadquery/utils.py:82: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+REJECT bore_shift
+REJECT keyhole_shift
+REJECT edge_shift
+REJECT receiver_angle
+REJECT tongue_short
+REJECT wrong_floor
+REJECT lift
+REJECT penetration
+REJECT missing_insert
+REJECT duplicate_insert
+REJECT swapped_ids
+REJECT angle45
+REJECT angle180
+REJECT angle270
+REJECT clone_A
+REJECT root_A
+REJECT missing_hatch
+REJECT section_only
+REJECT alternate_actual_A
+REJECT wrong_B_caption
+REJECT wrong_B_center
+REJECT wrong_B_detail
+REJECT wrong_cut_label
+REJECT short_cut
+REJECT reverse_A
+REJECT wrong_position
+REJECT wrong_length
+REJECT wrong_B_table
+REJECT fake_motion
+REJECT wrong_document
+REJECT wrong_quantity
+REJECT fake_release
+REJECT fake_weld_part
+REJECT form2_wrong_count
+REJECT authority_designation
+REJECT authority_revision
+REJECT authority_manufacturing_release_allowed
+REJECT masked_actual_A_arrow
+REJECT masked_actual_spec_quantity
+REJECT state_B_bom_as_A
+PASS 40

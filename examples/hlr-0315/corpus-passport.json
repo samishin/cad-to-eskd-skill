@@ -3,7 +3,7 @@
   "revision": "01",
   "profile": "civil_corner_gauge_plate_two_disjoint_curved_blind_grooves_one_tangent_exit",
   "step_sha256": "e7dc807325d1b2d8c93bb216f4ec5902bfe6ecf3957a3620fd98856640e39afc",
-  "pdf_sha256": "2cda835a89d4d3539ee06a0a75301fab89a9b776c4f1fd30c502d772558c8631",
+  "pdf_sha256": "c78d97f4aa87fb691102d49f55b6e7d6170e5c3e9c5d7a1fe162c675d16faed2",
   "profile_requirements_sha256": "867a8bc4645773a5d8ecf18493f95616db85450f4848fe4be6b73eecb9e99145",
   "manufacturing_release_allowed": false,
   "release_blockers": [
@@ -11,5 +11,12 @@
     "Не утверждены материал, Ra, допуски и технология",
     "Не установлены назначение, нагрузки, ресурс и работоспособность",
     "Не подтверждены технологическое изготовление, контроль, полный независимый нормоконтроль и нативный КОМПАС/CDW"
-  ]
+  ],
+  "terminal_correction_sha256": "8b15b8a48d64228ee5b9e5e28f447d7ee2fab7d41635fb03039aac6c2ac2ea0a",
+  "terminal_correction_scope": "selected physically verified cut-terminal length and end offset only",
+  "terminal_strict_profile_report_sha256": "98a4739985ae9441940e3cebc41a65a000d506d3794eb9f0d19c1331ce6f349c",
+  "terminal_new_negative_count": 9,
+  "terminal_existing_negative_count": 49,
+  "terminal_exact_pdf_replay": true,
+  "terminal_preexisting_glyph_review": []
 }

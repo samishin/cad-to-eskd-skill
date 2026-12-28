@@ -1,0 +1,3 @@
+# Fixed reference only — СПУРВ.0367
+profile: civil_stepped_seating_block_crossing_in_projection_disjoint_orthogonal_counterbored_passages_high_blind_branch_independent_low_blind_pocket_sloped_end
+A real original educational stepped body: two perpendicular counterbored passages at distinct Z elevations, one connected perpendicular blind branch and one independent blind pocket, true sloped end plane. The original source explicitly excludes material, tolerance, roughness, functional use and manufacturing release. This is a fixed reference for the exact STEP/PDF/requirements identity only, not a generator for unknown input; independent production requirements must be obtained.

@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "revision": "01",
+  "authority": {
+    "type": "authorial_synthetic_nominal_geometry",
+    "status": "authorial_educational_geometry_only_pending_actual_acceptance",
+    "scope": "Гражданская учебная геометрия, не проектирование рабочего узла; числа самостоятельно заданы для исследования оформления."
+  },
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "unverified_requirements": {
+    "material": null,
+    "tolerances": null,
+    "roughness": null,
+    "technology": null,
+    "functional_fit": null,
+    "load": null,
+    "mass": null,
+    "coating": null,
+    "process": null
+  },
+  "release_blockers": [
+    "Нет действительных STEP/PDF/физических проверок",
+    "Материал, допуски, Ra, технологические и функциональные данные не утверждены",
+    "Не выпуск КД; независимый нормоконтроль, КОМПАС/CDW и производственная документация не проверены"
+  ],
+  "designation": "СПУРВ.0361",
+  "name": "Кожух приборный учебный с криволинейными переходами",
+  "profile": "civil_open_bottom_instrument_cover_analytic_circular_and_quadratic_roof_transitions_independent_roof_side_openings_local_blind_recess",
+  "geometry": {
+    "outer": {
+      "x": [
+        0,
+        120
+      ],
+      "y": [
+        0,
+        80
+      ],
+      "z_bottom": 0,
+      "roof_z_by_x": [
+        {
+          "x": [
+            0,
+            20
+          ],
+          "equation": "30+sqrt(400-(x-20)^2)",
+          "circle_center_xz": [
+            20,
+            30
+          ],
+          "radius": 20
+        },
+        {
+          "x": [
+            20,
+            90
+          ],
+          "equation": "50"
+        },
+        {
+          "x": [
+            90,
+            120
+          ],
+          "equation": "50-(x-90)^2/90",
+          "quadratic_bezier_control_xz": [
+            [
+              90,
+              50
+            ],
+            [
+              105,
+              50
+            ],
+            [
+              120,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    "inside_cavity": {
+      "x": [
+        4,
+        116
+      ],
+      "y": [
+        4,
+        76
+      ],
+      "z_bottom": 0,
+      "roof_z": "f(x)-4",
+      "thickness_meaning": "vertical separation 4 mm only, NOT constant normal thickness",
+      "side_wall_nominal_horizontal_offsets": 4,
+      "open_bottom": true
+    },
+    "P1_roof_through_window": {
+      "rounded_rectangle_bounds_xy": [
+        35,
+        20,
+        55,
+        32
+      ],
+      "corner_radius": 3,
+      "z": [
+        46,
+        50
+      ]
+    },
+    "P2_front_through_hole": {
+      "center_xz": [
+        72,
+        25
+      ],
+      "radius": 5,
+      "y": [
+        0,
+        4
+      ],
+      "opens_to_cavity": true
+    },
+    "P3_blind_local_roof_recess": {
+      "bounds_xy": [
+        100,
+        48,
+        108,
+        60
+      ],
+      "floor_z": 46,
+      "upper": "f(x)",
+      "does_not_communicate_with_cavity": true
+    }
+  },
+  "expected_analytic_observations": {
+    "solid_count": 1,
+    "outer_section_area_mm2": 5814.15926535898,
+    "inner_section_area_mm2": 5048.362747304026,
+    "volume_mm3": 100238.12237749585,
+    "minimum_vertical_web_under_P3_mm": 1.1111111111111143,
+    "pocket_floor": 46,
+    "pocket_open_surface_depth_range_mm": [
+      0.4,
+      2.88888888888889
+    ],
+    "roof_arc_radius": 20,
+    "quadratic_not_circle": true,
+    "exact_BRep_requirement": "true circle and exact degree-2 Bezier/BSpline (not faceted or interpolated approximate polyline); analytic geometric sample and degree/weights/tangent evidence; if kernel cannot prove, block."
+  },
+  "required_drawing": {
+    "paper": "А1 or A2 after physical extents",
+    "scales": [
+      "2:1",
+      "1:1",
+      "5:1 detail if needed"
+    ],
+    "views": [
+      "front projection with actual local breakout near P3, preserve front view outside region",
+      "top plan including P1/P3",
+      "bottom view showing cavity outline",
+      "full section A-A y26 across roof opening and both curve profiles",
+      "full section Б-Б x72 through round front opening, viewer along ±X, retain real behind-plane contours",
+      "local section on front at y54, local boundary between x97 and112 dipping into cavity projection; verify physical thin continuous wavy boundary does not coincide with any existing line, no false full section or white mask"
+    ],
+    "dimensions": [
+      "120×80, top max50, x20/90 transition stations, left R20 and center address, right endpoint x120 z40, equation and control points or independent coordinate table",
+      "cavity x4..116,y4..76, vertical separation4 not constant normal thickness",
+      "P1 x35/55,y20/32 and R3 (4 locations), through roof",
+      "P2 Ø10 at x72,z25 on front wall",
+      "P3 x100/108,y48/60,floor z46 from open-bottom plane, no fixed depth because curved top; remaining web computed only as diagnostic",
+      "show origin X0/Z0 and measured coordinates in text with mm; no unapproved precision or fits"
+    ],
+    "not_authorized": [
+      "electrical/IP/medical/safety certification",
+      "sealing/pressure",
+      "moulding/forming feasibility",
+      "true constant normal thickness",
+      "material/finish"
+    ]
+  },
+  "sources_context_only": [
+    "https://www.takachi-enclosure.com/products/LC",
+    "https://www.takachi-enclosure.com/products/ALR",
+    "https://help.ascon.ru/KOMPAS/22/ru-RU/cm_create_local_section_view.html",
+    "https://helpeng.ru/public/normdoc/eskd/gost_2.305-2008.pdf#page=14"
+  ],
+  "source_geometry_copied": false,
+  "source_plan_provenance": {
+    "sha256": "44852c3dd7ef432bb7ff27b1e8c299bc7a90249512fd20ba1b8759d68c1bc814",
+    "revision": "SOURCE-PLAN-01",
+    "unchanged_geometry": true
+  }
+}

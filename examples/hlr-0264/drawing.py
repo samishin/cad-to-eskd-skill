@@ -1,3 +1,4 @@
+from terminal_tick import draw_tick
 from geometry import *
 from sheet_style import S,U,CAP
 from paper_form1_layout import form1
@@ -29,7 +30,7 @@ def mark(s,xs,y,label,dy,mut,tag):
     if mut=='missing_'+tag:return
     if mut=='reverse_'+tag:dy=-dy
     for x in xs:
-        s.line((x-4,y),(x+4,y),.8);s.line((x,y-dy*12),(x,y),s.thin);s.arrow(x,y,0,dy);s.text(x,y-dy*19,label,7)
+        draw_tick(s,(x,y),(-1 if x==xs[0] else 1,0),4,mut,first=(x,y)==(72,115),width=.8);s.line((x,y-dy*12),(x,y),s.thin);s.arrow(x,y,0,dy);s.text(x,y-dy*19,label,7)
 def rough(s,a,b,v):
     s.line(a,b,s.thin);d=math.dist(a,b);s.arrow(*a,(a[0]-b[0])/d,(a[1]-b[1])/d);draw_parameter_symbol(s,b,value='Ra '+v,style=SymbolStyle(width=s.thin))
 def table(s,columns,y,rows,title):

@@ -74,6 +74,12 @@ def run(root,profile,given_step,given_pdf,given_passport):
   extra['alternate_state_sha256']=sha(alt);extra['two_static_states_not_motion']=True
  else:raise ValueError('pending/unknown profile-specific dispatch '+sid)
  geo.pop('actual_views',None)
+ if sid in ('0334','0348','0351'):
+  from pdf_paper_line_width_screen import screen
+  stored=json.loads((leaf/'paper-width-screen.json').read_text());stored=stored if isinstance(stored,list) else [stored]
+  actual=[screen(q) for q in ([pdf,leaf/'specification.pdf'] if sid=='0348' else [pdf])]
+  need(json.loads(json.dumps(actual))==stored and all(x['candidate_paths_below']==0 for report in actual for x in report['pages']),'exact current terminal paper-width replay')
+  extra['terminal_current_paper_width']=actual
  # Independent selected physical Form2 gate for the actual separate specification.
  if linked:
   need(set(linked)==({'specification.pdf','specification.csv','occurrences.csv','alternate-B.step'} if sid=='0348' else {'specification.pdf','specification.csv','occurrences.csv'}),'unexpected assembly linked role')

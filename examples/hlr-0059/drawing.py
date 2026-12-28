@@ -2,6 +2,7 @@
 Only for this declared educational topology and author requirements."""
 from pathlib import Path
 import math
+from terminal_tick import draw_tick
 import cadquery as cq
 from sheet_style import S,U,CAP
 import sys
@@ -87,7 +88,7 @@ def endview(s,solid,mutation=None):
             s.center((EX+dx,EY+dy-11),(EX+dx,EY+dy+11),anchors=[(EX+dx,EY+dy)])
     # A-A through the centre, normal to Y.
     for y in (EY-92,EY+92):
-        s.line((EX,y-4),(EX,y+4),.65);s.line((EX-10,y),(EX,y),.35)
+        draw_tick(s,(EX,y),(0,-1 if y<EY else 1),4,mutation,first=y==EY-92);s.line((EX-10,y),(EX,y),.35)
         s.arrow(EX,y,-1 if mutation=="reverse_A_arrow" else 1,0);s.text(EX-14,y+1.6,"А",7)
     # Hole coordinates from the central axes, not a closed redundant chain.
     s.hd(EX-40,EX,27,EY-40,EY-90,"20±0,05")
@@ -166,7 +167,7 @@ def render(step,pdf,mutation=None):
     # Mark B-B on true projection; same direction as viewing from negative X.
     xx=X(45)
     for y in (TY-57,TY+57):
-        s.line((xx,y-4),(xx,y+4),.65);s.line((xx-10,y),(xx,y),.35)
+        draw_tick(s,(xx,y),(0,-1 if y<TY else 1),4,mutation);s.line((xx-10,y),(xx,y),.35)
         s.arrow(xx,y,1,0);s.text(xx-14,y+1.5,"А" if mutation=="wrong_B_label" else "Б",7)
     s.center((xx,TY-50),(xx,TY+50),anchors=[(xx,TY)])
     # Local groove detail (actual 4-mm groove, radius 18.5)

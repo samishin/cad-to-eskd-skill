@@ -1,0 +1,331 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0365",
+  "name": "Кронштейн с направляющей планкой (учебный комплект)",
+  "revision": "01",
+  "profile": "civil_furniture_demonstrator_closed_capsule_and_offset_rectangular_tracks_integral_two_tongue_L_bracket_two_fixed_translation_states",
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_and_two_static_configurations_only",
+    "status": "source_only_not_model_verified",
+    "scope": "Ненесущий учебный образец мебельного стенда из двух самостоятельных деталей; два независимо заданных фиксированных положения, не утверждение хода, регулировки, фиксации, нагрузки, усилия или работоспособности."
+  },
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "units": "mm",
+  "definitions": {
+    "P1": {
+      "designation": "СПУРВ.0365.001",
+      "name": "Планка",
+      "outline_box_xyz": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          140,
+          70,
+          8
+        ]
+      ],
+      "closed_capsule_S1": {
+        "centerline_xy": [
+          [
+            30,
+            25
+          ],
+          [
+            105,
+            25
+          ]
+        ],
+        "radius": 5,
+        "through": true
+      },
+      "closed_rect_S2": {
+        "xy_bounds": [
+          [
+            42,
+            46
+          ],
+          [
+            120,
+            52
+          ]
+        ],
+        "corner": "sharp nominal corners",
+        "through": true
+      },
+      "four_holes": {
+        "diameter": 6,
+        "center_xy": [
+          [
+            12,
+            12
+          ],
+          [
+            128,
+            12
+          ],
+          [
+            12,
+            58
+          ],
+          [
+            128,
+            58
+          ]
+        ],
+        "through": true
+      }
+    },
+    "P2": {
+      "designation": "СПУРВ.0365.002",
+      "name": "Кронштейн",
+      "local_origin": "intersection of lower seating plane z=0 with axis of first left semicircle center; +X along bracket",
+      "top_foot_xyz": [
+        [
+          -8,
+          -10,
+          0
+        ],
+        [
+          30,
+          30,
+          5
+        ]
+      ],
+      "upright_xyz": [
+        [
+          -8,
+          25,
+          5
+        ],
+        [
+          30,
+          30,
+          17
+        ]
+      ],
+      "integral_tongue_T1": {
+        "centerline_xy": [
+          [
+            0,
+            0
+          ],
+          [
+            18,
+            0
+          ]
+        ],
+        "radius": 4,
+        "z": [
+          -6,
+          0
+        ]
+      },
+      "integral_tongue_T2": {
+        "xy_bounds": [
+          [
+            12,
+            22
+          ],
+          [
+            22,
+            26
+          ]
+        ],
+        "z": [
+          -6,
+          0
+        ]
+      }
+    }
+  },
+  "assembly_states": {
+    "A": {
+      "root": "SPURV_0365_A",
+      "occurrences": [
+        {
+          "id": "P1_BASE",
+          "part": "P1",
+          "translation_xyz": [
+            0,
+            0,
+            0
+          ],
+          "rotation_matrix": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "P2_BRACKET",
+          "part": "P2",
+          "translation_xyz": [
+            40,
+            25,
+            8
+          ],
+          "rotation_matrix": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "nominal_contact_area_mm2": 972
+    },
+    "B": {
+      "root": "SPURV_0365_B",
+      "occurrences": [
+        {
+          "id": "P1_BASE",
+          "part": "P1",
+          "translation_xyz": [
+            0,
+            0,
+            0
+          ],
+          "rotation_matrix": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "P2_BRACKET",
+          "part": "P2",
+          "translation_xyz": [
+            75,
+            25,
+            8
+          ],
+          "rotation_matrix": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "nominal_contact_area_mm2": 912
+    },
+    "policy": "two fixed, separately exported and checked states; not a continuous trajectory; A only may later count after full acceptance; B auxiliary distinct state evidence, not a new corpus sheet"
+  },
+  "BOM": {
+    "one_per_state": true,
+    "rows": [
+      {
+        "position": 1,
+        "definition": "P1",
+        "quantity": 1
+      },
+      {
+        "position": 2,
+        "definition": "P2",
+        "quantity": 1
+      }
+    ],
+    "unconfirmed_purchase_parts": [],
+    "separate_A4_table": "ГОСТ Р 2.106-2019 Изм.1 приложение А форма 1 (1а только продолжение)",
+    "separate_title_block": "ГОСТ Р 2.104-2023 форма 2 (не форма 2 бланка 2.106 для плазового метода)"
+  },
+  "sections": [
+    {
+      "id": "А-А",
+      "state": "A",
+      "plane": "x=58",
+      "observer_from": "+X",
+      "features": [
+        "S1/T1",
+        "S2/T2",
+        "upright",
+        "seating plane"
+      ],
+      "role": "full_cut"
+    },
+    {
+      "id": "Б-Б",
+      "state": "B",
+      "plane": "x=93",
+      "observer_from": "+X",
+      "features": [
+        "S1/T1",
+        "S2/T2",
+        "upright",
+        "seating plane"
+      ],
+      "role": "full_cut"
+    }
+  ],
+  "unknown_fields": {
+    "material_each_part": null,
+    "mass_each_part": null,
+    "general_tolerances": null,
+    "individual_tolerances": null,
+    "fits": null,
+    "surface_roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "manufacturing_process": null,
+    "real_fasteners": null,
+    "holding_method": null,
+    "functional_clearance": null,
+    "continuous_travel": null,
+    "travel_limits": null,
+    "assembly_sequence": null,
+    "load": null,
+    "wear": null,
+    "service_life": null
+  },
+  "layout": "Сборочный лист А1 2:1, два самостоятельных изображения фиксированных состояний с их явным обозначением, два полных разреза; 1/2 позиции по фактическим вхождениям. Отдельная спецификация А4 формы1 приложения А ГОСТ Р2.106-2019 с основной надписью формы2 ГОСТ Р2.104-2023, раздельные чертежи деталей P1/P2 в качестве связанных доказательств, не новые строки корпуса. Не применять условные изображения крепежа или крайних положений как утверждение кинематики. Не задавать ход по длине пазов."
+}

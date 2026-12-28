@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "revision": "01",
+  "authority": {
+    "type": "authorial_synthetic_nominal_geometry",
+    "status": "authorial_educational_geometry_and_requirements",
+    "scope": "Гражданская учебная геометрия, не проектирование рабочего узла; числа самостоятельно заданы для исследования оформления."
+  },
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "unverified_requirements": {
+    "material": null,
+    "tolerances": null,
+    "roughness": null,
+    "technology": null,
+    "functional_fit": null,
+    "load": null,
+    "mass": null,
+    "coating": null,
+    "process": null
+  },
+  "release_blockers": [
+    "Учебное авторское номинальное задание, не выпуск КД",
+    "Материал, допуски, Ra, технологические и функциональные данные не утверждены",
+    "Не выпуск КД; независимый нормоконтроль, КОМПАС/CDW и производственная документация не проверены"
+  ],
+  "designation": "СПУРВ.0360",
+  "name": "Планка угловая учебная с площадками",
+  "profile": "civil_oblique_integral_raised_strip_dual_addressed_base_capsules_open_side_step_independent_strip_recesses",
+  "geometry": {
+    "W0_base": {
+      "min_xyz": [
+        0,
+        0,
+        0
+      ],
+      "max_xyz": [
+        160,
+        100,
+        12
+      ]
+    },
+    "W1_oblique_local_transform": {
+      "origin_world_xy": [
+        30,
+        25
+      ],
+      "theta_deg_ccw_from_X": 30,
+      "u_axis": [
+        0.8660254037844386,
+        0.5
+      ],
+      "v_axis": [
+        -0.5,
+        0.8660254037844386
+      ],
+      "local_z": "world Z"
+    },
+    "W1_strip": {
+      "min_uvz": [
+        0,
+        0,
+        12
+      ],
+      "max_uvz": [
+        100,
+        18,
+        25
+      ]
+    },
+    "W2_upper_step": {
+      "min_uvz": [
+        15,
+        12,
+        25
+      ],
+      "max_uvz": [
+        85,
+        18,
+        29
+      ]
+    },
+    "P1_through_capsule": {
+      "end_centres_xy": [
+        [
+          40,
+          12
+        ],
+        [
+          65,
+          12
+        ]
+      ],
+      "radius": 4,
+      "z": [
+        0,
+        12
+      ]
+    },
+    "P2_blind_capsule": {
+      "end_centres_xy": [
+        [
+          110,
+          12
+        ],
+        [
+          133,
+          12
+        ]
+      ],
+      "radius": 5,
+      "z": [
+        7,
+        12
+      ]
+    },
+    "P3_open_side_step": {
+      "min_xyz": [
+        130,
+        0,
+        9
+      ],
+      "max_xyz": [
+        148,
+        5,
+        12
+      ],
+      "open_face": "Y=0"
+    },
+    "P4_closed_top_recess": {
+      "min_uvz": [
+        30,
+        4,
+        21
+      ],
+      "max_uvz": [
+        64,
+        9,
+        25
+      ]
+    },
+    "P5_open_strip_notch": {
+      "min_uvz": [
+        70,
+        0,
+        17
+      ],
+      "max_uvz": [
+        83,
+        5,
+        25
+      ],
+      "open_face": "v=0"
+    }
+  },
+  "expected_analytic_observations": {
+    "solid_count": 1,
+    "volume_mm3": 211064.11512881203,
+    "through_slot_area_mm2": 250.2654824574367,
+    "blind_slot_area_mm2": 308.53981633974485,
+    "blind_slot_depth": 5,
+    "strip_top_recess_depth": 4,
+    "strip_open_notch_depth": 8,
+    "strip_top_max_z": 29,
+    "addressed_world_feature_relation": "P1,P2,P3 are on base, P4/P5 on raised strip; all disjoint as removals; P3 open at Y0, P5 open at local v0; not a standard guide or assembly."
+  },
+  "required_drawing": {
+    "paper": "А1 or A2 after physical extents",
+    "scales": [
+      "2:1",
+      "1:1",
+      "5:1 detail if needed"
+    ],
+    "views": [
+      "main elevation",
+      "plan true oblique strip",
+      "normal auxiliary view across strip u axis if needed",
+      "actual full section A-A y12 through both base capsules",
+      "actual full section Б-Б at local u=45 across P4 and upper step, viewer +u",
+      "actual full section В-В local u=76 across P5 and upper step, viewer +u"
+    ],
+    "dimensions": [
+      "160×100×12, total elevation29",
+      "origin X30,Y25, 30° CCW, strip100×18×13, W2 start15,length70,width6,height4",
+      "P1 endpoint centres x40/65,y12, R4 true ends, through depth12",
+      "P2 end centres x110/133,y12,R5,true blind depth5",
+      "P3 x130/length18,y0/5,depth3",
+      "P4 u30 length34,v4 width5,depth4; P5 u70 length13,v0 width5,depth8",
+      "use coordinate table in u,v if multiple oblique features; reference coordinate origin dimensioned, no false drafting datum"
+    ],
+    "not_authorized": [
+      "actual cutting or woodworking function",
+      "clamp or saw safety",
+      "standard fit/tolerance or material",
+      "load or process",
+      "tool attachment geometry"
+    ]
+  },
+  "sources_context_only": [
+    "https://www.festool.com/accessory/guide-rail-system/guide-systems/stops-and-attachments",
+    "https://www.bosch-professional.com/gb/en/products/fsn-wan-angle-guide-1600Z0000A"
+  ],
+  "source_geometry_copied": false
+}

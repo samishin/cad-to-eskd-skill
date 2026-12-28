@@ -1,5 +1,5 @@
 {
-  "scope": "exact final annotation files, each export and --regenerate separately accepted",
+  "scope": "exact current nine bundle receipts; 0059 actual isolated --regenerate passed, other eight unchanged prior exact reproduction receipts",
   "documents": [
     {
       "id": "0065",
@@ -398,7 +398,7 @@
       "id": "0059",
       "bundle_path": "verification/annotation-current/0059",
       "files_sha256": {
-        "annotations.json": "f2354723466715960b279aa9c73707a6d17a222c2fe2d7c76eecf5d746861fc4",
+        "annotations.json": "3add140bce9c5e270c1b50b5f47072472e72244fe162369c162b5591051115f0",
         "classes.txt": "e2ba9831206ad60861ed7e718da1c2ce0cfdac37504ea49ec6bf0e42301da3a1",
         "labels.txt": "63c96d6cb060e5ad3ad4c4da19e48d2a30f26d90de01c8541fd3d97fc64fac6a",
         "ocr/text-000.png": "407208cbbd34d5e7b36d7bfa95842c68a35e6f5c55666dc9d318d9d4333fc421",
@@ -503,15 +503,26 @@
         "ocr_groups/runout.png": "95230d05458468a246f4c03950198f42f277f5640f78824fc69b98267cc270d5",
         "ocr_groups/seat_fit.png": "0de7855bd069d65a08e6b8f4a471880e6c52f7469a6f98dea9d2274b18d075fe",
         "ocr_groups/slot_width.png": "17a3a3f8b277de4e671947b7ea8d61c85a67097f06347c2c5e598542438357d5",
-        "overlay.png": "fdc130e41522bdf709bc4993347047f44a83e97ff0e7252eb0afa7efc6f39c08",
-        "sheet.png": "5456195ec382890289b7e42e6665a44eb667f7e6904c1724af82a99a28f10e34"
+        "overlay.png": "9955c30c89d8766593442c36a901a870646e7e773b1452210613a4cd1fe8463b",
+        "sheet.png": "d768c23d760ab4ee7ff8b5608538b92c93c541283ed9b09dfc4b75aaddac4ee6"
       },
-      "pdf_sha256": "14a1dfeada86cb00a248a28d8839195e2631e05b132e035acaed1a705eec8ea3",
+      "pdf_sha256": "52b39f829c9fe6255996c165037470aa13c064e0ee034dd4019ddbaf7daf3035",
       "requirements_sha256": "4640b1fffbc00a0638799c24e7e3048ebf195a1d1a896c51e0539bd40d40646c",
       "step_sha256": {
         "SPURV-0059.step": "62027c440a8e3812b6ed46a004d43a19d45c418b5282156f2ddeba7d4bd22eda"
       },
-      "reproduced_and_verified": true
+      "reproduced_and_verified": true,
+      "terminal_transition_sha256": "53ed8c133188143df992e4469cbae9297f5b5fa138cfada6cc79af2bdbdba40d",
+      "exact_temp_regenerate_exit_code": 0,
+      "actual_regenerated_counts": {
+        "objects": 90,
+        "ocr_spans": 96,
+        "ocr_eligible": 96,
+        "ocr_overlapping": 0,
+        "structured_ocr_groups": 6,
+        "arrows": 59,
+        "yolo_rows": 149
+      }
     },
     {
       "id": "0063",

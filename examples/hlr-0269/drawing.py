@@ -1,3 +1,4 @@
+from terminal_tick import draw_tick
 from geometry import *
 from sheet_style import S,U,CAP
 from paper_form1_layout import form1
@@ -25,7 +26,7 @@ def section(s,g,fn,full=False,hatch=True):
 def bigarrow(s,x,y,dx,dy):
   a,b=x-dx*5.5,y-dy*5.5;s.poly([(x,y),(a-.85*dy,b+.85*dx),(a+.85*dy,b-.85*dx)],fill=1)
 def secmark(s,x,y,tx,m):
- s.line((x-5,y),(x+5,y),.8)
+ draw_tick(s,(x,y),((-1 if x==72 else 1),0),5,m,first=(x==72 and tx=='А'),width=.8,first_vector=(-1,0))
  d=-1 if m=='reverse_section' and tx=='Б' else 1
  s.line((x,y-d*13),(x,y),s.thin);bigarrow(s,x,y,0,d)
  s.text(x-12 if x<150 else x+12,y-2,tx,7)
@@ -56,7 +57,7 @@ def render(step,pdf,m=None):
  s.line((105,225),(105,235),.30);bigarrow(s,105,235,0,1);s.text(94,228,'Г',7);s.text(340,55,'Г',7)
  # Actual full longitudinal cut Д-Д through radial flat normal.
  for y in (229,391):
-  s.line((150,y-5),(150,y+5),.8);s.line((137,y),(150,y),.30);bigarrow(s,150,y,1,0);s.text(127,y+2,'Д',7)
+  draw_tick(s,(150,y),(0,(-1 if y==229 else 1)),5,m,width=.8,first_vector=(0,-1));s.line((137,y),(150,y),.30);bigarrow(s,150,y,1,0);s.text(127,y+2,'Д',7)
  s.text(545,55,'Д-Д',7)
  # Overall axial length and true flange size on main/section.
  s.vd(40,75,195,90,78,'60±0,2' if m!='wrong_length' else '61±0,2')

@@ -1,0 +1,270 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0373",
+  "drawing_designation": "СПУРВ.0373 СБ",
+  "name": "Пакет учебный из трёх раздельных пластин",
+  "revision": "01",
+  "profile": "civil_static_three_layer_display_plate_stack_open_middle_capsule_channel_connects_round_base_and_elliptic_top_apertures_separate_capped_blind_and_top_hole",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_and_static_assembly_only",
+    "status": "authorial_nominal_geometry_verified_by_actual_checks",
+    "scope": "Три статически расположенные гражданские учебные пластины, не утверждение скрепления, герметичности, работы канала, нагрузки, сварки или клеевого соединения. Фактические проверки и связанные учебные листы отдельно. Не выпуск КД."
+  },
+  "definitions": {
+    "P1": {
+      "designation": "СПУРВ.0373.001",
+      "name": "Плита нижняя",
+      "local_xyz": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          120,
+          70,
+          6
+        ]
+      ],
+      "round_through": {
+        "xy": [
+          60,
+          35
+        ],
+        "diameter": 18
+      },
+      "independent_blind": {
+        "xy": [
+          90,
+          35
+        ],
+        "diameter": 12,
+        "top_z": 6,
+        "floor_z": 3
+      }
+    },
+    "P2": {
+      "designation": "СПУРВ.0373.002",
+      "name": "Пластина средняя",
+      "local_xyz": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          100,
+          50,
+          5
+        ]
+      ],
+      "open_slot": {
+        "local_centerline_y": 25,
+        "radius": 8,
+        "mouth_local_x": 0,
+        "end_center_local_x": 62,
+        "open_faces": [
+          "X0",
+          "Z0",
+          "Z5"
+        ],
+        "true_end": "positive-X semicircle"
+      }
+    },
+    "P3": {
+      "designation": "СПУРВ.0373.003",
+      "name": "Пластина верхняя",
+      "local_xyz": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          110,
+          60,
+          4
+        ]
+      ],
+      "elliptic_through": {
+        "local_center_xy": [
+          55,
+          30
+        ],
+        "semiaxes": [
+          10,
+          6
+        ],
+        "orientation_deg": 0
+      },
+      "independent_round_through": {
+        "local_center_xy": [
+          87,
+          30
+        ],
+        "diameter": 8
+      }
+    }
+  },
+  "assembly": {
+    "root": "SPURV_0373_STATIC",
+    "occurrences": [
+      {
+        "id": "P1_BASE",
+        "part": "P1",
+        "position": 1,
+        "translation_xyz": [
+          0,
+          0,
+          0
+        ],
+        "rotation_matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "id": "P2_MIDDLE",
+        "part": "P2",
+        "position": 2,
+        "translation_xyz": [
+          10,
+          10,
+          6
+        ],
+        "rotation_matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "id": "P3_TOP",
+        "part": "P3",
+        "position": 3,
+        "translation_xyz": [
+          5,
+          5,
+          11
+        ],
+        "rotation_matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "contacts": "P1/P2 only horizontal z6 material intersection, P2/P3 only horizontal z11; P1/P3 separated",
+    "void_relationships": "central round aperture P1 and elliptical P3 open into through-thickness edge-open slot P2; only overlapping portions communicate, do not claim coaxial conformity. P1 blind independent and capped by solid P2 bottom. P3 independent round bore stops at solid P2 top. No claimed sealing."
+  },
+  "BOM": {
+    "rows": [
+      {
+        "position": 1,
+        "definition": "P1",
+        "quantity": 1
+      },
+      {
+        "position": 2,
+        "definition": "P2",
+        "quantity": 1
+      },
+      {
+        "position": 3,
+        "definition": "P3",
+        "quantity": 1
+      }
+    ],
+    "spec_table": "ГОСТ Р2.106-2019 Изм.1 приложение А форма1",
+    "titleblock": "ГОСТ Р2.104-2023 форма2",
+    "linked_detail_sheets_pending": true
+  },
+  "sections": [
+    {
+      "id": "А-А",
+      "plane": "y=35",
+      "observer_from": "+Y",
+      "features": [
+        "all central openings",
+        "P1 capped blind P3 independent bore",
+        "P2 slot open left"
+      ],
+      "role": "full_cut"
+    },
+    {
+      "id": "Б-Б",
+      "plane": "x=60",
+      "observer_from": "+X",
+      "features": [
+        "round P1, slot P2, ellipse P3 actual central shapes",
+        "two material contact flanks"
+      ],
+      "role": "full_cut"
+    },
+    {
+      "id": "В-В",
+      "plane": "x=92",
+      "observer_from": "+X",
+      "features": [
+        "P3 axis Ø8, eccentric off-axis P1 blind chord, solid P2"
+      ],
+      "role": "full_cut"
+    }
+  ],
+  "unknown_fields": {
+    "material_each": null,
+    "mass_each": null,
+    "tolerances": null,
+    "surface_roughness": null,
+    "datum_system": null,
+    "fits": null,
+    "coating": null,
+    "joining_method": null,
+    "seal": null,
+    "functional_flow": null,
+    "load": null,
+    "manufacturing_process": null,
+    "assembly_sequence": null
+  },
+  "layout": "A1 2:1, реальные план и контур, три полных разреза; позиции 1/2/3 по действительным вхождениям. Отдельная спецификация A4 и связанные чертежи каждой детали. Не утверждать что отверстия сборки сквозные по всему пакету, не выдумывать шов или крепёж."
+}

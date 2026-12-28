@@ -38,6 +38,8 @@ def body(root,profile,step,pdf,passport,*,prebind=False):
    need(glyph['pdf_sha256']==sha(pdf) and not glyph['overlap_cases'],'current glyph/PDF binding mismatch')
   if sid=='0266':
    need(set(glyph)=={pdf.name,'specification.pdf'} and all(not v['overlap_cases'] and v['pdf_sha256']==sha(folder/n) for n,v in glyph.items()),'assembly/spec stored glyph mismatch')
+ from terminal_transition_gate import BINDINGS,validate as validate_terminal
+ if sid in BINDINGS:expected=validate_terminal(root,sid,expected)
  need(p==expected,'recovered passport exact authority/link schema mismatch')
  # Strictly isolate installed leaf code. The verifier is always executed as
  # a subprocess (one profile per process), never import untrusted registry paths.

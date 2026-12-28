@@ -1,0 +1,176 @@
+{
+  "scope": "actual observed XCAF component definition links for one educational assembly, no extra registry count",
+  "assembly_designation": "СПУРВ.0365",
+  "revision": "01",
+  "source_A_sha256": "ca0a892646c155b4a3501a76e40446bc6128d9e9df38871888941a33889b2e49",
+  "source_B_sha256": "489b37d8bb5ca1692fc3e7b8f034387e6f3a84cf2727fcf5ce1948dc359f7989",
+  "rows": [
+    {
+      "position": 1,
+      "source_definition_id": "P1",
+      "designation": "СПУРВ.0365.001",
+      "revision": "01",
+      "actual_format": "А2",
+      "step_file": "P1.step",
+      "step_sha256": "09ee1bc20dea92861db5ca7528f03cae109b87e32744bd3900d2f86f344f1457",
+      "pdf_file": "P1.pdf",
+      "pdf_sha256": "41deae31ff1a14373f36fd1be746d5b0795d86b838015d5fa527e03f51cf963c",
+      "source_occurrences": {
+        "A": {
+          "address": [
+            "0:1:1:1",
+            "0:1:1:1:1"
+          ],
+          "definition": "0:1:1:2",
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "B": {
+          "address": [
+            "0:1:1:1",
+            "0:1:1:1:1"
+          ],
+          "definition": "0:1:1:2",
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "cross_state_and_extracted_definition_symdiff_zero": true,
+      "material": null,
+      "manufacturing_release_allowed": false,
+      "counts_as_additional_registry_sheet": false
+    },
+    {
+      "position": 2,
+      "source_definition_id": "P2",
+      "designation": "СПУРВ.0365.002",
+      "revision": "01",
+      "actual_format": "А2",
+      "step_file": "P2.step",
+      "step_sha256": "186eef28e91a2328eae570ec69545ad3e273b5461d9a6531ea1c092190c08bed",
+      "pdf_file": "P2.pdf",
+      "pdf_sha256": "8517a943d54b630da6bd6cab2279461d49a0d1d04a9ea9284c3cd8d0dbeabfaf",
+      "source_occurrences": {
+        "A": {
+          "address": [
+            "0:1:1:1",
+            "0:1:1:1:2"
+          ],
+          "definition": "0:1:1:3",
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              40.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              25.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              8.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "B": {
+          "address": [
+            "0:1:1:1",
+            "0:1:1:1:2"
+          ],
+          "definition": "0:1:1:3",
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              75.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              25.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              8.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "cross_state_and_extracted_definition_symdiff_zero": true,
+      "material": null,
+      "manufacturing_release_allowed": false,
+      "counts_as_additional_registry_sheet": false
+    }
+  ],
+  "manufacturing_release_allowed": false
+}

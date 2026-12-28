@@ -1,0 +1,51 @@
+{
+  "status": "CLOSED_AUTHORIAL_SEMANTIC_REVIEW_EDUCATIONAL_ONLY",
+  "source_semantic_review_required": false,
+  "original_rev01_review_preserved": true,
+  "rev01_reviewed_raw_sha256": "b03394754059c400fd625353dd87e40c125bcd5f5a00c46cc70e41d74795f5a8",
+  "rev01_reviewed_passport_sha256": "789b2c6dc15aadc5a85533cc2ef826ba5dbfd73429ef59f0c9d18f7a0f22620a",
+  "rev01_reviewed_report_sha256": "533b3bda818ff4c9663cd0379e937119d0a16f1611bf8d967090689715c76827",
+  "rev01_reviewed_pdf_sha256": "dc377719c7d6233217079f0b7fe1b773b8b94e36c042d9c4a8fc8664df25f307",
+  "immutable_rev01_archive_library_id": "libfile_4c07f51a61748191adecf966ef6a513f",
+  "immutable_rev01_archive_sha256": "5adf697d25f8d6bbb9377a453a86ff5ed50164cd32e5f4c09c9a1dd0c8a7c352",
+  "original_source_sha256": "23607e48cff4308ff2cbe99a6d46d61b28149542a2b02c5383aa09688b05d61b",
+  "author_rev02_source_sha256": "b886fbd9a142e604a6995b8c56a685e72be54a54e84b7bb6d46c701e61d4ffdb",
+  "actual_rev02_raw_sha256": "089c48f6f9714bad70f72c0a4a740f6dd713e546abe7a33014ad01c90c235065",
+  "actual_rev02_report_sha256": "b6d2641ed5f57f27e6001d7a379e4b17320abc3dd46bbfd596d27d941f2e27a2",
+  "source_transition_proof_sha256": "ac37701252863832e5ea5ff84ca95b4bcb1728bb84f6db8e707802a8bf916724",
+  "revision_locality_proof_sha256": "13922a6f1d81d7bcb1c88a41f99a088927b764b081d929472d4cc8dac1d633bf",
+  "whole_geometry_and_contacts_report_unchanged": true,
+  "all_component_STEP_PDF_spec_CSV_exactly_unchanged": true,
+  "catalog_only_authority_sha_changed": true,
+  "actual_section_closure": {
+    "status": "AUTHOR_CORRECTED_EDUCATIONAL_ASSERTION",
+    "exact_plane_preserved": "y=38",
+    "P2_extent_y": [
+      16,
+      38
+    ],
+    "detail": "Секущая совпадает с задней торцевой гранью P2. Поз. 2 видна позади плоскости обычным контуром; Б-Б и В-В действительно рассекают ее внутренний материал. Исходная геометрия, плоскость и положения неизменны."
+  },
+  "actual_boundary_closure": {
+    "id": "pocket_gap",
+    "xyz": [
+      77,
+      38,
+      10
+    ],
+    "status": "AUTHOR_CORRECTED_BOUNDARY_UNDEFINED",
+    "corrected_expected": [
+      false,
+      false,
+      null
+    ],
+    "actual_boundary_inclusive": [
+      false,
+      false,
+      true
+    ],
+    "cause": "X=77 точно на плоской границе P3; внутреннюю/внешнюю классификацию в граничной точке не определяем. Фактически проверяются смещения −0,1/+0,1 мм."
+  },
+  "actual_geometry_source_proofs_rerun": true,
+  "manufacturing_release_allowed": false
+}

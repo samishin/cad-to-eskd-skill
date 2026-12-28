@@ -1,0 +1,21 @@
+{
+  "scope": "isolated actual old B placement negative; only label address changed; no production claim",
+  "negative": {
+    "mutation": "old_top_B_label_glyph_overlap",
+    "findings": [
+      {
+        "text": "Б",
+        "bbox_mm": [
+          267.014,
+          152.921,
+          272.986,
+          163.473
+        ],
+        "overlap_pixels": 209
+      }
+    ]
+  },
+  "current_pdf_sha256": "bcfd7f944332727567150c7aee6d7e41a633fa7584fbbfcb801b081fc50dee9f",
+  "current_full_glyph_findings": [],
+  "old_pdf_sha256": "37d53b92001dfaf9fb5a74dc80428279142626b2d0df633e35fc2e84e16edc2f"
+}

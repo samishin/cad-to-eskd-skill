@@ -1,0 +1,1 @@
+Предыдущий terminal-proof.json относится к промежуточному PDF bf888d38...; current terminal recheck and glyph proof отдельны и привязаны к новому PDF. Для воспроизведения независимого depth_glyph_proof.py скопировать из verification в отдельное окружение примера старый intermediate PDF и legacy replay; исходные geometry/raw неизменны.

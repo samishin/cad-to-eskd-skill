@@ -1,0 +1,199 @@
+{
+  "id": "0262",
+  "old_pdf_sha256": "66e7240c5afb59cc59f68d5a777b064251cf7d0423af832a341165a0ae610b54",
+  "new_pdf_sha256": "541bf05692d386275daf237980f74478518fa960a482be2c6c89f6198b3e41bf",
+  "step_sha256": "924c7d0752c7ac834b75d8fbba043d1fc2fab894b76ce9670108883964e5e20a",
+  "raw_sha256": "ece35e245a1a149128f714d9de2e751e1eb3d77e369a9fa8733ebe45d42703ad",
+  "legacy_source_replay_exact": true,
+  "actual_selected_ticks": [
+    {
+      "section": "А",
+      "tip_mm": [
+        144.9999887254503,
+        290.00017123752167
+      ],
+      "outward_vector": [
+        -1,
+        0
+      ],
+      "actual_signed_endpoints_mm": [
+        -5.700007375081384,
+        2.499987369113512
+      ],
+      "actual_length_mm": 8.199994744194896,
+      "width_mm": 0.8000001231829325,
+      "ink1200": [
+        11968,
+        11968
+      ],
+      "path_indexes": {
+        "tick": 7832,
+        "head": 7834,
+        "shaft": 7833
+      }
+    },
+    {
+      "section": "А",
+      "tip_mm": [
+        374.9999355740017,
+        290.00017123752167
+      ],
+      "outward_vector": [
+        1,
+        0
+      ],
+      "actual_signed_endpoints_mm": [
+        -5.699824354383679,
+        2.5001488579644047
+      ],
+      "actual_length_mm": 8.199973212348084,
+      "width_mm": 0.8000001231829325,
+      "ink1200": [
+        11968,
+        11968
+      ],
+      "path_indexes": {
+        "tick": 7835,
+        "head": 7837,
+        "shaft": 7836
+      }
+    }
+  ],
+  "only_actual_changed_path_indices": [
+    7832,
+    7835
+  ],
+  "extended_changed_paths": [
+    7834,
+    7837
+  ],
+  "identical_other_vectors": 8079,
+  "all_text_runs_identical": 125,
+  "whole_page_locality": [
+    {
+      "dpi": 300,
+      "pixels_total": 69696944,
+      "changed_inside": 758,
+      "changed_outside": 0
+    },
+    {
+      "dpi": 600,
+      "pixels_total": 278773744,
+      "changed_inside": 2854,
+      "changed_outside": 0
+    }
+  ],
+  "glyph_old": {
+    "pdf_sha256": "66e7240c5afb59cc59f68d5a777b064251cf7d0423af832a341165a0ae610b54",
+    "scope": "source-separated flat vector page; candidate intersections require contextual review",
+    "state": "NO_SELECTED_INK_OVERLAP",
+    "dpi": 600,
+    "all_text_runs": 125,
+    "findings": [],
+    "manufacturing_release_allowed": false
+  },
+  "glyph_new": {
+    "pdf_sha256": "541bf05692d386275daf237980f74478518fa960a482be2c6c89f6198b3e41bf",
+    "scope": "source-separated flat vector page; candidate intersections require contextual review",
+    "state": "NO_SELECTED_INK_OVERLAP",
+    "dpi": 600,
+    "all_text_runs": 125,
+    "findings": [],
+    "manufacturing_release_allowed": false
+  },
+  "old_new_norm_text_findings": [],
+  "old_new_font_ratio": [
+    {
+      "page": 1,
+      "label": "А-А",
+      "bbox_mm": [
+        537.557,
+        48.45,
+        552.442,
+        57.944
+      ],
+      "letter_dark_pixels": [
+        1273,
+        1290
+      ],
+      "selected_letter_ink_visible": true,
+      "label_outline_h_mm": 7.013907403488539,
+      "median_dimension_digit_outline_h_mm": 3.5000000592424634,
+      "dimension_samples": 3,
+      "ratio": 2.003973509933775,
+      "classification": "selected_ratio_screen_ok",
+      "table_reference_witness": null,
+      "scope": "physical embedded glyph outline from text trace; selected local letter raster ink separately; numerical screen threshold is internal, not ЕСКД tolerance"
+    },
+    {
+      "page": 1,
+      "label": "Б (5:1)",
+      "bbox_mm": [
+        634.798,
+        123.45,
+        657.198,
+        132.944
+      ],
+      "letter_dark_pixels": [
+        1300
+      ],
+      "selected_letter_ink_visible": true,
+      "label_outline_h_mm": 6.9768213101455725,
+      "median_dimension_digit_outline_h_mm": 3.5000000592424634,
+      "dimension_samples": 3,
+      "ratio": 1.9933774834437086,
+      "classification": "selected_ratio_screen_ok",
+      "table_reference_witness": null,
+      "scope": "physical embedded glyph outline from text trace; selected local letter raster ink separately; numerical screen threshold is internal, not ЕСКД tolerance"
+    }
+  ],
+  "old_new_paper_width": {
+    "pdf_sha256": "541bf05692d386275daf237980f74478518fa960a482be2c6c89f6198b3e41bf",
+    "pages": [
+      {
+        "page": 1,
+        "paper_mm": [
+          841.0,
+          594.0
+        ],
+        "provisional_min_width_mm": 0.3,
+        "candidate_paths_below": 0,
+        "width_histogram": {
+          "0.6": 157,
+          "0.3": 583,
+          "0.8": 2,
+          "0.55": 1,
+          "0.52": 4,
+          "0.35": 7,
+          "0.48": 1
+        },
+        "sample_addresses": [],
+        "status": "UNKNOWN_NO_BELOW_THRESHOLD_CANDIDATES"
+      }
+    ],
+    "manufacturing_release_allowed": false,
+    "scope": "selected black vector strokes, paper ink-like reference table; role/print path and absolute applicability require separate review"
+  },
+  "negatives": {
+    "terminal_old": "('terminal distance/length/side', '0262', (145, 290), [-4.000014241536462, 4.000003475613056], 8.000017717149518)",
+    "terminal_old_one": "('terminal distance/length/side', '0262', (145, 290), [-4.000014241536462, 4.000003475613056], 8.000017717149518)",
+    "terminal_short": "('terminal distance/length/side', '0262', (145, 290), [-4.500005255805121, 2.499987369113512], 6.999992624918633)",
+    "terminal_wrong_side": "('terminal distance/length/side', '0262', (145, 290), [-2.49999813503689, 5.700007375081384], 8.200005510118274)",
+    "terminal_long": "('terminal distance/length/side', '0262', (145, 290), [-18.50002280341255, 2.499987369113512], 21.00001017252606)",
+    "actual_partial_mask_0": {
+      "rejection": "('actual terminal ink masked', '0262', (145, 290), (10912, 11968))",
+      "retained_vectors": 8081,
+      "dark_before": 1156,
+      "dark_after": 67
+    },
+    "actual_partial_mask_1": {
+      "rejection": "('actual terminal ink masked', '0262', (375, 290), (10912, 11968))",
+      "retained_vectors": 8081,
+      "dark_before": 1156,
+      "dark_after": 67
+    }
+  },
+  "negative_count": 7,
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

@@ -1,0 +1,41 @@
+{
+  "scope": "selected actual 1200dpi raster white spacing; no manufacturing or functional clearance",
+  "pdf_sha256": "46b0170a567798c599fc5e7d2a78235545ddd19cdaeb81ea4b1e68b88414ff32",
+  "positives": [
+    {
+      "actual_center_mm": [
+        438,
+        402
+      ],
+      "actual_white_interval_mm": [
+        50.32,
+        50.699999999999996
+      ],
+      "actual_white_span_mm": 0.37999999999999545,
+      "sample_angle_deg": 220,
+      "DPI": 1200,
+      "nominal_centerline_separation_mm": 1,
+      "internal_min_white_span_mm": 0.2
+    },
+    {
+      "actual_center_mm": [
+        615,
+        402
+      ],
+      "actual_white_interval_mm": [
+        50.32,
+        50.699999999999996
+      ],
+      "actual_white_span_mm": 0.37999999999999545,
+      "sample_angle_deg": 220,
+      "DPI": 1200,
+      "nominal_centerline_separation_mm": 1,
+      "internal_min_white_span_mm": 0.2
+    }
+  ],
+  "negative": {
+    "mutation": "black_mask_selected_enlarged_gap",
+    "reason": "('selected white gap threshold internal, not standard', 0)"
+  },
+  "manufacturing_release_allowed": false
+}

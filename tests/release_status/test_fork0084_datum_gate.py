@@ -27,5 +27,7 @@ class LegacyExactPDF(unittest.TestCase):
     r=Path(td);leaf=r/f'examples/hlr-{sid}';leaf.mkdir(parents=True)
     for n in (f'SPURV-{sid}.step',f'SPURV-{sid}.pdf','requirements.json','corpus-passport.json'):shutil.copyfile(ROOT/f'examples/hlr-{sid}'/n,leaf/n)
     pdf=leaf/f'SPURV-{sid}.pdf';pdf.write_bytes(pdf.read_bytes()+b'\n% changed\n');p=leaf/'corpus-passport.json';profile=json.loads(p.read_text())['profile']
-    with self.assertRaisesRegex(ValueError,'Не совпала привязка'):a.audit(r,profile,leaf/f'SPURV-{sid}.step',pdf,p)
+    # 0064 now fails at the stronger exact complete terminal inventory before the older PDF-only binding.
+    expected='terminal exact complete leaf mismatch 0064' if sid=='0064' else 'Не совпала привязка'
+    with self.assertRaisesRegex(ValueError,expected):a.audit(r,profile,leaf/f'SPURV-{sid}.step',pdf,p)
 if __name__=='__main__':unittest.main()

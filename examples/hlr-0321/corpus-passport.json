@@ -3,7 +3,7 @@
   "revision": "01",
   "profile": "civil_two_plane_static_fixture_three_identical_pads_one_nested_subassembly",
   "step_sha256": "007d7cf8c2b6fab49430c7055a55c4b9439e248f30cedc0b7c0a176b1820d848",
-  "pdf_sha256": "66c85697900e21fed33b9c71a05dc3d0a2676ff84d630f1380caa634e9ec0a91",
+  "pdf_sha256": "69a0ab32470c37cd64d958c035ae22c5c917721cbda1c452bba8e5e2cce50ba8",
   "profile_requirements_sha256": "9840b2246f173c9a22f3d60125ef171645dd8e0df22f979bca5d97e8208c7aeb",
   "manufacturing_release_allowed": false,
   "release_blockers": [
@@ -20,5 +20,12 @@
     "specification-A.csv": "49485ec38e578fad9472bf21bd9865e2920985b1722455a40ef3f5e2600d63e0",
     "occurrences.csv": "4d6702a55efc5243eeee6efef8ccca7f33cd26bedbaed4cd4e508050b077b769",
     "expanded.csv": "86fc36caf3d8078c6cac851b3ee95e7ed95360e550471ab5762a9bc24a3e1a15"
-  }
+  },
+  "terminal_correction_sha256": "a55be990be2df73b266ae90b223b5d20b717eafe93a3aa4d0767cd4e62e257b7",
+  "terminal_correction_scope": "selected physically verified cut-terminal length and end offset only",
+  "terminal_strict_profile_report_sha256": "ac07aad17226fe39e6a9ad391ceedc6267704b983caef7b139776035e88ab299",
+  "terminal_new_negative_count": 9,
+  "terminal_existing_negative_count": 54,
+  "terminal_exact_pdf_replay": true,
+  "terminal_preexisting_glyph_review": []
 }

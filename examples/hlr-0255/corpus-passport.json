@@ -3,12 +3,19 @@
   "revision": "02",
   "profile": "civil_housing_three_parallel_offset_bores_two_open_communicating_window_third_isolated",
   "step_sha256": "6576e09c58606138bad7fba45b28ad127867cce38e4df11d79bdb23db1c51e54",
-  "pdf_sha256": "dec8e07ef05ed6de28391ac53b27f5344866855809f12fed38c4a81d8c91c53a",
+  "pdf_sha256": "488bf7ba89af878fca7466ef54d3b6b0c50a281f3ec59c4dd3848527a462f5bd",
   "profile_requirements_sha256": "240cc1a0dba2d8400dd87be395ed0d1916f8b87b74f6584c96f85ebd14fcc81a",
   "manufacturing_release_allowed": false,
   "release_blockers": [
     "Новая учебная редакция по сохранившейся карте, не прежнее КД. Геометрическая связность не доказывает гидравлику, герметичность или эксплуатационные условия.",
     "Учебные допуски и локальные Ra, материал, масса, технология, расчет прочности и функциональное сопряжение не заданы.",
     "Подписи, организация-разработчик, независимый полный нормоконтроль, нативный КОМПАС/CDW не подтверждены."
-  ]
+  ],
+  "terminal_correction_sha256": "c5081a4dd2350e2c7ff0570bd3da22fc00b6909ad6005bfe245d8a4c6aadb4cd",
+  "terminal_correction_scope": "selected physically verified cut-terminal length and end offset only",
+  "terminal_strict_profile_report_sha256": "6ace37961d3d6d623d89f747f7693b8be6c4ac57b284e6f009e2e7dea44b6e0a",
+  "terminal_new_negative_count": 11,
+  "terminal_existing_negative_count": 57,
+  "terminal_exact_pdf_replay": true,
+  "terminal_preexisting_glyph_review": []
 }

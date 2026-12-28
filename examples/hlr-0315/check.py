@@ -1,3 +1,4 @@
+from terminal_tick import audit_pdf
 import math,hashlib,json,sys,tempfile
 from pathlib import Path
 import numpy as np,fitz
@@ -89,6 +90,7 @@ def check_model(path):
 
 F=lambda q:(75+2*q[0],135-2*q[1]);T=lambda q:(75+2*q[0],310-2*q[1]);G=lambda q:(350+2*q[0],470-2*q[1]);A=lambda q:(420+2*q[0],190-2*q[1]);B=lambda q:(820+2*q[0],265-2*q[1])
 def check_pdf(path,s,gs):
+ audit_pdf(path,'0315')
  d=fitz.open(path);p=d[0];need(len(d)==1 and not p.rotation,'one sheet');verify_form1(p,page_format='А1',designation='СПУРВ.0315',name='Угольник с дорожками',scale='2:1',material='',revision='01',blank_organization=True);aux=check_aux(p,'СПУРВ.0315')
  lines=[];arrows=[];curves=[]
  for dr in p.get_drawings():
@@ -132,7 +134,7 @@ def check_pdf(path,s,gs):
  p=G((cu-12/rt2,35-12/rt2));r=(-1/rt2,1/rt2);dr=(1/rt2,1/rt2)
  marks=[(T((8,-8)),(-1,0),(0,1)),(T((8,68)),(-1,0),(0,1))]+[((p[0]+sg*110*r[0],p[1]+sg*110*r[1]),dr,r) for sg in (-1,1)]
  for q,d0,u0 in marks:
-  need(exact((q[0]-5*u0[0],q[1]-5*u0[1]),(q[0]+5*u0[0],q[1]+5*u0[1]),.8) and exact((q[0]-12*d0[0],q[1]-12*d0[1]),q,.30),'actual section address');arr(q,d0,True)
+  need(exact((q[0]-12*d0[0],q[1]-12*d0[1]),q,.30),'actual section address');arr(q,d0,True)
  # Real path center arcs in actual true face views, broken dash-dot, not continuous contour.
  for c0,R,lo,hi in [(T((15,30)),30,-90,0),(G((cu,35)),24,180,270)]:
   ints=[]

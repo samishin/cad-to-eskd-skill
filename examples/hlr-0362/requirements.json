@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0362",
+  "name": "Диск учебный с криволинейными выступами",
+  "revision": "01",
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "authorial_educational_geometry_and_requirements",
+    "scope": "Гражданский учебный образец геометрии круговых дуг. Не зубчатая передача, не цепное колесо, не расчет нагрузки, зацепления или технологии."
+  },
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "units": "mm",
+  "geometry": {
+    "base": {
+      "center_xy": [
+        0,
+        0
+      ],
+      "radius": 42,
+      "z": [
+        0,
+        24
+      ]
+    },
+    "external_lobes": {
+      "count": 10,
+      "center_radius": 42,
+      "radius": 8,
+      "phase_deg": 0,
+      "increment_deg": 36,
+      "geometry": "union of finite base cylinder with 10 circular cylinders; circles cut each other at genuine non-tangential intersections",
+      "axial_extent": [
+        0,
+        24
+      ]
+    },
+    "through_bore": {
+      "radius": 8,
+      "center_xy": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        24
+      ]
+    },
+    "front_blind_pocket": {
+      "id": "P",
+      "center_xy": [
+        15,
+        9
+      ],
+      "radius": 8,
+      "mouth_z": 24,
+      "floor_z": 19,
+      "depth": 5
+    },
+    "rear_sector_pocket": {
+      "id": "Q",
+      "center_xy": [
+        0,
+        0
+      ],
+      "radius_inner": 24,
+      "radius_outer": 32,
+      "angle_deg_ccw_from_positive_X": [
+        150,
+        205
+      ],
+      "mouth_z": 0,
+      "floor_z": 7,
+      "depth": 7
+    },
+    "axes": "X points through center of lobe 0; Y CCW viewed from +Z. This is purely geometric indexing, not assigned datum.",
+    "sections": [
+      {
+        "id": "А-А",
+        "plane": "y=9",
+        "observer": "+Y",
+        "addresses": [
+          "P"
+        ],
+        "role": "full_cut_pending_actual_material_and_rear_geometry"
+      },
+      {
+        "id": "Б-Б",
+        "plane": "radial azimuth 177.5deg through O",
+        "observer": "normal to plane, arrow to specify before drawing",
+        "addresses": [
+          "Q",
+          "through_bore"
+        ],
+        "role": "full_cut_required_if_two_material_components"
+      }
+    ]
+  },
+  "requirements_unknown": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "surface_roughness": null,
+    "heat_treatment": null,
+    "coating": null,
+    "manufacturing_process": null,
+    "datum_system": null,
+    "gear_module": null,
+    "pitch_circle": null,
+    "tooth_standard": null,
+    "accuracy_grade": null,
+    "load": null,
+    "conjugacy": null,
+    "fit": null
+  },
+  "layout": "Однолистовой A1, план 2:1, противоположный торцевой вид со стрелкой, два физически действительных разреза; выносной элемент В 5:1 с фактическим смежным корнем и выступом; окончательная компоновка и масштаб только после измерения PDF."
+}

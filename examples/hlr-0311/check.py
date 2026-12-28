@@ -1,3 +1,4 @@
+from terminal_tick import audit_pdf
 import math,hashlib,json,sys,tempfile
 from pathlib import Path
 import numpy as np,fitz
@@ -62,6 +63,7 @@ def check_model(path):
  return s,gs,{'faces':10,'actual_cones':cones,'analytic_volume_mm3':vol,'imported_volume_mm3':s.Volume(),'material_void_witnesses':dict(n),'actual_sections':sections}
 T=lambda q:(175+2*q[0],250-2*q[1]);F=lambda q:(175+2*q[0],110-2*q[1]);A=lambda q:(435+2*q[0],185-2*q[1]);B=lambda q:(655+2*q[0],185-2*q[1]);C=lambda q:(450+5*(q[0]-37),390-5*(q[1]-13))
 def check_pdf(path,s,gs):
+ audit_pdf(path,'0311')
  d=fitz.open(path);p=d[0];need(len(d)==1 and not p.rotation,'one sheet');verify_form1(p,page_format='А1',designation='СПУРВ.0311',name='Диск кольцевой',scale='2:1',material='',revision='01',blank_organization=True);aux=check_aux(p,'СПУРВ.0311')
  lines=[];arrows=[];curves=[]
  for dr in p.get_drawings():
@@ -100,7 +102,7 @@ def check_pdf(path,s,gs):
  for q,r in [((95,110),(95,130)),((255,110),(255,130)),((255,74),(277,74)),((255,110),(277,110)),((163,66),(128,66)),((163,74),(128,74)),((511.8,149),(544,149)),((501,173),(544,173)),((655+2*math.sqrt(40**2-18**2),149),(752,149)),((631,165),(752,165))]:need(exact(q,r,.30),'actual dimension extension')
  for tip,el,end in [(T((-10/math.sqrt(2),10/math.sqrt(2))),(121,204),(90,204)),(T((30-14/math.sqrt(2),14/math.sqrt(2))),(235,185),(275,185)),(T((-18-8/math.sqrt(2),-14-8/math.sqrt(2))),(108,312),(72,312)),(T((-6,19)),(145,178),(110,178))]:need(exact(tip,el,.30) and exact(el,end,.30),'actual feature leader');arr(tip,(tip[0]-el[0],tip[1]-el[1]))
  for q,d0,u in [(T((-45,0)),(0,-1),(1,0)),(T((45,0)),(0,-1),(1,0)),(T((-18,-44)),(-1,0),(0,1)),(T((-18,44)),(-1,0),(0,1))]:
-  need(exact((q[0]-5*u[0],q[1]-5*u[1]),(q[0]+5*u[0],q[1]+5*u[1]),.8) and exact((q[0]-12*d0[0],q[1]-12*d0[1]),q,.30),'actual section address');arr(q,d0,True)
+  need(exact((q[0]-12*d0[0],q[1]-12*d0[1]),q,.30),'actual section address');arr(q,d0,True)
  ctr=A((37,13));need(exact((ctr[0]+19/math.sqrt(2),ctr[1]+19/math.sqrt(2)),(554,215),.30) and exact((554,215),(578,215),.30),'detail source shelf')
  for c0,r in [(ctr,19),((450,390),47.5)]:
   need(sum(abs(w-.3)<.004 and all(abs(math.dist(q,c0)-r)<.04 for q in (cc[0],cc[-1])) for cc,w in curves)==4,'physical detail circle')

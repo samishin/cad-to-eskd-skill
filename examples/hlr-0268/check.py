@@ -117,7 +117,9 @@ _CACHE={}
 def cv(a,d):
  if id(a) not in _CACHE:_CACHE[id(a)]=views(a,d)
  return _CACHE[id(a)]
+from terminal_tick import audit_pdf
 def check_pdf(path,a,d,g):
+ audit_pdf(path,"0268")
  with fitz.open(str(path)) as doc:
   need(len(doc)==1,'one assembly page');p=doc[0]
   verify_form1(p,page_format='А1',designation='СПУРВ.0268 СБ',name='Оснастка с двумя направляющими',scale='2:1',material='',revision='01',blank_organization=True)
@@ -127,7 +129,7 @@ def check_pdf(path,a,d,g):
    dx,dy=d;m=math.hypot(dx,dy);dx/=m;dy/=m;b=(t[0]-dx*2.7,t[1]-dy*2.7);exp=[t,(b[0]-.55*dy,b[1]+.55*dx),(b[0]+.55*dy,b[1]-.55*dx)]
    need(any(all(any(math.dist(q,v)<.065 for v in vv) for q in exp) for vv in arrows),('physical arrow',t,d))
   for x,y,dx,dy in [(38,341,0,-1),(362,341,0,-1),(250,184,-1,0),(250,406,-1,0),(312,184,-1,0),(312,406,-1,0)]:
-   need(exact((x-4*dy,y+4*dx),(x+4*dy,y-4*dx),.8) and exact((x-12*dx,y-12*dy),(x,y),.30),'section stroke/shaft');arrow((x,y),(dx,dy))
+   need(exact((x-12*dx,y-12*dy),(x,y),.30),'section stroke/shaft');arrow((x,y),(dx,dy))
   dims=[((32,54),(32,150)),((50,460),(350,460)),((390,195),(390,395)),((66,432),(334,432)),((50,446),(66,446)),((368,211),(368,379)),((368,379),(368,395))]
   for q,r in dims:
    need(exact(q,r,.30),'dimension span');arrow(q,(q[0]-r[0],q[1]-r[1]));arrow(r,(r[0]-q[0],r[1]-q[1]))

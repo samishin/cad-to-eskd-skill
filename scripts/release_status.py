@@ -22,7 +22,9 @@ from fourth_wave_routes import PROFILES as FOURTH_WAVE_PROFILES
 KNOWN_PROFILES.update(FOURTH_WAVE_PROFILES)
 from fifth_wave_routes import ACTIVE_PROFILES as FIFTH_WAVE_PROFILES
 KNOWN_PROFILES.update(FIFTH_WAVE_PROFILES)
-FIXED_WAVE_PROFILES={**NEW_WAVE_PROFILES,**THIRD_WAVE_PROFILES,**FOURTH_WAVE_PROFILES,**FIFTH_WAVE_PROFILES}
+from sixth_wave_routes import PROFILES as SIXTH_WAVE_PROFILES
+KNOWN_PROFILES.update(SIXTH_WAVE_PROFILES)
+FIXED_WAVE_PROFILES={**NEW_WAVE_PROFILES,**THIRD_WAVE_PROFILES,**FOURTH_WAVE_PROFILES,**FIFTH_WAVE_PROFILES,**SIXTH_WAVE_PROFILES}
 COUNT_KEYS={'objects','ocr_spans','ocr_eligible','ocr_overlapping','structured_ocr_groups','arrows','yolo_rows'}
 EXTRA_COUNTS={'raw_arrow_emissions','coincident_arrow_overprints'}
 ROW_KEYS={'id','profile','step','pdf','requirements','cad_sha256','pdf_sha256','requirements_sha256','status'}
@@ -126,6 +128,10 @@ def registry_snapshot(root,registry):
             if r['profile'] in FIFTH_WAVE_PROFILES:
                 for name,h in fixed.get('external_verification_files',{}).items():
                     require(name.startswith('verification/fifth-wave-author-source/'+fixed['sid']+'/') and digest(inside(root,name))==h,f'{sid}: exact external author verification differs: {name}')
+            if r['profile'] in SIXTH_WAVE_PROFILES:
+                from sixth_wave_inventory_guard import validate_leaf,validate_external
+                require(fixed['status']=='AUTHOR_FINAL_STAGED_NOT_COMMON_CHECKED',f'{sid}: pending exact author correction or unsupported status')
+                validate_leaf(root,pdf.parent,fixed);validate_external(root,fixed)
         allowed_links=linked_profiles.get(r['profile'],set())
         if 'linked_sha256' in rq or allowed_links:
             links=rq.get('linked_sha256')
@@ -251,6 +257,15 @@ def compare_counts(declared,actual,label):
     v=counts(declared,label,aggregate=True)
     require(all(v[k]==actual.get(k) for k in v),label+': aggregate count mismatch')
 
+def current_terminal_annotation_receipt(root,summary,receipt_path=None):
+    """Current 0059 terminal transition requires exact local regeneration receipt; not an authenticated signature."""
+    vp=root/'verification';transition=vp/'annotation-0059-terminal-transition.json';receipt=receipt_path or vp/'training-current-bundle-check.json'
+    t=read(transition);r=read(receipt);docs=[q for q in r['documents'] if q['id']=='0059'];samples=[q for q in summary['samples'] if q['id']=='0059'];require(len(docs)==len(samples)==1,'missing or duplicate current terminal annotation receipt')
+    q,d=samples[0],docs[0];require(t['new_training_row']==q and t['manufacturing_release_allowed'] is False and digest(root/'scripts/annotation_export/annotate.py')==t['exporter_sha256'],'stale terminal annotation transition or exporter')
+    b=inside(root,q['bundle_path'],file=False);src=read(b/'annotations.json')['source'];require(d['bundle_path']==q['bundle_path'] and d['files_sha256']==q['bundle_files_sha256'] and d['pdf_sha256']==src['pdf_sha256']==q['source_pdf_sha256'] and d['requirements_sha256']==src['requirements_sha256'] and d['step_sha256']==src['step_sha256'],'stale terminal annotation receipt assets')
+    require(d['reproduced_and_verified'] is True and type(d['exact_temp_regenerate_exit_code']) is int and d['exact_temp_regenerate_exit_code']==0 and d['actual_regenerated_counts']==q['counts'] and d['terminal_transition_sha256']==digest(transition),'missing exact terminal annotation regeneration receipt')
+    return {'status':'CURRENT_LOCAL_TERMINAL_REGENERATION_RECEIPT','receipt_sha256':digest(receipt),'transition_sha256':digest(transition),'manufacturing_release_allowed':False}
+
 def annotation_status(path,root,s):
     r=read(path);rows=s['rows'];require(isinstance(r,dict) and r.get('manufacturing_release_allowed')is False,'annotation release/schema invalid')
     seen=set();total=Counter();docs=[];blocked=[];bundle_verified=0
@@ -314,6 +329,7 @@ def annotation_status(path,root,s):
             if EXTRA_COUNTS<=set(archive_counts):require(all(archive_counts[k]==total[k] for k in EXTRA_COUNTS),'archive/sample arrow emission aggregate mismatch')
     else:raise Invalid('unsupported annotation summary schema')
     compare_counts(aggregate,total,'annotation aggregate')
+    if path.resolve()==(root/'verification/training-current.json').resolve() and (root/'verification/annotation-0059-terminal-transition.json').exists():current_terminal_annotation_receipt(root,r)
     return {'status':'CURRENT_BUNDLES_HASH_VERIFIED' if bundle_verified==len(docs) and not blocked else 'CURRENT_SUMMARY_ONLY_OR_PARTIAL','schema':kind,'summary_sha256':digest(path),'documents':docs,'blocked_documents':blocked,'document_count':len(docs),'bundle_hash_verified_count':bundle_verified,'counts':dict(total),'raw_arrow_metric_document_count':sum(EXTRA_COUNTS<=set(d['counts']) for d in docs),'raw_arrow_metric_scope':'sum only across documents with explicit raw_arrow_emissions and coincident_arrow_overprints; not imputed for earlier docs','independent_holdout':False,'complete_normative_review':False,'adds_corpus_sheets':0}
 
 def receipt_status(path,root,registry,report,s):
@@ -411,6 +427,20 @@ def spec_screen_status(path,s):
                 if fixed['sid']=='0348':expected_links.add('alternate-B.step')
                 require(set(fixed['linked_sha256'])==expected_links and set(links)==expected_links,f'{i}: unsupported fifth-wave specification topology')
                 require(detail['profile_requirements'].get('designation')==i,f'{i}: fifth-wave source document authority mismatch')
+                exact_document_designations[(i,'specification.pdf')]=i
+        if s['rows'][i]['profile'] in SIXTH_WAVE_PROFILES:
+            fixed=SIXTH_WAVE_PROFILES[s['rows'][i]['profile']]
+            require(i=='СПУРВ.'+fixed['sid'],f'{i}: exact sixth-wave identity mismatch')
+            if fixed['linked_sha256']:
+                allowed={
+                    '0357':{'specification.pdf','specification.csv','occurrences.csv'},
+                    '0359':{'alternate-B.step','specification.pdf','specification.csv','occurrences.csv','state-A-bom.csv','state-B-bom.csv'},
+                    '0365':{'alternate-B.step','P1.step','P2.step','P1.pdf','P2.pdf','specification.pdf','specification.csv','occurrences.csv','state-A-bom.csv','state-B-bom.csv','detail-links.json'},
+                    '0369':{'P1.step','P2.step','P3.step','P1.pdf','P2.pdf','P3.pdf','specification.pdf','specification.csv','occurrences.csv','detail-links.json'},
+                    '0373':{'P1.step','P2.step','P3.step','P1.pdf','P2.pdf','P3.pdf','specification.pdf','specification.csv','occurrences.csv'},
+                }
+                require(fixed['sid'] in allowed and set(fixed['linked_sha256'])==allowed[fixed['sid']]==set(links),f'{i}: unsupported sixth-wave specification topology')
+                require(detail['profile_requirements'].get('designation')==i,f'{i}: sixth-wave document authority mismatch')
                 exact_document_designations[(i,'specification.pdf')]=i
         for name,h in nom.items():expected[(i,name)]=(str(Path(s['rows'][i]['pdf']).with_name(name)),h)
     seen=set()

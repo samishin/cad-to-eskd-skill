@@ -3,7 +3,7 @@
   "revision": "01",
   "profile": "civil_discrete_reassembled_stop_two_keyed_stations_one_bom_independent_XCAF_states",
   "step_sha256": "f0c712f0e552cf140311e1126476d9e3a42fe6357c516ddf1567d2b402d652e2",
-  "pdf_sha256": "279185716e10c924cef3786f485408156fff67b54d29669235ab3da8e57d9e10",
+  "pdf_sha256": "630e278620cbd10baaea8115ffed432d12726e8b25c70b1a9d423aa5115c9a17",
   "profile_requirements_sha256": "b43c0fe892d5f877dc56f38aa784b280cd8e13e05c12e97fd5b58a8e2fd867e6",
   "manufacturing_release_allowed": false,
   "release_blockers": [
@@ -17,5 +17,12 @@
     "specification.pdf": "a1a6bd5bcb3eaa16c4bed5edd16f5f909cc23986a00ca01fa640093b3a8783ee",
     "specification.csv": "8e0d97d8b6018c993544dbe0050e9f7ed09a5821e3cf5e54dee98fc2e203ef8f",
     "occurrences.csv": "ef5e52573fd260df70f2080065241b3bc369fc6304065c998a38fcc6d810ed24"
-  }
+  },
+  "terminal_correction_sha256": "da7683eea10f372f92bffc77072b6b3101d75f83081201039352f84ee5cfc2ac",
+  "terminal_correction_scope": "selected physically verified cut-terminal length and end offset only",
+  "terminal_strict_profile_report_sha256": "e34e07868e00abef7fdc0927697e91fe11bf2ab2df2ce508e152dfa20c43a6e3",
+  "terminal_new_negative_count": 9,
+  "terminal_existing_negative_count": 45,
+  "terminal_exact_pdf_replay": true,
+  "terminal_preexisting_glyph_review": []
 }

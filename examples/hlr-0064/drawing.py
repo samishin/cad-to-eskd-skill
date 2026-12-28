@@ -1,5 +1,6 @@
 """Single A2 native HLR and actual cross sections; equal-diameter seats with distinct fits."""
 import math
+from terminal_tick import draw_tick
 import cadquery as cq
 from geometry import ROOT,R,section,loops,sample,visible_edges
 from sheet_style import S,U,CAP
@@ -28,8 +29,8 @@ def cross(s,edges,fn):
     for loop in loops(edges):s.hatchpoly([fn(q) for q in loop[:-1]])
 def arrow(s,a,b):
     s.line(a,b,.22);dx,dy=b[0]-a[0],b[1]-a[1];m=math.hypot(dx,dy);s.arrow(*b,dx/m,dy/m)
-def cutmark(s,x,y,t):
-    s.line((x-3.5,y),(x+3.5,y),.65);arrow(s,(x,y+9),(x,y));s.text(x+3,y-7,t,7) if x<100 else s.text(x-4,y+11,t,7)
+def cutmark(s,x,y,t,mutation=None):
+    draw_tick(s,(x,y),(-1 if x<100 else 1,0),3.5,mutation,first=(x,y)==(37,115));arrow(s,(x,y+9),(x,y));s.text(x+3,y-7,t,7) if x<100 else s.text(x-4,y+11,t,7)
 def id_callout(s,tip,bend,end,label):
     s.leader(tip,bend,end,label,3.8)
 def mass_contract(s):
@@ -49,7 +50,7 @@ def render(step,pdf,mutation=None):
         s.center((a-r2-3,b),(a+r2+3,b),anchors=[(a,b)],solid=r2==3.5);s.center((a,b-r2-3),(a,b+r2+3),anchors=[(a,b)],solid=r2==3.5)
     s.hd(45,285,24,45,45,'120±0,2');s.vd(31,45,185,45,45,'70±0,2')
     for x in (37,293):
-        cutmark(s,x,115,'А');cutmark(s,x,165,'Б')
+        cutmark(s,x,115,'А',mutation);cutmark(s,x,165,'Б',mutation)
     # Number leaders to the actually visible edge; table sets X and Y from lower-left corner.
     # Top bore 1 has visible Ø32 ring, bore 2 has opposite chamfer ring.
     id_callout(s,(105-(20 if mutation=='tip1_inner' else 32)/math.sqrt(2),115-(20 if mutation=='tip1_inner' else 32)/math.sqrt(2)),(60,79),(75,79),'1')
@@ -73,7 +74,7 @@ def render(step,pdf,mutation=None):
     s.hd(492,532,60,78,78,'⌀'+fit2,dev2)
     s.hd(360,424,49,77,77,'⌀32',unilateral(.2,0))
     s.hd(480,544,158,125,125,'⌀32',unilateral(.2,0))
-    s.vd(321,77,85 if mutation!='wrong_depth_anchor' else 87,332,360,'4±0,1' if mutation!='depth_swap' else '6±0,1')
+    s.vd(321,77,85 if mutation!='wrong_depth_anchor' else 87,332,360,'4±0,1' if mutation!='depth_swap' else '6±0,1',outside_y=None if mutation=='old_depth_text' else 68.5,continuation=mutation!='depth_text_detached')
     s.vd(581,113,125,544,572,'6±0,1' if mutation!='depth_swap' else '4±0,1')
     s.vd(310,77,125,332,332,'24±0,1')
     # Roughness marks must root on the intended small bore wall.

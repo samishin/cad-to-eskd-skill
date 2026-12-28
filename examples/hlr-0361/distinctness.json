@@ -1,0 +1,38 @@
+{
+  "scope": "read-only exact registry318 profile and selected author descriptions, not full CAD similarity metric",
+  "registry_sha256": "66d17e8b6fdfb05e8451ea32d8b09348d095e12a761e6788fe1e3477adfe343c",
+  "registry_count": 318,
+  "selected_closest": {
+    "0148": {
+      "profile": "open_parabolic_track_independent_station_control_civilian_disk",
+      "reason": "Параболическая дорожка в диске, не полая оболочка."
+    },
+    "0185": {
+      "profile": "exact_parabolic_saddle_two_unequal_lands_four_blind_bores",
+      "reason": "Параболическое открытое седло в опоре; другая топология и отверстия."
+    },
+    "0144": {
+      "profile": "round_rounded_rectangle_loft_guard",
+      "reason": "Истинный ruled loft между разными поперечниками, не один xz-профиль с кругом и квадратичной крышей."
+    },
+    "0153": {
+      "profile": "semicircular_shroud_integral_flanges",
+      "reason": "Полукруглый кожух, не аналитически разные круговой/квадратичный переходы и три разноплоскостных отверстия."
+    },
+    "0257": {
+      "profile": "civil_thin_bell_housing_midplane_flange_conical_outer_cylindrical_inner_two_lands",
+      "reason": "Осевая коническая оболочка с фланцем, не открытый снизу экструзионный кожух."
+    },
+    "0342": {
+      "profile": "civil_open_measurement_enclosure_flange_independent_round_rectangular_through_windows_two_longitudinal_variable_width_ribs",
+      "reason": "Открытый корпус с фланцем и рёбрами; не парные аналитические переходы вертикального смещения."
+    },
+    "0347": {
+      "profile": "civil_formed_cover_unequal_open_flanges_finite_capsule_closed_end_rib_true_normal_offsets",
+      "reason": "Листовая крышка с открытыми фланцами/ребром и постоянным нормальным смещением; здесь не постоянная нормаль."
+    }
+  },
+  "not_registered": true,
+  "actual_new_topology": "one open-bottom solid shell, true quarter circle and exact nonrational degree2 roof, separate vertical (not normal) offset cavity, two through openings on different walls, blind roof recess, physically clipped local breakout",
+  "manufacturing_release_allowed": false
+}

@@ -1,0 +1,42 @@
+{
+  "scope": "fresh diagnostic evidence only; all 338 PDFs current exact; no CAD/production or complete normative review",
+  "registry_sha256": "5ae59dccd5d403e759901f8febc22c4c6582eb3d9d12a043d20862a0492df911",
+  "strict_report_sha256": "2252593666f8e75b4459c2f19d88d4796a7e1a2924c1f7de27353e886ae1e18b",
+  "source_snapshot_sha256": "5a4fd5c90a5da322a0b6c226e006dda026e02357d01a384a513af0d5eb0fb213",
+  "script_sha256": {
+    "scripts/pdf_label_font_ratio.py": "2e586fc638b539281fc9b7507b467bb0febecb123103d860fc1e68d302759fab",
+    "scripts/pdf_text_normcheck.py": "66eeb4dec2dad08556d665d1967db2857ff4cc2d2ed8e554c7fc17304c1b5618",
+    "scripts/pdf_table_reference_witness.py": "6a9c051d14130d03f1f88abeb8b5e7cad8d79828cefd350556bd1f46314ec58e",
+    "verification/preview29/screen_form1_auxiliary.py": "e8d6b98acd515373200a5765f1bd4351943b67bb5fde0c791573913ed4a3f2e7"
+  },
+  "outputs_sha256": {
+    "font-label-current.json": "7f2c6624f09d3b11e1b342852ab3abd57ae802ffd1de4a874f467c551f4a6bba",
+    "text-normcheck-current.json": "c6c8aab2152df54f3764f0011b2a90f3d1f690e2f5ea2ec97e5783db870fe824",
+    "table-reference-screen-current.json": "2792359410ca402f88a81c8526c7a90e4bb91e9f501afe131b696d537b93d322",
+    "form1-auxiliary-diagnostic-current.json": "a75c65483cec80da0dc4c4ca39c7de63765916d84af6e14b8e4a3141c34dcf19"
+  },
+  "font_counts": {
+    "unknown_embedded_metrics_or_sample": 292,
+    "requires_font_review": 4,
+    "selected_ratio_screen_ok": 460,
+    "confirmed_table_reference_not_image_label": 19
+  },
+  "text_counts": {},
+  "table_reference_count": 19,
+  "auxiliary_counts": {
+    "MATCHED_POSITION": 318,
+    "NOT_OBSERVED": 20
+  },
+  "field26_counts": {
+    "MATCHED_TEXT_AND_ORIENTATION_ONLY": 318,
+    "REVIEW_NATIVE_A4_SEPARATE": 1,
+    "ABSENT_RECTANGLE_TEXT_NOT_OBSERVED": 19
+  },
+  "field2_counts": {
+    "EXACT": 335,
+    "REVIEW_IDENTITY": 3
+  },
+  "strict_physical_auxiliary_receipts": 120,
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

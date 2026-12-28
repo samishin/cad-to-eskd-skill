@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0364",
+  "name": "Плита переходная с двумя группами отверстий",
+  "revision": "01",
+  "profile": "civil_asymmetric_adapter_one_face_polar_and_rectangular_independent_through_arrays_angled_blind_flat_bottom",
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "authorial_nominal_geometry_verified_by_actual_checks",
+    "scope": "Учебная неподвижная переходная плита гражданской лабораторной оснастки, не нормативный фланец, не герметичное/нагруженное изделие; номиналы заданы исключительно автором. Подтверждение фактических проверок отдельно в report.json; не выпуск КД."
+  },
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "units": "mm",
+  "geometry": {
+    "outline_xy": [
+      [
+        0,
+        0
+      ],
+      [
+        134,
+        0
+      ],
+      [
+        160,
+        26
+      ],
+      [
+        160,
+        100
+      ],
+      [
+        30,
+        100
+      ],
+      [
+        0,
+        70
+      ]
+    ],
+    "z": [
+      0,
+      18
+    ],
+    "main_passage": {
+      "id": "C",
+      "center_xy": [
+        78,
+        45
+      ],
+      "diameter": 28,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "through": true
+    },
+    "pattern_P": {
+      "center_xy": [
+        36,
+        45
+      ],
+      "pitch_circle_diameter": 32,
+      "count": 3,
+      "hole_diameter": 7,
+      "angles_ccw_deg_from_plus_X": [
+        0,
+        120,
+        240
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "through": true,
+      "independent": true
+    },
+    "pattern_Q": {
+      "center_xy": [
+        118,
+        55
+      ],
+      "pitch_x": 28,
+      "pitch_y": 20,
+      "count": 4,
+      "hole_diameter": 9,
+      "coordinates_xy": [
+        [
+          104,
+          45
+        ],
+        [
+          132,
+          45
+        ],
+        [
+          104,
+          65
+        ],
+        [
+          132,
+          65
+        ]
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "through": true,
+      "independent": true
+    },
+    "blind_B": {
+      "entry_axis_intersection_xyz": [
+        75,
+        80,
+        18
+      ],
+      "axis_into_body": [
+        0.5,
+        0,
+        -0.8660254037844386
+      ],
+      "angle_to_negative_Z_deg": 30,
+      "diameter": 8,
+      "axial_depth_from_mouth_axis_intersection": 9,
+      "true_floor": "plane normal to axis; circle radius4",
+      "bottom_center_xyz": [
+        79.5,
+        80,
+        10.205771365940052
+      ],
+      "mouth_shape": "ellipse in existing top plane; do not label it as diameter8 on plan",
+      "through": false,
+      "independent": true
+    },
+    "coordinate_system": "X,Y lower-left intersection of two nominal outer edges, Z lower plane; geometric indexing only, not a datum system",
+    "sections": [
+      {
+        "id": "А-А",
+        "plane": "y=45",
+        "observer_from": "+Y",
+        "features": [
+          "P first",
+          "C",
+          "Q lower two"
+        ],
+        "role": "full_cut"
+      },
+      {
+        "id": "Б-Б",
+        "plane": "y=80",
+        "observer_from": "+Y",
+        "features": [
+          "blind_B true axis and bottom"
+        ],
+        "role": "full_cut"
+      }
+    ]
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "general_tolerances": null,
+    "individual_tolerances": null,
+    "fits": null,
+    "surface_roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "heat_treatment": null,
+    "manufacturing_process": null,
+    "hole_tool_geometry": null,
+    "load": null,
+    "fastener_selection": null,
+    "working_interfaces": null,
+    "minimum_functional_wall": null
+  },
+  "layout": "Один лист А1, главный полный вид сверху и вид в направлении оси согласно проекционной связи; разрезы A-A и Б-Б, Б-Б увеличить только если фактическая читаемость требует (не менять масштаб без подписи). Два независимых способа координатного задания групп; показать φ фазы P и ориентацию Q, не сливать центры. Истинную длину и Ø наклонной полости задавать в осевом разрезе. Без утверждения материала, допусков и выпуска."
+}

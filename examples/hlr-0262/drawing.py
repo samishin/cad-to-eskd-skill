@@ -1,3 +1,4 @@
+from terminal_tick import draw_tick
 from geometry import *
 from sheet_style import S,U,CAP
 from paper_form1_layout import form1
@@ -44,7 +45,7 @@ def render(step,pdf,mut=None):
     if mut!='missing_cut':
         dy=1 if mut=='reverse_cut' else -1
         for x in (145,375):
-            y=290;s.line((x-4,y),(x+4,y),.8);s.line((x,y-dy*12),(x,y),s.thin);s.arrow(x,y,0,dy);s.text(x,y-dy*19,'А',7)
+            y=290;draw_tick(s,(x,y),((-1 if x==145 else 1),0),4,mut,first=(x==145),width=.8,first_vector=(-1,0));s.line((x,y-dy*12),(x,y),s.thin);s.arrow(x,y,0,dy);s.text(x,y-dy*19,'А',7)
     s.vd(136,74,110,165,161,'18' if mut!='wrong_height' else '19')
     s.vd(391,98,110,353,353,'6' if mut!='wrong_step' else '7')
     s.center((145,290),(359,290),anchors=[(225,290)])

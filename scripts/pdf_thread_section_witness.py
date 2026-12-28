@@ -33,7 +33,7 @@ def audit_fixed_thread_arc(page,center,major_radius,*,expected_start_deg,thin=.2
     assert abs(start_error)<.2,'fixed profile arc break changed (not universal GOST defect)'
     return {'radius_mm':major_radius,'sweep_deg':round(abs(math.degrees(sweep)),4),'fixed_start_deg':round(math.degrees(angles[0])%360,4),'line_mm':round(path['width']/U,4)}
 
-def audit_cut_arrow(page,tip,direction,letter,origin):
+def audit_cut_arrow(page,tip,direction,letter,origin,*,trace_ends=None):
     """Verify one actual triangle, section trace stroke and letter by address."""
     tx,ty=tip;dx,dy=direction
     base=(tx-2.7*dx,ty-2.7*dy)
@@ -51,7 +51,7 @@ def audit_cut_arrow(page,tip,direction,letter,origin):
             for kind,*pts in p['items']:
                 if kind!='l':continue
                 a,b=map(mm,pts)
-                x,y=tip;lo=(x,y-4);hi=(x,y+4)
+                x,y=tip;lo,hi=trace_ends if trace_ends is not None else ((x,y-4),(x,y+4))
                 if (near(a,lo) and near(b,hi)) or (near(a,hi) and near(b,lo)):stroke+=1
     assert count==1 and stroke==1,'cut arrow or trace stroke absent/wrong direction'
     letters=[]

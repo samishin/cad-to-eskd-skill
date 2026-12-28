@@ -1,3 +1,4 @@
+from terminal_tick import audit_pdf
 import math,hashlib,json,sys,tempfile
 from pathlib import Path
 import numpy as np,fitz
@@ -67,6 +68,7 @@ def check_model(path):
 
 F=lambda q:(80+2*q[0],160-2*q[1]);T=lambda q:(80+2*q[0],320-2*q[1]);G=lambda q:(390+2*q[0],160-2*q[1]);A=lambda q:(510+5*q[0],245-5*q[1]);B=lambda q:(510+2*q[0],350-2*(q[1]+23.52885682970026));C=lambda q:(510+2*q[0],500-2*(q[1]+52.810889132455344))
 def check_pdf(path,s,gs):
+ audit_pdf(path,'0308')
  d=fitz.open(path);p=d[0];need(len(d)==1 and not p.rotation,'one sheet');verify_form1(p,page_format='А1',designation='СПУРВ.0308',name='Полоса криволинейная',scale='2:1',material='',revision='01',blank_organization=True);aux=check_aux(p,'СПУРВ.0308')
  lines=[];arrows=[];curves=[]
  for dr in p.get_drawings():
@@ -125,7 +127,7 @@ def check_pdf(path,s,gs):
  for pt,th in [(F((20,0)),0),(pB,30),(pC,60)]:
   a0=math.radians(th);u=(-math.sin(a0),-math.cos(a0));dr=(-math.cos(a0),math.sin(a0))
   for sg in (-1,1):
-   q=(pt[0]+sg*13*u[0],pt[1]+sg*13*u[1]);need(exact((q[0]-5*u[0],q[1]-5*u[1]),(q[0]+5*u[0],q[1]+5*u[1]),.8) and exact((q[0]-13*dr[0],q[1]-13*dr[1]),q,.30),'actual normal section pointer');arr(q,dr,True)
+   q=(pt[0]+sg*13*u[0],pt[1]+sg*13*u[1]);need(exact((q[0]-13*dr[0],q[1]-13*dr[1]),q,.30),'actual normal section pointer');arr(q,dr,True)
  pv=F((35+45*math.sqrt(3)/2+4.5,22.5+4.5*math.sqrt(3)));dr=(math.sqrt(3)/2,.5);tip=(pv[0]-22*dr[0],pv[1]-22*dr[1]);tail=(tip[0]-13*dr[0],tip[1]-13*dr[1]);need(exact(tail,tip,.30),'actual auxiliary view source');arr(tip,dr,True)
  # Hatching real material only; C has two islands and rear material visible but not hatched.
  hc=0;vc=0

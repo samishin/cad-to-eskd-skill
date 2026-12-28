@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0370",
+  "name": "Профиль учебный с двумя продольными полостями",
+  "revision": "01",
+  "profile": "civil_prismatic_display_profile_round_and_trapezoid_longitudinal_through_voids_one_finite_open_top_slot_and_one_rectangular_end_relief",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "authorial_nominal_geometry_verified_by_actual_checks",
+    "scope": "Учебный образец гражданского профиля стендовой оснастки, без утверждения продольного способа изготовления, прочности или герметичности. Фактические проверки отдельно в report.json. Не выпуск КД."
+  },
+  "geometry": {
+    "axis": "X",
+    "outer_polygon_yz": [
+      [
+        0,
+        0
+      ],
+      [
+        60,
+        0
+      ],
+      [
+        60,
+        30
+      ],
+      [
+        45,
+        42
+      ],
+      [
+        0,
+        42
+      ]
+    ],
+    "x": [
+      0,
+      100
+    ],
+    "longitudinal_A": {
+      "center_yz": [
+        15,
+        22
+      ],
+      "diameter": 14,
+      "x": [
+        0,
+        100
+      ],
+      "through": true
+    },
+    "longitudinal_B": {
+      "polygon_yz": [
+        [
+          30,
+          9
+        ],
+        [
+          49,
+          9
+        ],
+        [
+          46,
+          21
+        ],
+        [
+          32,
+          21
+        ]
+      ],
+      "x": [
+        0,
+        100
+      ],
+      "through": true
+    },
+    "end_relief_D": {
+      "rect_yz": [
+        [
+          28,
+          7
+        ],
+        [
+          51,
+          25
+        ]
+      ],
+      "x": [
+        0,
+        8
+      ],
+      "relationship": "contains cross-section B; their voids communicate, only incremental envelope is additional volume; separate from A and C"
+    },
+    "top_slot_C": {
+      "box_xyz": [
+        [
+          12,
+          24,
+          36
+        ],
+        [
+          82,
+          35,
+          42
+        ]
+      ],
+      "open_faces": [
+        "Z42"
+      ],
+      "finite_x_end_planes": [
+        12,
+        82
+      ],
+      "relationship": "independent; closed at both axial ends, no connection to A/B/D"
+    },
+    "sections": [
+      {
+        "id": "А-А",
+        "plane": "x=4",
+        "observer_from": "+X",
+        "features": [
+          "A",
+          "B enlarged D section"
+        ],
+        "role": "full_cut"
+      },
+      {
+        "id": "Б-Б",
+        "plane": "x=50",
+        "observer_from": "+X",
+        "features": [
+          "A",
+          "B true trapezoid",
+          "C"
+        ],
+        "role": "full_cut"
+      },
+      {
+        "id": "В-В",
+        "plane": "x=90",
+        "observer_from": "+X",
+        "features": [
+          "A",
+          "B true trapezoid; no C/D"
+        ],
+        "role": "full_cut"
+      }
+    ]
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "datum_system": null,
+    "fits": null,
+    "surface_roughness": null,
+    "coating": null,
+    "manufacturing_process": null,
+    "tooling": null,
+    "load": null,
+    "minimum_functional_web": null
+  },
+  "layout": "А1, основной вид вдоль длины с истинными торцевыми видами и тремя самостоятельными полными разрезами. 2:1, при компоновке только допустимые масштабы. Адресные размеры всех 5 внешних вершин, круглого и трапецеидального прохода, отдельной торцевой выборки и верхней конечной выемки. Не утверждать что сечение неизменно по всей длине, а процесс — экструзия."
+}

@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0372",
+  "name": "Плита с двумя ортогональными перфорированными ребрами",
+  "revision": "01",
+  "profile": "civil_noncritical_display_support_two_separate_orthogonal_integral_thin_webs_true_unequal_trapezoid_profiles_round_through_opening_and_top_open_notch",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "source_only_not_model_verified",
+    "scope": "Учебный образец формы гражданской приборной опоры; слова ребро/опора описывают только геометрию, не расчёт жёсткости, нагрузки, литья или сварки."
+  },
+  "geometry": {
+    "base": {
+      "xyz": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          120,
+          90,
+          8
+        ]
+      ],
+      "through_holes": [
+        {
+          "xy": [
+            25,
+            80
+          ],
+          "diameter": 8
+        },
+        {
+          "xy": [
+            104,
+            16
+          ],
+          "diameter": 10
+        }
+      ]
+    },
+    "web_A": {
+      "polygon_xz": [
+        [
+          12,
+          8
+        ],
+        [
+          60,
+          8
+        ],
+        [
+          60,
+          42
+        ],
+        [
+          42,
+          42
+        ]
+      ],
+      "y": [
+        20,
+        26
+      ],
+      "opening": {
+        "axis": "Y",
+        "center_xz": [
+          51,
+          26
+        ],
+        "diameter": 14,
+        "through_web": true
+      }
+    },
+    "web_B": {
+      "polygon_yz": [
+        [
+          35,
+          8
+        ],
+        [
+          78,
+          8
+        ],
+        [
+          78,
+          35
+        ],
+        [
+          63,
+          35
+        ]
+      ],
+      "x": [
+        83,
+        91
+      ],
+      "notch": {
+        "y": [
+          65,
+          71
+        ],
+        "z": [
+          28,
+          35
+        ],
+        "through_web_x": true,
+        "open_top": true
+      }
+    },
+    "relations": "separate webs connected only through common base, orthogonal longitudinal midplanes, A closed cylindrical opening and B open-top rectangular notch; no volume interaction of the two webs",
+    "sections": [
+      {
+        "id": "А-А",
+        "plane": "y=23",
+        "observer_from": "+Y",
+        "features": [
+          "web_A longitudinal rib, actual aperture outline"
+        ],
+        "role": "full_cut; special conditional longitudinal rib representation subject to §9.6"
+      },
+      {
+        "id": "Б-Б",
+        "plane": "x=87",
+        "observer_from": "+X",
+        "features": [
+          "web_B longitudinal rib, true open notch"
+        ],
+        "role": "full_cut; special conditional longitudinal rib representation subject to §9.6"
+      },
+      {
+        "id": "В-В",
+        "plane": "x=51",
+        "observer_from": "+X",
+        "features": [
+          "web_A transverse, aperture axis"
+        ],
+        "role": "full_cut with actual material hatch"
+      },
+      {
+        "id": "Г-Г",
+        "plane": "y=68",
+        "observer_from": "+Y",
+        "features": [
+          "web_B transverse through open notch"
+        ],
+        "role": "full_cut with actual material hatch"
+      }
+    ],
+    "local_sections": [
+      {
+        "id": "LA",
+        "host": "А-А",
+        "plane": "y=23",
+        "role": "ГОСТ 2.305-2008 §9.6 и §6.12: при условном незаштрихованном продольном ребре местный разрез около отверстия, действительные материал и круглый контур; волнистая либо тонкая с изломом граница не совпадает с другими линиями; проверка геометрической области до выпуска"
+      },
+      {
+        "id": "LB",
+        "host": "Б-Б",
+        "plane": "x=87",
+        "role": "при применимости §9.6 локальный разрез у выемки, строго ограниченный фактическими HLR, штриховка только материальной зоны; не путать открытый паз и замкнутое отверстие"
+      }
+    ]
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "datum_system": null,
+    "surface_roughness": null,
+    "fits": null,
+    "coating": null,
+    "manufacturing_process": null,
+    "welding": null,
+    "casting": null,
+    "load": null,
+    "rigidity": null
+  },
+  "layout": "А1, главный вид и план, четыре явно адресованных полных разреза; §9.6 применяется только к реально продольно рассечённому геометрическому ребру, а не всему телу или любому отверстию. Для поперечных реальная штриховка материала, за плоскостью действительные контуры. Все размеры ребер, круглого отверстия, открытой выемки и двух базовых отверстий сгруппированы, технологию не назначать. Если принята условность незаштрихованного продольного ребра, местные разрезы у отверстия/выемки обязательны по §9.6; реальные поперечные В/Г отдельно. Не применять белую маску или ложную границу."
+}

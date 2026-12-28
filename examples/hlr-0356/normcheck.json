@@ -1,0 +1,80 @@
+{
+  "status": "screening_only_not_release",
+  "pdf_sha256": "4b99401eb2a3b68060fc621ab99bff484e8256bb897ce9f14292f3fe16d39dc2",
+  "findings": [],
+  "physical_font_screen": {
+    "status": "selected_embedded_metrics_screen",
+    "labels": [
+      {
+        "page": 1,
+        "label": "А-А",
+        "bbox_mm": [
+          202.557,
+          339.45,
+          217.442,
+          348.944
+        ],
+        "letter_dark_pixels": [
+          1273,
+          1290
+        ],
+        "selected_letter_ink_visible": true,
+        "label_outline_h_mm": 7.013907403488539,
+        "median_dimension_digit_outline_h_mm": 3.5000000592424634,
+        "dimension_samples": 7,
+        "ratio": 2.003973509933775,
+        "classification": "selected_ratio_screen_ok",
+        "table_reference_witness": null,
+        "scope": "physical embedded glyph outline from text trace; selected local letter raster ink separately; numerical screen threshold is internal, not ЕСКД tolerance"
+      },
+      {
+        "page": 1,
+        "label": "Б-Б",
+        "bbox_mm": [
+          589.044,
+          15.45,
+          602.958,
+          24.944
+        ],
+        "letter_dark_pixels": [
+          1269,
+          1293
+        ],
+        "selected_letter_ink_visible": true,
+        "label_outline_h_mm": 6.9768213101455725,
+        "median_dimension_digit_outline_h_mm": 3.5000000592424634,
+        "dimension_samples": 7,
+        "ratio": 1.9933774834437086,
+        "classification": "selected_ratio_screen_ok",
+        "table_reference_witness": null,
+        "scope": "physical embedded glyph outline from text trace; selected local letter raster ink separately; numerical screen threshold is internal, not ЕСКД tolerance"
+      },
+      {
+        "page": 1,
+        "label": "В-В",
+        "bbox_mm": [
+          536.942,
+          355.45,
+          551.053,
+          364.944
+        ],
+        "letter_dark_pixels": [
+          1519,
+          1536
+        ],
+        "selected_letter_ink_visible": true,
+        "label_outline_h_mm": 7.004635880152797,
+        "median_dimension_digit_outline_h_mm": 3.5000000592424634,
+        "dimension_samples": 7,
+        "ratio": 2.0013245033112583,
+        "classification": "selected_ratio_screen_ok",
+        "table_reference_witness": null,
+        "scope": "physical embedded glyph outline from text trace; selected local letter raster ink separately; numerical screen threshold is internal, not ЕСКД tolerance"
+      }
+    ]
+  },
+  "manufacturing_release_allowed": false,
+  "scope": "selected text and embedded outline screening; no full ESKD conclusion or visibility guarantee",
+  "terminal_only_transition_locality_sha256": "c9b82d17b7ecc613a7458f10fa5721bac45cbef0e7a72a8ac4144f317d8339f0",
+  "original_pdf_sha256": "4b6443a5e9dadac659823ccfd40d5d91cad493803ec214c46dcd731c7a9a8c0d"
+}

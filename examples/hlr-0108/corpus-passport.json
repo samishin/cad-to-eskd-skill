@@ -5,10 +5,17 @@
   "manufacturing_release_allowed": false,
   "profile": "blind_threaded_fixture_pin_two_grooves",
   "revision": "01",
-  "pdf_sha256": "c8a5ed4b2f5b36260a71773351ac0e587f2ad811b39dabd95979ecde435a4329",
+  "pdf_sha256": "697ac85867d546b92dbe9f68fcb74b28fb3276fd4cb1e5c16b00a963ec33560a",
   "release_blockers": [
     "Учебное назначение; не проверены нагрузка, сопряжения, припуски, термообработка и режимы контроля.",
     "Резьба условная: профиль, сбег и инструмент не подтверждены фактической 3D-геометрией.",
     "Материал, допуски и Ra заданы для учебного примера; нет независимой подписи и производственного выпуска."
-  ]
+  ],
+  "terminal_correction_sha256": "c57a5a688efeff214904532cbdfc8c31de32c31081aa3e9da09e56d01493e095",
+  "terminal_correction_scope": "selected physically verified cut-terminal length and end offset only",
+  "terminal_strict_profile_report_sha256": "c25d0859217524508f465d97f3a152746453165580e1968aec72635292ad2afd",
+  "terminal_new_negative_count": 7,
+  "terminal_existing_negative_count": 36,
+  "terminal_exact_pdf_replay": true,
+  "terminal_preexisting_glyph_review": []
 }

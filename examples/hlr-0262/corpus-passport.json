@@ -3,12 +3,20 @@
   "revision": "01",
   "profile": "civil_internal_noninvolute_arc_ring_discrete_indexed_interruption",
   "step_sha256": "924c7d0752c7ac834b75d8fbba043d1fc2fab894b76ce9670108883964e5e20a",
-  "pdf_sha256": "66e7240c5afb59cc59f68d5a777b064251cf7d0423af832a341165a0ae610b54",
+  "pdf_sha256": "541bf05692d386275daf237980f74478518fa960a482be2c6c89f6198b3e41bf",
   "profile_requirements_sha256": "ece35e245a1a149128f714d9de2e751e1eb3d77e369a9fa8733ebe45d42703ad",
   "manufacturing_release_allowed": false,
   "release_blockers": [
     "Авторский прямолинейный многозубый профиль не является доказанным эвольвентным колесом; 12 только справочный полный круг, физически 8 зубьев.",
     "Учебные допуски и локальные Ra, материал, масса, технология, расчет прочности и функциональное сопряжение не заданы.",
     "Подписи, организация-разработчик, независимый полный нормоконтроль, нативный КОМПАС/CDW не подтверждены."
-  ]
+  ],
+  "terminal_scope_limit": "Selected terminal offset and length only; smaller legacy arrow heads preserved, separate style review required.",
+  "terminal_correction_sha256": "27367c73cc011621fe2e458f5d74098d666857ca4ba31956e1d09dea3c2cf879",
+  "terminal_correction_scope": "selected physically verified cut-terminal length and end offset only",
+  "terminal_strict_profile_report_sha256": "6ea5fe3857b0f307647da8922f01f60f4017a8bf96137f0cca2e8f564d52960e",
+  "terminal_new_negative_count": 7,
+  "terminal_existing_negative_count": 46,
+  "terminal_exact_pdf_replay": true,
+  "terminal_preexisting_glyph_review": []
 }

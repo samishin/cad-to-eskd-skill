@@ -64,7 +64,9 @@ def check_model(path):
             for r in (boundary-.12,boundary+.12,37.7,38.3,41.7,42.3,10):probes.append((*polar(r,a),z))
     need(all(s.isInside(V(*q),1e-6)==material(*q) for q in probes),'independent material and void taper probes')
     return s,{'faces':36,'analytic_volume_mm3':vol,'imported_volume_mm3':s.Volume(),'actual_tapered_planar_walls':30,'actual_end_vertices':60,'actual_cylinder_addresses':2,'actual_station_segments':60,'actual_station_features':actual,'material_void_probes':len(probes)}
+from terminal_tick import audit_pdf
 def check_pdf(path,s,gs):
+    audit_pdf(path,"0264")
     d=fitz.open(path);p=d[0];need(len(d)==1 and not p.rotation,'one page');verify_form1(p,page_format='А1',designation='СПУРВ.0264',name='Втулка с коническим профилем',scale='2:1',material='',revision='01',blank_organization=True)
     aux=check_aux(p,'СПУРВ.0264');lines=[];arrows=[]
     for dr in p.get_drawings():
@@ -97,7 +99,7 @@ def check_pdf(path,s,gs):
         counts.append(n)
     for y,xs,dy in [(115,(72,260),1),(79,(72,260),1),(315,(72,263),-1)]:
         for x in xs:
-            need(exact((x-4,y),(x+4,y),.8) and exact((x,y-dy*12),(x,y),.30),'cut mark');arr((x,y),(0,dy))
+            need(exact((x,y-dy*12),(x,y),.30),'cut mark');arr((x,y),(0,dy))
     for q,r in [((48,61),(48,145)),((500,115),(500,145)),((517,79),(517,145)),((332,174),(468,174)),((430,133),(430,145)),((420,430),(496,430))]:
         need(exact(q,r,.30),'dimension span');m=math.dist(q,r);v=((q[0]-r[0])/m,(q[1]-r[1])/m);arr(q,v);arr(r,(-v[0],-v[1]))
     for q,r in [((86,61),(46,61)),((86,145),(46,145)),((476,115),(502,115)),((476,145),(502,145)),((476,79),(519,79)),((476,145),(519,145)),((332,145),(332,176)),((468,145),(468,176)),((468,133),(428,133)),((468,145),(428,145)),((420,415),(420,432)),((496,324+2*math.sqrt(42**2-38**2)),(496,432))]:need(exact(q,r,.30),'extension from actual addresses')

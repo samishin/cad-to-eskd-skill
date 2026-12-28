@@ -1,0 +1,27 @@
+{
+ "schema":1,"designation":"СПУРВ.0358","revision":"01","name":"Образец держателя декоративных световодов",
+ "profile":"civil_decorative_interior_training_block_two_disjoint_corner_quarter_arc_open_channels_rectangular_and_toroid_bottom_wedge_tongue_bottom_pad",
+ "authority":"Собственная гражданская учебная геометрия нефункционального интерьерного стенда. Не деталь реального автомобиля, не работающая защёлка, не компонент безопасности, не оптический расчёт. Только явные номинальные учебные требования.",
+ "manufacturing_release_allowed":false,"units":"mm","model_stage":"finished_educational",
+ "geometry":{
+ "body_xyz":[[0,126],[0,88],[0,26]],
+ "channel_A":{"center_xy":[0,0],"path_radius":26,"angular_interval_deg":[0,90],"cross_section":"rectangular","width":8,"top_z":26,"floor_z":16,"open_faces":["Y0","X0","Z26"]},
+ "channel_B":{"center_xy":[126,88],"path_radius":32,"angular_interval_deg":[180,270],"cross_section":"vertical_walls_with_true_semicircular_bottom","width":10,"semicircle_radius":5,"semicircle_center_z":18,"top_z":26,"floor_z":13,"open_faces":["Y88","X126","Z26"]},
+ "rigid_tongue":{"x":[54,70],"y":[-16,0],"bottom_z":6,"top_z_at_tip":12,"top_z_at_root":20,"top_kind":"single planar slope","role":"integral geometrical rigid sample; no fastening/elastic function"},
+ "mounting_pad":{"xyz":[[47,82],[30,54],[-4,0]],"role":"separate planar geometric feature; no vehicle interface or approved mounting function"},
+ "relations":{"channels_interior_disjoint":true,"both_channels_open_two_edges_and_top":true,"tongue_not_channel_or_clip":true,"minimum_floor_thicknesses_mm":{"A":16,"B":13}}
+ },
+ "surface_authority":{"A.floor":{"plane_z":16,"Ra_max_um":3.2,"method":null},"B.round_floor":{"kind":"half toroidal analytic surface","Ra_max_um":1.6,"method":null},"pad.bottom":{"plane_z":-4,"Ra_max_um":3.2,"method":null}},
+ "dimension_authority":{
+ "nominals":{"body_L":126,"body_W":88,"body_H":26,"A_path_R":26,"A_width":8,"A_depth":10,"B_path_R":32,"B_width":10,"B_bottom_R":5,"B_vertical_wall_height":8,"tongue_X0":54,"tongue_width":16,"tongue_extension":16,"tongue_base_z":6,"tongue_tip_z":12,"tongue_root_z":20,"pad_X0":47,"pad_Y0":30,"pad_X_size":35,"pad_Y_size":24,"pad_height":4},
+ "explicit_educational_deviations_pm_mm":{"body_LW":0.2,"body_H":0.1,"A_path_R":0.1,"A_width":0.1,"A_depth":0.1,"B_path_R":0.1,"B_bottom_R":0.1,"B_vertical_wall_height":0.1,"pad_height":0.1},
+ "other_tolerances":null
+ },
+ "section_plan":[
+ {"mark":"А-А","plane_kind":"vertical radial plane","center_xy":[0,0],"azimuth_deg":45,"observer_azimuth_deg":135,"addresses":["A rectangular cross-section","mounting_pad"],"kind":"removed_section"},
+ {"mark":"Б-Б","plane_kind":"vertical radial plane","center_xy":[126,88],"azimuth_deg":225,"observer_azimuth_deg":315,"addresses":["B semicircular bottom and vertical walls","mounting_pad"],"kind":"removed_section"},
+ {"mark":"В-В","plane_kind":"X station","coordinate":62,"observer":"-X","addresses":["tongue","body","mounting_pad"],"kind":"full_cut"}
+ ],
+ "other_requirements":{"material":null,"mass":null,"density":null,"fits":null,"GD_and_T":null,"functional_clip":null,"elastic_force":null,"service_life":null,"optical_performance":null,"vehicle_fit":null,"shrinkage":null,"mold_process":null,"loads":null,"inspection":null,"remaining_Ra":null},
+ "release_blockers":["Не заданы материал, плотность/масса, полные допуски, контроль, функциональные требования.","Не подтверждены технологичность, параметры формования, усадка, упругость, ресурс, оптические свойства, реальные интерфейсы.","Требуется actual CAD/PDF, профессиональный нормоконтроль, проверка КОМПАС и утверждение. Не реальный автомобильный узел."]
+}

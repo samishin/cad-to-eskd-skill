@@ -1,0 +1,31 @@
+{
+  "scope": "read-only exact registry318 profile and selected author descriptions, not full CAD similarity metric",
+  "registry_sha256": "66d17e8b6fdfb05e8451ea32d8b09348d095e12a761e6788fe1e3477adfe343c",
+  "registry_count": 318,
+  "selected_closest": {
+    "0342": {
+      "profile": "civil_open_measurement_enclosure_flange_independent_round_rectangular_through_windows_two_longitudinal_variable_width_ribs",
+      "reason": "Открытый корпус с фланцем и ребрами, не сплошной блок с двумя глухими разнонаклонными днами."
+    },
+    "0341": {
+      "profile": "civil_eccentric_ring_opposed_radial_sector_and_rounded_rectangle_end_lands_with_unequal_axial_flat_reliefs",
+      "reason": "Эксцентрическое кольцо с торцевыми зонами и лысками, не призматические четыре наклонные плоскости."
+    },
+    "0343": {
+      "profile": "civil_prismatic_insert_intersecting_orthogonal_open_rectangular_grooves_single_sided_width_step_deeper_cross_floor_underside_offset_reference_planes",
+      "reason": "Два ортогональных открытых паза в призме, здесь два раздельных закрытых кармана с разными наклонными плоскостями дна."
+    },
+    "0347": {
+      "profile": "civil_formed_cover_unequal_open_flanges_finite_capsule_closed_end_rib_true_normal_offsets",
+      "reason": "Листовая крышка с фланцами/ребром и постоянным нормальным смещением; здесь цельный объемный блок без утверждения листовой или литейной технологии."
+    },
+    "0250": {
+      "profile": "civil_asymmetric_inclined_pad_local_coverage_excluded_neighbor",
+      "reason": "Наклонная площадка и локальная зона, не две ортогональные независимые площадки и две разные наклонные полости."
+    }
+  },
+  "additional_next_wave_comparison": "0354 open shell with separate pads and source-specific mixed local size tolerance authority; 0363 solid taper-wall block with two ortho inclined pad tops and two different blind inclined floors, four explicit local surface parameters but unknown tolerance/process",
+  "not_registered": true,
+  "actual_new_topology": "trapezoid outer prism, two raised wedges in perpendicular planes, two disjoint blind cavities with distinct sloped floors and V skew plan",
+  "manufacturing_release_allowed": false
+}

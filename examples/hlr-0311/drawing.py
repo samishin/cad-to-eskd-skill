@@ -1,3 +1,4 @@
+from terminal_tick import draw_tick
 from geometry import *
 from sheet_style import S,U,CAP
 from paper_form1_layout import form1
@@ -28,7 +29,7 @@ def big(s,q,d):
  x,y=q;dx,dy=d;u=(x-5.5*dx,y-5.5*dy);s.poly([q,(u[0]-.85*dy,u[1]+.85*dx),(u[0]+.85*dy,u[1]-.85*dx)],fill=1)
 def mark(s,q,d,u,label,m):
  if m=='reverse_'+label:d=(-d[0],-d[1])
- s.line((q[0]-5*u[0],q[1]-5*u[1]),(q[0]+5*u[0],q[1]+5*u[1]),.8)
+ draw_tick(s,q,((-1 if q[0]==85 else 1),0) if label=='А' else (0,(1 if q[1]==338 else -1)),5,m,first=(label=='А' and q[0]==85),width=.8,first_vector=(-u[0],-u[1]))
  s.line((q[0]-12*d[0],q[1]-12*d[1]),q,.30);big(s,q,d);s.text(q[0]-19*d[0]+4*u[0],q[1]-19*d[1]+4*u[1]+2,label,7)
 def render(step,pdf,m=None,authority_path=ROOT/'requirements.json'):
  validate_authority(authority_path)

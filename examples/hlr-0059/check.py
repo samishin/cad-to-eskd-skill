@@ -58,7 +58,9 @@ def samples(edges,transform):
             v=e.positionAt((i+.37)/n)
             pts.append(transform((v.x,v.y,v.z)))
     return pts
+from terminal_tick import audit_pdf
 def check_pdf(path,solid,ea,eb):
+    audit_pdf(path,"0059")
     from pdf_roughness_witness import check_general_finish
     check_general_finish(path)
     with fitz.open(str(path)) as d:
@@ -70,8 +72,8 @@ def check_pdf(path,solid,ea,eb):
         rows=[('⌀48h6', (193.2, 136), '(-0,016)', (0, -1), False), ('⌀20H7', (216.2, 136), '(+0,021)', (0, -1), True), ('8', (496.3, 57), '+0,025', (1, 0), True)]
         deviations=[check_unilateral(p,n,xy,t,d,upper=u) for n,xy,t,d,u in rows]
         thread_witness=audit_fixed_thread_arc(p,(111,125),30,expected_start_deg=40)
-        cuts=[audit_cut_arrow(p,(111,y),(1,0),"А",(95,y+1.6)) for y in (33,217)]
-        cuts += [audit_cut_arrow(p,(315,y),(1,0),"Б",(299,y+1.5)) for y in (TY-57,TY+57)]
+        cuts=[audit_cut_arrow(p,(111,y),(1,0),"А",(95,y+1.6),trace_ends=((111,y-2.5),(111,y+5.7)) if y<EY else ((111,y-5.7),(111,y+2.5))) for y in (33,217)]
+        cuts += [audit_cut_arrow(p,(315,y),(1,0),"Б",(299,y+1.5),trace_ends=((315,y-2.5),(315,y+5.7)) if y<TY else ((315,y-5.7),(315,y+2.5))) for y in (TY-57,TY+57)]
         norm=re.sub(r"\s+","",p.get_text())
         req=["88±0,10","22±0,05","20±0,10","22±0,10","30±0,10","⌀48h6(-0,016)","⌀20H7(+0,021)","M40×1,5-6g","M30×2-6H","⌀84±0,15","⌀28±0,10","⌀37±0,10","70±0,10","4отв.⌀8+0,15","сквозные","4+0,10","2×45°2фаски","1,5×45°","Ra0,8","Ra1,6","Ra3,2","Ra6,3","0,04","0,05","В(5:1)","Б-Б","А-А","45±0,05","8+0,025","R4*","Учебноезадание.Недляпроизводства."]
         assert all(t in norm for t in req),[t for t in req if t not in norm]

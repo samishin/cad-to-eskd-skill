@@ -67,7 +67,9 @@ X=lambda x:242+2*x
 Y=lambda y:113-2*y
 Z=lambda y:252-2*y
 A=lambda q:(X(q[0]),Z(q[1]))
+from terminal_tick import audit_pdf
 def check_pdf(path,s,geo):
+    audit_pdf(path,"0114")
     with fitz.open(path) as d:
         p,=d
         verify_form1(p,page_format='А2',designation=R['designation'],name=NAME,scale='2:1',material=R['material'],revision='01',mass_contract=mass_contract(s))

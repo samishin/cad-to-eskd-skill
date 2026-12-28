@@ -49,7 +49,9 @@ def check_model(path):
     need(all(not s.isInside(V(*q),1e-6) for q in links),'explicit open connection witness')
     need(all(s.isInside(V(*q),1e-6) for q in barrier),'third bore isolated barrier')
     return s,{'faces':17,'analytic_volume_mm3':vol,'imported_volume_mm3':s.Volume(),'actual_cylinder_addresses':3,'actual_plane_addresses':14,'material_void_probes':len(probes),'connected_path_witnesses':len(links),'isolation_barrier_witnesses':len(barrier)}
+from terminal_tick import audit_pdf
 def check_pdf(path,s,gs):
+    audit_pdf(path,"0255")
     d=fitz.open(path);p=d[0];need(len(d)==1 and not p.rotation,'one page');verify_form1(p,page_format='А1',designation='СПУРВ.0255',name='Корпус с тремя расточками',scale='2:1',material='',revision='02',blank_organization=True)
     aux=check_aux(p,'СПУРВ.0255')
     lines=[];arrows=[]
@@ -79,7 +81,7 @@ def check_pdf(path,s,gs):
                 q,r=fn(x),fn(y);need(exact(q,r,.6),('native contour',q,r));need(black(((q[0]+r[0])/2,(q[1]+r[1])/2)),('visible native contour',q,r));n+=1
         counts.append(n)
     for tip,direction in [((57,336),(0,-1)),((303,336),(0,-1)),((57,115),(0,1)),((303,115),(0,1)),((240,233),(-1,0)),((240,407),(-1,0))]:
-        x,y=tip;dx,dy=direction;need(exact((x-4*dy,y+4*dx),(x+4*dy,y-4*dx),.8),'section stroke');need(exact((x-12*dx,y-12*dy),(x,y),.30),'section shaft');arr(tip,direction)
+        x,y=tip;dx,dy=direction;need(exact((x-12*dx,y-12*dy),(x,y),.30),'section shaft');arr(tip,direction)
     spans=[((70,179),(290,179)),((38,83),(38,155)),((70,167),(96,167)),((96,71),(194,71)),((214,111),(214,135)),((226,135),(226,155)),((35,246),(35,394)),((628,328),(628,394)),((810,83),(810,119))]
     for q,r in spans:
         need(exact(q,r,.30),('dimension span',q,r));m=math.dist(q,r);v=((q[0]-r[0])/m,(q[1]-r[1])/m);arr(q,v);arr(r,(-v[0],-v[1]))

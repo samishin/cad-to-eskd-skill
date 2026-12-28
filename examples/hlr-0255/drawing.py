@@ -1,3 +1,4 @@
+from terminal_tick import draw_tick
 from geometry import *
 from sheet_style import S,U,CAP
 from paper_form1_layout import form1
@@ -23,7 +24,7 @@ def mark(s,x,y,t,d,m,tag):
  if m=='missing_cut_'+tag:return
  dx,dy=d
  if m=='reverse_A' and tag=='A':dx,dy=-dx,-dy
- s.line((x-4*dy,y+4*dx),(x+4*dy,y-4*dx),.8);s.line((x-12*dx,y-12*dy),(x,y),s.thin);s.arrow(x,y,dx,dy)
+ draw_tick(s,(x,y),((-1 if x<180 else 1,0) if tag in ('A','B') else (0,-1 if y<320 else 1)),4,m,first=(x,y)==(57,336),width=.8,first_vector=(-dy,dx));s.line((x-12*dx,y-12*dy),(x,y),s.thin);s.arrow(x,y,dx,dy)
  if dx:s.text(x-20*dx,y-3,t,7)
  else:s.text(x,y-19*dy,t,7)
 def rough(s,a,b,v):

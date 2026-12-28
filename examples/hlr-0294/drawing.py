@@ -1,3 +1,4 @@
+from terminal_tick import draw_tick
 from geometry import *
 from sheet_style import S,U,CAP
 from paper_form1_layout import form1
@@ -62,10 +63,10 @@ R=json.loads((ROOT/'requirements.json').read_text())
 def mark(s,center,axis,label,m=None):
  if axis=='x':
   for y in (168,392):
-   x=center;s.line((x,y-5),(x,y+5),.8);s.line((x+12,y),(x,y),.30);bigarrow(s,x,y,-1,0);s.text(x+17,y+2,label,7)
+   x=center;draw_tick(s,(x,y),(0,-1 if y<280 else 1),5,m,first=(x,y)==(115,168),width=.8);s.line((x+12,y),(x,y),.30);bigarrow(s,x,y,-1,0);s.text(x+17,y+2,label,7)
  else:
   for x in (74,296):
-   y=center;s.line((x-5,y),(x+5,y),.8);s.line((x,y+12),(x,y),.30);bigarrow(s,x,y,0,-1);s.text(x-8 if x<100 else x+8,y+12,label,7)
+   y=center;draw_tick(s,(x,y),(-1 if x<180 else 1,0),5,m,width=.8);s.line((x,y+12),(x,y),.30);bigarrow(s,x,y,0,-1);s.text(x-8 if x<100 else x+8,y+12,label,7)
 def table(s,rows,x,y,w):
  for i in range(len(rows)+1):s.line((x,y+9*i),(x+w,y+9*i),.30)
  for xx in (x,x+32,x+w):s.line((xx,y),(xx,y+9*len(rows)),.30)
@@ -101,7 +102,7 @@ def render(step,pdf,m=None):
  s.vd(622,264,280,582,610,'8±0,1');s.vd(636,256,280,590,610,'12±0,1')
  s.vd(624,374,410,590,610,'18±0,1' if m!='wrong_pocket' else '17±0,1')
  # True section locations; normal observer selected in geometry.
- mark(s,115,'x','А');mark(s,185,'x','Б');mark(s,252,'y','В')
+ mark(s,115,'x','А',m);mark(s,185,'x','Б',m);mark(s,252,'y','В',m)
  # Reference rows assign unambiguous bounded pocket locations on the same XY origin.
  rows=[('Область','Границы от левого и нижнего края, мм'),('П1','X=39–61; Y=76–86'),('П2','X=39–61; Y=86–94'),('П3','X=70–90; Y=55–75')]
  if m=='swap_pockets':rows[1],rows[3]=rows[3],rows[1]

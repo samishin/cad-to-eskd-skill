@@ -1,0 +1,26 @@
+{
+  "designation": "СПУРВ.0359",
+  "drawing_designation": "СПУРВ.0359 СБ",
+  "revision": "01",
+  "name": "Планка с индексной вставкой",
+  "profile": "civil_cabinet_mounting_demo_plate_closed_keyhole_edge_open_slot_two_index_receivers_eccentric_insert_two_discrete_authorized_states",
+  "source": "Авторское учебное задание: демонстрационная мебельная монтажная пластина с отдельной индексируемой геометрической вставкой. Два независимо заданных номинальных положения. Не коммерческий образец производителя и не эксплуатационная КД.",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "parts": [
+    {"position":1,"designation":"СПУРВ.0359.001","name":"Планка","quantity":1,"section":"Детали","occurrences":["P1_PLATE"],"material":null},
+    {"position":2,"designation":"СПУРВ.0359.002","name":"Вставка эксцентричная","quantity":1,"section":"Детали","occurrences":["P2_ECC_INSERT"],"material":null}
+  ],
+  "plate": {"x_min":0,"x_max":120,"y_min":0,"y_max":75,"z_min":0,"z_max":8},
+  "keyhole": {"center_xy":[28,35],"radius":8,"corridor_half_width":3,"corridor_terminal_center_xy":[45,35],"terminal_radius":3,"z_range":[0,8],"junction":"circle_and_narrow_corridor_real_sharp_intersection_closed_wire"},
+  "edge_slot": {"edge":"y_min","center_xy":[85,16],"radius":4,"z_range":[0,8],"mouth_y":0,"terminal":"upper_half_circle_round_end"},
+  "insert_seat": {"center_xy":[82,50],"upper_radius":10.2,"lower_through_radius":6,"floor_z":2,"top_z":8,"receivers":[{"id":"KX","radial_angle_deg":0,"x_min_local":9.5,"x_max_local":12.4,"half_width":1.2},{"id":"KY","radial_angle_deg":90,"x_min_local":9.5,"x_max_local":12.4,"half_width":1.2}]},
+  "insert": {"local_outer_radius":10,"thickness":6,"bore_center_local":[2.5,-1],"bore_radius":3,"single_integral_tongue":{"x_min_local":9.5,"x_max_local":12,"half_width":1}},
+  "configurations": [
+    {"id":"A","description":"Основное учебное положение A","root_occurrence_name":"SPURV_0359_A","angle_deg":0,"target_receiver":"KX","expected_eccentric_bore_world_xy":[84.5,49],"locations":{"P1_PLATE":[[1,0,0,0],[0,1,0,0],[0,0,1,0],[0,0,0,1]],"P2_ECC_INSERT":[[1,0,0,82],[0,1,0,50],[0,0,1,2],[0,0,0,1]]}},
+    {"id":"B","description":"Отдельно заданное учебное положение B","root_occurrence_name":"SPURV_0359_B","angle_deg":90,"target_receiver":"KY","expected_eccentric_bore_world_xy":[83,52.5],"locations":{"P1_PLATE":[[1,0,0,0],[0,1,0,0],[0,0,1,0],[0,0,0,1]],"P2_ECC_INSERT":[[0,-1,0,82],[1,0,0,50],[0,0,1,2],[0,0,0,1]]}}
+  ],
+  "configuration_policy": {"only_declared_discrete_positions":["A","B"],"registered_primary_candidate":"A","alternate_linked_evidence":"B","continuous_rotation_allowed":null,"removability_proven":false,"load_capacity_proven":false,"same_occurrence_quantity_per_state":true,"do_not_sum_alternative_bom":true},
+  "assembly_contact_authority": {"nominal_contact":"plane z=2 between local insert bottom and plate seat floor, exact zero volume overlap required", "fit_class":null,"retention_method":null,"functional_clearance":null,"installation_process":null},
+  "unresolved": ["Материал/марки и покрытие","Размерные и геометрические допуски, посадки, Ra","Удержание вставки, способ установки и проверка контакта в изготовлении","Несущая способность и фактическая возможность перестановки","Метод измерения и технологический процесс","Организация, подписи и допуск КД"]
+}
