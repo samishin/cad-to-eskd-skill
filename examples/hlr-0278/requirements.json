@@ -1,0 +1,13 @@
+{
+ "schema":1,"designation":"СПУРВ.0278","name":"Лента спиральная","revision":"01",
+ "profile":"civil_open_archimedean_planar_spiral_strip_two_asymmetric_tangent_ends",
+ "authority":"Самостоятельная гражданская учебная геометрия открытой плоской ленточной спирали для демонстрации оформления, без расчета пружинных свойств. Номиналы не производственное задание.",
+ "manufacturing_release_allowed":false,
+ "spiral":{"r0_mm":24,"radial_pitch_mm_per_turn":12,"theta_start_deg":0,"theta_end_deg":810,"orientation":"counterclockwise viewed from +Z, inner to outer","origin_xy_mm":[0,0],"equation":"r(mm)=24+theta_deg/30"},
+ "cross_section":{"normal_width_mm":2.4,"height_z_mm":8},
+ "end_lengths_mm":{"inner_tangent":12,"outer_tangent":58},
+ "section_address":{"leg":"outer straight","distance_from_spiral_join_mm":50},
+ "nominal_analytic_approximation_limit_mm":0.008,
+ "material":null,"manufacturing_technology":null,"moments":null,"stiffness":null,"fatigue_life":null,"linear_tolerance":null,"roughness":null,
+ "release_blockers":["Материал, допуски, Ra, технология, расчет жесткости, момент и ресурс не утверждены.","Геометрическая аппроксимация аналитической линии проверяется отдельно, не является производственным допуском.","Промышленный выпуск, КОМПАС/CDW и печать не подтверждены."]
+}

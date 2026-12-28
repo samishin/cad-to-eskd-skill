@@ -1,0 +1,269 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "analytic_volume_mm3": 233738.67671768644,
+    "actual_volume_mm3": 233738.6767181025,
+    "actual_axes_distance_mm": 45.429506149420746,
+    "axis_angle_deg": 58.95732696776406,
+    "face_ellipses": [
+      {
+        "face_axis_position": [
+          1,
+          0
+        ],
+        "center": [
+          20.0,
+          0.0,
+          14.0
+        ],
+        "major_d_mm": 13.340134319918574,
+        "minor_d_mm": 8
+      },
+      {
+        "face_axis_position": [
+          2,
+          50
+        ],
+        "center": [
+          30.0,
+          28.0,
+          50.0
+        ],
+        "major_d_mm": 10.375660026603335,
+        "minor_d_mm": 8
+      },
+      {
+        "face_axis_position": [
+          0,
+          80
+        ],
+        "center": [
+          80.0,
+          20.0,
+          15.0
+        ],
+        "major_d_mm": 17.79990827768159,
+        "minor_d_mm": 10
+      },
+      {
+        "face_axis_position": [
+          1,
+          60
+        ],
+        "center": [
+          52.0,
+          60.0,
+          25.0
+        ],
+        "major_d_mm": 12.459935794377111,
+        "minor_d_mm": 10
+      }
+    ],
+    "physical_bore_probe_pairs": 80,
+    "separating_solid_witnesses": [
+      [
+        35.38627060315161,
+        33.329266437239646,
+        44.964274587936984
+      ],
+      [
+        39.35098714001087,
+        37.11625430175694,
+        40.91752943307373
+      ],
+      [
+        43.315703676870136,
+        40.90324216627424,
+        36.87078427821048
+      ],
+      [
+        47.2804202137294,
+        44.69023003079153,
+        32.82403912334723
+      ],
+      [
+        51.24513675058867,
+        48.477217895308826,
+        28.777293968483974
+      ]
+    ],
+    "sections": [
+      {
+        "loops": 2,
+        "point_classes_box_circle_other_bore": [
+          8,
+          127,
+          90
+        ]
+      },
+      {
+        "loops": 3,
+        "point_classes_box_circle_other_bore": [
+          5,
+          159,
+          191
+        ]
+      }
+    ]
+  },
+  "pdf": {
+    "native_contour_segments": [
+      176,
+      151,
+      229,
+      390,
+      134,
+      223,
+      342,
+      344,
+      352
+    ],
+    "hatch": [
+      [
+        [
+          42,
+          3347
+        ],
+        [
+          0.047619047619047616,
+          1.0
+        ]
+      ],
+      [
+        [
+          88,
+          2704
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    ],
+    "auxiliary": {
+      "checked_cells": 7,
+      "upper_mm": [
+        302.00017700195303,
+        422.00017700195303
+      ],
+      "lower_mm": [
+        444.00017700195303,
+        589.000177001953
+      ],
+      "gap_mm": 22,
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          841.0000013563367,
+          594.000177001953
+        ],
+        "bbox_mm": [
+          43.71630232069227,
+          8.38785876168145,
+          66.27724219428168,
+          13.587858973609075
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0272",
+        "glyphs": 10
+      },
+      "graphics_collision": false
+    },
+    "table_cells": 25,
+    "glyph_ink_audit": {
+      "pdf_sha256": "7a613105f3d8f0fc7219109ad546c7adc4a474ef06dda71e7a9ea2b8fe4e2de0",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 93,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    }
+  },
+  "mutations_rejected": [
+    [
+      "length",
+      "bounds"
+    ],
+    [
+      "mirrorA",
+      "actual cylinder axis/address"
+    ],
+    [
+      "shiftA",
+      "actual cylinder axis/address"
+    ],
+    [
+      "shiftB",
+      "actual cylinder axis/address"
+    ],
+    [
+      "wrong_exit",
+      "independent integral volume"
+    ],
+    [
+      "intersect",
+      "independent integral volume"
+    ],
+    [
+      "diameter",
+      "independent integral volume"
+    ],
+    [
+      "blind",
+      "independent integral volume"
+    ],
+    [
+      "no_hatch",
+      "('actual hatch', 'SA', [42, 3347], [0.047619047619047616, 0.00268897520167314])"
+    ],
+    [
+      "wrong_cut",
+      "real cut plane/address"
+    ],
+    [
+      "wrong_normal",
+      "('native CAD contour', 'NB', (0.0, 0.0), (-6.938893903907228e-16, 48.98322036796629))"
+    ],
+    [
+      "swap_sections",
+      "('native CAD contour', 'SB', (16.033539015872634, 51.23513351911104), (1.4043975780326274, 0.19724786725355536))"
+    ],
+    [
+      "wrong_table",
+      "('addressed text', '28', 765.0, 381)"
+    ],
+    [
+      "swap_table",
+      "('addressed text', 'А', 662.5, 371)"
+    ],
+    [
+      "wrong_note",
+      "TT authority"
+    ],
+    [
+      "masked_circle",
+      "visible true circular view/section raster"
+    ],
+    [
+      "masked_table",
+      "unsupported content operator"
+    ]
+  ],
+  "same_text_multiset_rejected": [
+    "no_hatch",
+    "wrong_cut",
+    "wrong_normal",
+    "swap_sections",
+    "swap_table"
+  ],
+  "sha256": {
+    "SPURV-0272.step": "3983220deff410ca56894dfa6e5a8ae2ef740049d44a2e6b25c2400baedf0609",
+    "SPURV-0272.pdf": "7a613105f3d8f0fc7219109ad546c7adc4a474ef06dda71e7a9ea2b8fe4e2de0",
+    "requirements.json": "3d3a411d00e0d8dbe6b25a1088280625f10923881ca77082bd7f0b2b9356cb66"
+  }
+}

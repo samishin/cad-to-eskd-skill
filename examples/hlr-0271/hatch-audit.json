@@ -1,0 +1,95 @@
+{
+  "pdf_sha256": "37284395351c68348d73f18df9e0127e9bbd0c193b7a4657d74620bf0bdbee6a",
+  "raster_dpi": 600,
+  "positive": {
+    "main_upper_wall": {
+      "box_mm": [
+        214,
+        80.5,
+        224,
+        83.5
+      ],
+      "dark_pixels": 2369,
+      "allowed": [
+        300,
+        20000
+      ]
+    },
+    "main_lower_wall": {
+      "box_mm": [
+        214,
+        196.5,
+        224,
+        199.5
+      ],
+      "dark_pixels": 1805,
+      "allowed": [
+        300,
+        20000
+      ]
+    },
+    "main_bore_void": {
+      "box_mm": [
+        245,
+        110,
+        260,
+        130
+      ],
+      "dark_pixels": 0,
+      "allowed": [
+        0,
+        0
+      ]
+    },
+    "detail_B_entry_land": {
+      "box_mm": [
+        90,
+        371,
+        95,
+        379
+      ],
+      "dark_pixels": 3353,
+      "allowed": [
+        500,
+        30000
+      ]
+    },
+    "detail_C_entry_land": {
+      "box_mm": [
+        335,
+        371,
+        340,
+        381
+      ],
+      "dark_pixels": 4283,
+      "allowed": [
+        500,
+        30000
+      ]
+    },
+    "detail_D_entry_land": {
+      "box_mm": [
+        596,
+        371,
+        600,
+        376
+      ],
+      "dark_pixels": 1675,
+      "allowed": [
+        100,
+        15000
+      ]
+    }
+  },
+  "negatives": [
+    {
+      "mutation": "fake_hatch_in_bore",
+      "reason": "('main_bore_void', 2596)"
+    },
+    {
+      "mutation": "masked_thin_wall",
+      "reason": "('main_upper_wall', 0)"
+    }
+  ],
+  "release_allowed": false
+}

@@ -1,0 +1,13 @@
+{
+ "schema":1,"designation":"СПУРВ.0273","name":"Блок с перемычкой","revision":"01",
+ "profile":"civil_measurement_block_opposed_stepped_cylindrical_pockets_with_integral_diagonal_web",
+ "authority":"Самостоятельное гражданское учебное задание: блок для условной измерительной оснастки, два противоположных кармана и единая материальная перемычка. Все номиналы, Ra и один допуск плоскостности авторские учебные значения, не производственное задание.",
+ "manufacturing_release_allowed":false,
+ "bbox_mm":[80,64,60],"axis_xy_mm":[40,32],
+ "pockets":[{"address":"К1","entry":"top z60","entry_diameter_mm":50,"step_depth_mm":6,"inner_diameter_mm":40,"floor":{"z_at_x40_mm":37,"slope_deg":12,"increases_z_with_x":true},"Ra_um":3.2},{"address":"К2","entry":"bottom z0","entry_diameter_mm":44,"step_depth_mm":5,"inner_diameter_mm":34,"floor":{"z_at_x40_mm":22,"slope_deg":6,"increases_z_with_x":true},"Ra_um":1.6}],
+ "other_roughness":"explicitly_not_normalized",
+ "flatness":{"address":"К1 floor","value_mm":0.1,"datum":null},
+ "linear_deviation_mm":0.1,"angle_deviation_deg":0.5,
+ "material":null,"manufacturing_technology":null,"functional_load_authority":null,
+ "release_blockers":["Материал, назначение, нагрузки и технология не утверждены.","Ra, линейные и угловые отклонения, плоскостность учебные; не подтверждена реальная прочность, герметичность или эксплуатационная пригодность.","Промышленный нормоконтроль, КОМПАС/CDW и печать не подтверждены."]
+}

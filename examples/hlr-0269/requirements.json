@@ -1,0 +1,73 @@
+{
+  "designation": "СПУРВ.0269",
+  "revision": "01",
+  "name": "Втулка с секторными пазами",
+  "purpose": "Учебная гражданская механическая втулка лабораторной измерительной оснастки. Авторские номиналы и требования, без подтверждения работоспособности фиксатора.",
+  "body": {
+    "diameter_mm": 60,
+    "length_mm": 60,
+    "Ra": "3,2"
+  },
+  "flange": {
+    "diameter_mm": 72,
+    "thickness_mm": 8,
+    "reference_flat_x_mm": 32
+  },
+  "bore": {
+    "diameter_mm": 40,
+    "Ra": "1,6",
+    "counterbore_diameter_mm": 46,
+    "counterbore_depth_mm": 10,
+    "counterbore_Ra": "3,2"
+  },
+  "azimuth_origin": "ray from cylinder axis to unique flange flat, positive CCW in view from open end",
+  "slots": [
+    {
+      "address": "Е",
+      "longitudinal_azimuth_deg": [
+        10,
+        30
+      ],
+      "longitudinal_z_mm": [
+        34,
+        60
+      ],
+      "circumferential_azimuth_deg": [
+        30,
+        65
+      ],
+      "circumferential_z_mm": [
+        34,
+        42
+      ],
+      "through_wall": true,
+      "Ra": "6,3"
+    },
+    {
+      "address": "Ж",
+      "longitudinal_azimuth_deg": [
+        190,
+        205
+      ],
+      "longitudinal_z_mm": [
+        28,
+        60
+      ],
+      "circumferential_azimuth_deg": [
+        160,
+        190
+      ],
+      "circumferential_z_mm": [
+        28,
+        36
+      ],
+      "through_wall": true,
+      "Ra": "6,3"
+    }
+  ],
+  "material": null,
+  "manufacturing_release_allowed": false,
+  "authorial_addressed_linear_deviation_mm": "±0,2",
+  "authorial_addressed_angle_deviation": "±1°",
+  "deviation_scope": "Each displayed linear nominal and each angular-coordinate nominal is assigned independently by authorial educational requirements; repeated equal coordinates represent a shared boundary. No inferred class of general tolerance."
+}

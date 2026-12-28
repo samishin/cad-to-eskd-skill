@@ -1,6 +1,7 @@
 """Маршрут по заявленным признакам; не классификатор STEP и не выпуск КД."""
 import argparse
 import json
+from fixed_reference_guard_0249 import route_fixed_reference
 
 # Признаки семейства не заменяют его геометрический входной контроль.
 PROFILES={
@@ -231,6 +232,9 @@ def route(family,features):
     feature_set=set(features)
     if not family or not feature_set or any(not isinstance(f,str) or not f.strip() for f in features):
         raise ValueError("Укажи семейство и список наблюдаемых признаков.")
+    # Historical markers fail closed even if mixed with a supported live family.
+    exact_fixed=route_fixed_reference(family,feature_set)
+    if exact_fixed is not None:return exact_fixed
     arc_live={'solid','rotary_plate_two_true_arc_slots','two_true_arc_slots','single_flat','coaxial_through_bore','two_entry_chamfers_45','two_addressed_counterbores','angular_address'}
     if family in ('plate','fixture') and 'rotary_plate_two_true_arc_slots' in feature_set and feature_set & (arc_live-{'solid','rotary_plate_two_true_arc_slots','angular_address'}):
         missing=sorted(arc_live-feature_set);extra=sorted(feature_set-arc_live);ok=not missing and not extra

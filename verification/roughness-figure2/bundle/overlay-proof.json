@@ -1,0 +1,30 @@
+{
+  "status": "synthetic_figure2_verified_only",
+  "manufacturing_release_allowed": false,
+  "overlay_add_only_paths": 50,
+  "legacy_existing_paths_overwritten": [],
+  "legacy_read_only_hashes": {
+    "scripts/roughness_symbol.py": "96b4dda746b03648ddc13ad4463865bcaea30c1cceb6295f9472e57287747d61",
+    "tests/pdf_roughness_screen.py": "a0f2852806b0182c2758eb1787cc2e7d738fca170d7494748bd18dca97a5ec05",
+    "tests/roughness_scope.py": "829d7f9cacfec9d45300e126a848250f6f28d3fe3b436b6749d2947f6cb668b2",
+    "tests/roughness_application.py": "73852d5258df220c17376cb78439d851187c214155671298be3899465a643c09"
+  },
+  "verified_positive_pdfs": 3,
+  "actual_retained_negative_pdfs": 35,
+  "same_text_multiset_rejected": 29,
+  "authority_blocked_before_pdf": 21,
+  "actual_raster_witnesses": [
+    70,
+    125,
+    20
+  ],
+  "all_positive_glyph_findings": {
+    "general-all.pdf": 0,
+    "general-remaining.pdf": 0,
+    "local-only.pdf": 0
+  },
+  "exact_positive_replay": true,
+  "cli_exact_render_and_blocked_no_file": true,
+  "report_sha256": "fa26e2fd5c5422d6356938ea910d36dbc9ffcdbca9ae4147ee2b07a7274ac4a9",
+  "scope": "separate draft, synthetic fixture only; no existing route/gate modified"
+}

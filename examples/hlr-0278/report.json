@@ -1,0 +1,488 @@
+{
+  "status": "pass",
+  "designation": "СПУРВ.0278",
+  "revision": "01",
+  "step_sha256": "b922a98f25d7bfe7a68a8ea593d5fd664e230f7b8191442d89c004260881950c",
+  "pdf_sha256": "64337f690a209d713f7f7fe2986599a780340a2f9d72ffb4f29bbb1b37852ef6",
+  "requirements_sha256": "0d1654a899e752b48a7d294ebbe9b53e485ae97bbdb40f538917ada76234b865",
+  "glyph_audit_sha256": "a10a5a17e0bf87281363414b783bd460f6122412b83c431866e0c9e5b3cd5b99",
+  "CAD": {
+    "solid_count": 1,
+    "volume_mm3": 11536.567222715703,
+    "analytic_volume_mm3": 11536.569061981552,
+    "analytic_centerline_length_mm": 530.8629719782059,
+    "top_face_boundary_BSplines": 2,
+    "actual_normal_sections": 406,
+    "actual_normal_width_range_mm": [
+      2.3999997624096077,
+      2.4000000000059534
+    ],
+    "actual_boundary_max_error_mm": 5.060844599169556e-06,
+    "actual_center_radius_max_error_mm": 4.940744943837672e-06,
+    "actual_end_section_stations": 10,
+    "actual_tangent_joins": [
+      {
+        "end": "inner",
+        "length_mm": 11.999999999993689,
+        "actual_join": [
+          25.196218406580396,
+          -0.09519203621239024,
+          8.0
+        ],
+        "tangent_abs_dot": 1.0000000000000002
+      },
+      {
+        "end": "inner",
+        "length_mm": 11.999999999998455,
+        "actual_join": [
+          22.803781593419604,
+          0.09519203621239024,
+          8.0
+        ],
+        "tangent_abs_dot": 1.0
+      },
+      {
+        "end": "outer",
+        "length_mm": 57.99999999999691,
+        "actual_join": [
+          0.04490638964476207,
+          52.19915946236065,
+          8.0
+        ],
+        "tangent_abs_dot": 1.0000000000000002
+      },
+      {
+        "end": "outer",
+        "length_mm": 57.99999999999747,
+        "actual_join": [
+          -0.04490638964470586,
+          49.80084053763935,
+          8.0
+        ],
+        "tangent_abs_dot": 1.0
+      }
+    ],
+    "actual_normal_gap_stations": 88,
+    "actual_normal_gap_range_mm": [
+      9.575001394735558,
+      9.58883708262045
+    ],
+    "actual_radial_gap_stations": 45,
+    "actual_radial_gap_range_mm": [
+      9.59470725059509,
+      9.597725629806511
+    ],
+    "actual_solid_classification_probes": 795,
+    "actual_isolated_section": {
+      "section": [
+        [
+          [
+            1.2000000000000508,
+            8.0
+          ],
+          [
+            1.2000000000000508,
+            0.0
+          ]
+        ],
+        [
+          [
+            1.2000000000000506,
+            8.0
+          ],
+          [
+            -1.1999999999999509,
+            8.0
+          ]
+        ],
+        [
+          [
+            1.2000000000000506,
+            0.0
+          ],
+          [
+            -1.1999999999999509,
+            0.0
+          ]
+        ],
+        [
+          [
+            -1.1999999999999509,
+            0.0
+          ],
+          [
+            -1.1999999999999509,
+            8.0
+          ]
+        ]
+      ],
+      "point": [
+        -49.96497759836026,
+        52.87109956853058,
+        0.0
+      ],
+      "direction": [
+        -0.9992995519672057,
+        0.03742199137061164,
+        0.0
+      ],
+      "normal_in_plane": [
+        -0.03742199137061164,
+        -0.9992995519672057,
+        0.0
+      ]
+    },
+    "manufacturing_release_allowed": false
+  },
+  "PDF": {
+    "native_contour_segments": [
+      5316,
+      1009
+    ],
+    "section_contours": 1,
+    "section_hatch_material": [
+      270,
+      270
+    ],
+    "section_hatch_void": [
+      0,
+      250
+    ],
+    "dimension_width_height_mm": [
+      2.4,
+      8
+    ],
+    "end_dimensions": [
+      {
+        "nominal_mm": 12,
+        "actual_boundary_length_mm": 11.999999999998455,
+        "actual_arrow_span_mm": 24.000000000000007
+      },
+      {
+        "nominal_mm": 58,
+        "actual_boundary_length_mm": 57.99999999999691,
+        "actual_arrow_span_mm": 116.00000000000001
+      }
+    ],
+    "radial_gap_at_180_mm": 9.596388060084799,
+    "radial_gap_reference_text": "9,6*",
+    "actual_section_trace_length_mm": 8,
+    "actual_arrow_offset_mm": 2.5,
+    "direction_arrow": {
+      "tip_mm": [
+        175,
+        279
+      ],
+      "head_mm": 5.19994388156465,
+      "free_shaft_mm": 10.800008307562905,
+      "angle_deg": 18.000178887563894,
+      "raster_stations": 28
+    },
+    "table_rows": 4,
+    "TT_rows": 11,
+    "auxiliary": {
+      "upper_start_mm": 128.0,
+      "lower_start_mm": 270.0,
+      "gap_mm": 22,
+      "actual_cells": 7,
+      "actual_divider_widths_mm": [
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          594.000177001953,
+          419.99994506835935
+        ],
+        "bbox_mm": [
+          43.59950820075141,
+          8.387514252132839,
+          66.39403631422255,
+          13.587514464060463
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0278",
+        "glyphs": 10
+      }
+    },
+    "manufacturing_release_allowed": false
+  },
+  "exact_replay": true,
+  "negative_count": 44,
+  "negatives": [
+    {
+      "mutation": "material:unknown assertion",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "manufacturing_technology:not authorized",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "moments:5",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "stiffness:2",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "fatigue_life:1",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "manufacturing_release_allowed:True",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "end_lengths_mm:{'inner_tangent': 58, 'outer_tangent': 12}",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "spiral:{'r0_mm': 24, 'radial_pitch_mm_per_turn': 12, 'theta_start_deg': 0, 'theta_end_deg': 720, 'orientation': 'counterclockwise viewed from +Z, inner to outer', 'origin_xy_mm': [0, 0], 'equation': 'r(mm)=24+theta_deg/30'}",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "r0",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('analytical volume', 11807.6093024643, 11536.569061981552)"
+    },
+    {
+      "mutation": "pitch",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('analytical volume', 11229.297315023516, 11536.569061981552)"
+    },
+    {
+      "mutation": "turn_count",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('analytical volume', 11028.521860685009, 11536.569061981552)"
+    },
+    {
+      "mutation": "mirror",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "width",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('analytical volume', 13459.328431550854, 11536.569061981552)"
+    },
+    {
+      "mutation": "height",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "inner_length",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('analytical volume', 11555.767246313459, 11536.569061981552)"
+    },
+    {
+      "mutation": "outer_length",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('analytical volume', 11517.367199371725, 11536.569061981552)"
+    },
+    {
+      "mutation": "swap_ends",
+      "kind": "STEP_construction",
+      "rejected": true,
+      "reason": "('invalid planar strip', 'swap_ends')"
+    },
+    {
+      "mutation": "nontangent_inner",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('analytical volume', 11535.84113458882, 11536.569061981552)"
+    },
+    {
+      "mutation": "nontangent_outer",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('analytical volume', 11535.787251973521, 11536.569061981552)"
+    },
+    {
+      "mutation": "variable_width",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('analytical volume', 11778.443628548415, 11536.569061981552)"
+    },
+    {
+      "mutation": "overlap",
+      "kind": "STEP_construction",
+      "rejected": true,
+      "reason": "('invalid planar strip', 'overlap')"
+    },
+    {
+      "mutation": "no_hatch",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('actual section hatch', 0, 270, 0, 250)"
+    },
+    {
+      "mutation": "bad_cut_label",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "short_trace",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "reverse_cut",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "wrong_width",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "wrong_height",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "swap_end_values",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('tangent dimension text', '12')"
+    },
+    {
+      "mutation": "wrong_gap_address",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "wrong_gap_value",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "mask_gap",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "masked gap dimension"
+    },
+    {
+      "mutation": "reverse_alpha",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "reverse_view",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('aux view arrow base/direction', (175, 279))"
+    },
+    {
+      "mutation": "wrong_formula",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('parameter table', 'Уравнение', 'r=24+α/31,мм')"
+    },
+    {
+      "mutation": "wrong_turns",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('parameter table', 'Пределыα', '0...780°')"
+    },
+    {
+      "mutation": "wrong_direction",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('parameter table', 'Направление', 'Почасовойстрелкеотвнутреннегоконца')"
+    },
+    {
+      "mutation": "wrong_pitch",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('parameter table', 'Радиальныйшаг*', '11мм')"
+    },
+    {
+      "mutation": "bad_TT",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "1.*Размерыдлясправок.2.αотсчитываетсяотлучаO—0°вградусах.Средняялиния—потаблице.Зазоруказанналучеα=180°.3.Концынекасательные.вначалеиконцесреднейлинии.4.Материал,допуски,Ra,технологиянезаданы.5.Момент,жесткость,ресурснезаданы.6.Учебнаягеометрия.Недляпроизводства."
+    },
+    {
+      "mutation": "old_TT_position",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "aux_old_position",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "FORM1_AUX_GRAPH19_25: (127.99994506835935, 60, 'Перв. примен.', 0, 0, 0)"
+    },
+    {
+      "mutation": "field26_empty",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "FIELD26_EMPTY"
+    },
+    {
+      "mutation": "field26_wrong_angle",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "FIELD26_ANGLE"
+    },
+    {
+      "mutation": "field26_wrong_id",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "FIELD26_IDENTITY"
+    },
+    {
+      "mutation": "field26_mask",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "FIELD26_MASK"
+    }
+  ],
+  "manufacturing_release_allowed": false
+}

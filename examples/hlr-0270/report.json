@@ -1,0 +1,168 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "analytic_volume_mm3": 103690.70528917848,
+    "actual_volume_mm3": 103690.69816529378,
+    "actual_faces": 20,
+    "cylinders": 10,
+    "physical_probe_pairs": 106,
+    "wall_along_radial_axis_mm": [
+      14,
+      14
+    ],
+    "true_cut_loops": [
+      2,
+      2
+    ]
+  },
+  "pdf": {
+    "native_contour_segments": [
+      1433,
+      2135,
+      2218,
+      490,
+      473
+    ],
+    "hatch": [
+      [
+        [
+          564,
+          733
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      [
+        [
+          565,
+          741
+        ],
+        [
+          0.0017699115044247787,
+          1.0
+        ]
+      ]
+    ],
+    "auxiliary": {
+      "checked_cells": 7,
+      "upper_mm": [
+        302.00017700195303,
+        422.00017700195303
+      ],
+      "lower_mm": [
+        444.00017700195303,
+        589.000177001953
+      ],
+      "gap_mm": 22,
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          841.0000013563367,
+          594.000177001953
+        ],
+        "bbox_mm": [
+          43.71376694573296,
+          8.38785876168145,
+          66.27978295220268,
+          13.587858973609075
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0270",
+        "glyphs": 10
+      },
+      "graphics_collision": false
+    },
+    "glyph_ink_audit": {
+      "pdf_sha256": "06d33d47b01fbf352bd4c7869638714d667ea7a4e647b51c9630679ccbbb6e63",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 74,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    }
+  },
+  "mutations_rejected": [
+    [
+      "body",
+      "analytic volume"
+    ],
+    [
+      "bore",
+      "analytic volume"
+    ],
+    [
+      "swap_z",
+      "('true independently addressed radial cylinder', 0, 9, None, 36)"
+    ],
+    [
+      "azimuth",
+      "bounds"
+    ],
+    [
+      "same_od",
+      "analytic volume"
+    ],
+    [
+      "open_bore",
+      "analytic volume"
+    ],
+    [
+      "missing_step",
+      "analytic volume"
+    ],
+    [
+      "depth_swap",
+      "analytic volume"
+    ],
+    [
+      "end_shift",
+      "bounds"
+    ],
+    [
+      "no_hatch",
+      "('actual hatch', 'A', [564, 733], [0.0, 0.001364256480218281])"
+    ],
+    [
+      "wrong_cut",
+      "cut stroke and arrow line"
+    ],
+    [
+      "swap_views",
+      "('native CAD contour', 'D', (-21.17791818380616, 28.745681371698474), (-21.118758020921916, 28.55758655211224))"
+    ],
+    [
+      "swap_cuts",
+      "('native CAD contour', 'B', (22.0, 50.0), (38.0, 50.0))"
+    ],
+    [
+      "wrong_note",
+      "TT authority"
+    ],
+    [
+      "masked_circle",
+      "visible concentric circle raster"
+    ],
+    [
+      "masked_TT",
+      "unsupported content operator"
+    ]
+  ],
+  "same_text_multiset_rejected": [
+    "no_hatch",
+    "wrong_cut",
+    "swap_views",
+    "swap_cuts"
+  ],
+  "sha256": {
+    "SPURV-0270.step": "4fc394e1aa4547f2dc94bcb78aed71d02ce785c863a55539d825e6941d01df14",
+    "SPURV-0270.pdf": "06d33d47b01fbf352bd4c7869638714d667ea7a4e647b51c9630679ccbbb6e63",
+    "requirements.json": "ebdf0754f9554534cb6d7d99d6937da3a00f81141f3de4ff2d60e2bc15ca12e0"
+  }
+}

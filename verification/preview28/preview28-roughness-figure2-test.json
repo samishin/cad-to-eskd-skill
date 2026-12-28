@@ -1,0 +1,74 @@
+{
+  "positive_cases": 3,
+  "actual_pdf_negatives": 35,
+  "authority_negatives": 21,
+  "same_text_multiset_rejected": [
+    "method_swap",
+    "missing_bar",
+    "bar_wrong_height",
+    "missing_ring",
+    "ring_detached",
+    "ring_big",
+    "ring_at_apex",
+    "wrong_angle",
+    "wrong_h",
+    "wrong_H",
+    "thin_symbol",
+    "missing_shelf",
+    "range_inverted",
+    "range_same_line",
+    "anchor_shift",
+    "local_address_swap",
+    "wrong_local_scale",
+    "general_scale",
+    "bracket_scale",
+    "bracket_shelf",
+    "bracket_method",
+    "bracket_missing",
+    "general_wrong_location",
+    "extra_bar",
+    "masked_circle",
+    "masked_closure",
+    "masked_parameter",
+    "masked_bracket",
+    "masked_general_ring"
+  ],
+  "masks": [
+    {
+      "mutation": "masked_circle",
+      "rejection": "masked/erased physical roughness stroke: S5:ring",
+      "mutated_pdf_sha256": "ea7aecc48317a605b90891aaa3531d2cf233d5f399d80c13675df3d970a43b62",
+      "retained_file": "negative/masked_circle.pdf"
+    },
+    {
+      "mutation": "masked_closure",
+      "rejection": "masked/erased physical roughness stroke: S3:closure-at-h",
+      "mutated_pdf_sha256": "0e4ff8c28b1e60f5920946f436fb62125df6e34854e4c97b9cf8f894d10f26f4",
+      "retained_file": "negative/masked_closure.pdf"
+    },
+    {
+      "mutation": "masked_parameter",
+      "rejection": "masked/erased glyph ink",
+      "mutated_pdf_sha256": "be40df5f56dcd7a94ab1593d3a423a0978ffed251d8fdd3a7b772fe0058ed11b",
+      "retained_file": "negative/masked_parameter.pdf"
+    },
+    {
+      "mutation": "masked_bracket",
+      "rejection": "masked/erased physical roughness stroke: general:bracket:short",
+      "mutated_pdf_sha256": "1494a364abc820af0795dfacbf67149d380a266d5c9596f1e26b2fe051eb56b8",
+      "retained_file": "negative/masked_bracket.pdf"
+    },
+    {
+      "mutation": "masked_general_ring",
+      "rejection": "masked/erased physical roughness stroke: general:ring",
+      "mutated_pdf_sha256": "640f6526be2ed273094c04c6158c2292e24bf122eac2cc3769a64d4bf1cb373b",
+      "retained_file": "negative/masked_general_ring.pdf"
+    },
+    {
+      "mutation": "unexpected_bracket",
+      "rejection": "extra line or unauthorized symbol",
+      "mutated_pdf_sha256": "8ea37b98eb72c269ec26f6866573305916b0357a7a5d7c5f17271bd079f07785",
+      "retained_file": "negative/unexpected_bracket.pdf"
+    }
+  ]
+}

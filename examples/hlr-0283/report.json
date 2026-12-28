@@ -1,0 +1,891 @@
+{
+  "status": "pass",
+  "model": {
+    "step_sha256": "254507b2e0136f5809b1ef80e8886faee7bbd5230d27a3bfad64e38ed6451f20",
+    "unique_definitions": 6,
+    "leaf_occurrences": 7,
+    "actual_surfaces": {
+      "P1_SECTOR": [
+        [
+          110.0,
+          0.0,
+          0.0,
+          0.0,
+          8.0
+        ],
+        [
+          84.0,
+          0.0,
+          0.0,
+          8.0,
+          28.0
+        ],
+        [
+          4.0,
+          47.0,
+          81.406387955737,
+          0.0,
+          8.0
+        ],
+        [
+          18.0,
+          0.0,
+          0.0,
+          0.0,
+          8.0
+        ],
+        [
+          74.0,
+          0.0,
+          0.0,
+          8.0,
+          28.0
+        ],
+        [
+          45.0,
+          0.0,
+          0.0,
+          8.0,
+          18.0
+        ],
+        [
+          35.0,
+          0.0,
+          0.0,
+          8.0,
+          18.0
+        ],
+        [
+          4.0,
+          47.631397208144,
+          27.5,
+          0.0,
+          8.0
+        ]
+      ],
+      "P2_ROLLER_1": [
+        [
+          10.0,
+          47.631397208144,
+          27.5,
+          11.0,
+          17.0
+        ],
+        [
+          4.0,
+          47.631397208144,
+          27.5,
+          11.0,
+          17.0
+        ]
+      ],
+      "P2_ROLLER_2": [
+        [
+          10.0,
+          47.0,
+          81.406387955737,
+          20.0,
+          26.0
+        ],
+        [
+          4.0,
+          47.0,
+          81.406387955737,
+          20.0,
+          26.0
+        ]
+      ],
+      "P3_AXLE_1": [
+        [
+          6.0,
+          47.631397208144,
+          27.5,
+          17.0,
+          20.0
+        ],
+        [
+          4.0,
+          47.631397208144,
+          27.5,
+          0.0,
+          17.0
+        ]
+      ],
+      "P4_AXLE_2": [
+        [
+          6.0,
+          47.0,
+          81.406387955737,
+          26.0,
+          29.0
+        ],
+        [
+          4.0,
+          47.0,
+          81.406387955737,
+          0.0,
+          26.0
+        ]
+      ],
+      "P5_SPACER_1": [
+        [
+          6.0,
+          47.631397208144,
+          27.5,
+          8.0,
+          11.0
+        ],
+        [
+          4.0,
+          47.631397208144,
+          27.5,
+          8.0,
+          11.0
+        ]
+      ],
+      "P6_SPACER_2": [
+        [
+          6.0,
+          47.0,
+          81.406387955737,
+          8.0,
+          20.0
+        ],
+        [
+          4.0,
+          47.0,
+          81.406387955737,
+          8.0,
+          20.0
+        ]
+      ]
+    },
+    "all_21_pair_results": [
+      {
+        "pair": [
+          "P1_SECTOR",
+          "P2_ROLLER_1"
+        ],
+        "volume_intersection_mm3": 0.0,
+        "planar_contact_mm2": 0.0,
+        "cylindrical_contact_mm2": 0.0,
+        "distance_mm": 0.0
+      },
+      {
+        "pair": [
+          "P1_SECTOR",
+          "P2_ROLLER_2"
+        ],
+        "volume_intersection_mm3": 0.0,
+        "planar_contact_mm2": 0.0,
+        "cylindrical_contact_mm2": 0.0,
+        "distance_mm": 0.0
+      },
+      {
+        "pair": [
+          "P1_SECTOR",
+          "P3_AXLE_1"
+        ],
+        "volume_intersection_mm3": 0.0,
+        "planar_contact_mm2": 0.0,
+        "cylindrical_contact_mm2": 201.06192982976,
+        "distance_mm": 0.0
+      },
+      {
+        "pair": [
+          "P1_SECTOR",
+          "P4_AXLE_2"
+        ],
+        "volume_intersection_mm3": 0.0,
+        "planar_contact_mm2": 0.0,
+        "cylindrical_contact_mm2": 201.06192982976,
+        "distance_mm": 0.0
+      },
+      {
+        "pair": [
+          "P1_SECTOR",
+          "P5_SPACER_1"
+        ],
+        "volume_intersection_mm3": 0.0,
+        "planar_contact_mm2": 62.83185307179592,
+        "cylindrical_contact_mm2": 0.0,
+        "distance_mm": 0.0
+      },
+      {
+        "pair": [
+          "P1_SECTOR",
+          "P6_SPACER_2"
+        ],
+        "volume_intersection_mm3": 0.0,
+        "planar_contact_mm2": 62.83185307179592,
+        "cylindrical_contact_mm2": 0.0,
+        "distance_mm": 0.0
+      },
+      {
+        "pair": [
+          "P2_ROLLER_1",
+          "P2_ROLLER_2"
+        ],
+        "volume_intersection_mm3": 0.0,
+        "planar_contact_mm2": 0.0,
+        "cylindrical_contact_mm2": 0.0,
+        "distance_mm": 34.04253078943487
+      },
+      {
+        "pair": [
+          "P2_ROLLER_1",
+          "P3_AXLE_1"
+        ],
+        "volume_intersection_mm3": 0.0,
+        "planar_contact_mm2": 62.8318530717959,
+        "cylindrical_contact_mm2": 150.79644737232002,
+        "distance_mm": 0.0
+      },
+      {
+        "pair": [
+          "P2_ROLLER_1",
+          "P4_AXLE_2"
+        ],
+        "volume_intersection_mm3": 0.0,
+        "planar_contact_mm2": 0.0,
+        "cylindrical_contact_mm2": 0.0,
+        "distance_mm": 38.963759918846044
+      },
+      {
+        "pair": [
+          "P2_ROLLER_1",
+          "P5_SPACER_1"
+        ],
+        "volume_intersection_mm3": 0.0,
+        "planar_contact_mm2": 62.8318530717959,
+        "cylindrical_contact_mm2": 0.0,
+        "distance_mm": 0.0
+      },
+      {
+        "pair": [
+          "P2_ROLLER_1",
+          "P6_SPACER_2"
+        ],
+        "volume_intersection_mm3": 0.0,
+        "planar_contact_mm2": 0.0,
+        "cylindrical_contact_mm2": 0.0,
+        "distance_mm": 37.91008555798144
+      },
+      {
+        "pair": [
+          "P2_ROLLER_2",
+          "P3_AXLE_1"
+        ],
+        "volume_intersection_mm3": 0.0,
+        "planar_contact_mm2": 0.0,
+        "cylindrical_contact_mm2": 0.0,
+        "distance_mm": 37.91008555798144
+      },
+      {
+        "pair": [
+          "P2_ROLLER_2",
+          "P4_AXLE_2"
+        ],
+        "volume_intersection_mm3": 0.0,
+        "planar_contact_mm2": 62.8318530717959,
+        "cylindrical_contact_mm2": 150.79644737232002,
+        "distance_mm": 0.0
+      },
+      {
+        "pair": [
+          "P2_ROLLER_2",
+          "P5_SPACER_1"
+        ],
+        "volume_intersection_mm3": 0.0,
+        "planar_contact_mm2": 0.0,
+        "cylindrical_contact_mm2": 0.0,
+        "distance_mm": 38.96375991884604
+      },
+      {
+        "pair": [
+          "P2_ROLLER_2",
+          "P6_SPACER_2"
+        ],
+        "volume_intersection_mm3": 0.0,
+        "planar_contact_mm2": 62.8318530717959,
+        "cylindrical_contact_mm2": 0.0,
+        "distance_mm": 0.0
+      },
+      {
+        "pair": [
+          "P3_AXLE_1",
+          "P4_AXLE_2"
+        ],
+        "volume_intersection_mm3": 0.0,
+        "planar_contact_mm2": 0.0,
+        "cylindrical_contact_mm2": 0.0,
+        "distance_mm": 42.337398024410106
+      },
+      {
+        "pair": [
+          "P3_AXLE_1",
+          "P5_SPACER_1"
+        ],
+        "volume_intersection_mm3": 0.0,
+        "planar_contact_mm2": 0.0,
+        "cylindrical_contact_mm2": 75.39822368616001,
+        "distance_mm": 0.0
+      },
+      {
+        "pair": [
+          "P3_AXLE_1",
+          "P6_SPACER_2"
+        ],
+        "volume_intersection_mm3": 0.0,
+        "planar_contact_mm2": 0.0,
+        "cylindrical_contact_mm2": 0.0,
+        "distance_mm": 41.91008555798144
+      },
+      {
+        "pair": [
+          "P4_AXLE_2",
+          "P5_SPACER_1"
+        ],
+        "volume_intersection_mm3": 0.0,
+        "planar_contact_mm2": 0.0,
+        "cylindrical_contact_mm2": 0.0,
+        "distance_mm": 43.91008555798144
+      },
+      {
+        "pair": [
+          "P4_AXLE_2",
+          "P6_SPACER_2"
+        ],
+        "volume_intersection_mm3": 0.0,
+        "planar_contact_mm2": 0.0,
+        "cylindrical_contact_mm2": 301.59289474464003,
+        "distance_mm": 0.0
+      },
+      {
+        "pair": [
+          "P5_SPACER_1",
+          "P6_SPACER_2"
+        ],
+        "volume_intersection_mm3": 0.0,
+        "planar_contact_mm2": 0.0,
+        "cylindrical_contact_mm2": 0.0,
+        "distance_mm": 41.91008555798144
+      }
+    ],
+    "track_tangent_line_contacts": [
+      {
+        "track": "Д1",
+        "roller": "P2_ROLLER_1",
+        "actual_line_length_mm": 6.0000012,
+        "actual_center_xyz": [
+          38.971143751014985,
+          22.499998994171655,
+          14.0
+        ]
+      },
+      {
+        "track": "Д2",
+        "roller": "P2_ROLLER_2",
+        "actual_line_length_mm": 6.0000012,
+        "actual_center_xyz": [
+          42.00000187754638,
+          72.7461328338909,
+          23.000000000000004
+        ]
+      }
+    ],
+    "boundary_probes": 152,
+    "actual_halfspace_volumes_mm3": [
+      74924.89039301715,
+      36821.5602951772
+    ],
+    "manufacturing_release_allowed": false
+  },
+  "pdf": {
+    "native_contour_segments": [
+      1283,
+      3895,
+      771,
+      189
+    ],
+    "actual_rear_witnesses": [
+      576,
+      137
+    ],
+    "hatch": [
+      {
+        "cut": 30,
+        "occurrence": "P1_SECTOR",
+        "ink": [
+          1441,
+          1441
+        ],
+        "unhatched_longitudinal_axle": false
+      },
+      {
+        "cut": 30,
+        "occurrence": "P2_ROLLER_1",
+        "ink": [
+          92,
+          92
+        ],
+        "unhatched_longitudinal_axle": false
+      },
+      {
+        "cut": 30,
+        "occurrence": "P3_AXLE_1",
+        "ink": [
+          0,
+          247
+        ],
+        "unhatched_longitudinal_axle": true
+      },
+      {
+        "cut": 30,
+        "occurrence": "P5_SPACER_1",
+        "ink": [
+          17,
+          17
+        ],
+        "unhatched_longitudinal_axle": false
+      },
+      {
+        "cut": 60,
+        "occurrence": "P1_SECTOR",
+        "ink": [
+          1443,
+          1443
+        ],
+        "unhatched_longitudinal_axle": false
+      },
+      {
+        "cut": 60,
+        "occurrence": "P2_ROLLER_2",
+        "ink": [
+          98,
+          98
+        ],
+        "unhatched_longitudinal_axle": false
+      },
+      {
+        "cut": 60,
+        "occurrence": "P4_AXLE_2",
+        "ink": [
+          0,
+          354
+        ],
+        "unhatched_longitudinal_axle": true
+      },
+      {
+        "cut": 60,
+        "occurrence": "P6_SPACER_2",
+        "ink": [
+          90,
+          90
+        ],
+        "unhatched_longitudinal_axle": false
+      }
+    ],
+    "void_ink": [
+      [
+        0,
+        439
+      ],
+      [
+        0,
+        438
+      ]
+    ],
+    "physical_positions": 6,
+    "physical_track_leaders": 2,
+    "physical_station_arrows": 2,
+    "reference_dimension_count": 6,
+    "station_table_rows": 2,
+    "cut_traces": 4,
+    "trace_length_mm": 8,
+    "trace_arrow_offset_mm": 2.5,
+    "TT_rows": 10,
+    "auxiliary": {
+      "upper_start_mm": 302.0,
+      "lower_start_mm": 444.0,
+      "gap_mm": 22,
+      "actual_cells": 7,
+      "actual_divider_widths_mm": [
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          841.0000013563367,
+          594.000177001953
+        ],
+        "bbox_mm": [
+          40.11767938401964,
+          8.38785876168145,
+          69.87509536743163,
+          13.587858973609075
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0283 СБ",
+        "glyphs": 13
+      }
+    },
+    "manufacturing_release_allowed": false
+  },
+  "specification": {
+    "format": "A4",
+    "positions": 6,
+    "quantity": [
+      1,
+      2,
+      1,
+      1,
+      1,
+      1
+    ],
+    "form2": {
+      "form2_mm": [
+        185,
+        40
+      ],
+      "checked_graphs": [
+        "1",
+        "2",
+        "4",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "graph9": "unknown_blank_blocker",
+      "graph35": "not_inserted_without_authority",
+      "required_segments": 24,
+      "organization_verified": false,
+      "release_allowed": false
+    },
+    "specification_pdf_sha256": "6b249fbda86bd0dfb84ce3e378d5b57fce561606e8849e9ade0a4bb578a3a030",
+    "specification_csv_sha256": "fc658d3930401b9183cba7b2d2a63fe69e95bcaa2cafca061c18616e773931b6",
+    "occurrences_csv_sha256": "d811dd0cc8ba25bbb32b608d039002f2714b8583a421a902bb0a171541b67a2d"
+  },
+  "glyph": {
+    "SPURV-0283.pdf": {
+      "dpi": 600,
+      "glyph_source_identity": true,
+      "exact_painting_paths_and_clips_identity": true,
+      "all_text_runs": 81,
+      "overlap_cases": [],
+      "new_only_cases": [],
+      "total_added_pixels": 0,
+      "manufacturing_release_allowed": false,
+      "pdf_sha256": "9e81e6ae62e72db17bead4031fd2e9a9dfca115a933ecbb234f3861f540b0794"
+    },
+    "specification.pdf": {
+      "dpi": 600,
+      "glyph_source_identity": true,
+      "exact_painting_paths_and_clips_identity": true,
+      "all_text_runs": 60,
+      "overlap_cases": [],
+      "new_only_cases": [],
+      "total_added_pixels": 0,
+      "manufacturing_release_allowed": false,
+      "pdf_sha256": "6b249fbda86bd0dfb84ce3e378d5b57fce561606e8849e9ade0a4bb578a3a030"
+    }
+  },
+  "exact_pdf_spec_and_csv_replay": true,
+  "negative_count": 56,
+  "negative_results": [
+    {
+      "test": "CAD_track1_radius",
+      "status": "rejected",
+      "reason": "('actual volume', 'P1_SECTOR', 105003.02205726171, 104288.30972856678)"
+    },
+    {
+      "test": "CAD_track2_radius",
+      "status": "rejected",
+      "reason": "('actual volume', 'P1_SECTOR', 106942.95552085352, 104288.30972856678)"
+    },
+    {
+      "test": "CAD_track2_height",
+      "status": "rejected",
+      "reason": "('actual volume', 'P1_SECTOR', 100565.52243406596, 104288.30972856678)"
+    },
+    {
+      "test": "CAD_roller_diameter",
+      "status": "rejected",
+      "reason": "('actual volume', 'P2_ROLLER_1', 1776.570645605067, 1583.3626974092558)"
+    },
+    {
+      "test": "CAD_missing_roller",
+      "status": "rejected",
+      "reason": "XCAF hierarchy/count"
+    },
+    {
+      "test": "CAD_wrong_station",
+      "status": "rejected",
+      "reason": "('XCAF transform', 'P2_ROLLER_1', [[1.0, 0.0, 0.0, 47.1442015386], [0.0, 1.0, 0.0, 28.3270941201], [0.0, 0.0, 1.0, 11.0], [0, 0, 0, 1]], (47.63139720814413, 27.499999999999996, 11))"
+    },
+    {
+      "test": "CAD_roller_gap",
+      "status": "rejected",
+      "reason": "('XCAF transform', 'P2_ROLLER_1', [[1.0, 0.0, 0.0, 48.4974226119], [0.0, 1.0, 0.0, 28.0], [0.0, 0.0, 1.0, 11.0], [0, 0, 0, 1]], (47.63139720814413, 27.499999999999996, 11))"
+    },
+    {
+      "test": "CAD_roller_overlap",
+      "status": "rejected",
+      "reason": "('XCAF transform', 'P2_ROLLER_2', [[1.0, 0.0, 0.0, 46.5], [0.0, 1.0, 0.0, 80.540362552], [0.0, 0.0, 1.0, 20.0], [0, 0, 0, 1]], (47.00000000000001, 81.40638795573723, 20))"
+    },
+    {
+      "test": "CAD_swap_tracks",
+      "status": "rejected",
+      "reason": "('XCAF transform', 'P2_ROLLER_1', [[1.0, 0.0, 0.0, 47.0], [0.0, 1.0, 0.0, 81.4063879557], [0.0, 0.0, 1.0, 11.0], [0, 0, 0, 1]], (47.63139720814413, 27.499999999999996, 11))"
+    },
+    {
+      "test": "CAD_split_definition",
+      "status": "rejected",
+      "reason": "XCAF hierarchy/count"
+    },
+    {
+      "test": "CAD_roller_lift",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "CAD_missing_axle",
+      "status": "rejected",
+      "reason": "XCAF hierarchy/count"
+    },
+    {
+      "test": "CAD_wrong_axle",
+      "status": "rejected",
+      "reason": "('actual volume', 'P3_AXLE_1', 1244.0706908215507, 1193.8052083641214)"
+    },
+    {
+      "test": "CAD_swap_spacers",
+      "status": "rejected",
+      "reason": "('actual volume', 'P5_SPACER_1', 753.9822368615671, 188.49555921538757)"
+    },
+    {
+      "test": "CAD_missing_spacer",
+      "status": "rejected",
+      "reason": "XCAF hierarchy/count"
+    },
+    {
+      "test": "CAD_extra_occurrence",
+      "status": "rejected",
+      "reason": "XCAF hierarchy/count"
+    },
+    {
+      "test": "PDF_missing_hatch",
+      "status": "rejected",
+      "reason": "('actual material hatch', 'P2_ROLLER_1', 0, 92)"
+    },
+    {
+      "test": "PDF_hatch_pin",
+      "status": "rejected",
+      "reason": "('solid axle incorrectly hatched', 'P3_AXLE_1', 247, 247)"
+    },
+    {
+      "test": "PDF_A_section_only",
+      "status": "rejected",
+      "reason": "('actual full CAD contour', (695.0, 126.0), (694.6001130611635, 126.0))"
+    },
+    {
+      "test": "PDF_B_section_only",
+      "status": "rejected",
+      "reason": "('actual full CAD contour', (506.1769145362398, 307.0), (506.1769145362398, 291.0))"
+    },
+    {
+      "test": "PDF_reverse_А",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "PDF_reverse_Б",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "PDF_bad_cut_label",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "PDF_wrong_envelope",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "PDF_wrong_height",
+      "status": "rejected",
+      "reason": "('VD', '29*', '28*')"
+    },
+    {
+      "test": "PDF_wrong_position",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "PDF_wrong_spacer_pos",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "PDF_swap_station_label",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "PDF_wrong_track_label",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "PDF_wrong_roller_d",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "PDF_wrong_spacer_h",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "PDF_swap_tracks_table",
+      "status": "rejected",
+      "reason": "('station table', 1, 1, 'Д1')"
+    },
+    {
+      "test": "PDF_wrong_station_table",
+      "status": "rejected",
+      "reason": "('station table', 2, 3, '60°')"
+    },
+    {
+      "test": "PDF_bad_TT",
+      "status": "rejected",
+      "reason": "1.*Размерыдлясправок.2.РадиусыиуглыстанцийотO,углыотлучавправо,противчасовой.3.Д1,Д2—геометрическиедорожки.С1,С2—независимыеосироликов.4.Контактырабочие,зазорподтвержден.Движениеикреплениенеподтверждены.5.Материал,посадкиинагрузкинезаданы.Деталировка"
+    },
+    {
+      "test": "PDF_old_tt",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "PDF_aux_old_position",
+      "status": "rejected",
+      "reason": "FORM1_AUX_GRAPH19_25: (302.00017700195303, 60, 'Перв. примен.', 0, 0, 0)"
+    },
+    {
+      "test": "PDF_field26_empty",
+      "status": "rejected",
+      "reason": "FIELD26_EMPTY"
+    },
+    {
+      "test": "PDF_field26_wrong_angle",
+      "status": "rejected",
+      "reason": "FIELD26_ANGLE"
+    },
+    {
+      "test": "PDF_field26_wrong_id",
+      "status": "rejected",
+      "reason": "FIELD26_IDENTITY"
+    },
+    {
+      "test": "PDF_field26_mask",
+      "status": "rejected",
+      "reason": "FIELD26_MASK"
+    },
+    {
+      "test": "spec_wrong_quantity",
+      "status": "rejected",
+      "reason": "('spec row', 1, '2', '1')"
+    },
+    {
+      "test": "spec_fake_part",
+      "status": "rejected",
+      "reason": "phantom part rows"
+    },
+    {
+      "test": "spec_bad_designation",
+      "status": "rejected",
+      "reason": "phantom part rows"
+    },
+    {
+      "test": "spec_form2_org_placeholder",
+      "status": "rejected",
+      "reason": "FORM2_FIELD_9: 'Учебный образец'"
+    },
+    {
+      "test": "spec_form2_wrong_count",
+      "status": "rejected",
+      "reason": "FORM2_FIELD_8: '2'"
+    },
+    {
+      "test": "spec_form2_wrong_designation",
+      "status": "rejected",
+      "reason": "FORM2_FIELD_2: 'СПУРВ.0283 СБ'"
+    },
+    {
+      "test": "spec_form2_old_height",
+      "status": "rejected",
+      "reason": "FORM2_GRID_MISSING"
+    },
+    {
+      "test": "spec_form2_litera_missing",
+      "status": "rejected",
+      "reason": "FORM2_GRID_MISSING"
+    },
+    {
+      "test": "spec_CSV",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "occurrence_CSV",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "authority",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "requirements_material",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "requirements_working_fit_tolerance",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "requirements_kinematics",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "requirements_load_authority",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "requirements_manufacturing_release_allowed",
+      "status": "rejected",
+      "reason": ""
+    }
+  ],
+  "manufacturing_release_allowed": false
+}

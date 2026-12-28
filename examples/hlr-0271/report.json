@@ -1,0 +1,409 @@
+{
+  "cad": {
+    "solid_volume_mm3": 35576.36514126155,
+    "analytic_volume_mm3": 35576.365141258364,
+    "torus_faces": 18,
+    "cylinder_lands": 10,
+    "cone_ramps": 2,
+    "end_planes": 2,
+    "outer_inner_face_counts": [
+      13,
+      17
+    ],
+    "actual_min_distance_mm": 1.4999999999999898,
+    "actual_section_arc_witnesses": 18,
+    "tangent_join_witnesses": 12,
+    "normal_wall_stations": 63,
+    "material_void_probes": 1136,
+    "section_loops": 2
+  },
+  "pdf": {
+    "cad_contour_segments": 7702,
+    "raster_main_contour_samples": 1954,
+    "suppressed_tangent_projection_samples": 256,
+    "genuine_ramp_edges": 4,
+    "hatch_lines": 1815,
+    "actual_detail_arc_count": 18,
+    "actual_detail_arc_raster_stations": 126,
+    "details": [
+      {
+        "detail": "Б",
+        "actual_arcs": [
+          {
+            "center_mm": [
+              97.36860279185586,
+              350
+            ],
+            "radius_paper_mm": 20
+          },
+          {
+            "center_mm": [
+              145,
+              377.5
+            ],
+            "radius_paper_mm": 35
+          },
+          {
+            "center_mm": [
+              192.63139720814414,
+              350
+            ],
+            "radius_paper_mm": 20
+          },
+          {
+            "center_mm": [
+              97.36860279185586,
+              350
+            ],
+            "radius_paper_mm": 30
+          },
+          {
+            "center_mm": [
+              145,
+              377.5
+            ],
+            "radius_paper_mm": 25
+          },
+          {
+            "center_mm": [
+              192.63139720814414,
+              350
+            ],
+            "radius_paper_mm": 30
+          }
+        ],
+        "amplitude_mm": 5.5,
+        "normal_thickness_mm": 2
+      },
+      {
+        "detail": "В",
+        "actual_arcs": [
+          {
+            "center_mm": [
+              343.0958424017657,
+              395
+            ],
+            "radius_paper_mm": 25
+          },
+          {
+            "center_mm": [
+              390,
+              350
+            ],
+            "radius_paper_mm": 40
+          },
+          {
+            "center_mm": [
+              436.9041575982343,
+              395
+            ],
+            "radius_paper_mm": 25
+          },
+          {
+            "center_mm": [
+              343.0958424017657,
+              395
+            ],
+            "radius_paper_mm": 12.5
+          },
+          {
+            "center_mm": [
+              390,
+              350
+            ],
+            "radius_paper_mm": 52.5
+          },
+          {
+            "center_mm": [
+              436.9041575982343,
+              395
+            ],
+            "radius_paper_mm": 12.5
+          }
+        ],
+        "amplitude_mm": 4,
+        "normal_thickness_mm": 2.5
+      },
+      {
+        "detail": "Г",
+        "actual_arcs": [
+          {
+            "center_mm": [
+              603.2284589429228,
+              352.5
+            ],
+            "radius_paper_mm": 17.5
+          },
+          {
+            "center_mm": [
+              625,
+              389.0
+            ],
+            "radius_paper_mm": 25
+          },
+          {
+            "center_mm": [
+              646.7715410570772,
+              352.5
+            ],
+            "radius_paper_mm": 17.5
+          },
+          {
+            "center_mm": [
+              603.2284589429228,
+              352.5
+            ],
+            "radius_paper_mm": 25.0
+          },
+          {
+            "center_mm": [
+              625,
+              389.0
+            ],
+            "radius_paper_mm": 17.5
+          },
+          {
+            "center_mm": [
+              646.7715410570772,
+              352.5
+            ],
+            "radius_paper_mm": 25.0
+          }
+        ],
+        "amplitude_mm": 1.2,
+        "normal_thickness_mm": 1.5
+      }
+    ],
+    "table_cells": 24,
+    "form1_aux_cells": 7,
+    "graph26": "same validated designation;180deg",
+    "aux_glyph_raster_witnesses": 79,
+    "aux_grid_raster_witnesses": 351,
+    "release_allowed": false
+  },
+  "negatives": [
+    {
+      "mutation": "length",
+      "kind": "STEP",
+      "reason": "('analytic volume', 35852.03989661401, 35576.365141258364)",
+      "volume_delta_mm3": 275.67475534942787
+    },
+    {
+      "mutation": "diameter",
+      "kind": "STEP",
+      "reason": "('analytic volume', 36188.55636118418, 35576.365141258364)",
+      "volume_delta_mm3": 612.191219919463
+    },
+    {
+      "mutation": "C1_shift",
+      "kind": "STEP",
+      "reason": "('true torus', 'outer', (8.473720558371173, 34, 4, 1, 0, 0))",
+      "volume_delta_mm3": -3.1141098588705063e-09
+    },
+    {
+      "mutation": "C1_amp",
+      "kind": "STEP",
+      "reason": "('analytic volume', 35708.12999024657, 35576.365141258364)",
+      "volume_delta_mm3": 131.76484898945637
+    },
+    {
+      "mutation": "C1_r",
+      "kind": "STEP",
+      "reason": "('analytic volume', 35559.5036885858, 35576.365141258364)",
+      "volume_delta_mm3": -16.861452676501358
+    },
+    {
+      "mutation": "C1_q",
+      "kind": "STEP",
+      "reason": "('analytic volume', 35570.53477089586, 35576.365141258364)",
+      "volume_delta_mm3": -5.83037036415044
+    },
+    {
+      "mutation": "C1_thin",
+      "kind": "STEP",
+      "reason": "('analytic volume', 34210.79394022183, 35576.365141258364)",
+      "volume_delta_mm3": -1365.5712010424832
+    },
+    {
+      "mutation": "C2_shift",
+      "kind": "STEP",
+      "reason": "('true torus', 'outer', (37.61916848035314, 25, 5, 1, 0, 0))",
+      "volume_delta_mm3": -3.1213858164846897e-09
+    },
+    {
+      "mutation": "C2_amp",
+      "kind": "STEP",
+      "reason": "('analytic volume', 35596.86361733371, 35576.365141258364)",
+      "volume_delta_mm3": 20.498476066233707
+    },
+    {
+      "mutation": "C2_r",
+      "kind": "STEP",
+      "reason": "('analytic volume', 35564.8526545196, 35576.365141258364)",
+      "volume_delta_mm3": -11.512486749124946
+    },
+    {
+      "mutation": "C2_q",
+      "kind": "STEP",
+      "reason": "('analytic volume', 35556.8586903052, 35576.365141258364)",
+      "volume_delta_mm3": -19.50645096358494
+    },
+    {
+      "mutation": "C2_thin",
+      "kind": "STEP",
+      "reason": "('analytic volume', 34538.19540404934, 35576.365141258364)",
+      "volume_delta_mm3": -1038.1697372149574
+    },
+    {
+      "mutation": "C2_sign",
+      "kind": "STEP",
+      "reason": "('analytic volume', 36990.06270411046, 35576.365141258364)",
+      "volume_delta_mm3": 1413.6975628444998
+    },
+    {
+      "mutation": "C3_shift",
+      "kind": "STEP",
+      "reason": "('true torus', 'outer', (68.64569178858456, 33.5, 3.5, 1, 0, 0))",
+      "volume_delta_mm3": -3.1213858164846897e-09
+    },
+    {
+      "mutation": "C3_amp",
+      "kind": "STEP",
+      "reason": "('analytic volume', 35609.998982234385, 35576.365141258364)",
+      "volume_delta_mm3": 33.63384097017115
+    },
+    {
+      "mutation": "C3_r",
+      "kind": "STEP",
+      "reason": "('analytic volume', 35574.812565541324, 35576.365141258364)",
+      "volume_delta_mm3": -1.55257572287519
+    },
+    {
+      "mutation": "C3_q",
+      "kind": "STEP",
+      "reason": "('analytic volume', 35575.79251805855, 35576.365141258364)",
+      "volume_delta_mm3": -0.5726232057349989
+    },
+    {
+      "mutation": "C3_thin",
+      "kind": "STEP",
+      "reason": "('analytic volume', 34549.26916905096, 35576.365141258364)",
+      "volume_delta_mm3": -1027.0959722097177
+    },
+    {
+      "mutation": "P1_start",
+      "kind": "STEP",
+      "reason": "('analytic volume', 35532.64464349979, 35576.365141258364)",
+      "volume_delta_mm3": -43.720497765621985
+    },
+    {
+      "mutation": "P1_end",
+      "kind": "STEP",
+      "reason": "('analytic volume', 35532.90644288689, 35576.365141258364)",
+      "volume_delta_mm3": -43.45869837781356
+    },
+    {
+      "mutation": "P2_start",
+      "kind": "STEP",
+      "reason": "('analytic volume', 35663.806136783955, 35576.365141258364)",
+      "volume_delta_mm3": 87.44099552177067
+    },
+    {
+      "mutation": "P2_end",
+      "kind": "STEP",
+      "reason": "('analytic volume', 35664.853334332394, 35576.365141258364)",
+      "volume_delta_mm3": 88.48819307294616
+    },
+    {
+      "mutation": "wrong_length",
+      "kind": "PDF",
+      "reason": "('text address', '90±0,2', ['91±0,2'])"
+    },
+    {
+      "mutation": "wrong_A",
+      "kind": "PDF",
+      "reason": "('text address', 'А–А', ['Б–Б'])"
+    },
+    {
+      "mutation": "omit_hatch",
+      "kind": "PDF",
+      "reason": "('actual four clipped hatch groups', 1452)"
+    },
+    {
+      "mutation": "show_tangent_seams",
+      "kind": "PDF",
+      "reason": "tangent seam wrongly visible inside bore"
+    },
+    {
+      "mutation": "wrong_radius",
+      "kind": "PDF",
+      "reason": "('text address', 'R8±0,1', ['R9±0,1'])"
+    },
+    {
+      "mutation": "wrong_amplitude",
+      "kind": "PDF",
+      "reason": "('text address', '5,5±0,1', ['6,5±0,1'])"
+    },
+    {
+      "mutation": "wrong_thickness",
+      "kind": "PDF",
+      "reason": "('text address', '1,5±0,1', ['2±0,1'])"
+    },
+    {
+      "mutation": "wrong_Ra",
+      "kind": "PDF",
+      "reason": "('text address', 'Ra 1,6', ['Ra 3,2'])"
+    },
+    {
+      "mutation": "wrong_station",
+      "kind": "PDF",
+      "reason": "('text address', '47±0,1', ['48±0,1'])"
+    },
+    {
+      "mutation": "wrong_scope",
+      "kind": "PDF",
+      "reason": "('text address', 'постоянна на каждом гофре.', ['    постоянна на всех трех гофрах.'])"
+    },
+    {
+      "mutation": "missing_ra",
+      "kind": "PDF",
+      "reason": "('text address', 'Ra 6,3', [])"
+    },
+    {
+      "mutation": "wrong_detail_arc",
+      "kind": "PDF",
+      "reason": "('true detail arc', 1, {'c': (47, 34), 'r': 10.5, 'a': -2.376910475727123, 'b': -0.7646821778626702})"
+    },
+    {
+      "mutation": "aux_old_y",
+      "kind": "PDF",
+      "reason": ""
+    },
+    {
+      "mutation": "aux_wrong_designation",
+      "kind": "PDF",
+      "reason": "('text address', 'СПУРВ.0271', ['СПУРВ.9999'])"
+    },
+    {
+      "mutation": "aux_empty",
+      "kind": "PDF",
+      "reason": "('text address', 'СПУРВ.0271', [])"
+    },
+    {
+      "mutation": "aux_wrong_rotation",
+      "kind": "PDF",
+      "reason": "('text address', 'СПУРВ.0271', ['СПУРВ.0271'])"
+    },
+    {
+      "mutation": "mask_graph26",
+      "kind": "PDF",
+      "reason": "masked auxiliary glyph"
+    }
+  ],
+  "negative_count": 39,
+  "repeat_pdf_byte_exact": true,
+  "step_sha256": "d05507a68625a02e7d24e93772ca4a0f205b3708012c614a1abfa79f8d7c9df9",
+  "pdf_sha256": "37284395351c68348d73f18df9e0127e9bbd0c193b7a4657d74620bf0bdbee6a",
+  "requirements_sha256": "196afae3c9c2cb2b28100b7888da3753ee0d0e52e418cfe3fbc69d5f3e59a9d9",
+  "manufacturing_release_allowed": false
+}

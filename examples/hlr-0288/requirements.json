@@ -1,0 +1,18 @@
+{
+ "schema":1,"designation":"СПУРВ.0288","name":"Корпус переходный","revision":"01",
+ "profile":"civil_ascast_mechanical_housing_separate_raw_and_machined_source_states_two_opposed_stock_lands",
+ "authority":"Два отдельно заданных авторских гражданских учебных состояния: обработанная деталь и условная геометрия заготовки. Это не восстановление отливки из готового STEP, не технологическая карта, не утвержденные припуски или технология.",
+ "manufacturing_release_allowed":false,
+ "finished_state":{"id":"FIN-01","lower_flange_xy_mm":[104,76],"lower_flange_z_mm":[0,6],"upper_flange_xy_mm":[94,74],"upper_flange_z_mm":[38,44]},
+ "raw_state":{"id":"RAW-01","lower_flange_xy_mm":[104,76],"lower_flange_z_mm":[-2,6],"upper_flange_xy_mm":[94,74],"upper_flange_z_mm":[38,47.5]},
+ "common_body":{"lower_xy_mm":[88,64],"z_mm":[6,38],"draft_angle_deg":5,"narrows_towards_positive_z":true,"draft_faces":["X+","X-","Y+","Y-"]},
+ "common_cavity":{"xy_mm":[50,34],"corner_R_mm":4,"through_both_states":true},
+ "hole_groups":[{"address":"Н1","diameter_mm":5,"centers_xy_mm":[[-48,0],[48,0]],"flange":"lower"},{"address":"Н2","diameter_mm":5,"centers_xy_mm":[[0,-33],[0,33]],"flange":"upper"}],
+ "stock_lands":[{"address":"П1","finished_plane_z_mm":0,"raw_plane_z_mm":-2,"outward_normal":[0,0,-1],"stock_mm":2},{"address":"П2","finished_plane_z_mm":44,"raw_plane_z_mm":47.5,"outward_normal":[0,0,1],"stock_mm":3.5}],
+ "finished_roughness":[{"address":"П1","Ra_um":1.6,"method":"unspecified"},{"address":"П2","Ra_um":3.2,"method":"unspecified"}],
+ "other_roughness":"explicitly_not_normalized",
+ "flatness":{"address":"П1","value_mm":0.1,"datum":null},
+ "linear_deviation_mm":0.1,"angle_deviation_deg":0.5,
+ "material":null,"manufacturing_technology":null,"load_authority":null,"casting_process":null,
+ "release_blockers":["Материал, литейный процесс, способ получения/удаления припусков, технологический маршрут и режимы не утверждены.","Геометрия заготовки, припуски, уклон, допуски и Ra учебные; не утверждены прочность, пригодность или фактическая технологичность.","Основной лист детали и диагностическое приложение не являются выпуском КД/ТД; КОМПАС/CDW и печать не подтверждены."]
+}

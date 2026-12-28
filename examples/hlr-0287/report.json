@@ -1,0 +1,168 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "one_valid_solid": true,
+    "analytic_volume_mm3": 111061.58348970636,
+    "actual_volume_mm3": 111061.58348971113,
+    "actual_faces": 14,
+    "actual_cone_included_angle_deg": 90,
+    "bore_probe_pairs": 132,
+    "seat_address_probes": 64,
+    "section_loops": 2,
+    "remaining_half_volume_mm3": 55530.791744852744
+  },
+  "pdf": {
+    "native_contour_segments": [
+      2924,
+      885
+    ],
+    "hatch": [
+      [
+        475,
+        422
+      ],
+      [
+        0.002105263157894737,
+        1.0
+      ]
+    ],
+    "rear_only_raster_points": 2551,
+    "auxiliary": {
+      "checked_cells": 7,
+      "upper_mm": [
+        127.99994506835935,
+        247.99994506835935
+      ],
+      "lower_mm": [
+        269.99994506835935,
+        414.99994506835935
+      ],
+      "gap_mm": 22,
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          594.000177001953,
+          419.99994506835935
+        ],
+        "bbox_mm": [
+          43.597780270046655,
+          8.387514252132839,
+          66.39403631422255,
+          13.587514464060463
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0287",
+        "glyphs": 10
+      },
+      "graphics_collision": false
+    },
+    "glyph_ink_audit": {
+      "pdf_sha256": "4dc7af04bfb236827bc756588b15bdd0c0167fbe149cf9d0a6f1285550b002bc",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 55,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    }
+  },
+  "mutations_rejected": [
+    [
+      "outer",
+      "bounds"
+    ],
+    [
+      "body",
+      "bounds"
+    ],
+    [
+      "bore_small",
+      "analytic volume"
+    ],
+    [
+      "bore_large",
+      "analytic volume"
+    ],
+    [
+      "cone_start",
+      "analytic volume"
+    ],
+    [
+      "cone_end",
+      "analytic volume"
+    ],
+    [
+      "swap_heights",
+      "analytic volume"
+    ],
+    [
+      "rotate_right",
+      "seat height and inner radius"
+    ],
+    [
+      "rotate_left",
+      "seat height and inner radius"
+    ],
+    [
+      "angle_right",
+      "analytic volume"
+    ],
+    [
+      "angle_left",
+      "analytic volume"
+    ],
+    [
+      "seat_radius",
+      "analytic volume"
+    ],
+    [
+      "no_hatch",
+      "('actual hatch', [475, 422], [0.002105263157894737, 0.0])"
+    ],
+    [
+      "removed_only",
+      "('native CAD contour', 'A', (26.0, 24.0), (25.800766283524904, 24.0))"
+    ],
+    [
+      "wrong_cut",
+      ""
+    ],
+    [
+      "swap_heights_text",
+      "('vertical text', '5±0,1', 363.2, 103.0)"
+    ],
+    [
+      "swap_angles",
+      "('addressed text', '60°±0,5°', 355, 261)"
+    ],
+    [
+      "swap_ra",
+      "surface-addressed roughness"
+    ],
+    [
+      "masked_rear_only",
+      "actual rear-only full cut contour raster"
+    ],
+    [
+      "masked_TT",
+      "actual TT raster visibility"
+    ]
+  ],
+  "same_text_multiset_rejected": [
+    "no_hatch",
+    "removed_only",
+    "wrong_cut",
+    "swap_heights_text",
+    "swap_angles",
+    "swap_ra"
+  ],
+  "sha256": {
+    "SPURV-0287.step": "a325e39794bf209dfd707a4f45579b4415b6ff486eb3bb6b2066bea05ce0fd94",
+    "SPURV-0287.pdf": "4dc7af04bfb236827bc756588b15bdd0c0167fbe149cf9d0a6f1285550b002bc",
+    "requirements.json": "15fb4d0db73187808db2c02d617fbbbb6801748be35eea110b967e28f7f8d09c"
+  }
+}

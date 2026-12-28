@@ -1,0 +1,14 @@
+{
+ "schema":1,"designation":"СПУРВ.0271","name":"Кольцо гофрированное","revision":"01","material":"",
+ "authority":"Авторское гражданское учебное задание: тонкостенная кольцевая деталь с неодинаковыми гофрами. Не компенсатор, ресурс, герметичность, давление и технология формования не заявлены. Номинальная меридиональная геометрия, учебные допуски и Ra заданы явно.",
+ "body":{"length":90,"baseline_outer_diameter":60,"deviation_mm":0.2},
+ "corrugations":[
+  {"id":"Б","kind":"convex","apex_station_x":18,"amplitude":5.5,"tangent_transition_radius":4,"apex_radius":7,"normal_wall":2},
+  {"id":"В","kind":"concave","apex_station_x":47,"amplitude":4,"tangent_transition_radius":5,"apex_radius":8,"normal_wall":2.5},
+  {"id":"Г","kind":"shallow_convex","apex_station_x":73,"amplitude":1.2,"tangent_transition_radius":3.5,"apex_radius":5,"normal_wall":1.5}
+ ],
+ "center_station_dev_mm":0.1,"radius_dev_mm":0.1,"amplitude_dev_mm":0.1,"wall_dev_mm":0.1,
+ "inner_transition_lands":{"P1":{"x_start":30,"x_end":35},"P2":{"x_start":59,"x_end":65},"station_dev_mm":0.1,"linear_meridian":true},
+ "finish":{"outer_concave_corrugation_Ra":1.6,"two_outer_convex_corrugations_Ra":3.2,"general_Ra":6.3},
+ "manufacturing_release_allowed":false,"no_material_process_pressure_or_fatigue_claim":true
+}

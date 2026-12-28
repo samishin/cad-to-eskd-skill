@@ -1,0 +1,130 @@
+{
+  "status": "pass",
+  "model": {
+    "solid_volume_mm3": 20279.467556227137,
+    "torus_faces": 8,
+    "cylinder_faces": 10,
+    "planar_faces": 18,
+    "normal_and_void_probes": 1421,
+    "actual_A_section_loops": 2,
+    "actual_B_section_loops": 1
+  },
+  "pdf": {
+    "actual_HLR_segments": 1044,
+    "actual_thin_tangent_segments": 760,
+    "actual_hatch_dark_pixels": [
+      12802,
+      6449
+    ],
+    "aux_rows": 7,
+    "graph26_rotated": true
+  },
+  "negative_cases": [
+    {
+      "mutation": "gauge",
+      "rejected": "bounds"
+    },
+    {
+      "mutation": "tongue_x",
+      "rejected": "('lance root actual cylinder', 6)"
+    },
+    {
+      "mutation": "tongue_y",
+      "rejected": "('actual material/void', (20.394707884903912, 15.1, -0.022078601744971574), True, False)"
+    },
+    {
+      "mutation": "tongue_width",
+      "rejected": "('actual material/void', (20.1, 31.1, -0.75), False, True)"
+    },
+    {
+      "mutation": "tongue_R",
+      "rejected": "bounds"
+    },
+    {
+      "mutation": "tongue_angle",
+      "rejected": "bounds"
+    },
+    {
+      "mutation": "tongue_length",
+      "rejected": "bounds"
+    },
+    {
+      "mutation": "recess_shift",
+      "rejected": "('true torus', (8, 5, 80, 55, 1, 1), [(16.0, 5.0, 111.0, 55.0, -5.0, 1.0), (16.0, 5.0, 81.0, 55.0, -5.0, 1.0), (16.0, 3.5, 111.0, 55.0, -5.0, 1.0), (16.0, 3.5, 81.0, 55.0, -5.0, 1.0), (8.0, 5.0, 111.0, 55.0, 1.0, 1.0), (8.0, 5.0, 81.0, 55.0, 1.0, 1.0), (8.0, 6.5, 111.0, 55.0, 1.0, 1.0), (8.0, 6.5, 81.0, 55.0, 1.0, 1.0)])"
+    },
+    {
+      "mutation": "recess_length",
+      "rejected": "('true torus', (8, 5, 110, 55, 1, 1), [(16.0, 5.0, 111.0, 55.0, -5.0, 1.0), (16.0, 5.0, 80.0, 55.0, -5.0, 1.0), (16.0, 3.5, 111.0, 55.0, -5.0, 1.0), (16.0, 3.5, 80.0, 55.0, -5.0, 1.0), (8.0, 5.0, 111.0, 55.0, 1.0, 1.0), (8.0, 5.0, 80.0, 55.0, 1.0, 1.0), (8.0, 6.5, 111.0, 55.0, 1.0, 1.0), (8.0, 6.5, 80.0, 55.0, 1.0, 1.0)])"
+    },
+    {
+      "mutation": "recess_y",
+      "rejected": "('true torus', (8, 5, 80, 55, 1, 1), [(16.0, 5.0, 110.0, 56.0, -5.0, 1.0), (16.0, 5.0, 80.0, 56.0, -5.0, 1.0), (16.0, 3.5, 110.0, 56.0, -5.0, 1.0), (16.0, 3.5, 80.0, 56.0, -5.0, 1.0), (8.0, 5.0, 110.0, 56.0, 1.0, 1.0), (8.0, 5.0, 80.0, 56.0, 1.0, 1.0), (8.0, 6.5, 110.0, 56.0, 1.0, 1.0), (8.0, 6.5, 80.0, 56.0, 1.0, 1.0)])"
+    },
+    {
+      "mutation": "recess_depth",
+      "rejected": "bounds"
+    },
+    {
+      "mutation": "recess_R",
+      "rejected": "('true torus', (8, 5, 80, 55, 1, 1), [(16.485281374239, 5.5, 110.0, 55.0, -5.5, 1.0), (16.485281374239, 5.5, 80.0, 55.0, -5.5, 1.0), (16.485281374239, 4.0, 110.0, 55.0, -5.5, 1.0), (16.485281374239, 4.0, 80.0, 55.0, -5.5, 1.0), (8.0, 5.5, 110.0, 55.0, 1.5, 1.0), (8.0, 5.5, 80.0, 55.0, 1.5, 1.0), (8.0, 7.0, 110.0, 55.0, 1.5, 1.0), (8.0, 7.0, 80.0, 55.0, 1.5, 1.0)])"
+    },
+    {
+      "mutation": "floor_radius",
+      "rejected": "('true torus', (8, 5, 80, 55, 1, 1), [(16.5, 5.0, 110.0, 55.0, -5.0, 1.0), (16.5, 5.0, 80.0, 55.0, -5.0, 1.0), (16.5, 3.5, 110.0, 55.0, -5.0, 1.0), (16.5, 3.5, 80.0, 55.0, -5.0, 1.0), (8.5, 5.0, 110.0, 55.0, 1.0, 1.0), (8.5, 5.0, 80.0, 55.0, 1.0, 1.0), (8.5, 6.5, 110.0, 55.0, 1.0, 1.0), (8.5, 6.5, 80.0, 55.0, 1.0, 1.0)])"
+    },
+    {
+      "mutation": "plate_length",
+      "rejected": "bounds"
+    },
+    {
+      "mutation": "tongue_lost",
+      "rejected": "bounds"
+    },
+    {
+      "mutation": "recess_puncture",
+      "rejected": "('face topology', {'PLANE': 18, 'TORUS': 8, 'CYLINDER': 11})"
+    },
+    {
+      "mutation": "tongue_blocked",
+      "rejected": "('face topology', {'PLANE': 22, 'TORUS': 8, 'CYLINDER': 10})"
+    },
+    {
+      "mutation": "no_hatch",
+      "rejected": "true CAD section clipping missing"
+    },
+    {
+      "mutation": "no_transition",
+      "rejected": "('missing actual smooth transition', (330.0, 198.0), (270.0, 198.0))"
+    },
+    {
+      "mutation": "wrong_section",
+      "rejected": "('missing text', 'А–А')"
+    },
+    {
+      "mutation": "wrong_length",
+      "rejected": "('missing text', '150±0,2')"
+    },
+    {
+      "mutation": "swap_address",
+      "rejected": "('wrong feature address', 'Я')"
+    },
+    {
+      "mutation": "wrong_radius",
+      "rejected": "radius/title count"
+    },
+    {
+      "mutation": "wrong_ra",
+      "rejected": "('wrong feature address', 'Ra 3,2')"
+    },
+    {
+      "mutation": "wrong_coordinate",
+      "rejected": "('missing text', 'X=80±0,1; 110±0,1.')"
+    }
+  ],
+  "negative_count": 25,
+  "exact_pdf_replay": true,
+  "manufacturing_release_allowed": false,
+  "step_sha256": "7534347913f3f5d1ebf113511aa06e918f2d3fadb409fbe5d0671ab3d4224c9d",
+  "pdf_sha256": "a5fb7d86f8c7e37769c11fa4e8fd4cb7851ba23ab6b7481ecd79cba5cb40ec02",
+  "requirements_sha256": "82443566327d6213d4bb3d27a11ed12c78b65ac236a9f2201c48a8d2636e62d4"
+}

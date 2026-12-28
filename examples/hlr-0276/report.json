@@ -1,0 +1,212 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "one_valid_solid": true,
+    "analytic_volume_mm3": 19207.52190247953,
+    "actual_volume_mm3": 19207.521902479784,
+    "actual_faces": 26,
+    "actual_cylindrical_bends": 6,
+    "normal_thickness_witnesses": 508,
+    "hem_air_gap_mm": 4,
+    "hem_interval_mm": [
+      0,
+      45
+    ],
+    "relief_interval_mm": [
+      45,
+      65
+    ],
+    "side_flange_interval_mm": [
+      10,
+      50
+    ],
+    "section_loops": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "pdf": {
+    "native_contour_segments": [
+      211,
+      135,
+      175,
+      78,
+      78,
+      78
+    ],
+    "hatch": [
+      [
+        [
+          2028,
+          213
+        ],
+        [
+          0.0014792899408284023,
+          1.0
+        ]
+      ],
+      [
+        [
+          1058,
+          151
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      [
+        [
+          1706,
+          172
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      [
+        [
+          2189,
+          246
+        ],
+        [
+          0.0009136592051164915,
+          1.0
+        ]
+      ]
+    ],
+    "auxiliary": {
+      "checked_cells": 7,
+      "upper_mm": [
+        302.00017700195303,
+        422.00017700195303
+      ],
+      "lower_mm": [
+        444.00017700195303,
+        589.000177001953
+      ],
+      "gap_mm": 22,
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          841.0000013563367,
+          594.000177001953
+        ],
+        "bbox_mm": [
+          43.65029106140136,
+          8.38785876168145,
+          66.34325883653428,
+          13.587858973609075
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0276",
+        "glyphs": 10
+      },
+      "graphics_collision": false
+    },
+    "glyph_ink_audit": {
+      "pdf_sha256": "7ad9480c0ceed2bbc711dd56df792b7881d351b373c6e25aae77f2be1bf0d2b1",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 68,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    }
+  },
+  "mutations_rejected": [
+    [
+      "thickness",
+      "bounds"
+    ],
+    [
+      "radius1",
+      "bounds"
+    ],
+    [
+      "gap",
+      "bounds"
+    ],
+    [
+      "closed_hem",
+      "analytic volume"
+    ],
+    [
+      "width",
+      "bounds"
+    ],
+    [
+      "hem_interval",
+      "analytic volume"
+    ],
+    [
+      "relief_interval",
+      "analytic volume"
+    ],
+    [
+      "relief_depth",
+      "analytic volume"
+    ],
+    [
+      "return_length",
+      "analytic volume"
+    ],
+    [
+      "no_side",
+      "bounds"
+    ],
+    [
+      "side_shift",
+      "physical cylindrical bend radius/axis/extent/sweep"
+    ],
+    [
+      "side_height",
+      "analytic volume"
+    ],
+    [
+      "no_hatch",
+      "('actual hatch', 'A', [2028, 213], [0.0014792899408284023, 0.0])"
+    ],
+    [
+      "wrong_cut",
+      "cut stroke and arrow line"
+    ],
+    [
+      "swap_sections",
+      "('native CAD contour', 'B', (-5.0, -3.0), (-5.0, -12.0))"
+    ],
+    [
+      "wrong_gap",
+      "('addressed text', '4*', 450, 216.4)"
+    ],
+    [
+      "wrong_note",
+      "TT authority"
+    ],
+    [
+      "masked_hem",
+      "visible physical contour raster"
+    ],
+    [
+      "masked_TT",
+      "unsupported content operator"
+    ]
+  ],
+  "same_text_multiset_rejected": [
+    "no_hatch",
+    "wrong_cut",
+    "swap_sections"
+  ],
+  "sha256": {
+    "SPURV-0276.step": "3452a03572c3cb15ee49a50edee3df4d99430287cf7be12b933c8d194bafd754",
+    "SPURV-0276.pdf": "7ad9480c0ceed2bbc711dd56df792b7881d351b373c6e25aae77f2be1bf0d2b1",
+    "requirements.json": "c94b02c15dce7a1ebbb0e4f6bbb85acd3055db6c3c88125e9623a5ffdfdb4288"
+  }
+}

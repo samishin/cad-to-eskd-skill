@@ -1,0 +1,164 @@
+{
+  "status": "passed",
+  "model": {
+    "faces": 20,
+    "analytic_volume_mm3": 92803.55244971026,
+    "adaptive_imported_volume_mm3": 92803.55244971458,
+    "actual_radial_planes": 6,
+    "material_void_probes": 10880,
+    "open_connected_paths_witnesses": 540,
+    "separation_material_witnesses": 225
+  },
+  "pdf": {
+    "native_vector_segments": [
+      900,
+      1255,
+      2565,
+      945,
+      1378,
+      2565,
+      2565
+    ],
+    "raster_native_segments": 12173,
+    "sections": [
+      {
+        "z_mm": 32,
+        "loops": 1,
+        "area_mm2": 1374.446719501135,
+        "expected_mm2": 1374.4467859455344,
+        "shown_as": "removed_section"
+      },
+      {
+        "z_mm": 39,
+        "loops": 2,
+        "area_mm2": 1265.3634471532396,
+        "expected_mm2": 1265.363707695889,
+        "shown_as": "true_full_cut"
+      },
+      {
+        "z_mm": 50,
+        "loops": 2,
+        "area_mm2": 1418.0797344693779,
+        "expected_mm2": 1418.0800172453926,
+        "shown_as": "true_full_cut"
+      }
+    ],
+    "rear_full_cut_only_witnesses": {
+      "39": {
+        "flange_vectors": 961,
+        "gap_vectors": 304
+      },
+      "50": {
+        "flange_vectors": 961,
+        "gap_vectors": 152
+      }
+    },
+    "rear_unhatched_witnesses": 18,
+    "dimension_and_view_text_count": 17,
+    "hatch_witnesses": 184,
+    "void_witnesses": 18,
+    "axial_hatch_witnesses": 61,
+    "axial_void_witnesses": 20,
+    "addressed_Ra": 5,
+    "addressed_table_cells": 40,
+    "auxiliary": {
+      "cells": 7,
+      "upper_mm": [
+        302.00017700195303,
+        422.00017700195303
+      ],
+      "lower_mm": [
+        444.00017700195303,
+        589.000177001953
+      ],
+      "gap_mm": 22,
+      "field26_designation": "СПУРВ.0269",
+      "rotation_deg": 180,
+      "glyph_dark_pixels": [
+        1006,
+        1347,
+        1306,
+        1387,
+        2193,
+        233,
+        1214,
+        1412,
+        1765,
+        1280
+      ]
+    }
+  },
+  "glyph": {
+    "dpi": 600,
+    "glyph_source_identity": true,
+    "exact_painting_paths_and_clips_identity": true,
+    "all_text_runs": 110,
+    "overlap_cases": [],
+    "new_only_cases": [],
+    "total_added_pixels": 0,
+    "manufacturing_release_allowed": false
+  },
+  "negative_count": 55,
+  "negatives": {
+    "body_d": "analytic independent material volume",
+    "height": "analytic independent material volume",
+    "flange_d": "analytic independent material volume",
+    "flange_h": "analytic independent material volume",
+    "flat": "analytic independent material volume",
+    "bore_d": "analytic independent material volume",
+    "counter_d": "analytic independent material volume",
+    "counter_depth": "analytic independent material volume",
+    "shift_p1": "actual radial plane 10",
+    "mirror_p1": "one solid 20 faces",
+    "closed_p1": "analytic independent material volume",
+    "p1_short": "analytic independent material volume",
+    "p1_depth": "analytic independent material volume",
+    "p1_height": "analytic independent material volume",
+    "missing_branch": "one solid 20 faces",
+    "p2_width": "analytic independent material volume",
+    "p2_shift": "actual radial plane 160",
+    "p2_height": "analytic independent material volume",
+    "p2_depth": "analytic independent material volume",
+    "p2_disconnected": "one solid 20 faces",
+    "extra_slot": "one solid 20 faces",
+    "thin_old": "actual section mark plane",
+    "missing_hatch": "('material hatch', 32, 360.79765060850553, 355.20234939149447)",
+    "reverse_section": "actual section mark plane",
+    "wrong_length": "('addressed text', '60±0,2', (37.298, 135))",
+    "wrong_flange_h": "('addressed text', '8±0,2', (241.298, 187))",
+    "wrong_body": "('addressed text', '⌀60±0,2', (150, 54.499))",
+    "wrong_flange": "('addressed text', '⌀72±0,2', (150, 212.499))",
+    "wrong_flat": "('addressed text', '32±0,2', (242.298, 342))",
+    "wrong_bore": "('addressed text', '⌀40±0,2', (545, 43.499))",
+    "wrong_counter": "('addressed text', '⌀46±0,2', (545, 211.499))",
+    "wrong_counter_depth": "('addressed text', '10±0,2', (632.298, 185))",
+    "wrong_origin": "('addressed text', '0°', (204, 391.599))",
+    "swap_labels": "('addressed text', 'Е', (199, 65.599))",
+    "wrong_body_ra": "('addressed text', 'Ra 3,2', (50, 142.3))",
+    "wrong_bore_ra": "('addressed text', 'Ra 1,6', (469, 135.3))",
+    "wrong_counter_ra": "('addressed text', 'Ra 3,2', (620, 162.3))",
+    "wrong_slot_ra": "('addressed text', 'Ra 6,3', (618, 357.3))",
+    "swap_table": "('addressed text', 'Е', (298.0, 441.099))",
+    "wrong_azimuth": "('addressed text', '65°±1°', (512.0, 452.099))",
+    "wrong_station": "('addressed text', '28±0,2', (383.0, 463.099))",
+    "wrong_section_link": "('addressed text', 'А-А', (564.0, 474.099))",
+    "lost_body_dev": "('addressed text', '⌀60±0,2', (150, 54.499))",
+    "lost_angular_dev": "('addressed text', '65°±1°', (512.0, 452.099))",
+    "removed_B": "('native CAD contour', (582.9848450049418, 373.9999999999997), (583.3397625727068, 373.8158305720104))",
+    "removed_C": "('native CAD contour', (777.9848450049418, 373.9999999999997), (778.3397625727068, 373.8158305720104))",
+    "removed_BC": "('native CAD contour', (582.9848450049418, 373.9999999999997), (583.3397625727068, 373.8158305720104))",
+    "hatch_behind": "visible uncut flange must not be hatched",
+    "masked_field26": "field26 actual ink",
+    "masked_aux_label": "aux actual ink",
+    "masked_aux_divider": "aux actual line ink",
+    "masked_section": "('visible native contour', (539.5811093399801, 250.9115348192807), (543.05407289332, 270.60768987952036))",
+    "masked_table_azimuth": "('visible glyph ink', '65°±1°', (512.0, 452.099))",
+    "masked_rear_B": "('visible native contour', (554.7947277838202, 238.15982610350207), (554.39568693899, 238.13430626276266))",
+    "masked_rear_C": "('visible native contour', (749.7947277838202, 238.15982610350207), (749.39568693899, 238.13430626276266))"
+  },
+  "pdf_replay_exact": true,
+  "step_sha256": "bab7241bb9c4860928f27a00d513b71103bb4c6bd85eb5dd821852097798787c",
+  "pdf_sha256": "d16b187f5eded13c59ca05220eee16074033da87f9c460d763d70d6ef374ce1a",
+  "requirements_sha256": "12a707a93b318f4dedae4eb40830295d1d7756407cbdecb2be0e652a9a3f6fc1",
+  "manufacturing_release_allowed": false
+}

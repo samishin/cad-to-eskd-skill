@@ -1,0 +1,95 @@
+{
+  "step_sha256": "254507b2e0136f5809b1ef80e8886faee7bbd5230d27a3bfad64e38ed6451f20",
+  "requirements_sha256": "b18d5c8c550a4cf60c3a9ec523da35c19d511f4de9c4971b686b85d961be6255",
+  "occurrences_csv_sha256": "d811dd0cc8ba25bbb32b608d039002f2714b8583a421a902bb0a171541b67a2d",
+  "actual_address_bindings": [
+    {
+      "position": 1,
+      "designation": "СПУРВ.0283.01",
+      "occurrence_name": "P1_SECTOR",
+      "path": [
+        "0:1:1:1",
+        "0:1:1:1:1"
+      ],
+      "definition": "0:1:1:2"
+    },
+    {
+      "position": 2,
+      "designation": "СПУРВ.0283.02",
+      "occurrence_name": "P2_ROLLER_1",
+      "path": [
+        "0:1:1:1",
+        "0:1:1:1:2"
+      ],
+      "definition": "0:1:1:3"
+    },
+    {
+      "position": 2,
+      "designation": "СПУРВ.0283.02",
+      "occurrence_name": "P2_ROLLER_2",
+      "path": [
+        "0:1:1:1",
+        "0:1:1:1:3"
+      ],
+      "definition": "0:1:1:3"
+    },
+    {
+      "position": 3,
+      "designation": "СПУРВ.0283.03",
+      "occurrence_name": "P3_AXLE_1",
+      "path": [
+        "0:1:1:1",
+        "0:1:1:1:4"
+      ],
+      "definition": "0:1:1:4"
+    },
+    {
+      "position": 4,
+      "designation": "СПУРВ.0283.04",
+      "occurrence_name": "P4_AXLE_2",
+      "path": [
+        "0:1:1:1",
+        "0:1:1:1:5"
+      ],
+      "definition": "0:1:1:5"
+    },
+    {
+      "position": 5,
+      "designation": "СПУРВ.0283.05",
+      "occurrence_name": "P5_SPACER_1",
+      "path": [
+        "0:1:1:1",
+        "0:1:1:1:6"
+      ],
+      "definition": "0:1:1:6"
+    },
+    {
+      "position": 6,
+      "designation": "СПУРВ.0283.06",
+      "occurrence_name": "P6_SPACER_2",
+      "path": [
+        "0:1:1:1",
+        "0:1:1:1:7"
+      ],
+      "definition": "0:1:1:7"
+    }
+  ],
+  "negative_controls": [
+    {
+      "mutation": "swap_same_quantity_occurrences",
+      "rejected": true
+    },
+    {
+      "mutation": "swap_definition_alias",
+      "rejected": true
+    },
+    {
+      "mutation": "swap_csv_address",
+      "rejected": true
+    },
+    {
+      "mutation": "wrong_designation",
+      "rejected": true
+    }
+  ]
+}

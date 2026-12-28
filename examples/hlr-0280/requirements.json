@@ -1,0 +1,14 @@
+{
+"designation":"СПУРВ.0280","drawing_designation":"СПУРВ.0280 СБ","revision":"01","name":"Узел установочный","profile":"civil_riveted_overlap_three_plates_two_rivet_types_asymmetric_rows","authority":"Авторские учебные значения, гражданская установочная оснастка; не рекомендованы для промышленного использования.",
+"parts":[
+{"position":1,"designation":"СПУРВ.0280.001","name":"Плита нижняя","quantity":1,"occurrences":["P1_BASE"]},
+{"position":2,"designation":"СПУРВ.0280.002","name":"Плита средняя","quantity":1,"occurrences":["P2_MIDDLE"]},
+{"position":3,"designation":"СПУРВ.0280.003","name":"Плита верхняя","quantity":1,"occurrences":["P3_TOP"]},
+{"position":4,"designation":"СПУРВ.0280.004","name":"Заклёпка А","quantity":2,"occurrences":["P4_A1","P4_A2"]},
+{"position":5,"designation":"СПУРВ.0280.005","name":"Заклёпка Б","quantity":3,"occurrences":["P5_B1","P5_B2","P5_B3"]}
+],
+"plates_mm":[[0,0,0,160,70,4],[10,10,4,140,50,3],[70,17,7,60,36,2]],
+"groups":[{"id":"А","position":4,"layers":[1,2],"centers_mm":[[35,20],[35,50]],"shank_d_mm":6,"grip_mm":7,"bottom_head_d_h_mm":[9,2],"top_head_d_h_mm":[9,2]},{"id":"Б","position":5,"layers":[1,2,3],"centers_mm":[[95,30],[95,44],[112,37]],"shank_d_mm":8,"grip_mm":9,"bottom_head_d_h_mm":[12,2.5],"top_head_d_h_mm":[11,3]}],
+"assembly_coordinate_tolerance_mm":0.1,"plate_plan_size_tolerance_mm":0.2,"plate_thickness_tolerance_mm":0.1,"nominal_clearance":"Номинально соосный контакт без натяга; реальный допуск отверстия/стержня не назначен. Не утверждены сопряжение и технологическая стадия.",
+"material":null,"mass":null,"roughness":null,"rivet_standard":null,"rivet_install_process":null,"manufacturing_release_allowed":false
+}
