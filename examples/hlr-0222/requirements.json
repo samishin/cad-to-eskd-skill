@@ -1,0 +1,12 @@
+{
+ "schema":1,"designation":"СПУРВ.0222","name":"Ролик направляющий","material":"Сталь 45 ГОСТ 1050-2013","revision":"01",
+ "authority":"Авторское гражданское учебное задание: номиналы CAD; отклонения и Ra назначены отдельно только для примера; не утверждённая КД.","manufacturing_release_allowed":false,
+ "length":60,"length_deviation_mm":0.2,"stations":{"X10":10,"X16":16,"X18":18,"X30":30,"X44":44,"X52":52,"deviation_mm":0.1},
+ "outer_profile":{"left_collar_d":44,"land_d":56,"flange_d":72,"rolling_d":60,"right_collar_d":48,"diameter_deviation_mm":0.1,"torus_radius":6,"torus_radius_deviation_mm":0.1,"torus_tangent_cylinder_x":18,"torus_tangent_shoulder_x_derived":24,"torus_center_xr":[18,34],"left_cone":[10,16,22,28],"right_cone":[44,52,30,24]},
+ "inner_profile":{"left_counterbore_d":26,"left_counterbore_depth":5,"bore_d":20,"bore_deviation_mm":0.05,"inner_cone":[34,40,10,14],"right_bore_d":28,"diameter_deviation_mm":0.1,"depth_deviation_mm":0.1},
+ "flats":[{"id":"Л1","end":"left","length":8,"offset":17,"normal_deg":0},{"id":"Л2","end":"left","length":8,"offset":15,"normal_deg":180},{"id":"Л3","end":"right","length":6,"offset":21,"normal_deg":45}],
+ "flat_linear_deviation_mm":0.1,"flat_angular_deviation_deg":1,"reference_normal":"Л1 defines +Y; rotate toward +Z by positive angle, as seen from right end.",
+ "local_Ra":{"rolling_d60":0.8,"torus_R6":3.2,"bore_d20":1.6,"right_bore_d28":1.6,"all_flats":3.2},
+ "general_Ra":6.3,"general_scope":"Все прочие поверхности, кроме явно названных четырёх поверхностей и трёх лысок.",
+ "organization_confirmed":false,"mass_confirmed":false,"no_load_or_process_claim":true
+}

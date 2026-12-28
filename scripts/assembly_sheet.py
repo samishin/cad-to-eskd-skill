@@ -20,7 +20,7 @@ class Sheet:
         from reportlab.pdfbase import pdfmetrics
         from reportlab.pdfbase.ttfonts import TTFont
         self.w,self.h=w,h
-        pdfmetrics.registerFont(TTFont("Drawing","/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"))
+        pdfmetrics.registerFont(TTFont("Drawing",str(Path(os.environ.get("ESKD_DEJAVU_DIR","/usr/share/fonts/truetype/dejavu"))/"DejaVuSans.ttf")))
         self.c=canvas.Canvas(str(path),pagesize=(w*U,h*U),invariant=True)
         self.c.setAuthor("СПУРВ")
     def p(self,x,y):return x*U,(self.h-y)*U

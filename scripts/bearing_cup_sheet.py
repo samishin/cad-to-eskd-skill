@@ -3,6 +3,7 @@ import argparse
 from hashlib import sha256
 import json
 from math import hypot,sqrt
+import os
 from pathlib import Path
 import tempfile
 
@@ -23,7 +24,7 @@ def drawing(path,g,shift=False,*,wrong_face=False,wrong_datum=False,front_factor
     s.rect(20,5,589,415,.70)
     from reportlab.pdfbase import pdfmetrics
     from reportlab.pdfbase.ttfonts import TTFont
-    pdfmetrics.registerFont(TTFont('CupOblique','/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Oblique.ttf'))
+    pdfmetrics.registerFont(TTFont('CupOblique',str(Path(os.environ.get("ESKD_DEJAVU_DIR","/usr/share/fonts/truetype/dejavu"))/"DejaVuSansCondensed-Oblique.ttf")))
     labels=[]
     def label(x,y,t,k=4):
         s.text(x,y,t,k)
@@ -333,8 +334,8 @@ def verify_detail_labels(page,g):
     dims=[(ch,sz,font) for ch,sz,font in chars if ch["c"]=="5" and in_zone(ch,(318,29,323,37))]
     if len(dims)!=1:raise ValueError("PDF_DETAIL: нет свидетеля размерной цифры 5.")
     def glyph_h(ch,sz,font):
-        path=("/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Oblique.ttf" if "Obli" in font
-              else "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf")
+        path=(str(Path(os.environ.get("ESKD_DEJAVU_DIR","/usr/share/fonts/truetype/dejavu"))/"DejaVuSansCondensed-Oblique.ttf") if "Obli" in font
+              else str(Path(os.environ.get("ESKD_DEJAVU_DIR","/usr/share/fonts/truetype/dejavu"))/"DejaVuSans.ttf"))
         with TTFont(path) as tt:
             glyph=tt["glyf"][tt.getBestCmap()[ord(ch["c"])]]
             return (glyph.yMax-glyph.yMin)/tt["head"].unitsPerEm*sz/U
