@@ -26,6 +26,11 @@ with tempfile.TemporaryDirectory() as work:
         try:audit(pdf,g,r)
         except ValueError as exc:assert str(exc).startswith(code),(mode,exc)
         else:raise AssertionError(mode)
+    for mode,code in [('small_cut_label','ISLAND_CUT_LABEL_SIZE'),('small_section_caption','ISLAND_SECTION_CAPTION_SIZE'),('bad_tt_position','ISLAND_NOTES'),('legacy_field9','PDF_FORM1_FIELD9')]:
+        draw(pdf,g,r,mode)
+        try:audit(pdf,g,r)
+        except ValueError as exc:assert str(exc).startswith(code),(mode,exc)
+        else:raise AssertionError(mode)
     gen="""import sys,json
 sys.path[:0]=[sys.argv[1],sys.argv[2]]
 import FreeCAD as A,Part as P
@@ -50,4 +55,4 @@ print(json.dumps({'v':s.Volume}))
     for changes,code in [({'bore_depth_from_boss':8},'ISLAND_REQUIREMENTS'),({'step_sha256':'0'*64},'ISLAND_HASH')]:
         rq.write_text(json.dumps({**r,**changes}))
         p=read(src/'plate.step',rq);assert p.returncode and code in p.stderr
-print('PASS: 2 positive, 16 negative cases; actual STEP equal-volume displacement, mirror and axis offset rejected.')
+print('PASS: 2 positive, 20 negative cases; actual STEP equal-volume displacement, mirror and axis offset rejected.')

@@ -7,7 +7,9 @@ from assembly_sheet import Sheet,U
 from form1_layout import form1,verify_form1
 from coating_address_sheet import h,v,leader,segs
 from island_pocket_geometry import ID,validate
-from ramp_pocket_sheet import hatch,cutmark,ra
+from ramp_pocket_sheet import hatch
+from early_roughness import EarlyStyle,draw_basic,general
+RA56=EarlyStyle(2.85,5.7,.22,30,3.8,.9)
 NAME="Плита с бобышкой"
 A=[(0,0),(100,0),(100,32),(88,32),(88,12),(55,12),(55,24),(47,24),(47,8),(37,8),(37,24),(29,24),(29,12),(12,12),(12,32),(0,32)]
 B=[(0,0),(70,0),(70,32),(58,32),(58,12),(48,12),(48,24),(40,24),(40,8),(30,8),(30,24),(22,24),(22,12),(12,12),(12,32),(0,32)]
@@ -56,6 +58,18 @@ def dim(s,t,a,b,o,p):
         c.setFont("Drawing",3.8*U);c.drawCentredString(0,0,t);c.restoreState()
     else:
         s.arrow(*a,-1,0);s.arrow(*b,1,0);s.text((a[0]+b[0])/2,a[1]-2,t,3.8)
+def cutmark(s,x,y,dx,dy,t,size=7.8):
+    s.line((x-3*dy,y+3*dx),(x+3*dy,y-3*dx),.65)
+    s.line((x-9*dx,y-9*dy),(x,y),.25)
+    s.arrow(x,y,dx,dy);s.text(x-14*dx,y-14*dy+1,t,size)
+def ra56(s,tip,elbow,end,value):
+    # Preserve exact target, leader, arrow; corrected basic sign, not a process order.
+    s.line(tip,elbow,.22)
+    dx,dy=tip[0]-elbow[0],tip[1]-elbow[1];m=math.hypot(dx,dy)
+    if m:s.arrow(*tip,dx/m,dy/m)
+    x,y=elbow
+    style=EarlyStyle(RA56.h,RA56.H,RA56.width,end-x,RA56.text_size,RA56.offset)
+    draw_basic(s,elbow,style,value=value)
 def draw(path,g,r,mode=""):
     validate(r)
     if g["cylinders"]!={"13":[42,35,12,24],"5":[42,35,8,24]}:raise ValueError("ISLAND_GEOMETRY")
@@ -67,13 +81,13 @@ def draw(path,g,r,mode=""):
         c.circle(*s.p(x,130),rad*U,stroke=1,fill=0)
     c.setDash([7*U,1.3*U,1*U,1.3*U])
     s.line((64,130),(276,130),.18);s.line((154,54),(154,206),.18);c.setDash()
-    for x in (61,281):cutmark(s,x,130,0,1 if mode=="cut_reverse" else -1,"А")
-    for y in (54,206):cutmark(s,154,y,-1,0,"Б")
+    for x in (61,281):cutmark(s,x,130,0,1 if mode=="cut_reverse" else -1,"А",4 if mode=="small_cut_label" else 7.8)
+    for y in (54,206):cutmark(s,154,y,-1,0,"Б",4 if mode=="small_cut_label" else 7.8)
     for i,(t,a,b,o,p) in enumerate(DIM):
         if i==11 and mode=="depth_origin":o=(435,113)
         dim(s,t,a,b,o,p)
     for q,b,e,t in LD:leader(s,q,b,e,t)
-    s.text(172,254,"А–А",4.8);s.text(425,75,"Б–Б",4.8)
+    s.text(172,254,"А–А",4.8 if mode=="small_section_caption" else 7.8);s.text(425,75,"Б–Б",4.8 if mode=="small_section_caption" else 7.8)
     aa=A if mode!="bore_floor" else [(x,12 if z==8 else z) for x,z in A]
     bb=B if mode!="bore_floor" else [(x,12 if z==8 else z) for x,z in B]
     for poly,trans in ((aa,SA),(bb,SB)):
@@ -84,23 +98,23 @@ def draw(path,g,r,mode=""):
     s.line((154,268),(154,346),.18);s.line((425,105),(425,183),.18);c.setDash()
     # Separate roughness addresses. Leader to the annular top is
     # a planar ring, not the cylindrical outside wall.
-    ra(s,(166,292) if mode!="ra_swap" else (196,316),(181,264),211,"Ra 1,6")
-    ra(s,(415,149),(419,102),452,"Ra 0,8")
-    ra(s,(114,316),(105,272),133,"Ra 3,2")
-    s.line((515,23),(519.5,29),.33);s.line((519.5,29),(524.75,17),.33)
-    s.line((524.75,17),(559,17),.33);s.text(541,15,"Ra 6,3",5.2)
-    s.text(565,19.5,"(",5.4);s.text(582,19.5,")",5.4)
-    s.line((570,17),(573,21),.22);s.line((573,21),(576.5,13),.22)
-    s.text(342,257,"Технические требования",4.8,False)
-    for i,t in enumerate(NOTES):s.text(342,272+9*i,t,3.65,False)
-    form1(s,designation=ID,name=NAME,material="Не задан",scale="2:1",page_format="А2",revision=r["revision"])
+    ra56(s,(166,292) if mode!="ra_swap" else (196,316),(181,264),211,"Ra 1,6")
+    ra56(s,(415,149),(419,102),452,"Ra 0,8")
+    ra56(s,(114,316),(105,272),133,"Ra 3,2")
+    main_style=EarlyStyle(RA56.h,RA56.H,RA56.width,25,RA56.text_size,RA56.offset)
+    general(s,(522,26),main_style,value="Ra 6,3",bracket_tip=(574,26),brackets=(567,582,25),bracket_size=5.4,general_text_size=5.2)
+    for i,t in enumerate(NOTES):s.text(342 if mode=="bad_tt_position" else 405,(272 if mode=="bad_tt_position" else 294)+9*i,t,3.65,False)
+    form1(s,designation=ID,name=NAME,material="Не задан",scale="2:1",page_format="А2",revision=r["revision"],current_field9=mode!="legacy_field9")
     s.finish()
 def audit(path,g,r):
     validate(r)
     if g["cylinders"]!={"13":[42,35,12,24],"5":[42,35,8,24]}:raise ValueError("ISLAND_GEOMETRY")
     with fitz.open(path) as doc:
         if len(doc)!=1:raise ValueError("ISLAND_PAGE")
-        p=doc[0];verify_form1(p,page_format="А2",designation=ID,name=NAME,scale="2:1",material="Не задан",revision=r["revision"])
+        p=doc[0];verify_form1(p,page_format="А2",designation=ID,name=NAME,scale="2:1",material="Не задан",revision=r["revision"],current_field9=True)
+        font_sizes=[(''.join(chr(c[0]) for c in t['chars']),t['size']/U) for t in p.get_texttrace()]
+        if sorted(round(v,2) for t,v in font_sizes if t in ('А','Б'))!=[7.8]*4:raise ValueError("ISLAND_CUT_LABEL_SIZE")
+        if sorted(round(v,2) for t,v in font_sizes if t in ('А–А','Б–Б'))!=[7.8]*2:raise ValueError("ISLAND_SECTION_CAPTION_SIZE")
         ls=segs(p)
         def has(a,b,w):
             k=(*a,*b);rev=(*b,*a)
@@ -140,13 +154,12 @@ def audit(path,g,r):
                 if not has(h0,end,.20):raise ValueError("ISLAND_DIM_ORIGIN")
         for q,b,e,t in LD:
             if not has(q,b,.22) or not has(b,e,.22) or t not in txt((b[0]-1,b[1]-8,e[0]+1,b[1])):raise ValueError("ISLAND_DIAM_RADIUS")
-        for a,b,value,box in [((166,292),(181,264),"Ra 1,6",(184,248,213,256)),
-                              ((415,149),(419,102),"Ra 0,8",(422,86,454,94)),
-                              ((114,316),(105,272),"Ra 3,2",(108,256,135,264))]:
-            if not has(a,b,.22) or value not in txt(box):raise ValueError("ISLAND_RA")
-        if "Ra 6,3" not in txt((524,7,560,17)):raise ValueError("ISLAND_GENERAL_RA")
+        for a,b in [((166,292),(181,264)),((415,149),(419,102)),((114,316),(105,272))]:
+            if not has(a,b,.22):raise ValueError("ISLAND_RA")
+        from pdf_roughness_0056_0057 import check_rough
+        check_rough(p,"0056")
         for i,t in enumerate(NOTES):
-            if t.strip()!=txt((341,264+i*9,587,273+i*9)):raise ValueError("ISLAND_NOTES")
+            if t.strip()!=txt((404,286+i*9,588,295+i*9)):raise ValueError("ISLAND_NOTES")
         def ink(box):
             pix=p.get_pixmap(matrix=fitz.Matrix(4,4),clip=fitz.Rect(*(x*U for x in box)),colorspace=fitz.csGRAY)
             return sum(k<110 for k in pix.samples)/len(pix.samples)
