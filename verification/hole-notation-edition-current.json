@@ -1,0 +1,116 @@
+{
+  "passed": 26,
+  "cases": [
+    {
+      "case": "paper diameter 2 equals boundary",
+      "state": "eligible_for_manual_notation_review"
+    },
+    {
+      "case": "nominal 4 at 1:1 not small",
+      "state": "full_notation_required"
+    },
+    {
+      "case": "large diameter other basis",
+      "state": "eligible_for_manual_notation_review"
+    },
+    {
+      "case": "large diameter readability",
+      "state": "eligible_for_manual_notation_review"
+    },
+    {
+      "case": "scale unknown",
+      "state": "manual_missing_evidence"
+    },
+    {
+      "case": "unknown scale but another confirmed basis",
+      "state": "eligible_for_manual_notation_review"
+    },
+    {
+      "case": "legacy after transition",
+      "state": "manual_edition_review"
+    },
+    {
+      "case": "new edition not default",
+      "state": "future_edition_not_selected"
+    },
+    {
+      "case": "no verified full future source",
+      "state": "research_only_full_text_unconfirmed"
+    },
+    {
+      "case": "excluded axis_not_perpendicular_to_reference",
+      "state": "full_notation_required_research"
+    },
+    {
+      "case": "excluded reference_curved_or_multiple_surfaces",
+      "state": "full_notation_required_research"
+    },
+    {
+      "case": "excluded separated_elements_gap",
+      "state": "full_notation_required_research"
+    },
+    {
+      "case": "excluded ambiguous_interpretation",
+      "state": "full_notation_required_research"
+    },
+    {
+      "case": "required simplifies_graphics",
+      "state": "full_notation_required_research"
+    },
+    {
+      "case": "required improves_readability",
+      "state": "full_notation_required_research"
+    },
+    {
+      "case": "required all_parameters_unambiguous",
+      "state": "full_notation_required_research"
+    },
+    {
+      "case": "unknown reference normal",
+      "state": "manual_missing_evidence"
+    },
+    {
+      "case": "all declared; not production",
+      "state": "eligible_for_manual_notation_review_research"
+    },
+    {
+      "case": "semantic transfer thread_length",
+      "old": "l2",
+      "new": "l5",
+      "value": 12
+    },
+    {
+      "case": "semantic transfer counterbore_depth",
+      "old": "l3",
+      "new": "l2",
+      "value": 4
+    },
+    {
+      "case": "semantic transfer pre_countersink_cyl_depth",
+      "old": "l3",
+      "new": "l3",
+      "value": 2
+    },
+    {
+      "case": "same spelling l2 not same semantic field"
+    },
+    {
+      "case": "invalid ('2.318-81', 8, 'l3', 4)",
+      "rejected": true
+    },
+    {
+      "case": "invalid ('2.318-81', 6, 'l5', 12)",
+      "rejected": true
+    },
+    {
+      "case": "invalid ('2.318-2026', 6, 'l9', 1)",
+      "rejected": true
+    },
+    {
+      "case": "invalid ('2.318-81', 6, 'l2', 0)",
+      "rejected": true
+    }
+  ],
+  "scope": "edition preflight only; 2026 research",
+  "manufacturing_release_allowed": false
+}

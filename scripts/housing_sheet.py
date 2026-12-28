@@ -53,7 +53,7 @@ def new_views(doc,page,part,geometry,temp_path,fields):
         loc=(str(hole["id"]),fmt_side[hole["side"]])
         uv=(fmt(hole["u"]),fmt(hole["v"]))
         if cfg.get("detail_has_dimensions") and hole["id"]==cfg.get("detail_hole"):
-            rows.append((*loc,f"1–{len(hole["stages"])}",*uv,"См. В–В","См. В–В","См. В–В","Глухое, см. В–В"))
+            rows.append((*loc,f"1–{len(hole['stages'])}",*uv,"См. В–В","См. В–В","См. В–В","Глухое, см. В–В"))
             continue
         for j,s in enumerate(hole["stages"],1):
             t={"shoulder":"Уступ","blind":"Дно","through":"Сквозное","intersection":f"В канал {s.get('target','')}"}

@@ -1,0 +1,13 @@
+{
+  "designation":"СПУРВ.0223","name":"Колодка направляющая","revision":"01","purpose":"Учебная гражданская направляющая колодка измерительной оснастки",
+  "length_mm":90,"width_mm":48,"height_mm":26,"left_top_chamfer_mm":1,
+  "bores":[
+    {"id":"A","top_center_xy_mm":[24,14],"diameter_mm":12,"fit":"H7","angle_from_vertical_deg":30,"slope_toward_bottom":"+X","through":true,"roughness":"Ra 0,8"},
+    {"id":"B","top_center_xy_mm":[68,34],"diameter_mm":10,"fit":"H7","angle_from_vertical_deg":45,"slope_toward_bottom":"-X","through":true,"roughness":"Ra 1,6"}
+  ],
+  "angular_tolerances":{"A":"±30'","B":"±30'"},
+  "location_tolerances":{"top_center_x":"±0,1","top_center_y":"±0,1"},
+  "roughness":{"top":"Ra 3,2","bottom":"Ra 3,2"},
+  "general_tolerances":{"linear":"±0,2","angle":"±1°"},
+  "material":null,"manufacturing_release_allowed":false
+}

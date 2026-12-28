@@ -187,6 +187,23 @@ def check_pdf(path,s,g):
             for line in loops:
                 for l,r in zip(line,line[1:]):assert exact(fn(l),fn(r),thickmap),'actual removed section contour '+str((fn.__name__,l,r));nn+=1
             sect.append(nn)
+        # §7.10: В-В has two physically disconnected material loops and
+        # must contain actual rear HLR, not only the removed cross-section.
+        full_count=0;rear_count=0
+        section_bins=build([(C(l),C(r)) for row in closed_loops(c['section']) for l,r in zip(row,row[1:])])
+        for row in c['full']['sharp']+c['full']['silhouette']:
+            for l,r in zip(row,row[1:]):
+                if math.dist(l,r)<1e-8:continue
+                q0,q1=C(l),C(r)
+                assert exact(q0,q1,thickmap),'В-В actual full cut rear contour missing'
+                full_count+=1
+                if not exact(q0,q1,section_bins):rear_count+=1
+        assert rear_count>100,'В-В is not a full cut'
+        # §9.6: X47 intersects rib1 along its YZ broad plane. Its proper
+        # convention boundary belongs to the two wall/base interfaces.
+        z=20;y=54+4*(z-8)/17
+        for q0,q1 in [(C((54,8)),C((60,8))),(C((y,z)),C((54,8)))]:
+            assert exact(q0,q1,thickmap),'В-В longitudinal rib boundary missing'
         pix=p.get_pixmap(matrix=fitz.Matrix(2,2),colorspace=fitz.csGRAY,alpha=False);buf=pix.samples_mv
         def frac(x,y,nn=12):
             coords=[(x+j*.25,y+k*.25) for j in range(nn) for k in range(nn)];n=0
@@ -197,7 +214,8 @@ def check_pdf(path,s,g):
         assert all(q>.025 for q in solid_samples),('actual material hatch',solid_samples)
         void_samples=[frac(367,84),frac(502,84),frac(460,239)]
         assert all(q<.02 for q in void_samples),('actual cavity must not be hatched',void_samples)
-        return {'actual_HLR_segments':counts,'removed_sections':3,'actual_section_segments':sect,'hatch_solid_ink':solid_samples,'hatch_void_ink':void_samples,
+        rib_ink=frac(521,228,8);assert rib_ink==0,('В-В longitudinal rib wrongly hatched',rib_ink)
+        return {'actual_HLR_segments':counts,'removed_sections':2,'full_cuts':1,'C_full_HLR_segments':full_count,'C_rear_segments':rear_count,'C_rib_ink':rib_ink,'actual_section_segments':sect,'hatch_solid_ink':solid_samples,'hatch_void_ink':void_samples,
                 'table_rows':8,'dimension_lines':3,'leader_count':13,'cap_heights_mm':cap,'general_roughness':finish,'release_allowed':False}
 def reject(fn,label):
     try:fn()
@@ -210,10 +228,10 @@ def main():
         tmp=Path(td);sp=tmp/'neg.step';pp=tmp/'neg.pdf'
         for name in ('seat1_shift','seat2_axis','seat1_radius','seat2_radius','seat2_length','wall_lean','wall_height','wall_fillet','rib_shift','rib_height','notch_shift','notch_radius','hole_shift','hole_dia'):
             make_model(sp,name);negatives.append(reject(lambda:check_model(sp),'STEP '+name));print(negatives[-1],flush=True)
-        for name in ('no_hatch','swap_seats','small_label','wrong_label','wrong_length','bad_cut','wrong_seat_radius','wrong_seat_ra','wrong_base_ra','wrong_general_ra','rough_general_unscaled','rough_bracket_oversized','bad_local_scale','bad_local_stroke','missing_axis','wrong_hole_address','wrong_hole_label','wrong_fillet','wrong_hole_xy','wrong_hole_dia','wrong_seat_station','wrong_rib_station','wrong_lean','wrong_notch_coord','wrong_base_width','wrong_wall_coord','wrong_rib_height','wrong_tt'):
+        for name in ('no_hatch','swap_seats','small_label','wrong_label','wrong_length','bad_cut','wrong_seat_radius','wrong_seat_ra','wrong_base_ra','wrong_general_ra','rough_general_unscaled','rough_bracket_oversized','bad_local_scale','bad_local_stroke','missing_axis','wrong_hole_address','wrong_hole_label','wrong_fillet','wrong_hole_xy','wrong_hole_dia','wrong_seat_station','wrong_rib_station','wrong_lean','wrong_notch_coord','wrong_base_width','wrong_wall_coord','wrong_rib_height','wrong_tt','removed_C','rib_C_hatched','rib_C_no_boundary'):
             render(step,pp,name);negatives.append(reject(lambda:check_pdf(pp,s,g),'PDF '+name));print(negatives[-1],flush=True)
         render(step,pp);assert sha(pp)==sha(pdf),'PDF exact repeat'
-    passport={'designation':R['designation'],'revision':'01','step_sha256':sha(step),'profile_requirements_sha256':REQHASH,'manufacturing_release_allowed':False,'profile':'asymmetric_support_cover_split_semicircular_seats_inclined_ribbed_wall','release_blockers':R['release_blockers']+['Организация и подписи не подтверждены. Нативный КОМПАС/CDW не проверен.']}
+    passport={'designation':R['designation'],'revision':'01','step_sha256':sha(step),'pdf_sha256':sha(pdf),'profile_requirements_sha256':REQHASH,'manufacturing_release_allowed':False,'profile':'asymmetric_support_cover_split_semicircular_seats_inclined_ribbed_wall','release_blockers':R['release_blockers']+['Организация и подписи не подтверждены. Нативный КОМПАС/CDW не проверен.']}
     (ROOT/'corpus-passport.json').write_text(json.dumps(passport,indent=2,ensure_ascii=False)+'\n')
     report={'status':'pass','step_sha256':sha(step),'pdf_sha256':sha(pdf),'geometry':g,'pdf':p,'negatives':negatives,'negative_count':len(negatives),'exact_repeat':True,'manufacturing_release_allowed':False}
     (ROOT/'report.json').write_text(json.dumps(report,indent=2,ensure_ascii=False)+'\n');print('PASS',len(negatives))

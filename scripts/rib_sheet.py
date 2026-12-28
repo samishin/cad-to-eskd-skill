@@ -1,6 +1,7 @@
 """Векторный лист А3 для одной подтверждённой пары разрезов."""
 import argparse
 import json
+import os
 from pathlib import Path
 import tempfile
 
@@ -22,7 +23,7 @@ def render(report,pdf):
     c=canvas.Canvas(str(pdf),pagesize=(W*U,H*U),invariant=True)
     c.setTitle("СПУРВ.0006 • Сечения ребра")
     c.setAuthor("СПУРВ")
-    pdfmetrics.registerFont(TTFont("Drawing", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"))
+    pdfmetrics.registerFont(TTFont("Drawing", str(Path(os.environ.get("ESKD_DEJAVU_DIR","/usr/share/fonts/truetype/dejavu"))/"DejaVuSans.ttf")))
     def pos(x,y):return x*U,(H-y)*U
     def ln(x,y,a,b,size=.25):
         c.setLineWidth(size*U)

@@ -1,7 +1,7 @@
 {
   "status": "pass",
   "step_sha256": "b2c955919b1890cfeca3edf41ff952d6c9f958b3a28d32fc82f4552092383510",
-  "pdf_sha256": "ace82d09863997726d70ef65df9c6a5a1c796af48b4a0e631f8b380cb7f20fe4",
+  "pdf_sha256": "38c6d00e94f5b33528b4765b1127691bab1290a7f9efb9fb5ad7edce801f5322",
   "geometry": {
     "faces": 39,
     "actual_cylinders": [
@@ -134,7 +134,11 @@
       437,
       1323
     ],
-    "removed_sections": 3,
+    "removed_sections": 2,
+    "full_cuts": 1,
+    "C_full_HLR_segments": 522,
+    "C_rear_segments": 478,
+    "C_rib_ink": 0.0,
     "actual_section_segments": [
       512,
       592,
@@ -455,9 +459,24 @@
       "case": "PDF wrong_tt",
       "rejected": true,
       "reason": "('addressed numeric annotation', 'линейныхразмеров±0,1мм,углов±0,5°.', 'линейныхразмеров±0,2мм,углов±0,5°.')"
+    },
+    {
+      "case": "PDF removed_C",
+      "rejected": true,
+      "reason": "В-В actual full cut rear contour missing"
+    },
+    {
+      "case": "PDF rib_C_hatched",
+      "rejected": true,
+      "reason": "('В-В longitudinal rib wrongly hatched', 0.078125)"
+    },
+    {
+      "case": "PDF rib_C_no_boundary",
+      "rejected": true,
+      "reason": "В-В longitudinal rib boundary missing"
     }
   ],
-  "negative_count": 42,
+  "negative_count": 45,
   "exact_repeat": true,
   "manufacturing_release_allowed": false
 }

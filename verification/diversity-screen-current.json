@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "scope": "selected actual BRep near-duplicate screen; not proof of distinct functional designs; unknown imports not passes",
-  "manifest_sha256": "08fccd3df66a59da24692c7930df7d33f56fc1baee91cb2ae09012e7d59d81ac",
-  "registered": 191,
-  "observed": 191,
+  "manifest_sha256": "c95858ba75f0e2edde522c476a1512d5e8263a951b50807e2eca277e16304973",
+  "registered": 193,
+  "observed": 193,
   "unknown": 0,
   "candidate_pairs": [],
   "manufacturing_release_allowed": false,
@@ -13057,6 +13057,58 @@
       ]
     },
     {
+      "id": "СПУРВ.0223",
+      "profile": "civil_measurement_guide_block_two_opposed_oblique_through_bores_with_true_elliptic_entrances",
+      "cad_sha256": "91374951237904e4512d6cfac8cdbb4f00bb595cd97dac5c8a697cfc2e23a745",
+      "status": "observed",
+      "signature": [
+        {
+          "volume_mm3": 106012.69368100744,
+          "face_area_by_type_mm2": [
+            [
+              "CYLINDER",
+              1131.8108035175171
+            ],
+            [
+              "CYLINDER",
+              1155.149563637676
+            ],
+            [
+              "PLANE",
+              67.88225099390856
+            ],
+            [
+              "PLANE",
+              1200.0
+            ],
+            [
+              "PLANE",
+              1248.0
+            ],
+            [
+              "PLANE",
+              2339.5
+            ],
+            [
+              "PLANE",
+              2339.5
+            ],
+            [
+              "PLANE",
+              4030.3343723211756
+            ],
+            [
+              "PLANE",
+              4078.334372321175
+            ]
+          ],
+          "edge_count": 21,
+          "vertex_count": 14,
+          "face_count": 9
+        }
+      ]
+    },
+    {
       "id": "СПУРВ.0010",
       "profile": "native_shaft",
       "cad_sha256": "9503d3cccc1d259a0e4f8cc33eeb4507d03fa77c884770fc28d5adc68cf47ef4",
@@ -25053,6 +25105,114 @@
           "edge_count": 50,
           "vertex_count": 32,
           "face_count": 22
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0222",
+      "profile": "asymmetric_cone_torus_conveyor_guide_roller_three_indexed_flats",
+      "cad_sha256": "907bba2d4edc986b63182824272038bcc8009f82e64f7b3f4643ef3b983d4e77",
+      "status": "observed",
+      "signature": [
+        {
+          "volume_mm3": 115946.05086506438,
+          "face_area_by_type_mm2": [
+            [
+              "CONE",
+              543.704323158648
+            ],
+            [
+              "CONE",
+              1332.8648814473506
+            ],
+            [
+              "CONE",
+              1696.4600329384475
+            ],
+            [
+              "CYLINDER",
+              351.85837720203364
+            ],
+            [
+              "CYLINDER",
+              408.4070449666999
+            ],
+            [
+              "CYLINDER",
+              851.4070689581235
+            ],
+            [
+              "CYLINDER",
+              1060.827752016624
+            ],
+            [
+              "CYLINDER",
+              1357.1680263507012
+            ],
+            [
+              "CYLINDER",
+              1759.2918860104
+            ],
+            [
+              "CYLINDER",
+              1822.1237390822002
+            ],
+            [
+              "CYLINDER",
+              2638.9378290152526
+            ],
+            [
+              "PLANE",
+              47.08970311260747
+            ],
+            [
+              "PLANE",
+              95.44003078091187
+            ],
+            [
+              "PLANE",
+              139.4274004634672
+            ],
+            [
+              "PLANE",
+              155.74456998778606
+            ],
+            [
+              "PLANE",
+              216.76989309769579
+            ],
+            [
+              "PLANE",
+              223.42784070023194
+            ],
+            [
+              "PLANE",
+              257.49563103088803
+            ],
+            [
+              "PLANE",
+              439.8229715025709
+            ],
+            [
+              "PLANE",
+              738.4170851119718
+            ],
+            [
+              "PLANE",
+              1146.7155052515136
+            ],
+            [
+              "PLANE",
+              1244.0706908215584
+            ],
+            [
+              "TORUS",
+              1787.2046267639275
+            ]
+          ],
+          "edge_count": 47,
+          "vertex_count": 29,
+          "face_count": 23
         }
       ]
     }

@@ -42,7 +42,7 @@ def geometry_only(step,lib):
             planes.add(round((box.ZMin+box.ZMax)/2,6))
         elif isinstance(a,Part.Cylinder) and abs(abs(a.Axis.z)-1)<EPS:
             k=tuple(round(x,6) for x in (a.Center.x,a.Center.y,a.Radius,box.ZMin,box.ZMax))
-            cyl[k]=k
+            cyl[k]=(float(a.Center.x),float(a.Center.y))
         else:
             raise ProfileUnsupported("Неподдерживаемые поверхности: этот профиль не для фасок, пазов или косых отверстий.")
     if len(planes)!=3:raise ProfileMismatch("Нужны три торца по Z: задний, уступ и передний.")
@@ -60,7 +60,10 @@ def geometry_only(step,lib):
     holes=sorted(set(cyl)-{outer[0],hub[0],bore[0]},key=lambda p:atan2(p[1],p[0])%tau)
     n=len(holes)
     if n not in (4,6,8):raise ProfileMismatch("Поддерживается один массив из 4, 6 или 8 отверстий.")
-    rp=max(hypot(*p[:2]) for p in holes)
+    # Use unrounded STEP axis centres for reconstruction, not rounded diagonal keys.
+    # Radial estimate is rotation invariant for the classification gate; after proving
+    # X phase, use exact paired extrema to preserve reconstruction fidelity.
+    rp=max(hypot(*cyl[p]) for p in holes)
     rr=holes[0][2]
     targets=[(rp*cos(i*tau/n),rp*sin(i*tau/n)) for i in range(n)]
     angle0=atan2(holes[0][1],holes[0][0])
@@ -70,6 +73,11 @@ def geometry_only(step,lib):
         raise ProfileMismatch("Массив неравномерный или не сквозной.")
     if any(sum(hypot(p[0]-x,p[1]-y)<EPS for p in holes)!=1 for x,y in targets):
         raise ProfileUnsupported("Массив равномерный, но не ориентирован первой парой вдоль X; поворот модели не выполняется.")
+    xs=[cyl[p][0] for p in holes]
+    rp=(max(xs)-min(xs))/2
+    targets=[(rp*cos(i*tau/n),rp*sin(i*tau/n)) for i in range(n)]
+    if any(sum(hypot(p[0]-x,p[1]-y)<EPS for p in holes)!=1 for x,y in targets):
+        raise ProfileMismatch("Массив неравномерный после расчёта по точной паре осей X.")
     if not (20<=rb<rh-4 and rh+rr+4<rp<ro-rr-4 and ro<=65 and 5<=z1<=25 and z1+5<=z2<=42 and 3<=rr<=6):
         raise ProfileUnsupported("Геометрия вне проверенного окна однолистовой компоновки.")
     m=Part.makeCylinder(ro,z1).fuse(Part.makeCylinder(rh,z2-z1,v(0,0,z1))).cut(Part.makeCylinder(rb,z2))

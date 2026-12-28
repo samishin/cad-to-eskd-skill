@@ -1,4 +1,4 @@
-"""One A2, two true HLR views, three removed cross sections of distinct surfaces."""
+"""One A2, two true HLR views, two removed cross sections and one full cut."""
 import math
 import cadquery as cq
 from geometry import ROOT,R,views,closed_loops
@@ -14,14 +14,35 @@ def projection(s,g,fn):
     for line in g['sharp']+g['silhouette']:
         for a,b in zip(line,line[1:]):
             if math.dist(a,b)>1e-8:s.line(fn(a),fn(b),.6)
-def cut(s,g,fn,hatch=True):
+def cut(s,g,fn,hatch=True,outline=True):
     for loop in closed_loops(g['section']):
         p=[fn(q) for q in loop]
         if hatch:
             path=s.path(p);s.c.saveState();s.c.clipPath(path,stroke=0,fill=0)
             for k in range(0,1015,4):s.line((k,0),(k-420,420),.22)
             s.c.restoreState()
-        s.poly(p,.6)
+        if outline:s.poly(p,.6)
+def rib_boundary():
+    # Verified first rib lies in X44..50; plane X47 is longitudinal.
+    # Requirements and model have common interface with the wall, not
+    # a separate solid. Exposed material triangle in the section plane.
+    w=R['wall'];z=R['ribs'][0]['z_top_mm'];z0=w['z_min_mm'];br=w['bottom_y'][1];tr=w['top_y'][1]
+    y=br+(tr-br)*(z-z0)/(w['z_max_mm']-z0)
+    return [(br,z0),(60,z0),(y,z),(br,z0)]
+def full_C(s,g,mutation=None):
+    rib=rib_boundary();path=s.c.beginPath()
+    for loop in closed_loops(g['section'])+([] if mutation=='rib_C_hatched' else [rib]):
+        ps=[C(q) for q in loop];path.moveTo(*s.p(*ps[0]))
+        for pt in ps[1:]:path.lineTo(*s.p(*pt))
+        path.close()
+    s.c.saveState();s.c.clipPath(path,stroke=0,fill=0,fillMode=0)
+    for k in range(0,1015,4):s.line((k,0),(k-420,420),.22)
+    s.c.restoreState()
+    projection(s,g['full'],C)
+    # Convention boundary of the unhatched rib: only its wall/base
+    # interfaces, no additional stroke over the physical outer slope.
+    if mutation!='rib_C_no_boundary':
+        s.line(C(rib[0]),C(rib[1]),.6);s.line(C(rib[2]),C(rib[0]),.6)
 def mark(s,q,t):
     x,y=q;s.line((x,y-2.5),(x,y+2.5),.65);s.line((x+9,y),q,.22);s.arrow(x,y,-1,0);s.text(x+14,y-1,t,7)
 def rough(s,tip,el,v,mutation=None):
@@ -31,7 +52,10 @@ def rough(s,tip,el,v,mutation=None):
 def render(step,pdf,mutation=None):
     solid=cq.importers.importStep(str(step)).val();f,t,a,b,c=views(solid);s=S(pdf)
     s.c.setTitle('СПУРВ.0155 - Крышка опоры');s.rect(20,5,589,415,.6);projection(s,f,F);projection(s,t,T)
-    cut(s,a,A,hatch=mutation!='no_hatch');cut(s,a if mutation=='swap_seats' else b,B);cut(s,c,C)
+    cut(s,a,A,hatch=mutation!='no_hatch');cut(s,a if mutation=='swap_seats' else b,B)
+    if mutation=='removed_C':cut(s,c,C)
+    else:
+        full_C(s,c,mutation)
     s.text(378,31,'А-А',3.5 if mutation=='small_label' else 7);s.text(515,35,'Б-Б' if mutation!='wrong_label' else 'А-А',7);s.text(468,173,'В-В',7)
     s.hd(60,280,24,79,79,'110±0,1' if mutation!='wrong_length' else '109±0,1')
     s.vd(40,130,250,60,60,'60±0,1');s.vd(293,79,95,280,280,'8±0,1')
