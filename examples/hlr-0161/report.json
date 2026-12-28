@@ -1,7 +1,7 @@
 {
   "status": "pass",
   "step_sha256": "a793b51f122101f3737ec3ed582352cb7b401a28c1ec4f4abb9d24f5d0ac0229",
-  "pdf_sha256": "50d1bd7b77787030ca0e04d5d5aa13cb1e0b2a64aa4db43f00c95153530c0254",
+  "pdf_sha256": "3788491b8d4ebe1abc73f6efae05cad08b4ba733d42ccd2f9680ac9a6e5d7c75",
   "geometry": {
     "faces": 29,
     "cylinder_addresses": [
@@ -115,7 +115,9 @@
       0.0
     ],
     "table_rows": 10,
-    "dimension_lines": 3,
+    "dimension_lines": 4,
+    "chamfer_dimension_paper_span_mm": 2,
+    "chamfer_glyph_clearance_mm": 1.2741671511530797,
     "symbolic_thread_lines": 6,
     "thread_boundary_segments": 6,
     "symbolic_gap_mm": 1.2,
@@ -386,9 +388,59 @@
       "case": "PDF bad_local_stroke",
       "rejected": true,
       "reason": "physical local roughness geometry and stroke"
+    },
+    {
+      "case": "PDF chamfer_legacy_leader",
+      "rejected": true,
+      "reason": "chamfer first actual endpoint and thin witness"
+    },
+    {
+      "case": "PDF chamfer_wrong_span",
+      "rejected": true,
+      "reason": "chamfer second actual endpoint and thin witness"
+    },
+    {
+      "case": "PDF chamfer_wrong_witness",
+      "rejected": true,
+      "reason": "chamfer second actual endpoint and thin witness"
+    },
+    {
+      "case": "PDF chamfer_missing_witness",
+      "rejected": true,
+      "reason": "chamfer second actual endpoint and thin witness"
+    },
+    {
+      "case": "PDF chamfer_wrong_stroke",
+      "rejected": true,
+      "reason": "chamfer thin dimension continuation"
+    },
+    {
+      "case": "PDF chamfer_wrong_arrow",
+      "rejected": true,
+      "reason": "('arrow', (175, 187), (1.0, 0.0))"
+    },
+    {
+      "case": "PDF chamfer_missing_arrow",
+      "rejected": true,
+      "reason": "('arrow', (177, 187), (-1.0, 0.0))"
+    },
+    {
+      "case": "PDF chamfer_missing_number",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '1±0,1×45°±0,5°', '')"
+    },
+    {
+      "case": "PDF chamfer_wrong_text_position",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '1±0,1×45°±0,5°', '±0,5°')"
+    },
+    {
+      "case": "PDF chamfer_wrong_font",
+      "rejected": true,
+      "reason": "('physical cap', '1±0,1×45°±0,5°', [2.491721931799677, 2.5000000777524995, 2.491721931799677, 2.503311336133629, 2.5000000777524995, 2.5000000777524995, 2.5000000777524995])"
     }
   ],
-  "negative_count": 42,
+  "negative_count": 52,
   "exact_repeat": true,
   "manufacturing_release_allowed": false
 }

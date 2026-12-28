@@ -72,7 +72,21 @@ def render(step,pdf,mutation=None):
     # Separate groove-bottom roughness; both floors specified by author.
     rough(s,F((24,11)),(108,43),'3,2' if mutation!='wrong_groove_ra' else '1,6')
     # Actual chamfer on right of the threaded region, length includes chamfer.
-    s.leader(A((55.5,9.5)),(181,187),(222,187),'1±0,1×45°±0,5°' if mutation!='wrong_chamfer' else '2±0,1×45°±0,5°',3.5)
+    # ГОСТ 2.307-2011, п.5.44, рис.56: depicted chamfer has 2 mm
+    # paper span; use its actual axial endpoints, independent of thread length.
+    label='1±0,1×45°±0,5°' if mutation!='wrong_chamfer' else '2±0,1×45°±0,5°'
+    if mutation=='chamfer_legacy_leader':
+        s.leader(A((55.5,9.5)),(181,187),(222,187),label,3.5)
+    else:
+        xa,xb,ya,yb=175,177,211,213
+        if mutation=='chamfer_wrong_span':xb=178
+        if mutation=='chamfer_wrong_witness':yb=215
+        s.line((xa,ya),(xa,185),.22)
+        if mutation!='chamfer_missing_witness':s.line((xb,yb),(xb,185),.22)
+        s.line((164,187),(222,187),.6 if mutation=='chamfer_wrong_stroke' else .22)
+        s.arrow(xa,187,-1 if mutation=='chamfer_wrong_arrow' else 1,0)
+        if mutation!='chamfer_missing_arrow':s.arrow(xb,187,-1,0)
+        if mutation!='chamfer_missing_number':s.text(176 if mutation=='chamfer_wrong_text_position' else 201,184.8,label,2.5 if mutation=='chamfer_wrong_font' else 3.5)
     # Interval and diameter table; thread field not invented.
     s.text(161,294,'Осевые координаты участков',4.2)
     cols=[32,96,142,188,234,290];y0=300

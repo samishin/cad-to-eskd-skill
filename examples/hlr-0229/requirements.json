@@ -1,0 +1,14 @@
+{
+  "schema":1,"designation":"СПУРВ.0229","name":"Кронштейн датчика","revision":"01","material":"",
+  "authority":"Авторское гражданское учебное задание. Номиналы определяют аналитический STEP; допуски и Ra отдельно заданы для учебного примера; не утверждённая КД.",
+  "manufacturing_release_allowed":false,
+  "base":{"length":96,"width":70,"thickness":2,"length_width_deviation_mm":0.2,"thickness_deviation_mm":0.1},
+  "relief":{"corner":[96,70],"reference_offsets":[6,6],"radius":2,"radius_deviation_mm":0.2},
+  "upright":{"axis":"Y","direction":"+Z","start":8,"width":56,"radius":4,"opening_deg":90,"straight_length":24,"linear_deviation_mm":0.2,"angular_deviation_deg":1},
+  "downward":{"axis":"X","direction":"-Z","start":12,"width":78,"radius":5,"opening_deg":120,"straight_length":30,"linear_deviation_mm":0.2,"angular_deviation_deg":1},
+  "base_hole":{"center":[22,24],"diameter":8,"deviation_mm":0.1},
+  "slot":{"center_from_start":28,"center_from_tangent":12,"length":16,"width":6,"reference_radius":3,"deviation_mm":0.1},
+  "inclined_holes":[{"id":"О1","x_from_left":20,"s_from_tangent":16,"diameter":6,"deviation_mm":0.1},{"id":"О2","x_from_left":56,"s_from_tangent":22,"diameter":9,"deviation_mm":0.1}],
+  "local_Ra":{"all_hole_and_slot_walls":3.2},"general_Ra":6.3,"organization_confirmed":false,"mass_confirmed":false,
+  "flat_pattern_claim":false,"bend_factor_claim":false,"no_load_or_process_claim":true
+}

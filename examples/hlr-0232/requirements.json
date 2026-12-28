@@ -1,0 +1,13 @@
+{
+  "designation":"СПУРВ.0232","name":"Переходник измерительной оснастки","revision":"01","purpose":"Гражданская учебная деталь лабораторной измерительной оснастки; функциональность не доказана",
+  "diameter_mm":112,"thickness_mm":36,"outer_chamfers_mm":[1,1],
+  "passage":{"center_xy_mm":[8,-4],"width_xy_mm":[28,18],"corner_chamfer_mm":2,"through":true,"Ra":"3,2"},
+  "holes":[
+    {"id":"P1","side":"z36","r":42,"angle_deg":0,"diameter":10,"depth":10,"Ra":"1,6","section":"А"},
+    {"id":"P2","side":"z36","r":42,"angle_deg":120,"diameter":10,"depth":12,"Ra":"0,8","section":"Б"},
+    {"id":"P3","side":"z36","r":42,"angle_deg":240,"diameter":10,"depth":14,"Ra":"1,6","section":"В"},
+    {"id":"Q1","side":"z0","r":39,"angle_deg":45,"diameter":8,"depth":9,"Ra":"1,6","section":"Г"},
+    {"id":"Q2","side":"z0","r":39,"angle_deg":200,"diameter":8,"depth":13,"Ra":"3,2","section":"Д"}
+  ],
+  "depth_deviation_mm":"±0,1","general_linear_mm":"±0,2","general_angle":"±1°","hole_floor_Ra":"3,2","material":null,"manufacturing_release_allowed":false
+}

@@ -1,0 +1,991 @@
+{
+  "scope": "Только проект очереди нового учебного гражданского корпуса. Не результат CAD, не полный нормоконтроль, не прибавка к счетчику.",
+  "baseline": {
+    "release": "2026.12.28-preview.22",
+    "registered": 198,
+    "strict_passed": 198,
+    "manifest_sha256": "3fc10e3c3699bb6958a8b75f46fde8c23b2afba87aee69cef8e5d8fbc0640d47",
+    "profile_names_checked": 198
+  },
+  "target_batch_size": 20,
+  "target_after_all_verified": 218,
+  "planned_categories": {
+    "sheet_metal": 2,
+    "kinematic": 2,
+    "fasteners": 2,
+    "flanges": 2,
+    "bushings": 2,
+    "housings": 3,
+    "shafts": 3,
+    "fixtures": 2,
+    "assemblies": 2
+  },
+  "common_gate": [
+    "До CAD: сверить ближайшие профили и документацию, уникальный профиль/новая топология, исходные требования явные учебные, документировать отсутствующее; исключить оружие и опасное назначение.",
+    "После CAD: реальный STEP с устойчивой адресацией, аналитическими свидетелями объёма/поверхностей/топологии, локальными пробами материала; не принимать одни лишь объем и bbox.",
+    "После PDF: физические векторы/растр, действительные виды/разрезы, адреса размеров/выносок/баз/таблиц, шрифты, стрелки, толщина, скрытые линии/штриховка, штамп и формат, технические требования; нормативные пробелы явно маркировать.",
+    "Негативы: минимум 10 содержательных независимых вариантов; включая геометрические подмены с близким объемом, адресные перестановки и PDF-маскировки. Повторный PDF побайтно (или документированный эквивалент при внешней упаковке), повторный импорт STEP.",
+    "Никакой записи в main из WIP; отдельные staging overlays, корневой review-example, полный strict из неизменного снимка и screens, exact bundle/Library, verified PR head/tree, затем merge. Не считать сводку из отчета вместо повторного прогона.",
+    "При неудаче кандидат остается blocked, сохраняется причина; заменить его действительно отличающейся формой только после отдельного решения. Категории — планирование, не доказательство уникальности. Не снижать критерии ради темпа."
+  ],
+  "sources": {
+    "base": {
+      "standards": {
+        "ГОСТ 2.305-2008": "https://protect.gost.ru/gost/details/cbeccb9a-67df-45fa-9c67-c391a43bbbc9",
+        "ГОСТ 2.307-2011": "https://protect.gost.ru/gost/details/62de9da6-e1a7-4023-955e-7dd9777eaab6",
+        "ГОСТ 2.303-68": "https://protect.gost.ru/gost/details/09645eb7-ee23-467a-a319-25b3112a7227",
+        "ГОСТ Р 2.109-2023": "https://protect.gost.ru/gost/details/b88d9f1e-79f8-43ec-ba93-23fb5696d1bb"
+      },
+      "note": "Карточки просмотрены 28.12.2026; 2.305/2.307 заменяются в РФ 01.10.2027, не использовать будущую редакцию молча. При реализации прочитать соответствующие разделы официального текста и поправки. Не утверждаем полную применимость каждого пункта."
+    },
+    "section": {
+      "ГОСТ 2.306-68": "https://protect.gost.ru/gost/details/150d6790-3ea9-4022-b6bc-3282b62f230d",
+      "АСКОН v25 разрез/сечение": "https://help.ascon.ru/KOMPAS/25/ru-RU/cm_create_section_view.html"
+    },
+    "dimension": {
+      "АСКОН v25 виды и масштаб": "https://help.ascon.ru/KOMPAS/25/ru-RU/378_44_1_poluchenie_izobrazheni.html"
+    },
+    "layout": {
+      "АСКОН v25 отображение проекционных обозначений": "https://help.ascon.ru/KOMPAS/25/ru-RU/496_51_4_2_upravlenie_otobrazheniem.html",
+      "АСКОН v25 связь обозначений с элементом": "https://help.ascon.ru/KOMPAS/25/ru-RU/oboznacheniya_3d_obzor.html"
+    },
+    "gdt": {
+      "ГОСТ Р 2.308-2023 + поправка ИУС 8-2025": "https://protect.gost.ru/gost/details/41ac4e79-c383-42de-bae3-88f76054b981",
+      "АСКОН v25 сведения об объектах и компонентах": "https://help.ascon.ru/KOMPAS/25/ru-RU/945_113_1_osnovnye_svedenija.html"
+    },
+    "roughness": {
+      "ГОСТ 2.309-73": "https://protect.gost.ru/gost/details/757ee9f1-6974-4c87-b285-45b3719ca5e7"
+    },
+    "bend": {
+      "ГОСТ Р 2.109-2023": "https://protect.gost.ru/gost/details/b88d9f1e-79f8-43ec-ba93-23fb5696d1bb",
+      "АСКОН освобождение угла": "https://help.ascon.ru/KOMPAS/24/ru-RU/793_94_3_3_osvobozhdenie_ugla.html",
+      "АСКОН длина развертки": "https://help.ascon.ru/KOMPAS/24/ru-RU/779_92_4_1_opredelenie_dliny_ra.html"
+    },
+    "spring": {
+      "ГОСТ 2.401-68": "https://protect.gost.ru/gost/details/a8f7172c-d8f6-4580-835a-3a96dd3a24e3",
+      "АСКОН v25 элемент по траектории": "https://help.ascon.ru/KOMPAS/25/ru-RU/cm_base_evolution_solid.html"
+    },
+    "thread": {
+      "ГОСТ 2.311-68": "https://protect.gost.ru/gost/details/75b396ab-4b3e-4305-a871-9809188c6bc4",
+      "АСКОН v25 обозначение резьбы": "https://help.ascon.ru/KOMPAS/25/ru-RU/ba1613006.html"
+    },
+    "assembly": {
+      "ГОСТ Р 2.106-2019 + изм. 1": "https://protect.gost.ru/gost/details/a65c2b20-2cfb-4326-abd5-3aad62db747c",
+      "АСКОН v25 данные для спецификации": "https://help.ascon.ru/KOMPAS/25/ru-RU/ch1356667.html",
+      "АСКОН v25 позиция и связь с компонентом": "https://help.ascon.ru/KOMPAS/25/ru-RU/cm_positionleader.html"
+    },
+    "weld": {
+      "ГОСТ 2.312-72": "https://protect.gost.ru/gost/details/8147a9e3-f05e-4d2e-8b97-cf2b351714b2"
+    }
+  },
+  "items": [
+    {
+      "id": "СПУРВ.0229",
+      "category": "sheet_metal",
+      "status": "in_progress",
+      "profile_candidate": "orthogonal_opposed_partial_bends_corner_relief_sensor_bracket",
+      "title": "Листовой кронштейн датчика",
+      "geometry": "Одно тело постоянной толщины, две ограниченные полки на соседних перпендикулярных осях с противоположными направлениями и разными углами; угловое освобождение с настоящим скруглением; отверстия на наклонной и вертикальной полках.",
+      "nearest_registered": [
+        {
+          "id": "СПУРВ.0094",
+          "profile": "unequal_angle_bent_cable_cover"
+        },
+        {
+          "id": "СПУРВ.0105",
+          "profile": "nonparallel_integral_bent_bracket"
+        },
+        {
+          "id": "СПУРВ.0115",
+          "profile": "three_bend_stepped_sheet_cover"
+        },
+        {
+          "id": "СПУРВ.0160",
+          "profile": "serial_open_return_hem_cover"
+        },
+        {
+          "id": "СПУРВ.0172",
+          "profile": "asymmetric_single_bend_tapered_fixture_plate"
+        },
+        {
+          "id": "СПУРВ.0191",
+          "profile": "rectangular_open_constant_gauge_rounded_tray_notch"
+        }
+      ],
+      "distinctness_hypothesis": "В отличие от последовательных или одиночных гибов: только эта комбинация ортогональных осей, противоположных направлений и углового освобождения.",
+      "views": "3 вида, 2 реальных ортогональных разреза; действительный дополнительный вид наклонной грани, при необходимости деталь угловой выемки.",
+      "source_topics": [
+        "base",
+        "bend",
+        "section",
+        "dimension",
+        "layout"
+      ],
+      "physical_witnesses": "Проверять нормальную толщину на полках и дугах, радиусы концентрических пар, действительно противоположные знаки гибов; отверстия и паз в нормальной проекции, расстояния от касательной; развертку отдельно только при подтвержденной модели технологических параметров.",
+      "negative_mutation_plan": "Перевернутый гиб; 60° вместо раскрытия 120°; неверный R; вырез с углом вместо скругления; смена базы размера; пропавшая стенка; ложная развертка.",
+      "risks": "В работе; технологическая развертка, K-фактор, пружинение и инструмент не определены.",
+      "counts_toward_target": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "СПУРВ.0230",
+      "category": "kinematic",
+      "status": "in_progress",
+      "profile_candidate": "left_hand_torsion_spring_unequal_tangent_legs",
+      "title": "Пружина кручения с концами",
+      "geometry": "Левонавитая цилиндрическая пружина, неравные прямые касательные концы, заданная относительная фаза; плавная зона выхода шагов; круглое фактическое поперечное сечение.",
+      "nearest_registered": [
+        {
+          "id": "СПУРВ.0046",
+          "profile": "leaf_spring"
+        },
+        {
+          "id": "СПУРВ.0129",
+          "profile": "variable_pitch_cylindrical_compression_spring"
+        }
+      ],
+      "distinctness_hypothesis": "Не пластинчатая пружина и не пружина сжатия без прямых концов.",
+      "views": "Боковое условное изображение, истинный торцевой вид концов, увеличенное нормальное сечение проволоки; геометрическая характеристика без диаграммы нагрузки при отсутствии задания.",
+      "source_topics": [
+        "base",
+        "spring",
+        "section",
+        "dimension",
+        "layout"
+      ],
+      "physical_witnesses": "Независимый интеграл длины и объем, нормальные сечения, непрерывность осевой, фаза и направление навивки; вывод неравных концов и действительных углов.",
+      "negative_mutation_plan": "Правое направление; другая фаза, шаг, радиус; одинаковые концы; символический вместо истинного срез; неверная маркировка угла.",
+      "risks": "В работе; материал, усилие, момент, термообработка и рабочие витки не подтверждены.",
+      "counts_toward_target": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "СПУРВ.0231",
+      "category": "fasteners",
+      "status": "planned",
+      "profile_candidate": "eccentric_eye_adjustment_screw_transverse_bore_relief",
+      "title": "Винт регулировочный с проушиной",
+      "geometry": "Цельная проушина с поперечным отверстием и несимметричным утолщением, резьбовой стержень с отдельной канавкой; гладкая модель резьбового номинала и отдельная семантика резьбы.",
+      "nearest_registered": [
+        {
+          "id": "СПУРВ.0073",
+          "profile": "shouldered_fixture_bolt"
+        },
+        {
+          "id": "СПУРВ.0079",
+          "profile": "fixture_pin_cross_hole"
+        },
+        {
+          "id": "СПУРВ.0082",
+          "profile": "socket_shoulder_screw"
+        },
+        {
+          "id": "СПУРВ.0103",
+          "profile": "fixture_adjustment_pin_screw"
+        },
+        {
+          "id": "СПУРВ.0161",
+          "profile": "spherical_tip_adjustment_screw_dual_groove_cross_recess_symbolic_thread"
+        }
+      ],
+      "distinctness_hypothesis": "Проушина интегральна стержню; не обычная головка под ключ, штифт или сферический наконечник.",
+      "views": "Главный и боковой виды, поперечное сечение проушины и увеличенная канавка, условная резьба с границей полного профиля.",
+      "source_topics": [
+        "base",
+        "thread",
+        "section",
+        "dimension",
+        "roughness"
+      ],
+      "physical_witnesses": "Реальная ось отверстия относительно стержня, величина и положение утолщения, проточка и резьбовой номинал отдельно; векторная семантика резьбы и адресная длина.",
+      "negative_mutation_plan": "Смещенная ось; перевернутая проушина; неверный диаметр резьбы/длина; пропуск канавки; не та толщина линий; переставленный размер припуска.",
+      "risks": "Не изделие для подъема грузов, не проверены удержание, резьбовое сопряжение и прочность.",
+      "counts_toward_target": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "СПУРВ.0232",
+      "category": "flanges",
+      "status": "planned",
+      "profile_candidate": "opposed_blind_polar_arrays_eccentric_oblong_pass_flange",
+      "title": "Фланец двухсторонний многопортовый",
+      "geometry": "Два массива глухих отверстий на противоположных торцах, неодинаковые число, глубина и азимут; эллиптический или двухдуговой эксцентричный сквозной проход.",
+      "nearest_registered": [
+        {
+          "id": "СПУРВ.0012",
+          "profile": "flange"
+        },
+        {
+          "id": "СПУРВ.0021",
+          "profile": "polar_flange"
+        },
+        {
+          "id": "СПУРВ.0102",
+          "profile": "eccentric_counterbore_instrument_flange"
+        },
+        {
+          "id": "СПУРВ.0139",
+          "profile": "analytic_ellipses_offset_asymmetric_rounded_window_civilian_flange"
+        },
+        {
+          "id": "СПУРВ.0186",
+          "profile": "oblong_flange_eccentric_round_boss_local_sector_groove"
+        }
+      ],
+      "distinctness_hypothesis": "Не два массива в одной плоскости: входы с противоположных сторон, разные глубины, отдельный некруглый сквозной канал и его смещение.",
+      "views": "Оба торцевых вида с едиными базами, продольный и дополнительный действительные разрезы, координатная/полярная таблица при необходимости.",
+      "source_topics": [
+        "base",
+        "section",
+        "dimension",
+        "gdt",
+        "layout"
+      ],
+      "physical_witnesses": "По каждому торцу независимо проверять глубину, ось, фазу, отсутствие неожиданного сквозного прохода; замыкание массива и таблицы; проверить истинную форму прохода.",
+      "negative_mutation_plan": "Подмена торца; одинаковая фаза/глубина; неверное число отверстий; дублированная строка; круг вместо овала; скрытая перемычка.",
+      "risks": "Не герметичный/давленческий узел; назначение глубин и режим обработки не выводить из модели.",
+      "counts_toward_target": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "СПУРВ.0233",
+      "category": "bushings",
+      "status": "planned",
+      "profile_candidate": "two_axially_offset_sector_windows_stepped_cup",
+      "title": "Стакан с разноуровневыми окнами",
+      "geometry": "Стакан со ступенчатой цилиндрической стенкой; два отдельные дуговые окна разных угловых интервалов и разных осевых уровней, открывающиеся через стенку; независимый поясок.",
+      "nearest_registered": [
+        {
+          "id": "СПУРВ.0018",
+          "profile": "bearing_cup"
+        },
+        {
+          "id": "СПУРВ.0128",
+          "profile": "alternating_rounded_slots_civilian_collet"
+        },
+        {
+          "id": "СПУРВ.0158",
+          "profile": "eccentric_bushing_two_azimuthal_longitudinal_slots_stepped_bore"
+        },
+        {
+          "id": "СПУРВ.0166",
+          "profile": "internal_semicircular_torus_stepped_sleeve_asymmetric_end_slot"
+        },
+        {
+          "id": "СПУРВ.0183",
+          "profile": "slanted_face_stepped_cup_longitudinal_nonaxisymmetric_channel_two_blind_bores"
+        },
+        {
+          "id": "СПУРВ.0219",
+          "profile": "blind_measuring_cup_flange_flat_partial_90_degree_internal_groove"
+        }
+      ],
+      "distinctness_hypothesis": "Дуговые сквозные окна в стенке, а не осевые прорези цанги, внутренняя кольцевая канавка или глухие торцевые отверстия.",
+      "views": "Главный вид, оба торца по необходимости, 2 действительных поперечных сечения в уровнях окон и один продольный разрез, увеличенная кромка.",
+      "source_topics": [
+        "base",
+        "section",
+        "dimension",
+        "roughness",
+        "gdt"
+      ],
+      "physical_witnesses": "Измерить каждый угловой сектор по CAD, уровни, толщины, отверстия/материальные свидетели вне окна; отделить видимое за секущей и штриховку реального материала.",
+      "negative_mutation_plan": "Меняются местами уровни и сектора; глухое окно вместо сквозного; неверная дуга; пропавший поясок; лишняя штриховка.",
+      "risks": "Не заявлять рабочую толщину стенки под нагрузками и технологичность прорезания.",
+      "counts_toward_target": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "СПУРВ.0234",
+      "category": "housings",
+      "status": "planned",
+      "profile_candidate": "dual_nonparallel_inclined_pads_offset_spherical_blind_chamber_housing",
+      "title": "Корпус лабораторного датчика",
+      "geometry": "Корпус с двумя независимыми наклонными площадками разной ориентации; одна смещенная сферическая глухая полость и две локальные плоские площадки крепления.",
+      "nearest_registered": [
+        {
+          "id": "СПУРВ.0068",
+          "profile": "orthogonal_pocket_housing"
+        },
+        {
+          "id": "СПУРВ.0090",
+          "profile": "cast_offset_pocket_rib_housing"
+        },
+        {
+          "id": "СПУРВ.0109",
+          "profile": "inclined_blind_pocket_instrument_housing"
+        },
+        {
+          "id": "СПУРВ.0150",
+          "profile": "dual_spherical_cap_inspection_plate"
+        },
+        {
+          "id": "СПУРВ.0176",
+          "profile": "clipped_flange_nested_spherical_seat_three_true_countersinks"
+        },
+        {
+          "id": "СПУРВ.0185",
+          "profile": "exact_parabolic_saddle_two_unequal_lands_four_blind_bores"
+        },
+        {
+          "id": "СПУРВ.0192",
+          "profile": "double_draft_unequal_longitudinal_rib_offset_pad_blind_bore_support"
+        }
+      ],
+      "distinctness_hypothesis": "Не одиночная наклонная площадка и не сферическое седло фланца; отдельная сферическая полость корпуса и две разные ненормальные посадочные плоскости.",
+      "views": "Три основных вида, два действительных разреза в разных плоскостях, дополнительные нормальные виды к наклонным площадкам.",
+      "source_topics": [
+        "base",
+        "section",
+        "dimension",
+        "gdt",
+        "roughness"
+      ],
+      "physical_witnesses": "Проверить центры и радиус сферической поверхности, действительные углы и нормали площадок, геометрическую глубину и остаток материала; размер/допуск каждой адресной грани.",
+      "negative_mutation_plan": "Подмена сферы цилиндром; смещение полости; превращение глухой полости в сквозную; неверная нормаль/угол; переставленные базы/шероховатости.",
+      "risks": "Не утверждать литейную технологию, припуск, герметичность и эксплуатационные режимы.",
+      "counts_toward_target": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "СПУРВ.0235",
+      "category": "shafts",
+      "status": "planned",
+      "profile_candidate": "opposed_internal_tapers_separate_internal_annular_reliefs_spindle",
+      "title": "Шпиндель с внутренними конусами",
+      "geometry": "Ступенчатый осевой корпус вала с двумя истинными противоположно направленными внутренними конусами от разных торцов, отдельные внутренние кольцевые проточки и наружная лыcка.",
+      "nearest_registered": [
+        {
+          "id": "СПУРВ.0101",
+          "profile": "asymmetric_hollow_inspection_spindle"
+        },
+        {
+          "id": "СПУРВ.0138",
+          "profile": "polygon_socket_stepped_inspection_spindle"
+        },
+        {
+          "id": "СПУРВ.0169",
+          "profile": "opposed_dual_cone_shaft_open_round_end_keyway_relief"
+        },
+        {
+          "id": "СПУРВ.0184",
+          "profile": "shaft_triangular_intermediate_stage_blind_axial_counterbore_groove"
+        },
+        {
+          "id": "СПУРВ.0228",
+          "profile": "stepped_hollow_measuring_spindle_eccentric_perpendicular_communicating_ports"
+        }
+      ],
+      "distinctness_hypothesis": "Конусы внутренние и разграничены осевым переходом, не наружные противоположные конусы 0169 и не поперечные каналы 0228.",
+      "views": "Главный вид с продольным полным разрезом, два контрольных поперечных сечения, деталь проточки.",
+      "source_topics": [
+        "base",
+        "section",
+        "dimension",
+        "gdt",
+        "roughness"
+      ],
+      "physical_witnesses": "Проверить реальные конические полу-углы, станции и диаметры, несмешиваемые торцы, внутренние радиусы проточек, минимальные стенки; два поля требований на разных конусах.",
+      "negative_mutation_plan": "Конус вместо цилиндра неверного угла; перевернутые торцы; отсутствующая проточка; глубина от неправильного торца; Ra к другой грани.",
+      "risks": "Не назначать калибровку, посадку конуса или нагрузку.",
+      "counts_toward_target": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "СПУРВ.0236",
+      "category": "fasteners",
+      "status": "planned",
+      "profile_candidate": "asymmetric_wing_nut_two_dissimilar_lugs_blind_relief",
+      "title": "Гайка-барашек с разными ушками",
+      "geometry": "Круглый резьбовой корпус с двумя фактически различными ушками, наружное скругление и локальная выемка лишь одного ушка; условная внутренняя резьба.",
+      "nearest_registered": [
+        {
+          "id": "СПУРВ.0075",
+          "profile": "flange_adjustment_nut"
+        },
+        {
+          "id": "СПУРВ.0083",
+          "profile": "slotted_adjustment_nut"
+        },
+        {
+          "id": "СПУРВ.0114",
+          "profile": "opposed_unequal_end_slot_fixture_nut"
+        },
+        {
+          "id": "СПУРВ.0142",
+          "profile": "asymmetric_open_ring_two_ears"
+        },
+        {
+          "id": "СПУРВ.0147",
+          "profile": "castellated_hex_nut"
+        },
+        {
+          "id": "СПУРВ.0170",
+          "profile": "annular_flange_nut_unequal_same_end_slots_opposing_face_torus"
+        }
+      ],
+      "distinctness_hypothesis": "Нет разрыва кольца, нет корончатых торцевых пазов: интегральные ручные ушки различных форм.",
+      "views": "Главный вид, вид сверху, истинный осевой разрез и увеличенная локальная выемка; обозначение внутренней резьбы.",
+      "source_topics": [
+        "base",
+        "thread",
+        "section",
+        "dimension",
+        "roughness"
+      ],
+      "physical_witnesses": "Два независимых ушка и реальные радиусы, адресность выемки, несквозной или сквозной номинал резьбы по подтвержденному заданию; наружные контуры и условные дуги резьбы.",
+      "negative_mutation_plan": "Одинаковые ушки; отсутствующая выемка; подмена внутренней резьбы наружной; неверная граница резьбы; перепутанные радиусы.",
+      "risks": "Нестандартное учебное изделие, не записывать как ГОСТовую гайку и не заявлять момент затяжки.",
+      "counts_toward_target": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "СПУРВ.0237",
+      "category": "sheet_metal",
+      "status": "planned",
+      "profile_candidate": "local_conical_drawn_boss_and_flanched_hole_flat_panel",
+      "title": "Листовая панель с локальной вытяжкой",
+      "geometry": "Плоское листовое основание постоянной нормальной толщины, две раздельные локальные формы: коническая вытяжка с плавными переходами и отбортованное сквозное отверстие.",
+      "nearest_registered": [
+        {
+          "id": "СПУРВ.0130",
+          "profile": "asymmetric_flanged_formed_instrument_cup"
+        },
+        {
+          "id": "СПУРВ.0153",
+          "profile": "semicircular_shroud_integral_flanges"
+        },
+        {
+          "id": "СПУРВ.0182",
+          "profile": "open_annular_sector_opposed_toroidal_flanged_lips"
+        },
+        {
+          "id": "СПУРВ.0191",
+          "profile": "rectangular_open_constant_gauge_rounded_tray_notch"
+        }
+      ],
+      "distinctness_hypothesis": "Не полная сформованная чашка: две локальные формовки на одной плоской панели разного типа.",
+      "views": "План, профиль, два действительных разреза через разные формовки, увеличенная зона отбортовки.",
+      "source_topics": [
+        "base",
+        "bend",
+        "section",
+        "dimension",
+        "roughness"
+      ],
+      "physical_witnesses": "Реальный нормальный зазор толщины, соосность переходов, отдельные радиусы и высоты, отсутствие пересечения формовок; размерять готовое состояние.",
+      "negative_mutation_plan": "Существенно переменная толщина; перевернутая форма; недопустимое сквозное отверстие; неверный радиус; неверное направление сгиба; выдуманная плоская развертка.",
+      "risks": "Формуемость, вытяжка, пружинение и плоская заготовка не подтверждены.",
+      "counts_toward_target": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "СПУРВ.0238",
+      "category": "kinematic",
+      "status": "planned",
+      "profile_candidate": "face_cam_axially_varied_true_surface_different_heights",
+      "title": "Кулачок торцевой пространственный",
+      "geometry": "Цельный дисковый учебный профиль с торцевой дорожкой на нескольких высотах и независимыми плавными переходами, не плоская замкнутая канавка.",
+      "nearest_registered": [
+        {
+          "id": "СПУРВ.0078",
+          "profile": "tangent_arc_adjustment_cam"
+        },
+        {
+          "id": "СПУРВ.0120",
+          "profile": "eccentric_tangent_cam"
+        },
+        {
+          "id": "СПУРВ.0126",
+          "profile": "noncollinear_three_center_packaging_cam"
+        },
+        {
+          "id": "СПУРВ.0148",
+          "profile": "open_parabolic_track_independent_station_control_civilian_disk"
+        },
+        {
+          "id": "СПУРВ.0175",
+          "profile": "eccentric_rotated_elliptical_closed_variable_width_cam_groove"
+        },
+        {
+          "id": "СПУРВ.0187",
+          "profile": "reuleaux_three_arc_asymmetric_bore_rotary_plate"
+        }
+      ],
+      "distinctness_hypothesis": "Угол параметра окружности меняет осевую высоту реальной поверхности, а не только радиальный профиль в одной плоскости.",
+      "views": "Два торцевых/продольных вида, несколько истинных сечений по станциям, таблица высоты по явно названным углам.",
+      "source_topics": [
+        "base",
+        "section",
+        "dimension",
+        "gdt",
+        "layout"
+      ],
+      "physical_witnesses": "Сравнение высоты и нормали поверхности с авторскими координатами; независимые сечения, устойчивость таблицы к перевороту фазы; при неопределенной кривой не подменять полилинией.",
+      "negative_mutation_plan": "Перестановка углов; константная высота; неверный переход; таблица другая ревизия; неверная стрелка сечения.",
+      "risks": "Не расчет кулачковой передачи, закона движения, контакта или ресурса.",
+      "counts_toward_target": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "СПУРВ.0239",
+      "category": "shafts",
+      "status": "planned",
+      "profile_candidate": "stepped_shaft_offset_elliptic_axial_bore_end_register",
+      "title": "Вал с эллиптическим проходом",
+      "geometry": "Наружный ступенчатый круглый вал с внутренним эксцентричным эллиптическим проходом, независимым круговым торцевым поясом и расположенным отдельно внешним продольным пазом.",
+      "nearest_registered": [
+        {
+          "id": "СПУРВ.0057",
+          "profile": "double_eccentric"
+        },
+        {
+          "id": "СПУРВ.0101",
+          "profile": "asymmetric_hollow_inspection_spindle"
+        },
+        {
+          "id": "СПУРВ.0138",
+          "profile": "polygon_socket_stepped_inspection_spindle"
+        },
+        {
+          "id": "СПУРВ.0156",
+          "profile": "six_tangent_arc_trilobed_inspection_shaft"
+        },
+        {
+          "id": "СПУРВ.0184",
+          "profile": "shaft_triangular_intermediate_stage_blind_axial_counterbore_groove"
+        },
+        {
+          "id": "СПУРВ.0228",
+          "profile": "stepped_hollow_measuring_spindle_eccentric_perpendicular_communicating_ports"
+        }
+      ],
+      "distinctness_hypothesis": "Эллиптическим является внутренний проход, не наружный трехлопастной или многогранный пояс; круговой торцевой пояс имеет отдельный адрес.",
+      "views": "Главный вид, истинные торцевые виды и два разреза, увеличение перехода эллипс→круг.",
+      "source_topics": [
+        "base",
+        "section",
+        "dimension",
+        "gdt",
+        "roughness"
+      ],
+      "physical_witnesses": "Измерить полуоси/центр эллипса и его ось поворота, отдельно круговой торцевой пояс, границы перехода, внешний паз; глубины/группы шероховатости сопоставить раздельно.",
+      "negative_mutation_plan": "Круг вместо эллипса; поменяны полуоси; поворот фигуры; центр на оси вала; смешанный диаметральный размер вместо полуосей; неверная позиция паза.",
+      "risks": "Не утверждать проход для специальной среды, несущую способность или назначение посадки.",
+      "counts_toward_target": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "СПУРВ.0240",
+      "category": "flanges",
+      "status": "planned",
+      "profile_candidate": "three_unequal_sector_face_lands_indexed_mounting_flange",
+      "title": "Фланец с секторными торцевыми поясками",
+      "geometry": "Три раздельные торцевые секторные площадки различной высоты, каждая ограничена дугами и углами; глухие отверстия лишь в двух секторах, раздельные базы.",
+      "nearest_registered": [
+        {
+          "id": "СПУРВ.0102",
+          "profile": "eccentric_counterbore_instrument_flange"
+        },
+        {
+          "id": "СПУРВ.0111",
+          "profile": "asymmetric_orthogonal_ears_mounting_flange"
+        },
+        {
+          "id": "СПУРВ.0141",
+          "profile": "square_instrument_flange_closed_rounded_rectangular_groove"
+        },
+        {
+          "id": "СПУРВ.0176",
+          "profile": "clipped_flange_nested_spherical_seat_three_true_countersinks"
+        },
+        {
+          "id": "СПУРВ.0186",
+          "profile": "oblong_flange_eccentric_round_boss_local_sector_groove"
+        }
+      ],
+      "distinctness_hypothesis": "Не локальная канавка и не выступ на одной высоте: три отдельные секторные поверхности разных осевых уровней и адресов.",
+      "views": "Торцевой вид с углами, продольный и два действительных сечения по секторам, высотная таблица.",
+      "source_topics": [
+        "base",
+        "section",
+        "dimension",
+        "gdt",
+        "roughness"
+      ],
+      "physical_witnesses": "Проверить реальные дуги, начала/концы углов, высоты площадок и группы отверстий, полезную базу каждой зоны; не путать плоскость с отдельными участками.",
+      "negative_mutation_plan": "Одинаковая высота; сектор или отверстие повернут; перепутан адрес базы; лишняя окружность; таблица не соответствует разрезу.",
+      "risks": "Не утверждать контактную/герметизирующую функцию поверхности.",
+      "counts_toward_target": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "СПУРВ.0241",
+      "category": "bushings",
+      "status": "planned",
+      "profile_candidate": "annular_bushing_offset_spherical_end_seat_elliptic_pass",
+      "title": "Втулка с торцевой сферической выемкой",
+      "geometry": "Кольцевая втулка с наружными осевыми ступенями, отдельная торцевая смещенная сферическая выемка и проход с эллиптическим сечением, отдельный круговой участок.",
+      "nearest_registered": [
+        {
+          "id": "СПУРВ.0022",
+          "profile": "eccentric_bush"
+        },
+        {
+          "id": "СПУРВ.0158",
+          "profile": "eccentric_bushing_two_azimuthal_longitudinal_slots_stepped_bore"
+        },
+        {
+          "id": "СПУРВ.0166",
+          "profile": "internal_semicircular_torus_stepped_sleeve_asymmetric_end_slot"
+        },
+        {
+          "id": "СПУРВ.0176",
+          "profile": "clipped_flange_nested_spherical_seat_three_true_countersinks"
+        },
+        {
+          "id": "СПУРВ.0183",
+          "profile": "slanted_face_stepped_cup_longitudinal_nonaxisymmetric_channel_two_blind_bores"
+        }
+      ],
+      "distinctness_hypothesis": "Не сферическое седло на фланцевой пластине: кольцевая втулка, сферическая поверхность и аналитический эллиптический проход относятся к разным адресам.",
+      "views": "Главный и торцевой виды, действительные осевой/поперечные разрезы, выносной элемент сферической границы.",
+      "source_topics": [
+        "base",
+        "section",
+        "dimension",
+        "gdt",
+        "roughness"
+      ],
+      "physical_witnesses": "Проверить центр сферы и радиус, отдельно смещение эллипса, высоты ступеней и минимальное сечение стенки; размеры R/SR и эллипса только по подтвержденному правилу.",
+      "negative_mutation_plan": "Сфера заменена тором; эллипс превращен в круг; изменен центр сферы; выноска к переходной грани; ошибочная штриховка пустоты.",
+      "risks": "Не делать функциональных выводов о сопряжении и смазке.",
+      "counts_toward_target": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "СПУРВ.0242",
+      "category": "housings",
+      "status": "planned",
+      "profile_candidate": "two_oblique_blind_channels_separate_curved_chamber_housing",
+      "title": "Корпус с изолированной криволинейной камерой",
+      "geometry": "Одна криволинейная глухая полость и два отдельно наклонных глухих канала разных углов, уровней и направлений, которые не соединяют полость.",
+      "nearest_registered": [
+        {
+          "id": "СПУРВ.0068",
+          "profile": "orthogonal_pocket_housing"
+        },
+        {
+          "id": "СПУРВ.0109",
+          "profile": "inclined_blind_pocket_instrument_housing"
+        },
+        {
+          "id": "СПУРВ.0136",
+          "profile": "communicating_stepped_pockets_offset_bosses_oblique_rib_civilian_cover"
+        },
+        {
+          "id": "СПУРВ.0173",
+          "profile": "orthogonal_offset_planar_seats_toroidal_elbow_open_step_housing"
+        },
+        {
+          "id": "СПУРВ.0181",
+          "profile": "opposed_unequal_level_side_pockets_open_ramp_fixture_body"
+        },
+        {
+          "id": "СПУРВ.0226",
+          "profile": "civil_measurement_fixture_housing_nested_rectangular_pockets_communicating_opposed_unequal_ports_two_counterbored_holes"
+        }
+      ],
+      "distinctness_hypothesis": "Ключевое отличие — независимые полости и доказуемое сохранение перемычки, не сообщающиеся каналы или открытое тороидальное колено.",
+      "views": "Три вида, два наклонных/дополнительных вида и действительные разрезы, адресная глубина от фактического торца.",
+      "source_topics": [
+        "base",
+        "section",
+        "dimension",
+        "gdt",
+        "roughness"
+      ],
+      "physical_witnesses": "Независимые оси, интервалы глубины, толщина перемычек и материальные пробы, исключение ложной связи полостей; правильная адресация по наклонным плоскостям.",
+      "negative_mutation_plan": "Канал ошибочно пробит в камеру; смена наклона/стороны; эллипс принят за отверстие не той формы; пропуск местного сечения.",
+      "risks": "Не гидравлический расчет, не сертификация герметичности и прочности.",
+      "counts_toward_target": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "СПУРВ.0243",
+      "category": "fixtures",
+      "status": "planned",
+      "profile_candidate": "orthogonal_inclined_reference_faces_partial_datum_step_fixture",
+      "title": "Опора измерительная с ограниченной базой",
+      "geometry": "Две независимые наклонные плоские грани в взаимно перпендикулярных направлениях, одна ограниченная база на локальном выступе и отдельная ступень, а не плоская трехточечная плита.",
+      "nearest_registered": [
+        {
+          "id": "СПУРВ.0032",
+          "profile": "partial_datum"
+        },
+        {
+          "id": "СПУРВ.0033",
+          "profile": "cz_beam"
+        },
+        {
+          "id": "СПУРВ.0067",
+          "profile": "v_block_relief"
+        },
+        {
+          "id": "СПУРВ.0071",
+          "profile": "inclined_metrology_seat"
+        },
+        {
+          "id": "СПУРВ.0107",
+          "profile": "asymmetric_wedge_two_normal_bores"
+        },
+        {
+          "id": "СПУРВ.0218",
+          "profile": "crossed_separate_v_and_round_bottom_groove_stepped_inspection_rail"
+        }
+      ],
+      "distinctness_hypothesis": "Не одиночная ограниченная база и не V/U-паз: две различные наклонные опорные плоскости, часть выступа отдельно маркируется.",
+      "views": "Два истинных дополнительных нормальных вида, главный вид, полный разрез и адресная рамка допуска формы/ориентации.",
+      "source_topics": [
+        "base",
+        "section",
+        "dimension",
+        "gdt",
+        "roughness"
+      ],
+      "physical_witnesses": "Сопоставить нормали, размеры и адрес ограниченной базы; не смешивать источник буквенного обозначения и геометрию грани; проверить размеренный предел области.",
+      "negative_mutation_plan": "База сопоставлена соседней плоскости; углы поменяны; ограниченный участок заменен всей гранью; рамка допуска на неверной выноске.",
+      "risks": "Допуск на ориентирование как явно авторский учебный, не оценка точности измерительной системы.",
+      "counts_toward_target": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "СПУРВ.0244",
+      "category": "fixtures",
+      "status": "planned",
+      "profile_candidate": "two_sided_conical_bores_intersected_offset_slot_plate",
+      "title": "Плита с двухсторонними коническими отверстиями",
+      "geometry": "Две независимые конические области с противоположных сторон и разными центрами/радиусами; боковой смещенный паз пересекает лишь один из них, второй остается изолированным.",
+      "nearest_registered": [
+        {
+          "id": "СПУРВ.0041",
+          "profile": "back_counterbore"
+        },
+        {
+          "id": "СПУРВ.0045",
+          "profile": "inclined_bores"
+        },
+        {
+          "id": "СПУРВ.0056",
+          "profile": "island_pocket"
+        },
+        {
+          "id": "СПУРВ.0065",
+          "profile": "upright_full_cut"
+        },
+        {
+          "id": "СПУРВ.0215",
+          "profile": "dual_oblique_rounded_slots_nested_step_civilian_inspection_plate"
+        },
+        {
+          "id": "СПУРВ.0225",
+          "profile": "stepped_unequal_keyhole_aperture_tangent_microfillets_enlarged_views"
+        }
+      ],
+      "distinctness_hypothesis": "Не две цековки и не плоский составной проём: истинные конусы разной оси/торца и отдельная избирательная связь с пазом.",
+      "views": "Главный и обратный вид, два действительных разреза через центры, увеличенный переход пересечения.",
+      "source_topics": [
+        "base",
+        "section",
+        "dimension",
+        "gdt",
+        "roughness"
+      ],
+      "physical_witnesses": "Проверить конусные оси, полууглы, глубины по торцам, какая полость соединена с пазом, наружные скругления; не закрывать невидимую область формально.",
+      "negative_mutation_plan": "Оба конуса пересечены или оба закрыты; перепутаны центры; неверный угол/глубина; пропуск фактической грани пересечения.",
+      "risks": "Учебная геометрия, не производственное назначение конического сопряжения.",
+      "counts_toward_target": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "СПУРВ.0245",
+      "category": "housings",
+      "status": "planned",
+      "profile_candidate": "triangular_stepped_chamber_crossed_unequal_ribs_cast_like_housing",
+      "title": "Корпус с многоуровневой трехгранной камерой",
+      "geometry": "Трехгранная ступенчатая несимметричная камера, два разнонаправленных ребра разной высоты и два отдельных плоских пояса обработки; литейноподобная форма.",
+      "nearest_registered": [
+        {
+          "id": "СПУРВ.0076",
+          "profile": "cast_dual_rib_bearing_housing"
+        },
+        {
+          "id": "СПУРВ.0090",
+          "profile": "cast_offset_pocket_rib_housing"
+        },
+        {
+          "id": "СПУРВ.0119",
+          "profile": "asymmetric_oblique_ribbed_radial_cover"
+        },
+        {
+          "id": "СПУРВ.0136",
+          "profile": "communicating_stepped_pockets_offset_bosses_oblique_rib_civilian_cover"
+        },
+        {
+          "id": "СПУРВ.0155",
+          "profile": "asymmetric_support_cover_split_semicircular_seats_inclined_ribbed_wall"
+        },
+        {
+          "id": "СПУРВ.0192",
+          "profile": "double_draft_unequal_longitudinal_rib_offset_pad_blind_bore_support"
+        },
+        {
+          "id": "СПУРВ.0224",
+          "profile": "open_bridge_frame_two_unequal_longitudinal_ribs_disconnected_full_sections"
+        }
+      ],
+      "distinctness_hypothesis": "Не только двойной уклон или раздельные ребра: трехгранная объемная камера со ступенью, ребра разных направлений и плоские пояса.",
+      "views": "Три вида, действительный продольный и поперечный полный разрез; корректное различие продольного/поперечного рассечения ребер.",
+      "source_topics": [
+        "base",
+        "section",
+        "dimension",
+        "gdt",
+        "roughness"
+      ],
+      "physical_witnesses": "Проверить реальные грани камеры, геометрию двух ребер и поясов, состав штриховки за каждой секущей плоскостью; материал/припуск только по источнику.",
+      "negative_mutation_plan": "Камера превращена в прямоугольную; утрата ребра; штриховка вдоль продольного ребра; неверный пояс; присвоен неподтвержденный припуск.",
+      "risks": "Фактический процесс литья, уклоны, усадка и припуски не утверждены.",
+      "counts_toward_target": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "СПУРВ.0246",
+      "category": "assemblies",
+      "status": "planned",
+      "profile_candidate": "lab_cover_fixture_ring_insert_three_fasteners_key_assembly",
+      "title": "Учебный узел крышки с кольцевой вставкой",
+      "geometry": "Два независимых твердых тела корпуса и крышки, кольцевая вставка отдельным компонентом, три авторских крепежных элемента и отдельная установочная шпонка; без назначения герметичного узла.",
+      "nearest_registered": [
+        {
+          "id": "СПУРВ.0074",
+          "profile": "adjustable_support_assembly"
+        },
+        {
+          "id": "СПУРВ.0112",
+          "profile": "asymmetric_bushed_pulley_shaft_assembly"
+        },
+        {
+          "id": "СПУРВ.0121",
+          "profile": "circular_positioning_base_assembly"
+        },
+        {
+          "id": "СПУРВ.0124",
+          "profile": "keyed_dual_bush_sleeve_coupling_assembly"
+        },
+        {
+          "id": "СПУРВ.0154",
+          "profile": "dual_nominal_bushing_jig_plate_assembly"
+        },
+        {
+          "id": "СПУРВ.0227",
+          "profile": "sample_support_fixture_assembly_two_distinct_posts_four_pins"
+        }
+      ],
+      "distinctness_hypothesis": "Различимые роли компонентов, кольцевая вставка между двумя деталями и самостоятельный ключ, не обычное соединение вал-втулка или опора.",
+      "views": "Главный вид, два разреза с допустимыми условностями для крепежа, позиции, отдельная спецификация и ведомость адресов/CSV.",
+      "source_topics": [
+        "base",
+        "assembly",
+        "section",
+        "dimension",
+        "layout"
+      ],
+      "physical_witnesses": "XCAF вхождения и уникальные определения, точная связь позиции к компоненту, количество, номинальное отсутствие недопустимого объемного пересечения; штриховка разных компонентов.",
+      "negative_mutation_plan": "Сдвиг вставки/шпонки; дублирование/пропуск крепежа; неправильная позиция или количество; несогласованная спецификация; ошибочная штриховка.",
+      "risks": "Не герметизирующий/давленческий узел, материал и крепежные стандарты не утверждены.",
+      "counts_toward_target": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "СПУРВ.0247",
+      "category": "assemblies",
+      "status": "planned",
+      "profile_candidate": "civil_mixed_seam_welded_frame_two_distinct_joint_types_assembly",
+      "title": "Учебная рамка с двумя группами сварных соединений",
+      "geometry": "Три или четыре отдельно идентифицированных элемента рамки с двумя разными топологиями соединений, один учебный непрерывный шов и вторая группа адресованных прерывистых швов только при подтвержденном обозначении.",
+      "nearest_registered": [
+        {
+          "id": "СПУРВ.0125",
+          "profile": "welded_fixture_bracket"
+        },
+        {
+          "id": "СПУРВ.0134",
+          "profile": "interleaved_tubular_knuckle_hinge_assembly"
+        },
+        {
+          "id": "СПУРВ.0163",
+          "profile": "removable_hinge_clamp_arm_mixed_ears_assembly"
+        },
+        {
+          "id": "СПУРВ.0227",
+          "profile": "sample_support_fixture_assembly_two_distinct_posts_four_pins"
+        }
+      ],
+      "distinctness_hypothesis": "В отличие от одной схемы сварного кронштейна: две разные топологии швов и отдельная табличная связка условных линий с реальным стыком.",
+      "views": "Главный вид, два реальных разреза, адресные обозначения сварных соединений и отдельная спецификация.",
+      "source_topics": [
+        "base",
+        "weld",
+        "assembly",
+        "section",
+        "layout"
+      ],
+      "physical_witnesses": "Фактические сопряженные поверхности и положение групп швов; если в STEP условная геометрия, честно указать; выноски, стороны, параметры и количество сверять по явным требованиям и актуальной ЕСКД.",
+      "negative_mutation_plan": "Перевернута сторона шва; неверная группа/протяженность; пропущенное условное обозначение; несогласованная спецификация; подмена геометрического стыка.",
+      "risks": "Не назначать режимы сварки, тип шва/контроль качества без источника, не заявлять прочность.",
+      "counts_toward_target": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "СПУРВ.0248",
+      "category": "shafts",
+      "status": "planned",
+      "profile_candidate": "drum_two_nonintersecting_opposed_hand_helical_tracks",
+      "title": "Барабан с двумя винтовыми дорожками",
+      "geometry": "Цельный цилиндрический барабан с двумя раздельными внешними винтовыми пазами разных направлений и шагов, различными осевыми интервалами, без взаимного пересечения.",
+      "nearest_registered": [
+        {
+          "id": "СПУРВ.0093",
+          "profile": "asymmetric_double_groove_pulley"
+        },
+        {
+          "id": "СПУРВ.0122",
+          "profile": "asymmetric_dual_track_toroidal_guide_roller"
+        },
+        {
+          "id": "СПУРВ.0127",
+          "profile": "helical_lubrication_sleeve"
+        },
+        {
+          "id": "СПУРВ.0222",
+          "profile": "asymmetric_cone_torus_conveyor_guide_roller_three_indexed_flats"
+        }
+      ],
+      "distinctness_hypothesis": "Не резьба и не одна внутренняя смазочная винтовая канавка 0127: две раздельные противоположные внешние дорожки.",
+      "views": "Главный вид, действительные сечения по обеим дорожкам, увеличенный нормальный профиль, таблица координат/шага/направления по явной геометрии.",
+      "source_topics": [
+        "base",
+        "section",
+        "dimension",
+        "gdt",
+        "layout"
+      ],
+      "physical_witnesses": "Проверить знаки навивки, шаг, числа оборотов, положение начала/конца и реальное нормальное сечение дорожек; не рисовать символическую резьбу вместо канавок.",
+      "negative_mutation_plan": "Одинаковая рука; неверный шаг; сдвиг осевой границы; пересечение дорожек; резьбовой знак вместо паза; ошибочная глубина/нормаль.",
+      "risks": "Не расчёт передачи, нагрузки, смазки, подачи или технологических операций; тяжелый CAD-профиль, проверять отдельно.",
+      "counts_toward_target": false,
+      "manufacturing_release_allowed": false
+    }
+  ]
+}

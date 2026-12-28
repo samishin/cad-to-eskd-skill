@@ -151,7 +151,28 @@ def check_pdf(path,s,g):
         leader(E((-10,0)),(277,144));leader(E((0,7)),(344,54))
         leader(A((68+8/math.sqrt(2),8/math.sqrt(2))),(232,199))
         leader(A((68+8/math.sqrt(2),-8/math.sqrt(2))),(240,263))
-        leader(F((24,11)),(108,43));leader(A((55.5,9.5)),(181,187))
+        leader(F((24,11)),(108,43))
+        # Depicted chamfer is 2mm on paper, not the unshown <=1mm exception.
+        ca,cb=(175,187),(177,187)
+        assert exact((175,211),(175,185),roughmap),'chamfer first actual endpoint and thin witness'
+        assert exact((177,213),(177,185),roughmap),'chamfer second actual endpoint and thin witness'
+        assert exact((164,187),(222,187),roughmap),'chamfer thin dimension continuation'
+        assert not exact(A((55.5,9.5)),(181,187),thinmap),'obsolete chamfer leader'
+        arrow_at(ca,(1,0));arrow_at(cb,(-1,0))
+        assert exact((175,211),(177,213),thickmap),'actual conical contour in A-A'
+        # Exact physical ink bounds using embedded glyphs, not approximate PDF text boxes.
+        r=[tr for tr in p.get_texttrace() if ''.join(chr(c[0]) for c in tr['chars'])=='1±0,1×45°±0,5°']
+        assert len(r)==1 and eq(r[0]['dir'],(1,0),.003),'chamfer horizontal unique annotation'
+        t=r[0];ft=TTFont(io.BytesIO(doc.extract_font(next(x for x in p.get_fonts() if 'osifont-italic' in x[3])[0])[3]))
+        order=ft.getGlyphOrder();factor=t['size']/U/ft['head'].unitsPerEm
+        ink=[]
+        for c in t['chars']:
+            gl=ft['glyf'][order[c[1]]];x,y=(v/U for v in c[2])
+            ink.append((x+factor*gl.xMin,y-factor*gl.yMax,x+factor*gl.xMax,y-factor*gl.yMin))
+        assert min(k[0] for k in ink)>181 and max(k[2] for k in ink)<222,'chamfer glyphs clear of outside arrows'
+        clearance=187-.11-max(k[3] for k in ink)
+        assert clearance>1.0,'physical chamfer glyph clearance to size line'
+
         for x,y in ((240,263),(108,43)):
             for a,b in (((x-2.5,y-4),(x,y)),((x,y),(x+4.5,y-7.8)),((x+4.5,y-7.8),(x+24,y-7.8))):
                 assert exact(a,b,roughmap),'physical local roughness geometry and stroke'
@@ -179,7 +200,7 @@ def check_pdf(path,s,g):
         void_samples=[frac(66,219,8),frac(387,217,8)]
         assert all(q<.02 for q in void_samples),('actual recess must not be hatched',void_samples)
         return {'actual_HLR_segments':counts,'full_sections':2,'hatch_solid_ink':solid_samples,'hatch_void_ink':void_samples,
-                'table_rows':10,'dimension_lines':3,'symbolic_thread_lines':6,'thread_boundary_segments':6,'symbolic_gap_mm':1.2,'thread_conditional_length_mm':22,'thread_cylindrical_length_mm':21,
+                'table_rows':10,'dimension_lines':4,'chamfer_dimension_paper_span_mm':2,'chamfer_glyph_clearance_mm':clearance,'symbolic_thread_lines':6,'thread_boundary_segments':6,'symbolic_gap_mm':1.2,'thread_conditional_length_mm':22,'thread_cylindrical_length_mm':21,
                 'cap_heights_mm':cap,'general_roughness_not_assigned':True,'release_allowed':False}
 def reject(fn,label):
     try:fn()
@@ -192,10 +213,10 @@ def main():
         tmp=Path(td);sp=tmp/'neg.step';pp=tmp/'neg.pdf'
         for name in ('head_dia','groove1_dia','groove1_shift','groove2_dia','groove2_width','thread_major','thread_cyl_length','thread_boundary','sphere_radius','sphere_center','recess_y_depth','recess_z_depth','recess_y_width','recess_z_length','recess_swap_depth'):
             make_model(sp,name);negatives.append(reject(lambda:check_model(sp),'STEP '+name));print(negatives[-1],flush=True)
-        for name in ('no_hatch','swap_cut','small_label','wrong_label','wrong_length','wrong_thread_pitch','wrong_thread_gap','wrong_thread_extent','missing_thread_line','missing_thread_boundary','missing_axis','wrong_recess_label','wrong_sphere_radius','wrong_sphere_ra','wrong_groove_ra','wrong_chamfer','wrong_groove1','wrong_groove2','wrong_thread_length','wrong_sphere_center','wrong_recess_width','wrong_recess_depth','wrong_thread_field','wrong_tt','unapproved_general_ra','bad_local_scale','bad_local_stroke'):
+        for name in ('no_hatch','swap_cut','small_label','wrong_label','wrong_length','wrong_thread_pitch','wrong_thread_gap','wrong_thread_extent','missing_thread_line','missing_thread_boundary','missing_axis','wrong_recess_label','wrong_sphere_radius','wrong_sphere_ra','wrong_groove_ra','wrong_chamfer','wrong_groove1','wrong_groove2','wrong_thread_length','wrong_sphere_center','wrong_recess_width','wrong_recess_depth','wrong_thread_field','wrong_tt','unapproved_general_ra','bad_local_scale','bad_local_stroke','chamfer_legacy_leader','chamfer_wrong_span','chamfer_wrong_witness','chamfer_missing_witness','chamfer_wrong_stroke','chamfer_wrong_arrow','chamfer_missing_arrow','chamfer_missing_number','chamfer_wrong_text_position','chamfer_wrong_font'):
             render(step,pp,name);negatives.append(reject(lambda:check_pdf(pp,s,g),'PDF '+name));print(negatives[-1],flush=True)
         render(step,pp);assert sha(pp)==sha(pdf),'PDF exact repeat'
-    passport={'designation':R['designation'],'revision':'01','step_sha256':sha(step),'profile_requirements_sha256':REQHASH,'manufacturing_release_allowed':False,'profile':'spherical_tip_adjustment_screw_dual_groove_cross_recess_symbolic_thread','release_blockers':R['release_blockers']+['Организация и подписи не подтверждены. Нативный КОМПАС/CDW не проверен.']}
+    passport={'designation':R['designation'],'revision':'01','step_sha256':sha(step),'pdf_sha256':sha(pdf),'profile_requirements_sha256':REQHASH,'manufacturing_release_allowed':False,'profile':'spherical_tip_adjustment_screw_dual_groove_cross_recess_symbolic_thread','release_blockers':R['release_blockers']+['Организация и подписи не подтверждены. Нативный КОМПАС/CDW не проверен.']}
     (ROOT/'corpus-passport.json').write_text(json.dumps(passport,indent=2,ensure_ascii=False)+'\n')
     report={'status':'pass','step_sha256':sha(step),'pdf_sha256':sha(pdf),'geometry':g,'pdf':p,'negatives':negatives,'negative_count':len(negatives),'exact_repeat':True,'manufacturing_release_allowed':False}
     (ROOT/'report.json').write_text(json.dumps(report,indent=2,ensure_ascii=False)+'\n');print('PASS',len(negatives))

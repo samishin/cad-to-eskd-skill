@@ -16,6 +16,13 @@
       251
     ],
     "addressed_texts": 28,
+    "outer_dimension_offsets_mm": {
+      "chamfer_to_contour": 10,
+      "counterbore_to_contour": 11,
+      "chamfer_to_length": 8,
+      "chamfer_degree_actual_right": 82.35263698699158,
+      "shared_extension_x": 88
+    },
     "hatch_sample_results": {
       "A": {
         "samples_void_material": [
@@ -99,7 +106,7 @@
     {
       "case": "PDF wrong_chamfer",
       "rejected": true,
-      "reason": "('addressed text', '1×45°', (83, 29.5))"
+      "reason": "('addressed text', '1×45°', (77, 27.5))"
     },
     {
       "case": "PDF missing_cut_mark",
@@ -135,12 +142,22 @@
       "case": "PDF old_tt",
       "rejected": true,
       "reason": "TT within stamp width"
+    },
+    {
+      "case": "PDF old_chamfer_offset",
+      "rejected": true,
+      "reason": "chamfer dimension offset 10 mm"
+    },
+    {
+      "case": "PDF old_counter_offset",
+      "rejected": true,
+      "reason": "two hole diameter continuations"
     }
   ],
-  "negative_count": 19,
+  "negative_count": 21,
   "exact_pdf_repeat": true,
   "step_sha256": "f09bec7b538af93cd06e71d9ae186f30b9867024429365aedeceefecee8e6ec1",
-  "pdf_sha256": "aecabf268fc3a49a2b60c86e5c914d990cc9965121955e9f9a9b413c0b44901d",
+  "pdf_sha256": "3ad251709a6524757ba691d85fc793d42e6fbeeab1a1cb48edb4a5eed4f4151c",
   "requirements_sha256": "c376f7ee4e6b0d14c90072b5e92ea0521c09ed9d32d4ee177ae1070549600c2f",
   "manufacturing_release_allowed": false
 }
