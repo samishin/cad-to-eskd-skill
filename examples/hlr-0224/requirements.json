@@ -1,0 +1,16 @@
+{
+ "schema":1,"designation":"СПУРВ.0224","name":"Рамка измерительная","material":"Сталь 45 ГОСТ 1050-2013","revision":"01",
+ "authority":"Авторское гражданское учебное задание: номиналы CAD; отклонения и Ra назначены отдельно только для примера; не утверждённая КД.","manufacturing_release_allowed":false,
+ "frame":{"length":120,"width":82,"base_height":12,"left_bridge_width":14,"right_bridge_width":14,"near_rail_width":14,"far_rail_width":16,"overall_deviation_mm":0.2,"rail_bridge_deviation_mm":0.1},
+ "ribs":[{"id":"Р1","axis":"X","center_y":7,"width":4,"height_above_base":18,"x_vertices":[22,40,68,92],"deviation_mm":0.1},
+         {"id":"Р2","axis":"X","center_y":74,"width":6,"height_above_base":12,"x_vertices":[30,48,80,100],"deviation_mm":0.1}],
+ "rib_centers_defined_by_rail_midplanes":true,
+ "holes":[{"id":"О1","x":7,"y":28,"through_diameter":8,"deviation_mm":0.1},
+          {"id":"О2","x":113,"y":52,"through_diameter":8,"counterbore_diameter":12,"counterbore_depth":4,"deviation_mm":0.1}],
+ "local_Ra":{"frame_bottom":3.2,"upper_base_plane":1.6,"both_hole_cylinders":3.2,"counterbore_floor":1.6},"general_Ra":6.3,"general_scope":"Все прочие поверхности, кроме явно названных плоскостей и стенок отверстий.",
+ "section_planes":{"A":{"axis":"Y","coordinate":7,"observer":1,"longitudinal_rib":"Р1","hatch_rib":false},
+                   "B":{"axis":"X","coordinate":60,"observer":-1,"expected_independent_parts":2,"hatch_both_ribs":true},
+                   "C":{"axis":"Y","coordinate":74,"observer":-1,"longitudinal_rib":"Р2","hatch_rib":false},
+                   "D":{"axis":"Y","coordinate":52,"observer":-1,"expected_independent_parts":3}},
+ "organization_confirmed":false,"mass_confirmed":false,"no_load_or_process_claim":true
+}

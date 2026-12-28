@@ -1,0 +1,55 @@
+{
+  "status": "confirmed_nominal_geometry_only",
+  "source_image_sha256": "0b8309993a8bc7a81075babf3348953b2385e33883c093ce580c8628d968808f",
+  "observations_sha256": "cb26fa95a25edb19b4beb9bc42128b03ab20201d1163b4c1fd01ddea8b54346b",
+  "nominals_mm": {
+    "length": "80",
+    "width": "50",
+    "thickness": "8",
+    "diameter": "12",
+    "x": "30",
+    "y": "22"
+  },
+  "proposed_geometry_contract": {
+    "family": "rectangular_plate_one_round_hole",
+    "units": "mm",
+    "top_view": true,
+    "hole_count": 1,
+    "hole_termination": "through",
+    "hole_axis": "normal_to_plate",
+    "origin": "bottom_left_top_view",
+    "x_direction": "right",
+    "y_direction": "up",
+    "edge_geometry": "square_no_chamfers_no_rounds",
+    "other_features": "none_confirmed"
+  },
+  "unassigned": {
+    "material": null,
+    "tolerances": null,
+    "roughness": null,
+    "heat_treatment": null,
+    "manufacturing_process": null
+  },
+  "geometry_requires_confirmation": false,
+  "manufacturing_release_allowed": false,
+  "pixel_scale_inference_used": false,
+  "confirmation_sha256": "5f972641eb0223645c59c27218992713bf9fb43ed5b543e2c99a33c54be18313",
+  "reviewer_claim": "synthetic test fixture, NOT user",
+  "approval_is_local_claim_not_authenticated": true,
+  "step_sha256": "2363a6e67f182665cdd96c93bae197ed5ef8a0d874b1be9341f482a9b002105f",
+  "step_roundtrip": {
+    "one_valid_solid": true,
+    "face_count": 7,
+    "cylinder_diameter_mm": 12.0,
+    "hole_center_xy_mm": [
+      30.0,
+      22.0
+    ],
+    "hole_extent_z_mm": [
+      0.0,
+      8.0
+    ],
+    "volume_mm3": 31095.22131576616,
+    "analytic_volume_mm3": 31095.22131576614
+  }
+}

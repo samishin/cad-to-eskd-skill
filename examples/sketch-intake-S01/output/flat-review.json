@@ -1,0 +1,36 @@
+{
+  "status": "requires_explicit_confirmation",
+  "source_image_sha256": "0b8309993a8bc7a81075babf3348953b2385e33883c093ce580c8628d968808f",
+  "observations_sha256": "cb26fa95a25edb19b4beb9bc42128b03ab20201d1163b4c1fd01ddea8b54346b",
+  "nominals_mm": {
+    "length": "80",
+    "width": "50",
+    "thickness": "8",
+    "diameter": "12",
+    "x": "30",
+    "y": "22"
+  },
+  "proposed_geometry_contract": {
+    "family": "rectangular_plate_one_round_hole",
+    "units": "mm",
+    "top_view": true,
+    "hole_count": 1,
+    "hole_termination": "through",
+    "hole_axis": "normal_to_plate",
+    "origin": "bottom_left_top_view",
+    "x_direction": "right",
+    "y_direction": "up",
+    "edge_geometry": "square_no_chamfers_no_rounds",
+    "other_features": "none_confirmed"
+  },
+  "unassigned": {
+    "material": null,
+    "tolerances": null,
+    "roughness": null,
+    "heat_treatment": null,
+    "manufacturing_process": null
+  },
+  "geometry_requires_confirmation": true,
+  "manufacturing_release_allowed": false,
+  "pixel_scale_inference_used": false
+}

@@ -1,0 +1,214 @@
+{
+  "positive_cases": 2,
+  "negatives_rejected": 41,
+  "negatives": [
+    {
+      "case": "invalid raw text type",
+      "result": "rejected",
+      "reason": "empty or invalid transcription"
+    },
+    {
+      "case": "invalid field type",
+      "result": "rejected",
+      "reason": "unsupported feature/field"
+    },
+    {
+      "case": "missing thickness",
+      "result": "rejected",
+      "reason": "missing explicit evidence: thickness"
+    },
+    {
+      "case": "missing hole axis evidence",
+      "result": "rejected",
+      "reason": "missing explicit evidence: through"
+    },
+    {
+      "case": "missing datum",
+      "result": "rejected",
+      "reason": "missing explicit evidence: datum"
+    },
+    {
+      "case": "missing edge statement",
+      "result": "rejected",
+      "reason": "missing explicit evidence: edge"
+    },
+    {
+      "case": "unreadable width",
+      "result": "rejected",
+      "reason": "ambiguous or missing width"
+    },
+    {
+      "case": "pixel-derived source",
+      "result": "rejected",
+      "reason": "source must not be pixel-derived"
+    },
+    {
+      "case": "pixel scale field",
+      "result": "rejected",
+      "reason": "unknown/missing intake fields (including pixel scale inference)"
+    },
+    {
+      "case": "forged bbox",
+      "result": "rejected",
+      "reason": "crop outside exact image"
+    },
+    {
+      "case": "duplicate crop distinct dimension",
+      "result": "rejected",
+      "reason": "same pixel evidence reused for distinct fields"
+    },
+    {
+      "case": "conflicting repeated nominal",
+      "result": "rejected",
+      "reason": "conflicting observations for length"
+    },
+    {
+      "case": "nominal/raw text mismatch",
+      "result": "rejected",
+      "reason": "raw transcription vs nominal conflict length"
+    },
+    {
+      "case": "diameter prefix absent",
+      "result": "rejected",
+      "reason": "explicit diameter notation required"
+    },
+    {
+      "case": "thickness prefix absent",
+      "result": "rejected",
+      "reason": "explicit thickness notation required"
+    },
+    {
+      "case": "negative nominal",
+      "result": "rejected",
+      "reason": "explicit decimal string in mm required"
+    },
+    {
+      "case": "nonfinite nominal",
+      "result": "rejected",
+      "reason": "explicit decimal string in mm required"
+    },
+    {
+      "case": "hole intersects edge",
+      "result": "rejected",
+      "reason": "round hole intersects/touches nominal plate perimeter"
+    },
+    {
+      "case": "hole tangent edge",
+      "result": "rejected",
+      "reason": "round hole intersects/touches nominal plate perimeter"
+    },
+    {
+      "case": "other hidden feature unsupported",
+      "result": "rejected",
+      "reason": "unsupported feature/field"
+    },
+    {
+      "case": "fake image dimensions",
+      "result": "rejected",
+      "reason": "pixel size mismatch"
+    },
+    {
+      "case": "guessed material",
+      "result": "rejected",
+      "reason": "unknown/missing intake fields (including pixel scale inference)"
+    },
+    {
+      "case": "image substitution",
+      "result": "rejected",
+      "reason": "photo hash mismatch"
+    },
+    {
+      "case": "no explicit affirmation",
+      "result": "rejected",
+      "reason": "explicit reviewer confirmation required"
+    },
+    {
+      "case": "review digest tamper",
+      "result": "rejected",
+      "reason": "stale/wrong review confirmation"
+    },
+    {
+      "case": "nominal approval mismatch",
+      "result": "rejected",
+      "reason": "nominals changed; re-review evidence"
+    },
+    {
+      "case": "blind hole unknown",
+      "result": "rejected",
+      "reason": "unconfirmed/unsupported geometry: ask, do not infer"
+    },
+    {
+      "case": "additional unseen hole",
+      "result": "rejected",
+      "reason": "unconfirmed/unsupported geometry: ask, do not infer"
+    },
+    {
+      "case": "edge chamfer unknown",
+      "result": "rejected",
+      "reason": "unconfirmed/unsupported geometry: ask, do not infer"
+    },
+    {
+      "case": "geometry other features unknown",
+      "result": "rejected",
+      "reason": "unconfirmed/unsupported geometry: ask, do not infer"
+    },
+    {
+      "case": "hole axis unknown",
+      "result": "rejected",
+      "reason": "unconfirmed/unsupported geometry: ask, do not infer"
+    },
+    {
+      "case": "mirrored axes",
+      "result": "rejected",
+      "reason": "unconfirmed/unsupported geometry: ask, do not infer"
+    },
+    {
+      "case": "units inconsistent",
+      "result": "rejected",
+      "reason": "unconfirmed/unsupported geometry: ask, do not infer"
+    },
+    {
+      "case": "missing reviewer",
+      "result": "rejected",
+      "reason": "explicit reviewer confirmation required"
+    },
+    {
+      "case": "unauthorized manufacturing",
+      "result": "rejected",
+      "reason": "no manufacturing release"
+    },
+    {
+      "case": "smuggled Ra",
+      "result": "rejected",
+      "reason": "confirmation schema"
+    },
+    {
+      "case": "simulated approval presented as real",
+      "result": "rejected",
+      "reason": "synthetic fixture not a user approval"
+    },
+    {
+      "case": "synthetic fixture without explicit fixture switch",
+      "result": "rejected",
+      "reason": "synthetic fixture not a user approval"
+    },
+    {
+      "case": "no exported STEP without approval",
+      "result": "rejected",
+      "reason": "explicit reviewer confirmation required"
+    },
+    {
+      "case": "round-trip wrong hole coordinate",
+      "result": "rejected",
+      "reason": "hole size/offset/axis"
+    },
+    {
+      "case": "round-trip wrong hole diameter",
+      "result": "rejected",
+      "reason": "hole size/offset/axis"
+    }
+  ],
+  "same_nominal_geometry_despite_photo_perspective": true,
+  "ocr_executed": false,
+  "production_release_allowed": false
+}

@@ -1,0 +1,28 @@
+{
+  "purpose": "synthetic_fixture_only",
+  "review_sha256": "8028d0c0e19ec6292b14e26f3ec063919124737e81851f03b0b618c30dddb6ec",
+  "nominals_mm": {
+    "length": "80",
+    "width": "50",
+    "thickness": "8",
+    "diameter": "12",
+    "x": "30",
+    "y": "22"
+  },
+  "geometry_contract": {
+    "family": "rectangular_plate_one_round_hole",
+    "units": "mm",
+    "top_view": true,
+    "hole_count": 1,
+    "hole_termination": "through",
+    "hole_axis": "normal_to_plate",
+    "origin": "bottom_left_top_view",
+    "x_direction": "right",
+    "y_direction": "up",
+    "edge_geometry": "square_no_chamfers_no_rounds",
+    "other_features": "none_confirmed"
+  },
+  "explicit_reviewed_by": "synthetic test fixture, NOT user",
+  "affirm_all_visible_labels_and_hidden_geometry": true,
+  "manufacturing_release_allowed": false
+}

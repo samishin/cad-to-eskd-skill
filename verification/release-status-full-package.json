@@ -1001,6 +1001,11 @@
       "id": "СПУРВ.0223",
       "code": "EMPTY_9",
       "detail": "Required graph empty in expected cell"
+    },
+    {
+      "id": "СПУРВ.0224",
+      "code": "EMPTY_9",
+      "detail": "Required graph empty in expected cell"
     }
   ],
   "unknown_manufacturing_requisites": [
@@ -1012,17 +1017,17 @@
   "errors": [],
   "registry": {
     "status": "CURRENT_BYTES",
-    "registered_count": 193,
-    "registry_sha256": "c95858ba75f0e2edde522c476a1512d5e8263a951b50807e2eca277e16304973",
-    "input_snapshot_sha256": "7bad4e9cbbe6b7d179711ebdb85959852f304314cbdcc55d5e369db9943847b3",
-    "files_checked": 773
+    "registered_count": 194,
+    "registry_sha256": "d519f0fbbbd54ba780f5de9c5b20bcc0261a1a121c1fa7a9acbb3c87b641addd",
+    "input_snapshot_sha256": "1552bd34e71589d28c5643d8ab9d6853c66dad4dc44abd65291e0b23bfe76f54",
+    "files_checked": 777
   },
   "corpus": {
     "status": "CURRENT_ALL_PASSED",
-    "registered_count": 193,
-    "verified_training_sheets": 193,
+    "registered_count": 194,
+    "verified_training_sheets": 194,
     "target": 500,
-    "report_sha256": "107e7c23520e7ab6faf4ff9aaea20722935288a2188caadc042b7e1fc4c3b109",
+    "report_sha256": "ad8042890c331619413688f7f2a0f8ecc76f95cb00a5258b7a43ed601cafd7ca",
     "blocked_profiles": [],
     "text_flags": {},
     "text_flag_count": 0,
@@ -1030,23 +1035,23 @@
     "input_binding_unknown_ids": [],
     "parallel_snapshot_current": true,
     "complete_normative_review": false,
-    "reported_profile_pass_count": 193,
-    "matched_pdf_profile_pass_count": 193,
+    "reported_profile_pass_count": 194,
+    "matched_pdf_profile_pass_count": 194,
     "input_binding_status": "CURRENT_PARALLEL_SNAPSHOT",
-    "remaining_to_target": 307
+    "remaining_to_target": 306
   },
   "stamp_screen": {
     "status": "CURRENT_SCREEN_ONLY",
-    "sha256": "69822a8ab41ec25a74431dac5aad6058acf31112b352ddaa31e666eae4a532f2",
-    "error_count": 192,
-    "review_count": 339,
+    "sha256": "fbebd8d66a7068abacc8c0b254de10bc06feadb86c4380ceb63ebafca080e538",
+    "error_count": 193,
+    "review_count": 341,
     "confirmed_blockers_by_code": {
-      "EMPTY_9": 192
+      "EMPTY_9": 193
     },
     "unknown_or_review_by_code": {
       "MATERIAL_AUTHORITY_UNKNOWN": 40,
-      "RELEASE_REQUISITES_UNVERIFIED": 193,
-      "MASS_CONTEXT_UNKNOWN": 100,
+      "RELEASE_REQUISITES_UNVERIFIED": 194,
+      "MASS_CONTEXT_UNKNOWN": 101,
       "GRID_MISSING": 1,
       "LEGACY_MATERIAL_PRESENT": 1,
       "EMPTY_8": 1,
@@ -2012,6 +2017,11 @@
       },
       {
         "id": "СПУРВ.0223",
+        "code": "EMPTY_9",
+        "detail": "Required graph empty in expected cell"
+      },
+      {
+        "id": "СПУРВ.0224",
         "code": "EMPTY_9",
         "detail": "Required graph empty in expected cell"
       }
@@ -3722,6 +3732,16 @@
         "id": "СПУРВ.0223",
         "code": "MASS_CONTEXT_UNKNOWN",
         "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+      },
+      {
+        "id": "СПУРВ.0224",
+        "code": "RELEASE_REQUISITES_UNVERIFIED",
+        "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+      },
+      {
+        "id": "СПУРВ.0224",
+        "code": "MASS_CONTEXT_UNKNOWN",
+        "detail": "Empty mass: stage/exception/context must be verified, do not impute"
       }
     ],
     "release_checked": false
@@ -3886,23 +3906,23 @@
       "UNKNOWN_NO_PRINTED_RA_CANDIDATE": 75,
       "REVIEW_AMBIGUOUS_GENERAL_SYMBOL": 7,
       "REVIEW_LOCAL_WITNESS_NOT_IDENTIFIED": 14,
-      "WITNESS_SHARED_STYLE_RATIO": 60,
+      "WITNESS_SHARED_STYLE_RATIO": 61,
       "REVIEW_GENERAL_OR_BRACKET_RATIO": 36,
       "REVIEW_PROCESS_SPECIFIC_SYMBOL": 1
     },
     "review_count": 58,
     "unknown_count": 75,
-    "pdf_count": 193,
-    "report_sha256": "2f988133df5dbf0b6c5e49ffcd7277372eec2064cd855475b599a9a253c48704",
+    "pdf_count": 194,
+    "report_sha256": "da0f567fbc9f36a94e993341664b66f3067b86c1a19dfe7ad7959868f1c8eb29",
     "scope": "paper-space screen, not proof of general finish authority or normative acceptance",
     "manufacturing_release_allowed": false
   },
   "diversity_screen": {
     "status": "CURRENT_SCREEN_ONLY",
-    "observed": 193,
+    "observed": 194,
     "unknown": 0,
     "candidate_pairs": [],
-    "report_sha256": "e0554af079b1794393b4e721b5cffd204caa829c07d904ab3a48fb98c0309d6d",
+    "report_sha256": "a03b6ca62fd3150f1b1de329ab4994361dc655acd7d8e148b6033cbaa70e9881",
     "scope": "near-duplicate intrinsic signature screen, not proof of distinct functional designs; review candidates and unknown separately",
     "manufacturing_release_allowed": false
   },

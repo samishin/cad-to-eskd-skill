@@ -1,12 +1,12 @@
 {
-  "total": 193,
+  "total": 194,
   "errors": {
-    "EMPTY_9": 192
+    "EMPTY_9": 193
   },
   "review": {
     "MATERIAL_AUTHORITY_UNKNOWN": 40,
-    "RELEASE_REQUISITES_UNVERIFIED": 193,
-    "MASS_CONTEXT_UNKNOWN": 100,
+    "RELEASE_REQUISITES_UNVERIFIED": 194,
+    "MASS_CONTEXT_UNKNOWN": 101,
     "GRID_MISSING": 1,
     "LEGACY_MATERIAL_PRESENT": 1,
     "EMPTY_8": 1,
@@ -21057,6 +21057,116 @@
       "id": "СПУРВ.0223",
       "pdf": "examples/hlr-0223/SPURV-0223.pdf",
       "sha256": "520f76821e186c17843fb4dcc5826268c30928ebae2ecfb5c1b26b40a81352d3",
+      "registry_pdf_match": true
+    },
+    {
+      "page_mm": [
+        841.0,
+        594.0
+      ],
+      "grid": {
+        "top": 1.0,
+        "bottom": 1.0,
+        "left": 1.0,
+        "right": 1.0,
+        "left_main": 1.0,
+        "designation_base": 1.0,
+        "name_base": 1.0,
+        "name_right": 1.0,
+        "labels_base": 1.0,
+        "scale_base": 1.0,
+        "sheet_divider": 1.0,
+        "mass_left": 1.0,
+        "mass_right": 1.0,
+        "litera1": 1.0,
+        "litera2": 1.0,
+        "left_row_5": 1.0,
+        "left_row_10": 1.0,
+        "left_row_15": 1.0,
+        "left_row_20": 1.0,
+        "left_row_25": 1.0,
+        "left_row_30": 1.0,
+        "left_row_35": 1.0,
+        "left_row_40": 1.0,
+        "left_row_45": 1.0,
+        "left_row_50": 1.0,
+        "left_col_17": 1.0,
+        "left_col_40": 1.0,
+        "left_col_55": 1.0,
+        "change_divider": 1.0
+      },
+      "legacy_text": null,
+      "org_divider_vector_coverage": 0.0,
+      "org_divider_render_coverage": 0,
+      "cells": {
+        "1": "Рамка измерительная",
+        "2": "СПУРВ.0224",
+        "3": "Сталь 45 ГОСТ 1050-2013",
+        "4": "",
+        "5": "",
+        "6": "2:1",
+        "7": "Лист 1",
+        "8": "Листов 1",
+        "9": "",
+        "35": "01",
+        "10dev": "Разраб.",
+        "10norm": "Н. контр.",
+        "11dev": "",
+        "11norm": "",
+        "12dev": "",
+        "12norm": "",
+        "13dev": "",
+        "13norm": ""
+      },
+      "scale_glyph_witness": {
+        "state": "selected_visible_glyphs",
+        "samples": [
+          {
+            "char": "2",
+            "dark_pixels": 233
+          },
+          {
+            "char": ":",
+            "dark_pixels": 99
+          },
+          {
+            "char": "1",
+            "dark_pixels": 181
+          }
+        ],
+        "scope": "selected local raster presence, not semantic or physical scale conformity"
+      },
+      "errors": [
+        {
+          "code": "EMPTY_9",
+          "detail": "Required graph empty in expected cell"
+        }
+      ],
+      "review": [
+        {
+          "code": "RELEASE_REQUISITES_UNVERIFIED",
+          "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+        },
+        {
+          "code": "MASS_CONTEXT_UNKNOWN",
+          "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+        }
+      ],
+      "release_checked": false,
+      "authority": {
+        "designation": "СПУРВ.0224",
+        "material": "Сталь 45 ГОСТ 1050-2013",
+        "assembly": false,
+        "scale": null,
+        "name": "Рамка измерительная",
+        "sources": [
+          "examples/hlr-0224/corpus-passport.json",
+          "examples/hlr-0224/requirements.json"
+        ]
+      },
+      "id": "СПУРВ.0224",
+      "pdf": "examples/hlr-0224/SPURV-0224.pdf",
+      "sha256": "0c711e9d0158387047699cdb7327093df2f86af527f8acba3fac0383a192993b",
       "registry_pdf_match": true
     }
   ]
