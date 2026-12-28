@@ -67,7 +67,7 @@ def check_pdf(path,s,geo=None):
    if size is not None:assert abs(h-size)<.015,('physical nominal size',t,h,size)
    pix=p.get_pixmap(matrix=fitz.Matrix(3,3),clip=fitz.Rect(*[v*U for v in b]),colorspace=fitz.csGRAY,alpha=False);assert any(i<145 for i in pix.samples),'missing visible label'
    return h
-  ms=[('78±0,2',123,28),('18±0,1',63,46),('24±0,1',105,46),('⌀28±0,1',47.5,62),('⌀24±0,1',193.5,62),('1±0,1×45°',49.5,145),('1±0,1×45°',223.5,144),('Ra 3,2',122,141),('Ra 1,6',173,147),('4±0,1',462.5,57),('49±0,1',396.25,167),('⌀20±0,1',487,65),('20±0,1',505,153),('5±0,1',523.75,46),('⌀10±0,1',489,108),('⌀16±0,1',560,132),('32±0,1',274,279),('30±0,1',325,224.5),('10±0,1',217,249.5),('О',279,232),('О',458,233),('Ra 6,3',537,17)]
+  ms=[('78±0,2',123,28),('18±0,1',63,46),('24±0,1',105,46),('⌀28±0,1',69.5,62),('⌀24±0,1',193.5,62),('1±0,1×45°',49.5,145),('1±0,1×45°',223.5,144),('Ra 3,2',122,141),('Ra 1,6',173,147),('4±0,1',462.5,57),('49±0,1',396.25,167),('⌀20±0,1',487,65),('20±0,1',505,153),('5±0,1',523.75,46),('⌀10±0,1',489,108),('⌀16±0,1',560,132),('32±0,1',274,279),('30±0,1',325,224.5),('10±0,1',217,249.5),('О',279,232),('О',458,233),('Ra 6,3',537,17)]
   for t,x,y in ms:mark(t,x,y,3.5)
   heights=[];glyphs=font['glyf'];cmap=font.getBestCmap();units=font['head'].unitsPerEm
   for t,x,y in [('А-А',425,35),('Б-Б',267,175),('В',447,175),('А',35,247),('А',208,247),('Б',117,190),('Б',117,278),('В',226,104)]:
@@ -97,6 +97,37 @@ def check_pdf(path,s,geo=None):
   for x,y0,y1 in [(492,95.5,120.5),(328,187,262),(220,237,262)]:assert exact((x,y0),(x,y1),thin);arrow((x,y0),(0,-1));arrow((x,y1),(0,1))
   leads=[(F((8,14)),(60,64)),(F((66,12)),(179,64)),(F((.5,-13.5)),(34,147)),(F((77.5,-11.5)),(207,146)),(F((30,-10)),(111,145)),(F((65,-12)),(163,151)),(A((51,10)),(475,67)),(A((75,-8)),(547,134))]
   for a,b in leads:assert exact(a,b,thin),('leader',a,b);arrow(a,(a[0]-b[0],a[1]-b[1]))
+  # Left diameter text must be on the new shelf between the two
+  # length extension lines; preserve the arrow and both actual extensions.
+  assert exact((60,64),(79,64),thin) and exact((45,84),(45,28),thin) and exact((81,70),(81,46),thin),'left diameter shelf/length extensions'
+  lb=next(b for t,b,h in traces if t=='⌀28±0,1')
+  assert lb[0]>45+.3 and lb[2]<81-.3,'left diameter text on extension'
+  # Independent vector witness: PDF glyph field and exact retention of
+  # the original centreline phase outside narrow local exclusions.
+  from centerlines import center_segments
+  specs=[('⌀10±0,1',108,True,(328,108),(535,108),[(335,108),(530,108)]),
+         ('32±0,1',274,False,(274,183),(274,291),[(274,237)])]
+  axis_report=[]
+  for label,c,horiz,pa,pb,anchors in specs:
+   b=next(b for t,b,h in traces if t==label)
+   k=0 if horiz else 1;j=1-k
+   lo,hi=b[k]-.20,b[k+2]+.20
+   spans=[]
+   for dr in p.get_drawings():
+    if abs((dr.get('width') or 0)/U-.2)>.009:continue
+    for it in dr['items']:
+     if it[0]!='l':continue
+     a0,b0=[(v.x/U,v.y/U) for v in it[1:]]
+     if max(abs(a0[j]-c),abs(b0[j]-c))<.035 and min(a0[k],b0[k])>=pa[k]-.035 and max(a0[k],b0[k])<=pb[k]+.035:
+      spans.append(tuple(sorted((a0[k],b0[k]))))
+   assert spans and all(min(hi,y)-max(lo,x)<.02 for x,y in spans),('axis intersects dimension label',label)
+   src=[(a[k],b[k]) for a,b in center_segments(pa,pb,anchors=anchors)]
+   covered=lambda x,iv:any(a-.015<=x<=b+.015 for a,b in iv)
+   for i in range(round((pb[k]-pa[k])*50)+1):
+    x=pa[k]+i*.02
+    if lo-.22<=x<=hi+.22:continue
+    assert covered(x,spans)==covered(x,src),('axis extra gap/phase shift',label,x)
+   axis_report.append((label,sorted(spans)))
   for aa,bb in zip(TRI,TRI[1:]+TRI[:1]):
    l,r=B(aa),B(bb)
    assert sum(math.dist(l,x)<.06 and math.dist(r,y)<.06 or math.dist(l,y)<.06 and math.dist(r,x)<.06 for x,y in thick)==1,'removed section boundary duplicated/missing'
@@ -133,7 +164,7 @@ def check_pdf(path,s,geo=None):
   crosses=[check_cross(p,pt) for pt in [B((0,0)),G((0,0))]];assert all(check_raster_cross(p,v['center_mm']) for v in crosses)
   assert not p.get_text(clip=fitz.Rect(539.5*U,400.5*U,588.5*U,414.5*U)).strip(),'graph9 empty'
   assert not any(abs(a[0]-b[0])<.06 and 539.1<a[0]<588.9 and max(a[1],b[1])>400.1 and min(a[1],b[1])<414.9 for a,b in thin),'graph9 extra divider'
-  return {'true_HLR_samples':[len(zz) for zz in allpts],'leader_addresses':len(leads),'actual_heading_outline_heights_mm':heights,'dimension_cap_mm':3.5,'end_circle_stations':len(errs),'max_circle_paper_deviation_mm':max(errs),'removed_sections_only':True,'centre_crosses':2,'roughness_witness':rough,'stamp':stamp}
+  return {'true_HLR_samples':[len(zz) for zz in allpts],'leader_addresses':len(leads),'actual_heading_outline_heights_mm':heights,'dimension_cap_mm':3.5,'end_circle_stations':len(errs),'max_circle_paper_deviation_mm':max(errs),'removed_sections_only':True,'centre_crosses':2,'axis_dimension_fields':axis_report,'roughness_witness':rough,'stamp':stamp}
 def reject(fn,label):
  try:fn()
  except (AssertionError,ValueError) as e:return (label,str(e)[:200])
@@ -144,7 +175,7 @@ def main():
   qq=Path(td)
   for label in ('length','left_diameter','left_length','triangle_length','right_diameter','chamfer_left','chamfer_right','tri_width','tri_height','tri_shift','tri_flip','tri_tip','groove_x_start','groove_width','groove_diameter','blind_diameter','blind_depth','blind_counterbore_diameter','blind_counterbore_depth','bore_offset','bore_other_end'):
    p=qq/(label+'.step');m=model(p,label);volumes[label]=m.Volume()-g['default_volume_mm3'];neg.append(reject(lambda:check_model(p),'STEP:'+label))
-  for label in ('wrong_B','length_dim','left_length','tri_length','left_d','right_d','chamfer_left','chamfer_right','tri_ra','cyl_ra','reverse_A','groove_width','groove_x','groove_d','blind_depth','cb_depth','blind_d','cb_d','tri_width','tri_height','tri_base','general_unscaled','bracket_oversized','omit_A_hatch','omit_B_hatch','B_full_view','duplicate_axis','scale3_A','scale_label'):
+  for label in ('wrong_B','length_dim','left_length','tri_length','left_d','right_d','chamfer_left','chamfer_right','tri_ra','cyl_ra','reverse_A','groove_width','groove_x','groove_d','blind_depth','cb_depth','blind_d','cb_d','tri_width','tri_height','tri_base','general_unscaled','bracket_oversized','omit_A_hatch','omit_B_hatch','B_full_view','duplicate_axis','scale3_A','scale_label','left_d_overlap','bore_axis_overlap','bore_axis_excess','tri_axis_overlap','tri_axis_excess'):
    p=qq/(label+'.pdf');render(step,p,label);neg.append(reject(lambda:check_pdf(p,s,g),'PDF:'+label))
   for label,box in [('masked_dimension',(267,276,280,281)),('fake_org',None),('fake_divider',None),('masked_bore_circle',(462,231,468,244))]:
    p=qq/(label+'.pdf')
