@@ -1,0 +1,124 @@
+{
+  "pdf_sha256": "cc46ad184a36e83d765ab60e7e2a6c82d6a16bd85cadfe6a63131af6ff0ebb67",
+  "step_sha256": "698eed316261d9ab3116df7b2f60c42e0249a1f8ecc5261705ed8c4a08f90804",
+  "requirements_sha256": "ea826fe0c0c8e20024456a5dc7475fb142b7757e59edcca9e4e0e2c7631903cc",
+  "audit": "recovered_educational_actual_cad_pdf_and_linked_replay",
+  "shape_signature": "civil_tapered_longitudinal_multitooth_profile_two_station_same_phase_fixed_nominal_01",
+  "evidence": {
+    "geometry": {
+      "faces": 36,
+      "analytic_volume_mm3": 145689.48483116404,
+      "imported_volume_mm3": 145689.48483117195,
+      "actual_tapered_planar_walls": 30,
+      "actual_end_vertices": 60,
+      "actual_cylinder_addresses": 2,
+      "actual_station_segments": 60,
+      "actual_station_features": [
+        {
+          "z_mm": 15,
+          "tip_radius_mm": 22.0,
+          "root_radius_mm": 27.5,
+          "tooth_centers_deg": [
+            14.999999999998863,
+            75.00000000000114,
+            134.99999999999352,
+            195.0000000000026,
+            254.99999999999744,
+            315.0000000000065
+          ]
+        },
+        {
+          "z_mm": 33,
+          "tip_radius_mm": 18.0,
+          "root_radius_mm": 22.5,
+          "tooth_centers_deg": [
+            14.99999999999443,
+            75.00000000000557,
+            134.99999999999204,
+            194.99999999999898,
+            255.00000000000102,
+            315.00000000000796
+          ]
+        }
+      ],
+      "material_void_probes": 3479
+    },
+    "pdf": {
+      "native_vector_segments": [
+        804,
+        1166,
+        390,
+        1166,
+        1166
+      ],
+      "raster_native_segments": 4692,
+      "hatch_witnesses": [
+        23,
+        26,
+        33
+      ],
+      "void_witnesses": [
+        5,
+        5,
+        4
+      ],
+      "addressed_Ra": 4,
+      "dimension_and_section_text_count": 17,
+      "table_cells": 42,
+      "paper_mode_thin_mm": 0.3,
+      "auxiliary": {
+        "cells": 7,
+        "upper_mm": [
+          302.00017700195303,
+          422.00017700195303
+        ],
+        "lower_mm": [
+          444.00017700195303,
+          589.000177001953
+        ],
+        "gap_mm": 22,
+        "field26_designation": "СПУРВ.0264",
+        "rotation_deg": 180,
+        "glyph_dark_pixels": [
+          1003,
+          1350,
+          1290,
+          1381,
+          2172,
+          281,
+          1268,
+          1355,
+          1765,
+          1211
+        ]
+      }
+    },
+    "auxiliary_gate": {
+      "status": "CHECKED_SELECTED_GRAPH19_26",
+      "paper_mm": [
+        841,
+        594
+      ],
+      "full_designation": "СПУРВ.0264",
+      "graph26_direction": [
+        -1,
+        0
+      ],
+      "field26_width_mode": "digital",
+      "register_cells": 7,
+      "register_gap_mm": 22,
+      "ink_glyph_witnesses": 89,
+      "ink_line_witnesses": 351,
+      "pdf_sha256": "cc46ad184a36e83d765ab60e7e2a6c82d6a16bd85cadfe6a63131af6ff0ebb67",
+      "manufacturing_release_allowed": false,
+      "complete_normative_review": false,
+      "scope": "selected physical graph19–26 address and visible ink only; not full glyph/manual/normative review"
+    },
+    "exact_pdf_replay": true,
+    "historical_recovered_negative_count": 53,
+    "historical_negative_report_sha256": "9f6312d55af029810c3a9a9071bd76fff718561063be8d297fbd678c2d93a356",
+    "manufacturing_release_allowed": false
+  },
+  "manufacturing_release_allowed": false,
+  "prebind_verified_linked_assets_not_registry_accepted": false
+}

@@ -1,0 +1,321 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 16,
+    "cylinders": [
+      [
+        50.0,
+        0.0,
+        0.0,
+        0.0,
+        12.0
+      ],
+      [
+        7.0,
+        -35.0,
+        0.0,
+        9.0,
+        12.0
+      ],
+      [
+        4.25,
+        24.0,
+        -34.0,
+        0.0,
+        12.0
+      ],
+      [
+        27.0,
+        0.0,
+        0.0,
+        12.0,
+        31.0
+      ],
+      [
+        4.25,
+        0.0,
+        38.0,
+        0.0,
+        12.0
+      ],
+      [
+        4.25,
+        -35.0,
+        0.0,
+        0.0,
+        9.0
+      ],
+      [
+        12.0,
+        0.0,
+        0.0,
+        0.8,
+        24.0
+      ],
+      [
+        18.0,
+        0.0,
+        0.0,
+        24.0,
+        32.0
+      ]
+    ],
+    "cones": [
+      [
+        44.999999999974314,
+        0.0,
+        0.0,
+        12.80000000001148,
+        0.0,
+        0.8000000000000005
+      ],
+      [
+        44.999999999974314,
+        0.0,
+        0.0,
+        58.000000000024215,
+        31.0,
+        32.0
+      ]
+    ],
+    "volume_mm3": 113703.97577234491,
+    "sections_regions": [
+      3,
+      3
+    ]
+  },
+  "pdf": {
+    "text_layout_normative_subset": {
+      "physical_label_heights": [
+        {
+          "label": "А-А",
+          "center_baseline_mm": [
+            433,
+            22
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        },
+        {
+          "label": "Б-Б",
+          "center_baseline_mm": [
+            433,
+            174
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        },
+        {
+          "label": "А",
+          "center_baseline_mm": [
+            41,
+            166
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        },
+        {
+          "label": "А",
+          "center_baseline_mm": [
+            240,
+            166
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        },
+        {
+          "label": "Б",
+          "center_baseline_mm": [
+            165,
+            42
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        },
+        {
+          "label": "Б",
+          "center_baseline_mm": [
+            165,
+            264
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        }
+      ],
+      "reference_dimension_ink_height_mm": 3.457,
+      "tt_header_omitted": true,
+      "tt_above_form1": true
+    },
+    "full_HLR_sample_counts": [
+      4631,
+      1422,
+      1454
+    ],
+    "table_cells": 24,
+    "checked_crosses": 4,
+    "checked_dim_lines": 8,
+    "checked_positional_leaders": 3,
+    "checked_chamfer_ra_flat_leaders": 4,
+    "fit": {
+      "nominal": "⌀24H7",
+      "deviation": "(+0,021)",
+      "origin_mm": [
+        434.449,
+        44.1
+      ],
+      "baseline_offset_mm": -2.1,
+      "size_ratio": 0.714
+    },
+    "counterbore_deviation": {
+      "nominal": "⌀36",
+      "deviation": "+0,1",
+      "origin_mm": [
+        434.349,
+        31.3
+      ],
+      "baseline_offset_mm": -2.1,
+      "size_ratio": 0.714
+    }
+  },
+  "mutations_rejected": [
+    [
+      "flat_shift",
+      "model bounds"
+    ],
+    [
+      "boss_chamfer",
+      "cylinder address or depth"
+    ],
+    [
+      "bore_depth",
+      "cylinder address or depth"
+    ],
+    [
+      "bore_chamfer",
+      "cylinder address or depth"
+    ],
+    [
+      "third_mount_shift",
+      "cylinder address or depth"
+    ],
+    [
+      "counterbore_wrong_mount",
+      "cylinder address or depth"
+    ],
+    [
+      "counterbore_reverse",
+      "cylinder address or depth"
+    ],
+    [
+      "small_image_labels",
+      "('physical label cap height', 'А-А', (433, 22), 5.009444444444444, 3.4572222222222218)"
+    ],
+    [
+      "old_tt_header",
+      "TT header without characteristic"
+    ],
+    [
+      "tt_left",
+      "('addressed normative text', '1. Неуказанные предельные отклонения: линейных ±0,2 мм, углов ±1°.', (405, 310), 0)"
+    ],
+    [
+      "missing_tt_mm",
+      "('addressed normative text', '1. Неуказанные предельные отклонения: линейных ±0,2 мм, углов ±1°.', (405, 310), 0)"
+    ],
+    [
+      "wrong_A_projection",
+      "datum A actual supporting plane contour"
+    ],
+    [
+      "ref",
+      "('addressed normative text', 'Б-Б', (433, 174), 0)"
+    ],
+    [
+      "depth_label",
+      "central counterbore depth label address"
+    ],
+    [
+      "wrong_fit",
+      "['⌀24H7(+0,021)']"
+    ],
+    [
+      "wrong_ra",
+      "['Ra1,6']"
+    ],
+    [
+      "wrong_table",
+      "('coordinate table', 3, 1, '+25')"
+    ],
+    [
+      "reverse_cut_arrow",
+      "('addressed normative text', 'А', (41, 166), 0)"
+    ],
+    [
+      "wrong_hole_address",
+      "position lead"
+    ],
+    [
+      "general_unscaled",
+      "roughness short leg"
+    ],
+    [
+      "bracket_oversized",
+      "roughness short leg"
+    ],
+    [
+      "general_wrong_value",
+      "roughness parameter text"
+    ],
+    [
+      "datum_tip",
+      "datum A base on plane and apex outward"
+    ],
+    [
+      "datum_displaced",
+      "datum A base on plane and apex outward"
+    ],
+    [
+      "datum_stem_gap",
+      "datum A apex-stem-frame connection"
+    ],
+    [
+      "datum_label",
+      "datum A label/frame address"
+    ],
+    [
+      "datum_old_scale",
+      "datum A base on plane and apex outward"
+    ],
+    [
+      "datum_old_frame",
+      "datum A actual frame"
+    ],
+    [
+      "gdt_old_symbol",
+      "perpendicularity physical symbol 1.6h by h"
+    ],
+    [
+      "gdt_old_font",
+      "('GDT/datum physical glyph h', '0,05', [[3.3000003606106874, 3.3000003606106874, 3.3000003606106874]])"
+    ],
+    [
+      "third opening masked",
+      "центр (201, 223): разрыв в фактической печати"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "flat_shift": 355.95291245183034,
+    "boss_chamfer": -36.5597609084798,
+    "bore_depth": -282.74333882420615,
+    "bore_chamfer": -14.082712669594912,
+    "third_mount_shift": -1.1350493878126144e-09,
+    "counterbore_wrong_mount": -1.1350493878126144e-09,
+    "counterbore_reverse": -1.1496013030409813e-09
+  },
+  "sha256": {
+    "SPURV-0069.step": "145a4e18d5ccfc5910b9c2cc2e483b0a663135d1dab90d5ed7cb4330b3939163",
+    "SPURV-0069.pdf": "2c04475a6ead965d821d63dbf741df4d7212e47da38585dcf10096cc917bf6a4",
+    "requirements.json": "a41e5efb31e88e6976f7ebf3391fa5103bec0956f12f2b6ef895e793855ea697"
+  }
+}

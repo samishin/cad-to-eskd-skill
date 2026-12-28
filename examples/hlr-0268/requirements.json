@@ -1,0 +1,23 @@
+{
+ "designation":"СПУРВ.0268","drawing_designation":"СПУРВ.0268 СБ","revision":"01","name":"Оснастка с двумя направляющими",
+ "source":"Авторская учебная гражданская сборка измерительной оснастки, статическая номинальная композиция.",
+ "manufacturing_release_allowed":false,
+ "parts":[
+ {"position":1,"designation":"СПУРВ.0268.001","name":"Плита","quantity":1,"occurrences":["P1_BASE"]},
+ {"position":2,"designation":"СПУРВ.0268.002","name":"Направляющая","quantity":2,"occurrences":["P2_RAIL_NEAR","P2_RAIL_FAR"]},
+ {"position":3,"designation":"СПУРВ.0268.003","name":"Седло низкое","quantity":1,"occurrences":["P3_SADDLE"]},
+ {"position":4,"designation":"СПУРВ.0268.004","name":"Седло с карманом","quantity":1,"occurrences":["P4_SADDLE"]},
+ {"position":5,"designation":"СПУРВ.0268.005","name":"Упор","quantity":1,"occurrences":["P5_STOP"]},
+ {"position":6,"designation":"СПУРВ.0268.006","name":"Палец длинный","quantity":1,"occurrences":["P6_PIN_LONG"]},
+ {"position":7,"designation":"СПУРВ.0268.007","name":"Палец короткий","quantity":1,"occurrences":["P7_PIN_SHORT"]}
+ ],
+ "base":{"dimensions_mm":[150,100,12],"mount_centres":[[8,8],[142,8],[8,92],[142,92]],"mount_d":8,"pin_centres":[[131,14],[131,40]],"pin_bore_d":4.5},
+ "rail":{"size":[130,14,12],"placements":[[10,20,12],[10,66,12]]},
+ "saddles":[{"bounds":[28,60,12,42,12,42],"slot_y":[19.5,34.5],"slot_top_z":25},{"bounds":[82,122,58,88,12,48],"slot_y":[65.5,80.5],"slot_top_z":25,"blind_top_pocket":[90,114,64,82,40,48]}],
+ "stop":{"bounds":[115,138,9,44,12,32],"slot_y":[19.5,34.5],"slot_top_z":25,"ear":[126,138,9,18,32,38],"pin_bore_d":4.5},
+ "pins":{"diameter_mm":4,"lengths_mm":[38,32],"centres":[[131,14],[131,40]]},
+ "sections":{"A":{"axis":"Y","coord":27,"observer":-1},"B":{"axis":"X","coord":100,"observer":1},"C":{"axis":"X","coord":131,"observer":1}},
+ "reference_dimensions_mm":{"length":150,"width":100,"height":48,"mount_x_spacing":134,"mount_y_spacing":84,"mount_offset_x":8,"mount_offset_y":8,"rail_axis_y":[27,73]},
+ "functional_fit_authority":null,"mass_material_authority":null,"load_authority":null,
+ "release_blockers":["Материал, масса, посадки и функциональная точность не утверждены.","Деталировочные чертежи отсутствуют. Условные гладкие пальцы не стандартный крепеж.","Не подтверждены нагрузка, движение, способ закрепления направляющих/упора, технология и порядок сборки.","Нативный КОМПАС/CDW и независимый нормоконтроль не подтверждены."]
+}

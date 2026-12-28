@@ -1,0 +1,148 @@
+{
+  "id": "СПУРВ.0172",
+  "pdf_sha256": "2cfa667cbd22487eee3b02c6d6147501ad8fe03c799667980330bd0a9ff2ae07",
+  "profile": "asymmetric_single_bend_tapered_fixture_plate",
+  "evidence": {
+    "pdf_sha256": "2cfa667cbd22487eee3b02c6d6147501ad8fe03c799667980330bd0a9ff2ae07",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "asymmetric_single_bend_tapered_fixture_plate_fixed_nominal_01",
+    "evidence": {
+      "form1": {
+        "format": "А2",
+        "page_mm": [
+          594.0,
+          420.0
+        ],
+        "frame_margins_mm": [
+          20,
+          5,
+          5,
+          5
+        ],
+        "form1_mm": [
+          185,
+          55
+        ],
+        "fields_checked": [
+          "1",
+          "2",
+          "6",
+          "8",
+          "10",
+          "35"
+        ],
+        "approval_checked": false
+      },
+      "view_segments": {
+        "plan": 416,
+        "front": 73,
+        "section": 138,
+        "aux": 515
+      },
+      "hatch_pixels": 1505,
+      "section_and_aux_label_height_mm": 7,
+      "general_ra": "3,2",
+      "addressed_table_cells": 16,
+      "technical_requirements_physical_boxes_mm": [
+        [
+          410.0000817192925,
+          301.1926835801866,
+          506.39243231879334,
+          305.2615566677517
+        ],
+        [
+          410.0000817192925,
+          309.1926905314127,
+          497.64425828721784,
+          313.26156361897785
+        ],
+        [
+          410.0000817192925,
+          317.1926759507921,
+          508.04013536241314,
+          321.26154903835715
+        ],
+        [
+          410.0000817192925,
+          325.1926829020182,
+          518.0049879286024,
+          329.2615559895833
+        ],
+        [
+          410.0000817192925,
+          333.1926898532443,
+          509.16732754177514,
+          337.2615629408094
+        ],
+        [
+          410.0000817192925,
+          341.19267527262366,
+          447.6701338026258,
+          345.2615483601888
+        ]
+      ],
+      "view_arrow_geometry": [
+        {
+          "tip_mm": [
+            187.96152422706632,
+            73.66025403784438
+          ],
+          "head_mm": 5.500048691507221,
+          "free_shaft_mm": 12.499929715661256,
+          "angle_deg": 17.49998695499993
+        }
+      ],
+      "geometry": {
+        "faces": 15,
+        "bends": [
+          [
+            4.0,
+            32.0,
+            6.0,
+            29.999999999998234,
+            24.0,
+            50.265482457407984
+          ],
+          [
+            6.0,
+            32.0,
+            6.0,
+            30.000000000012566,
+            24.0,
+            75.39822368611202
+          ]
+        ],
+        "base_holes": [
+          [
+            2.5,
+            10.0,
+            -6.0,
+            31.415926535899995
+          ],
+          [
+            3.5,
+            22.0,
+            5.0,
+            43.98229715025998
+          ]
+        ],
+        "arm_holes": [
+          [
+            3.0,
+            32.999999999999616,
+            -2.0,
+            37.69911184308206
+          ]
+        ],
+        "volume_mm3": 3360.8761101993005,
+        "theoretical_mm3": 3360.876110196153,
+        "section_loops": 2,
+        "gauge_and_taper_stations": 29
+      }
+    }
+  },
+  "proof_sha256": "3616963aa5d7ea016fd75cb658aea10d01d2ac5e2ef4e022d63ba620b0878746",
+  "render_log_sha256": "2f5846fa9c6cd5043fabeaf2f7419683ec812a17842aa575f7727f700bd06216",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

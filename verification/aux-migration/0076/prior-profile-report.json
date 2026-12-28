@@ -1,0 +1,190 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 28,
+    "cylinders": [
+      [
+        20.0,
+        0.0,
+        42.0,
+        23.0,
+        77.0
+      ],
+      [
+        14.0,
+        0.0,
+        42.0,
+        22.0,
+        32.0
+      ],
+      [
+        15.0,
+        0.0,
+        42.0,
+        70.0,
+        78.0
+      ],
+      [
+        10.0,
+        0.0,
+        42.0,
+        32.0,
+        70.0
+      ]
+    ],
+    "mounts": [
+      [
+        4.0,
+        12.0,
+        -22.0,
+        0.0,
+        12.0
+      ],
+      [
+        4.0,
+        88.0,
+        -22.0,
+        0.0,
+        12.0
+      ],
+      [
+        4.0,
+        12.0,
+        22.0,
+        0.0,
+        12.0
+      ],
+      [
+        4.0,
+        88.0,
+        22.0,
+        0.0,
+        12.0
+      ]
+    ],
+    "cones": [
+      [
+        44.999999999974314,
+        2.999999999982066,
+        0.0,
+        42.0,
+        22.0,
+        23.0
+      ],
+      [
+        44.999999999974314,
+        97.00000000001704,
+        0.0,
+        42.0,
+        77.0,
+        78.00000000000018
+      ]
+    ],
+    "rib_widths_mm": [
+      8,
+      10
+    ],
+    "volume_mm3": 127267.06505392639
+  },
+  "pdf": {
+    "full_HLR_sample_counts": [
+      1830,
+      2594,
+      1529,
+      1316,
+      1299
+    ],
+    "table_cells": 15,
+    "checked_crosses": 6,
+    "checked_dim_lines": 6,
+    "hatch_raster_dark_fraction": {
+      "long_rib1": 0.0,
+      "long_rib2": 0.0,
+      "trans_rib1": 0.08078947368421052,
+      "trans_rib2": 0.08534883720930232,
+      "base": 0.08045863722977857,
+      "bore_void": 0.0
+    }
+  },
+  "mutations_rejected": [
+    [
+      "rib1_thickness",
+      "('rib position/width/slope', (6, 22, -4, 4, 12, 27))"
+    ],
+    [
+      "rib2_shift",
+      "('rib position/width/slope', (78, 94, -5, 5, 12, 27))"
+    ],
+    [
+      "rib1_slope",
+      "('rib position/width/slope', (6, 22, -4, 4, 12, 27))"
+    ],
+    [
+      "mount_y_shift",
+      "mount address"
+    ],
+    [
+      "cb_side_swap",
+      "cylinder address or depth"
+    ],
+    [
+      "axis_shift",
+      "bounds"
+    ],
+    [
+      "chamfer_missing",
+      "cylinder address or depth"
+    ],
+    [
+      "long_rib_hatched",
+      "('longitudinal rib must not hatch', {'long_rib1': 0.07960117685518144, 'long_rib2': 0.0804436464295066, 'trans_rib1': 0.08078947368421052, 'trans_rib2': 0.08534883720930232, 'base': 0.08045863722977857, 'bore_void': 0.0})"
+    ],
+    [
+      "arrow_reversal",
+      "('arrow', (43, 260), (0, -1))"
+    ],
+    [
+      "wrong_fit",
+      "('label zone', (424, 56, 433, 74), '⌀20+0,027', '⌀20+0,021')"
+    ],
+    [
+      "wrong_ra",
+      "('label zone', (437, 77, 452, 85), 'Ra3,2', 'Ra1,6')"
+    ],
+    [
+      "wrong_rib_width",
+      "('label zone', (359, 311, 371, 318), '9±0,1', '8±0,1')"
+    ],
+    [
+      "general_unscaled",
+      "roughness short leg"
+    ],
+    [
+      "bracket_oversized",
+      "roughness short leg"
+    ],
+    [
+      "general_wrong_value",
+      "roughness parameter text"
+    ],
+    [
+      "transverse rib hatch masked",
+      "('transverse and base hatch', {'long_rib1': 0.0, 'long_rib2': 0.0, 'trans_rib1': 0.0, 'trans_rib2': 0.08534883720930232, 'base': 0.08045863722977857, 'bore_void': 0.0})"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "rib1_thickness": 180.20244479771645,
+    "rib2_shift": -18.408674294376397,
+    "rib1_slope": -60.00000000958971,
+    "mount_y_shift": -9.618815965950489e-09,
+    "cb_side_swap": -182.2123739177914,
+    "axis_shift": 206.9999999904394,
+    "chamfer_missing": 56.15240255415847
+  },
+  "sha256": {
+    "SPURV-0076.step": "3435e460c51416abbe6041ba72d0c262257b858db922ac69b1b2c2c22a7301fa",
+    "SPURV-0076.pdf": "c1019a610047349bd7f5a31f382670f06271bc26349ca75710c548a3e343fbdd",
+    "requirements.json": "9dfe83c1b43c4b7c8ff5edbee18b2c34e7700cd0e0a0b199f42d35be8aa3cebb"
+  }
+}

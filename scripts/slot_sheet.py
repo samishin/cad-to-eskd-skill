@@ -163,7 +163,7 @@ def draw(out,g,swap=False,*,label_factor=1):
     s.text(284,232,"Учебный лист. Не для производства.",3.1)
     form1(s,designation=req["designation"],name=req["title"],
           material=req["material"],scale="1:1",page_format="А3",
-          revision=None,blank_organization=True,auxiliary=False,
+          revision=None,blank_organization=True,auxiliary=True,
           name_size=3.5 if req["designation"]=="СПУРВ.0017" else 4.7)
     s.finish()
     return boxes,tips

@@ -1,0 +1,121 @@
+{
+  "id": "СПУРВ.0086",
+  "pdf_sha256": "506d1d5db474e1a308770db40db688710bfcd33c8f7a2c23d54aeb572a19169f",
+  "profile": "split_tab_washer",
+  "evidence": {
+    "pdf_sha256": "506d1d5db474e1a308770db40db688710bfcd33c8f7a2c23d54aeb572a19169f",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "split_tab_washer_fixed_nominal_01",
+    "evidence": {
+      "stamp_graph9_blank": true,
+      "graph9_developer_unconfirmed": true,
+      "HLR_and_section_sample_counts": [
+        1926,
+        880,
+        446,
+        86,
+        156
+      ],
+      "table_cells": 24,
+      "checked_dim_lines": 5,
+      "checked_feature_leaders": 6,
+      "rotated_hole_centerline": true,
+      "separate_full_cut_and_removed_section": true,
+      "geometry": {
+        "faces": 31,
+        "ring_arc_lengths_rad": [
+          5.242677168176555,
+          5.751685719761231
+        ],
+        "cap_and_hole_cylinders": [
+          [
+            1.0,
+            24.041630560343,
+            -21.21320343559,
+            1.5707963267950003
+          ],
+          [
+            1.0,
+            21.213203435596,
+            -24.04163056034,
+            1.570796326795
+          ],
+          [
+            0.8,
+            -13.3,
+            -2.2,
+            1.570796326795
+          ],
+          [
+            2.0,
+            -2.0,
+            35.0,
+            1.570796326795
+          ],
+          [
+            2.0,
+            2.0,
+            35.0,
+            1.570796326795
+          ],
+          [
+            0.8,
+            -13.3,
+            2.2,
+            1.5707963267949998
+          ],
+          [
+            3.0,
+            -26.2128129211,
+            -18.59807621135,
+            1.5707963267949998
+          ],
+          [
+            3.0,
+            -29.2128129211,
+            -13.40192378864,
+            1.5707963267949998
+          ],
+          [
+            1.6,
+            -27.27980021921,
+            -15.75,
+            6.283185307180001
+          ]
+        ],
+        "plane_count": 16,
+        "section_G_material_limits": [
+          -28.0,
+          -12.5,
+          0.0,
+          2.0
+        ],
+        "section_D_material_limits": [
+          [
+            -28.000000000000004,
+            -17.0,
+            0.0,
+            2.0
+          ],
+          [
+            17.0,
+            29.900000000000155,
+            0.0,
+            2.0
+          ],
+          [
+            33.10000000000016,
+            34.99999999999237,
+            0.0,
+            2.0
+          ]
+        ],
+        "volume_mm3": 3447.7600988692625
+      }
+    }
+  },
+  "proof_sha256": "bdd6ab49b19558ef25c2d134a50aff429b23172579ae8c88e1e5474666bb15ce",
+  "render_log_sha256": "b1b3975ebae73295c50f48064dbcbccee31359fdf75335378491a425ca5cfe71",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

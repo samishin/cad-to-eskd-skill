@@ -6,6 +6,7 @@ from decimal import Decimal as D
 import fitz
 from assembly_sheet import Sheet, U
 from form1_layout import form1, verify_form1
+from early_auxiliary_contract import verify as verify_selected_auxiliary, verify_dimension_move
 from early_roughness import EarlyStyle,draw_basic
 # No local graphic sign in this profile. Base sign height selected from actual dimension glyphs; base stroke half S=.6.
 RA44=EarlyStyle(2.8,5.6,.30,22,3.8,.9)
@@ -68,7 +69,7 @@ def chain(s,a,b):
 
 
 def width_dim(s,a,b,y,sy,text):
-    for x in (a,b):s.line((x,sy),(x,y-2))
+    for x in (a,b):s.line((x,sy),(x,y-2 if y<sy else y+2))
     s.line((a,y),(b,y));s.arrow(a,y,-1,0);s.arrow(b,y,1,0)
     s.text((a+b)/2,y-1.6,text,3.8)
 
@@ -139,7 +140,7 @@ def draw(path,cad,r,mode=""):
     # Главный вид от X=0; Y+ идёт влево. Сверху — под главным видом.
     s.rect(75,29,235,129,.60)
     for x,t in ((195,"Г1"),(115,"Г2")):port_mark(s,x,79,t,0)
-    width_dim(s,75,235,20,29,label(SIZE["Y"]))
+    width_dim(s,75,235,20 if mode=="old_layout" else 141,29 if mode=="old_layout" else 129,label(SIZE["Y"]))
     height_dim(s,29,129,57,75,label(SIZE["Z"]))
     s.rect(75,160,235,360,.60)
     for x,t,section in ((195,"В1","А"),(115,"В2","Б")):
@@ -169,7 +170,7 @@ def draw(path,cad,r,mode=""):
     s.text(408,347,"3. Притупить наружные кромки до 0,1 мм. Заусенцы в каналах не допускаются.",3.35,False)
     s.text(408,354,"4. Учебный чертёж. Для изготовления не применять.",3.35,False)
     form1(s,designation=r["designation"],name=NAME,material=r["material"],scale="5:1",
-          page_format="А2",revision=r["revision"],auxiliary=False)
+          page_format="А2",revision=r["revision"],auxiliary=(mode!="auxiliary_missing"))
     s.finish()
 
 
@@ -182,6 +183,7 @@ def audit(path,cad,r):
         page,=doc
         verify_form1(page,page_format="А2",designation=r["designation"],name=NAME,
                      material=r["material"],scale="5:1",revision=r["revision"])
+        verify_selected_auxiliary(page,r["designation"]);verify_dimension_move(page,r["designation"])
         for y,row in zip(ROWS,table_data(r)):
             for a,b,t in zip(COLS,COLS[1:],row):
                 if cell(page,a,y-6,b,y+2)!=t:

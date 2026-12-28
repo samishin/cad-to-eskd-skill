@@ -9,7 +9,7 @@ from form1_mass import check_mass
 
 FORMATS = {"А0":(841,1189), "А1":(594,841), "А2":(420,594), "А3":(297,420), "А4":(210,297)}
 
-def form1(s, *, designation, name, material, scale, page_format, revision="02", auxiliary=True, mass_display=""):
+def form1(s, *, designation, name, material, scale, page_format, revision="02", auxiliary=True, mass_display="",audit_mutation=None):
     """Форма 1, приложение Б ГОСТ Р 2.104-2023. Подписи не подставляются."""
     x,y=s.w-190,s.h-60
     def line(x0,y0,x1,y1,w=.3):
@@ -60,7 +60,7 @@ def form1(s, *, designation, name, material, scale, page_format, revision="02", 
     text(167,58.4,"Формат "+page_format,2.4)
     if auxiliary:
         # Дополнительные графы располагаются слева от рамки.
-        for start,rows in ((78,[(60,"Перв. примен."),(60,"Справ. №")]),
+        for start,rows in ((78 if audit_mutation=="aux_old_position" else s.h-292,[(60,"Перв. примен."),(60,"Справ. №")]),
                            (s.h-150,[(35,"Подп. и дата"),(25,"Инв. № дубл."),(25,"Взам. инв. №"),
                                       (35,"Подп. и дата"),(25,"Инв. № подл.")])):
             top=start
@@ -70,7 +70,21 @@ def form1(s, *, designation, name, material, scale, page_format, revision="02", 
                 s.c.saveState();s.c.translate(*s.p(11.9,top+height/2));s.c.rotate(90)
                 s.c.setFont("Drawing",2.45*U);s.c.drawCentredString(0,0,title);s.c.restoreState()
                 top+=height
-        s.rect(20,5,90,19,.6)
+        # ГОСТ Р 2.104-2023, табл. 1 гр.26 и прил. Б, В.1–В.3.
+        # Только графическая КД; тот же авторизованный реквизит, что в графе 2.
+        if page_format!="А4" and s.w<s.h:
+            s.rect(s.w-19,5,s.w-5,75,.6)
+            fx,fy,angle=s.w-10.0,40,90
+        else:
+            s.rect(20,5,90,19,.6)
+            fx,fy,angle=55,10.0,180
+        if not designation or s.c.stringWidth(designation,"Drawing",5.2*U)>68*U:
+            raise ValueError("FORM1_FIELD26: обозначение не помещается в графу 26.")
+        if audit_mutation!="field26_empty":
+            s.c.saveState();s.c.translate(*s.p(fx,fy));s.c.rotate(0 if audit_mutation=="field26_wrong_angle" else angle)
+            s.c.setFont("Drawing",5.2*U);s.c.drawCentredString(0,0,"СПУРВ.0249" if audit_mutation=="field26_wrong_id" else designation);s.c.restoreState()
+            if audit_mutation=="field26_mask":
+                s.c.saveState();s.c.setFillColorRGB(1,1,1);s.c.rect(*s.p(27,17),56*U,10*U,stroke=0,fill=1);s.c.restoreState()
 
 
 def verify_form1(page, *, page_format, designation, name, scale, material=None, revision=None, mass_contract=None):

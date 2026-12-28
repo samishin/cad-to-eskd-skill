@@ -1,0 +1,115 @@
+{
+  "id": "СПУРВ.0120",
+  "pdf_sha256": "1e7304da3b9460ecdf7b70ac2379830bb5049910d18757f8a8c3dbdbba90c332",
+  "profile": "eccentric_tangent_cam",
+  "evidence": {
+    "pdf_sha256": "1e7304da3b9460ecdf7b70ac2379830bb5049910d18757f8a8c3dbdbba90c332",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "eccentric_tangent_cam_fixed_nominal_01",
+    "evidence": {
+      "stamp_graph9_blank": true,
+      "actual_HLR_and_section_samples": [
+        1909,
+        2208,
+        1068,
+        1229
+      ],
+      "dimension_lines_checked": 8,
+      "unilateral_stacks": [
+        {
+          "nominal": "⌀14H7",
+          "deviation": "+0,018",
+          "origin_mm": [
+            155.891,
+            300.3
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        }
+      ],
+      "actual_letter_size_ratio": 2,
+      "side_wall_raster_checked": true,
+      "section_loops": [
+        4,
+        2
+      ],
+      "geometry": {
+        "faces": 11,
+        "cylinders": [
+          [
+            20.0,
+            4.440892098501e-16,
+            -1.7763568394e-15,
+            0.0,
+            16.0
+          ],
+          [
+            14.0,
+            26.0,
+            0.0,
+            -1e-07,
+            16.0000001
+          ],
+          [
+            7.0,
+            0.0,
+            0.0,
+            0.0,
+            10.0
+          ],
+          [
+            4.0,
+            26.0,
+            0.0,
+            -1e-07,
+            16.0000001
+          ],
+          [
+            11.0,
+            0.0,
+            0.0,
+            10.0,
+            16.0
+          ]
+        ],
+        "tangent_planes": [
+          [
+            0.2307692307690212,
+            0.9730085108210895,
+            -0.0
+          ],
+          [
+            0.2307692307690212,
+            -0.9730085108210895,
+            -0.0
+          ]
+        ],
+        "side_bore": [
+          [
+            2.5,
+            0.0,
+            8.0,
+            29.122498899198998,
+            40.0000001,
+            -2.5000001,
+            2.5000001,
+            5.499999882267363,
+            10.5000001
+          ]
+        ],
+        "measured_tangent_angles_deg": [
+          13.342363797075897,
+          13.342363797075897
+        ],
+        "analytical_outline_area_mm2": 1843.8392427002063,
+        "analytical_side_bore_volume_mm3": 199.29944712964186,
+        "volume_mm3": 24677.70404977855,
+        "analytical_volume_mm3": 24677.704049989487
+      }
+    }
+  },
+  "proof_sha256": "89c0462f6a47893888ff4523ce11d993705dc32b761f1dda136e140dc963f21b",
+  "render_log_sha256": "31fef1d1cb3d3feef0f48571388212df50c6c01c73ba84cd61c4417fe5d65e7b",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

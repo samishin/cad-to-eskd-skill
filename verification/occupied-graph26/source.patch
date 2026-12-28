@@ -1,0 +1,88 @@
+--- a/scripts/bent_section_sheet.py
++++ b/scripts/bent_section_sheet.py
+@@ -97,10 +97,10 @@
+     r,t=g["radius"],g["top"]
+     left,right,bottom=X-2*r,X+2*r,Z+2*t
+     for x in (left,right):
+-        s.line((x,Z),(x,16))
+-    s.line((left,18),(right,18))
+-    s.arrow(left,18,-1,0);s.arrow(right,18,1,0)
+-    s.text(X,15.8,f"⌀{2*r:g} "+req["diameter_dev"],4.6)
++        s.line((x,Z),(x,25))
++    s.line((left,27),(right,27))
++    s.arrow(left,27,-1,0);s.arrow(right,27,1,0)
++    s.text(X,24.8,f"⌀{2*r:g} "+req["diameter_dev"],4.6)
+     for y in (Z,bottom):
+         s.line((left,y),(25,y))
+     s.line((27,Z),(27,bottom))
+@@ -163,7 +163,7 @@
+     for i,(y,label) in enumerate(zip((211,221,231,315,326,337,349),notes)):
+         s.text(344 if i<3 else 408,y,label,4.0,False)
+     form1(s,designation=req["designation"],name="Диск переходный",material=req["material"],
+-          scale="2:1",page_format="А2",revision=req["revision"],auxiliary=False)
++          scale="2:1",page_format="А2",revision=req["revision"],auxiliary=True)
+ 
+ 
+ if __name__=="__main__":
+--- a/scripts/bent_section_audit.py
++++ b/scripts/bent_section_audit.py
+@@ -131,7 +131,7 @@
+                 raise ValueError(f"{code}: «{w[4]}» скрыто.")
+ 
+     t,r=g["top"],g["radius"]
+-    box(OX-45,8,OX+45,17.9,f"⌀{2*r:g} "+req["diameter_dev"],"PDF_BENT_DIM")
++    box(OX-45,17,OX+45,26.9,f"⌀{2*r:g} "+req["diameter_dev"],"PDF_BENT_DIM")
+     box(20,TOP+5,27,TOP+2*t-5,f"{t:g} "+req["height_dev"],"PDF_BENT_DIM")
+     (x1,y1),(x2,y2)=g["axes"]
+     (p,), (q,v)=g["ports"]
+@@ -178,7 +178,7 @@
+             raise ValueError("PDF_BENT_PORT_LEADER: номера отверстий не привязаны к виду.")
+         box(cx+24,cy+24,cx+35,cy+30,str(i),"PDF_BENT_PORT_LEADER")
+     for x in (OX-2*r,OX+2*r):
+-        if not segment((x,TOP),(x,16)):
++        if not segment((x,TOP),(x,25)):
+             raise ValueError("PDF_BENT_DIM: диаметр не привязан к двум образующим.")
+     for y in (TOP,TOP+2*t):
+         if not segment((OX-2*r,y),(25,y)):
+--- a/scripts/polar_flange_sheet.py
++++ b/scripts/polar_flange_sheet.py
+@@ -99,9 +99,9 @@
+     for x in (X,X+44):
+         axis((x,Z-4),(x,base+4))
+     for x in (X-140,X+140):
+-        s.line((x,Z),(x,18));s.arrow(x,20,-1 if x<X else 1,0)
+-    s.line((X-140,20),(X+140,20))
+-    s.text(X,17.7,"⌀140 "+r["outer_dev"],4.5)
++        s.line((x,Z),(x,25));s.arrow(x,27,-1 if x<X else 1,0)
++    s.line((X-140,27),(X+140,27))
++    s.text(X,24.7,"⌀140 "+r["outer_dev"],4.5)
+     for y in (Z,base):
+         s.line((X-140,y),(26,y))
+     s.line((28,Z),(28,base));s.arrow(28,Z,0,-1);s.arrow(28,base,0,1)
+@@ -146,7 +146,7 @@
+     for y,label in notes:
+         s.text(343 if y<300 else 408,y,label,4.0,False)
+     form1(s,designation=r["designation"],name=NAME,material=r["material"],scale="2:1",
+-          page_format="А2",revision=r["revision"],auxiliary=False)
++          page_format="А2",revision=r["revision"],auxiliary=True)
+     s.finish()
+ 
+ 
+@@ -182,7 +182,7 @@
+             (349,"Учебный лист. Не для производства."),
+         ):
+             cells(342 if y<300 else 407,y-8,588,y+2,label,"POLAR_PDF_REQUIREMENTS")
+-        cells(110,9,230,20,"⌀140 "+r["outer_dev"],"POLAR_PDF_DIM")
++        cells(110,16,230,27,"⌀140 "+r["outer_dev"],"POLAR_PDF_DIM")
+         cells(23,69,29,95,"18 "+r["height_dev"],"POLAR_PDF_DIM")
+         cells(142,104,208,112,"⌀30 "+r["central_dev"],"POLAR_PDF_DIM")
+         cells(X+52,38,X+78,47,"Ra "+r["local_ra"],"POLAR_PDF_RA")
+@@ -243,7 +243,7 @@
+         observed={e for e in segments if all(X-140-.01<=x<=X+140+.01 and Z-.01<=y<=Z+2*g["height"]+.01 for x,y in e)}
+         if observed!=expected:
+             raise ValueError("POLAR_PDF_CUT: вид сверху и разрез не совпали с STEP.")
+-        for a,b in (((X-140,Z),(X-140,18)),((X+140,Z),(X+140,18)),
++        for a,b in (((X-140,Z),(X-140,25)),((X+140,Z),(X+140,25)),
+                     ((X-30,Z+36),(X-30,116)),((X+30,Z+36),(X+30,116)),
+                     ((X-140,Z),(26,Z)),((X-140,Z+36),(26,Z+36))):
+             if normal(a,b) not in thin:

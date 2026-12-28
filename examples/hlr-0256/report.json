@@ -1,0 +1,249 @@
+{
+  "cad": {
+    "solid_volume_mm3": 226135.50045810218,
+    "connected_void_volume_mm3": 22696.499587165155,
+    "complement_residual_mm3": 4.526733391685411e-05,
+    "analytic_cylinders": [
+      [
+        15.0,
+        28.0,
+        36.0,
+        16.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        4.0,
+        28.0,
+        36.0,
+        24.0,
+        0.965925826288944,
+        0.0,
+        -0.25881904510298503
+      ]
+    ],
+    "physical_mouths": [
+      [
+        32.0,
+        706.8583470577036,
+        13.0,
+        43.0,
+        21.0,
+        51.0
+      ],
+      [
+        0.0,
+        720.0,
+        64.0,
+        94.0,
+        24.0,
+        48.0
+      ]
+    ],
+    "material_void_probes": 182,
+    "ellipse_actual_bbox_mm": [
+      7.999999999997918,
+      8.282209443280799
+    ],
+    "ellipse_theory_mm": [
+      8,
+      8.282209443280664
+    ],
+    "ellipse_center_yz": [
+      36,
+      17.569219381653056
+    ],
+    "section_loops": [
+      2,
+      2
+    ]
+  },
+  "pdf": {
+    "cad_contour_segments": 1978,
+    "hatch_lines": 1089,
+    "dimensions": 11,
+    "hole_table_cells": 15,
+    "true_angle_arc_deg": 15,
+    "channel_diameter_true_normal_mm": 8,
+    "removed_B_ellipse": true,
+    "form1_aux_cells": 7,
+    "graph26": "same validated designation;180deg",
+    "aux_glyph_raster_witnesses": 79,
+    "aux_grid_raster_witnesses": 351,
+    "release_allowed": false
+  },
+  "negatives": [
+    {
+      "mutation": "length",
+      "kind": "STEP",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "width",
+      "kind": "STEP",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "height",
+      "kind": "STEP",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "round_x",
+      "kind": "STEP",
+      "reason": "('true analytic cylinder address', (15, 28, 36, 16, 0, 0, 1))"
+    },
+    {
+      "mutation": "round_y",
+      "kind": "STEP",
+      "reason": "('true analytic cylinder address', (15, 28, 36, 16, 0, 0, 1))"
+    },
+    {
+      "mutation": "round_d",
+      "kind": "STEP",
+      "reason": "('true analytic cylinder address', (15, 28, 36, 16, 0, 0, 1))"
+    },
+    {
+      "mutation": "round_depth",
+      "kind": "STEP",
+      "reason": "('true analytic cylinder address', (15, 28, 36, 16, 0, 0, 1))"
+    },
+    {
+      "mutation": "rect_x",
+      "kind": "STEP",
+      "reason": "('physical mouth', (0, 720, 64, 94, 24, 48))"
+    },
+    {
+      "mutation": "rect_y",
+      "kind": "STEP",
+      "reason": "('physical mouth', (0, 720, 64, 94, 24, 48))"
+    },
+    {
+      "mutation": "rect_length",
+      "kind": "STEP",
+      "reason": "('physical mouth', (0, 720, 64, 94, 24, 48))"
+    },
+    {
+      "mutation": "rect_width",
+      "kind": "STEP",
+      "reason": "('physical mouth', (0, 720, 64, 94, 24, 48))"
+    },
+    {
+      "mutation": "rect_depth",
+      "kind": "STEP",
+      "reason": "('material void', (85, 24.2, 14.2), True)"
+    },
+    {
+      "mutation": "angle",
+      "kind": "STEP",
+      "reason": "('true analytic cylinder address', (4, 28, 36, 24, 0.9659258262890683, 0, -0.25881904510252074))"
+    },
+    {
+      "mutation": "channel_d",
+      "kind": "STEP",
+      "reason": "('true analytic cylinder address', (4, 28, 36, 24, 0.9659258262890683, 0, -0.25881904510252074))"
+    },
+    {
+      "mutation": "channel_y",
+      "kind": "STEP",
+      "reason": "('true analytic cylinder address', (4, 28, 36, 24, 0.9659258262890683, 0, -0.25881904510252074))"
+    },
+    {
+      "mutation": "channel_z",
+      "kind": "STEP",
+      "reason": "('true analytic cylinder address', (4, 28, 36, 24, 0.9659258262890683, 0, -0.25881904510252074))"
+    },
+    {
+      "mutation": "third_mouth",
+      "kind": "STEP",
+      "reason": "('true analytic cylinder address', (4, 28, 36, 24, 0.9659258262890683, 0, -0.25881904510252074))"
+    },
+    {
+      "mutation": "no_channel",
+      "kind": "STEP",
+      "reason": "('true analytic cylinder address', (4, 28, 36, 24, 0.9659258262890683, 0, -0.25881904510252074))"
+    },
+    {
+      "mutation": "wrong_length",
+      "kind": "PDF",
+      "reason": "('text address', '108±0,2', ['109±0,2'])"
+    },
+    {
+      "mutation": "wrong_label",
+      "kind": "PDF",
+      "reason": "('text address', 'А–А', ['Б–Б'])"
+    },
+    {
+      "mutation": "wrong_K1",
+      "kind": "PDF",
+      "reason": "('text address', '⌀30±0,1', ['⌀31±0,1'])"
+    },
+    {
+      "mutation": "wrong_angle",
+      "kind": "PDF",
+      "reason": "('text address', '15°±0,5°', ['16°±0,5°'])"
+    },
+    {
+      "mutation": "wrong_channel",
+      "kind": "PDF",
+      "reason": "('text address', '⌀8±0,1', ['⌀9±0,1'])"
+    },
+    {
+      "mutation": "wrong_center",
+      "kind": "PDF",
+      "reason": "('text address', '64±0,1', ['65±0,1'])"
+    },
+    {
+      "mutation": "wrong_scope",
+      "kind": "PDF",
+      "reason": "('text address', '3. Наклонный канал соединяет К1 и К2.', ['3. Наклонный канал не соединяет К1 и К2.'])"
+    },
+    {
+      "mutation": "missing_ra",
+      "kind": "PDF",
+      "reason": "('text address', 'Ra 6,3', [])"
+    },
+    {
+      "mutation": "omit_A",
+      "kind": "PDF",
+      "reason": "actual three clipped hatch regions"
+    },
+    {
+      "mutation": "omit_B",
+      "kind": "PDF",
+      "reason": "actual three clipped hatch regions"
+    },
+    {
+      "mutation": "aux_old_y",
+      "kind": "PDF",
+      "reason": ""
+    },
+    {
+      "mutation": "aux_wrong_designation",
+      "kind": "PDF",
+      "reason": "('text address', 'СПУРВ.0256', ['СПУРВ.9999'])"
+    },
+    {
+      "mutation": "aux_empty",
+      "kind": "PDF",
+      "reason": "('text address', 'СПУРВ.0256', [])"
+    },
+    {
+      "mutation": "aux_wrong_rotation",
+      "kind": "PDF",
+      "reason": "('text address', 'СПУРВ.0256', ['СПУРВ.0256'])"
+    },
+    {
+      "mutation": "mask_graph26",
+      "kind": "PDF",
+      "reason": "masked auxiliary glyph"
+    }
+  ],
+  "negative_count": 33,
+  "repeat_pdf_byte_exact": true,
+  "step_sha256": "b611661c5a62b540c371aa9a8a57054b440cd2c8e189fd7326e906461a37c3e8",
+  "pdf_sha256": "cfa7eea519151524e5e87b624331139ff8ec357305c65ae88ecbe1f67adab4e8",
+  "requirements_sha256": "0803a3fe1c544a091371da7dc974e3c9b51e9fefeb4c980b4dfb7b33f655921e",
+  "manufacturing_release_allowed": false
+}

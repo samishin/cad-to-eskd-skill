@@ -1,394 +1,154 @@
 {
-  "status": "pass",
-  "model": {
-    "volume_mm3": 228014.9570093141,
-    "analytic_volume_mm3": 228014.9570273571,
-    "cone_slot_overlap_mm3": 38.086450627984924,
-    "cone1_clipped_area_mm2": 482.54533624785,
-    "cone2_area_mm2": 685.6161596805343,
-    "actual_analytic_surfaces": 5,
-    "material_void_probes": 272,
-    "section_loops": [
-      2,
-      2,
-      2
-    ],
-    "manufacturing_release_allowed": false
-  },
-  "pdf": {
-    "form1_checked": true,
-    "paper_width_histogram": {
-      "0.6": 2430,
-      "0.3": 1301,
-      "0.8": 6,
-      "0.45": 3,
-      "0.55": 1,
-      "0.52": 4,
-      "0.35": 7,
-      "0.48": 1
-    },
-    "hatch_width_mm": 0.3,
-    "hatch_paths": 1089,
-    "hatch_material_witnesses": 6,
-    "hatch_void_witnesses": 4,
-    "vector_raster_samples": [
-      750,
-      2115,
-      1849,
-      1095,
-      852,
-      834
-    ],
-    "section_traces": 6,
-    "dimension_lines": 11,
-    "angle_arcs": [
-      {
-        "apex_mm": [
-          434,
-          126
-        ],
-        "included_angle_deg": 90,
-        "actual_arc_radius_mm": 28
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "afa368c81201a2bdef54cf584a57a86c4eaf7b389e039938d6bc857b29fb9632",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "civilian_opposite_face_unequal_conical_through_bores_partial_slot_intersection_inspection_plate_fixed_nominal_01",
+    "evidence": {
+      "form1_checked": true,
+      "paper_width_histogram": {
+        "0.6": 2430,
+        "0.3": 1301,
+        "0.8": 6,
+        "0.45": 3,
+        "0.55": 1,
+        "0.52": 4,
+        "0.35": 7,
+        "0.48": 1
       },
-      {
-        "apex_mm": [
-          464,
-          392.6794919243112
+      "hatch_width_mm": 0.3,
+      "hatch_paths": 1089,
+      "hatch_material_witnesses": 6,
+      "hatch_void_witnesses": 4,
+      "vector_raster_samples": [
+        750,
+        2115,
+        1849,
+        1095,
+        852,
+        834
+      ],
+      "section_traces": 6,
+      "dimension_lines": 11,
+      "angle_arcs": [
+        {
+          "apex_mm": [
+            434,
+            126
+          ],
+          "included_angle_deg": 90,
+          "actual_arc_radius_mm": 28
+        },
+        {
+          "apex_mm": [
+            464,
+            392.6794919243112
+          ],
+          "included_angle_deg": 120,
+          "actual_arc_radius_mm": 28
+        }
+      ],
+      "preserved_partial_rim_witnesses": 5,
+      "missing_virtual_rim_witnesses": 3,
+      "datum_addresses": 3,
+      "actual_center_crosses": 5,
+      "coordinate_table_cells": 12,
+      "roughness_symbol_addresses": 2,
+      "tt_lines": 11,
+      "manufacturing_release_allowed": false,
+      "paper_spacing": [
+        {
+          "id": "L126",
+          "against": "contour",
+          "centerline_gap_mm": 23,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "baseH",
+          "against": "contour",
+          "centerline_gap_mm": 15,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "baseW",
+          "against": "contour",
+          "centerline_gap_mm": 15,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "slotL",
+          "against": "contour",
+          "centerline_gap_mm": 25,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "slotY",
+          "against": "contour",
+          "centerline_gap_mm": 15,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        }
+      ],
+      "extension_projections_mm": [
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "geometry": {
+        "volume_mm3": 228014.9570093141,
+        "analytic_volume_mm3": 228014.9570273571,
+        "cone_slot_overlap_mm3": 38.086450627984924,
+        "cone1_clipped_area_mm2": 482.54533624785,
+        "cone2_area_mm2": 685.6161596805343,
+        "actual_analytic_surfaces": 5,
+        "material_void_probes": 272,
+        "section_loops": [
+          2,
+          2,
+          2
         ],
-        "included_angle_deg": 120,
-        "actual_arc_radius_mm": 28
+        "manufacturing_release_allowed": false
       }
-    ],
-    "preserved_partial_rim_witnesses": 5,
-    "missing_virtual_rim_witnesses": 3,
-    "datum_addresses": 3,
-    "actual_center_crosses": 5,
-    "coordinate_table_cells": 12,
-    "roughness_symbol_addresses": 2,
-    "tt_lines": 11,
-    "manufacturing_release_allowed": false,
-    "paper_spacing": [
-      {
-        "id": "L126",
-        "against": "contour",
-        "centerline_gap_mm": 23,
-        "minimum_mm": 10.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "baseH",
-        "against": "contour",
-        "centerline_gap_mm": 15,
-        "minimum_mm": 10.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "baseW",
-        "against": "contour",
-        "centerline_gap_mm": 15,
-        "minimum_mm": 10.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "slotL",
-        "against": "contour",
-        "centerline_gap_mm": 25,
-        "minimum_mm": 10.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "slotY",
-        "against": "contour",
-        "centerline_gap_mm": 15,
-        "minimum_mm": 10.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      }
-    ],
-    "extension_projections_mm": [
-      2.0,
-      2.0,
-      2.0,
-      2.0,
-      2.0,
-      2.0,
-      2.0,
-      2.0,
-      2.0,
-      2.0,
-      2.0,
-      2.0,
-      2.0,
-      2.0,
-      2.0,
-      2.0,
-      2.0,
-      2.0,
-      2.0,
-      2.0,
-      2.0,
-      2.0
-    ],
-    "hatch_raster_width_witnesses": [
-      {
-        "point_mm": [
-          380,
-          120
-        ],
-        "dpi": 1200,
-        "raster_normal_width_mm": 0.32,
-        "white_gap_both_sides_at_0_8_mm": true
-      },
-      {
-        "point_mm": [
-          570,
-          122
-        ],
-        "dpi": 1200,
-        "raster_normal_width_mm": 0.3,
-        "white_gap_both_sides_at_0_8_mm": true
-      },
-      {
-        "point_mm": [
-          380,
-          260
-        ],
-        "dpi": 1200,
-        "raster_normal_width_mm": 0.3,
-        "white_gap_both_sides_at_0_8_mm": true
-      },
-      {
-        "point_mm": [
-          475,
-          261
-        ],
-        "dpi": 1200,
-        "raster_normal_width_mm": 0.3,
-        "white_gap_both_sides_at_0_8_mm": true
-      },
-      {
-        "point_mm": [
-          380,
-          380
-        ],
-        "dpi": 1200,
-        "raster_normal_width_mm": 0.3,
-        "white_gap_both_sides_at_0_8_mm": true
-      },
-      {
-        "point_mm": [
-          500,
-          380
-        ],
-        "dpi": 1200,
-        "raster_normal_width_mm": 0.3,
-        "white_gap_both_sides_at_0_8_mm": true
-      }
-    ],
-    "glyph_raster": {
-      "dpi": 600,
-      "glyph_source_identity": true,
-      "exact_painting_paths_and_clips_identity": true,
-      "all_text_runs": 84,
-      "overlap_cases": [],
-      "new_only_cases": [],
-      "total_added_pixels": 0,
-      "manufacturing_release_allowed": false
     }
   },
-  "negatives": [
-    {
-      "case": "STEP:length",
-      "reason": "analytic independent intersection volume"
-    },
-    {
-      "case": "STEP:width",
-      "reason": "analytic independent intersection volume"
-    },
-    {
-      "case": "STEP:thickness",
-      "reason": "analytic independent intersection volume"
-    },
-    {
-      "case": "STEP:O1_x",
-      "reason": "('addressed analytic surface', (0.7853981633974483, 5, 42, 28, 17, 1, 17, 24, 482.54533624785))"
-    },
-    {
-      "case": "STEP:O1_y",
-      "reason": "analytic independent intersection volume"
-    },
-    {
-      "case": "STEP:O2_x",
-      "reason": "('addressed analytic surface', (1.0471975511965976, 15, 94, 57, 0, -1, 0, 5.196152422706632, 685.6161596805343))"
-    },
-    {
-      "case": "STEP:O2_y",
-      "reason": "('addressed analytic surface', (1.0471975511965976, 15, 94, 57, 0, -1, 0, 5.196152422706632, 685.6161596805343))"
-    },
-    {
-      "case": "STEP:O1_minor",
-      "reason": "analytic independent intersection volume"
-    },
-    {
-      "case": "STEP:O2_minor",
-      "reason": "analytic independent intersection volume"
-    },
-    {
-      "case": "STEP:O1_major",
-      "reason": "analytic independent intersection volume"
-    },
-    {
-      "case": "STEP:O2_major",
-      "reason": "analytic independent intersection volume"
-    },
-    {
-      "case": "STEP:O1_angle",
-      "reason": "analytic independent intersection volume"
-    },
-    {
-      "case": "STEP:O2_angle",
-      "reason": "analytic independent intersection volume"
-    },
-    {
-      "case": "STEP:no_O1_cone",
-      "reason": "analytic independent intersection volume"
-    },
-    {
-      "case": "STEP:no_O2_cone",
-      "reason": "analytic independent intersection volume"
-    },
-    {
-      "case": "STEP:O1_reverse",
-      "reason": "analytic independent intersection volume"
-    },
-    {
-      "case": "STEP:O2_reverse",
-      "reason": "('addressed analytic surface', (1.0471975511965976, 15, 94, 57, 0, -1, 0, 5.196152422706632, 685.6161596805343))"
-    },
-    {
-      "case": "STEP:slot_y",
-      "reason": "analytic independent intersection volume"
-    },
-    {
-      "case": "STEP:slot_no_overlap",
-      "reason": "analytic independent intersection volume"
-    },
-    {
-      "case": "STEP:slot_width",
-      "reason": "analytic independent intersection volume"
-    },
-    {
-      "case": "STEP:slot_length",
-      "reason": "analytic independent intersection volume"
-    },
-    {
-      "case": "STEP:slot_depth",
-      "reason": "analytic independent intersection volume"
-    },
-    {
-      "case": "STEP:slot_square",
-      "reason": "analytic independent intersection volume"
-    },
-    {
-      "case": "PDF:old_width",
-      "reason": "('paper minimum width', 0.22)"
-    },
-    {
-      "case": "PDF:no_A_hatch",
-      "reason": "3 actual clip hatch groups"
-    },
-    {
-      "case": "PDF:no_B_hatch",
-      "reason": "3 actual clip hatch groups"
-    },
-    {
-      "case": "PDF:no_C_hatch",
-      "reason": "3 actual clip hatch groups"
-    },
-    {
-      "case": "PDF:wrong_C_label",
-      "reason": ""
-    },
-    {
-      "case": "PDF:wrong_length",
-      "reason": "('dimension physical', '126±0,2', '127±0,2')"
-    },
-    {
-      "case": "PDF:reverse_C",
-      "reason": ""
-    },
-    {
-      "case": "PDF:swap_O1",
-      "reason": "actual hole address"
-    },
-    {
-      "case": "PDF:wrong_slot_length",
-      "reason": "('dimension physical', '70±0,1', '71±0,1')"
-    },
-    {
-      "case": "PDF:wrong_slot_y",
-      "reason": "('dimension physical', '42±0,1', '43±0,1')"
-    },
-    {
-      "case": "PDF:wrong_slot_width",
-      "reason": "('dimension physical', '10±0,1', '11±0,1')"
-    },
-    {
-      "case": "PDF:wrong_slot_depth",
-      "reason": "('dimension physical', '10±0,1', '11±0,1')"
-    },
-    {
-      "case": "PDF:wrong_O1_major",
-      "reason": "('dimension physical', '⌀24±0,1', '⌀25±0,1')"
-    },
-    {
-      "case": "PDF:wrong_O1_minor",
-      "reason": "('dimension physical', '⌀10±0,1', '⌀11±0,1')"
-    },
-    {
-      "case": "PDF:wrong_O1_angle",
-      "reason": "('true included angle', '90°±0,5°', '45°±0,5°', 1)"
-    },
-    {
-      "case": "PDF:wrong_O2_major",
-      "reason": "('dimension physical', '⌀30±0,1', '⌀31±0,1')"
-    },
-    {
-      "case": "PDF:wrong_O2_minor",
-      "reason": "('dimension physical', '⌀12±0,1', '⌀13±0,1')"
-    },
-    {
-      "case": "PDF:wrong_O2_angle",
-      "reason": "('true included angle', '120°±0,5°', '60°±0,5°', 1)"
-    },
-    {
-      "case": "PDF:wrong_datum",
-      "reason": ""
-    },
-    {
-      "case": "PDF:wrong_ra",
-      "reason": ""
-    },
-    {
-      "case": "PDF:wrong_O2_y",
-      "reason": ""
-    },
-    {
-      "case": "PDF:wrong_scope",
-      "reason": ""
-    },
-    {
-      "case": "PDF:missing_ra",
-      "reason": ""
-    }
-  ],
-  "negative_count": 46,
+  "manufacturing_release_allowed": false,
   "exact_pdf_repeat": true,
-  "step_sha256": "683907b3dec97a88716a82d3f3b9e32c7b1c7877f1f7c480771f578a01b2a736",
-  "pdf_sha256": "d814402adaa5e208f817e0e0da68039b63faadef192cf92ebd3f8d0cf92133d5",
-  "manufacturing_release_allowed": false
+  "historical_profile_report": {
+    "sha256": "911defbf8f6ce543859ea51e575c2c81975c5657be1f119367925cccac15fe44",
+    "pdf_sha256": "d814402adaa5e208f817e0e0da68039b63faadef192cf92ebd3f8d0cf92133d5",
+    "negative_cases_not_relabelled_current": true
+  },
+  "sha256": {
+    "SPURV-0244.step": "683907b3dec97a88716a82d3f3b9e32c7b1c7877f1f7c480771f578a01b2a736",
+    "SPURV-0244.pdf": "afa368c81201a2bdef54cf584a57a86c4eaf7b389e039938d6bc857b29fb9632",
+    "requirements.json": "b43a798975545a3c95a7330d973520bbef0ad457595dca7b1dd752e5915e66ca"
+  }
 }

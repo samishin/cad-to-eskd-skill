@@ -219,7 +219,7 @@ def draw(path,g,r,mode=""):
     s.text(408,63,"3. Заусенцы удалить.",3.45,False)
     s.text(408,75,"УЧЕБНЫЙ ЛИСТ. НЕ ДЛЯ ПРОИЗВОДСТВА.",3.55,False)
     form1(s,designation=r["designation"],name=NAME,material=r["material"],
-          page_format="А2",scale="2:1",revision=r["revision"],auxiliary=False)
+          page_format="А2",scale="2:1",revision=r["revision"],auxiliary=True)
     s.finish()
 
 

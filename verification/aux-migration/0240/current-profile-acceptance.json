@@ -1,0 +1,116 @@
+{
+  "id": "СПУРВ.0240",
+  "pdf_sha256": "4b7a0574799ab06c751e01a24287886a5e827dfaff1bf113f00d72cf50075cab",
+  "profile": "three_separate_unequal_annular_sector_lands_two_blind_flat_bottom_holes",
+  "evidence": {
+    "pdf_sha256": "4b7a0574799ab06c751e01a24287886a5e827dfaff1bf113f00d72cf50075cab",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "three_separate_unequal_annular_sector_lands_two_blind_flat_bottom_holes_fixed_nominal_01",
+    "evidence": {
+      "form1_checked": true,
+      "paper_width_histogram": {
+        "0.6": 7245,
+        "0.3": 1337,
+        "0.8": 6,
+        "0.45": 3,
+        "0.55": 1,
+        "0.52": 4,
+        "0.35": 7,
+        "0.48": 1
+      },
+      "hatch_width_mm": 0.3,
+      "hatch_paths": 1089,
+      "hatch_material_witnesses": 6,
+      "hatch_void_witnesses": 5,
+      "vector_raster_samples": [
+        1952,
+        4173,
+        1460,
+        1475,
+        1372
+      ],
+      "section_traces": 6,
+      "dimension_lines": 6,
+      "actual_feature_leaders": 5,
+      "datum_addresses": 2,
+      "actual_center_crosses": 3,
+      "polar_table_cells": 35,
+      "roughness_symbol_addresses": 2,
+      "tt_lines": 10,
+      "manufacturing_release_allowed": false,
+      "paper_spacing": [
+        {
+          "id": "OD",
+          "against": "contour",
+          "centerline_gap_mm": 23,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "baseT",
+          "against": "contour",
+          "centerline_gap_mm": 15,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "P1height",
+          "against": "contour",
+          "centerline_gap_mm": 40,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "P2height",
+          "against": "contour",
+          "centerline_gap_mm": 28,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "P3height",
+          "against": "contour",
+          "centerline_gap_mm": 46,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        }
+      ],
+      "extension_projections_mm": [
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "geometry": {
+        "volume_mm3": 154727.19064719556,
+        "analytic_volume_mm3": 154727.1906471891,
+        "cylinder_addresses": 10,
+        "sector_end_angles": 6,
+        "material_void_probes": 378,
+        "section_loops": [
+          2,
+          2,
+          2
+        ],
+        "manufacturing_release_allowed": false
+      }
+    }
+  },
+  "proof_sha256": "3a7c57943c468d4ef12e548cb61558bcf2df6941ad820b5b972fdbc114306bba",
+  "render_log_sha256": "b27f061ab2870945fff49d09a3faa978107d58fa090e16b8db68ebacb1e357b8",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

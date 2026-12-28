@@ -1,0 +1,81 @@
+{
+  "id": "СПУРВ.0062",
+  "pdf_sha256": "85abe0a7b66887c0cb44b2c7a480215694ab248692ecb135f98c1071cfb5684e",
+  "profile": "bend_window",
+  "evidence": {
+    "pdf_sha256": "85abe0a7b66887c0cb44b2c7a480215694ab248692ecb135f98c1071cfb5684e",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "bend_window_fixed_nominal_01",
+    "evidence": {
+      "tokens": 21,
+      "outline_samples": [
+        392,
+        287,
+        253,
+        223
+      ],
+      "BRep_edges": [
+        15,
+        14,
+        8,
+        10
+      ],
+      "flat_cut_edges": 8,
+      "dimension_strokes_bound": 6,
+      "split_bend_marker": true,
+      "flat_window_length": 11.911504,
+      "geometry": {
+        "inner_radius": 8.0,
+        "outer_radius": 10.0,
+        "thickness": 2.0,
+        "bend_deg": 90.00000000000597,
+        "legs": [
+          36.0,
+          28.0
+        ],
+        "width": 40.0,
+        "window_y": [
+          -4.0,
+          4.0
+        ],
+        "window_start": -5.0,
+        "window_ang_inner": 45.00000000000001,
+        "window_ang_outer": 45.00000000000003,
+        "K": 0.4,
+        "probe_count": 9,
+        "volume_mm3": 6057.876019763411
+      },
+      "negative_inner_angle_deg": 62.11443316390433,
+      "cut_dxf": {
+        "units": "mm",
+        "length": 77.823007675796,
+        "width": 40.0,
+        "window_length": 11.911503837897548,
+        "window_origin": [
+          31.0,
+          16.0
+        ],
+        "CUT_closed": 2,
+        "BEND_runs": 0,
+        "cut_bend_overlap": false
+      },
+      "layout_dxf": {
+        "units": "mm",
+        "length": 77.823007675796,
+        "width": 40.0,
+        "window_length": 11.911503837897548,
+        "window_origin": [
+          31.0,
+          16.0
+        ],
+        "CUT_closed": 2,
+        "BEND_runs": 2,
+        "cut_bend_overlap": false
+      }
+    }
+  },
+  "proof_sha256": "707e88b20bc61bd097a170dec68f4117c6d93154dbfdc6fb0b454048d245720a",
+  "render_log_sha256": "f526ccf004f27cb0dce985911d30243114d74b68419a826f81a018129aa9561f",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

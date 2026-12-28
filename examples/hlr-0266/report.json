@@ -1,0 +1,481 @@
+{
+  "status": "pass",
+  "model": {
+    "step_sha256": "962b11a2a1e052c9087536ed59a936ffacb6392d20673c3b043014753c17479e",
+    "unique_definitions": 3,
+    "leaf_occurrences": 4,
+    "contacts": [
+      [
+        "P1_SHELL",
+        "P2_BOTTOM",
+        1939.9999999999995
+      ],
+      [
+        "P1_SHELL",
+        "P3_EAR_LEFT",
+        119.99999999999997
+      ],
+      [
+        "P1_SHELL",
+        "P3_EAR_RIGHT",
+        119.99999999999997
+      ],
+      [
+        "P2_BOTTOM",
+        "P3_EAR_LEFT",
+        0.0
+      ],
+      [
+        "P2_BOTTOM",
+        "P3_EAR_RIGHT",
+        0.0
+      ],
+      [
+        "P3_EAR_LEFT",
+        "P3_EAR_RIGHT",
+        0.0
+      ]
+    ],
+    "boundary_probes": 342,
+    "closed_loop_edge_lengths_mm": [
+      112.0,
+      82.0,
+      112.0,
+      82.0
+    ],
+    "closed_loop_length_mm": 388.0,
+    "open_seam_lengths_mm": [
+      24,
+      24
+    ],
+    "halfspace_volumes_mm3": [
+      65300.672587712834,
+      62516.672587712805
+    ],
+    "manufacturing_release_allowed": false
+  },
+  "pdf": {
+    "pdf_sha256": "54646df3b5ceecef3a5147cf8349cbeb63d039e49c281f2af5960e4e0712dd15",
+    "contour_segments": [
+      10,
+      270,
+      190,
+      14
+    ],
+    "full_cut_rear_edges": [
+      162,
+      2
+    ],
+    "physical_hatch": [
+      {
+        "cut": 0,
+        "occurrence": "P1_SHELL",
+        "area_mm2": 368,
+        "ink": [
+          471,
+          471
+        ]
+      },
+      {
+        "cut": 0,
+        "occurrence": "P2_BOTTOM",
+        "area_mm2": 560,
+        "ink": [
+          22,
+          22
+        ]
+      },
+      {
+        "cut": 0,
+        "occurrence": "P3_EAR_LEFT",
+        "area_mm2": 70,
+        "ink": [
+          58,
+          58
+        ]
+      },
+      {
+        "cut": 0,
+        "occurrence": "P3_EAR_RIGHT",
+        "area_mm2": 70,
+        "ink": [
+          58,
+          58
+        ]
+      },
+      {
+        "cut": 1,
+        "occurrence": "P1_SHELL",
+        "area_mm2": 368,
+        "ink": [
+          472,
+          472
+        ]
+      },
+      {
+        "cut": 1,
+        "occurrence": "P2_BOTTOM",
+        "area_mm2": 410,
+        "ink": [
+          22,
+          22
+        ]
+      }
+    ],
+    "physical_weld_paths": 6,
+    "weld_half_arrows": 3,
+    "closed_circle_mm": 3.5,
+    "leg_triangle_h_mm": 3.5,
+    "TT_lines": 10,
+    "TT_bounds_mm": [
+      718.0001447889539,
+      445.72507595486104,
+      805.473659939236,
+      508.9720336914062
+    ],
+    "auxiliary_form1": {
+      "upper_start_mm": 302.0,
+      "lower_start_mm": 444.0,
+      "gap_mm": 22,
+      "actual_cells": 7,
+      "actual_divider_widths_mm": [
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          841.0000013563367,
+          594.000177001953
+        ],
+        "bbox_mm": [
+          40.13630981445312,
+          8.38785876168145,
+          69.85732082790798,
+          13.587858973609075
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0266 СБ",
+        "glyphs": 13
+      }
+    },
+    "manufacturing_release_allowed": false
+  },
+  "specification": {
+    "format": "A4",
+    "positions": 3,
+    "quantity": [
+      1,
+      1,
+      2
+    ],
+    "form2": {
+      "form2_mm": [
+        185,
+        40
+      ],
+      "checked_graphs": [
+        "1",
+        "2",
+        "4",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "graph9": "unknown_blank_blocker",
+      "graph35": "not_inserted_without_authority",
+      "required_segments": 24,
+      "organization_verified": false,
+      "release_allowed": false
+    },
+    "specification_pdf_sha256": "c5a1a0e38250fc0edfda90df3cf3cff553486ce8f466847df5e2938bd882f58b",
+    "specification_csv_sha256": "b7fe6346b3266595ac3c6e442e535b604dcc0c2dbf02e232a6b97b3a59f1ab9f",
+    "occurrences_csv_sha256": "08acd88b0d6f67f239cc2504f12470905a6bbf4abdbc11bdb1ef004fe4cce2ee"
+  },
+  "glyph": {
+    "SPURV-0266.pdf": {
+      "dpi": 600,
+      "glyph_source_identity": true,
+      "exact_painting_paths_and_clips_identity": true,
+      "all_text_runs": 83,
+      "overlap_cases": [],
+      "new_only_cases": [],
+      "total_added_pixels": 0,
+      "manufacturing_release_allowed": false,
+      "pdf_sha256": "54646df3b5ceecef3a5147cf8349cbeb63d039e49c281f2af5960e4e0712dd15"
+    },
+    "specification.pdf": {
+      "dpi": 600,
+      "glyph_source_identity": true,
+      "exact_painting_paths_and_clips_identity": true,
+      "all_text_runs": 45,
+      "overlap_cases": [],
+      "new_only_cases": [],
+      "total_added_pixels": 0,
+      "manufacturing_release_allowed": false,
+      "pdf_sha256": "c5a1a0e38250fc0edfda90df3cf3cff553486ce8f466847df5e2938bd882f58b"
+    }
+  },
+  "exact_pdf_spec_and_csv_replay": true,
+  "negative_count": 49,
+  "negative_results": [
+    {
+      "test": "CAD_shell_thick",
+      "status": "rejected",
+      "reason": "volume"
+    },
+    {
+      "test": "CAD_short_bottom",
+      "status": "rejected",
+      "reason": "volume"
+    },
+    {
+      "test": "CAD_bottom_thick",
+      "status": "rejected",
+      "reason": "volume"
+    },
+    {
+      "test": "CAD_ear_hole_d",
+      "status": "rejected",
+      "reason": "volume"
+    },
+    {
+      "test": "CAD_ear_hole_x",
+      "status": "rejected",
+      "reason": "true mounting bore"
+    },
+    {
+      "test": "CAD_missing_bottom",
+      "status": "rejected",
+      "reason": "XCAF hierarchy/count"
+    },
+    {
+      "test": "CAD_bottom_shift",
+      "status": "rejected",
+      "reason": "('occurrence address', 'P2_BOTTOM')"
+    },
+    {
+      "test": "CAD_bottom_lift",
+      "status": "rejected",
+      "reason": "('occurrence address', 'P2_BOTTOM')"
+    },
+    {
+      "test": "CAD_missing_ear",
+      "status": "rejected",
+      "reason": "XCAF hierarchy/count"
+    },
+    {
+      "test": "CAD_swap_ears",
+      "status": "rejected",
+      "reason": "('occurrence address', 'P3_EAR_LEFT')"
+    },
+    {
+      "test": "CAD_ear_gap",
+      "status": "rejected",
+      "reason": "('occurrence address', 'P3_EAR_RIGHT')"
+    },
+    {
+      "test": "CAD_ear_shift",
+      "status": "rejected",
+      "reason": "('occurrence address', 'P3_EAR_RIGHT')"
+    },
+    {
+      "test": "CAD_extra_bead",
+      "status": "rejected",
+      "reason": "XCAF hierarchy/count"
+    },
+    {
+      "test": "PDF_wrong_weld_address",
+      "status": "rejected",
+      "reason": "weld physical address"
+    },
+    {
+      "test": "PDF_merge_group",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "PDF_wrong_side",
+      "status": "rejected",
+      "reason": "front side seam code"
+    },
+    {
+      "test": "PDF_double_arrow",
+      "status": "rejected",
+      "reason": "one-sided leader arrow"
+    },
+    {
+      "test": "PDF_wrong_type",
+      "status": "rejected",
+      "reason": "front side seam code"
+    },
+    {
+      "test": "PDF_wrong_leg",
+      "status": "rejected",
+      "reason": "front side seam code"
+    },
+    {
+      "test": "PDF_mount_instead_closed",
+      "status": "rejected",
+      "reason": "closed weld circle d3.5 at kink"
+    },
+    {
+      "test": "PDF_missing_closed_sign",
+      "status": "rejected",
+      "reason": "closed weld circle d3.5 at kink"
+    },
+    {
+      "test": "PDF_wrong_circle_d",
+      "status": "rejected",
+      "reason": "closed weld circle d3.5 at kink"
+    },
+    {
+      "test": "PDF_missing_open_sign",
+      "status": "rejected",
+      "reason": "open seam sign"
+    },
+    {
+      "test": "PDF_wrong_open_sign",
+      "status": "rejected",
+      "reason": "open seam sign"
+    },
+    {
+      "test": "PDF_break_closed_loop",
+      "status": "rejected",
+      "reason": "physical seam map closed/open path"
+    },
+    {
+      "test": "PDF_hidden_visible_seam",
+      "status": "rejected",
+      "reason": "physical seam map closed/open path"
+    },
+    {
+      "test": "PDF_missing_ear_seam",
+      "status": "rejected",
+      "reason": "physical seam map closed/open path"
+    },
+    {
+      "test": "PDF_wrong_tt_group",
+      "status": "rejected",
+      "reason": "('TT exact source', '    шов по верхнему контуру дна, Z=10.')"
+    },
+    {
+      "test": "PDF_old_tt",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "PDF_wrong_gabarit",
+      "status": "rejected",
+      "reason": "('dimension', '164*', '165*')"
+    },
+    {
+      "test": "PDF_wrong_mount",
+      "status": "rejected",
+      "reason": "('dimension', '142±0,2', '141±0,2')"
+    },
+    {
+      "test": "PDF_wrong_mount_y",
+      "status": "rejected",
+      "reason": "('dimension', '42±0,1', '41±0,1')"
+    },
+    {
+      "test": "PDF_wrong_position",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "PDF_missing_hatch",
+      "status": "rejected",
+      "reason": "('actual material hatch', 0, 'P2_BOTTOM', 0, 22)"
+    },
+    {
+      "test": "PDF_removed_only",
+      "status": "rejected",
+      "reason": "('actual full CAD contour', (687.0, 58.0), (463.0, 58.0))"
+    },
+    {
+      "test": "PDF_reverse_B",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "PDF_aux_old_position",
+      "status": "rejected",
+      "reason": "FORM1_AUX_GRAPH19_25: (302.00017700195303, 60, 'Перв. примен.', 0, 0, 0)"
+    },
+    {
+      "test": "PDF_field26_empty",
+      "status": "rejected",
+      "reason": "FIELD26_EMPTY"
+    },
+    {
+      "test": "PDF_field26_wrong_angle",
+      "status": "rejected",
+      "reason": "FIELD26_ANGLE"
+    },
+    {
+      "test": "PDF_field26_wrong_id",
+      "status": "rejected",
+      "reason": "FIELD26_IDENTITY"
+    },
+    {
+      "test": "PDF_field26_mask",
+      "status": "rejected",
+      "reason": "FIELD26_MASK"
+    },
+    {
+      "test": "spec_wrong_quantity",
+      "status": "rejected",
+      "reason": "('spec row', 2, '2', '4')"
+    },
+    {
+      "test": "spec_fake_weld_part",
+      "status": "rejected",
+      "reason": "phantom part rows"
+    },
+    {
+      "test": "spec_form2_org_placeholder",
+      "status": "rejected",
+      "reason": "FORM2_FIELD_9: 'Учебный образец'"
+    },
+    {
+      "test": "spec_form2_wrong_count",
+      "status": "rejected",
+      "reason": "FORM2_FIELD_8: '2'"
+    },
+    {
+      "test": "spec_form2_wrong_designation",
+      "status": "rejected",
+      "reason": "FORM2_FIELD_2: 'СПУРВ.0266 СБ'"
+    },
+    {
+      "test": "spec_CSV",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "occurrence_CSV",
+      "status": "rejected",
+      "reason": ""
+    },
+    {
+      "test": "authority",
+      "status": "rejected",
+      "reason": "authority revision changed"
+    }
+  ],
+  "manufacturing_release_allowed": false
+}

@@ -1,0 +1,10 @@
+{
+ "schema":1,"designation":"СПУРВ.0256","name":"Блок контрольный","revision":"02","material":"",
+ "authority":"Авторское гражданское учебное задание, новая восстановительная редакция 02. Блок учебных испытаний полостей. Деталь для метрологических приспособлений; не утвержденная КД. Геометрия подтверждается STEP; допуски и Ra заданы для учебного примера без назначения метода изготовления.",
+ "body":{"length":108,"width":72,"height":32,"deviation_mm":0.2},
+ "round_chamber":{"entry":"top","center":[28,36],"diameter":30,"depth":16,"deviation_mm":0.1},
+ "rect_chamber":{"entry":"bottom","x0":64,"y0":24,"length":30,"width":24,"depth":14,"deviation_mm":0.1},
+ "connection":{"diameter":8,"diameter_deviation_mm":0.1,"angle_deg":15,"angle_dev_deg":0.5,"axis_point":[28,36,24],"axis_height_from_top_mm":8,"loc_dev_mm":0.1,"connects":"round chamber to rectangular chamber only","other_openings":false},
+ "finish":{"round_chamber_wall_and_floor_Ra":3.2,"rectangular_chamber_walls_and_roof_Ra":3.2,"channel_wall_Ra":1.6,"general_Ra":6.3},
+ "manufacturing_release_allowed":false,"no_process_or_material_confirmed":true
+}

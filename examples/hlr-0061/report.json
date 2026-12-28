@@ -1,424 +1,237 @@
 {
-  "glyph_screen": {
-    "pdf_sha256": "c74acc86d32a7d85a082b33cca8ee38fe6f838c4c7b79082e58d55767bebda96",
-    "scope": "source-separated flat vector page; candidate intersections require contextual review",
-    "state": "NO_SELECTED_INK_OVERLAP",
-    "dpi": 600,
-    "all_text_runs": 85,
-    "findings": [],
-    "manufacturing_release_allowed": false
-  },
-  "exact_pdf_repeat": true,
-  "status": "local educational prototype, no release",
-  "manufacturing_release_allowed": false,
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
   "verified": {
-    "source_tokens": 29,
-    "unilateral_deviations": [
-      {
-        "nominal": "⌀30h6",
-        "deviation": "(-0,013)",
-        "origin_mm": [
-          43.85,
-          80.856
-        ],
-        "baseline_offset_mm": 0.65,
-        "size_ratio": 0.714
-      },
-      {
-        "nominal": "⌀32h6",
-        "deviation": "(-0,016)",
-        "origin_mm": [
-          266.85,
-          80.88
-        ],
-        "baseline_offset_mm": 0.65,
-        "size_ratio": 0.714
-      },
-      {
-        "nominal": "28H15",
-        "deviation": "(+0,84)",
-        "origin_mm": [
-          116.157,
-          222.3
-        ],
-        "baseline_offset_mm": -2.1,
-        "size_ratio": 0.714
-      },
-      {
-        "nominal": "28H15",
-        "deviation": "(+0,84)",
-        "origin_mm": [
-          210.157,
-          320.3
-        ],
-        "baseline_offset_mm": -2.1,
-        "size_ratio": 0.714
-      },
-      {
-        "nominal": "8N9",
-        "deviation": "(-0,036)",
-        "origin_mm": [
-          368.74,
-          25.05
-        ],
-        "baseline_offset_mm": 0.65,
-        "size_ratio": 0.714
-      },
-      {
-        "nominal": "4",
-        "deviation": "+0,2",
-        "origin_mm": [
-          454.1,
-          53.328
-        ],
-        "baseline_offset_mm": -2.1,
-        "size_ratio": 0.714
-      },
-      {
-        "nominal": "27",
-        "deviation": "-0,2",
-        "origin_mm": [
-          520.846,
-          187.646
-        ],
-        "baseline_offset_mm": 0.65,
-        "size_ratio": 0.714
-      },
-      {
-        "nominal": "10N9",
-        "deviation": "(-0,036)",
-        "origin_mm": [
-          373.109,
-          224.842
-        ],
-        "baseline_offset_mm": 0.65,
-        "size_ratio": 0.714
-      }
-    ],
-    "native_HLR_edges": [
-      39,
-      36,
-      33
-    ],
-    "native_section_edges": [
-      6,
-      7
-    ],
-    "projection_samples": [
-      721,
-      814,
-      793
-    ],
-    "section_samples": [
-      163,
-      173
-    ],
-    "dimension_strokes_bound": 6,
-    "view_arrows_fig14": [
-      {
-        "tip_mm": [
-          103,
-          49
-        ],
-        "head_mm": 5.500028143988722,
-        "free_shaft_mm": 7.500059000651042,
-        "angle_deg": 17.49978139037514,
-        "raster_stations": 22
-      },
-      {
-        "tip_mm": [
-          363.53941758570716,
-          220.11226458128715
-        ],
-        "head_mm": 5.4999519536375505,
-        "free_shaft_mm": 9.500054722360794,
-        "angle_deg": 17.49988892881295,
-        "raster_stations": 26
-      }
-    ],
-    "axis_symbol_graphic": {
-      "height_mm": 3.5,
-      "apex_angle_deg": 60,
-      "frame_height_mm": 7,
-      "base_mm": [
-        [
-          42.97927405783631,
-          52
-        ],
-        [
-          47.02072594216369,
-          52
-        ]
-      ],
-      "vertex_mm": [
-        45,
-        48.5
-      ],
-      "diameter_line_mm": [
-        [
-          45,
-          52
-        ],
-        [
-          45,
-          112
-        ]
-      ],
-      "scope": "graphic only; functional authority not inferred"
-    },
-    "app_a": {
-      "dimension_numeric_glyphs": 33,
-      "dimension_font_h_range_mm": [
-        3.5000000592424634,
-        3.5115894634121405
-      ],
-      "datum_font_h_mm": 3.5000000592424634,
-      "symbols": [
+    "pdf_sha256": "b29fd6f7b55d30558ec01e46f81e121425d573f7c9c60dbb24f6992fcb3bc6c4",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "double_keyway_shaft_fixed_nominal_01",
+    "evidence": {
+      "source_tokens": 29,
+      "unilateral_deviations": [
         {
-          "symbol": "runout",
-          "frame_height_mm": 7,
-          "symbol_extent_mm": 5.6,
-          "font_h_range_mm": [
-            3.5000000592424634,
-            3.5115894634121405
-          ]
+          "nominal": "⌀30h6",
+          "deviation": "(-0,013)",
+          "origin_mm": [
+            43.85,
+            80.856
+          ],
+          "baseline_offset_mm": 0.65,
+          "size_ratio": 0.714
         },
         {
-          "symbol": "perp",
-          "frame_height_mm": 7,
-          "symbol_extent_mm": 5.6,
-          "font_h_range_mm": [
-            3.5000000592424634,
-            3.5000000592424634
+          "nominal": "⌀32h6",
+          "deviation": "(-0,016)",
+          "origin_mm": [
+            266.85,
+            80.88
+          ],
+          "baseline_offset_mm": 0.65,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "28H15",
+          "deviation": "(+0,84)",
+          "origin_mm": [
+            116.157,
+            222.3
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "28H15",
+          "deviation": "(+0,84)",
+          "origin_mm": [
+            210.157,
+            320.3
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "8N9",
+          "deviation": "(-0,036)",
+          "origin_mm": [
+            368.74,
+            25.05
+          ],
+          "baseline_offset_mm": 0.65,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "4",
+          "deviation": "+0,2",
+          "origin_mm": [
+            454.1,
+            53.328
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "27",
+          "deviation": "-0,2",
+          "origin_mm": [
+            520.846,
+            187.646
+          ],
+          "baseline_offset_mm": 0.65,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "10N9",
+          "deviation": "(-0,036)",
+          "origin_mm": [
+            373.109,
+            224.842
+          ],
+          "baseline_offset_mm": 0.65,
+          "size_ratio": 0.714
+        }
+      ],
+      "native_HLR_edges": [
+        39,
+        36,
+        33
+      ],
+      "native_section_edges": [
+        6,
+        7
+      ],
+      "projection_samples": [
+        721,
+        814,
+        793
+      ],
+      "section_samples": [
+        163,
+        173
+      ],
+      "dimension_strokes_bound": 6,
+      "view_arrows_fig14": [
+        {
+          "tip_mm": [
+            103,
+            49
+          ],
+          "head_mm": 5.500028143988722,
+          "free_shaft_mm": 7.500059000651042,
+          "angle_deg": 17.49978139037514,
+          "raster_stations": 22
+        },
+        {
+          "tip_mm": [
+            363.53941758570716,
+            220.11226458128715
+          ],
+          "head_mm": 5.4999519536375505,
+          "free_shaft_mm": 9.500054722360794,
+          "angle_deg": 17.49988892881295,
+          "raster_stations": 26
+        }
+      ],
+      "axis_symbol_graphic": {
+        "height_mm": 3.5,
+        "apex_angle_deg": 60,
+        "frame_height_mm": 7,
+        "base_mm": [
+          [
+            42.97927405783631,
+            52
+          ],
+          [
+            47.02072594216369,
+            52
           ]
+        ],
+        "vertex_mm": [
+          45,
+          48.5
+        ],
+        "diameter_line_mm": [
+          [
+            45,
+            52
+          ],
+          [
+            45,
+            112
+          ]
+        ],
+        "scope": "graphic only; functional authority not inferred"
+      },
+      "app_a": {
+        "dimension_numeric_glyphs": 33,
+        "dimension_font_h_range_mm": [
+          3.5000000592424634,
+          3.5115894634121405
+        ],
+        "datum_font_h_mm": 3.5000000592424634,
+        "symbols": [
+          {
+            "symbol": "runout",
+            "frame_height_mm": 7,
+            "symbol_extent_mm": 5.6,
+            "font_h_range_mm": [
+              3.5000000592424634,
+              3.5115894634121405
+            ]
+          },
+          {
+            "symbol": "perp",
+            "frame_height_mm": 7,
+            "symbol_extent_mm": 5.6,
+            "font_h_range_mm": [
+              3.5000000592424634,
+              3.5000000592424634
+            ]
+          }
+        ]
+      },
+      "mass_kg_calculated": 0.517026672,
+      "geometry": [
+        {
+          "id": "A",
+          "angle_deg": 3.3247843370312778e-16,
+          "floor_mm": 11.0,
+          "depth_t1_mm": 4,
+          "opposite_to_floor_mm": 26,
+          "chord_to_floor_mm": 3.456832,
+          "width": 8,
+          "radius": 0.2,
+          "interval": [
+            10,
+            38
+          ],
+          "section_edges": 6
+        },
+        {
+          "id": "B",
+          "angle_deg": 67.00000000000043,
+          "floor_mm": 11.0,
+          "depth_t1_mm": 5,
+          "opposite_to_floor_mm": 27,
+          "chord_to_floor_mm": 4.198684,
+          "width": 10,
+          "radius": 0.3,
+          "interval": [
+            57,
+            85
+          ],
+          "section_edges": 7
         }
       ]
-    },
-    "mass_kg_calculated": 0.517026672
-  },
-  "geometry": [
-    {
-      "id": "A",
-      "angle_deg": 3.3247843370312778e-16,
-      "floor_mm": 11.0,
-      "depth_t1_mm": 4,
-      "opposite_to_floor_mm": 26,
-      "chord_to_floor_mm": 3.456832,
-      "width": 8,
-      "radius": 0.2,
-      "interval": [
-        10,
-        38
-      ],
-      "section_edges": 6
-    },
-    {
-      "id": "B",
-      "angle_deg": 67.00000000000043,
-      "floor_mm": 11.0,
-      "depth_t1_mm": 5,
-      "opposite_to_floor_mm": 27,
-      "chord_to_floor_mm": 4.198684,
-      "width": 10,
-      "radius": 0.3,
-      "interval": [
-        57,
-        85
-      ],
-      "section_edges": 7
     }
-  ],
-  "volume_mm3": 65863.27033240095,
-  "mass_estimate_kg": 0.5170266721093474,
-  "mutation_rejections": [
-    [
-      "mirrored",
-      "floor direction/address"
-    ],
-    [
-      "axial_shift",
-      "axial slot address"
-    ],
-    [
-      "depth_shift",
-      "floor coordinate"
-    ],
-    [
-      "wrong_width",
-      "floor width"
-    ],
-    [
-      "wrong_radius",
-      "axial slot address"
-    ],
-    [
-      "wrong_step",
-      "diameter or shoulder mismatch"
-    ],
-    [
-      "ref",
-      "['Б-Б(5:1)']"
-    ],
-    [
-      "depthA",
-      "4: ambiguous or missing addressed nominal"
-    ],
-    [
-      "depthB",
-      "27: ambiguous or missing addressed nominal"
-    ],
-    [
-      "chord",
-      "t1 is tangent-to-floor not chord-to-floor"
-    ],
-    [
-      "wrongBanchor",
-      "d-t1 dimension line address"
-    ],
-    [
-      "sign",
-      "27: expected -0,2, found +0,2"
-    ],
-    [
-      "swap_width",
-      "('dimension token count', '8N9', 2)"
-    ],
-    [
-      "angle",
-      "('dimension token count', '67°±0,5°', 0)"
-    ],
-    [
-      "duplicate",
-      "duplicate working depth / chamfer count"
-    ],
-    [
-      "ra",
-      "['Ra3,2']"
-    ],
-    [
-      "mass",
-      "PDF_FORM1_MASS: графа 5: ожидалось «0,517», прочитано «0,5170»; проверьте видимость и единицы."
-    ],
-    [
-      "printed_zero",
-      "⌀30h6: expected one printed deviation, got ['0', '(-0,013)']"
-    ],
-    [
-      "missing_parentheses",
-      "⌀30h6: expected (-0,013), found -0,013"
-    ],
-    [
-      "wrong_deviation_row",
-      "⌀30h6: wrong upper/lower baseline"
-    ],
-    [
-      "general_unscaled",
-      "roughness short leg"
-    ],
-    [
-      "bracket_oversized",
-      "roughness short leg"
-    ],
-    [
-      "general_wrong_value",
-      "roughness parameter text"
-    ],
-    [
-      "old_view_arrow",
-      "('aux view arrow ГОСТ 2.305-2008 fig14', (103, 49), 2.7000267876519146, 10.30006035698785, 23.02804625680344)"
-    ],
-    [
-      "reverse_view_arrow",
-      "('aux view arrow base/direction', (103, 49))"
-    ],
-    [
-      "short_view_stem",
-      "('aux view arrow ГОСТ 2.305-2008 fig14', (103, 49), 5.500028143988722, 2.5001488579644047, 17.49978139037514)"
-    ],
-    [
-      "old_axis_triangle",
-      "axis symbol triangle base inverted or disconnected"
-    ],
-    [
-      "axis_off_dimension",
-      "axis symbol triangle base inverted or disconnected"
-    ],
-    [
-      "old_shoulder_corner",
-      "perpendicularity arrow address on shoulder interior"
-    ],
-    [
-      "old_triangle_size",
-      "axis symbol triangle base inverted or disconnected"
-    ],
-    [
-      "old_fcf_symbol",
-      "('App.A frame or symbol', (205.7, 129.3), (211.3, 123.7))"
-    ],
-    [
-      "old_fcf_font",
-      "('actual font h', [3.3000003606106874, 3.3000003606106874, 3.3109275141226435])"
-    ],
-    [
-      "short_fcf_frame",
-      "('App.A frame or symbol', (234, 123), (234, 130))"
-    ],
-    [
-      "wrong_angle_font",
-      "('actual font h', [3.6000000325859416, 3.6000000325859416, 3.6000000325859416, 3.6000000325859416])"
-    ],
-    [
-      "masked_section",
-      "raster contour occluded"
-    ],
-    [
-      "masked_dimension",
-      "dimension stroke occluded"
-    ],
-    [
-      "nominal_crosses_row",
-      "GOST row from design nominal"
-    ],
-    [
-      "bad_nominal_row",
-      "GOST row from design nominal"
-    ],
-    [
-      "bad_fit",
-      "normal shaft fit"
-    ],
-    [
-      "bad_depth_sign",
-      "depth sign"
-    ],
-    [
-      "bad_length",
-      "length field"
-    ],
-    [
-      "bad_root_radius",
-      "radius limit"
-    ],
-    [
-      "bad_surface_requirement",
-      "profile is not revision-identical; route to manual review"
-    ],
-    [
-      "masked_view_arrow",
-      "('aux view arrow masked', (103, 49))"
-    ]
-  ],
-  "volume_delta_mm3": {
-    "mirrored": -0.2095780190138612,
-    "axial_shift": 3.215066681150347e-05,
-    "depth_shift": 77.56180935936572,
-    "wrong_width": 211.45455561993003,
-    "wrong_radius": -0.7176307393820025,
-    "wrong_step": 2.117830676419544
+  },
+  "manufacturing_release_allowed": false,
+  "exact_pdf_repeat": true,
+  "historical_profile_report": {
+    "sha256": "f963bf7e5e9749e1f3cd263b93cf03ff892ae9e2703d254f58883e5ca2f9276a",
+    "pdf_sha256": "c74acc86d32a7d85a082b33cca8ee38fe6f838c4c7b79082e58d55767bebda96",
+    "negative_cases_not_relabelled_current": true
   },
   "sha256": {
     "SPURV-0061.step": "b34778e2ca37ee9e9df9dc84d4ce02147bb48ea9e61a9acf0421102f44a80876",
-    "SPURV-0061.pdf": "c74acc86d32a7d85a082b33cca8ee38fe6f838c4c7b79082e58d55767bebda96",
+    "SPURV-0061.pdf": "b29fd6f7b55d30558ec01e46f81e121425d573f7c9c60dbb24f6992fcb3bc6c4",
     "requirements.json": "2b00808020b46b121a38c97ab8ec3afede204fbf8a3b2d93cd11bcd60c7d43bf"
   }
 }

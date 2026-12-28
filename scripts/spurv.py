@@ -10,6 +10,7 @@ PROFILES = {
     'pocket': ('Прямоугольная плита с одним скруглённым глухим карманом', 'pocket.md', 'examples/pocket/pocket.step', 'examples/pocket/requirements.json'),
     'slotted_plate': ('Прямоугольная плита: 1–2 продольных паза на общей линии и сквозные отверстия; ограниченная компоновка А3', 'slots.md', 'examples/slots/guide/plate.step', 'examples/slots/guide/requirements.json'),
     'eccentric_bush': ('Эксцентриковая втулка: две параллельные оси Z, один нижний бурт и верхняя расточка; ограниченная компоновка А3', 'eccentric-bush.md', 'examples/eccentric-bush/bush.step', 'examples/eccentric-bush/requirements.json'),
+    'opposed_inner_cone_spindle': ('Шпиндель с двумя противоположными внутренними конусами, тремя проточками и наружной лыской; ограниченная A1', 'opposed-inner-cone-spindle.md', 'examples/hlr-0235/SPURV-0235.step', 'examples/hlr-0235/live-demo-requirements.json'),
     'dual_cone_shaft': ('Вал с двумя противоположными конусами, проточкой и открытым полукруглым пазом; ограниченная A2', 'dual-cone-shaft.md', 'examples/hlr-0169/SPURV-0169.step', 'examples/hlr-0169/live-demo-requirements.json'),
     'spherical_plate': ('Пластина со скошенным углом, кольцевой ступенью, сферой и тремя действительными зенковками; ограниченная A2', 'spherical-plate.md', 'examples/hlr-0176/SPURV-0176.step', 'examples/hlr-0176/live-demo-requirements.json'),
     'arc_slot_plate': ('Круглая плита с лыской, двумя действительными дуговыми пазами, двумя сквозными ступенчатыми расточками и центральными фасками; ограниченная А2', 'arc-slot-plate.md', 'examples/hlr-0123/SPURV-0123.step', 'examples/hlr-0123/live-demo-requirements.json'),
@@ -36,6 +37,8 @@ REVIEW = [
  'Наименование, обозначение, материал, масса при подтверждённой плотности, ревизия, утверждённый штамп и применимая редакция ЕСКД.',
  'Функциональная ориентация, достаточность видов/разрезов, визуальная читаемость конечного PDF и независимый нормоконтроль.',
 ]
+
+FORM1_AUX_PROFILES={'flange','pocket','slotted_plate','conical_sleeve','polar_flange','bearing_cup','dovetail_guide','stepped_section','bent_section','arc_slot_plate','spherical_plate','dual_cone_shaft','opposed_inner_cone_spindle'}
 
 def sha(path): return hashlib.sha256(path.read_bytes()).hexdigest()
 def read_json(path):
@@ -404,6 +407,17 @@ def spherical_questionnaire(step,req,a):
     return {'status':'needs_input' if missing or bad else 'ready_for_profile_check','profile':'spherical_plate','step_sha256':before,'geometry':g,'nominal_addresses':addr,'ideal_limit_check':limits,'missing':missing,'blocked':bad,'requirements_template':template,'manual_review':REVIEW,'manufacturing_release_allowed':False}
 
 
+def opposed_inner_questionnaire(step,req,a):
+    from opposed_inner_cone_spindle_live_geometry import read
+    from opposed_inner_cone_spindle_live_contract import questionnaire as q
+    before=sha(step)
+    try:g=read(step)
+    except (ValueError,RuntimeError,AssertionError,TypeError,OSError) as exc:
+        return {'status':'manual_review','profile':'opposed_inner_cone_spindle','step_sha256':before,'blocked':[str(exc)],'missing':[],'manufacturing_release_allowed':False,'manual_review':REVIEW}
+    if g['step_sha256']!=before or sha(step)!=before:raise ValueError('Геометрия STEP не подтверждена.')
+    return {**q(g,req,a.section_y),'manual_review':REVIEW}
+
+
 def dual_cone_questionnaire(step,req,a):
     from dual_cone_shaft_live_contract import REQ,STATIONS,DIAMETERS,SLOT,RA,SCOPE,ORIENT,NO_MATERIAL,NO_GENERAL,validate,nominals
     from dual_cone_shaft_live_exact import verify_exact
@@ -552,12 +566,12 @@ def doctor(a):
     except (ValueError,OSError,subprocess.TimeoutExpired):checks['freecad']=False
     core=['pdftotext','pdftoppm','pdftocairo','pdfinfo','pdfimages','reportlab','fitz','freecad']
     ok=all(checks[x] for x in core)
-    return {'status':'ready' if ok else 'missing_dependencies','checks':checks,'optional_full_corpus':['cadquery','ezdxf'],'profile_extra_dependencies':{'conical_sleeve':{'cadquery':checks['cadquery']}},'cad_python':a.cad_python,'freecad_lib':str(a.freecad_lib),'manufacturing_release_allowed':False}
+    return {'status':'ready' if ok else 'missing_dependencies','checks':checks,'optional_full_corpus':['cadquery','ezdxf'],'profile_extra_dependencies':{'conical_sleeve':{'cadquery':checks['cadquery']},'opposed_inner_cone_spindle':{'cadquery':checks['cadquery']}},'cad_python':a.cad_python,'freecad_lib':str(a.freecad_lib),'manufacturing_release_allowed':False}
 
 def draw(a, step, req, out, *, demo=False):
     if a.profile=='manifold' and not a.experimental_headless:
         emit({'status':'blocked','reason':'FreeCAD 1.0 TechDraw в этом профиле иногда зависает при headless-экспорте. Используйте архивный пример либо --experimental-headless для отдельного испытания.','manufacturing_release_allowed':False});return 2
-    q=slot_questionnaire(step,req,a) if a.profile=='slotted_plate' else eccentric_questionnaire(step,req,a) if a.profile=='eccentric_bush' else conical_questionnaire(step,req,a) if a.profile=='conical_sleeve' else polar_questionnaire(step,req,a) if a.profile=='polar_flange' else cup_questionnaire(step,req,a) if a.profile=='bearing_cup' else dovetail_questionnaire(step,req,a) if a.profile=='dovetail_guide' else stepped_questionnaire(step,req,a) if a.profile=='stepped_section' else bent_questionnaire(step,req,a) if a.profile=='bent_section' else arc_questionnaire(step,req,a) if a.profile=='arc_slot_plate' else spherical_questionnaire(step,req,a) if a.profile=='spherical_plate' else dual_cone_questionnaire(step,req,a) if a.profile=='dual_cone_shaft' else questionnaire(step,a.profile,req,a.section_y)
+    q=slot_questionnaire(step,req,a) if a.profile=='slotted_plate' else eccentric_questionnaire(step,req,a) if a.profile=='eccentric_bush' else conical_questionnaire(step,req,a) if a.profile=='conical_sleeve' else polar_questionnaire(step,req,a) if a.profile=='polar_flange' else cup_questionnaire(step,req,a) if a.profile=='bearing_cup' else dovetail_questionnaire(step,req,a) if a.profile=='dovetail_guide' else stepped_questionnaire(step,req,a) if a.profile=='stepped_section' else bent_questionnaire(step,req,a) if a.profile=='bent_section' else arc_questionnaire(step,req,a) if a.profile=='arc_slot_plate' else spherical_questionnaire(step,req,a) if a.profile=='spherical_plate' else dual_cone_questionnaire(step,req,a) if a.profile=='dual_cone_shaft' else opposed_inner_questionnaire(step,req,a) if a.profile=='opposed_inner_cone_spindle' else questionnaire(step,a.profile,req,a.section_y)
     if q['status']!='ready_for_profile_check':
         emit(q); return 3
     out=target(out); before=sha(step)
@@ -569,8 +583,8 @@ def draw(a, step, req, out, *, demo=False):
         if sha(model)!=before:raise ValueError('Копия STEP не совпадает с исходником.')
         if a.profile=='bushing': inner.pop('step_sha256') # legacy interface; outer revision verified before/after.
         write_json(rpath,inner)
-        if a.profile in ['flange','pocket','slotted_plate','eccentric_bush','conical_sleeve','polar_flange','bearing_cup','dovetail_guide','stepped_section','bent_section','arc_slot_plate','spherical_plate','dual_cone_shaft']:
-            script={'flange':'run_flange.py','pocket':'pocket_sheet.py','slotted_plate':'slot_sheet.py','eccentric_bush':'eccentric_bush_live.py','conical_sleeve':'conical_sleeve_live.py','polar_flange':'polar_flange_live.py','bearing_cup':'bearing_cup_live.py','dovetail_guide':'dovetail_guide_live.py','stepped_section':'stepped_section_live.py','bent_section':'bent_section_live.py','arc_slot_plate':'arc_slot_live.py','spherical_plate':'spherical_plate_live.py','dual_cone_shaft':'dual_cone_shaft_live.py'}[a.profile]
+        if a.profile in ['flange','pocket','slotted_plate','eccentric_bush','conical_sleeve','polar_flange','bearing_cup','dovetail_guide','stepped_section','bent_section','arc_slot_plate','spherical_plate','dual_cone_shaft','opposed_inner_cone_spindle']:
+            script={'flange':'run_flange.py','pocket':'pocket_sheet.py','slotted_plate':'slot_sheet.py','eccentric_bush':'eccentric_bush_live.py','conical_sleeve':'conical_sleeve_live.py','polar_flange':'polar_flange_live.py','bearing_cup':'bearing_cup_live.py','dovetail_guide':'dovetail_guide_live.py','stepped_section':'stepped_section_live.py','bent_section':'bent_section_live.py','arc_slot_plate':'arc_slot_live.py','spherical_plate':'spherical_plate_live.py','dual_cone_shaft':'dual_cone_shaft_live.py','opposed_inner_cone_spindle':'opposed_inner_cone_spindle_live.py'}[a.profile]
             run([sys.executable,SCRIPTS/script,model,rpath,stage,'--freecad-lib',a.freecad_lib,'--cad-python',a.cad_python]+(['--live'] if a.profile=='slotted_plate' else []))
             report=read_json(stage/'acceptance.json')
             if report.get('release_allowed') is not False or report.get('pdf_sha256')!=sha(stage/'drawing.pdf'): raise ValueError('Не подтверждён PDF профиля.')
@@ -610,6 +624,10 @@ def draw(a, step, req, out, *, demo=False):
                 geom=read_json(stage/'geometry.json')
                 if geom!=q['geometry'] or report.get('ideal_limit_check')!=q.get('ideal_limit_check') or report.get('step_sha256')!=before or report.get('requirements_sha256')!=sha(rpath):
                     raise ValueError('Геометрия/требования dual_cone_shaft не совпали с предварительной проверкой.')
+            if a.profile=='opposed_inner_cone_spindle':
+                geom=read_json(stage/'geometry.json')
+                if geom!=q['geometry'] or report.get('ideal_limit_check')!=q.get('ideal_limit_check') or report.get('step_sha256')!=before or report.get('requirements_sha256')!=sha(rpath):
+                    raise ValueError('Геометрия/требования opposed_inner_cone_spindle не совпали с предварительной проверкой.')
             if a.profile=='polar_flange':
                 geom=read_json(stage/'geometry.json')
                 if geom!=q['geometry'] or report.get('ideal_limit_check')!=q.get('ideal_limit_check') or report.get('step_sha256')!=before or report.get('requirements_sha256')!=sha(rpath):
@@ -652,6 +670,13 @@ def draw(a, step, req, out, *, demo=False):
                     write_json(stage/'report.json',report)
         info=run(['pdfinfo',stage/'drawing.pdf'],30)
         if not any(line.split()==['Pages:','1'] for line in info.splitlines()): raise ValueError('Требуется однолистовой PDF.')
+        # Forward gate for actual generator routes selecting auxiliary Form1.
+        # This is selected paper address/ink review, not applicability or release.
+
+        if a.profile in FORM1_AUX_PROFILES or getattr(a,'require_form1_aux',False):
+            from pdf_form1_aux_gate import review as verify_form1_aux
+            aux=verify_form1_aux(stage/'drawing.pdf',req['designation'],required=True)
+            write_json(stage/'form1-aux-review.json',aux)
         if sha(step)!=before or sha(model)!=before:raise ValueError('Исходный STEP изменился при выполнении.')
         shutil.copyfile(model,stage/'source.step');write_json(stage/'requirements.json',req)
         files={p.name:sha(p) for p in stage.iterdir() if p.is_file()}
@@ -668,9 +693,14 @@ def verify(out):
     r=read_json(out/'package.json'); actual={p.name for p in out.iterdir() if p.is_file() and p.name!='package.json'}
     if r.get('manufacturing_release_allowed') is not False or r.get('status')!='checked_draft_not_for_manufacturing' or r.get('profile') not in PROFILES:raise ValueError('Некорректный статус протокола.')
     files=r['files_sha256']; required={'source.step','requirements.json','drawing.pdf'}
-    required|={'acceptance.json','geometry.json'} if r['profile'] in ('flange','pocket','slotted_plate','eccentric_bush','conical_sleeve','polar_flange','bearing_cup','dovetail_guide','stepped_section','bent_section','arc_slot_plate','spherical_plate','dual_cone_shaft') else {'report.json','drawing.FCStd'}
+    required|={'acceptance.json','geometry.json'} if r['profile'] in ('flange','pocket','slotted_plate','eccentric_bush','conical_sleeve','polar_flange','bearing_cup','dovetail_guide','stepped_section','bent_section','arc_slot_plate','spherical_plate','dual_cone_shaft','opposed_inner_cone_spindle') else {'report.json','drawing.FCStd'}
+    if r['profile'] in FORM1_AUX_PROFILES or 'form1-aux-review.json' in actual:required.add('form1-aux-review.json')
     if set(files)!=actual or not required<=actual or any(Path(n).name!=n or (out/n).is_symlink() or sha(out/n)!=v for n,v in files.items()):raise ValueError('Файл потерян, подменён или добавлен после приёмки.')
     if r['step_sha256']!=files['source.step'] or read_json(out/'requirements.json').get('step_sha256')!=files['source.step']:raise ValueError('Ревизия не совпадает.')
+    if 'form1-aux-review.json' in required:
+        from pdf_form1_aux_gate import review as verify_aux
+        aux=verify_aux(out/'drawing.pdf',read_json(out/'requirements.json')['designation'],required=True)
+        if read_json(out/'form1-aux-review.json')!=json.loads(json.dumps(aux,ensure_ascii=False)):raise ValueError('Повторная проверка граф 19–26 не совпала.')
     if r['profile']=='slotted_plate':
         if any(not p.is_file() or p.is_symlink() for p in out.iterdir()):raise ValueError('В комплект добавлен каталог или ссылка.')
         acc=read_json(out/'acceptance.json');geom=read_json(out/'geometry.json')
@@ -755,6 +785,15 @@ def verify(out):
         except (ValueError,AssertionError,TypeError,KeyError) as exc:raise ValueError('Повторная PDF-приёмка dual_cone_shaft не прошла: '+str(exc)) from exc
         again['requirements_sha256']=files['requirements.json']
         if acc!=again:raise ValueError('Повторный протокол dual_cone_shaft не совпал.')
+    if r['profile']=='opposed_inner_cone_spindle':
+        if actual!=required or any(not p.is_file() or p.is_symlink() for p in out.iterdir()):raise ValueError('Лишние/недостающие файлы или ссылки в opposed_inner_cone_spindle.')
+        from opposed_inner_cone_spindle_live_contract import validate
+        from opposed_inner_cone_spindle_live import audit as pdf_audit
+        acc=read_json(out/'acceptance.json');geom=read_json(out/'geometry.json');req=read_json(out/'requirements.json')
+        if acc.get('release_allowed') is not False or acc.get('pdf_sha256')!=files['drawing.pdf'] or geom.get('step_sha256')!=files['source.step'] or acc.get('step_sha256')!=files['source.step'] or acc.get('ideal_limit_check')!=validate(geom,req) or acc.get('requirements_sha256')!=files['requirements.json']:
+            raise ValueError('Протокол opposed_inner_cone_spindle не связан с STEP/PDF/требованиями.')
+        again=pdf_audit(out/'source.step',out/'drawing.pdf',geom,req);again['requirements_sha256']=files['requirements.json']
+        if acc!=again:raise ValueError('Повторная физическая приёмка opposed_inner_cone_spindle не совпала.')
     if r['profile']=='polar_flange':
         if any(not p.is_file() or p.is_symlink() for p in out.iterdir()):raise ValueError('В комплект добавлен каталог или ссылка.')
         from polar_flange_live_contract import validate
@@ -766,7 +805,7 @@ def verify(out):
         acc=read_json(out/'acceptance.json');geom=read_json(out/'geometry.json');req=read_json(out/'requirements.json')
         if acc.get('release_allowed') is not False or acc.get('pdf_sha256')!=files['drawing.pdf'] or geom.get('step_sha256')!=files['source.step'] or acc.get('live_layout_scope')!=geom.get('live_layout') or geom.get('requirements')!=req or geom.get('control',{}).get('plane_from_flange_mm')!=req.get('plane_from_flange_mm') or acc.get('control_diameter_mm')!=req.get('diameter_at_plane_mm'):
             raise ValueError('Протокол conical_sleeve не связан с PDF, геометрией, контрольной плоскостью и требованиями.')
-    emit({'status':'hashes_match','meaning':'Целостность после генерации; не повторный нормоконтроль.','manufacturing_release_allowed':False});return 0
+    emit({'status':'hashes_match','meaning':'Целостность и повторная адресная физическая проверка; не полный нормоконтроль.' if r['profile']=='opposed_inner_cone_spindle' else 'Целостность после генерации; не повторный нормоконтроль.','manufacturing_release_allowed':False});return 0
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);sub=p.add_subparsers(dest='command',required=True)
@@ -779,8 +818,10 @@ def main():
     s=sub.add_parser('review-example',help='Повторная проверка конкретной зарегистрированной учебной пары');s.add_argument('designation');deps(s)
     s=sub.add_parser('chamfer-review',help='Адресная модель/лист: фаска показанная или условно опущенная');s.add_argument('step',type=Path);s.add_argument('pdf',type=Path);s.add_argument('witnesses',type=Path)
     s=sub.add_parser('roughness-review',help='Адресная область Ra и фактические знаки по подтверждённым поверхностям');s.add_argument('pdf',type=Path);s.add_argument('witnesses',type=Path)
+    s=sub.add_parser('tt-columns-review',help='Явные колонки технических требований и исходный список; выборочная проверка PDF');s.add_argument('pdf',type=Path);s.add_argument('witnesses',type=Path)
     s=sub.add_parser('spacing-review',help='Адресная проверка внешних размерных линий по бумажным мм');s.add_argument('pdf',type=Path);s.add_argument('witnesses',type=Path)
     s=sub.add_parser('normcheck',help='Предварительный текстовый нормоконтроль PDF');s.add_argument('pdf',type=Path)
+    s=sub.add_parser('form1-aux-review',help='Физический адрес и видимые графы 19–26 формы 1; не полная проверка ЕСКД');s.add_argument('pdf',type=Path);s.add_argument('--designation',required=True,help='Полное подтверждённое обозначение документа включая СБ');s.add_argument('--diagnostic-only',action='store_true',help='При отсутствии вернуть NOT_OBSERVED, не допуск')
     s=sub.add_parser('plan',help='Минимум среди явно проверенных кандидатов изображений');s.add_argument('witnesses',type=Path)
     s=sub.add_parser('sketch-review',help='Ограниченный фото-эскиз: явные адресные наблюдения, не OCR');s.add_argument('image',type=Path);s.add_argument('observations',type=Path)
     s=sub.add_parser('sketch-step',help='Номинальная пластина из отдельно подтверждённого эскиза');s.add_argument('image',type=Path);s.add_argument('observations',type=Path);s.add_argument('--confirmation',type=Path,required=True);s.add_argument('--step',type=Path,required=True);s.add_argument('--synthetic-fixture',action='store_true',help='Только собственная демонстрационная фикстура')
@@ -790,8 +831,8 @@ def main():
         s=sub.add_parser(name,help='Вопросы по требованиям' if name=='prepare' else 'Построить и проверить черновик')
         s.add_argument('step',type=Path);s.add_argument('--profile',choices=PROFILES,required=True);s.add_argument('--requirements',type=Path);s.add_argument('--section-y',type=float)
         deps(s)
-        if name=='draw':s.add_argument('--out',type=Path,required=True);s.add_argument('--experimental-headless',action='store_true')
-    s=sub.add_parser('demo',help='Проверочный запуск встроенного образца');s.add_argument('--profile',choices=PROFILES,default='flange');s.add_argument('--out',type=Path,required=True);s.add_argument('--experimental-headless',action='store_true');deps(s)
+        if name=='draw':s.add_argument('--out',type=Path,required=True);s.add_argument('--experimental-headless',action='store_true');s.add_argument('--require-form1-aux',action='store_true',help='Блокировать черновик без подтверждённых граф 19–26')
+    s=sub.add_parser('demo',help='Проверочный запуск встроенного образца');s.add_argument('--profile',choices=PROFILES,default='flange');s.add_argument('--out',type=Path,required=True);s.add_argument('--experimental-headless',action='store_true');s.add_argument('--require-form1-aux',action='store_true',help='Блокировать черновик без подтверждённых граф 19–26');deps(s)
     s=sub.add_parser('verify',help='Проверить, не изменились ли файлы результата');s.add_argument('out',type=Path)
     a=p.parse_args()
     try:
@@ -823,10 +864,17 @@ def main():
             from roughness_application import check_pdf as verify_ra_application
             result=verify_ra_application(a.pdf,read_json(a.witnesses));emit(result)
             return 3 if result['unknown_surfaces'] else 0
+        if a.command=='tt-columns-review':
+            from tt_columns import verify as verify_tt
+            result=verify_tt(a.pdf,read_json(a.witnesses));emit(result);return 0
         if a.command=='spacing-review':
             from pdf_dimension_spacing import verify as verify_spacing
             result=verify_spacing(a.pdf,read_json(a.witnesses));emit(result)
             return 0 if result['accepted'] else 2
+        if a.command=='form1-aux-review':
+            from pdf_form1_aux_gate import review
+            result=review(a.pdf,a.designation,required=not a.diagnostic_only);emit(result)
+            return 0 if result['status']=='CHECKED_SELECTED_GRAPH19_26' else 3
         if a.command=='normcheck':
             if not a.pdf.is_file() or a.pdf.suffix.lower()!='.pdf':raise ValueError('Нужен существующий PDF.')
             from pdf_text_normcheck import inspect
@@ -872,7 +920,7 @@ def main():
             if a.profile=='conical_sleeve':req['title']='Втулка коническая' # confirmed title from original 0023 demo only.
             return draw(a,step,req,a.out,demo=True)
         step=valid_step(a.step);req=read_json(a.requirements) if a.requirements else {}
-        if a.command=='prepare':q=slot_questionnaire(step,req,a) if a.profile=='slotted_plate' else eccentric_questionnaire(step,req,a) if a.profile=='eccentric_bush' else conical_questionnaire(step,req,a) if a.profile=='conical_sleeve' else polar_questionnaire(step,req,a) if a.profile=='polar_flange' else cup_questionnaire(step,req,a) if a.profile=='bearing_cup' else dovetail_questionnaire(step,req,a) if a.profile=='dovetail_guide' else stepped_questionnaire(step,req,a) if a.profile=='stepped_section' else bent_questionnaire(step,req,a) if a.profile=='bent_section' else arc_questionnaire(step,req,a) if a.profile=='arc_slot_plate' else spherical_questionnaire(step,req,a) if a.profile=='spherical_plate' else dual_cone_questionnaire(step,req,a) if a.profile=='dual_cone_shaft' else questionnaire(step,a.profile,req,a.section_y);emit(q);return 0 if q['status']=='ready_for_profile_check' else 3
+        if a.command=='prepare':q=slot_questionnaire(step,req,a) if a.profile=='slotted_plate' else eccentric_questionnaire(step,req,a) if a.profile=='eccentric_bush' else conical_questionnaire(step,req,a) if a.profile=='conical_sleeve' else polar_questionnaire(step,req,a) if a.profile=='polar_flange' else cup_questionnaire(step,req,a) if a.profile=='bearing_cup' else dovetail_questionnaire(step,req,a) if a.profile=='dovetail_guide' else stepped_questionnaire(step,req,a) if a.profile=='stepped_section' else bent_questionnaire(step,req,a) if a.profile=='bent_section' else arc_questionnaire(step,req,a) if a.profile=='arc_slot_plate' else spherical_questionnaire(step,req,a) if a.profile=='spherical_plate' else dual_cone_questionnaire(step,req,a) if a.profile=='dual_cone_shaft' else opposed_inner_questionnaire(step,req,a) if a.profile=='opposed_inner_cone_spindle' else questionnaire(step,a.profile,req,a.section_y);emit(q);return 0 if q['status']=='ready_for_profile_check' else 3
         return draw(a,step,req,a.out)
     except (OSError,ValueError,TypeError,KeyError,RuntimeError,ImportError,subprocess.TimeoutExpired) as e:
         emit({'status':'blocked','reason':str(e),'manufacturing_release_allowed':False});return 2

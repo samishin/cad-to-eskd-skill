@@ -1,0 +1,190 @@
+{
+  "id": "СПУРВ.0161",
+  "pdf_sha256": "f74418152a46efb9f1281be9bb6c9c732cc0dfaae4e6830167201e67f6f8f290",
+  "profile": "spherical_tip_adjustment_screw_dual_groove_cross_recess_symbolic_thread",
+  "evidence": {
+    "pdf_sha256": "f74418152a46efb9f1281be9bb6c9c732cc0dfaae4e6830167201e67f6f8f290",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "spherical_tip_adjustment_screw_dual_groove_cross_recess_symbolic_thread_fixed_nominal_01",
+    "evidence": {
+      "actual_HLR_segments": [
+        1169,
+        580,
+        549,
+        552
+      ],
+      "full_sections": 2,
+      "hatch_solid_ink": [
+        0.09027777777777778,
+        0.08333333333333333,
+        0.08333333333333333,
+        0.08333333333333333
+      ],
+      "hatch_void_ink": [
+        0.0,
+        0.0
+      ],
+      "table_rows": 10,
+      "dimension_lines": 4,
+      "chamfer_dimension_paper_span_mm": 2,
+      "chamfer_glyph_clearance_mm": 1.2741671511530797,
+      "symbolic_thread_lines": 6,
+      "thread_boundary_segments": 6,
+      "symbolic_gap_mm": 1.2,
+      "thread_conditional_length_mm": 22,
+      "thread_cylindrical_length_mm": 21,
+      "cap_heights_mm": {
+        "А-А": [
+          [
+            7.013907403488539,
+            7.013907403488539
+          ]
+        ],
+        "Б-Б": [
+          [
+            6.9768213101455725,
+            6.9768213101455725
+          ]
+        ],
+        "76*": [
+          [
+            3.5000000592424634,
+            3.5000000592424634
+          ]
+        ],
+        "22*": [
+          [
+            3.5000000592424634,
+            3.5000000592424634
+          ]
+        ],
+        "M20×1,5": [
+          [
+            3.5000000592424634,
+            3.5000000592424634,
+            3.4884106550727862,
+            3.5000000592424634
+          ]
+        ],
+        "Сфера R8±0,1": [
+          [
+            3.5023179400763986,
+            3.5000000592424634,
+            3.4884106550727862
+          ]
+        ],
+        "1±0,1×45°±0,5°": [
+          [
+            3.4884106550727862,
+            3.5000000592424634,
+            3.4884106550727862,
+            3.5046358209103343,
+            3.5000000592424634,
+            3.5000000592424634,
+            3.5000000592424634
+          ]
+        ]
+      },
+      "general_roughness_not_assigned": true,
+      "release_allowed": false,
+      "geometry": {
+        "faces": 29,
+        "cylinder_addresses": [
+          [
+            13.0,
+            0.0,
+            0.0,
+            26.0,
+            34.0,
+            653.4512719467199
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            34.0,
+            55.0,
+            1319.4689145078
+          ],
+          [
+            11.0,
+            0.0,
+            0.0,
+            22.0,
+            26.0,
+            276.46015351592
+          ],
+          [
+            13.0,
+            0.0,
+            0.0,
+            16.0,
+            22.0,
+            490.08845396003994
+          ],
+          [
+            7.0,
+            0.0,
+            0.0,
+            56.0,
+            59.0,
+            131.94689145078
+          ],
+          [
+            18.0,
+            0.0,
+            0.0,
+            0.0,
+            16.0,
+            1809.5573684678407
+          ],
+          [
+            8.0,
+            0.0,
+            0.0,
+            59.0,
+            68.0,
+            452.38934211696
+          ]
+        ],
+        "chamfer": {
+          "reference_radius_mm": 10.0,
+          "angle_deg": 44.999999999974314,
+          "extent_x_mm": [
+            55.0,
+            56.0
+          ]
+        },
+        "hemisphere": {
+          "radius_mm": 8.0,
+          "center_mm": [
+            68.0,
+            0.0,
+            0.0
+          ],
+          "bbox_mm": [
+            68.0,
+            76.0,
+            -8.0,
+            8.0,
+            -8.0,
+            8.0
+          ],
+          "area_mm2": 402.12385965963347
+        },
+        "planar_face_count": 20,
+        "recess_union_volume_mm3": 685,
+        "analytic_volume_mm3": 34779.392268823976,
+        "adaptive_BRep_volume_mm3": 34779.39226882419,
+        "thread_geometry": "nominal cylindrical surface only",
+        "thread_pitch_mm_author_requirement": 1.5,
+        "thread_tolerance_class": null,
+        "helical_profile_measured": false
+      }
+    }
+  },
+  "proof_sha256": "448f64e90fcf81516ff163ff9dbf4fc948445e46a6ebaddebd9ab0069e84491f",
+  "render_log_sha256": "c30244ba5298f9920d3c84d124556601b678b295d48566fdf39f6ca19fb768c6",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

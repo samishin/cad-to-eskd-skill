@@ -1,242 +1,81 @@
 {
-  "status": "pass",
-  "geometry": {
-    "faces": 18,
-    "vertices": 32,
-    "volume_mm3": 49711.999999999985,
-    "support_z_mm": [
-      0,
-      2
-    ],
-    "actual_slot_xy": [
-      [
-        29,
-        8
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "1b172cff0599a3e401fdb726bb6300c0647bd34e6c7d5b0e16feb2a74d44ccd6",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "asymmetric_through_step_slot_dual_unequal_flat_support_measuring_table_clamp_fixed_nominal_01",
+    "evidence": {
+      "native_HLR_section_counts": [
+        10,
+        16,
+        19,
+        16
       ],
-      [
-        65,
-        8
+      "dimension_lines": 15,
+      "addressed_labels": 17,
+      "hatch_material": [
+        0.07278057485182589,
+        0.08869485294117647,
+        0.08933527157393947,
+        0.07398611618560468
       ],
-      [
-        65,
-        24
+      "hatch_void": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
       ],
-      [
-        47,
-        24
-      ],
-      [
-        47,
-        15
-      ],
-      [
-        29,
-        15
-      ]
-    ],
-    "Ra_three_faces_verified": true
-  },
-  "pdf": {
-    "native_HLR_section_counts": [
-      10,
-      16,
-      19,
-      16
-    ],
-    "dimension_lines": 15,
-    "addressed_labels": 17,
-    "hatch_material": [
-      0.07278057485182589,
-      0.08869485294117647,
-      0.08933527157393947,
-      0.07398611618560468
-    ],
-    "hatch_void": [
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0
-    ],
-    "release_allowed": false
-  },
-  "negatives": [
-    {
-      "case": "STEP length",
-      "rejected": true,
-      "reason": "all independent solid vertices incl. chamfers/slot/feet"
-    },
-    {
-      "case": "STEP height",
-      "rejected": true,
-      "reason": "all independent solid vertices incl. chamfers/slot/feet"
-    },
-    {
-      "case": "STEP left_support",
-      "rejected": true,
-      "reason": "all independent solid vertices incl. chamfers/slot/feet"
-    },
-    {
-      "case": "STEP right_support",
-      "rejected": true,
-      "reason": "all independent solid vertices incl. chamfers/slot/feet"
-    },
-    {
-      "case": "STEP step",
-      "rejected": true,
-      "reason": "all independent solid vertices incl. chamfers/slot/feet"
-    },
-    {
-      "case": "STEP relief",
-      "rejected": true,
-      "reason": "all independent solid vertices incl. chamfers/slot/feet"
-    },
-    {
-      "case": "STEP left_chamfer",
-      "rejected": true,
-      "reason": "all independent solid vertices incl. chamfers/slot/feet"
-    },
-    {
-      "case": "STEP right_chamfer",
-      "rejected": true,
-      "reason": "all independent solid vertices incl. chamfers/slot/feet"
-    },
-    {
-      "case": "STEP slot_shift",
-      "rejected": true,
-      "reason": "all independent solid vertices incl. chamfers/slot/feet"
-    },
-    {
-      "case": "STEP slot_narrow",
-      "rejected": true,
-      "reason": "all independent solid vertices incl. chamfers/slot/feet"
-    },
-    {
-      "case": "STEP slot_wide",
-      "rejected": true,
-      "reason": "all independent solid vertices incl. chamfers/slot/feet"
-    },
-    {
-      "case": "STEP slot_transition",
-      "rejected": true,
-      "reason": "all independent solid vertices incl. chamfers/slot/feet"
-    },
-    {
-      "case": "STEP blind_slot",
-      "rejected": true,
-      "reason": "one body, 18 planar faces"
-    },
-    {
-      "case": "PDF missing_hatch",
-      "rejected": true,
-      "reason": "('material hatch/void', [0.0, 0.0, 0.08933527157393947, 0.07398611618560468], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0])"
-    },
-    {
-      "case": "PDF bad_hatch_stroke",
-      "rejected": true,
-      "reason": "actual hatch stroke"
-    },
-    {
-      "case": "PDF wrong_ra_address",
-      "rejected": true,
-      "reason": "Ra leader actual address"
-    },
-    {
-      "case": "PDF wrong_chamfer_arrow",
-      "rejected": true,
-      "reason": "('arrow direction', (292, 58), (-1, 0))"
-    },
-    {
-      "case": "PDF invented_material",
-      "rejected": true,
-      "reason": "PDF_FORM1_FIELD: графа 3: ожидалось «», прочитано «Сталь 45»."
-    },
-    {
-      "case": "PDF wrong_scale",
-      "rejected": true,
-      "reason": "PDF_FORM1_FIELD: графа 6: ожидалось «2:1», прочитано «1:1»."
-    },
-    {
-      "case": "PDF invented_mass",
-      "rejected": true,
-      "reason": "unconfirmed mass, organization or signatures"
-    },
-    {
-      "case": "PDF wrong_overall",
-      "rejected": true,
-      "reason": "('addressed numeric annotation', '96', 196, 28.4)"
-    },
-    {
-      "case": "PDF old_chamfer",
-      "rejected": true,
-      "reason": "('physical dim witness', (102, 74), (102, 56))"
-    },
-    {
-      "case": "PDF wrong_chamfer",
-      "rejected": true,
-      "reason": "('addressed numeric annotation', '1×45°', 304, 56.4)"
-    },
-    {
-      "case": "PDF wrong_height_tol",
-      "rejected": true,
-      "reason": "('addressed numeric annotation', '18±0,1', 67.2, 92)"
-    },
-    {
-      "case": "PDF wrong_left_tol",
-      "rejected": true,
-      "reason": "('addressed numeric annotation', '20±0,1', 120, 124.4)"
-    },
-    {
-      "case": "PDF wrong_step_tol",
-      "rejected": true,
-      "reason": "('addressed numeric annotation', '2±0,05', 311, 121)"
-    },
-    {
-      "case": "PDF wrong_top_ra",
-      "rejected": true,
-      "reason": "Ra assigned to addressed face"
-    },
-    {
-      "case": "PDF swap_support_ra",
-      "rejected": true,
-      "reason": "Ra assigned to addressed face"
-    },
-    {
-      "case": "PDF wrong_narrow_tol",
-      "rejected": true,
-      "reason": "('addressed numeric annotation', '7±0,05', 319.2, 212)"
-    },
-    {
-      "case": "PDF wrong_wide_tol",
-      "rejected": true,
-      "reason": "('addressed numeric annotation', '16±0,1', 338.2, 203)"
-    },
-    {
-      "case": "PDF missing_cut_mark",
-      "rejected": true,
-      "reason": "section A mark"
-    },
-    {
-      "case": "PDF wrong_cut_direction",
-      "rejected": true,
-      "reason": "('arrow direction', (93, 211), (0, -1))"
-    },
-    {
-      "case": "PDF wrong_tt",
-      "rejected": true,
-      "reason": "('technical requirement exact line', '    линейных размеров ±0,2 мм, углов ±0,5°.')"
-    },
-    {
-      "case": "PDF old_tt_location",
-      "rejected": true,
-      "reason": "('technical requirement above Form1 within its 185mm width', '1. Неуказанные предельные отклонения', (362.99984978569876, 239.9119710286458, 431.08764038085934, 244.38773142496743))"
+      "release_allowed": false,
+      "geometry": {
+        "faces": 18,
+        "vertices": 32,
+        "volume_mm3": 49711.999999999985,
+        "support_z_mm": [
+          0,
+          2
+        ],
+        "actual_slot_xy": [
+          [
+            29,
+            8
+          ],
+          [
+            65,
+            8
+          ],
+          [
+            65,
+            24
+          ],
+          [
+            47,
+            24
+          ],
+          [
+            47,
+            15
+          ],
+          [
+            29,
+            15
+          ]
+        ],
+        "Ra_three_faces_verified": true
+      }
     }
-  ],
-  "negative_count": 34,
+  },
+  "manufacturing_release_allowed": false,
   "exact_pdf_repeat": true,
-  "step_sha256": "24cf23d2e01a401487a420e08574f02a235d9214cfed198fc68a6456085e293a",
-  "pdf_sha256": "087d04227ac77561163a89cdf607aeaa5760c1b5397e21bb7e620676fbcc2325",
-  "requirements_sha256": "ba4f4ba97e60435259260af27435b862857a99f27a44279300bba3271adb53ee",
-  "manufacturing_release_allowed": false
+  "historical_profile_report": {
+    "sha256": "fa055a3ba5740419e424b6af9de1a8b6a662b4fd9e1a51e0b536a9974281b640",
+    "pdf_sha256": "087d04227ac77561163a89cdf607aeaa5760c1b5397e21bb7e620676fbcc2325",
+    "negative_cases_not_relabelled_current": true
+  },
+  "sha256": {
+    "SPURV-0217.step": "24cf23d2e01a401487a420e08574f02a235d9214cfed198fc68a6456085e293a",
+    "SPURV-0217.pdf": "1b172cff0599a3e401fdb726bb6300c0647bd34e6c7d5b0e16feb2a74d44ccd6",
+    "requirements.json": "ba4f4ba97e60435259260af27435b862857a99f27a44279300bba3271adb53ee"
+  }
 }

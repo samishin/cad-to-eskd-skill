@@ -62,7 +62,9 @@ def render(step,pdf,mutation=None):
     s.center((155,205),(155,268),anchors=[(155,232),(155,260)])
     s.vd(106,212,260,180,125,w('height','24±0,1','25±0,1'))
     s.vd(117,234,260,125,125,w('hex_h','13±0,05','14±0,05'))
-    s.vd(202,212,224,180,180,w('slot_depth','6±0,05','7±0,05'))
+    if mutation=='old_short_depth_overlap':s.vd(202,212,224,180,180,w('slot_depth','6±0,05','7±0,05'))
+    else:
+        s.line((180,212),(204,212),.22);s.line((180,224),(204,224),.22);s.line((202,207),(202,230),.22);s.arrow(202,212,0,1);s.arrow(202,224,0,-1);s.line((202,230),(232,230),.22);s.text(217,228.5,w('slot_depth','6±0,05','7±0,05'),3.5)
     s.vd(215,232,260,174.5,185,w('step_z','14±0,05','15±0,05'))
     s.hd(135.5,174.5,201,232,232,w('clearance','⌀19,5±0,05','⌀20,5±0,05'))
     # Full-profile boundary z13, internal thread: thin outside; thick at minor.
@@ -76,15 +78,16 @@ def render(step,pdf,mutation=None):
     s.hd(137,173,285,249,249,w('thread','M18×1,5','M18×2'))
     s.leader(A((-8.75,.5)),(114,271),(85,271),w('chamfer','1×45°','2×45°'))
     s.line((180,260),(191,273),.22);s.rough(191,273,'1,6')
-    # B-B cutting plane z21: a removed section, only true material segments.
+    # B-B cutting plane z21: six separate crown material islands; true full cut per §7.10.
+    if mutation!='b_section_only':outline(s,b['full'],B)
     for x in (118,192):ax(s,x,218,'Б',1)
     s.text(450,31,'Б-Б (5:1)',7)
     for j in range(3):
-        ang=math.radians(60*j);left=74 if j==0 else 92;s.center((450-left*math.cos(ang),120+left*math.sin(ang)),(450+92*math.cos(ang),120-92*math.sin(ang)),anchors=[(450,120)])
+        ang=math.radians(60*j);left=80 if j==0 else 92;right=99 if j in (0,1) else 92;s.center((450-left*math.cos(ang),120+left*math.sin(ang)),(450+right*math.cos(ang),120-right*math.sin(ang)),anchors=[(450,120)])
     # Width measured across actual two faces of one slot.
     s.vd(367,110,130,388.31,388.31,w('slot_width','4±0,05','5±0,05'))
     # Angle between actual radial slot axes; outward arc clear of contour.
-    angular(s,(450,120),77,60,mutation=='angle',mutation=='angle_direction')
+    angular(s,(450,120),94,60,mutation=='angle',mutation=='angle_direction')
     # Opposite end view, represented as ГОСТ 2.311-68 thread, no entry chamfer.
     s.line((125,292),(125,278),.22);s.arrow(125,278,0,-1);s.text(115,291,'В',7)
     s.text(450,218,'В (2:1)',7)

@@ -1,0 +1,588 @@
+{
+  "id": "СПУРВ.0180",
+  "pdf_sha256": "32029e1d6dd3f468e179a31a778bb7f63ddbfd80d80766366283ab0e26ad31a9",
+  "profile": "independent_dual_v_prism_integral_guide_assembly",
+  "evidence": {
+    "pdf_sha256": "32029e1d6dd3f468e179a31a778bb7f63ddbfd80d80766366283ab0e26ad31a9",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "independent_dual_v_prism_integral_guide_assembly_fixed_nominal_01",
+    "evidence": {
+      "HLR_samples": [
+        1466,
+        3433,
+        1559,
+        1534
+      ],
+      "position_dots": 5,
+      "dimension_lines": 5,
+      "center_crosses": 6,
+      "section_hatching": true,
+      "physical_hatch_direction": [
+        {
+          "rect_mm": [
+            372,
+            111,
+            10,
+            8
+          ],
+          "pdf_slope": -1,
+          "aligned_ink_ratio": 1.0,
+          "opposite_ratio": 0.0
+        },
+        {
+          "rect_mm": [
+            383,
+            55,
+            5,
+            8
+          ],
+          "pdf_slope": 1,
+          "aligned_ink_ratio": 1.0,
+          "opposite_ratio": 0.0
+        },
+        {
+          "rect_mm": [
+            465,
+            57,
+            8,
+            12
+          ],
+          "pdf_slope": 1,
+          "aligned_ink_ratio": 1.0,
+          "opposite_ratio": 0.0
+        },
+        {
+          "rect_mm": [
+            482,
+            184,
+            8,
+            12
+          ],
+          "pdf_slope": 1,
+          "aligned_ink_ratio": 1.0,
+          "opposite_ratio": 0.0
+        },
+        {
+          "rect_mm": [
+            425,
+            248,
+            10,
+            8
+          ],
+          "pdf_slope": -1,
+          "aligned_ink_ratio": 1.0,
+          "opposite_ratio": 0.0
+        }
+      ],
+      "position_digit_heights_mm": [
+        4.983,
+        5.0,
+        5.0,
+        5.007,
+        5.0
+      ],
+      "trace_letter_heights_mm": [
+        7.014,
+        7.014,
+        6.977,
+        6.977,
+        7.014,
+        7.014,
+        6.977,
+        6.977
+      ],
+      "dimension_digit_heights_mm": {
+        "128*": [
+          3.488,
+          3.5,
+          3.502
+        ],
+        "48*": [
+          3.505,
+          3.502
+        ],
+        "68*": [
+          3.5,
+          3.502
+        ],
+        "24*": [
+          3.5,
+          3.505
+        ],
+        "30*": [
+          3.5,
+          3.5
+        ]
+      },
+      "separate_A4": true,
+      "five_positions": true,
+      "five_occurrences": true,
+      "form2": {
+        "form2_mm": [
+          185,
+          40
+        ],
+        "checked_graphs": [
+          "1",
+          "2",
+          "4",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "graph9": "unknown_blank_blocker",
+        "graph35": "not_inserted_without_authority",
+        "required_segments": 24,
+        "organization_verified": false,
+        "release_allowed": false
+      },
+      "geometry": {
+        "occurrences": {
+          "P1_GUIDE": {
+            "bbox_mm": [
+              0.0,
+              128.0,
+              0.0,
+              68.0,
+              0.0,
+              16.0
+            ],
+            "volume_mm3": 101757.5709651351,
+            "analytic_volume_mm3": 101757.57096513518,
+            "cylinders": [
+              [
+                3.25,
+                6.0,
+                8.0,
+                0.0,
+                10.0,
+                204.20352248334996
+              ],
+              [
+                2.7,
+                31.0,
+                16.0,
+                0.0,
+                10.0,
+                169.64600329386005
+              ],
+              [
+                3.25,
+                122.0,
+                8.0,
+                0.0,
+                10.0,
+                204.20352248334996
+              ],
+              [
+                3.25,
+                6.0,
+                60.0,
+                0.0,
+                10.0,
+                204.20352248334996
+              ],
+              [
+                3.7,
+                96.0,
+                54.5,
+                0.0,
+                10.0,
+                232.47785636566
+              ],
+              [
+                3.25,
+                122.0,
+                60.0,
+                0.0,
+                10.0,
+                204.20352248334996
+              ]
+            ],
+            "V_planes": [],
+            "slot_roof": [],
+            "position": 1,
+            "xcaf_address": [
+              "0:1:1:1",
+              "0:1:1:1:1"
+            ],
+            "definition_xcaf": "0:1:1:2"
+          },
+          "P2_PRISM_S": {
+            "bbox_mm": [
+              14.0,
+              48.0,
+              8.0,
+              60.0,
+              10.0,
+              40.0
+            ],
+            "volume_mm3": 42178.617407875645,
+            "analytic_volume_mm3": 42178.61740787569,
+            "cylinders": [
+              [
+                2.8,
+                31.0,
+                16.0,
+                10.0,
+                40.0,
+                527.78756580312
+              ]
+            ],
+            "V_planes": [
+              [
+                14.0,
+                48.0,
+                22.0,
+                34.0,
+                28.0,
+                40.0,
+                0.7071067811865476,
+                0.7071067811865476,
+                576.9991334482229
+              ],
+              [
+                14.0,
+                48.0,
+                34.0,
+                46.0,
+                28.0,
+                40.0,
+                0.7071067811865476,
+                0.7071067811865476,
+                576.9991334482229
+              ]
+            ],
+            "slot_roof": [
+              [
+                14.0,
+                48.0,
+                21.8,
+                46.2,
+                16.3,
+                16.3,
+                829.6000000000001
+              ]
+            ],
+            "position": 2,
+            "xcaf_address": [
+              "0:1:1:1",
+              "0:1:1:1:2"
+            ],
+            "definition_xcaf": "0:1:1:3"
+          },
+          "P3_PRISM_L": {
+            "bbox_mm": [
+              78.0,
+              114.0,
+              8.0,
+              60.0,
+              10.0,
+              44.0
+            ],
+            "volume_mm3": 51171.68367079612,
+            "analytic_volume_mm3": 51171.68367079356,
+            "cylinders": [
+              [
+                3.8,
+                96.0,
+                54.5,
+                10.0,
+                44.0,
+                811.7875416876559
+              ]
+            ],
+            "V_planes": [
+              [
+                78.0,
+                114.0,
+                18.999999999999254,
+                34.00000000000203,
+                34.0,
+                44.0,
+                0.5547001962249984,
+                0.8320502943379976,
+                648.999229583518
+              ],
+              [
+                78.0,
+                114.0,
+                34.0,
+                49.00000000000547,
+                33.99999999999597,
+                44.0,
+                0.5547001962249984,
+                0.8320502943379976,
+                648.9992295835181
+              ]
+            ],
+            "slot_roof": [
+              [
+                78.0,
+                114.0,
+                21.8,
+                46.2,
+                16.3,
+                16.3,
+                878.4000000000002
+              ]
+            ],
+            "position": 3,
+            "xcaf_address": [
+              "0:1:1:1",
+              "0:1:1:1:3"
+            ],
+            "definition_xcaf": "0:1:1:4"
+          },
+          "P4_PIN_S": {
+            "bbox_mm": [
+              26.5,
+              35.5,
+              11.5,
+              20.5,
+              0.0,
+              44.0
+            ],
+            "volume_mm3": 1039.8671683382104,
+            "analytic_volume_mm3": 1039.8671683382215,
+            "cylinders": [
+              [
+                4.5,
+                31.0,
+                16.0,
+                40.0,
+                44.0,
+                113.09733552924004
+              ],
+              [
+                2.5,
+                31.0,
+                16.0,
+                0.0,
+                40.0,
+                628.318530718
+              ]
+            ],
+            "V_planes": [],
+            "slot_roof": [],
+            "position": 4,
+            "xcaf_address": [
+              "0:1:1:1",
+              "0:1:1:1:4"
+            ],
+            "definition_xcaf": "0:1:1:5"
+          },
+          "P5_PIN_L": {
+            "bbox_mm": [
+              91.0,
+              101.0,
+              49.5,
+              59.5,
+              0.0,
+              48.0
+            ],
+            "volume_mm3": 2007.4777056438643,
+            "analytic_volume_mm3": 2007.4777056438777,
+            "cylinders": [
+              [
+                5.0,
+                96.0,
+                54.5,
+                44.0,
+                48.0,
+                125.66370614360001
+              ],
+              [
+                3.5,
+                96.0,
+                54.5,
+                0.0,
+                44.0,
+                967.6105373057198
+              ]
+            ],
+            "V_planes": [],
+            "slot_roof": [],
+            "position": 5,
+            "xcaf_address": [
+              "0:1:1:1",
+              "0:1:1:1:5"
+            ],
+            "definition_xcaf": "0:1:1:6"
+          }
+        },
+        "quantities": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "pairwise_overlap_mm3": {
+          "P1_GUIDE P2_PRISM_S": 0.0,
+          "P1_GUIDE P3_PRISM_L": 0.0,
+          "P1_GUIDE P4_PIN_S": 0.0,
+          "P1_GUIDE P5_PIN_L": 0.0,
+          "P2_PRISM_S P3_PRISM_L": 0.0,
+          "P2_PRISM_S P4_PIN_S": 0.0,
+          "P2_PRISM_S P5_PIN_L": 0.0,
+          "P3_PRISM_L P4_PIN_S": 0.0,
+          "P3_PRISM_L P5_PIN_L": 0.0,
+          "P4_PIN_S P5_PIN_L": 0.0
+        },
+        "xcaf_addresses": {
+          "P1_GUIDE": {
+            "address": [
+              "0:1:1:1",
+              "0:1:1:1:1"
+            ],
+            "definition": "0:1:1:2",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "P2_PRISM_S": {
+            "address": [
+              "0:1:1:1",
+              "0:1:1:1:2"
+            ],
+            "definition": "0:1:1:3",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                14.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "P3_PRISM_L": {
+            "address": [
+              "0:1:1:1",
+              "0:1:1:1:3"
+            ],
+            "definition": "0:1:1:4",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                78.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "P4_PIN_S": {
+            "address": [
+              "0:1:1:1",
+              "0:1:1:1:4"
+            ],
+            "definition": "0:1:1:5",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                31.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                16.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "P5_PIN_L": {
+            "address": [
+              "0:1:1:1",
+              "0:1:1:1:5"
+            ],
+            "definition": "0:1:1:6",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                96.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                54.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          }
+        },
+        "nominal_guide_clearance_each_side_mm": 0.2,
+        "nominal_guide_clearance_roof_mm": 0.3,
+        "actual_fits_unassigned": true
+      },
+      "linked_sha256": {
+        "specification.pdf": "bae1f1469e0a764513db54137b8f9d30144d847e44e7d9750d929b042f858446",
+        "specification.csv": "e04112be5603aa0e058dd261d93b9c975d6169a9f871c02cb86e2430944d9dc7"
+      }
+    }
+  },
+  "proof_sha256": "eed5ae027aba2b1e058d3b17116a821c1bbbc8b5ad56c2cfb3c69e3399bbe510",
+  "render_log_sha256": "285dcfaa1c52b80a0c848a6f9a19d8486d198ad386975ceb3bee5dd813cf6053",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

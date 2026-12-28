@@ -1,0 +1,178 @@
+{
+  "id": "СПУРВ.0071",
+  "pdf_sha256": "5b5f6722144fc2a8f0c261590d310b9b3692bbc6c61f0fd7dc49766c3f2ac691",
+  "profile": "inclined_metrology_seat",
+  "evidence": {
+    "pdf_sha256": "5b5f6722144fc2a8f0c261590d310b9b3692bbc6c61f0fd7dc49766c3f2ac691",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "inclined_metrology_seat_fixed_nominal_01",
+    "evidence": {
+      "full_HLR_sample_counts": [
+        1015,
+        2976,
+        1508,
+        2917
+      ],
+      "table_cells": 20,
+      "checked_centres": 6,
+      "checked_dim_lines": 12,
+      "checked_leaders": 7,
+      "fit": {
+        "nominal": "⌀16H7",
+        "deviation": "(+0,018)",
+        "origin_mm": [
+          557.252,
+          326.3
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      },
+      "counterbore": {
+        "nominal": "⌀26",
+        "deviation": "+0,2",
+        "origin_mm": [
+          557.322,
+          229.3
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      },
+      "material_fill_density": [
+        0.08146399055489964,
+        0.08591408591408592,
+        0.08686119075729465
+      ],
+      "void_density": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "view_arrow_geometry": [
+        {
+          "tip_mm": [
+            143,
+            56.32050807568877
+          ],
+          "head_mm": 5.5001000859663165,
+          "free_shaft_mm": 14.499942188039292,
+          "angle_deg": 17.49883995680126,
+          "raster_stations": 35
+        }
+      ],
+      "rotated_view": {
+        "circle_diameter_mm": 5.9996768527560675,
+        "center_mm": [
+          450,
+          180
+        ]
+      },
+      "geometry": {
+        "faces": 19,
+        "cylinder_edge_records": [
+          [
+            [
+              4.5,
+              10.0,
+              35.0,
+              0.0
+            ],
+            [
+              4.5,
+              10.0,
+              35.0,
+              12.0
+            ]
+          ],
+          [
+            [
+              4.5,
+              90.0,
+              35.0,
+              0.0
+            ],
+            [
+              4.5,
+              90.0,
+              35.0,
+              12.0
+            ]
+          ],
+          [
+            [
+              4.0,
+              30.0,
+              10.0,
+              21.0
+            ],
+            [
+              4.0,
+              30.0,
+              60.0,
+              21.0
+            ]
+          ],
+          [
+            [
+              13.0,
+              50.810889132455,
+              35.0,
+              42.633974596216
+            ],
+            [
+              13.0,
+              51.810889132455,
+              35.0,
+              40.901923788647
+            ]
+          ],
+          [
+            [
+              8.0,
+              51.810889132455,
+              35.0,
+              40.901923788647
+            ],
+            [
+              8.0,
+              59.310889132455,
+              35.0,
+              27.91154273188
+            ]
+          ]
+        ],
+        "cone_records": [
+          [
+            44.999999999974314,
+            [
+              [
+                13.0,
+                50.810889132455,
+                35.0,
+                42.633974596216
+              ],
+              [
+                14.0,
+                50.310889132455,
+                35.0,
+                43.5
+              ]
+            ]
+          ]
+        ],
+        "top_normal": [
+          -0.50000000000019,
+          0.0,
+          0.866025403784329
+        ],
+        "normal_blind_depth_mm": 18,
+        "section_loops": 4,
+        "volume_mm3": 169270.83174967088
+      }
+    }
+  },
+  "proof_sha256": "729b68e470535758fba974a9ff56e820118c7c77b1a700f9299177489269490e",
+  "render_log_sha256": "3d715f8c6e8a405547f41e578924c0c05d899308af775ae31cfd5225915ae11b",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

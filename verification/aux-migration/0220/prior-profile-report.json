@@ -1,0 +1,266 @@
+{
+  "status": "pass",
+  "geometry": {
+    "faces": 22,
+    "volume_mm3": 50448.78129307284,
+    "analytic_volume_mm3": 50448.78129307281,
+    "material_void_probes": 352,
+    "planes": 14,
+    "cylinders": 6,
+    "conical_chamfers": 2,
+    "plan_outline_area_mm2": 3088.9380098815463,
+    "orthogonal_eye_axes": [
+      "Z",
+      "Y"
+    ],
+    "coordinate_vertices": 8
+  },
+  "pdf": {
+    "form1_checked": true,
+    "vector_raster_samples": [
+      1584,
+      1655,
+      1464,
+      732
+    ],
+    "coordinate_vertex_addresses": 8,
+    "coordinate_table_cells": 27,
+    "dimension_lines": 12,
+    "reference_radius_leaders": 2,
+    "roughness_addresses": 4,
+    "cut_trace_addresses": 4,
+    "diameter_text_axis_bbox_mm": {
+      "⌀16±0,05": [
+        437.02405666775167,
+        157.82592849731444,
+        452.97407362196174,
+        163.00638317532008
+      ],
+      "⌀16±0,1": [
+        706.6257314046223,
+        287.3963680691189,
+        711.8061645507812,
+        300.60729726155597
+      ]
+    },
+    "manufacturing_release_allowed": false,
+    "paper_spacing": [
+      {
+        "id": "overall-L",
+        "against": "contour",
+        "centerline_gap_mm": 32,
+        "minimum_mm": 10.0,
+        "both_visible": true,
+        "state": "selected_pair_ok"
+      },
+      {
+        "id": "base-H",
+        "against": "contour",
+        "centerline_gap_mm": 26,
+        "minimum_mm": 10.0,
+        "both_visible": true,
+        "state": "selected_pair_ok"
+      },
+      {
+        "id": "high-center",
+        "against": "contour",
+        "centerline_gap_mm": 27,
+        "minimum_mm": 10.0,
+        "both_visible": true,
+        "state": "selected_pair_ok"
+      },
+      {
+        "id": "overall-H",
+        "against": "contour",
+        "centerline_gap_mm": 49,
+        "minimum_mm": 10.0,
+        "both_visible": true,
+        "state": "selected_pair_ok"
+      }
+    ]
+  },
+  "negatives": [
+    {
+      "case": "STEP:low_radius",
+      "reason": "envelope"
+    },
+    {
+      "case": "STEP:base_h",
+      "reason": "plane bounds and analytical areas including all contour vertices"
+    },
+    {
+      "case": "STEP:p1_x",
+      "reason": "plane bounds and analytical areas including all contour vertices"
+    },
+    {
+      "case": "STEP:p2_y",
+      "reason": "plane bounds and analytical areas including all contour vertices"
+    },
+    {
+      "case": "STEP:offset_y",
+      "reason": "envelope"
+    },
+    {
+      "case": "STEP:p7_y",
+      "reason": "plane bounds and analytical areas including all contour vertices"
+    },
+    {
+      "case": "STEP:p8_x",
+      "reason": "plane bounds and analytical areas including all contour vertices"
+    },
+    {
+      "case": "STEP:high_center_z",
+      "reason": "envelope"
+    },
+    {
+      "case": "STEP:high_radius",
+      "reason": "envelope"
+    },
+    {
+      "case": "STEP:high_center_x",
+      "reason": "envelope"
+    },
+    {
+      "case": "STEP:high_width",
+      "reason": "plane bounds and analytical areas including all contour vertices"
+    },
+    {
+      "case": "STEP:low_shift",
+      "reason": "plane bounds and analytical areas including all contour vertices"
+    },
+    {
+      "case": "STEP:low_d",
+      "reason": "plane bounds and analytical areas including all contour vertices"
+    },
+    {
+      "case": "STEP:low_cb_d",
+      "reason": "plane bounds and analytical areas including all contour vertices"
+    },
+    {
+      "case": "STEP:low_chamfer",
+      "reason": "plane bounds and analytical areas including all contour vertices"
+    },
+    {
+      "case": "STEP:low_cb_depth",
+      "reason": "plane bounds and analytical areas including all contour vertices"
+    },
+    {
+      "case": "STEP:high_d",
+      "reason": "plane bounds and analytical areas including all contour vertices"
+    },
+    {
+      "case": "STEP:high_cb_d",
+      "reason": "plane bounds and analytical areas including all contour vertices"
+    },
+    {
+      "case": "STEP:high_chamfer",
+      "reason": "plane bounds and analytical areas including all contour vertices"
+    },
+    {
+      "case": "STEP:high_cb_depth",
+      "reason": "plane bounds and analytical areas including all contour vertices"
+    },
+    {
+      "case": "STEP:high_bore_shift",
+      "reason": "plane bounds and analytical areas including all contour vertices"
+    },
+    {
+      "case": "STEP:high_bore_z",
+      "reason": "plane bounds and analytical areas including all contour vertices"
+    },
+    {
+      "case": "STEP:wrong_cb_end",
+      "reason": "plane bounds and analytical areas including all contour vertices"
+    },
+    {
+      "case": "PDF:no_hatch_A",
+      "reason": "('missing hatch', (415, 164))"
+    },
+    {
+      "case": "PDF:no_hatch_B",
+      "reason": "('missing hatch', (700, 340))"
+    },
+    {
+      "case": "PDF:wrong_section_label",
+      "reason": ""
+    },
+    {
+      "case": "PDF:reverse_section",
+      "reason": ""
+    },
+    {
+      "case": "PDF:wrong_high_center",
+      "reason": "('dimension text', '28±0,1', '29±0,1')"
+    },
+    {
+      "case": "PDF:swap_vertex_label",
+      "reason": "('vertex label', 'П1')"
+    },
+    {
+      "case": "PDF:wrong_low_d",
+      "reason": "('dimension text', '⌀16±0,05', '⌀16±0,1')"
+    },
+    {
+      "case": "PDF:wrong_low_cb_d",
+      "reason": "('dimension text', '⌀24±0,1', '⌀25±0,1')"
+    },
+    {
+      "case": "PDF:wrong_low_depth",
+      "reason": ""
+    },
+    {
+      "case": "PDF:wrong_low_chamfer",
+      "reason": "('short dimension label', '1×45°', '2×45°')"
+    },
+    {
+      "case": "PDF:legacy_chamfer",
+      "reason": ""
+    },
+    {
+      "case": "PDF:wrong_low_ra",
+      "reason": "('Ra address', (461, 157.5))"
+    },
+    {
+      "case": "PDF:wrong_high_d",
+      "reason": "('dimension text', '⌀16±0,1', '⌀16±0,05')"
+    },
+    {
+      "case": "PDF:wrong_high_depth",
+      "reason": "('short dimension label', '5±0,1', '6±0,1')"
+    },
+    {
+      "case": "PDF:wrong_high_chamfer",
+      "reason": "('short dimension label', '1×45°', '2×45°')"
+    },
+    {
+      "case": "PDF:wrong_high_ra",
+      "reason": "('Ra address', (722, 310))"
+    },
+    {
+      "case": "PDF:wrong_vertex_value",
+      "reason": "('coordinate table address', 7, 2, '+12±0,1')"
+    },
+    {
+      "case": "PDF:missing_general",
+      "reason": ""
+    },
+    {
+      "case": "PDF:masked_section",
+      "reason": "occluded HLR contour"
+    },
+    {
+      "case": "PDF:low_axis_over_text",
+      "reason": "('axis intersects exact Ø16 glyph bbox', '⌀16±0,05', (445.0000125461154, 155.99999559190536), (445.0000125461154, 165.99998813205295))"
+    },
+    {
+      "case": "PDF:high_axis_over_text",
+      "reason": "('axis intersects exact Ø16 glyph bbox', '⌀16±0,1', (706.0000159369574, 293.99999169243705), (716.000008477105, 293.99999169243705))"
+    }
+  ],
+  "negative_count": 44,
+  "exact_pdf_repeat": true,
+  "step_sha256": "b82a94e28fbf603bcc335ac96f50122814997814b62817e775f8037875bd61dc",
+  "pdf_sha256": "5dc210543a496b995d34c8a9d98d4dff35de2fa78faadf1180645da610e5bf6a",
+  "requirements_sha256": "25536b9a8990936ea538f43421eced66aa1e6c54721e2013efbc673027f83f3e",
+  "manufacturing_release_allowed": false
+}

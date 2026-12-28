@@ -132,7 +132,7 @@ def draw(path,g,r,defect=""):
     for i,t in enumerate(tt):s.text(242,60+i*8,t,3.65,False)
     s.text(242,176,"Учебный образец. Не для производства.",3.7,False)
     form1(s,designation=r["designation"],name=r["name"],material=r["material"],scale="2:1",
-          page_format="А3",revision=r["revision"],auxiliary=False)
+          page_format="А3",revision=r["revision"],auxiliary=True)
     s.finish()
 
 

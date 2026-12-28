@@ -1,0 +1,248 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "volume_mm3": 23109.0693983686,
+    "analytic_volume_mm3": 23109.06939836913,
+    "cylinder_addresses": [
+      [
+        35.0,
+        -8.0,
+        3.0,
+        263.89378290156
+      ],
+      [
+        0.0,
+        0.0,
+        10.9175,
+        904.0354107713481
+      ],
+      [
+        0.0,
+        0.0,
+        24.0,
+        1725.95134191312
+      ],
+      [
+        30.0,
+        7.0,
+        3.0,
+        263.89378290156
+      ]
+    ],
+    "probe_pairs": 48,
+    "section_loops": [
+      2,
+      3
+    ]
+  },
+  "pdf": {
+    "actual_HLR_segments": [
+      1136,
+      228,
+      364,
+      1136
+    ],
+    "thread_gap_paper_mm": 1.0824999999999996,
+    "thread_arc_degrees": 270,
+    "hatch": [
+      {
+        "actual": [
+          0,
+          208
+        ],
+        "samples": [
+          168,
+          208
+        ]
+      },
+      {
+        "actual": [
+          0,
+          128
+        ],
+        "samples": [
+          200,
+          128
+        ]
+      }
+    ],
+    "auxiliary": {
+      "checked_cells": 7,
+      "upper_mm": [
+        5.000002373589382,
+        125.00000237358938
+      ],
+      "lower_mm": [
+        147.00000237358938,
+        292.0000023735894
+      ],
+      "gap_mm": 22,
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          419.99994506835935,
+          297.0000023735894
+        ],
+        "bbox_mm": [
+          43.587283494737406,
+          8.387664975060357,
+          66.40927547878688,
+          13.587665186987982
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0259",
+        "glyphs": 10
+      },
+      "graphics_collision": false
+    },
+    "glyph": {
+      "pdf_sha256": "cddd401371eae146bcd948d3897861d8d17f226f70b1173442429d2c55ebdf2f",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 61,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    }
+  },
+  "mutations_rejected": [
+    [
+      "height",
+      "actual envelope"
+    ],
+    [
+      "outer",
+      "actual envelope"
+    ],
+    [
+      "minor",
+      "analytic area/volume"
+    ],
+    [
+      "upper_end",
+      "analytic area/volume"
+    ],
+    [
+      "lower_end",
+      "actual envelope"
+    ],
+    [
+      "upper_width",
+      "analytic area/volume"
+    ],
+    [
+      "lower_width",
+      "analytic area/volume"
+    ],
+    [
+      "slot",
+      "analytic area/volume"
+    ],
+    [
+      "slot_shift",
+      "one valid body, 12 analytic faces"
+    ],
+    [
+      "upper_hole_x",
+      "thread proxy/hole positions and real surface areas"
+    ],
+    [
+      "upper_hole_y",
+      "thread proxy/hole positions and real surface areas"
+    ],
+    [
+      "lower_hole_y",
+      "thread proxy/hole positions and real surface areas"
+    ],
+    [
+      "swap_hole_y",
+      "thread proxy/hole positions and real surface areas"
+    ],
+    [
+      "mirror",
+      "thread proxy/hole positions and real surface areas"
+    ],
+    [
+      "hole_d",
+      "analytic area/volume"
+    ],
+    [
+      "no_hatch",
+      "('actual hatch to minor line only and section material', [0, 20], [168, 208])"
+    ],
+    [
+      "thread_wrong_r",
+      "thin continuous 270deg thread arc excludes slit"
+    ],
+    [
+      "thread_full_arc",
+      "thin continuous 270deg thread arc excludes slit"
+    ],
+    [
+      "thread_thick",
+      "thin continuous 270deg thread arc excludes slit"
+    ],
+    [
+      "wrong_cut",
+      "('physical arrow address/direction', (112, 70), (-1, 0))"
+    ],
+    [
+      "thread_missing_line",
+      "thin axial full length nominal major diameter"
+    ],
+    [
+      "thread_wrong_tip",
+      "thread designation attached to major, not minor"
+    ],
+    [
+      "thread_wrong_pitch",
+      "('addressed text', 'M24×2-6H', 59.5, 79.5)"
+    ],
+    [
+      "swap_hole_x",
+      "('addressed text', '35±0,1', 319.5, 65.4)"
+    ],
+    [
+      "swap_hole_y_dims",
+      "('addressed text', '8±0,1', 376.5, 92.4)"
+    ],
+    [
+      "wrong_hole_count",
+      "('addressed text', '2 отв. ⌀6 H12', 278, 76.5)"
+    ],
+    [
+      "wrong_rear",
+      "('actual HLR contour', 'G', (40.0, 2.0), (10.73274458142, 2.0000000000000075))"
+    ],
+    [
+      "missing_rear_thread",
+      "thin continuous 270deg thread arc excludes slit"
+    ],
+    [
+      "wrong_hand",
+      "thread source/stage"
+    ]
+  ],
+  "same_text_multiset_rejected": [
+    "no_hatch",
+    "thread_wrong_r",
+    "thread_full_arc",
+    "thread_thick",
+    "wrong_cut",
+    "thread_missing_line",
+    "thread_wrong_tip",
+    "swap_hole_x",
+    "swap_hole_y_dims",
+    "wrong_rear",
+    "missing_rear_thread"
+  ],
+  "sha256": {
+    "SPURV-0259.step": "7f3baef8f8bab73bf2c2f2344978ec3dac8993fbdb8eafb642ae04170dec22ce",
+    "SPURV-0259.pdf": "cddd401371eae146bcd948d3897861d8d17f226f70b1173442429d2c55ebdf2f",
+    "requirements.json": "696615c482534692837100e75ec4d1ebb89a5b82ac00e70617a2f2361f65cf02"
+  }
+}

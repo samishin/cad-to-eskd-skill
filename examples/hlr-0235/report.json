@@ -1,336 +1,93 @@
 {
-  "status": "pass",
-  "geometry": {
-    "faces": 29,
-    "analytic_cylinders": 12,
-    "analytic_cones": 2,
-    "cone_tapers": [
-      0.5,
-      0.3333333333333333
-    ],
-    "material_witnesses": 1152,
-    "section_loops": [
-      2,
-      2
-    ],
-    "volume_mm3": 176417.9719441466,
-    "manufacturing_release_allowed": false
-  },
-  "pdf": {
-    "form1_checked": true,
-    "vector_raster_samples": [
-      2974,
-      3308,
-      2942,
-      964
-    ],
-    "addressed_dimensions": 24,
-    "hatch_required_probes": 23,
-    "hatch_forbidden_probes": 10,
-    "addressed_roughness": 2,
-    "cut_trace_addresses": 4,
-    "paper_spacing": [
-      {
-        "id": "overall-to-132",
-        "against": "dimension",
-        "centerline_gap_mm": 13,
-        "minimum_mm": 7.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "132-to-88",
-        "against": "dimension",
-        "centerline_gap_mm": 13,
-        "minimum_mm": 7.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "88-to-52",
-        "against": "dimension",
-        "centerline_gap_mm": 13,
-        "minimum_mm": 7.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "52-to-28",
-        "against": "dimension",
-        "centerline_gap_mm": 13,
-        "minimum_mm": 7.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "outer-groove-starts",
-        "against": "dimension",
-        "centerline_gap_mm": 13,
-        "minimum_mm": 7.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "6e33ab3048307f14843f88161852ed98ba72fc413680be5aeb9855a76f900c87",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "civilian_measuring_spindle_opposed_internal_cones_separate_annular_grooves_flat_fixed_nominal_01",
+    "evidence": {
+      "form1_checked": true,
+      "vector_raster_samples": [
+        2974,
+        3308,
+        2942,
+        964
+      ],
+      "addressed_dimensions": 24,
+      "hatch_required_probes": 23,
+      "hatch_forbidden_probes": 10,
+      "addressed_roughness": 2,
+      "cut_trace_addresses": 4,
+      "paper_spacing": [
+        {
+          "id": "overall-to-132",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "132-to-88",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "88-to-52",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "52-to-28",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "outer-groove-starts",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        }
+      ],
+      "manufacturing_release_allowed": false,
+      "geometry": {
+        "faces": 29,
+        "analytic_cylinders": 12,
+        "analytic_cones": 2,
+        "cone_tapers": [
+          0.5,
+          0.3333333333333333
+        ],
+        "material_witnesses": 1152,
+        "section_loops": [
+          2,
+          2
+        ],
+        "volume_mm3": 176417.9719441466,
+        "manufacturing_release_allowed": false
       }
-    ],
-    "manufacturing_release_allowed": false
-  },
-  "negatives": [
-    {
-      "case": "STEP:length",
-      "reason": "envelope"
-    },
-    {
-      "case": "STEP:x28",
-      "reason": "('missing expected face', (22, 0, 28, 0, 0))"
-    },
-    {
-      "case": "STEP:x52",
-      "reason": "('missing expected face', (19, 39, 52, 0, 0))"
-    },
-    {
-      "case": "STEP:x88",
-      "reason": "('missing expected face', (24, 52, 88, 0, 0))"
-    },
-    {
-      "case": "STEP:x132",
-      "reason": "('missing expected face', (19, 107, 132, 0, 0))"
-    },
-    {
-      "case": "STEP:d44",
-      "reason": "('missing expected face', (22, 0, 28, 0, 0))"
-    },
-    {
-      "case": "STEP:d48",
-      "reason": "envelope"
-    },
-    {
-      "case": "STEP:d42",
-      "reason": "('missing expected face', (21, 132, 160, 0, 0))"
-    },
-    {
-      "case": "STEP:d38_l",
-      "reason": "('missing expected face', (19, 28, 34, 0, 0))"
-    },
-    {
-      "case": "STEP:d38_r",
-      "reason": "('missing expected face', (19, 88, 101, 0, 0))"
-    },
-    {
-      "case": "STEP:g1_x",
-      "reason": "('missing expected face', (19, 28, 34, 0, 0))"
-    },
-    {
-      "case": "STEP:g1_width",
-      "reason": "('missing expected face', (16, 34, 39, 0, 0))"
-    },
-    {
-      "case": "STEP:g1_d",
-      "reason": "('missing expected face', (16, 34, 39, 0, 0))"
-    },
-    {
-      "case": "STEP:g2_x",
-      "reason": "('missing expected face', (19, 88, 101, 0, 0))"
-    },
-    {
-      "case": "STEP:g2_width",
-      "reason": "('missing expected face', (15, 101, 107, 0, 0))"
-    },
-    {
-      "case": "STEP:g2_d",
-      "reason": "('missing expected face', (15, 101, 107, 0, 0))"
-    },
-    {
-      "case": "STEP:g3_x",
-      "reason": "('missing expected face', (6, 40, 70, 0, 0))"
-    },
-    {
-      "case": "STEP:g3_width",
-      "reason": "('missing expected face', (9, 70, 76, 0, 0))"
-    },
-    {
-      "case": "STEP:g3_d",
-      "reason": "('missing expected face', (9, 70, 76, 0, 0))"
-    },
-    {
-      "case": "STEP:g3_omitted",
-      "reason": "('missing expected face', (6, 40, 70, 0, 0))"
-    },
-    {
-      "case": "STEP:bore_d",
-      "reason": "('missing expected face', (6, 40, 70, 0, 0))"
-    },
-    {
-      "case": "STEP:left_length",
-      "reason": "('missing expected face', (6, 40, 70, 0, 0))"
-    },
-    {
-      "case": "STEP:left_d",
-      "reason": "('missing expected face', (0, 40, 16, 0.25))"
-    },
-    {
-      "case": "STEP:right_length",
-      "reason": "('missing expected face', (6, 76, 112, 0, 0))"
-    },
-    {
-      "case": "STEP:right_d",
-      "reason": "('missing expected face', (112, 160, 14, 0.16666666666666666))"
-    },
-    {
-      "case": "STEP:swapped_cones",
-      "reason": "('missing expected face', (6, 40, 70, 0, 0))"
-    },
-    {
-      "case": "STEP:flat_x",
-      "reason": "('missing expected face', (58,))"
-    },
-    {
-      "case": "STEP:flat_width",
-      "reason": "('missing expected face', (84,))"
-    },
-    {
-      "case": "STEP:flat_z",
-      "reason": "('missing expected face', (20, 58, 84))"
-    },
-    {
-      "case": "STEP:flat_mirrored",
-      "reason": "('missing expected face', (20, 58, 84))"
-    },
-    {
-      "case": "PDF:A_section_only",
-      "reason": "missing/moved HLR or section contour"
-    },
-    {
-      "case": "PDF:A_unhatched",
-      "reason": "('missing hatch', 478, 92)"
-    },
-    {
-      "case": "PDF:B_full_cut",
-      "reason": "('extraneous thick contour', (529.8006288316515, 333.00348951551643))"
-    },
-    {
-      "case": "PDF:B_unhatched",
-      "reason": "('missing hatch', 560, 361)"
-    },
-    {
-      "case": "PDF:wrong_outer_d",
-      "reason": "('addressed text', '⌀44±0,1', [('⌀46±0,1', (259.08660888671875, 445.0033874511719))])"
-    },
-    {
-      "case": "PDF:wrong_length",
-      "reason": "('addressed text', '160±0,2', [('161±0,2', (620.3279418945312, 94.677978515625))])"
-    },
-    {
-      "case": "PDF:wrong_flat_x",
-      "reason": "('addressed text', '58±0,1', [('59±0,1', (333.07647705078125, 1327.74853515625))])"
-    },
-    {
-      "case": "PDF:wrong_flat_l",
-      "reason": "('addressed text', '26±0,1', [('27±0,1', (571.5284423828125, 1279.5595703125))])"
-    },
-    {
-      "case": "PDF:wrong_g1_x",
-      "reason": "('addressed text', '34±0,1', [('35±0,1', (265.1829833984375, 803.339111328125))])"
-    },
-    {
-      "case": "PDF:wrong_g2_x",
-      "reason": "('addressed text', '101±0,1', [('102±0,1', (453.2481384277344, 766.4887084960938))])"
-    },
-    {
-      "case": "PDF:wrong_g_width",
-      "reason": "('addressed text', '5±0,1', [('7±0,1', (432.7002258300781, 1208.693359375))])"
-    },
-    {
-      "case": "PDF:wrong_A_label",
-      "reason": "('addressed text', 'А–А', [])"
-    },
-    {
-      "case": "PDF:wrong_left_d",
-      "reason": "('addressed text', '⌀32±0,1', [('⌀34±0,1', (1273.322998046875, 388.2250061035156))])"
-    },
-    {
-      "case": "PDF:wrong_right_d",
-      "reason": "('addressed text', '⌀28±0,1', [('⌀30±0,1', (2279.6220703125, 387.9359130859375))])"
-    },
-    {
-      "case": "PDF:wrong_bore",
-      "reason": "('addressed text', '⌀12±0,1', [('⌀14±0,1', (1605.54296875, 387.3576965332031))])"
-    },
-    {
-      "case": "PDF:wrong_left_l",
-      "reason": "('addressed text', '40±0,1', [('41±0,1', (1425.3118896484375, 587.906005859375))])"
-    },
-    {
-      "case": "PDF:wrong_right_l",
-      "reason": "('addressed text', '48±0,1', [('49±0,1', (2081.944580078125, 587.906005859375))])"
-    },
-    {
-      "case": "PDF:wrong_g3_x",
-      "reason": "('addressed text', '70±0,1', [('71±0,1', (1510.5775146484375, 709.7957153320312))])"
-    },
-    {
-      "case": "PDF:wrong_g3_w",
-      "reason": "('addressed text', '6±0,1', [('7±0,1', (1790.495849609375, 655.93701171875))])"
-    },
-    {
-      "case": "PDF:wrong_left_ratio",
-      "reason": "('addressed text', '1:2*', [('1:3*', (1483.072021484375, 171.4970703125))])"
-    },
-    {
-      "case": "PDF:wrong_right_ratio",
-      "reason": "('addressed text', '1:3*', [('1:2*', (2120.951904296875, 171.4970703125))])"
-    },
-    {
-      "case": "PDF:reverse_left_taper",
-      "reason": "('reference cone symbol direction', (501, 56), (509, 58))"
-    },
-    {
-      "case": "PDF:reverse_right_taper",
-      "reason": "('reference cone symbol direction', (732, 56), (724, 58))"
-    },
-    {
-      "case": "PDF:wrong_left_ra",
-      "reason": "('addressed text', 'Ra 1,6', [('Ra 3,2', (1491.0240478515625, 533.7640380859375))])"
-    },
-    {
-      "case": "PDF:wrong_right_ra",
-      "reason": "('addressed text', 'Ra 3,2', [('Ra 1,6', (2038.1099853515625, 533.7640380859375))])"
-    },
-    {
-      "case": "PDF:reverse_A",
-      "reason": "('addressed text', 'А', [])"
-    },
-    {
-      "case": "PDF:wrong_g3_d",
-      "reason": "('addressed text', '⌀18±0,1', [('⌀20±0,1', (1497.8270263671875, 997.2996826171875))])"
-    },
-    {
-      "case": "PDF:wrong_flat_h",
-      "reason": "('addressed text', '20±0,1', [('21±0,1', (1690.0159912109375, 935.6527099609375))])"
-    },
-    {
-      "case": "PDF:wrong_scope",
-      "reason": "('addressed text', '3. Ø12 — осевой канал и малые основания обоих конусов.', [('3. Ø12 — только осевой канал.', (1247.2440185546875, 1312.44140625))])"
-    },
-    {
-      "case": "PDF:missing_general",
-      "reason": "('addressed text', 'Ra 6,3', [])"
-    },
-    {
-      "case": "PDF:old_glyph_diameter",
-      "reason": "('addressed text', '⌀32±0,1', [])"
-    },
-    {
-      "case": "PDF:old_glyph_ra",
-      "reason": "('addressed text', 'Ra 1,6', [])"
-    },
-    {
-      "case": "PDF:masked_cut",
-      "reason": "occluded HLR/section contour"
     }
-  ],
-  "negative_count": 63,
+  },
+  "manufacturing_release_allowed": false,
   "exact_pdf_repeat": true,
-  "step_sha256": "931ad1b11dd1b9a888a05d49ffc1874de7f3304e0492695857a1ee432e45b139",
-  "pdf_sha256": "53c50d2c3acf58ddb8bdf48be6bb860117a8de32312b1ad83754cdd489c5a0f4",
-  "requirements_sha256": "e847a1061a4f59d3ebf7b6f232ebb954abd580301dfc81df709f374ca7b46e7a",
-  "manufacturing_release_allowed": false
+  "historical_profile_report": {
+    "sha256": "186a6518ffd6ed8d1e56d1e9ba764227e05deba1a3c6963627116e66fc3eb3b5",
+    "pdf_sha256": "53c50d2c3acf58ddb8bdf48be6bb860117a8de32312b1ad83754cdd489c5a0f4",
+    "negative_cases_not_relabelled_current": true
+  },
+  "sha256": {
+    "SPURV-0235.step": "931ad1b11dd1b9a888a05d49ffc1874de7f3304e0492695857a1ee432e45b139",
+    "SPURV-0235.pdf": "6e33ab3048307f14843f88161852ed98ba72fc413680be5aeb9855a76f900c87",
+    "requirements.json": "e847a1061a4f59d3ebf7b6f232ebb954abd580301dfc81df709f374ca7b46e7a"
+  }
 }

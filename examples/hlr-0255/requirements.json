@@ -1,0 +1,9 @@
+{
+ "designation":"СПУРВ.0255","name":"Корпус с тремя расточками","revision":"02",
+ "authority":"Новая авторская учебная редакция по сохранившейся карте геометрии и независимой проверке. Не байтовое восстановление утраченной редакции.",
+ "purpose":"Гражданский учебный корпус измерительного приспособления. Две расточки сообщаются с боковым окном, третья изолирована; герметичность и гидравлика не заявлены.",
+ "block":{"x_mm":[-55,55],"y_mm":[-37,37],"z_mm":[0,36]},
+ "bores":[{"id":1,"center_xy_mm":[-32,-8],"diameter_mm":14,"diameter_deviation_mm":"±0,1","z_mm":[0,36],"Ra":"1,6"},{"id":2,"center_xy_mm":[-4,-8],"diameter_mm":18,"diameter_deviation_mm":"±0,1","z_mm":[0,36],"Ra":"3,2"},{"id":3,"center_xy_mm":[30,13],"diameter_mm":12,"diameter_deviation_mm":"±0,05","z_mm":[18,36],"Ra":"0,8"}],
+ "window":{"x_mm":[-42,7],"y_mm":[-37,-4],"z_mm":[10,22],"Ra":"3,2","connects":[1,2],"isolated":[3]},
+ "linear_general_mm":"±0,2","angular_general":"±1°","material":null,"manufacturing_release_allowed":false
+}

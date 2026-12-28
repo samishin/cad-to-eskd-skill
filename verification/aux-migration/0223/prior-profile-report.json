@@ -1,0 +1,284 @@
+{
+  "status": "pass",
+  "geometry": {
+    "faces": 9,
+    "analytic_volume_mm3": 106012.69368035061,
+    "actual_volume_mm3": 106012.69368100744,
+    "oblique_cylinders": [
+      [
+        5.0,
+        68.0,
+        34.0,
+        42.00000000000001,
+        1.0,
+        1155.149563637676
+      ],
+      [
+        6.0,
+        24.00000000000231,
+        14.0,
+        39.01110699894018,
+        -0.5773502691899182,
+        1131.8108035175171
+      ]
+    ],
+    "ellipses": [
+      [
+        7.071067811865,
+        5.0,
+        42.0,
+        34.0,
+        0.0
+      ],
+      [
+        6.928203230276,
+        6.0,
+        39.01110699893,
+        14.0,
+        0.0
+      ],
+      [
+        7.071067811865,
+        5.0,
+        68.0,
+        34.0,
+        26.0
+      ],
+      [
+        6.928203230276,
+        6.0,
+        24.0,
+        14.0,
+        26.0
+      ]
+    ],
+    "plane_count": 7,
+    "Ra_faces_verified": 4
+  },
+  "pdf": {
+    "native_HLR_section_counts": [
+      5,
+      403,
+      149,
+      151
+    ],
+    "addressed_labels": 16,
+    "oblique_diameter_witnesses": [
+      {
+        "bore": "A",
+        "dia_paper_mm": 24,
+        "angle_deg": 30,
+        "dimension_tip_paper_mm": [
+          [
+            416.60769515458674,
+            110.24871130596429
+          ],
+          [
+            437.39230484541326,
+            98.24871130596429
+          ]
+        ],
+        "fit_glyph_dim_clearance_mm": 1.290712986996158,
+        "fit_glyph_wall_or_body_clearance_mm": 0.8376727638385233
+      },
+      {
+        "bore": "B",
+        "dia_paper_mm": 20,
+        "angle_deg": 45,
+        "dimension_tip_paper_mm": [
+          [
+            469.8873016277919,
+            236.97056274847714
+          ],
+          [
+            484.02943725152284,
+            251.1126983722081
+          ]
+        ],
+        "fit_glyph_dim_clearance_mm": 1.2906663133563676,
+        "fit_glyph_wall_or_body_clearance_mm": 2.1342984389466553
+      }
+    ],
+    "hatch_material": [
+      0.08823529411764706,
+      0.07325281209662549,
+      0.05973434535104365,
+      0.08845841421943194
+    ],
+    "hatch_void": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "release_allowed": false
+  },
+  "negatives": [
+    {
+      "case": "STEP length",
+      "rejected": true,
+      "reason": "independent oblique-hole volume"
+    },
+    {
+      "case": "STEP width",
+      "rejected": true,
+      "reason": "independent oblique-hole volume"
+    },
+    {
+      "case": "STEP height",
+      "rejected": true,
+      "reason": "independent oblique-hole volume"
+    },
+    {
+      "case": "STEP chamfer",
+      "rejected": true,
+      "reason": "independent oblique-hole volume"
+    },
+    {
+      "case": "STEP A_x",
+      "rejected": true,
+      "reason": "oblique cylinders top/bottom axes and signed orientation"
+    },
+    {
+      "case": "STEP A_y",
+      "rejected": true,
+      "reason": "oblique cylinders top/bottom axes and signed orientation"
+    },
+    {
+      "case": "STEP A_diameter",
+      "rejected": true,
+      "reason": "independent oblique-hole volume"
+    },
+    {
+      "case": "STEP A_angle",
+      "rejected": true,
+      "reason": "independent oblique-hole volume"
+    },
+    {
+      "case": "STEP A_direction",
+      "rejected": true,
+      "reason": "oblique cylinders top/bottom axes and signed orientation"
+    },
+    {
+      "case": "STEP B_x",
+      "rejected": true,
+      "reason": "oblique cylinders top/bottom axes and signed orientation"
+    },
+    {
+      "case": "STEP B_y",
+      "rejected": true,
+      "reason": "oblique cylinders top/bottom axes and signed orientation"
+    },
+    {
+      "case": "STEP B_diameter",
+      "rejected": true,
+      "reason": "independent oblique-hole volume"
+    },
+    {
+      "case": "STEP B_angle",
+      "rejected": true,
+      "reason": "independent oblique-hole volume"
+    },
+    {
+      "case": "STEP B_direction",
+      "rejected": true,
+      "reason": "independent oblique-hole volume"
+    },
+    {
+      "case": "PDF no_hatch_A",
+      "rejected": true,
+      "reason": "('material hatch/void', [0.0, 0.0, 0.05973434535104365, 0.08845841421943194], [0.0, 0.0, 0.0, 0.0])"
+    },
+    {
+      "case": "PDF no_hatch_B",
+      "rejected": true,
+      "reason": "('material hatch/void', [0.08823529411764706, 0.07325281209662549, 0.0, 0.00020651769856676718], [0.0, 0.0, 0.0, 0.0])"
+    },
+    {
+      "case": "PDF wrong_chamfer",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '1×45°', 82, 43.4)"
+    },
+    {
+      "case": "PDF wrong_x_tol",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '68±0,1', 158, 302.4)"
+    },
+    {
+      "case": "PDF wrong_y_tol",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '34±0,1', 300.2, 236)"
+    },
+    {
+      "case": "PDF missing_cut_mark",
+      "rejected": true,
+      "reason": "section A mark"
+    },
+    {
+      "case": "PDF wrong_cut_direction",
+      "rejected": true,
+      "reason": "('arrow direction', (58, 242), (0, -1))"
+    },
+    {
+      "case": "PDF wrong_angle_A",
+      "rejected": true,
+      "reason": "addressed angular tolerance"
+    },
+    {
+      "case": "PDF wrong_angle_B",
+      "rejected": true,
+      "reason": "addressed angular tolerance"
+    },
+    {
+      "case": "PDF dia_on_axis_A",
+      "rejected": true,
+      "reason": "bore diameter perpendicular to its own axis"
+    },
+    {
+      "case": "PDF dia_on_axis_B",
+      "rejected": true,
+      "reason": "bore diameter perpendicular to its own axis"
+    },
+    {
+      "case": "PDF wrong_fit_A",
+      "rejected": true,
+      "reason": "true fit label orientation and numerical H7 upper deviation"
+    },
+    {
+      "case": "PDF wrong_fit_B",
+      "rejected": true,
+      "reason": "true fit label orientation and numerical H7 upper deviation"
+    },
+    {
+      "case": "PDF swap_ra",
+      "rejected": true,
+      "reason": "Ra assigned to addressed face"
+    },
+    {
+      "case": "PDF axis_through_A",
+      "rejected": true,
+      "reason": "oblique axis crosses A fit glyph"
+    },
+    {
+      "case": "PDF crowded_B_fit",
+      "rejected": true,
+      "reason": "fit label on separate dimension continuation outside hatch"
+    },
+    {
+      "case": "PDF wrong_tt",
+      "rejected": true,
+      "reason": "('technical requirement', '    эллиптических входов на верхней плоскости.')"
+    },
+    {
+      "case": "PDF old_tt",
+      "rejected": true,
+      "reason": "technical requirement above Form1 within its width"
+    }
+  ],
+  "negative_count": 32,
+  "exact_pdf_repeat": true,
+  "step_sha256": "91374951237904e4512d6cfac8cdbb4f00bb595cd97dac5c8a697cfc2e23a745",
+  "pdf_sha256": "520f76821e186c17843fb4dcc5826268c30928ebae2ecfb5c1b26b40a81352d3",
+  "requirements_sha256": "1bb6cc2fd0f99006ee2ad3b3ea50650b44b08f102a8d38abd03de7ca3797f758",
+  "manufacturing_release_allowed": false
+}

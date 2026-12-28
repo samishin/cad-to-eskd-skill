@@ -1,316 +1,93 @@
 {
-  "status": "pass",
-  "geometry": {
-    "faces": 22,
-    "analytic_cylinders": 9,
-    "actual_chamfer_cones": 1,
-    "tangent_planes": 2,
-    "material_witnesses": 708,
-    "section_loops": 2,
-    "volume_mm3": 48354.24815680247,
-    "thread_authority": "symbolic external envelope only, pitch/6g/hand from author requirements",
-    "manufacturing_release_allowed": false
-  },
-  "pdf": {
-    "form1_checked": true,
-    "vector_raster_samples": [
-      2048,
-      1852,
-      1455,
-      1172
-    ],
-    "addressed_dimensions": 20,
-    "external_thread_3_views": true,
-    "thread_end_arc_deg": 270,
-    "thread_paper_gap_mm": 1.2,
-    "true_chamfer_dimension": true,
-    "thread_Ra_continuation": true,
-    "physical_thread_boundary_witnesses": 18,
-    "hatch_to_major_witnesses": 2,
-    "hatch_required_probes": 12,
-    "hatch_forbidden_probes": 6,
-    "paper_spacing": [
-      {
-        "id": "overall-to-hole",
-        "against": "dimension",
-        "centerline_gap_mm": 13,
-        "minimum_mm": 7.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "hole-to-neck",
-        "against": "dimension",
-        "centerline_gap_mm": 13,
-        "minimum_mm": 7.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "neck-to-shoulder",
-        "against": "dimension",
-        "centerline_gap_mm": 13,
-        "minimum_mm": 7.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "shoulder-to-groove",
-        "against": "dimension",
-        "centerline_gap_mm": 13,
-        "minimum_mm": 7.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "groove-to-thread",
-        "against": "dimension",
-        "centerline_gap_mm": 13,
-        "minimum_mm": 7.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "12d41945ef50f7214cff24b1be0329014627c68cd0abc21c0b7c87c5bf4ca198",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "civilian_eye_adjustment_screw_tangent_neck_asymmetric_boss_symbolic_external_thread_relief_separate_groove_fixed_nominal_01",
+    "evidence": {
+      "form1_checked": true,
+      "vector_raster_samples": [
+        2048,
+        1852,
+        1455,
+        1172
+      ],
+      "addressed_dimensions": 20,
+      "external_thread_3_views": true,
+      "thread_end_arc_deg": 270,
+      "thread_paper_gap_mm": 1.2,
+      "true_chamfer_dimension": true,
+      "thread_Ra_continuation": true,
+      "physical_thread_boundary_witnesses": 18,
+      "hatch_to_major_witnesses": 2,
+      "hatch_required_probes": 12,
+      "hatch_forbidden_probes": 6,
+      "paper_spacing": [
+        {
+          "id": "overall-to-hole",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "hole-to-neck",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "neck-to-shoulder",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "shoulder-to-groove",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "groove-to-thread",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        }
+      ],
+      "manufacturing_release_allowed": false,
+      "geometry": {
+        "faces": 22,
+        "analytic_cylinders": 9,
+        "actual_chamfer_cones": 1,
+        "tangent_planes": 2,
+        "material_witnesses": 708,
+        "section_loops": 2,
+        "volume_mm3": 48354.24815680247,
+        "thread_authority": "symbolic external envelope only, pitch/6g/hand from author requirements",
+        "manufacturing_release_allowed": false
       }
-    ],
-    "manufacturing_release_allowed": false
-  },
-  "negatives": [
-    {
-      "case": "STEP:thread_major",
-      "reason": "('missing expected face', (10, 1, 42, 0, 0))"
-    },
-    {
-      "case": "STEP:chamfer",
-      "reason": "('missing expected face', (10, 1, 42, 0, 0))"
-    },
-    {
-      "case": "STEP:thread_end",
-      "reason": "('missing expected face', (10, 1, 42, 0, 0))"
-    },
-    {
-      "case": "STEP:relief_w",
-      "reason": "('missing expected face', (8, 42, 46, 0, 0))"
-    },
-    {
-      "case": "STEP:groove_x",
-      "reason": "('missing expected face', (10, 46, 59, 0, 0))"
-    },
-    {
-      "case": "STEP:groove_w",
-      "reason": "('missing expected face', (8.5, 59, 63, 0, 0))"
-    },
-    {
-      "case": "STEP:shoulder_x",
-      "reason": "('missing expected face', (10, 63, 72, 0, 0))"
-    },
-    {
-      "case": "STEP:neck_x",
-      "reason": "neck endpoint"
-    },
-    {
-      "case": "STEP:plain_d",
-      "reason": "('missing expected face', (10, 46, 59, 0, 0))"
-    },
-    {
-      "case": "STEP:relief_d",
-      "reason": "('missing expected face', (8, 42, 46, 0, 0))"
-    },
-    {
-      "case": "STEP:groove_d",
-      "reason": "('missing expected face', (8.5, 59, 63, 0, 0))"
-    },
-    {
-      "case": "STEP:shoulder_d",
-      "reason": "envelope"
-    },
-    {
-      "case": "STEP:neck_width",
-      "reason": "neck endpoint"
-    },
-    {
-      "case": "STEP:plate_thickness",
-      "reason": "envelope"
-    },
-    {
-      "case": "STEP:eye_x",
-      "reason": "envelope"
-    },
-    {
-      "case": "STEP:eye_radius",
-      "reason": "envelope"
-    },
-    {
-      "case": "STEP:not_tangent",
-      "reason": "envelope"
-    },
-    {
-      "case": "STEP:boss_d",
-      "reason": "('missing expected face', (15, 110, 0, 8, 14, 95, 125))"
-    },
-    {
-      "case": "STEP:boss_h",
-      "reason": "envelope"
-    },
-    {
-      "case": "STEP:boss_opposite",
-      "reason": "envelope"
-    },
-    {
-      "case": "STEP:boss_missing",
-      "reason": "envelope"
-    },
-    {
-      "case": "STEP:hole_x",
-      "reason": "('missing expected face', (9, 110, 0, -8, 14, 101, 119))"
-    },
-    {
-      "case": "STEP:hole_z",
-      "reason": "('missing expected face', (9, 110, 0, -8, 14, 101, 119))"
-    },
-    {
-      "case": "STEP:hole_d",
-      "reason": "('missing expected face', (9, 110, 0, -8, 14, 101, 119))"
-    },
-    {
-      "case": "PDF:A_unhatched",
-      "reason": "hatching must reach major diameter, not symbolic root"
-    },
-    {
-      "case": "PDF:wrong_thread_gap",
-      "reason": "thread gap/chamfer intersection/extent"
-    },
-    {
-      "case": "PDF:wrong_thread_extent",
-      "reason": "thread gap/chamfer intersection/extent"
-    },
-    {
-      "case": "PDF:missing_thread_line",
-      "reason": "thread gap/chamfer intersection/extent"
-    },
-    {
-      "case": "PDF:missing_end_arc",
-      "reason": "actual 3/4 end arc"
-    },
-    {
-      "case": "PDF:wrong_arc_extent",
-      "reason": "actual 3/4 end arc"
-    },
-    {
-      "case": "PDF:wrong_arc_gap",
-      "reason": "physical minor arc radius / gap"
-    },
-    {
-      "case": "PDF:raw_end_chamfer",
-      "reason": "chamfer rim wrongly drawn"
-    },
-    {
-      "case": "PDF:wrong_thread_length",
-      "reason": "('addressed text', '42±0,2', [('41±0,2', (316.1835632324219, 298.77197265625))])"
-    },
-    {
-      "case": "PDF:wrong_overall",
-      "reason": "('addressed text', '130*', [('131*', (570.9807739257812, 114.52001953125))])"
-    },
-    {
-      "case": "PDF:wrong_pitch",
-      "reason": "('addressed text', 'M20×1,5-6g', [('M20×2-6g', (310.1101989746094, 506.6077575683594))])"
-    },
-    {
-      "case": "PDF:wrong_field",
-      "reason": "('addressed text', 'M20×1,5-6g', [('M20×1,5-6h', (310.1101989746094, 510.35943603515625))])"
-    },
-    {
-      "case": "PDF:wrong_thread_hand",
-      "reason": "('addressed text', 'M20×1,5-6g', [])"
-    },
-    {
-      "case": "PDF:detached_thread_ra",
-      "reason": "Ra on thread dimension continuation"
-    },
-    {
-      "case": "PDF:wrong_thread_ra",
-      "reason": "('addressed text', 'Ra 3,2', [('Ra 6,3', (328.81890869140625, 360.85107421875))])"
-    },
-    {
-      "case": "PDF:wrong_relief_d",
-      "reason": "('addressed text', '⌀16±0,1', [('⌀17±0,1', (465.44879150390625, 500.51702880859375))])"
-    },
-    {
-      "case": "PDF:wrong_groove_d",
-      "reason": "('addressed text', '⌀17±0,1', [('⌀16±0,1', (561.8267822265625, 500.6188659667969))])"
-    },
-    {
-      "case": "PDF:wrong_groove_width",
-      "reason": "('addressed text', '4±0,1', [('5±0,1', (594.1567993164062, 644.5989990234375))])"
-    },
-    {
-      "case": "PDF:wrong_chamfer_arrow",
-      "reason": "('arrow address', 77, 209, -1, 0)"
-    },
-    {
-      "case": "PDF:wrong_chamfer",
-      "reason": "('addressed text', '1×45°', [('2×45°', (158.37644958496094, 587.906005859375))])"
-    },
-    {
-      "case": "PDF:wrong_land_ra",
-      "reason": "('addressed text', 'Ra 1,6', [('Ra 3,2', (524.409423828125, 871.087158203125))])"
-    },
-    {
-      "case": "PDF:wrong_bore",
-      "reason": "('addressed text', '⌀18±0,1', [('⌀19±0,1', (831.6849975585938, 500.6714172363281))])"
-    },
-    {
-      "case": "PDF:wrong_radius",
-      "reason": "('addressed text', 'R20±0,1', [('R21±0,1', (979.8909912109375, 654.3890380859375))])"
-    },
-    {
-      "case": "PDF:wrong_bore_ra",
-      "reason": "('addressed text', 'Ra 1,6', [('Ra 3,2', (759.6849975585938, 615.968994140625))])"
-    },
-    {
-      "case": "PDF:wrong_cut_direction",
-      "reason": "('addressed text', 'А', [])"
-    },
-    {
-      "case": "PDF:wrong_A_label",
-      "reason": "('addressed text', 'А–А', [('Б–Б', (1680.6300048828125, 232.4410400390625))])"
-    },
-    {
-      "case": "PDF:wrong_boss_d",
-      "reason": "('addressed text', '⌀30±0,1', [('⌀32±0,1', (1936.480712890625, 327.1190185546875))])"
-    },
-    {
-      "case": "PDF:wrong_plate",
-      "reason": "('addressed text', '16±0,1', [('17±0,1', (2135.054931640625, 496.3514099121094))])"
-    },
-    {
-      "case": "PDF:wrong_boss_h",
-      "reason": "('addressed text', '6±0,1', [('7±0,1', (2200.251953125, 431.86724853515625))])"
-    },
-    {
-      "case": "PDF:wrong_scope",
-      "reason": "('addressed text', '5. Ra 1,6 — два гладких пояска Ø20 и стенка Ø18.', [('5. Ra 1,6 — только наружная поверхность проушины.', (1848.18896484375, 1431.49658203125))])"
-    },
-    {
-      "case": "PDF:missing_general",
-      "reason": "('addressed text', 'Ra 6,3', [])"
-    },
-    {
-      "case": "PDF:missing_bracket",
-      "reason": "general Ra bracket symbol"
-    },
-    {
-      "case": "PDF:masked_eye",
-      "reason": "('masked label', '⌀18±0,1')"
-    },
-    {
-      "case": "PDF:masked_end_arc",
-      "reason": "end arc occluded"
     }
-  ],
-  "negative_count": 58,
+  },
+  "manufacturing_release_allowed": false,
   "exact_pdf_repeat": true,
-  "step_sha256": "6e7dfc1f0fa78a1022cc10398376c04a8625a720386d8037e84db10a736a30bd",
-  "pdf_sha256": "235a4d1b88a2ef8751fae09998e412641793113ced7bb49c07ad0129a2b116ce",
-  "requirements_sha256": "7df048db23d7b9f9d5cc97ba3a81785338f79b92f592b4f8f3c21d8a09ede797",
-  "manufacturing_release_allowed": false
+  "historical_profile_report": {
+    "sha256": "de354350c7102e97e5b4849284d0d987aa3506f3ce248dc7ef602a22955470bd",
+    "pdf_sha256": "235a4d1b88a2ef8751fae09998e412641793113ced7bb49c07ad0129a2b116ce",
+    "negative_cases_not_relabelled_current": true
+  },
+  "sha256": {
+    "SPURV-0231.step": "6e7dfc1f0fa78a1022cc10398376c04a8625a720386d8037e84db10a736a30bd",
+    "SPURV-0231.pdf": "12d41945ef50f7214cff24b1be0329014627c68cd0abc21c0b7c87c5bf4ca198",
+    "requirements.json": "7df048db23d7b9f9d5cc97ba3a81785338f79b92f592b4f8f3c21d8a09ede797"
+  }
 }

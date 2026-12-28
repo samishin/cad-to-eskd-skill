@@ -1,0 +1,127 @@
+{
+  "id": "СПУРВ.0223",
+  "pdf_sha256": "66c6ff3d85cdef2086ac3df60d0e269e237b61217ebcfe9d45baf6d3cb5623ff",
+  "profile": "civil_measurement_guide_block_two_opposed_oblique_through_bores_with_true_elliptic_entrances",
+  "evidence": {
+    "pdf_sha256": "66c6ff3d85cdef2086ac3df60d0e269e237b61217ebcfe9d45baf6d3cb5623ff",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "civil_measurement_guide_block_two_opposed_oblique_through_bores_with_true_elliptic_entrances_fixed_nominal_01",
+    "evidence": {
+      "native_HLR_section_counts": [
+        5,
+        403,
+        149,
+        151
+      ],
+      "addressed_labels": 16,
+      "oblique_diameter_witnesses": [
+        {
+          "bore": "A",
+          "dia_paper_mm": 24,
+          "angle_deg": 30,
+          "dimension_tip_paper_mm": [
+            [
+              416.60769515458674,
+              110.24871130596429
+            ],
+            [
+              437.39230484541326,
+              98.24871130596429
+            ]
+          ],
+          "fit_glyph_dim_clearance_mm": 1.290712986996158,
+          "fit_glyph_wall_or_body_clearance_mm": 0.8376727638385233
+        },
+        {
+          "bore": "B",
+          "dia_paper_mm": 20,
+          "angle_deg": 45,
+          "dimension_tip_paper_mm": [
+            [
+              469.8873016277919,
+              236.97056274847714
+            ],
+            [
+              484.02943725152284,
+              251.1126983722081
+            ]
+          ],
+          "fit_glyph_dim_clearance_mm": 1.2906663133563676,
+          "fit_glyph_wall_or_body_clearance_mm": 2.1342984389466553
+        }
+      ],
+      "hatch_material": [
+        0.08823529411764706,
+        0.07325281209662549,
+        0.05973434535104365,
+        0.08845841421943194
+      ],
+      "hatch_void": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "release_allowed": false,
+      "geometry": {
+        "faces": 9,
+        "analytic_volume_mm3": 106012.69368035061,
+        "actual_volume_mm3": 106012.69368100744,
+        "oblique_cylinders": [
+          [
+            5.0,
+            68.0,
+            34.0,
+            42.00000000000001,
+            1.0,
+            1155.149563637676
+          ],
+          [
+            6.0,
+            24.00000000000231,
+            14.0,
+            39.01110699894018,
+            -0.5773502691899182,
+            1131.8108035175171
+          ]
+        ],
+        "ellipses": [
+          [
+            7.071067811865,
+            5.0,
+            42.0,
+            34.0,
+            0.0
+          ],
+          [
+            6.928203230276,
+            6.0,
+            39.01110699893,
+            14.0,
+            0.0
+          ],
+          [
+            7.071067811865,
+            5.0,
+            68.0,
+            34.0,
+            26.0
+          ],
+          [
+            6.928203230276,
+            6.0,
+            24.0,
+            14.0,
+            26.0
+          ]
+        ],
+        "plane_count": 7,
+        "Ra_faces_verified": 4
+      }
+    }
+  },
+  "proof_sha256": "110a8d0721e4384bf49df9caa27ebdcc0612af54491364ad4b84e1d2e79dc036",
+  "render_log_sha256": "cf4ec3c168bc09c53b5cfce6229551354e8bf4050190a93816233b2956ad4d3d",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

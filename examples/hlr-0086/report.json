@@ -1,232 +1,127 @@
 {
-  "status": "educational_verified_only",
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "506d1d5db474e1a308770db40db688710bfcd33c8f7a2c23d54aeb572a19169f",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "split_tab_washer_fixed_nominal_01",
+    "evidence": {
+      "stamp_graph9_blank": true,
+      "graph9_developer_unconfirmed": true,
+      "HLR_and_section_sample_counts": [
+        1926,
+        880,
+        446,
+        86,
+        156
+      ],
+      "table_cells": 24,
+      "checked_dim_lines": 5,
+      "checked_feature_leaders": 6,
+      "rotated_hole_centerline": true,
+      "separate_full_cut_and_removed_section": true,
+      "geometry": {
+        "faces": 31,
+        "ring_arc_lengths_rad": [
+          5.242677168176555,
+          5.751685719761231
+        ],
+        "cap_and_hole_cylinders": [
+          [
+            1.0,
+            24.041630560343,
+            -21.21320343559,
+            1.5707963267950003
+          ],
+          [
+            1.0,
+            21.213203435596,
+            -24.04163056034,
+            1.570796326795
+          ],
+          [
+            0.8,
+            -13.3,
+            -2.2,
+            1.570796326795
+          ],
+          [
+            2.0,
+            -2.0,
+            35.0,
+            1.570796326795
+          ],
+          [
+            2.0,
+            2.0,
+            35.0,
+            1.570796326795
+          ],
+          [
+            0.8,
+            -13.3,
+            2.2,
+            1.5707963267949998
+          ],
+          [
+            3.0,
+            -26.2128129211,
+            -18.59807621135,
+            1.5707963267949998
+          ],
+          [
+            3.0,
+            -29.2128129211,
+            -13.40192378864,
+            1.5707963267949998
+          ],
+          [
+            1.6,
+            -27.27980021921,
+            -15.75,
+            6.283185307180001
+          ]
+        ],
+        "plane_count": 16,
+        "section_G_material_limits": [
+          -28.0,
+          -12.5,
+          0.0,
+          2.0
+        ],
+        "section_D_material_limits": [
+          [
+            -28.000000000000004,
+            -17.0,
+            0.0,
+            2.0
+          ],
+          [
+            17.0,
+            29.900000000000155,
+            0.0,
+            2.0
+          ],
+          [
+            33.10000000000016,
+            34.99999999999237,
+            0.0,
+            2.0
+          ]
+        ],
+        "volume_mm3": 3447.7600988692625
+      }
+    }
+  },
   "manufacturing_release_allowed": false,
-  "geometry": {
-    "faces": 31,
-    "ring_arc_lengths_rad": [
-      5.242677168176555,
-      5.751685719761231
-    ],
-    "cap_and_hole_cylinders": [
-      [
-        1.0,
-        24.041630560343,
-        -21.21320343559,
-        1.5707963267950003
-      ],
-      [
-        1.0,
-        21.213203435596,
-        -24.04163056034,
-        1.570796326795
-      ],
-      [
-        0.8,
-        -13.3,
-        -2.2,
-        1.570796326795
-      ],
-      [
-        2.0,
-        -2.0,
-        35.0,
-        1.570796326795
-      ],
-      [
-        2.0,
-        2.0,
-        35.0,
-        1.570796326795
-      ],
-      [
-        0.8,
-        -13.3,
-        2.2,
-        1.5707963267949998
-      ],
-      [
-        3.0,
-        -26.2128129211,
-        -18.59807621135,
-        1.5707963267949998
-      ],
-      [
-        3.0,
-        -29.2128129211,
-        -13.40192378864,
-        1.5707963267949998
-      ],
-      [
-        1.6,
-        -27.27980021921,
-        -15.75,
-        6.283185307180001
-      ]
-    ],
-    "plane_count": 16,
-    "section_G_material_limits": [
-      -28.0,
-      -12.5,
-      0.0,
-      2.0
-    ],
-    "section_D_material_limits": [
-      [
-        -28.000000000000004,
-        -17.0,
-        0.0,
-        2.0
-      ],
-      [
-        17.0,
-        29.900000000000155,
-        0.0,
-        2.0
-      ],
-      [
-        33.10000000000016,
-        34.99999999999237,
-        0.0,
-        2.0
-      ]
-    ],
-    "volume_mm3": 3447.7600988692625
-  },
-  "pdf": {
-    "stamp_graph9_blank": true,
-    "graph9_developer_unconfirmed": true,
-    "HLR_and_section_sample_counts": [
-      1926,
-      880,
-      446,
-      86,
-      156
-    ],
-    "table_cells": 24,
-    "checked_dim_lines": 5,
-    "checked_feature_leaders": 6,
-    "rotated_hole_centerline": true,
-    "separate_full_cut_and_removed_section": true
-  },
-  "deterministic_pdf": true,
-  "mutations_rejected": [
-    [
-      "outer_diameter",
-      "external envelope or thickness"
-    ],
-    [
-      "inner_diameter",
-      "ring arc groups"
-    ],
-    [
-      "slit_width",
-      "external envelope or thickness"
-    ],
-    [
-      "tongue_side",
-      "corner/registration radius or physical angular address"
-    ],
-    [
-      "tongue_tip",
-      "corner/registration radius or physical angular address"
-    ],
-    [
-      "tongue_radius",
-      "corner/registration radius or physical angular address"
-    ],
-    [
-      "tab2_angle",
-      "external envelope or thickness"
-    ],
-    [
-      "tab3_width",
-      "ring arc lengths / width at junctions"
-    ],
-    [
-      "tab1_radius",
-      "corner/registration radius or physical angular address"
-    ],
-    [
-      "hole_radial",
-      "corner/registration radius or physical angular address"
-    ],
-    [
-      "thickness",
-      "external envelope or thickness"
-    ],
-    [
-      "G_section_only",
-      "('true HLR/section missing or shifted', 2)"
-    ],
-    [
-      "wrong_removed_section",
-      "D is removed section, not full rear projection"
-    ],
-    [
-      "wrong_section_ref",
-      "['Д-Д(2:1)']"
-    ],
-    [
-      "reverse_cut",
-      "('arrow', (40.0, 178.0), (-0.0, -1.0))"
-    ],
-    [
-      "wrong_angle_table",
-      "('tab table', 2, 2)"
-    ],
-    [
-      "wrong_hole_position",
-      "['31,5±0,1мм;поперёкоси±0,1мм']"
-    ],
-    [
-      "swapped_tab_leader",
-      "('addressed leader', (273.33809511662423, 271.3380951166243), (296, 280))"
-    ],
-    [
-      "diameter_at_center",
-      "diameter line must extend past O"
-    ],
-    [
-      "bad_stamp_line",
-      "PDF_FORM1_GRAPH9: лишняя вертикальная линия в графе 9."
-    ],
-    [
-      "fake_org",
-      "PDF_FORM1_FIELD: графа 9: ожидалось «», прочитано «Учебный образец»."
-    ],
-    [
-      "rough_general_unscaled",
-      "roughness short leg"
-    ],
-    [
-      "rough_bracket_oversized",
-      "roughness short leg"
-    ],
-    [
-      "rough_wrong_value",
-      "roughness parameter text"
-    ],
-    [
-      "registration hole mask",
-      "rotated raster centre cross"
-    ]
-  ],
-  "volume_deltas_mm3": {
-    "outer_diameter": 44.18007814491466,
-    "inner_diameter": -29.47506318106207,
-    "slit_width": -4.411153759785975,
-    "tongue_side": -1.1823431123048067e-11,
-    "tongue_tip": -3.600000000001728,
-    "tongue_radius": -0.3090266447202339,
-    "tab2_angle": -9.549694368615746e-12,
-    "tab3_width": 4.137757521019466,
-    "tab1_radius": -1.107345476883438,
-    "hole_radial": -1.1823431123048067e-11,
-    "thickness": 344.7760098869144
+  "exact_pdf_repeat": true,
+  "historical_profile_report": {
+    "sha256": "14da3a95d5c4314e182428455ed6b6ec13f4576a54085608a247947e99e0571e",
+    "pdf_sha256": "47c0e4dc49e5d77dae7fd4bfffcf6e5bff4b9703b0add2c2c0d51ae6ea10cd8a",
+    "negative_cases_not_relabelled_current": true
   },
   "sha256": {
     "SPURV-0086.step": "f471da9843f8cf52fbcf4182cdb72a8650c6523204acf0680fef1f21d48ac97b",
-    "SPURV-0086.pdf": "47c0e4dc49e5d77dae7fd4bfffcf6e5bff4b9703b0add2c2c0d51ae6ea10cd8a",
+    "SPURV-0086.pdf": "506d1d5db474e1a308770db40db688710bfcd33c8f7a2c23d54aeb572a19169f",
     "requirements.json": "1dfd57386919eafa1838d3ff190f5d0bc32b8042901d159f052ad65ab785dd5a"
   }
 }

@@ -95,7 +95,7 @@ def draw(path,g,r,defect=""):
         s.text(391,57+9*i,t,3.75,False)
     s.text(391,129,"Учебный образец. Не для производства.",3.8,False)
     form1(s,designation=r["designation"],name=r["name"],material=r["material"],scale="2:1",
-          page_format="А2",revision=r["revision"],auxiliary=False)
+          page_format="А2",revision=r["revision"],auxiliary=True)
     s.finish()
 
 def audit(path,g,r):

@@ -156,7 +156,7 @@ def draw(path,req,defect=None):
     for i,line in enumerate(lines):s.text(408,285+i*7,line,3.85,False)
     s.text(57,375,"Учебный образец. Не для производства.",3.8,False)
     form1(s,designation=req["designation"],name=req["name"],material=req["material"],
-          scale="2:1",page_format="А2",revision=req["revision"],auxiliary=False)
+          scale="2:1",page_format="А2",revision=req["revision"],auxiliary=True)
     s.finish()
 
 

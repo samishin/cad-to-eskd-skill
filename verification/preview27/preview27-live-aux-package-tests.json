@@ -1,0 +1,45 @@
+{
+  "positive": 2,
+  "negative": 6,
+  "cases": [
+    {
+      "profile": "flange",
+      "positive": "exact current package"
+    },
+    {
+      "profile": "flange",
+      "negative": "missing-rehashed",
+      "reason": "Файл потерян, подменён или добавлен после приёмки."
+    },
+    {
+      "profile": "flange",
+      "negative": "false-proof-rehashed",
+      "reason": "Повторная проверка граф 19–26 не совпала."
+    },
+    {
+      "profile": "flange",
+      "negative": "unbound-proof-rehashed",
+      "reason": "Повторная проверка граф 19–26 не совпала."
+    },
+    {
+      "profile": "bent_section",
+      "positive": "exact current package"
+    },
+    {
+      "profile": "bent_section",
+      "negative": "missing-rehashed",
+      "reason": "Файл потерян, подменён или добавлен после приёмки."
+    },
+    {
+      "profile": "bent_section",
+      "negative": "false-proof-rehashed",
+      "reason": "Повторная проверка граф 19–26 не совпала."
+    },
+    {
+      "profile": "bent_section",
+      "negative": "unbound-proof-rehashed",
+      "reason": "Повторная проверка граф 19–26 не совпала."
+    }
+  ],
+  "manufacturing_release_allowed": false
+}

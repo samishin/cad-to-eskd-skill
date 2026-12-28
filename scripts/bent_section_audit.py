@@ -131,7 +131,7 @@ def training_requirements(page,g,req):
                 raise ValueError(f"{code}: «{w[4]}» скрыто.")
 
     t,r=g["top"],g["radius"]
-    box(OX-45,8,OX+45,17.9,f"⌀{2*r:g} "+req["diameter_dev"],"PDF_BENT_DIM")
+    box(OX-45,17,OX+45,26.9,f"⌀{2*r:g} "+req["diameter_dev"],"PDF_BENT_DIM")
     box(20,TOP+5,27,TOP+2*t-5,f"{t:g} "+req["height_dev"],"PDF_BENT_DIM")
     (x1,y1),(x2,y2)=g["axes"]
     (p,), (q,v)=g["ports"]
@@ -178,7 +178,7 @@ def training_requirements(page,g,req):
             raise ValueError("PDF_BENT_PORT_LEADER: номера отверстий не привязаны к виду.")
         box(cx+24,cy+24,cx+35,cy+30,str(i),"PDF_BENT_PORT_LEADER")
     for x in (OX-2*r,OX+2*r):
-        if not segment((x,TOP),(x,16)):
+        if not segment((x,TOP),(x,25)):
             raise ValueError("PDF_BENT_DIM: диаметр не привязан к двум образующим.")
     for y in (TOP,TOP+2*t):
         if not segment((OX-2*r,y),(25,y)):

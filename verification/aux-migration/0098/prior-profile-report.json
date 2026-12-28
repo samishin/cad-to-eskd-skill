@@ -1,0 +1,268 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 40,
+    "cylinders": [
+      [
+        5.0,
+        111.0,
+        15.0,
+        0.0,
+        3.0
+      ],
+      [
+        3.5,
+        8.0,
+        8.0,
+        0.0,
+        8.0
+      ],
+      [
+        6.0,
+        8.0,
+        8.0,
+        8.0,
+        12.0
+      ],
+      [
+        3.0,
+        111.0,
+        15.0,
+        3.0,
+        12.0
+      ]
+    ],
+    "tooth_faces_checked": 21,
+    "tooth_material_witnesses": 35,
+    "analytic_volume_mm3": 35049.646123871265,
+    "volume_mm3": 35049.64612387195,
+    "standard_gear_engagement_confirmed": false
+  },
+  "pdf": {
+    "HLR_sample_counts": [
+      772,
+      2644,
+      926,
+      915,
+      246
+    ],
+    "mount_table_cells": 21,
+    "raster_dark_fractions": {
+      "A_material": 0.08046882694770019,
+      "A_void": 0.0,
+      "B_material": 0.07916871860533832,
+      "B_void": 0.0
+    },
+    "dimension_lines": 8,
+    "crosses": 2,
+    "actual_text_layout": {
+      "physical_label_heights": [
+        {
+          "label": "А-А",
+          "center_baseline_mm": [
+            450,
+            73
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        },
+        {
+          "label": "Б-Б",
+          "center_baseline_mm": [
+            450,
+            190
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        },
+        {
+          "label": "А",
+          "center_baseline_mm": [
+            35,
+            220
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        },
+        {
+          "label": "А",
+          "center_baseline_mm": [
+            295,
+            220
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        },
+        {
+          "label": "Б",
+          "center_baseline_mm": [
+            35,
+            161
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        },
+        {
+          "label": "Б",
+          "center_baseline_mm": [
+            295,
+            161
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        },
+        {
+          "label": "В",
+          "center_baseline_mm": [
+            142.5,
+            52.5
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        }
+      ],
+      "reference_dimension_ink_height_mm": 3.457,
+      "tt_header_omitted": true,
+      "tt_above_form1": true
+    },
+    "detail_letter_ink_height_mm": 6.985
+  },
+  "mutations_rejected": [
+    [
+      "pitch",
+      "('tooth flank/tip address', 1, (30, 32, 0, 22, 12, 17))"
+    ],
+    [
+      "tooth_offset",
+      "('tooth flank/tip address', 0, (18, 20, 0, 22, 12, 17))"
+    ],
+    [
+      "root_width",
+      "('tooth flank/tip address', 0, (18, 20, 0, 22, 12, 17))"
+    ],
+    [
+      "tip_width",
+      "('tooth flank/tip address', 0, (18, 20, 0, 22, 12, 17))"
+    ],
+    [
+      "tooth_height",
+      "bounds"
+    ],
+    [
+      "count",
+      "face count/tooth count"
+    ],
+    [
+      "width",
+      "bounds"
+    ],
+    [
+      "mount1_xy",
+      "mount/counterbore address or depth/side"
+    ],
+    [
+      "mount2_xy",
+      "mount/counterbore address or depth/side"
+    ],
+    [
+      "mount2_diameter",
+      "mount/counterbore address or depth/side"
+    ],
+    [
+      "cb_side",
+      "mount/counterbore address or depth/side"
+    ],
+    [
+      "cb_depth",
+      "mount/counterbore address or depth/side"
+    ],
+    [
+      "detail_missing",
+      "('missing HLR', 4)"
+    ],
+    [
+      "no_A_hatch",
+      "('cut hatch or void', {'A_material': 0.0, 'A_void': 0.0, 'B_material': 0.07916871860533832, 'B_void': 0.0})"
+    ],
+    [
+      "no_B_hatch",
+      "('cut hatch or void', {'A_material': 0.08046882694770019, 'A_void': 0.0, 'B_material': 0.0, 'B_void': 0.0})"
+    ],
+    [
+      "wrong_caption",
+      "('addressed normative text', 'Б-Б', (450, 190), 0)"
+    ],
+    [
+      "wrong_first_tooth",
+      "('addressed dimension/Ra/tooth count', '18±0,1', (63, 111.5))"
+    ],
+    [
+      "reverse_A",
+      "('addressed normative text', 'А', (35, 220), 0)"
+    ],
+    [
+      "wrong_pitch",
+      "('addressed dimension/Ra/tooth count', '12±0,05', (110, 242.5))"
+    ],
+    [
+      "wrong_root_width",
+      "('addressed dimension/Ra/tooth count', '8±0,1', (90, 316.5))"
+    ],
+    [
+      "wrong_height",
+      "('addressed dimension/Ra/tooth count', '5±0,1', (29.3, 280.5))"
+    ],
+    [
+      "wrong_seat_ra",
+      "('addressed dimension/Ra/tooth count', 'Ra 1,6', (500.5, 142.4))"
+    ],
+    [
+      "wrong_mount_coord",
+      "('mount table cell', 2, 2, '16', '15')"
+    ],
+    [
+      "wrong_side",
+      "('mount table cell', 2, 6, 'сверху', 'снизу')"
+    ],
+    [
+      "wrong_fit",
+      "('mount table cell', 2, 3, '⌀6H7(+0,018)', '⌀6H7(+0,012)')"
+    ],
+    [
+      "wrong_cb",
+      "('mount table cell', 1, 4, '⌀12+0,3', '⌀12+0,2')"
+    ],
+    [
+      "small_labels",
+      "('physical label cap height', 'А-А', (450, 73), 5.009444444444444, 3.4572222222222218)"
+    ],
+    [
+      "old_tt_header",
+      "TT header without characteristic"
+    ],
+    [
+      "B hatch masked",
+      "('cut hatch or void', {'A_material': 0.08046882694770019, 'A_void': 0.0, 'B_material': 0.0, 'B_void': 0.0})"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "pitch": -7.057678885757923e-10,
+    "tooth_offset": -7.057678885757923e-10,
+    "root_width": -115.50000000070577,
+    "tip_width": 153.9999999993306,
+    "tooth_height": -277.2000000006374,
+    "count": -660.0000000006839,
+    "width": 659.9999999993379,
+    "mount1_xy": -6.693881005048752e-10,
+    "mount2_xy": -6.548361852765083e-10,
+    "mount2_diameter": -17.247343668917893,
+    "cb_side": -6.912159733474255e-10,
+    "cb_depth": 37.30641276066308
+  },
+  "sha256": {
+    "SPURV-0098.step": "93cd4972c898c25579bf30bc5d7ddd1e20352acf053a15ebca701356e5bfd229",
+    "SPURV-0098.pdf": "d122971cecd89e170576af2c0714a78d4010a1a1136a78290b665bc078924f4f",
+    "requirements.json": "f3360888f77bf778da3f802cea667363c102f2c6631828251e76c7e8f6793100"
+  }
+}

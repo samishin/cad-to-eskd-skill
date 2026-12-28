@@ -1,0 +1,113 @@
+{
+  "pdf_sha256": "7bb016e730b12f868a7bb8213f99a0e92bd9cee0fde514736aa36a6b75a2dd89",
+  "step_sha256": "3a52c06877d8bb3bfbe2148bd895379f55f7c318e6d9705a74c1aa2f34e0de7d",
+  "requirements_sha256": "ec9ee63d59f7d8e44727c373a483efc679575d44d58815d63e27d352e7c70533",
+  "audit": "recovered_educational_actual_cad_pdf_and_linked_replay",
+  "shape_signature": "civil_opposed_torface_lands_sector_flat_distinct_coating_mask_zones_fixed_nominal_02",
+  "evidence": {
+    "geometry": {
+      "one_valid_solid": true,
+      "analytical_volume_mm3": 70409.3748328275,
+      "actual_volume_mm3": 70409.37483282732,
+      "planes": 4,
+      "cylinders": 3,
+      "cones": 1,
+      "zone_A_area_mm2": 1869.2476288859268,
+      "zone_B_area_mm2": 307.72566611769184,
+      "substrate_address_probe_pairs": [
+        15,
+        25
+      ],
+      "coating_geometry_representation": "before coating; virtual requirements only"
+    },
+    "pdf": {
+      "actual_CAD_contour_segments": [
+        1489,
+        1630,
+        1489,
+        1630,
+        390
+      ],
+      "coverage_boundary_arc_marks": 62,
+      "coverage_boundary_straight_marks": 30,
+      "coverage_raster_ink": 92,
+      "coverage_raster_gap_black_ratio": 0.0,
+      "section_hatch_samples": [
+        112,
+        367
+      ],
+      "section_hatch_black_ratios": [
+        0.017857142857142856,
+        1.0
+      ],
+      "auxiliary": {
+        "checked_cells": 7,
+        "upper_mm": [
+          302.00017700195303,
+          422.00017700195303
+        ],
+        "lower_mm": [
+          444.00017700195303,
+          589.000177001953
+        ],
+        "gap_mm": 22,
+        "field26": {
+          "status": "CHECKED",
+          "paper_mm": [
+            841.0000013563367,
+            594.000177001953
+          ],
+          "bbox_mm": [
+            43.67361005147298,
+            8.38785876168145,
+            66.32294353908962,
+            13.587858973609075
+          ],
+          "dir": [
+            -1.0,
+            0.0
+          ],
+          "text": "СПУРВ.0252",
+          "glyphs": 10
+        },
+        "graphics_collision": false
+      },
+      "manufacturing_release_allowed": false,
+      "glyph_ink_audit": {
+        "pdf_sha256": "7bb016e730b12f868a7bb8213f99a0e92bd9cee0fde514736aa36a6b75a2dd89",
+        "scope": "source-separated flat vector page; candidate intersections require contextual review",
+        "state": "NO_SELECTED_INK_OVERLAP",
+        "dpi": 600,
+        "all_text_runs": 70,
+        "findings": [],
+        "manufacturing_release_allowed": false
+      }
+    },
+    "auxiliary_gate": {
+      "status": "CHECKED_SELECTED_GRAPH19_26",
+      "paper_mm": [
+        841,
+        594
+      ],
+      "full_designation": "СПУРВ.0252",
+      "graph26_direction": [
+        -1,
+        0
+      ],
+      "register_cells": 7,
+      "register_gap_mm": 22,
+      "ink_glyph_witnesses": 89,
+      "ink_line_witnesses": 351,
+      "pdf_sha256": "7bb016e730b12f868a7bb8213f99a0e92bd9cee0fde514736aa36a6b75a2dd89",
+      "manufacturing_release_allowed": false,
+      "complete_normative_review": false,
+      "scope": "selected physical graph19–26 address and visible ink only; not full glyph/manual/normative review"
+    },
+    "exact_pdf_replay": true,
+    "historical_recovered_negative_count": 33,
+    "historical_negative_report_sha256": "6f9b2426227e4f58151696161c477bb7a5678f4861bfd63dd9ff6281d6bfcc98",
+    "manufacturing_release_allowed": false
+  },
+  "manufacturing_release_allowed": false,
+  "prebind_verified_linked_assets_not_registry_accepted": false
+}

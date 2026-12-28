@@ -1,0 +1,373 @@
+{
+  "geometry": {
+    "step_sha256": "c4b3627123a186e85b12afe01be17fc210e7ee5f6f712544787b1e9d1c99f0f0",
+    "solid_count": 1,
+    "volume_mm3": 292502.5048326603,
+    "actual_disconnected_voids_mm3": [
+      58292.06177910837,
+      36277.43338823121
+    ],
+    "analytic_voids_mm3": [
+      58292.061779107986,
+      36277.43338823081
+    ],
+    "physical_membership_witnesses": 4887,
+    "material_left_right": [
+      3764,
+      675,
+      448
+    ],
+    "actual_cylinders": [
+      [
+        "Y",
+        21.0,
+        35.0,
+        3.0,
+        0.0,
+        13.0
+      ],
+      [
+        "Y",
+        39.0,
+        35.0,
+        3.0,
+        0.0,
+        13.0
+      ],
+      [
+        "Y",
+        39.0,
+        27.0,
+        3.0,
+        0.0,
+        13.0
+      ],
+      [
+        "Y",
+        21.0,
+        27.0,
+        3.0,
+        0.0,
+        13.0
+      ],
+      [
+        "Z",
+        16.0,
+        55.0,
+        4.0,
+        16.0,
+        48.0
+      ],
+      [
+        "Z",
+        16.0,
+        17.0,
+        4.0,
+        16.0,
+        48.0
+      ],
+      [
+        "Z",
+        45.0,
+        55.0,
+        4.0,
+        16.0,
+        48.0
+      ],
+      [
+        "Z",
+        45.0,
+        17.0,
+        4.0,
+        16.0,
+        48.0
+      ],
+      [
+        "Z",
+        67.0,
+        23.0,
+        6.0,
+        23.0,
+        48.0
+      ],
+      [
+        "Z",
+        94.0,
+        23.0,
+        6.0,
+        23.0,
+        48.0
+      ],
+      [
+        "Z",
+        94.0,
+        49.0,
+        6.0,
+        23.0,
+        48.0
+      ],
+      [
+        "Z",
+        67.0,
+        49.0,
+        6.0,
+        23.0,
+        48.0
+      ]
+    ],
+    "target_planes": [
+      {
+        "z_mm": 0,
+        "area_mm2": 8063.999999999998
+      },
+      {
+        "z_mm": 16,
+        "area_mm2": 1688.2654824574365
+      },
+      {
+        "z_mm": 23,
+        "area_mm2": 1451.0973355292326
+      }
+    ],
+    "retained_halfspace_volumes_mm3": [
+      148385.03558656524,
+      75269.96911044595
+    ],
+    "analytic_halfspace_volumes_mm3": [
+      148385.03558656562,
+      75269.969110446
+    ],
+    "manufacturing_release_allowed": false
+  },
+  "pdf": {
+    "pdf_sha256": "7b7c38f571a96dfb80955b0bee602901ac7554b3a096cee065e3161d7408fe03",
+    "actual_contour_segments": [
+      136,
+      332,
+      142,
+      207
+    ],
+    "full_cut_rear_edges": [
+      130,
+      195
+    ],
+    "hatch": [
+      {
+        "cut": "A",
+        "section_loops": 1,
+        "material": [
+          953,
+          953
+        ],
+        "void_ink": [
+          0,
+          617
+        ]
+      },
+      {
+        "cut": "B",
+        "section_loops": 2,
+        "material": [
+          829,
+          829
+        ],
+        "void_ink": [
+          0,
+          770
+        ]
+      }
+    ],
+    "physical_dimensions": 17,
+    "physical_radius_addresses": 3,
+    "radius_geometry": [
+      {
+        "nominal": "R3",
+        "radius_paper_mm": 6,
+        "tip_mm": [
+          172.2426406871193,
+          90.75735931288071
+        ]
+      },
+      {
+        "nominal": "R4",
+        "radius_paper_mm": 8,
+        "tip_mm": [
+          116.34314575050762,
+          274.34314575050763
+        ]
+      },
+      {
+        "nominal": "R6",
+        "radius_paper_mm": 12,
+        "tip_mm": [
+          286.4852813742386,
+          283.5147186257614
+        ]
+      }
+    ],
+    "physical_Ra_addresses": 2,
+    "roughness_symbol_geometry": [
+      {
+        "value": "Ra3,2",
+        "h_mm": 3.5,
+        "H_mm": 7.0,
+        "side_angles_deg": [
+          60,
+          60
+        ],
+        "tip_mm": [
+          555,
+          133
+        ]
+      },
+      {
+        "value": "Ra1,6",
+        "h_mm": 3.5,
+        "H_mm": 7.0,
+        "side_angles_deg": [
+          60,
+          60
+        ],
+        "tip_mm": [
+          650,
+          119
+        ]
+      }
+    ],
+    "physical_flatness_address": true,
+    "flatness_appA": {
+      "h_mm": 3.5,
+      "measured_symbol_height_mm": 3.499915568033856,
+      "measured_bases_mm": [
+        5.600002712673586,
+        5.599959648980075
+      ],
+      "measured_slant_angles_deg": [
+        59.999993881405345,
+        59.99946514984232
+      ],
+      "frame_height_mm": 7.0
+    },
+    "physical_arrowheads": 42,
+    "min_painted_width_mm": 0.30000010927518206,
+    "TT_lines": 12,
+    "TT_bounds_mm": [
+      718.0001447889539,
+      453.7250613742404,
+      800.4609598795572,
+      529.9720438639322
+    ],
+    "auxiliary_form1": {
+      "upper_start_mm": 302.0,
+      "lower_start_mm": 444.0,
+      "gap_mm": 22,
+      "actual_cells": 7,
+      "actual_divider_widths_mm": [
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          841.0000013563367,
+          594.000177001953
+        ],
+        "bbox_mm": [
+          43.640601730346674,
+          8.38785876168145,
+          66.35595186021592,
+          13.587858973609075
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0253",
+        "glyphs": 10
+      }
+    },
+    "manufacturing_release_allowed": false
+  },
+  "glyph_audit": {
+    "dpi": 600,
+    "glyph_source_identity": true,
+    "exact_painting_paths_and_clips_identity": true,
+    "all_text_runs": 73,
+    "overlap_cases": [],
+    "new_only_cases": [],
+    "total_added_pixels": 0,
+    "manufacturing_release_allowed": false,
+    "pdf_sha256": "7b7c38f571a96dfb80955b0bee602901ac7554b3a096cee065e3161d7408fe03"
+  },
+  "negatives": {
+    "left_depth": "actual solid volume",
+    "right_depth": "actual solid volume",
+    "left_radius": "actual solid volume",
+    "right_radius": "actual solid volume",
+    "square": "actual solid volume",
+    "right_x": "assertion",
+    "left_y": "actual solid volume",
+    "window_x": "('true analytic cylinder', ('Y', 21, 27, 3, 0, 13), [('Y', 22.0, 35.0, 3.0, 0.0, 13.0), ('Y', 40.0, 35.0, 3.0, 0.0, 13.0), ('Y', 40.0, 27.0, 3.0, 0.0, 13.0), ('Y', 22.0, 27.0, 3.0, 0.0, 13.0), ('Z', 16.0, 55.0, 4.0, 16.0, 48.0), ('Z', 16.0, 17.0, 4.0",
+    "window_z": "('true analytic cylinder', ('Y', 21, 27, 3, 0, 13), [('Y', 21.0, 36.0, 3.0, 0.0, 13.0), ('Y', 39.0, 36.0, 3.0, 0.0, 13.0), ('Y', 39.0, 28.0, 3.0, 0.0, 13.0), ('Y', 21.0, 28.0, 3.0, 0.0, 13.0), ('Z', 16.0, 55.0, 4.0, 16.0, 48.0), ('Z', 16.0, 17.0, 4.0",
+    "window_radius": "actual solid volume",
+    "no_window": "actual solid volume",
+    "shallow_window": "actual solid volume",
+    "connect": "actual solid volume",
+    "remove_partition": "actual solid volume",
+    "second_window": "actual solid volume",
+    "bottom_through": "actual solid volume",
+    "no_A_hatch": "('actual hatch material/void', 'A', 953, 0, 617, 0)",
+    "no_B_hatch": "('actual hatch material/void', 'B', 829, 0, 770, 0)",
+    "void_hatch": "('actual hatch material/void', 'A', 953, 953, 617, 123)",
+    "A_removed_only": "('actual native contour', 'A', (688.0, 69.0), (688.375, 69.0))",
+    "B_removed_only": "('actual native contour', 'B', (530.0, 311.0), (530.0, 311.1875))",
+    "wrong_cut_label": "section label",
+    "wrong_length": "('horizontal dimension', '112', '113')",
+    "wrong_window_x": "('horizontal dimension', '18', '19')",
+    "wrong_window_width": "('horizontal dimension', '24', '23')",
+    "wrong_window_height": "('vertical dimension', '14', '15')",
+    "wrong_window_z": "('vertical dimension', '24', '25')",
+    "wrong_window_R": "assertion",
+    "wrong_window_address": "feature address",
+    "wrong_width": "('vertical dimension', '72', '73')",
+    "wrong_left_x": "('horizontal dimension', '12', '13')",
+    "wrong_left_width": "('horizontal dimension', '37', '38')",
+    "wrong_partition": "('horizontal dimension', '12', '11')",
+    "wrong_right_width": "('horizontal dimension', '39', '40')",
+    "wrong_left_length": "('vertical dimension', '46', '47')",
+    "wrong_left_y": "('vertical dimension', '13', '14')",
+    "wrong_right_length": "('vertical dimension', '38', '39')",
+    "wrong_right_y": "('vertical dimension', '17', '18')",
+    "wrong_left_R": "assertion",
+    "wrong_right_R": "assertion",
+    "wrong_radius_address": "actual radial address",
+    "reverse_A": "cut trace",
+    "reverse_B": "cut trace",
+    "wrong_left_depth": "('vertical dimension', '32', '31')",
+    "wrong_right_depth": "('vertical dimension', '25', '24')",
+    "missing_Ra": "local Ra actual sign dimensions",
+    "swap_Ra": "local Ra physical address",
+    "old_ra_geometry": "local Ra actual sign dimensions",
+    "general_Ra": "blanket Ra prohibited",
+    "missing_flatness_symbol": "physical flatness parallelogram",
+    "old_flatness_symbol": "('App.A flatness dimensions', [3.299884711371533, 3.299884711371533], 3.0000322129991446, [63.43461984501295, 63.43461984501295])",
+    "wrong_flatness": "assertion",
+    "wrong_flatness_address": "actual flatness frame and normal leader",
+    "wrong_TT": "('TT exact source', '    П1 — окно, сообщается только с К1.')",
+    "old_TT_position": "assertion",
+    "aux_old_position": "FORM1_AUX_GRAPH19_25: (302.00017700195303, 60, 'Перв. примен.', 0, 0, 0)",
+    "field26_empty": "FIELD26_EMPTY",
+    "field26_wrong_angle": "FIELD26_ANGLE",
+    "field26_wrong_id": "FIELD26_IDENTITY",
+    "field26_mask": "FIELD26_MASK",
+    "authority": "authority revision changed"
+  },
+  "negative_count": 61,
+  "exact_pdf_replay": true,
+  "manufacturing_release_allowed": false
+}

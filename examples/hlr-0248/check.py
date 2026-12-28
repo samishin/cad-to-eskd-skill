@@ -9,6 +9,7 @@ from form1_layout import verify_form1
 from glyph_audit import review_layer_pair
 from view_arrow_audit import view_arrow_at
 from tt_layout import verify_tt_layout
+from auxiliary_contract import verify_auxiliary
 R=json.loads((ROOT/'requirements.json').read_text())
 P=ROOT/'SPURV-0248.step';PDF=ROOT/'SPURV-0248.pdf'
 def clip(p,r):return re.sub(r'\s+','',p.get_text(clip=fitz.Rect(*[z*U for z in r])))
@@ -18,6 +19,7 @@ def verify_pdf(path,gs,full=True):
   p=ds[0];assert len(ds)==1 and not p.rotation
   verify_form1(p,page_format='А1',designation=R['designation'],name=R['name'],scale='2:1',material='',revision='01')
   tt=verify_tt_layout(p)
+  form_aux=verify_auxiliary(p,R["designation"])
   lines=[];arrows=[];widths=[]
   for dr in p.get_drawings():
    w=(dr.get('width') or 0)/U;pts=[]
@@ -190,7 +192,7 @@ def verify_pdf(path,gs,full=True):
      else:dv+=1;dvh+=ink
    assert dm>50 and dv>10 and dmh/dm>.96 and dvh/dv<.04,('detail material / void hatch',dm,dmh,dv,dvh)
    detail_results.append({'radius':r,'arc_segments':len(arc)-1,'hatch_material':[dmh,dm],'void_ink':[dvh,dv]})
-  return {'pdf_sha256':sha(path),'actual_contour_segments':cnt,'raster':raster,'cyl_hatch_material':[mh,mat],'cyl_void_ink':[vh,void],'main_hatch_witnesses':len(main),'min_painted_width_mm':min(widths),'normal_cut_hatch':normal_hatch,'normal_detail':detail_results,'full_cut_geometry':cut_meta,'view_arrows_fig14':view_arrows,'physical_arrowheads':len(arrows),'all_required_addresses':True,'technical_requirements_layout':tt,'manufacturing_release_allowed':False}
+  return {'pdf_sha256':sha(path),'actual_contour_segments':cnt,'raster':raster,'cyl_hatch_material':[mh,mat],'cyl_void_ink':[vh,void],'main_hatch_witnesses':len(main),'min_painted_width_mm':min(widths),'normal_cut_hatch':normal_hatch,'normal_detail':detail_results,'full_cut_geometry':cut_meta,'view_arrows_fig14':view_arrows,'physical_arrowheads':len(arrows),'all_required_addresses':True,'technical_requirements_layout':tt,'auxiliary_form1':form_aux,'manufacturing_release_allowed':False}
 def neg(f,key,results):
  try:f()
  except (AssertionError,ValueError) as e:
@@ -207,7 +209,7 @@ if __name__=='__main__':
   t=Path(td)
   for key in ['hand','pitch','phase','start','end','radius','swap_radii','swap_pitch','missing2','no_flat']:
    p=t/(key+'.step');build(p,key);neg(lambda:check_model(p),key,results)
-  for key in ['no_main_hatch','wrong_length','reverse_A','wrong_developed_radius','no_cyl_hatch','missing_unwrap_sign','swap_addresses','wrong_radius','wrong_pitch','swap_hands','wrong_phase','wrong_end','fake_thread','missing_axis_radius','missing_cap_rule','missing_detail_arc','missing_detail_hatch','normal_only_section','no_normal_hatch','reverse_normal_cut','missing_aux_view','short_view_arrow','missing_cyl_trace','wrong_cyl_trace','reverse_cyl','tt_old_position']:
+  for key in ['no_main_hatch','wrong_length','reverse_A','wrong_developed_radius','no_cyl_hatch','missing_unwrap_sign','swap_addresses','wrong_radius','wrong_pitch','swap_hands','wrong_phase','wrong_end','fake_thread','missing_axis_radius','missing_cap_rule','missing_detail_arc','missing_detail_hatch','normal_only_section','no_normal_hatch','reverse_normal_cut','missing_aux_view','short_view_arrow','missing_cyl_trace','wrong_cyl_trace','reverse_cyl','tt_old_position','aux_old_position','field26_empty','field26_wrong_angle','field26_wrong_id','field26_mask']:
    q=t/(key+'.pdf');render(P,q,key);neg(lambda:verify_pdf(q,gs),key,results)
   req=t/'requirements.json';req.write_text('{}');neg(lambda:check_model(P,req),'authority',results)
   q=t/'repeat.pdf';render(P,q);assert sha(q)==sha(PDF),'repeat'

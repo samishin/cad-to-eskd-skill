@@ -1,373 +1,214 @@
 {
-  "status": "educational_verified_only",
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "66d7086d69e013bd21a9c27aaac74cd51812981af142ae705db62d61d780c8c2",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "dual_radial_lubrication_adapter_fixed_nominal_01",
+    "evidence": {
+      "HLR_sample_counts": [
+        2122,
+        1561,
+        3448,
+        658
+      ],
+      "dimension_lines": 12,
+      "actual_surface_leaders": 6,
+      "conditional_thread_minor_lines": 4,
+      "conditional_thread_arc_degrees": 270,
+      "section_types": [
+        "axial_full_A",
+        "axial_full_B",
+        "transverse_removed_G"
+      ],
+      "unilateral_fit": {
+        "nominal": "⌀12H7",
+        "deviation": "(+0,018)",
+        "origin_mm": [
+          350.992,
+          195.3
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      },
+      "form1_organization_blank": true,
+      "geometry": {
+        "faces": 18,
+        "axial_cylinders": [
+          [
+            10.0,
+            0.0,
+            0.0,
+            0.4999999,
+            10.0000001
+          ],
+          [
+            26.0,
+            0.0,
+            0.0,
+            0.9999999,
+            12.0000001
+          ],
+          [
+            6.0,
+            0.0,
+            0.0,
+            9.9999999,
+            51.5000001
+          ],
+          [
+            18.0,
+            0.0,
+            0.0,
+            12.0,
+            38.0
+          ],
+          [
+            15.0,
+            0.0,
+            0.0,
+            40.9999999,
+            51.0000001
+          ],
+          [
+            16.0,
+            0.0,
+            0.0,
+            38.0,
+            41.0
+          ]
+        ],
+        "radial_cylinders": [
+          [
+            2.5,
+            1.0,
+            0.0,
+            0.0,
+            6.0,
+            9.682458265519001,
+            26.0000001,
+            -2.5000001,
+            2.5000001,
+            3.4999999,
+            8.5000001
+          ],
+          [
+            3.0,
+            6.123233995737e-17,
+            1.0,
+            0.0,
+            46.0,
+            -3.0000001151137847,
+            3.0000001000000007,
+            5.1961523227069994,
+            15.000000105907954,
+            42.9999999,
+            49.0000001
+          ]
+        ],
+        "cones": [
+          [
+            44.999999999974314,
+            0.0,
+            0.0,
+            10.500000000008967,
+            -1.1102230246251565e-16,
+            0.5
+          ],
+          [
+            44.999999999974314,
+            0.0,
+            0.0,
+            -25.000000000022418,
+            0.0,
+            1.0000000000000002
+          ],
+          [
+            44.999999999974314,
+            0.0,
+            0.0,
+            45.49999999999417,
+            51.5,
+            52.0
+          ],
+          [
+            44.999999999974314,
+            0.0,
+            0.0,
+            66.00000000001344,
+            51.0,
+            52.0
+          ]
+        ],
+        "planes": [
+          [
+            0.0,
+            0.0,
+            -1.0,
+            25.0,
+            514.75
+          ],
+          [
+            10.0,
+            10.0,
+            -1.0,
+            10.0,
+            64.0
+          ],
+          [
+            12.0,
+            12.0,
+            1.0,
+            26.0,
+            352.00000000000006
+          ],
+          [
+            38.0,
+            38.0,
+            1.0,
+            18.0,
+            67.99999999999999
+          ],
+          [
+            52.0,
+            52.0,
+            1.0,
+            14.0,
+            153.75
+          ],
+          [
+            41.0,
+            41.0,
+            1.0,
+            16.0,
+            30.999999999999893
+          ]
+        ],
+        "volume_mm3": 53533.407103759644,
+        "default_OCC_volume_mm3": 53533.60600225639,
+        "analytical_volume_mm3": 53533.407104531085,
+        "analytical_radial_removed_mm3": [
+          315.1147946165632,
+          257.81937669036495
+        ],
+        "section_loops": [
+          3,
+          3,
+          1
+        ],
+        "thread_BRep": "major_envelope_only_no_helical_flanks"
+      }
+    }
+  },
   "manufacturing_release_allowed": false,
-  "geometry": {
-    "faces": 18,
-    "axial_cylinders": [
-      [
-        10.0,
-        0.0,
-        0.0,
-        0.4999999,
-        10.0000001
-      ],
-      [
-        26.0,
-        0.0,
-        0.0,
-        0.9999999,
-        12.0000001
-      ],
-      [
-        6.0,
-        0.0,
-        0.0,
-        9.9999999,
-        51.5000001
-      ],
-      [
-        18.0,
-        0.0,
-        0.0,
-        12.0,
-        38.0
-      ],
-      [
-        15.0,
-        0.0,
-        0.0,
-        40.9999999,
-        51.0000001
-      ],
-      [
-        16.0,
-        0.0,
-        0.0,
-        38.0,
-        41.0
-      ]
-    ],
-    "radial_cylinders": [
-      [
-        2.5,
-        1.0,
-        0.0,
-        0.0,
-        6.0,
-        9.682458265519001,
-        26.0000001,
-        -2.5000001,
-        2.5000001,
-        3.4999999,
-        8.5000001
-      ],
-      [
-        3.0,
-        6.123233995737e-17,
-        1.0,
-        0.0,
-        46.0,
-        -3.0000001151137847,
-        3.0000001000000007,
-        5.1961523227069994,
-        15.000000105907954,
-        42.9999999,
-        49.0000001
-      ]
-    ],
-    "cones": [
-      [
-        44.999999999974314,
-        0.0,
-        0.0,
-        10.500000000008967,
-        -1.1102230246251565e-16,
-        0.5
-      ],
-      [
-        44.999999999974314,
-        0.0,
-        0.0,
-        -25.000000000022418,
-        0.0,
-        1.0000000000000002
-      ],
-      [
-        44.999999999974314,
-        0.0,
-        0.0,
-        45.49999999999417,
-        51.5,
-        52.0
-      ],
-      [
-        44.999999999974314,
-        0.0,
-        0.0,
-        66.00000000001344,
-        51.0,
-        52.0
-      ]
-    ],
-    "planes": [
-      [
-        0.0,
-        0.0,
-        -1.0,
-        25.0,
-        514.75
-      ],
-      [
-        10.0,
-        10.0,
-        -1.0,
-        10.0,
-        64.0
-      ],
-      [
-        12.0,
-        12.0,
-        1.0,
-        26.0,
-        352.00000000000006
-      ],
-      [
-        38.0,
-        38.0,
-        1.0,
-        18.0,
-        67.99999999999999
-      ],
-      [
-        52.0,
-        52.0,
-        1.0,
-        14.0,
-        153.75
-      ],
-      [
-        41.0,
-        41.0,
-        1.0,
-        16.0,
-        30.999999999999893
-      ]
-    ],
-    "volume_mm3": 53533.407103759644,
-    "default_OCC_volume_mm3": 53533.60600225639,
-    "analytical_volume_mm3": 53533.407104531085,
-    "analytical_radial_removed_mm3": [
-      315.1147946165632,
-      257.81937669036495
-    ],
-    "section_loops": [
-      3,
-      3,
-      1
-    ],
-    "thread_BRep": "major_envelope_only_no_helical_flanks"
-  },
-  "pdf": {
-    "HLR_sample_counts": [
-      2122,
-      1561,
-      3448,
-      658
-    ],
-    "dimension_lines": 12,
-    "actual_surface_leaders": 6,
-    "conditional_thread_minor_lines": 4,
-    "conditional_thread_arc_degrees": 270,
-    "section_types": [
-      "axial_full_A",
-      "axial_full_B",
-      "transverse_removed_G"
-    ],
-    "unilateral_fit": {
-      "nominal": "⌀12H7",
-      "deviation": "(+0,018)",
-      "origin_mm": [
-        350.992,
-        195.3
-      ],
-      "baseline_offset_mm": -2.1,
-      "size_ratio": 0.714
-    },
-    "form1_organization_blank": true
-  },
-  "mutations_rejected": [
-    [
-      "head_diameter",
-      "bounds"
-    ],
-    [
-      "head_length",
-      "all six axial cylinder radii and ranges"
-    ],
-    [
-      "overall",
-      "bounds"
-    ],
-    [
-      "thread_diameter",
-      "all six axial cylinder radii and ranges"
-    ],
-    [
-      "thread_end",
-      "all six axial cylinder radii and ranges"
-    ],
-    [
-      "relief_diameter",
-      "all six axial cylinder radii and ranges"
-    ],
-    [
-      "relief_width",
-      "all six axial cylinder radii and ranges"
-    ],
-    [
-      "tip_diameter",
-      "all six axial cylinder radii and ranges"
-    ],
-    [
-      "edge_chamfer",
-      "all six axial cylinder radii and ranges"
-    ],
-    [
-      "bore",
-      "all six axial cylinder radii and ranges"
-    ],
-    [
-      "counterbore",
-      "all six axial cylinder radii and ranges"
-    ],
-    [
-      "counter_depth",
-      "all six axial cylinder radii and ranges"
-    ],
-    [
-      "bore_chamfer",
-      "all six axial cylinder radii and ranges"
-    ],
-    [
-      "P1_diameter",
-      "radial port identity, direction, one-side connection and axial position"
-    ],
-    [
-      "P1_z",
-      "radial port identity, direction, one-side connection and axial position"
-    ],
-    [
-      "P2_diameter",
-      "radial port identity, direction, one-side connection and axial position"
-    ],
-    [
-      "P2_z",
-      "radial port identity, direction, one-side connection and axial position"
-    ],
-    [
-      "P2_azimuth",
-      "radial port identity, direction, one-side connection and axial position"
-    ],
-    [
-      "P2_opposite",
-      "radial port identity, direction, one-side connection and axial position"
-    ],
-    [
-      "P1_blind",
-      "face count"
-    ],
-    [
-      "P2_through_both",
-      "face count"
-    ],
-    [
-      "shift",
-      "bounds"
-    ],
-    [
-      "wrong_hatch",
-      "hatch crosses axial bore"
-    ],
-    [
-      "small_label",
-      "image labels"
-    ],
-    [
-      "wrong_thread_line",
-      "thread minor line"
-    ],
-    [
-      "full_thread_arc",
-      "thread must be a three-quarter thin arc"
-    ],
-    [
-      "wrong_thread",
-      "('addressed text', (133, 30, 157, 37), 'M36×2-6g', 'M36×1,5-6g')"
-    ],
-    [
-      "wrong_p1",
-      "('addressed text', (262, 147, 281, 154), 'P1⌀6±0,1', 'P1⌀5±0,1')"
-    ],
-    [
-      "wrong_fit",
-      "('addressed text', (338, 192, 361, 200), '⌀12H7(+0,021)', '⌀12H7(+0,018)')"
-    ],
-    [
-      "wrong_p2_z",
-      "('addressed text', (443, 116, 451, 129), '45±0,1', '46±0,1')"
-    ],
-    [
-      "reverse_g",
-      "('arrow', (304.5, 65), (0, 1))"
-    ],
-    [
-      "reverse_b",
-      "('arrow', (145, 218), (-1, 0))"
-    ],
-    [
-      "wrong_ra",
-      "('addressed text', (399, 240, 413, 247), 'Ra6,3', 'Ra3,2')"
-    ],
-    [
-      "thread designation masked",
-      "('invisible label', 'M36×1,5-6g')"
-    ],
-    [
-      "transverse contour masked",
-      "центр (350, 287): разрыв в фактической печати"
-    ]
-  ],
-  "volume_deltas_mm3": {
-    "head_diameter": 291.4814243771252,
-    "head_length": 331.7521842199785,
-    "overall": 178.12830345945986,
-    "thread_diameter": 442.917440267076,
-    "thread_end": 93.30530181255745,
-    "relief_diameter": 45.450991716526914,
-    "relief_width": 29.216811679274542,
-    "tip_diameter": 151.55267733943765,
-    "edge_chamfer": -86.36866523139906,
-    "bore": -236.2069639617257,
-    "counterbore": -92.1039939338516,
-    "counter_depth": -60.318578948033974,
-    "bore_chamfer": -20.41406906247721,
-    "P1_diameter": -39.08273368408118,
-    "P1_z": 8.731149137020111e-10,
-    "P2_diameter": -26.828492718399502,
-    "P2_z": 3.7834979593753815e-10,
-    "P2_azimuth": -1.992157194763422e-08,
-    "P2_opposite": 6.167101673781872e-08,
-    "P1_blind": 60.45106813192251,
-    "P2_through_both": -257.8193769241043,
-    "shift": 8.512870408594608e-10
-  },
-  "reproducibility": {
-    "STEP_same_except_FILE_NAME_time": true,
-    "PDF_byte_identical": true
+  "exact_pdf_repeat": true,
+  "historical_profile_report": {
+    "sha256": "eb4bfcb3ee196f62a89e73e78e1ee821bbb56bab95c8afd8a951815296c0d353",
+    "pdf_sha256": "f7ec493a44ef6b9ee69fded8694656e14f097b83abc9520234602d5b76866d35",
+    "negative_cases_not_relabelled_current": true
   },
   "sha256": {
     "SPURV-0110.step": "2e20153411cbff0c3bffeb5fd12812efa3cc1f33b78c222c1d5a1c099f1b9ddd",
-    "SPURV-0110.pdf": "f7ec493a44ef6b9ee69fded8694656e14f097b83abc9520234602d5b76866d35",
+    "SPURV-0110.pdf": "66d7086d69e013bd21a9c27aaac74cd51812981af142ae705db62d61d780c8c2",
     "requirements.json": "4f1f5c1ee1d472ef02abe58536548096136bb8ee67a7794b91df7f6e482140fb"
   }
 }

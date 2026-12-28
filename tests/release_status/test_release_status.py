@@ -19,7 +19,7 @@ class Test(unittest.TestCase):
  def run_status(self,**kw):return status(self.root,self.reg,self.rep,self.st,**kw)
  def assert_block(self,r,area):self.assertEqual(r['release_status'],'BLOCKED');self.assertFalse(r['manufacturing_release_allowed']);self.assertIn(area,[e['area'] for e in r['errors']])
  def test_valid_training_not_release(self):
-  r=self.run_status();self.assertEqual(r['release_status'],'TRAINING_PDF_EVIDENCE_CURRENT_INPUT_BINDING_UNKNOWN');self.assertIsNone(r['corpus']['verified_training_sheets']);self.assertEqual(r['corpus']['matched_pdf_profile_pass_count'],2);self.assertEqual(r['stamp_screen']['error_count'],2);self.assertFalse(r['manufacturing_release_allowed']);self.assertEqual(r['capabilities']['draft_generator_count'],15);self.assertEqual(r['annotations']['status'],'UNKNOWN_NOT_PROVIDED')
+  r=self.run_status();self.assertEqual(r['release_status'],'TRAINING_PDF_EVIDENCE_CURRENT_INPUT_BINDING_UNKNOWN');self.assertIsNone(r['corpus']['verified_training_sheets']);self.assertEqual(r['corpus']['matched_pdf_profile_pass_count'],2);self.assertEqual(r['stamp_screen']['error_count'],2);self.assertFalse(r['manufacturing_release_allowed']);self.assertEqual(r['capabilities']['draft_generator_count'],16);self.assertIn('opposed_inner_cone_spindle',r['capabilities']['draft_generators']);self.assertEqual(r['annotations']['status'],'UNKNOWN_NOT_PROVIDED')
  def roughness_fixture(self):
   states=['REVIEW_GENERAL_OR_BRACKET_RATIO','UNKNOWN_NO_PRINTED_RA_CANDIDATE'];return {'schema':1,'manufacturing_release_allowed':False,'counts':{k:1 for k in states},'sheets':[{'id':r['id'],'pdf_sha':r['pdf_sha256'],'state':k} for r,k in zip(self.rows,states)]}
  def test_roughness_screen_bound_review_not_release(self):

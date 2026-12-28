@@ -1,0 +1,485 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 21,
+    "bore_cylinders": [
+      [
+        32.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0
+      ],
+      [
+        9.0,
+        0.0,
+        0.0,
+        1.0,
+        32.0
+      ],
+      [
+        13.0,
+        0.0,
+        0.0,
+        32.0,
+        47.0
+      ],
+      [
+        1.6,
+        16.0,
+        5.0,
+        40.0,
+        47.6
+      ]
+    ],
+    "outer_and_chamfer_cones": [
+      [
+        14.036243467934263,
+        0.0,
+        0.0,
+        127.99999999993072,
+        8.0,
+        48.00000000000243
+      ],
+      [
+        44.999999999974314,
+        0.0,
+        0.0,
+        10.000000000008967,
+        0.0,
+        1.0000000000000002
+      ],
+      [
+        44.999999999974314,
+        0.0,
+        0.0,
+        33.999999999987445,
+        47.0,
+        48.0
+      ],
+      [
+        44.999999999974314,
+        16.0,
+        5.0,
+        45.99999999999821,
+        47.6,
+        48.0
+      ]
+    ],
+    "radial_slots": [
+      {
+        "angle_deg": 0,
+        "inner_r": 24,
+        "width": 6,
+        "depth": 8,
+        "planes": [
+          [
+            24,
+            24,
+            -3.0,
+            3.0,
+            0,
+            8
+          ],
+          [
+            24,
+            31.85906464414798,
+            -3.0,
+            -3.0,
+            0,
+            8
+          ],
+          [
+            24,
+            31.85906464414798,
+            3.0,
+            3.0,
+            0,
+            8
+          ]
+        ],
+        "roof": [
+          [
+            24.0,
+            30.0,
+            -3.0,
+            3.0,
+            8.0,
+            8.0
+          ]
+        ]
+      },
+      {
+        "angle_deg": 120,
+        "inner_r": 26,
+        "width": 5,
+        "depth": 5,
+        "planes": [
+          [
+            26,
+            26,
+            -2.5,
+            2.5,
+            0,
+            5
+          ],
+          [
+            26,
+            31.90219428189854,
+            -2.5,
+            -2.5,
+            0,
+            5
+          ],
+          [
+            26,
+            31.90219428189854,
+            2.5,
+            2.5,
+            0,
+            5
+          ]
+        ],
+        "roof": [
+          [
+            25.999999999995197,
+            31.90219428189853,
+            -2.5000000000075033,
+            2.4999999999995843,
+            5.0,
+            5.0
+          ]
+        ]
+      }
+    ],
+    "volume_mm3": 88017.7132207631,
+    "formula_mm3": 88017.71322077798,
+    "section_loops": [
+      2,
+      2,
+      2
+    ],
+    "full_visible_edges": [
+      29,
+      33,
+      31
+    ]
+  },
+  "pdf": {
+    "true_HLR_samples": [
+      1087,
+      3839,
+      1738,
+      1275,
+      1329,
+      949,
+      305
+    ],
+    "smooth_HLR_samples": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "linear_dims": 7,
+    "true_angle_dimensions": 1,
+    "leader_addresses": 11,
+    "centre_crosses": 3,
+    "table_cells": 20,
+    "section_and_aux_cap_height_mm": [
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927
+    ],
+    "dim_cap_height_mm": 3.5000000592424634,
+    "stamp": {
+      "format": "А2",
+      "page_mm": [
+        594.0,
+        420.0
+      ],
+      "frame_margins_mm": [
+        20,
+        5,
+        5,
+        5
+      ],
+      "form1_mm": [
+        185,
+        55
+      ],
+      "fields_checked": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "6",
+        "8",
+        "10",
+        "35"
+      ],
+      "approval_checked": false,
+      "mass": {
+        "source": "calculated",
+        "display": "0,691",
+        "mass_kg": "0.690939048784850",
+        "approval_checked": false
+      }
+    }
+  },
+  "mutations_rejected": [
+    [
+      "STEP:flange_radius",
+      "cylinder radius, depth or address"
+    ],
+    [
+      "STEP:flange_height",
+      "cylinder radius, depth or address"
+    ],
+    [
+      "STEP:cone_bottom",
+      "outer cone, chamfer size or address"
+    ],
+    [
+      "STEP:cone_top",
+      "outer cone, chamfer size or address"
+    ],
+    [
+      "STEP:height",
+      "cylinder radius, depth or address"
+    ],
+    [
+      "STEP:bore_bottom",
+      "cylinder radius, depth or address"
+    ],
+    [
+      "STEP:bore_top",
+      "cylinder radius, depth or address"
+    ],
+    [
+      "STEP:bore_step",
+      "cylinder radius, depth or address"
+    ],
+    [
+      "STEP:center_chamfer",
+      "cylinder radius, depth or address"
+    ],
+    [
+      "STEP:slot1_angle",
+      "bore floor or shoulder plane mismatch"
+    ],
+    [
+      "STEP:slot1_r",
+      "bore floor or shoulder plane mismatch"
+    ],
+    [
+      "STEP:slot1_w",
+      "bore floor or shoulder plane mismatch"
+    ],
+    [
+      "STEP:slot1_depth",
+      "bore floor or shoulder plane mismatch"
+    ],
+    [
+      "STEP:slot2_angle",
+      "('radial slot actual end/side addresses', 120, [(26, 26, -2.5, 2.5, 0, 5), (26, 31.90219428189854, -2.5, -2.5, 0, 5), (26, 31.90219428189854, 2.5, 2.5, 0, 5)])"
+    ],
+    [
+      "STEP:slot2_r",
+      "('radial slot actual end/side addresses', 120, [(26, 26, -2.5, 2.5, 0, 5), (26, 31.90219428189854, -2.5, -2.5, 0, 5), (26, 31.90219428189854, 2.5, 2.5, 0, 5)])"
+    ],
+    [
+      "STEP:slot2_w",
+      "('radial slot actual end/side addresses', 120, [(26, 26, -2.5, 2.5, 0, 5), (26, 31.90219428189854, -2.5, -2.5, 0, 5), (26, 31.90219428189854, 2.5, 2.5, 0, 5)])"
+    ],
+    [
+      "STEP:slot2_depth",
+      "('radial slot actual end/side addresses', 120, [(26, 26, -2.5, 2.5, 0, 5), (26, 31.90219428189854, -2.5, -2.5, 0, 5), (26, 31.90219428189854, 2.5, 2.5, 0, 5)])"
+    ],
+    [
+      "STEP:hole_x",
+      "cylinder radius, depth or address"
+    ],
+    [
+      "STEP:hole_y",
+      "cylinder radius, depth or address"
+    ],
+    [
+      "STEP:hole_dia",
+      "cylinder radius, depth or address"
+    ],
+    [
+      "STEP:hole_depth",
+      "cylinder radius, depth or address"
+    ],
+    [
+      "STEP:hole_chamfer",
+      "cylinder radius, depth or address"
+    ],
+    [
+      "PDF:false_section",
+      "('true projected edge missing', 5)"
+    ],
+    [
+      "PDF:small_section",
+      "designation cap-height"
+    ],
+    [
+      "PDF:cone_top",
+      "('text address', (107, 14, 123, 21), '⌀42±0,1', '⌀40±0,1')"
+    ],
+    [
+      "PDF:height",
+      "('text address', (26, 73, 34, 87), '49±0,2', '48±0,2')"
+    ],
+    [
+      "PDF:cone_bottom",
+      "('text address', (214, 95, 230, 102), '⌀62±0,1', '⌀60±0,1')"
+    ],
+    [
+      "PDF:hole_id",
+      "('text address', (170, 179, 175, 186), '1', '3')"
+    ],
+    [
+      "PDF:swap_slots",
+      "('text address', (337, 235, 341, 242), '2', '1')"
+    ],
+    [
+      "PDF:flange_dia",
+      "('text address', (220, 144, 237, 151), '⌀66±0,1', '⌀64±0,1')"
+    ],
+    [
+      "PDF:slot_angle",
+      "('text address', (293, 253, 309, 260), '125°±1°', '120°±1°')"
+    ],
+    [
+      "PDF:reverse",
+      "('arrow', (201, 211), (0, 1))"
+    ],
+    [
+      "PDF:bore_step",
+      "('text address', (343, 41, 351, 55), '17±0,1', '16±0,1')"
+    ],
+    [
+      "PDF:fit",
+      "('text address', (520, 93, 535, 100), '⌀18H8', '⌀18H7')"
+    ],
+    [
+      "PDF:bore_top",
+      "('text address', (518, 41, 535, 48), '⌀27±0,1', '⌀26±0,1')"
+    ],
+    [
+      "PDF:center_chamfer",
+      "('text address', (335, 18, 359, 25), '2×1,2±0,1×45°', '2×1±0,1×45°')"
+    ],
+    [
+      "PDF:bore_ra",
+      "('text address', (354, 136, 376, 143), 'Ra3,2', 'Ra1,6')"
+    ],
+    [
+      "PDF:slot1_depth",
+      "('text address', (509, 114, 517, 126), '7±0,1', '8±0,1')"
+    ],
+    [
+      "PDF:slot2_depth",
+      "('text address', (551, 204, 559, 216), '6±0,1', '5±0,1')"
+    ],
+    [
+      "PDF:detail_scale",
+      "('true projected edge missing', 6)"
+    ],
+    [
+      "PDF:hole_depth",
+      "('text address', (398, 285, 406, 297), '9±0,1', '8±0,1')"
+    ],
+    [
+      "PDF:hole_dia",
+      "('text address', (494, 295, 512, 302), '⌀3,6±0,1', '⌀3,2±0,1')"
+    ],
+    [
+      "PDF:hole_chamfer",
+      "('text address', (491, 256, 515, 263), '0,6±0,1×45°', '0,4±0,1×45°')"
+    ],
+    [
+      "PDF:slot1_r",
+      "('text address', (65.3, 316.3, 122.7, 325.7), '25', '24')"
+    ],
+    [
+      "PDF:slot1_w",
+      "('text address', (123.3, 316.3, 180.7, 325.7), '7', '6')"
+    ],
+    [
+      "PDF:slot2_r",
+      "('text address', (65.3, 326.3, 122.7, 335.7), '27', '26')"
+    ],
+    [
+      "PDF:slot2_w",
+      "('text address', (123.3, 326.3, 180.7, 335.7), '6', '5')"
+    ],
+    [
+      "PDF:hole_x",
+      "('text address', (65.3, 346.3, 122.7, 355.7), '17', '16')"
+    ],
+    [
+      "PDF:hole_y",
+      "('text address', (123.3, 346.3, 180.7, 355.7), '6', '5')"
+    ],
+    [
+      "PDF:masked_table",
+      "visible marking"
+    ],
+    [
+      "PDF:fake_org",
+      "graph9 blank"
+    ],
+    [
+      "PDF:fake_divider",
+      "graph9 extra divider"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "flange_radius": 1560.535008550054,
+    "flange_height": 1227.3155300173094,
+    "cone_bottom": 3392.920065891798,
+    "cone_top": 2974.0410454130324,
+    "height": 1458.7461888315447,
+    "bore_bottom": -1913.229926021464,
+    "bore_top": -1360.296171558104,
+    "bore_step": 276.46015353061375,
+    "center_chamfer": -31.93533650659083,
+    "slot1_angle": 1.488660927861929e-08,
+    "slot1_r": 48.0000000152213,
+    "slot1_w": -62.67362006325857,
+    "slot1_depth": 47.71837805742689,
+    "slot2_angle": 1.4711986295878887e-08,
+    "slot2_r": 25.000000014711986,
+    "slot2_w": -29.406438968348084,
+    "slot2_depth": -29.837090231158072,
+    "hole_x": 1.4711986295878887e-08,
+    "hole_y": 1.4726538211107254e-08,
+    "hole_dia": -17.190794985726825,
+    "hole_depth": -8.042477178489207,
+    "hole_chamfer": -1.1644836621853756
+  },
+  "pdf_byte_identical": true,
+  "step_semantically_rechecked": true,
+  "sha256": {
+    "SPURV-0116.step": "46b069348620fc105f5e30364fa9a99b0ffd60bcc16e56f51952846415f27d47",
+    "SPURV-0116.pdf": "aa8ff5eebfee2332c9c7aa0349ef10099492519ee7124edc2d8e1ba2fee16aa6",
+    "requirements.json": "22d764eef781b507fc208f3cb7466764f2978609aa0b77a65506ffb1b279c9de"
+  }
+}

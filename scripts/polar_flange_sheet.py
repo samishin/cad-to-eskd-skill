@@ -99,9 +99,9 @@ def draw(path,g,r,*,wrong_group=False,wrong_cut=False,omit_tolerance=False,wrong
     for x in (X,X+44):
         axis((x,Z-4),(x,base+4))
     for x in (X-140,X+140):
-        s.line((x,Z),(x,18));s.arrow(x,20,-1 if x<X else 1,0)
-    s.line((X-140,20),(X+140,20))
-    s.text(X,17.7,"⌀140 "+r["outer_dev"],4.5)
+        s.line((x,Z),(x,25));s.arrow(x,27,-1 if x<X else 1,0)
+    s.line((X-140,27),(X+140,27))
+    s.text(X,24.7,"⌀140 "+r["outer_dev"],4.5)
     for y in (Z,base):
         s.line((X-140,y),(26,y))
     s.line((28,Z),(28,base));s.arrow(28,Z,0,-1);s.arrow(28,base,0,1)
@@ -146,7 +146,7 @@ def draw(path,g,r,*,wrong_group=False,wrong_cut=False,omit_tolerance=False,wrong
     for y,label in notes:
         s.text(343 if y<300 else 408,y,label,4.0,False)
     form1(s,designation=r["designation"],name=NAME,material=r["material"],scale="2:1",
-          page_format="А2",revision=r["revision"],auxiliary=False)
+          page_format="А2",revision=r["revision"],auxiliary=True)
     s.finish()
 
 
@@ -182,7 +182,7 @@ def audit(path,g,r):
             (349,"Учебный лист. Не для производства."),
         ):
             cells(342 if y<300 else 407,y-8,588,y+2,label,"POLAR_PDF_REQUIREMENTS")
-        cells(110,9,230,20,"⌀140 "+r["outer_dev"],"POLAR_PDF_DIM")
+        cells(110,16,230,27,"⌀140 "+r["outer_dev"],"POLAR_PDF_DIM")
         cells(23,69,29,95,"18 "+r["height_dev"],"POLAR_PDF_DIM")
         cells(142,104,208,112,"⌀30 "+r["central_dev"],"POLAR_PDF_DIM")
         cells(X+52,38,X+78,47,"Ra "+r["local_ra"],"POLAR_PDF_RA")
@@ -243,7 +243,7 @@ def audit(path,g,r):
         observed={e for e in segments if all(X-140-.01<=x<=X+140+.01 and Z-.01<=y<=Z+2*g["height"]+.01 for x,y in e)}
         if observed!=expected:
             raise ValueError("POLAR_PDF_CUT: вид сверху и разрез не совпали с STEP.")
-        for a,b in (((X-140,Z),(X-140,18)),((X+140,Z),(X+140,18)),
+        for a,b in (((X-140,Z),(X-140,25)),((X+140,Z),(X+140,25)),
                     ((X-30,Z+36),(X-30,116)),((X+30,Z+36),(X+30,116)),
                     ((X-140,Z),(26,Z)),((X-140,Z+36),(26,Z+36))):
             if normal(a,b) not in thin:

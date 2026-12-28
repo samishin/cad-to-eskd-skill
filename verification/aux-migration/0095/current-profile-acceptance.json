@@ -1,0 +1,97 @@
+{
+  "id": "СПУРВ.0095",
+  "pdf_sha256": "4a7e8fa1a88d73c2cd85c2f304144967f09af77f91ef43da2bd5a948f132bf3c",
+  "profile": "internal_straight_spline_sleeve",
+  "evidence": {
+    "pdf_sha256": "4a7e8fa1a88d73c2cd85c2f304144967f09af77f91ef43da2bd5a948f132bf3c",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "internal_straight_spline_sleeve_fixed_nominal_01",
+    "evidence": {
+      "stamp_graph9_blank": true,
+      "actual_HLR_raster_sample_counts": [
+        1680,
+        3298,
+        2386,
+        176
+      ],
+      "dimension_lines_checked": 7,
+      "unilateral_stacks": [
+        {
+          "nominal": "⌀50h6",
+          "deviation": "(-0,016)",
+          "origin_mm": [
+            146.159,
+            18.05
+          ],
+          "baseline_offset_mm": 0.65,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "⌀42",
+          "deviation": "+0,05",
+          "origin_mm": [
+            430.385,
+            20.3
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "⌀32",
+          "deviation": "+0,025",
+          "origin_mm": [
+            163.329,
+            250.862
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "5",
+          "deviation": "+0,04",
+          "origin_mm": [
+            498.1,
+            258.174
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        }
+      ],
+      "root_arc_thin_end_count": 8,
+      "actual_letter_size_ratio": 2,
+      "true_axial_cut_root_hatch": true,
+      "angular_arc_raster_fraction": 1.0,
+      "geometry": {
+        "faces": 39,
+        "root_arc_count": 8,
+        "land_arc_count": 8,
+        "flank_plane_count": 16,
+        "root_azimuths_deg": [
+          0.0,
+          45.0,
+          90.0,
+          135.0,
+          180.0,
+          225.0,
+          270.0,
+          315.0
+        ],
+        "slot_minor_major_diameters_mm": [
+          32,
+          42
+        ],
+        "slot_width_mm": 5,
+        "slot_length_mm": 48,
+        "analytical_void_area_mm2": 1004.8731404446678,
+        "volume_mm3": 68276.63430632553,
+        "analytical_volume_mm3": 68276.63430631992,
+        "section_loops": 2,
+        "standardized_spline": false
+      }
+    }
+  },
+  "proof_sha256": "f22abf397f8303a6bf7cca5a9f93163f830dd09a7bff7e925100b3cf2d04873c",
+  "render_log_sha256": "139518f0295bacf39c9021e26e3bdee7bf70cfcf14cae55f68335ff1618bed48",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

@@ -1,0 +1,203 @@
+{
+  "id": "СПУРВ.0137",
+  "pdf_sha256": "91226aa1239aa7c6160eb9f0ec7699312ec42c70167ecaceddbd8df20aebb996",
+  "profile": "dual_crankshaft_distinct_cheeks",
+  "evidence": {
+    "pdf_sha256": "91226aa1239aa7c6160eb9f0ec7699312ec42c70167ecaceddbd8df20aebb996",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "dual_crankshaft_distinct_cheeks_fixed_nominal_01",
+    "evidence": {
+      "actual_HLR_segments": [
+        1626,
+        1620,
+        1153
+      ],
+      "removed_sections": 2,
+      "hatch_ink": [
+        0.09027777777777778,
+        0.1527777777777778
+      ],
+      "table_rows": 9,
+      "dimension_lines": 1,
+      "cap_heights_mm": {
+        "А-А": [
+          7.013907403488539,
+          7.013907403488539
+        ],
+        "Б-Б": [
+          6.9768213101455725,
+          6.9768213101455725
+        ],
+        "104*": [
+          3.4884106550727862,
+          3.5000000592424634,
+          3.5046358209103343
+        ]
+      },
+      "release_allowed": false,
+      "geometry": {
+        "solid_count": 1,
+        "cylinders": [
+          {
+            "x1_mm": 0.0,
+            "x2_mm": 14.0,
+            "diameter_mm": 16.0,
+            "axis_yz_mm": [
+              0.0,
+              0.0
+            ],
+            "eccentricity_mm": 0.0,
+            "phase_deg": null
+          },
+          {
+            "x1_mm": 14.0,
+            "x2_mm": 21.0,
+            "diameter_mm": 36.0,
+            "axis_yz_mm": [
+              4.914912265734,
+              3.441458618106
+            ],
+            "eccentricity_mm": 5.999999999999882,
+            "phase_deg": 34.99999999999757
+          },
+          {
+            "x1_mm": 21.0,
+            "x2_mm": 37.0,
+            "diameter_mm": 14.0,
+            "axis_yz_mm": [
+              9.829824531468,
+              6.882917236213
+            ],
+            "eccentricity_mm": 12.000000000000338,
+            "phase_deg": 35.00000000000148
+          },
+          {
+            "x1_mm": 37.0,
+            "x2_mm": 44.0,
+            "diameter_mm": 36.0,
+            "axis_yz_mm": [
+              4.914912265734,
+              3.441458618106
+            ],
+            "eccentricity_mm": 5.999999999999882,
+            "phase_deg": 34.99999999999757
+          },
+          {
+            "x1_mm": 44.0,
+            "x2_mm": 58.0,
+            "diameter_mm": 18.0,
+            "axis_yz_mm": [
+              0.0,
+              0.0
+            ],
+            "eccentricity_mm": 0.0,
+            "phase_deg": null
+          },
+          {
+            "x1_mm": 58.0,
+            "x2_mm": 65.0,
+            "diameter_mm": 36.0,
+            "axis_yz_mm": [
+              -3.830222215595,
+              3.213938048433
+            ],
+            "eccentricity_mm": 5.000000000000279,
+            "phase_deg": 139.99999999999815
+          },
+          {
+            "x1_mm": 65.0,
+            "x2_mm": 83.0,
+            "diameter_mm": 12.0,
+            "axis_yz_mm": [
+              -7.66044443119,
+              6.427876096865
+            ],
+            "eccentricity_mm": 9.999999999999915,
+            "phase_deg": 140.00000000000253
+          },
+          {
+            "x1_mm": 83.0,
+            "x2_mm": 90.0,
+            "diameter_mm": 36.0,
+            "axis_yz_mm": [
+              -3.830222215595,
+              3.213938048433
+            ],
+            "eccentricity_mm": 5.000000000000279,
+            "phase_deg": 139.99999999999815
+          },
+          {
+            "x1_mm": 90.0,
+            "x2_mm": 104.0,
+            "diameter_mm": 16.0,
+            "axis_yz_mm": [
+              0.0,
+              0.0
+            ],
+            "eccentricity_mm": 0.0,
+            "phase_deg": null
+          }
+        ],
+        "planar_transitions": [
+          [
+            0.0,
+            -1.0,
+            201.06192982974667
+          ],
+          [
+            14.0,
+            -1.0,
+            816.8140899333462
+          ],
+          [
+            21.0,
+            1.0,
+            863.9379797371931
+          ],
+          [
+            37.0,
+            -1.0,
+            863.9379797371931
+          ],
+          [
+            44.0,
+            1.0,
+            763.4070148223198
+          ],
+          [
+            58.0,
+            -1.0,
+            763.4070148223198
+          ],
+          [
+            65.0,
+            1.0,
+            904.7786842338604
+          ],
+          [
+            83.0,
+            -1.0,
+            904.7786842338604
+          ],
+          [
+            90.0,
+            1.0,
+            816.8140899333462
+          ],
+          [
+            104.0,
+            1.0,
+            201.06192982974667
+          ]
+        ],
+        "signed_phase_difference_deg": 105.00000000000107,
+        "analytic_volume_mm3": 42191.589337710924,
+        "actual_volume_mm3": 42191.58933771097
+      }
+    }
+  },
+  "proof_sha256": "6905adf22197caf07d7c9676d444e144b9d0c2c9525dd83ffefb3fc7bd3b5656",
+  "render_log_sha256": "dae3c196884b897757af849596a8392e7984b39d3c6de9745a218d1166bcdcdb",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

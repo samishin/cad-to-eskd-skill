@@ -7,6 +7,7 @@ from drawing import render,front,Right,Left,A,B,C,mass_contract,U
 from form1_layout import verify_form1
 from centerlines import check_cross,check_raster_cross
 from pdf_text_layout import check_text_norm
+from auxiliary_contract import verify as verify_auxiliary
 from OCP.BRepGProp import BRepGProp
 from OCP.GProp import GProp_GProps
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
@@ -60,6 +61,7 @@ def check_pdf(path,s,geo):
     with fitz.open(str(path)) as d:
         assert len(d)==1;p=d[0]
         verify_form1(p,page_format='А2',designation=R['designation'],name='Гайка фланцевая кольцевая',scale='2:1',material=R['material'],revision='01',mass_contract=mass_contract(s))
+        auxiliary=verify_auxiliary(p,R['designation'])
         assert any('osifont-italic' in q[3] for q in p.get_fonts()),'printed engineering font'
         traces=[]
         for tr in p.get_texttrace():
@@ -76,7 +78,7 @@ def check_pdf(path,s,geo):
                 xy=((cols[i]+cols[i+1])/2,ys[j]+7.15)
                 assert any(q==text and math.dist(qxy,xy)<.24 for q,qxy in traces),('table address',i,j,text)
         TT=[('1. Неуказанные предельные отклонения:',334),('   линейных ±0,2 мм, углов ±1°.',340),('2. Резьба сквозная. Поле допуска не назначено.',346),('3. Не для производства.',352)]
-        textnorm=check_text_norm(p,[('А-А',(436,170)),('Б-Б',(118,174)),('В-В',(260,179)),('А',(83,18)),('А',(83,170)),('Б',(26,73)),('Б',(173,73)),('В',(260,29)),('В',(260,155))],('28±0,2',(223,164.4)),TT)
+        textnorm=check_text_norm(p,[('А-А',(436,170)),('Б-Б',(118,174)),('В-В',(260,179)),('А',(94,13.5)),('А',(83,170)),('Б',(26,73)),('Б',(173,73)),('В',(260,29)),('В',(260,155))],('28±0,2',(223,164.4)),TT)
         thick=[];thin=[];arrows=[]
         for dr in p.get_drawings():
             w=(dr.get('width') or 0)/U
@@ -174,7 +176,7 @@ def check_pdf(path,s,geo):
 
         dark={k:darkness(v) for k,v in {'A_material':(425,193,445,209),'A_hole_void':(430,231,445,242),'A_groove_void':(409,198,411,201),'B_material':(103,284,124,294),'B_slot_void':(140,196,144,205),'C_material':(237,204,258,215),'C_slot1_void':(303,243,310,246),'C_slot2_void':(255.5,291,258.5,298)}.items()}
         assert all(dark[k]>.025 for k in ('A_material','B_material','C_material')) and all(dark[k]<.02 for k in ('A_hole_void','A_groove_void','B_slot_void','C_slot1_void','C_slot2_void')),('hatch or void',dark)
-        return {'HLR_sample_counts':[len(q) for q in pts],'raster_dark_fractions':dark,'dimension_lines':10,'addressed_texts':len(addresses),'table_cells':9,'general_Ra_scale':1.5,'general_Ra_stroke_mm':.33,'local_Ra_scale':1,'local_Ra_stroke_mm':.22,'parenthetical_Ra_scale':1,'crosses':3,'symbolic_thread_major_arcs':3,'symbolic_thread_axial_lines':4,'actual_text_layout':textnorm}
+        return {'HLR_sample_counts':[len(q) for q in pts],'raster_dark_fractions':dark,'dimension_lines':10,'addressed_texts':len(addresses),'table_cells':9,'general_Ra_scale':1.5,'general_Ra_stroke_mm':.33,'local_Ra_scale':1,'local_Ra_stroke_mm':.22,'parenthetical_Ra_scale':1,'crosses':3,'symbolic_thread_major_arcs':3,'symbolic_thread_axial_lines':4,'actual_text_layout':textnorm,'auxiliary_form1':auxiliary}
 def reject(fn,label):
     try:fn()
     except (AssertionError,ValueError) as e:return (label,str(e)[:230])
@@ -189,11 +191,18 @@ def main():
 
         for label in ('length','flange_d','flange_l','crown_d','bore','chamfer','torus_R','torus_r','torus_x','a_axial_depth','a_radial_floor','a_width','b_axial_depth','b_radial_floor','b_width','swap_slots','reverse_a','reverse_b','shift'):
             p=tmp/(label+'.step');m=make_model(p,label);deltas[label]=m.Volume()-s.Volume();neg.append(reject(lambda:check_model(p),label))
-        for label in ('no_A_hatch','no_B_hatch','no_C_hatch','C_full_cut','small_labels','wrong_flange_l','wrong_flange_d','wrong_crown_d','thread_circle','draw_chamfer_circle','thick_thread','reverse_A','wrong_thread','wrong_chamfer','wrong_groove_D','wrong_groove_r','wrong_groove_ra','wrong_slot1_depth','wrong_slot2_depth','wrong_slot1_ra','wrong_slot2_ra','wrong_slot1_width','wrong_slot2_width','wrong_slot1_id','wrong_slot2_id','wrong_floor1','wrong_floor2','wrong_general_ra_scale','wrong_general_ra_width','wrong_bracket_ra_scale','old_tt_header'):
+        for label in ('no_A_hatch','no_B_hatch','no_C_hatch','C_full_cut','small_labels','wrong_flange_l','wrong_flange_d','wrong_crown_d','thread_circle','draw_chamfer_circle','thick_thread','reverse_A','wrong_thread','wrong_chamfer','wrong_groove_D','wrong_groove_r','wrong_groove_ra','wrong_slot1_depth','wrong_slot2_depth','wrong_slot1_ra','wrong_slot2_ra','wrong_slot1_width','wrong_slot2_width','wrong_slot1_id','wrong_slot2_id','wrong_floor1','wrong_floor2','wrong_general_ra_scale','wrong_general_ra_width','wrong_bracket_ra_scale','old_tt_header','old_A_label','old_A_shaft','wrong_field26_identity','wrong_field26_angle','field26_empty'):
             p=tmp/(label+'.pdf');render(step,p,label);neg.append(reject(lambda:check_pdf(p,s,g),label))
         q=tmp/'white-B.pdf'
         with fitz.open(pdf) as d:d[0].draw_rect(fitz.Rect(*[x*U for x in (103,284,124,294)]),fill=(1,1,1),color=(1,1,1),overlay=True);d.save(q)
         neg.append(reject(lambda:check_pdf(q,s,g),'B hatch masked'))
+        q=tmp/'white-26.pdf'
+        with fitz.open(pdf) as d:
+            marks=[t for t in d[0].get_texttrace() if ''.join(chr(c[0]) for c in t['chars'])==R['designation'] and t['dir']==(-1.,0.)];assert len(marks)==1
+            d[0].draw_rect(fitz.Rect(marks[0]['bbox']),fill=(1,1,1),color=(1,1,1),overlay=True);d.save(q)
+        neg.append(reject(lambda:check_pdf(q,s,g),'field26 glyph mask'))
+        q=tmp/'repeat.pdf';render(step,q);assert sha(q)==sha(pdf),'exact byte replay'
+
     result={'status':'educational_verified_only','manufacturing_release_allowed':False,'geometry':g,'pdf':e,'mutations_rejected':neg,'volume_deltas_mm3':deltas,'sha256':{p.name:sha(p) for p in (step,pdf,ROOT/'requirements.json')}}
     (ROOT/'report.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');print(json.dumps(result,ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

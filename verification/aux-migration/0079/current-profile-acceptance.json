@@ -1,0 +1,170 @@
+{
+  "id": "СПУРВ.0079",
+  "pdf_sha256": "bed73013f692a9ead753c8d750ddcf3deed24b8e3517addfe6e30897d07b8b33",
+  "profile": "fixture_pin_cross_hole",
+  "evidence": {
+    "pdf_sha256": "bed73013f692a9ead753c8d750ddcf3deed24b8e3517addfe6e30897d07b8b33",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "fixture_pin_cross_hole_fixed_nominal_01",
+    "evidence": {
+      "roughness": {
+        "result": "pass",
+        "main_scale": 1.5,
+        "bracket_scale": 1,
+        "parameter": "Ra 6,3"
+      },
+      "full_HLR_sample_counts": [
+        1439,
+        426,
+        949
+      ],
+      "checked_dim_lines": 14,
+      "unilateral": [
+        {
+          "nominal": "⌀24h6",
+          "deviation": "(-0,013)",
+          "origin_mm": [
+            121.85,
+            88.784
+          ],
+          "baseline_offset_mm": 0.65,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "⌀18h6",
+          "deviation": "(-0,011)",
+          "origin_mm": [
+            177.85,
+            88.839
+          ],
+          "baseline_offset_mm": 0.65,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "28",
+          "deviation": "-0,2",
+          "origin_mm": [
+            374.698,
+            138.05
+          ],
+          "baseline_offset_mm": 0.65,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "⌀5",
+          "deviation": "+0,1",
+          "origin_mm": [
+            252.3,
+            266.3
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "⌀14",
+          "deviation": "-0,1",
+          "origin_mm": [
+            445.85,
+            233.913
+          ],
+          "baseline_offset_mm": 0.65,
+          "size_ratio": 0.714
+        }
+      ],
+      "checked_crosses": 3,
+      "small_circle_center_solid": true,
+      "detail_true_scale": 5,
+      "cross_hole_full_section": true,
+      "image_label_size_ratio": 2,
+      "TT_above_stamp_without_heading": true,
+      "geometry": {
+        "faces": 17,
+        "cylinders": [
+          [
+            0,
+            9.0,
+            0.0,
+            0.0,
+            73.9999999,
+            95.0000001
+          ],
+          [
+            1,
+            2.5,
+            88.0,
+            0.0,
+            -9.000000102709196,
+            9.0000001027092
+          ],
+          [
+            0,
+            7.0,
+            0.0,
+            0.0,
+            70.0,
+            74.0
+          ],
+          [
+            0,
+            9.0,
+            0.0,
+            0.0,
+            42.0,
+            70.0
+          ],
+          [
+            0,
+            12.0,
+            0.0,
+            0.0,
+            10.0,
+            41.2
+          ],
+          [
+            0,
+            17.0,
+            0.0,
+            0.0,
+            0.0,
+            10.0
+          ],
+          [
+            0,
+            17.0,
+            0.0,
+            0.0,
+            0.0,
+            10.0
+          ]
+        ],
+        "cones": [
+          [
+            44.999999999974314,
+            104.00000000000807,
+            0.0,
+            0.0,
+            95.0,
+            96.0
+          ],
+          [
+            44.999999999974314,
+            53.20000000001076,
+            0.0,
+            0.0,
+            41.2,
+            42.0
+          ]
+        ],
+        "volume_mm3": 35707.83498128588,
+        "default_CQ_volume_mm3": 35707.91041526255,
+        "analytical_volume_mm3": 35707.83498153403,
+        "transverse_drill_removed_volume_mm3": 349.98662811416654,
+        "cross_hole_axis_perpendicular_to_flats": true
+      }
+    }
+  },
+  "proof_sha256": "4e0953b047a192bc201eabc70a96e8ad9e9559a4de67947e4fe3909dad38c7d0",
+  "render_log_sha256": "b409dd988a6d9cad3cc2d872c90f75b1454dc89c1c025fc58b93cbc0d53b385d",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

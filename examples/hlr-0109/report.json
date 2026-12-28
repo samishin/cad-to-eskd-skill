@@ -1,366 +1,158 @@
 {
-  "status": "educational_verified_only",
-  "manufacturing_release_allowed": false,
-  "geometry": {
-    "faces": 21,
-    "bore_cylinders": [
-      [
-        2,
-        5.0,
-        65.0,
-        15.0,
-        0.0,
-        31.5
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "e846de3b35f2abc279266ca51d2a4fda3e7e35e42b7809d63cdde3fe4c6f19c1",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "inclined_blind_pocket_instrument_housing_fixed_nominal_01",
+    "evidence": {
+      "true_HLR_samples": [
+        915,
+        1967,
+        856,
+        1202,
+        836,
+        261
       ],
-      [
-        1,
-        3.0,
-        90.0,
-        13.0,
-        0.5,
-        18.0
+      "linear_dims": 10,
+      "true_angle_dimensions": 1,
+      "leader_addresses": 11,
+      "centre_crosses": 4,
+      "table_cells": 20,
+      "section_and_aux_cap_height_mm": [
+        7.000000118484927,
+        7.000000118484927,
+        7.000000118484927,
+        7.000000118484927,
+        7.000000118484927,
+        7.000000118484927,
+        7.000000118484927,
+        7.000000118484927,
+        7.000000118484927,
+        7.000000118484927,
+        7.000000118484927
       ],
-      [
-        2,
-        4.0,
-        15.0,
-        15.0,
-        22.0,
-        31.2
-      ]
-    ],
-    "chamfer_cones": [
-      [
-        44.999999999974314,
-        90.0,
-        3.5000000000031384,
-        13.0,
-        86.5,
-        93.5
-      ],
-      [
-        44.999999999974314,
-        15.0,
-        15.0,
-        27.199999999995697,
-        10.2,
-        19.8
-      ],
-      [
-        44.999999999974314,
-        65.0,
-        15.0,
-        26.49999999999507,
-        59.5,
-        70.5
-      ]
-    ],
-    "pocket_plane_normal": [
-      0.5,
-      0,
-      0.8660254037844386
-    ],
-    "pocket_axis_depth_mm": 20,
-    "pocket_normal_width_mm": 20,
-    "pocket_y_width_mm": 16,
-    "volume_mm3": 223860.00941563843,
-    "formula_mm3": 223860.00941563785,
-    "section_loops": [
-      1,
-      3,
-      1
-    ],
-    "full_visible_edges": [
-      11,
-      24,
-      15
-    ]
-  },
-  "pdf": {
-    "true_HLR_samples": [
-      915,
-      1967,
-      856,
-      1202,
-      836,
-      261
-    ],
-    "linear_dims": 10,
-    "true_angle_dimensions": 1,
-    "leader_addresses": 11,
-    "centre_crosses": 4,
-    "table_cells": 20,
-    "section_and_aux_cap_height_mm": [
-      7.000000118484927,
-      7.000000118484927,
-      7.000000118484927,
-      7.000000118484927,
-      7.000000118484927,
-      7.000000118484927,
-      7.000000118484927,
-      7.000000118484927,
-      7.000000118484927,
-      7.000000118484927,
-      7.000000118484927
-    ],
-    "dim_cap_height_mm": 3.5000000592424634,
-    "stamp": {
-      "format": "А2",
-      "page_mm": [
-        594.0,
-        420.0
-      ],
-      "frame_margins_mm": [
-        20,
-        5,
-        5,
-        5
-      ],
-      "form1_mm": [
-        185,
-        55
-      ],
-      "fields_checked": [
-        "1",
-        "2",
-        "3",
-        "5",
-        "6",
-        "8",
-        "10",
-        "35"
-      ],
-      "approval_checked": false,
-      "mass": {
-        "source": "calculated",
-        "display": "0,622",
-        "mass_kg": "0.622330826176480",
-        "approval_checked": false
+      "dim_cap_height_mm": 3.5000000592424634,
+      "stamp": {
+        "format": "А2",
+        "page_mm": [
+          594.0,
+          420.0
+        ],
+        "frame_margins_mm": [
+          20,
+          5,
+          5,
+          5
+        ],
+        "form1_mm": [
+          185,
+          55
+        ],
+        "fields_checked": [
+          "1",
+          "2",
+          "3",
+          "5",
+          "6",
+          "8",
+          "10",
+          "35"
+        ],
+        "approval_checked": false,
+        "mass": {
+          "source": "calculated",
+          "display": "0,622",
+          "mass_kg": "0.622330826176480",
+          "approval_checked": false
+        }
+      },
+      "geometry": {
+        "faces": 21,
+        "bore_cylinders": [
+          [
+            2,
+            5.0,
+            65.0,
+            15.0,
+            0.0,
+            31.5
+          ],
+          [
+            1,
+            3.0,
+            90.0,
+            13.0,
+            0.5,
+            18.0
+          ],
+          [
+            2,
+            4.0,
+            15.0,
+            15.0,
+            22.0,
+            31.2
+          ]
+        ],
+        "chamfer_cones": [
+          [
+            44.999999999974314,
+            90.0,
+            3.5000000000031384,
+            13.0,
+            86.5,
+            93.5
+          ],
+          [
+            44.999999999974314,
+            15.0,
+            15.0,
+            27.199999999995697,
+            10.2,
+            19.8
+          ],
+          [
+            44.999999999974314,
+            65.0,
+            15.0,
+            26.49999999999507,
+            59.5,
+            70.5
+          ]
+        ],
+        "pocket_plane_normal": [
+          0.5,
+          0,
+          0.8660254037844386
+        ],
+        "pocket_axis_depth_mm": 20,
+        "pocket_normal_width_mm": 20,
+        "pocket_y_width_mm": 16,
+        "volume_mm3": 223860.00941563843,
+        "formula_mm3": 223860.00941563785,
+        "section_loops": [
+          1,
+          3,
+          1
+        ],
+        "full_visible_edges": [
+          11,
+          24,
+          15
+        ]
       }
     }
   },
-  "mutations_rejected": [
-    [
-      "STEP:length",
-      "('plane, inclined wall or floor mismatch', (80, 110, 0, 70, 26, 26), (0, 0, 1))"
-    ],
-    [
-      "STEP:width",
-      "('plane, inclined wall or floor mismatch', (0, 80, 0, 70, 32, 32), (0, 0, 1))"
-    ],
-    [
-      "STEP:height",
-      "bore diameter, depth, axis"
-    ],
-    [
-      "STEP:step_x",
-      "('plane, inclined wall or floor mismatch', (0, 80, 0, 70, 32, 32), (0, 0, 1))"
-    ],
-    [
-      "STEP:step_height",
-      "('plane, inclined wall or floor mismatch', (80, 110, 0, 70, 26, 26), (0, 0, 1))"
-    ],
-    [
-      "STEP:pocket_x",
-      "('plane, inclined wall or floor mismatch', (36.33974596215562, 53.66025403784438, 27, 43, 9.679491924311229, 19.67949192431123), (0.5, 0, 0.8660254037844386))"
-    ],
-    [
-      "STEP:pocket_y",
-      "('plane, inclined wall or floor mismatch', (36.33974596215562, 53.66025403784438, 27, 43, 9.679491924311229, 19.67949192431123), (0.5, 0, 0.8660254037844386))"
-    ],
-    [
-      "STEP:pocket_width_y",
-      "('plane, inclined wall or floor mismatch', (36.33974596215562, 53.66025403784438, 27, 43, 9.679491924311229, 19.67949192431123), (0.5, 0, 0.8660254037844386))"
-    ],
-    [
-      "STEP:pocket_width_normal",
-      "('plane, inclined wall or floor mismatch', (36.33974596215562, 53.66025403784438, 27, 43, 9.679491924311229, 19.67949192431123), (0.5, 0, 0.8660254037844386))"
-    ],
-    [
-      "STEP:pocket_angle",
-      "('plane, inclined wall or floor mismatch', (36.33974596215562, 53.66025403784438, 27, 43, 9.679491924311229, 19.67949192431123), (0.5, 0, 0.8660254037844386))"
-    ],
-    [
-      "STEP:pocket_depth",
-      "('plane, inclined wall or floor mismatch', (36.33974596215562, 53.66025403784438, 27, 43, 9.679491924311229, 19.67949192431123), (0.5, 0, 0.8660254037844386))"
-    ],
-    [
-      "STEP:bore1_x",
-      "bore diameter, depth, axis"
-    ],
-    [
-      "STEP:bore1_y",
-      "bore diameter, depth, axis"
-    ],
-    [
-      "STEP:bore1_dia",
-      "bore diameter, depth, axis"
-    ],
-    [
-      "STEP:bore1_depth",
-      "bore diameter, depth, axis"
-    ],
-    [
-      "STEP:bore1_chamfer",
-      "bore diameter, depth, axis"
-    ],
-    [
-      "STEP:bore2_x",
-      "bore diameter, depth, axis"
-    ],
-    [
-      "STEP:bore2_y",
-      "bore diameter, depth, axis"
-    ],
-    [
-      "STEP:bore2_dia",
-      "bore diameter, depth, axis"
-    ],
-    [
-      "STEP:bore2_chamfer",
-      "bore diameter, depth, axis"
-    ],
-    [
-      "STEP:bore3_x",
-      "bore diameter, depth, axis"
-    ],
-    [
-      "STEP:bore3_z",
-      "bore diameter, depth, axis"
-    ],
-    [
-      "STEP:bore3_dia",
-      "bore diameter, depth, axis"
-    ],
-    [
-      "STEP:bore3_depth",
-      "bore diameter, depth, axis"
-    ],
-    [
-      "STEP:bore3_chamfer",
-      "bore diameter, depth, axis"
-    ],
-    [
-      "PDF:false_section",
-      "('true projected edge missing', 3)"
-    ],
-    [
-      "PDF:small_section",
-      "designation cap-height"
-    ],
-    [
-      "PDF:step_x",
-      "('text address', (128, 42, 142, 49), '81±0,1', '80±0,1')"
-    ],
-    [
-      "PDF:step_height",
-      "('text address', (284, 93, 292, 107), '27±0,1', '26±0,1')"
-    ],
-    [
-      "PDF:swapped",
-      "('text address', (262, 81, 267, 88), '2', '3')"
-    ],
-    [
-      "PDF:pocket_width_y",
-      "('text address', (166, 249, 174, 263), '17±0,1', '16±0,1')"
-    ],
-    [
-      "PDF:reverse",
-      "('arrow', (45, 256), (0, -1))"
-    ],
-    [
-      "PDF:angle",
-      "('text address', (391, 16, 405, 23), '35°±1°', '30°±1°')"
-    ],
-    [
-      "PDF:depth",
-      "('text address', (420, 50, 432, 64), '21±0,1', '20±0,1')"
-    ],
-    [
-      "PDF:pocket_width_normal",
-      "('text address', (413, 66, 427, 77), '22±0,1', '20±0,1')"
-    ],
-    [
-      "PDF:pocket_ra",
-      "('text address', (497, 112, 519, 119), 'Ra1,6', 'Ra3,2')"
-    ],
-    [
-      "PDF:bore2_dia",
-      "('text address', (508, 221, 524, 228), '⌀11±0,1', '⌀10±0,1')"
-    ],
-    [
-      "PDF:bore3_depth",
-      "('text address', (347, 331, 360, 338), '19±0,1', '18±0,1')"
-    ],
-    [
-      "PDF:detail_scale",
-      "('true projected edge missing', 5)"
-    ],
-    [
-      "PDF:bore1_dia",
-      "('text address', (566, 302, 581, 309), '⌀9±0,1', '⌀8±0,1')"
-    ],
-    [
-      "PDF:chamfer",
-      "('text address', (563, 254, 586, 261), '1±0,1×45°', '0,8±0,1×45°')"
-    ],
-    [
-      "PDF:bore1_depth",
-      "('text address', (486, 288, 494, 302), '11±0,1', '10±0,1')"
-    ],
-    [
-      "PDF:side_address",
-      "('text address', (116.3, 376.3, 167.7, 385.7), 'Z=14', 'Z=13')"
-    ],
-    [
-      "PDF:pocket_address",
-      "('text address', (116.3, 386.3, 167.7, 395.7), 'Y=36', 'Y=35')"
-    ],
-    [
-      "PDF:masked_table",
-      "visible marking"
-    ],
-    [
-      "PDF:fake_org",
-      "graph9 blank"
-    ],
-    [
-      "PDF:fake_divider",
-      "graph9 extra divider"
-    ]
-  ],
-  "volume_deltas_mm3": {
-    "length": 1819.9999999995052,
-    "width": 3339.999999999418,
-    "height": 5521.460183659685,
-    "step_x": 419.99999999947613,
-    "step_height": 2099.999999999447,
-    "pocket_x": -5.529727786779404e-10,
-    "pocket_y": -5.529727786779404e-10,
-    "pocket_width_y": -400.0000000005821,
-    "pocket_width_normal": -320.000000000553,
-    "pocket_angle": -5.820766091346741e-10,
-    "pocket_depth": -320.000000000553,
-    "bore1_x": -5.238689482212067e-10,
-    "bore1_y": -5.529727786779404e-10,
-    "bore1_dia": -134.522997427237,
-    "bore1_depth": -50.26548245799495,
-    "bore1_chamfer": -5.034925826679682,
-    "bore2_x": -5.238689482212067e-10,
-    "bore2_y": -5.529727786779404e-10,
-    "bore2_dia": -528.1802648853045,
-    "bore2_chamfer": -3.9982002510223538,
-    "bore3_x": -5.238689482212067e-10,
-    "bore3_z": -5.238689482212067e-10,
-    "bore3_dia": -184.17586931728874,
-    "bore3_depth": -28.274333882844076,
-    "bore3_chamfer": -2.490235777280759
+  "manufacturing_release_allowed": false,
+  "exact_pdf_repeat": true,
+  "historical_profile_report": {
+    "sha256": "6015dfaa380d05c7210d06f5d93d85e708408c587f04e7d554fe715bbcbfce6c",
+    "pdf_sha256": "269d8a15ba01fa9d0cfacd9ecab3526a6c71388493db218f3a3b0dece8152d5e",
+    "negative_cases_not_relabelled_current": true
   },
-  "pdf_byte_identical": true,
-  "step_semantically_rechecked": true,
   "sha256": {
     "SPURV-0109.step": "8cf2de904034123f86d229c582ca00800d6a464eb749b4d8bad6475bbf672634",
-    "SPURV-0109.pdf": "269d8a15ba01fa9d0cfacd9ecab3526a6c71388493db218f3a3b0dece8152d5e",
+    "SPURV-0109.pdf": "e846de3b35f2abc279266ca51d2a4fda3e7e35e42b7809d63cdde3fe4c6f19c1",
     "requirements.json": "e6cbf0550e95a43c72dafd0b093993afda76014a5461a287a86e5eaed3d18ceb"
   }
 }

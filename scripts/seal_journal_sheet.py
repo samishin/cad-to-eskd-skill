@@ -5,6 +5,7 @@ from tempfile import TemporaryDirectory
 import fitz
 from assembly_sheet import Sheet,U
 from form1_layout import form1,verify_form1
+from early_auxiliary_contract import verify as verify_selected_auxiliary, verify_dimension_move
 from partial_datum_sheet import vertical
 from runout_shaft_sheet import finish
 from z_bracket_sheet import dim,leader
@@ -34,7 +35,7 @@ def draw(path,g,r,defect=""):
     s.line(pt(77,5),pt(77,-5),.24);s.c.setDash()
     def hd(xa,za,xb,zb,y,t):
         dim(s,pt(xa,za),pt(xb,zb),(pt(xa)[0],y),(pt(xb)[0],y),t)
-    for x,y,z,t in ((95,18,13,"95 ±0,10"),(70,28,25,"70 ±0,08"),
+    for x,y,z,t in ((95,18 if defect=="old_layout" else 23,13,"95 ±0,10"),(70,28 if defect=="old_layout" else 30,25,"70 ±0,08"),
                     (57,38,26,"57 ±0,08"),(34,48,20,"34 ±0,05"),(30,58,20,"30 ±0,05")):
         hd(0,19,x,z,y,t)
     for x,d,a,label in ((42,40,1,"⌀40  0/−0,04"),
@@ -88,7 +89,7 @@ def draw(path,g,r,defect=""):
         s.text(231,192+8*k,t,3.55,False)
     s.text(28,278,"Учебный образец. Не для производства.",3.7,False)
     form1(s,designation=r["designation"],name=r["name"],material=r["material"],scale="2:1",
-          page_format="А3",revision=r["revision"],auxiliary=False)
+          page_format="А3",revision=r["revision"],auxiliary=(defect!="auxiliary_missing"))
     s.finish()
 
 def audit(path,g,r):
@@ -99,6 +100,7 @@ def audit(path,g,r):
             page,=a
             verify_form1(page,page_format="А3",designation=r["designation"],name=r["name"],
                          material=r["material"],scale="2:1",revision=r["revision"])
+            verify_selected_auxiliary(page,r["designation"]);verify_dimension_move(page,r["designation"])
             for box,code in (((57,61,151,78),"PDF_ZONE"),((230,185,414,226),"PDF_TT"),
                              ((22,7,410,191),"PDF_VIEWS_AND_DIMENSIONS")):
                 c=fitz.Rect(*(v*U for v in box));m=fitz.Matrix(3,3)

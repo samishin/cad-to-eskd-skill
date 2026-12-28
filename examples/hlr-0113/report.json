@@ -1,298 +1,128 @@
 {
-  "status": "educational_verified_only",
-  "manufacturing_release_allowed": false,
-  "geometry": {
-    "faces": 22,
-    "cylinders": [
-      [
-        16.0,
-        43.0,
-        52.0
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "9ecfa1ebbf10b0b6d7945b612ef58e573b0be43f05b7096d8c52f7b31b473eda",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "fixture_square_end_spindle_fixed_nominal_01",
+    "evidence": {
+      "stamp_graph9_blank": true,
+      "actual_HLR_and_section_samples": [
+        2313,
+        3587,
+        439
       ],
-      [
-        14.0,
-        52.5,
-        55.5
+      "dimension_lines_checked": 14,
+      "unilateral_stacks": [
+        {
+          "nominal": "⌀28h6",
+          "deviation": "(-0,013)",
+          "origin_mm": [
+            31.85,
+            126.782
+          ],
+          "baseline_offset_mm": 0.65,
+          "size_ratio": 0.714
+        }
       ],
-      [
-        20.0,
-        28.0,
-        43.0
+      "actual_letter_size_ratio": 2,
+      "blind_wall_raster_checked": true,
+      "section_loops": [
+        1,
+        2
       ],
-      [
-        16.0,
-        56.0,
-        68.0
-      ],
-      [
-        14.0,
-        1.0,
-        26.5
-      ],
-      [
-        2.5,
-        78.0,
-        90.0
-      ]
-    ],
-    "tori": [
-      [
-        14.5,
-        0.5,
-        0.0,
-        0.0,
-        52.5,
-        52.0,
-        52.5
-      ],
-      [
-        14.5,
-        0.5,
-        0.0,
-        0.0,
-        55.5,
-        55.5,
-        56.0
-      ],
-      [
-        15.5,
-        1.5,
-        0.0,
-        0.0,
-        26.5,
-        26.5,
-        28.0
-      ]
-    ],
-    "cones": [
-      [
-        44.999999999974314,
-        0.0,
-        1.0000000000000002,
-        14.0
-      ],
-      [
-        51.3401917458902,
-        76.0,
-        78.0,
-        2.500000000000625
-      ]
-    ],
-    "square_planar_faces": 4,
-    "volume_mm3": 62332.18717978751,
-    "analytical_volume_mm3": 62332.187179788314
-  },
-  "pdf": {
-    "stamp_graph9_blank": true,
-    "actual_HLR_and_section_samples": [
-      2313,
-      3587,
-      439
-    ],
-    "dimension_lines_checked": 14,
-    "unilateral_stacks": [
-      {
-        "nominal": "⌀28h6",
-        "deviation": "(-0,013)",
-        "origin_mm": [
-          31.85,
-          126.782
+      "geometry": {
+        "faces": 22,
+        "cylinders": [
+          [
+            16.0,
+            43.0,
+            52.0
+          ],
+          [
+            14.0,
+            52.5,
+            55.5
+          ],
+          [
+            20.0,
+            28.0,
+            43.0
+          ],
+          [
+            16.0,
+            56.0,
+            68.0
+          ],
+          [
+            14.0,
+            1.0,
+            26.5
+          ],
+          [
+            2.5,
+            78.0,
+            90.0
+          ]
         ],
-        "baseline_offset_mm": 0.65,
-        "size_ratio": 0.714
+        "tori": [
+          [
+            14.5,
+            0.5,
+            0.0,
+            0.0,
+            52.5,
+            52.0,
+            52.5
+          ],
+          [
+            14.5,
+            0.5,
+            0.0,
+            0.0,
+            55.5,
+            55.5,
+            56.0
+          ],
+          [
+            15.5,
+            1.5,
+            0.0,
+            0.0,
+            26.5,
+            26.5,
+            28.0
+          ]
+        ],
+        "cones": [
+          [
+            44.999999999974314,
+            0.0,
+            1.0000000000000002,
+            14.0
+          ],
+          [
+            51.3401917458902,
+            76.0,
+            78.0,
+            2.500000000000625
+          ]
+        ],
+        "square_planar_faces": 4,
+        "volume_mm3": 62332.18717978751,
+        "analytical_volume_mm3": 62332.187179788314
       }
-    ],
-    "actual_letter_size_ratio": 2,
-    "blind_wall_raster_checked": true,
-    "section_loops": [
-      1,
-      2
-    ]
+    }
   },
-  "mutations_rejected": [
-    [
-      "journal_diameter",
-      "coaxial stages and blind wall"
-    ],
-    [
-      "journal_length",
-      "coaxial stages and blind wall"
-    ],
-    [
-      "transition_radius",
-      "coaxial stages and blind wall"
-    ],
-    [
-      "end_chamfer",
-      "coaxial stages and blind wall"
-    ],
-    [
-      "collar_diameter",
-      "envelope"
-    ],
-    [
-      "collar_length",
-      "coaxial stages and blind wall"
-    ],
-    [
-      "shank_diameter",
-      "coaxial stages and blind wall"
-    ],
-    [
-      "shank_length",
-      "coaxial stages and blind wall"
-    ],
-    [
-      "groove_diameter",
-      "coaxial stages and blind wall"
-    ],
-    [
-      "groove_position",
-      "coaxial stages and blind wall"
-    ],
-    [
-      "groove_width",
-      "coaxial stages and blind wall"
-    ],
-    [
-      "groove_radius",
-      "coaxial stages and blind wall"
-    ],
-    [
-      "square_side",
-      "square phase, width and shoulders"
-    ],
-    [
-      "square_phase",
-      "square phase, width and shoulders"
-    ],
-    [
-      "total_length",
-      "envelope"
-    ],
-    [
-      "bore_diameter",
-      "coaxial stages and blind wall"
-    ],
-    [
-      "bore_depth",
-      "coaxial stages and blind wall"
-    ],
-    [
-      "tip_depth",
-      "conical tip and chamfer"
-    ],
-    [
-      "bore_offset",
-      "axis"
-    ],
-    [
-      "hatch_bore",
-      "square hole hatched"
-    ],
-    [
-      "overall",
-      "('addressed size', (221, 18, 235, 25), '91±0,1', '90±0,1')"
-    ],
-    [
-      "journal_length",
-      "('addressed size', (97, 31, 111, 38), '29±0,1', '28±0,1')"
-    ],
-    [
-      "collar_length",
-      "('addressed size', (183, 31, 197, 38), '16±0,1', '15±0,1')"
-    ],
-    [
-      "shank_length",
-      "('addressed size', (263, 31, 277, 38), '26±0,1', '25±0,1')"
-    ],
-    [
-      "fit",
-      "('addressed size', (27, 116, 34, 140), '⌀28h6(-0,016)', '⌀28h6(-0,013)')"
-    ],
-    [
-      "collar",
-      "('addressed size', (184, 120, 190, 136), '⌀41±0,1', '⌀40±0,1')"
-    ],
-    [
-      "shank",
-      "('addressed size', (299, 118, 305, 138), '⌀33±0,05', '⌀32±0,05')"
-    ],
-    [
-      "groove_position",
-      "('addressed size', (231, 210, 245, 217), '10±0,05', '9±0,05')"
-    ],
-    [
-      "groove_width",
-      "('addressed size', (257, 197, 271, 205), '5±0,05', '4±0,05')"
-    ],
-    [
-      "groove_diameter",
-      "('addressed size', (258, 118, 264, 138), '⌀29±0,05', '⌀28±0,05')"
-    ],
-    [
-      "transition",
-      "('addressed size', (100, 79, 117, 86), 'R2,5±0,1', 'R1,5±0,1')"
-    ],
-    [
-      "groove_radius",
-      "('addressed size', (282, 50, 311, 57), '2скр.R0,8±0,1', '2скр.R0,5±0,1')"
-    ],
-    [
-      "bad_cut_direction",
-      "('arrow', (384, 82), (-1.0, 0.0))"
-    ],
-    [
-      "small_label",
-      "actual letter size ratio"
-    ],
-    [
-      "square",
-      "('addressed size', (485, 158, 505, 165), '□19±0,05', '□18±0,05')"
-    ],
-    [
-      "hole_depth",
-      "('addressed size', (377, 249, 391, 256), '13±0,1', '12±0,1')"
-    ],
-    [
-      "tip_depth",
-      "('addressed size', (350, 336, 362, 344), '3±0,1', '2±0,1')"
-    ],
-    [
-      "hole_diameter",
-      "('addressed size', (414, 285, 420, 303), '⌀6±0,05', '⌀5±0,05')"
-    ],
-    [
-      "blind bore wall mask",
-      "blind bore wall raster"
-    ]
-  ],
-  "volume_deltas_mm3": {
-    "journal_diameter": 371.4143398351953,
-    "journal_length": 116.70086404227186,
-    "transition_radius": 19.4286027684866,
-    "end_chamfer": -18.5898509280305,
-    "collar_diameter": 283.803626344481,
-    "collar_length": 373.05482457519247,
-    "shank_diameter": 318.15694201149745,
-    "shank_length": 192.09908772842027,
-    "groove_diameter": 53.162628652949934,
-    "groove_position": 8.149072527885437e-10,
-    "groove_width": -56.5486677637964,
-    "groove_radius": 4.207835740337032,
-    "square_side": 320.32000000080734,
-    "square_phase": 8.149072527885437e-10,
-    "total_length": 129.60000000083528,
-    "bore_diameter": -30.74048411456897,
-    "bore_depth": -7.853981633161311,
-    "tip_depth": -1.9634954076827853,
-    "bore_offset": 8.149072527885437e-10
+  "manufacturing_release_allowed": false,
+  "exact_pdf_repeat": true,
+  "historical_profile_report": {
+    "sha256": "52ce0863f5c29c835051d9e19af7f78058df71a8c63431dc5ccaf7f439f038ae",
+    "pdf_sha256": "2f4de31f5f67f360208d5b2912e1e3f9f4ab7a582cbe857f537fc69ab415a056",
+    "negative_cases_not_relabelled_current": true
   },
-  "deterministic_pdf": true,
-  "STEP_same_except_FILE_NAME_time": true,
   "sha256": {
     "SPURV-0113.step": "3384590df71e21af2ed7fd00cf5425a33682317ab499cf8df26462fe87f1d110",
-    "SPURV-0113.pdf": "2f4de31f5f67f360208d5b2912e1e3f9f4ab7a582cbe857f537fc69ab415a056",
+    "SPURV-0113.pdf": "9ecfa1ebbf10b0b6d7945b612ef58e573b0be43f05b7096d8c52f7b31b473eda",
     "requirements.json": "65fe3736c496b97f774a675dc7002c143125738104671076bce4f72fb5d2f557"
   }
 }

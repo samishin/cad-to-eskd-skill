@@ -1,0 +1,55 @@
+--- a/scripts/rib_sheet.py
++++ b/scripts/rib_sheet.py
+@@ -120,7 +120,7 @@
+     sheet=Sheet.__new__(Sheet)
+     sheet.c,sheet.w,sheet.h=c,W,H
+     form1(sheet,designation="СПУРВ.0006",name="Кронштейн с ребром",material="",
+-          scale="1:1",page_format="А3",revision=None,auxiliary=False,
++          scale="1:1",page_format="А3",revision=None,auxiliary=True,
+           blank_organization=True)
+     c.showPage();c.save()
+ 
+--- a/scripts/flange_sheet.py
++++ b/scripts/flange_sheet.py
+@@ -118,7 +118,7 @@
+     # ГОСТ Р 2.104-2023, форма 1; организация/масса/версия не подтверждены.
+     form1(s,designation=g["requirements"]["designation"],name="Фланец со ступицей",
+           material=g["requirements"]["material"],scale="1:1",page_format="А3",
+-          revision=None,blank_organization=True,auxiliary=False)
++          revision=None,blank_organization=True,auxiliary=True)
+     s.finish()
+     return w, (p,q,rb_tip,end_tip)
+ 
+--- a/scripts/slot_sheet.py
++++ b/scripts/slot_sheet.py
+@@ -163,7 +163,7 @@
+     s.text(284,232,"Учебный лист. Не для производства.",3.1)
+     form1(s,designation=req["designation"],name=req["title"],
+           material=req["material"],scale="1:1",page_format="А3",
+-          revision=None,blank_organization=True,auxiliary=False,
++          revision=None,blank_organization=True,auxiliary=True,
+           name_size=3.5 if req["designation"]=="СПУРВ.0017" else 4.7)
+     s.finish()
+     return boxes,tips
+--- a/scripts/stepped_section_sheet.py
++++ b/scripts/stepped_section_sheet.py
+@@ -142,7 +142,7 @@
+                    (349,"Учебный лист. Не для производства.")):
+         s.text(408,y,line,3.8,False)
+     form1(s,designation=req["designation"],name="Плита переходная",material=req["material"],
+-          scale="2:1",page_format="А2",revision=req["revision"],auxiliary=False)
++          scale="2:1",page_format="А2",revision=req["revision"],auxiliary=True)
+     s.finish()
+ 
+ 
+--- a/scripts/eccentric_bush_sheet.py
++++ b/scripts/eccentric_bush_sheet.py
+@@ -131,7 +131,7 @@
+     ]
+     for y,t in notes:s.text(217 if y<100 else 233,y,t,3.8,False)
+     form1(s,designation=r["designation"],name=NAME,material=r["material"],scale="2:1",
+-          page_format="А3",revision=r["revision"],auxiliary=False)
++          page_format="А3",revision=r["revision"],auxiliary=True)
+     s.finish()
+ 
+ 

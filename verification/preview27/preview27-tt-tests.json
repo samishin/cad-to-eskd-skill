@@ -1,0 +1,86 @@
+{
+  "positive": 1,
+  "negative": 17,
+  "cli_positive": 1,
+  "cli_negative": 1,
+  "evidence": [
+    {
+      "pdf_sha256": "0c3c3f13ba09cb4127c57bee21b2487f91c23016ebee75dcbd44b696174c5e1f",
+      "columns": 2,
+      "numbered_items": 10,
+      "printed_lines": 11,
+      "physical_reserved_areas_blank": true,
+      "scope": "selected explicit TT layout, not normative acceptance or arbitrary recognition",
+      "manufacturing_release_allowed": false
+    },
+    {
+      "negative": "wrong_number",
+      "rejected": "TT_TEXT_ORDER_OR_AUTHORITY"
+    },
+    {
+      "negative": "changed",
+      "rejected": "TT_TEXT_ORDER_OR_AUTHORITY"
+    },
+    {
+      "negative": "reverse",
+      "rejected": "TT_TEXT_ORDER_OR_AUTHORITY"
+    },
+    {
+      "negative": "drop",
+      "rejected": "TT_TEXT_ORDER_OR_AUTHORITY"
+    },
+    {
+      "negative": "mask",
+      "rejected": "TT_MASKED_LINE"
+    },
+    {
+      "negative": "overflow",
+      "rejected": "TT_TEXT_OUTSIDE_COLUMN"
+    },
+    {
+      "negative": "between",
+      "rejected": "TT_INTERVENING_INK_RESERVED"
+    },
+    {
+      "negative": "reserve",
+      "rejected": "TT_INTERVENING_INK_RESERVED"
+    },
+    {
+      "negative": "gap14",
+      "rejected": "TT_COLUMN_GAP_ORDER"
+    },
+    {
+      "negative": "gap21",
+      "rejected": "TT_COLUMN_GAP_ORDER"
+    },
+    {
+      "negative": "wide",
+      "rejected": "TT_COLUMN_GEOMETRY"
+    },
+    {
+      "negative": "a4",
+      "rejected": "TT_FORMAT"
+    },
+    {
+      "negative": "hash",
+      "rejected": "TT_SOURCE"
+    },
+    {
+      "negative": "wrong_authority",
+      "rejected": "TT_AUTHORITY_NUMBERING"
+    },
+    {
+      "negative": "reorder_cols",
+      "rejected": "TT_COLUMN_GAP_ORDER"
+    },
+    {
+      "negative": "missing_authority",
+      "rejected": "TT_EXPLICIT_AUTHORITY_REQUIRED"
+    },
+    {
+      "negative": "unknown_field",
+      "rejected": "TT_EXPLICIT_AUTHORITY_REQUIRED"
+    }
+  ],
+  "manufacturing_release_allowed": false
+}

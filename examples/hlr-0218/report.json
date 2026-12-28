@@ -1,255 +1,96 @@
 {
-  "status": "pass",
-  "geometry": {
-    "faces": 19,
-    "volume_mm3": 215539.24415332839,
-    "analytic_volume_mm3": 215539.24415332678,
-    "material_void_probes": 276,
-    "planes": 15,
-    "cylinders": 3,
-    "cones": 1,
-    "minimum_nominal_web_between_V_and_U_mm": 15,
-    "drill_tip_depth_mm": 3.6051637141653616
-  },
-  "pdf": {
-    "form1_checked": true,
-    "vector_raster_samples": [
-      836,
-      2390,
-      731,
-      1184,
-      758
-    ],
-    "dimension_count": 18,
-    "roughness_addresses": 5,
-    "cut_trace_addresses": 4,
-    "angle_arc_checked": true,
-    "manufacturing_release_allowed": false,
-    "paper_spacing": [
-      {
-        "id": "overall-L",
-        "against": "contour",
-        "centerline_gap_mm": 50,
-        "minimum_mm": 10.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "U-position",
-        "against": "contour",
-        "centerline_gap_mm": 25,
-        "minimum_mm": 10.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "overall-H",
-        "against": "contour",
-        "centerline_gap_mm": 32,
-        "minimum_mm": 10.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "overall-W",
-        "against": "contour",
-        "centerline_gap_mm": 50,
-        "minimum_mm": 10.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "step",
-        "against": "contour",
-        "centerline_gap_mm": 22,
-        "minimum_mm": 10.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "low-H",
-        "against": "contour",
-        "centerline_gap_mm": 23,
-        "minimum_mm": 10.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "197938c71224d15f5d97ddefc801ef24fcca66ed75e4df0f2cc17a8c0ed9bd71",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "crossed_separate_v_and_round_bottom_groove_stepped_inspection_rail_fixed_nominal_01",
+    "evidence": {
+      "form1_checked": true,
+      "vector_raster_samples": [
+        836,
+        2390,
+        731,
+        1184,
+        758
+      ],
+      "dimension_count": 18,
+      "roughness_addresses": 5,
+      "cut_trace_addresses": 4,
+      "angle_arc_checked": true,
+      "manufacturing_release_allowed": false,
+      "paper_spacing": [
+        {
+          "id": "overall-L",
+          "against": "contour",
+          "centerline_gap_mm": 50,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "U-position",
+          "against": "contour",
+          "centerline_gap_mm": 25,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "overall-H",
+          "against": "contour",
+          "centerline_gap_mm": 32,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "overall-W",
+          "against": "contour",
+          "centerline_gap_mm": 50,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "step",
+          "against": "contour",
+          "centerline_gap_mm": 22,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "low-H",
+          "against": "contour",
+          "centerline_gap_mm": 23,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        }
+      ],
+      "geometry": {
+        "faces": 19,
+        "volume_mm3": 215539.24415332839,
+        "analytic_volume_mm3": 215539.24415332678,
+        "material_void_probes": 276,
+        "planes": 15,
+        "cylinders": 3,
+        "cones": 1,
+        "minimum_nominal_web_between_V_and_U_mm": 15,
+        "drill_tip_depth_mm": 3.6051637141653616
       }
-    ]
-  },
-  "negatives": [
-    {
-      "case": "STEP:length",
-      "reason": "envelope"
-    },
-    {
-      "case": "STEP:width",
-      "reason": "envelope"
-    },
-    {
-      "case": "STEP:high",
-      "reason": "envelope"
-    },
-    {
-      "case": "STEP:low",
-      "reason": "plane bounds and analytical areas"
-    },
-    {
-      "case": "STEP:step",
-      "reason": "plane bounds and analytical areas"
-    },
-    {
-      "case": "STEP:v_center",
-      "reason": "plane bounds and analytical areas"
-    },
-    {
-      "case": "STEP:v_depth",
-      "reason": "plane bounds and analytical areas"
-    },
-    {
-      "case": "STEP:v_angle",
-      "reason": "plane bounds and analytical areas"
-    },
-    {
-      "case": "STEP:u_center",
-      "reason": "plane bounds and analytical areas"
-    },
-    {
-      "case": "STEP:u_radius",
-      "reason": "plane bounds and analytical areas"
-    },
-    {
-      "case": "STEP:u_shift_z",
-      "reason": "plane bounds and analytical areas"
-    },
-    {
-      "case": "STEP:key_y",
-      "reason": "plane bounds and analytical areas"
-    },
-    {
-      "case": "STEP:key_x",
-      "reason": "plane bounds and analytical areas"
-    },
-    {
-      "case": "STEP:key_width",
-      "reason": "plane bounds and analytical areas"
-    },
-    {
-      "case": "STEP:key_depth",
-      "reason": "plane bounds and analytical areas"
-    },
-    {
-      "case": "STEP:key_square",
-      "reason": "plane bounds and analytical areas"
-    },
-    {
-      "case": "STEP:bore_y",
-      "reason": "true orthogonal / independently addressed cylinders"
-    },
-    {
-      "case": "STEP:bore_z",
-      "reason": "true orthogonal / independently addressed cylinders"
-    },
-    {
-      "case": "STEP:bore_d",
-      "reason": "plane bounds and analytical areas"
-    },
-    {
-      "case": "STEP:bore_depth",
-      "reason": "true orthogonal / independently addressed cylinders"
-    },
-    {
-      "case": "STEP:tip_angle",
-      "reason": ""
-    },
-    {
-      "case": "STEP:flat_tip",
-      "reason": "plane bounds and analytical areas"
-    },
-    {
-      "case": "PDF:no_hatch_A",
-      "reason": "('missing hatch', (637, 151))"
-    },
-    {
-      "case": "PDF:no_hatch_B",
-      "reason": "('missing hatch', (660, 348))"
-    },
-    {
-      "case": "PDF:wrong_section_label",
-      "reason": ""
-    },
-    {
-      "case": "PDF:reverse_section",
-      "reason": ""
-    },
-    {
-      "case": "PDF:wrong_length",
-      "reason": "('dimension text', '120±0,2', '121±0,2')"
-    },
-    {
-      "case": "PDF:wrong_u_center",
-      "reason": "('dimension text', '82±0,1', '83±0,1')"
-    },
-    {
-      "case": "PDF:wrong_u_radius",
-      "reason": "('radial/diameter', 'R7±0,1', 'R8±0,1')"
-    },
-    {
-      "case": "PDF:wrong_bore",
-      "reason": "('radial/diameter', '⌀12±0,1', '⌀13±0,1')"
-    },
-    {
-      "case": "PDF:wrong_v_ra",
-      "reason": "('Ra address', (478, 131))"
-    },
-    {
-      "case": "PDF:wrong_key_stop",
-      "reason": "('dimension text', '30±0,1', '31±0,1')"
-    },
-    {
-      "case": "PDF:wrong_key_width",
-      "reason": "('dimension text', '10±0,1', '11±0,1')"
-    },
-    {
-      "case": "PDF:wrong_bore_depth",
-      "reason": "('dimension text', '28±0,1', '29±0,1')"
-    },
-    {
-      "case": "PDF:wrong_bore_ra",
-      "reason": "('Ra address', (580, 149))"
-    },
-    {
-      "case": "PDF:wrong_key_ra",
-      "reason": "('Ra address', (754, 147))"
-    },
-    {
-      "case": "PDF:wrong_key_depth",
-      "reason": ""
-    },
-    {
-      "case": "PDF:wrong_v_depth",
-      "reason": "('dimension text', '10±0,1', '11±0,1')"
-    },
-    {
-      "case": "PDF:wrong_v_angle",
-      "reason": ""
-    },
-    {
-      "case": "PDF:wrong_tip_angle",
-      "reason": "exact TT clauses"
-    },
-    {
-      "case": "PDF:missing_general",
-      "reason": ""
-    },
-    {
-      "case": "PDF:masked_section",
-      "reason": "occluded HLR contour"
     }
-  ],
-  "negative_count": 42,
+  },
+  "manufacturing_release_allowed": false,
   "exact_pdf_repeat": true,
-  "step_sha256": "3c34e275e08b00cf99e2f411bcd347cc8dca5caa962ac25399f12a6fda0fa35a",
-  "pdf_sha256": "dc00fd86a1e8ede8e08ffbfdc27c2f2b76697a4871c56231ffbf3b10ff82a867",
-  "requirements_sha256": "0f0787f8b1e510d06150bcc0bb98e8ed11ca4840b4889f17865ce242fe7b25be",
-  "manufacturing_release_allowed": false
+  "historical_profile_report": {
+    "sha256": "b40b8b63a46dc2a32fe4d956b8911821ae36b1bbadabdb3227ee2646166b913d",
+    "pdf_sha256": "dc00fd86a1e8ede8e08ffbfdc27c2f2b76697a4871c56231ffbf3b10ff82a867",
+    "negative_cases_not_relabelled_current": true
+  },
+  "sha256": {
+    "SPURV-0218.step": "3c34e275e08b00cf99e2f411bcd347cc8dca5caa962ac25399f12a6fda0fa35a",
+    "SPURV-0218.pdf": "197938c71224d15f5d97ddefc801ef24fcca66ed75e4df0f2cc17a8c0ed9bd71",
+    "requirements.json": "0f0787f8b1e510d06150bcc0bb98e8ed11ca4840b4889f17865ce242fe7b25be"
+  }
 }

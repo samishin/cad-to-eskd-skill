@@ -1,0 +1,134 @@
+{
+  "id": "СПУРВ.0225",
+  "pdf_sha256": "9b54b9e0dc2ebc852e18069982a834279698c9c3a82e7ce10bdf6b0e3c9b2301",
+  "profile": "stepped_unequal_keyhole_aperture_tangent_microfillets_enlarged_views",
+  "evidence": {
+    "pdf_sha256": "9b54b9e0dc2ebc852e18069982a834279698c9c3a82e7ce10bdf6b0e3c9b2301",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "stepped_unequal_keyhole_aperture_tangent_microfillets_enlarged_views_fixed_nominal_01",
+    "evidence": {
+      "form1_checked": true,
+      "vector_raster_samples": [
+        600,
+        2328,
+        1200,
+        1024
+      ],
+      "detail_vector_raster_samples": [
+        288,
+        193
+      ],
+      "detail_source_circles_mm": [
+        [
+          145.19937887599698,
+          335.4,
+          7
+        ],
+        [
+          197.8210672311918,
+          334.6,
+          7
+        ]
+      ],
+      "detail_target_scope_mm": [
+        [
+          420,
+          405,
+          35
+        ],
+        [
+          700,
+          405,
+          35
+        ]
+      ],
+      "dimension_lines": 8,
+      "radius_leaders": 5,
+      "hole_table_cells": 12,
+      "roughness_symbol_addresses": 3,
+      "cut_trace_addresses": 4,
+      "full_cut_behind_witnesses": 4,
+      "manufacturing_release_allowed": false,
+      "paper_spacing": [
+        {
+          "id": "overall-L",
+          "against": "contour",
+          "centerline_gap_mm": 22,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "overall-W",
+          "against": "contour",
+          "centerline_gap_mm": 27,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "base-H",
+          "against": "contour",
+          "centerline_gap_mm": 22,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "left-X",
+          "against": "contour",
+          "centerline_gap_mm": 38,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "center-Y",
+          "against": "contour",
+          "centerline_gap_mm": 18,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        }
+      ],
+      "geometry": {
+        "faces": 20,
+        "volume_mm3": 99306.37721284514,
+        "analytic_volume_mm3": 99306.37721284448,
+        "material_void_probes": 196,
+        "planes": 9,
+        "cylinders": 11,
+        "keyhole_areas_mm2": [
+          898.2758630013157,
+          1217.7022973686926
+        ],
+        "tangent_contact_edges": 12,
+        "cut_planes": [
+          {
+            "section": "A",
+            "independent_parts": 2,
+            "areas_mm2": [
+              219.99999999999994,
+              360.0
+            ],
+            "retained_solids": 1
+          },
+          {
+            "section": "B",
+            "independent_parts": 2,
+            "areas_mm2": [
+              340.0,
+              340.0
+            ],
+            "retained_solids": 1
+          }
+        ],
+        "behind_plane_witnesses": 4
+      }
+    }
+  },
+  "proof_sha256": "dd5177e84b332b76635b22a08eb038e1f185230b588d149dd2027f1510c7056b",
+  "render_log_sha256": "5f52ed55db8b6a4c6da586661cbceb407fb122bfececcc45bd48caab223852ba",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

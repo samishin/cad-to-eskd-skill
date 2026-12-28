@@ -1,0 +1,164 @@
+{
+  "pdf_sha256": "53f4e4b33d0bdb01ee49d47de833f68ca4a1645ce60d2f57af07785096cc519c",
+  "step_sha256": "4dcbaf215efcf29d6184dca702dee7a67eb5f649d046424add209e1dc6e5d2b8",
+  "requirements_sha256": "bda006e1745a603dff048dda5614ac2d8b91d74975385c637ebd26dd0c9f08c9",
+  "audit": "recovered_educational_actual_cad_pdf_and_linked_replay",
+  "shape_signature": "civil_inspection_roll_two_disjoint_axial_hardening_zones_interrupted_by_relief_fixed_nominal_02",
+  "evidence": {
+    "geometry": {
+      "solid_count": 1,
+      "volume_mm3": 258289.1816075416,
+      "actual_cylinders": [
+        [
+          0.0,
+          18.0,
+          12.0
+        ],
+        [
+          18.0,
+          56.0,
+          25.0
+        ],
+        [
+          56.0,
+          62.0,
+          22.0
+        ],
+        [
+          62.0,
+          142.0,
+          25.0
+        ],
+        [
+          130.0,
+          160.0,
+          6.0
+        ],
+        [
+          142.0,
+          160.0,
+          15.0
+        ]
+      ],
+      "actual_classification_probes": 1368,
+      "treatment_geometry_intervals": [
+        [
+          "З1",
+          28,
+          56
+        ],
+        [
+          "З1",
+          62,
+          90
+        ],
+        [
+          "З2",
+          106,
+          132
+        ]
+      ],
+      "cut_loops": 1,
+      "remaining_volume_mm3": 129144.59080378056
+    },
+    "pdf": {
+      "native_contour_segments": [
+        1280,
+        1447,
+        445,
+        1280
+      ],
+      "local_contour_segments": 63,
+      "hatch_material": [
+        1725,
+        1725
+      ],
+      "hatch_void": [
+        0,
+        309
+      ],
+      "linear_dimension_count": 10,
+      "diameter_count": 5,
+      "physical_treatment_marks": 6,
+      "physical_treatment_ink_witnesses": 66,
+      "treatment_offset_mm": 0.9,
+      "thickness_mm": 0.38,
+      "treatment_leaders": 3,
+      "TT_rows": 11,
+      "view_arrow": {
+        "tip_mm": [
+          462,
+          125
+        ],
+        "head_mm": 5.199820285373221,
+        "free_shaft_mm": 12.800209214952247,
+        "angle_deg": 17.999558160057223,
+        "raster_stations": 32
+      },
+      "cut_trace_length_mm": 8,
+      "cut_arrow_outer_offset_mm": 2.5,
+      "auxiliary": {
+        "upper_start_mm": 302.0,
+        "lower_start_mm": 444.0,
+        "gap_mm": 22,
+        "actual_cells": 7,
+        "actual_divider_widths_mm": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "field26": {
+          "status": "CHECKED",
+          "paper_mm": [
+            841.0000013563367,
+            594.000177001953
+          ],
+          "bbox_mm": [
+            43.540774705674906,
+            8.38785876168145,
+            66.45116568671332,
+            13.587858973609075
+          ],
+          "dir": [
+            -1.0,
+            0.0
+          ],
+          "text": "СПУРВ.0249",
+          "glyphs": 10
+        }
+      },
+      "manufacturing_release_allowed": false
+    },
+    "auxiliary_gate": {
+      "status": "CHECKED_SELECTED_GRAPH19_26",
+      "paper_mm": [
+        841,
+        594
+      ],
+      "full_designation": "СПУРВ.0249",
+      "graph26_direction": [
+        -1,
+        0
+      ],
+      "field26_width_mode": "paper_06",
+      "register_cells": 7,
+      "register_gap_mm": 22,
+      "ink_glyph_witnesses": 89,
+      "ink_line_witnesses": 351,
+      "pdf_sha256": "53f4e4b33d0bdb01ee49d47de833f68ca4a1645ce60d2f57af07785096cc519c",
+      "manufacturing_release_allowed": false,
+      "complete_normative_review": false,
+      "scope": "selected physical graph19–26 address and visible ink only; not full glyph/manual/normative review"
+    },
+    "exact_pdf_replay": true,
+    "historical_recovered_negative_count": 62,
+    "historical_negative_report_sha256": "686d657de3de2d761ee1467d59752bfedb8503d957aa8ade177d9c8aea14c388",
+    "manufacturing_release_allowed": false
+  },
+  "manufacturing_release_allowed": false,
+  "prebind_verified_linked_assets_not_registry_accepted": false
+}

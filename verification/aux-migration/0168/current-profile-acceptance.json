@@ -1,0 +1,199 @@
+{
+  "id": "СПУРВ.0168",
+  "pdf_sha256": "3cbd62e7c69b544fe986f1d29e82269a30668128ab8e3923243bb92cd29539e0",
+  "profile": "unequal_radius_z_offset_web_slot_open_notch",
+  "evidence": {
+    "pdf_sha256": "3cbd62e7c69b544fe986f1d29e82269a30668128ab8e3923243bb92cd29539e0",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "unequal_radius_z_offset_web_slot_open_notch_fixed_nominal_01",
+    "evidence": {
+      "true_HLR_samples": [
+        1376,
+        1585,
+        608,
+        530,
+        1109,
+        544,
+        530
+      ],
+      "leader_addresses": 7,
+      "sweep_arcs": [
+        44.99986056105744,
+        44.99969850622048
+      ],
+      "table_cells": 25,
+      "actual_heading_outline_heights_mm": [
+        [
+          "А-А",
+          7.01390740348854
+        ],
+        [
+          "Б-Б",
+          6.9768213101455725
+        ],
+        [
+          "А",
+          7.01390740348854
+        ],
+        [
+          "А",
+          7.01390740348854
+        ],
+        [
+          "Б",
+          6.9768213101455725
+        ],
+        [
+          "Б",
+          6.9768213101455725
+        ],
+        [
+          "Г",
+          7.004635880152798
+        ],
+        [
+          "Г",
+          7.004635880152798
+        ]
+      ],
+      "dimension_cap_mm": 3.5,
+      "centre_crosses": 3,
+      "bend_arc_station_count": 40,
+      "max_paper_curve_deviation_mm": 0.0011345797454396583,
+      "roughness_witness": {
+        "result": "pass",
+        "main_scale": 1.5,
+        "bracket_scale": 1,
+        "parameter": "Ra 6,3"
+      },
+      "stamp": {
+        "format": "А2",
+        "page_mm": [
+          594.0,
+          420.0
+        ],
+        "frame_margins_mm": [
+          20,
+          5,
+          5,
+          5
+        ],
+        "form1_mm": [
+          185,
+          55
+        ],
+        "fields_checked": [
+          "1",
+          "2",
+          "3",
+          "5",
+          "6",
+          "8",
+          "10",
+          "35"
+        ],
+        "approval_checked": false,
+        "mass": {
+          "source": "calculated",
+          "display": "0,176",
+          "mass_kg": "0.176144056036050",
+          "approval_checked": false
+        }
+      },
+      "geometry": {
+        "faces": 24,
+        "bends": [
+          [
+            3.0,
+            28.0,
+            5.5,
+            45.0,
+            100.0,
+            235.61944901909993
+          ],
+          [
+            5.5,
+            28.0,
+            5.5,
+            45.0,
+            100.0,
+            431.9689898683499
+          ],
+          [
+            7.5,
+            59.466251762801,
+            22.117009357884,
+            45.0,
+            100.0,
+            589.0486225477501
+          ],
+          [
+            5.0,
+            59.466251762801,
+            22.117009357884,
+            44.99999999999191,
+            100.0,
+            392.6990816984998
+          ]
+        ],
+        "normal_pad_holes": [
+          [
+            3.0,
+            18.0,
+            13.0,
+            4.440892098500626e-16,
+            2.5,
+            47.12388980384999
+          ],
+          [
+            4.0,
+            76.0,
+            70.466251762801,
+            27.117009357884,
+            29.617009357884,
+            62.8318530718
+          ]
+        ],
+        "normal_web_slot_caps": [
+          [
+            2.5,
+            46.5,
+            23.999999999999808,
+            19.63495408494453
+          ],
+          [
+            2.5,
+            57.5,
+            23.999999999999808,
+            19.63495408493897
+          ]
+        ],
+        "open_notch_planes": [
+          [
+            10.000000000000036,
+            30.00000000000223
+          ],
+          [
+            18.000000000000206,
+            30.000000000002228
+          ]
+        ],
+        "bend_wall_stations": 30,
+        "web_wall_stations": 12,
+        "pad_stations": 12,
+        "volume_mm3": 22438.73325285284,
+        "independent_formula_mm3": 22438.7332528566,
+        "default_volume_mm3": 22438.733252852624,
+        "occt_relative_error_estimate": 8.235838614659635e-16,
+        "section_loops": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  "proof_sha256": "962f58f4cb6e8b18c1de3435229f04acbf7a4898bfe1b76c8ce6777fecd19e10",
+  "render_log_sha256": "d2b29ff7b39a9bb2613044bd962a3e400690bab8b2ff4541395fd357553496f1",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

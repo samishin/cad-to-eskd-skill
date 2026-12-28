@@ -1,169 +1,57 @@
 {
-  "status": "educational_verified_only",
-  "manufacturing_release_allowed": false,
-  "geometry": {
-    "planes": 7,
-    "volume_mm3": 92666.66666666666,
-    "orthogonal_face_dot": 0.0,
-    "ridge_length_mm": 48.98979485566356,
-    "surface_probe_pairs": 30,
-    "actual_cut_loop_vertices": 5,
-    "nominal_datum_not_modelled_as_groove": true
-  },
-  "pdf": {
-    "HLR_segments": [
-      5,
-      7,
-      7,
-      7
-    ],
-    "addressed_dimensions": 7,
-    "actual_oblique_cut": true,
-    "datum_h_mm": 3.5,
-    "datum_apex_deg": 60,
-    "datum_frames_mm": 7,
-    "GD_T_frame_height_mm": 7,
-    "TED_values": [
-      12,
-      24,
-      45
-    ],
-    "hatch_samples": [
-      285,
-      690
-    ],
-    "hatch_black_ratios": [
-      0.028070175438596492,
-      1.0
-    ],
-    "manufacturing_release_allowed": false,
-    "glyph_ink_audit": {
-      "pdf_sha256": "827e11b383fc9af18b3347240b5336b1a37699767b0aa4d2edc7e7d9f84e7fcf",
-      "scope": "source-separated flat vector page; candidate intersections require contextual review",
-      "state": "NO_SELECTED_INK_OVERLAP",
-      "dpi": 600,
-      "all_text_runs": 57,
-      "findings": [],
-      "manufacturing_release_allowed": false
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "3cd5f5eded71b8b2b97c1007d11d88f9e620c594d45fdb59285a21589b545eb2",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "civil_measurement_support_limited_planar_datum_two_orthogonal_sloping_planar_faces_fixed_nominal_01",
+    "evidence": {
+      "HLR_segments": [
+        5,
+        7,
+        7,
+        7
+      ],
+      "addressed_dimensions": 7,
+      "actual_oblique_cut": true,
+      "datum_h_mm": 3.5,
+      "datum_apex_deg": 60,
+      "datum_frames_mm": 7,
+      "GD_T_frame_height_mm": 7,
+      "TED_values": [
+        12,
+        24,
+        45
+      ],
+      "hatch_samples": [
+        285,
+        690
+      ],
+      "hatch_black_ratios": [
+        0.028070175438596492,
+        1.0
+      ],
+      "manufacturing_release_allowed": false,
+      "geometry": {
+        "planes": 7,
+        "volume_mm3": 92666.66666666666,
+        "orthogonal_face_dot": 0.0,
+        "ridge_length_mm": 48.98979485566356,
+        "surface_probe_pairs": 30,
+        "actual_cut_loop_vertices": 5,
+        "nominal_datum_not_modelled_as_groove": true
+      }
     }
   },
-  "mutations_rejected": [
-    [
-      "length",
-      "bounds"
-    ],
-    [
-      "width",
-      "bounds"
-    ],
-    [
-      "F1_shift",
-      "bounds"
-    ],
-    [
-      "F2_shift",
-      "bounds"
-    ],
-    [
-      "F2_tilt",
-      "bounds"
-    ],
-    [
-      "mirror",
-      "('physical plane identity', (0, -1, 0), 0, 2850)"
-    ],
-    [
-      "false_datum_geometry",
-      "one solid seven planes"
-    ],
-    [
-      "no_hatch",
-      "('actual hatch material/void', [285, 690], [0.028070175438596492, 0.0])"
-    ],
-    [
-      "missing_cut_mark",
-      "oblique section trace"
-    ],
-    [
-      "reverse_cut",
-      "('arrow address/direction', (86.46446609406726, 276.4644660940673), (-0.7071067811865475, 0.7071067811865475))"
-    ],
-    [
-      "wrong_length",
-      "('text/address', '50±0,1', (140, 242.5))"
-    ],
-    [
-      "missing_limited_dash",
-      "restricted datum stroke"
-    ],
-    [
-      "thin_dash",
-      "restricted datum stroke"
-    ],
-    [
-      "bad_A_tip",
-      "datum actual equilateral base, apex and height"
-    ],
-    [
-      "bad_A_gap",
-      "datum stem apex frame address"
-    ],
-    [
-      "wrong_A",
-      "('text/address', 'А', (119.0, 206.9))"
-    ],
-    [
-      "small_datum",
-      "datum actual equilateral base, apex and height"
-    ],
-    [
-      "wrong_ted",
-      "('text/address', '12', (102, 228.9))"
-    ],
-    [
-      "unboxed_TED",
-      "TED frame missing"
-    ],
-    [
-      "wrong_angle",
-      "('text/address', '45°', (211.8, 119.03))"
-    ],
-    [
-      "angle_unboxed",
-      "rotated angle theoretical frame"
-    ],
-    [
-      "bad_B_tip",
-      "datum actual equilateral base, apex and height"
-    ],
-    [
-      "swap_gdt",
-      "('text/address', 'А', (201.5, 57.35))"
-    ],
-    [
-      "bad_arrow",
-      "GD&T actual addressed normal leader"
-    ],
-    [
-      "wrong_ra",
-      "Ra text address"
-    ],
-    [
-      "wrong_extent",
-      "('TT/general roughness', '    по всей ширине детали.')"
-    ],
-    [
-      "datum_A_masked",
-      "actual datum interior ink"
-    ],
-    [
-      "datum_B_masked",
-      "actual datum interior ink"
-    ]
-  ],
+  "manufacturing_release_allowed": false,
+  "exact_pdf_repeat": true,
+  "historical_profile_report": {
+    "sha256": "0c5601b5d5dffa354ff66a1110b7d0bf8022be1436ec4e17d5f8dd5726060c15",
+    "pdf_sha256": "827e11b383fc9af18b3347240b5336b1a37699767b0aa4d2edc7e7d9f84e7fcf",
+    "negative_cases_not_relabelled_current": true
+  },
   "sha256": {
     "SPURV-0243.step": "f3b22e03873fb6cd2f46667ca1ab0c6f630580b4bc95206bcdf975b4879d4ed5",
-    "SPURV-0243.pdf": "827e11b383fc9af18b3347240b5336b1a37699767b0aa4d2edc7e7d9f84e7fcf",
+    "SPURV-0243.pdf": "3cd5f5eded71b8b2b97c1007d11d88f9e620c594d45fdb59285a21589b545eb2",
     "requirements.json": "f2c9b4e120f8e56b32b9f7efe163979565339516471cdc8e18759fa6b21ca42b"
   }
 }

@@ -1,0 +1,49 @@
+import os,sys,time,json,traceback
+from pathlib import Path
+import FreeCAD as App, FreeCADGui as Gui, TechDrawGui
+p=Path(__file__).resolve().parent
+b=p.parents[1]/'recovery/preview25-exact'
+sys.path.insert(0,str(p))
+from annotations import add_text,field_size
+try:
+    from PySide import QtCore
+except ImportError:
+    from PySide2 import QtCore
+locale=QtCore.QLocale(QtCore.QLocale.Russian,QtCore.QLocale.Russia)
+locale.setNumberOptions(QtCore.QLocale.OmitGroupSeparator)
+QtCore.QLocale.setDefault(locale)
+def pump(n=25):
+    for _ in range(n):Gui.updateGui();time.sleep(.03)
+def open_doc(path):
+    doc=App.openDocument(str(path));doc.recompute();doc.DraftPage.ViewObject.show();pump();doc.recompute()
+    assert doc.ShaftFront.getVisibleEdges()
+    return doc
+def export(doc,file):
+    doc.recompute();pump();TechDrawGui.exportPageAsPdf(doc.DraftPage,str(p/file));assert (p/file).stat().st_size>500
+def save_shape(doc,fn):
+    doc.ImportedSolid.Shape.exportBrep(str(p/fn))
+try:
+    doc=open_doc(b/'examples/demo-pair/shaft/drawing.FCStd')
+    r=json.loads((b/'examples/demo-pair/shaft/report.json').read_text())
+    fields=r['sheet']['fields']
+    oldnames=[o.Name for o in doc.Objects];dims={d['name']:doc.getObject(d['name']).getRawValue() for d in r['shaft']['native_dimensions']}
+    save_shape(doc,'before.brep');export(doc,'native-baseline.pdf')
+    doc.DraftTemplate.Template=str(p/'a4-shaft-form1.svg')
+    ann=add_text(doc,doc.DraftPage,'FieldDesignation26',fields['designation'],55,285,field_size(fields['designation'],65,4),'Обозначение (графа 26)')
+    ann.Rotation=180
+    doc.recompute();pump();doc.saveAs(str(p/'drawing-field26.FCStd'))
+    save_shape(doc,'after.brep');export(doc,'drawing-field26.pdf');export(doc,'repeated.pdf')
+    assert all(abs(doc.getObject(k).getRawValue()-v)<1e-6 for k,v in dims.items())
+    assert [o.Name for o in doc.Objects if o.Name!='FieldDesignation26']==oldnames
+    ann.Text=['СПУРВ.9999'];export(doc,'wrong.pdf')
+    ann.Text=[''];export(doc,'empty.pdf')
+    ann.Text=[fields['designation']];ann.Rotation=0;export(doc,'wrong-rotation.pdf')
+    App.closeDocument(doc.Name)
+    doc=open_doc(p/'drawing-field26.FCStd');export(doc,'reopened.pdf')
+    assert all(abs(doc.getObject(k).getRawValue()-v)<1e-6 for k,v in dims.items())
+    save_shape(doc,'reopened.brep')
+    (p/'native-meta.json').write_text(json.dumps({'dimensions':dims,'field':fields['designation'],'rotation':doc.FieldDesignation26.Rotation.Value,'objects':oldnames},ensure_ascii=False,indent=2))
+    print('NATIVE_ACTUAL_SUCCESS',flush=True)
+    os._exit(0)
+except Exception as e:
+    traceback.print_exc();os._exit(1)

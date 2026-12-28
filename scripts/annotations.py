@@ -77,3 +77,7 @@ def add_shaft_form_text(doc,page,fields):
         ("material","Material","Материал",120,284.5,3,64),
         ("scale","Scale","Масштаб",196,264.5,2.8,15)):
         add_text(doc,page,"Field"+name,fields[key],x,297-top,field_size(fields[key],width,size),label)
+
+    # Графа 26 формы 1: обозначение из подтверждённой графы 2, поворот 180°.
+    duplicate = add_text(doc,page,"FieldDesignation26",fields["designation"],55,285,field_size(fields["designation"],65,4),"Обозначение (графа 26)")
+    duplicate.Rotation = 180

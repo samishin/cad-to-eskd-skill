@@ -1,0 +1,18 @@
+{
+  "designation":"СПУРВ.0252",
+  "name":"Диск измерительный учебный",
+  "revision":"02",
+  "material":"",
+  "release":"educational_only",
+  "manufacturing_release_allowed":false,
+  "step_stage":"before_coating",
+  "geometry":{"outer_d_mm":80,"thickness_mm":16,"flat_x_mm":30,"through_d_mm":16,"rear_counterbore_d_mm":26,"rear_counterbore_depth_mm":3,"front_chamfer_mm":0.5,"front_chamfer_angle_deg":45},
+  "tolerances":{"outer_d_pm_mm":0.1,"thickness_pm_mm":0.1,"flat_x_pm_mm":0.1,"through_d_pm_mm":0.05,"counterbore_d_pm_mm":0.1,"counterbore_depth_pm_mm":0.1,"chamfer_pm_mm":0.1,"chamfer_angle_pm_deg":1,"coating_boundary_pm_mm":0.2,"coating_boundary_angle_pm_deg":1},
+  "coatings":{
+    "А":{"surface":"front z16 plane","code":"Нб15","material_kind":"bright nickel","minimum_thickness_um":15,"maximum_thickness_um":null,"standard":"ГОСТ 9.306-85","region":{"inner_r_mm":14,"outer_r_mm":31,"theta_start_deg":40,"theta_end_deg":320,"mask_wedge_towards_flat":true}},
+    "Б":{"surface":"rear z0 plane","code":"Ц9","material_kind":"zinc","minimum_thickness_um":9,"maximum_thickness_um":null,"standard":"ГОСТ 9.306-85","region":{"x_min_mm":-27,"x_max_mm":-15,"y_min_mm":-12,"y_max_mm":16,"mask_center_mm":[-21,2],"mask_d_mm":6}},
+    "others":"no coating","source":"author educational requirements, not inferred from geometry"
+  },
+  "roughness":{"stage":"before_coating","front_Ra_um":3.2,"rear_Ra_um":1.6,"others_Ra_um":6.3},
+  "unknown":["substrate material","mass","coating feedstock grade","process","coating thickness maximum","post-coating part dimensions and Ra","function and loads","organization","signatures"]
+}

@@ -1,0 +1,249 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 32,
+    "cylinders": [
+      [
+        3.0,
+        97.0,
+        51.0,
+        0.0,
+        12.0,
+        1.5707963267949998
+      ],
+      [
+        3.0,
+        97.0,
+        43.0,
+        0.0,
+        12.0,
+        1.5707963267949996
+      ],
+      [
+        3.0,
+        9.0,
+        7.0,
+        0.0,
+        18.0,
+        6.28318530718
+      ],
+      [
+        3.25,
+        88.0,
+        7.0,
+        0.0,
+        10.0,
+        6.283185307179998
+      ],
+      [
+        2.0,
+        65.0,
+        17.0,
+        0.0,
+        12.0,
+        1.5707963267950003
+      ],
+      [
+        2.0,
+        17.0,
+        17.0,
+        0.0,
+        20.0,
+        1.5707963267949996
+      ],
+      [
+        2.0,
+        65.0,
+        25.0,
+        0.0,
+        12.0,
+        1.5707963267950003
+      ],
+      [
+        2.0,
+        17.0,
+        41.0,
+        0.0,
+        20.0,
+        1.570796326795
+      ],
+      [
+        2.0,
+        34.0,
+        29.0,
+        0.0,
+        20.0,
+        1.5707963267949996
+      ],
+      [
+        2.0,
+        30.0,
+        41.0,
+        0.0,
+        20.0,
+        1.570796326795
+      ],
+      [
+        5.5,
+        88.0,
+        7.0,
+        10.0,
+        12.0,
+        6.28318530718
+      ]
+    ],
+    "cones": [
+      [
+        44.999999999974314,
+        9.0,
+        7.0,
+        14.99999999999731,
+        18.0,
+        20.0,
+        4.0,
+        14.0
+      ]
+    ],
+    "section_loop_counts": [
+      3,
+      2
+    ],
+    "volume_mm3": 82151.83161740004
+  },
+  "pdf": {
+    "HLR_section_detail_sample_counts": [
+      2289,
+      766,
+      1100,
+      1067,
+      810,
+      482,
+      627
+    ],
+    "table_cells": 12,
+    "checked_crosses": 2,
+    "checked_dim_lines": 10,
+    "checked_feature_leaders": 7,
+    "distinct_material_and_void_hatching": true
+  },
+  "mutations_rejected": [
+    [
+      "step_shift",
+      "step plateau thickness/address"
+    ],
+    [
+      "window_shift",
+      "cylindrical radii / physical addresses and depths"
+    ],
+    [
+      "window_shift_y",
+      "cylindrical radii / physical addresses and depths"
+    ],
+    [
+      "window_leg",
+      "cylindrical radii / physical addresses and depths"
+    ],
+    [
+      "window_radius",
+      "cylindrical radii / physical addresses and depths"
+    ],
+    [
+      "recess_shift",
+      "cylindrical radii / physical addresses and depths"
+    ],
+    [
+      "recess_depth",
+      "cylindrical radii / physical addresses and depths"
+    ],
+    [
+      "hole_shift",
+      "cylindrical radii / physical addresses and depths"
+    ],
+    [
+      "counterbore_depth",
+      "cylindrical radii / physical addresses and depths"
+    ],
+    [
+      "countersink_angle",
+      "cylindrical radii / physical addresses and depths"
+    ],
+    [
+      "B_section_only",
+      "('true HLR/section/detail missing or shifted', 3)"
+    ],
+    [
+      "ref",
+      "['Б-Б']"
+    ],
+    [
+      "wrong_trace",
+      "('arrow', (54, 251), (0, -1))"
+    ],
+    [
+      "wrong_cone",
+      "['90°±1°']"
+    ],
+    [
+      "wrong_ra",
+      "Ra address on L window wall"
+    ],
+    [
+      "wrong_table",
+      "('table', 2, 1)"
+    ],
+    [
+      "window_size",
+      "['52±0,1']"
+    ],
+    [
+      "detail_wrong_scale",
+      "('true HLR/section/detail missing or shifted', 6)"
+    ],
+    [
+      "old_detail_letter",
+      "['В(2,5:1)']"
+    ],
+    [
+      "lost_mm",
+      "requirements placement/units"
+    ],
+    [
+      "old_tt_heading",
+      "requirements placement/units"
+    ],
+    [
+      "general_unscaled",
+      "roughness short leg"
+    ],
+    [
+      "bracket_oversized",
+      "roughness short leg"
+    ],
+    [
+      "general_wrong_value",
+      "roughness parameter text"
+    ],
+    [
+      "detail lower arm boundary masked",
+      "raster contour"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "step_shift": 199.9999999999418,
+    "window_shift": 28.799999999959255,
+    "window_shift_y": -5.820766091346741e-11,
+    "window_leg": -128.0000000000582,
+    "window_radius": 11.536994735681219,
+    "recess_shift": -4.3655745685100555e-11,
+    "recess_depth": -84.00000000007276,
+    "hole_shift": -1.4551915228366852e-11,
+    "counterbore_depth": -18.55503161030356,
+    "countersink_angle": 7.413756777546951
+  },
+  "sha256": {
+    "SPURV-0077.step": "623c70d7116412403f948f0fa0223d29b140d2d97f705e29b533598842a22ddc",
+    "SPURV-0077.pdf": "b1a19d6d7249b78e52d876744fc1488aa155faf094436694f351741fa21cfd18",
+    "requirements.json": "7b2ed2d3fd39133f294048a753e6c3dedae0b854a126211c2f0fbebf14b06aae"
+  }
+}

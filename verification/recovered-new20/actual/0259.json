@@ -1,0 +1,143 @@
+{
+  "pdf_sha256": "cddd401371eae146bcd948d3897861d8d17f226f70b1173442429d2c55ebdf2f",
+  "step_sha256": "7f3baef8f8bab73bf2c2f2344978ec3dac8993fbdb8eafb642ae04170dec22ce",
+  "requirements_sha256": "7a3b0b8f21d58d05c48eea30d3f71f4c16c0abf2ea7afd7621c5fac2c29ae879",
+  "audit": "recovered_educational_actual_cad_pdf_and_linked_replay",
+  "shape_signature": "civil_split_adjustment_nut_open_longitudinal_slot_two_offset_mounting_ears_internal_thread_fixed_nominal_02",
+  "evidence": {
+    "geometry": {
+      "volume_mm3": 23109.0693983686,
+      "analytic_volume_mm3": 23109.06939836913,
+      "cylinder_addresses": [
+        [
+          35.0,
+          -8.0,
+          3.0,
+          263.89378290156
+        ],
+        [
+          0.0,
+          0.0,
+          10.9175,
+          904.0354107713481
+        ],
+        [
+          0.0,
+          0.0,
+          24.0,
+          1725.95134191312
+        ],
+        [
+          30.0,
+          7.0,
+          3.0,
+          263.89378290156
+        ]
+      ],
+      "probe_pairs": 48,
+      "section_loops": [
+        2,
+        3
+      ]
+    },
+    "pdf": {
+      "actual_HLR_segments": [
+        1136,
+        228,
+        364,
+        1136
+      ],
+      "thread_gap_paper_mm": 1.0824999999999996,
+      "thread_arc_degrees": 270,
+      "hatch": [
+        {
+          "actual": [
+            0,
+            208
+          ],
+          "samples": [
+            168,
+            208
+          ]
+        },
+        {
+          "actual": [
+            0,
+            128
+          ],
+          "samples": [
+            200,
+            128
+          ]
+        }
+      ],
+      "auxiliary": {
+        "checked_cells": 7,
+        "upper_mm": [
+          5.000002373589382,
+          125.00000237358938
+        ],
+        "lower_mm": [
+          147.00000237358938,
+          292.0000023735894
+        ],
+        "gap_mm": 22,
+        "field26": {
+          "status": "CHECKED",
+          "paper_mm": [
+            419.99994506835935,
+            297.0000023735894
+          ],
+          "bbox_mm": [
+            43.587283494737406,
+            8.387664975060357,
+            66.40927547878688,
+            13.587665186987982
+          ],
+          "dir": [
+            -1.0,
+            0.0
+          ],
+          "text": "СПУРВ.0259",
+          "glyphs": 10
+        },
+        "graphics_collision": false
+      },
+      "glyph": {
+        "pdf_sha256": "cddd401371eae146bcd948d3897861d8d17f226f70b1173442429d2c55ebdf2f",
+        "scope": "source-separated flat vector page; candidate intersections require contextual review",
+        "state": "NO_SELECTED_INK_OVERLAP",
+        "dpi": 600,
+        "all_text_runs": 61,
+        "findings": [],
+        "manufacturing_release_allowed": false
+      }
+    },
+    "auxiliary_gate": {
+      "status": "CHECKED_SELECTED_GRAPH19_26",
+      "paper_mm": [
+        420,
+        297
+      ],
+      "full_designation": "СПУРВ.0259",
+      "graph26_direction": [
+        -1,
+        0
+      ],
+      "register_cells": 7,
+      "register_gap_mm": 22,
+      "ink_glyph_witnesses": 89,
+      "ink_line_witnesses": 351,
+      "pdf_sha256": "cddd401371eae146bcd948d3897861d8d17f226f70b1173442429d2c55ebdf2f",
+      "manufacturing_release_allowed": false,
+      "complete_normative_review": false,
+      "scope": "selected physical graph19–26 address and visible ink only; not full glyph/manual/normative review"
+    },
+    "exact_pdf_replay": true,
+    "historical_recovered_negative_count": 29,
+    "historical_negative_report_sha256": "b9608b35475b54754be646eedb49036f3ff5f6999934b17c3938bc367b8bbe1f",
+    "manufacturing_release_allowed": false
+  },
+  "manufacturing_release_allowed": false,
+  "prebind_verified_linked_assets_not_registry_accepted": false
+}

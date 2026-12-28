@@ -1,0 +1,177 @@
+{
+  "id": "СПУРВ.0165",
+  "pdf_sha256": "b94888383c890fef4b477adad8978f41a793921a1bfd8fa253f023afb3f5fdb1",
+  "profile": "shaped_locking_washer_D_profile_asymmetric_ears_radial_notch_stepped_pad",
+  "evidence": {
+    "pdf_sha256": "b94888383c890fef4b477adad8978f41a793921a1bfd8fa253f023afb3f5fdb1",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "shaped_locking_washer_D_profile_asymmetric_ears_radial_notch_stepped_pad_fixed_nominal_01",
+    "evidence": {
+      "actual_HLR_segments": [
+        623,
+        1329,
+        294,
+        328
+      ],
+      "full_sections": 2,
+      "hatch_solid_ink": [
+        0.08333333333333333,
+        0.13194444444444445,
+        0.09722222222222222,
+        0.0625
+      ],
+      "hatch_void_ink": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "table_rows": 5,
+      "dimension_lines": 3,
+      "diameter_leader": true,
+      "cap_heights_mm": {
+        "А-А (2:1)": [
+          [
+            7.013907403488539,
+            7.013907403488539
+          ]
+        ],
+        "Б-Б (2:1)": [
+          [
+            6.9768213101455725,
+            6.9768213101455725
+          ]
+        ],
+        "68*": [
+          [
+            3.5000000592424634,
+            3.5023179400763986
+          ]
+        ],
+        "8±0,1": [
+          [
+            3.5023179400763986,
+            3.5000000592424634,
+            3.4884106550727862
+          ]
+        ],
+        "6±0,1": [
+          [
+            3.5000000592424634,
+            3.5000000592424634,
+            3.4884106550727862
+          ]
+        ],
+        "⌀54±0,1": [
+          [
+            3.5000000592424634,
+            3.5046358209103343,
+            3.5000000592424634,
+            3.4884106550727862
+          ]
+        ],
+        "R12,5±0,1": [
+          [
+            3.4884106550727862,
+            3.5000000592424634,
+            3.5000000592424634,
+            3.5000000592424634,
+            3.4884106550727862
+          ]
+        ]
+      },
+      "general_roughness": {
+        "result": "pass",
+        "main_scale": 1.5,
+        "bracket_scale": 1,
+        "parameter": "Ra 6,3"
+      },
+      "release_allowed": false,
+      "geometry": {
+        "faces": 20,
+        "cylinder_addresses": [
+          [
+            27.0,
+            0.0,
+            0.0,
+            0.0,
+            8.0,
+            333.993456859032
+          ],
+          [
+            3.0,
+            -7.524443153165,
+            -20.67323765729,
+            0.0,
+            8.0,
+            75.39822368616004
+          ],
+          [
+            27.0,
+            0.0,
+            0.0,
+            0.0,
+            8.0,
+            393.5026756448641
+          ],
+          [
+            27.0,
+            0.0,
+            0.0,
+            0.0,
+            8.0,
+            398.6043322682881
+          ],
+          [
+            12.5,
+            0.0,
+            0.0,
+            0.0,
+            8.0,
+            474.9197291456001
+          ],
+          [
+            3.0,
+            34.0,
+            0.0,
+            0.0,
+            6.0,
+            113.09733552923998
+          ],
+          [
+            7.0,
+            34.0,
+            0.0,
+            0.0,
+            6.0,
+            131.946891450738
+          ],
+          [
+            2.0,
+            -20.56920350996,
+            24.513422179807,
+            0.0,
+            8.0,
+            100.53096491488
+          ]
+        ],
+        "planar_face_count": 12,
+        "independent_ear2_circle_intersection_radial_mm": 26.64959819362116,
+        "independent_ear2_circle_intersection_halfwidth_mm": 4.335771686625549,
+        "independent_planar_areas_mm2": {
+          "ear1_added": 179.2473418467763,
+          "ear2_added": 66.56408624858045,
+          "notch": 43.80321358570918,
+          "D": 449.10312047302716,
+          "base": 2002.2854340069123,
+          "pad": 118.69468613064178
+        },
+        "analytic_volume_mm3": 15780.894099794015,
+        "adaptive_BRep_volume_mm3": 15780.89409979591
+      }
+    }
+  },
+  "proof_sha256": "460fc83999f3db28b200bd6372ed507b99a6e16287baeb59dcb8b922aa1413a6",
+  "render_log_sha256": "c76d070fc0169f4f2af656a237ab4a20736cfb407cd433b09fec4b1b64511f54",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

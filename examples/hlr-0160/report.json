@@ -1,548 +1,368 @@
 {
-  "status": "educational_verified_only",
-  "manufacturing_release_allowed": false,
-  "geometry": {
-    "faces": 19,
-    "bends": [
-      [
-        6.0,
-        -70.0,
-        -4.0,
-        90.0000000000059,
-        100.0,
-        942.4777960769998
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "3fb1922b9ff1800997194890c6d9eb98b643875806804a9e2556ed7baf358a44",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "serial_open_return_hem_cover_fixed_nominal_01",
+    "evidence": {
+      "true_HLR_samples": [
+        925,
+        914,
+        763,
+        769,
+        838,
+        699,
+        705
       ],
-      [
-        4.5,
-        -71.5,
-        -24.0,
-        180.00000000001185,
-        100.0,
-        1413.7166941155006
+      "leader_addresses": 5,
+      "sweep_arcs": [
+        89.99986093583516,
+        180.0000856601684
       ],
-      [
-        2.5,
-        -71.5,
-        -24.0,
-        180.00000000001185,
-        100.0,
-        785.3981633975001
+      "table_cells": 15,
+      "actual_heading_outline_heights_mm": [
+        [
+          "А-А",
+          7.01390740348854
+        ],
+        [
+          "Б-Б",
+          6.9768213101455725
+        ],
+        [
+          "А",
+          7.01390740348854
+        ],
+        [
+          "А",
+          7.01390740348854
+        ],
+        [
+          "Б",
+          6.9768213101455725
+        ],
+        [
+          "Б",
+          6.9768213101455725
+        ],
+        [
+          "Г",
+          7.004635880152798
+        ],
+        [
+          "Г",
+          7.004635880152798
+        ]
       ],
-      [
-        4.0,
-        -70.0,
-        -4.0,
-        90.00000000000593,
-        100.0,
-        628.318530718
-      ]
-    ],
-    "actual_end_meridian_arcs": [
-      [
-        0.0,
-        6.0,
-        -70.0,
-        -4.0,
-        90.00000000000014
-      ],
-      [
-        100.0,
-        6.0,
-        -70.0,
-        -4.0,
-        90.00000000000014
-      ],
-      [
-        0.0,
-        4.5,
-        -71.5,
-        -24.0,
-        180.0
-      ],
-      [
-        0.0,
-        2.5,
-        -71.5,
-        -24.0,
-        180.0
-      ],
-      [
-        0.0,
-        4.0,
-        -70.0,
-        -4.0,
-        89.99999999999984
-      ],
-      [
-        100.0,
-        4.5,
-        -71.5,
-        -24.0,
-        180.0
-      ],
-      [
-        100.0,
-        2.5,
-        -71.5,
-        -24.0,
-        180.0
-      ],
-      [
-        100.0,
-        4.0,
-        -70.0,
-        -4.0,
-        89.99999999999984
-      ]
-    ],
-    "hole_addresses": [
-      [
-        3.0,
-        26.0,
-        -12.0,
-        23.0,
-        26.0,
-        -76.0,
-        -74.0,
-        -15.0,
-        -9.0,
-        18.849555921540002
-      ],
-      [
-        3.0,
-        38.0,
-        -12.0,
-        38.0,
-        41.0,
-        -76.0,
-        -74.0,
-        -15.0,
-        -9.0,
-        18.849555921540002
-      ],
-      [
-        2.5,
-        72.0,
-        -17.5,
-        69.5,
-        74.5,
-        -69.0,
-        -67.0,
-        -20.0,
-        -15.0,
-        31.415926535900002
-      ]
-    ],
-    "planar_edges": [
-      [
-        0.0,
-        100.0,
-        -70.0,
-        0.0,
-        2.0,
-        2.0,
-        7000.0
-      ],
-      [
-        0.0,
-        100.0,
-        0.0,
-        0.0,
-        0.0,
-        2.0,
-        200.0
-      ],
-      [
-        0.0,
-        0.0,
-        -76.0,
-        0.0,
-        -28.5,
-        2.0,
-        245.69911184307784
-      ],
-      [
-        100.0,
-        100.0,
-        -76.0,
-        0.0,
-        -28.5,
-        2.0,
-        245.69911184307784
-      ],
-      [
-        0.0,
-        100.0,
-        -70.0,
-        0.0,
-        -3.99952478947053e-28,
-        2.6645352591e-15,
-        7000.0
-      ],
-      [
-        0.0,
-        100.0,
-        -76.0,
-        -76.0,
-        -24.0,
-        -4.0,
-        1899.7256661176916
-      ],
-      [
-        0.0,
-        100.0,
-        -67.0,
-        -67.0,
-        -24.0,
-        -10.0,
-        1380.3650459150633
-      ],
-      [
-        0.0,
-        100.0,
-        -69.0,
-        -67.0,
-        -10.0,
-        -10.0,
-        200.0
-      ],
-      [
-        0.0,
-        100.0,
-        -69.0,
-        -69.0,
-        -24.0,
-        -10.0,
-        1380.3650459150633
-      ],
-      [
-        0.0,
-        100.0,
-        -74.0,
-        -74.0,
-        -24.0,
-        -4.0,
-        1899.7256661176914
-      ],
-      [
-        26.0,
-        38.0,
-        -76.0,
-        -74.0,
-        -15.0,
-        -15.0,
-        24.0
-      ],
-      [
-        26.0,
-        38.0,
-        -76.0,
-        -74.0,
-        -9.0,
-        -9.0,
-        24.0
-      ]
-    ],
-    "bend_wall_stations": 54,
-    "base_and_gap_stations": 18,
-    "volume_mm3": 24330.092608368424,
-    "independent_formula_mm3": 24330.092608373263,
-    "default_volume_mm3": 24330.09260837308,
-    "occt_relative_error_estimate": 1.8354066738226292e-15,
-    "section_loops": [
-      2,
-      2
-    ]
-  },
-  "pdf": {
-    "true_HLR_samples": [
-      925,
-      914,
-      763,
-      769,
-      838,
-      699,
-      705
-    ],
-    "leader_addresses": 5,
-    "sweep_arcs": [
-      89.99986093583516,
-      180.0000856601684
-    ],
-    "table_cells": 15,
-    "actual_heading_outline_heights_mm": [
-      [
-        "А-А",
-        7.01390740348854
-      ],
-      [
-        "Б-Б",
-        6.9768213101455725
-      ],
-      [
-        "А",
-        7.01390740348854
-      ],
-      [
-        "А",
-        7.01390740348854
-      ],
-      [
-        "Б",
-        6.9768213101455725
-      ],
-      [
-        "Б",
-        6.9768213101455725
-      ],
-      [
-        "Г",
-        7.004635880152798
-      ],
-      [
-        "Г",
-        7.004635880152798
-      ]
-    ],
-    "dimension_cap_mm": 3.5,
-    "centre_crosses": 2,
-    "bend_arc_station_count": 40,
-    "max_paper_curve_deviation_mm": 0.003875307967718572,
-    "roughness_witness": {
-      "result": "pass",
-      "main_scale": 1.5,
-      "bracket_scale": 1,
-      "parameter": "Ra 6,3"
-    },
-    "stamp": {
-      "format": "А2",
-      "page_mm": [
-        594.0,
-        420.0
-      ],
-      "frame_margins_mm": [
-        20,
-        5,
-        5,
-        5
-      ],
-      "form1_mm": [
-        185,
-        55
-      ],
-      "fields_checked": [
-        "1",
-        "2",
-        "3",
-        "5",
-        "6",
-        "8",
-        "10",
-        "35"
-      ],
-      "approval_checked": false,
-      "mass": {
-        "source": "calculated",
-        "display": "0,191",
-        "mass_kg": "0.190991226972800",
-        "approval_checked": false
+      "dimension_cap_mm": 3.5,
+      "centre_crosses": 2,
+      "bend_arc_station_count": 40,
+      "max_paper_curve_deviation_mm": 0.003875307967718572,
+      "roughness_witness": {
+        "result": "pass",
+        "main_scale": 1.5,
+        "bracket_scale": 1,
+        "parameter": "Ra 6,3"
+      },
+      "stamp": {
+        "format": "А2",
+        "page_mm": [
+          594.0,
+          420.0
+        ],
+        "frame_margins_mm": [
+          20,
+          5,
+          5,
+          5
+        ],
+        "form1_mm": [
+          185,
+          55
+        ],
+        "fields_checked": [
+          "1",
+          "2",
+          "3",
+          "5",
+          "6",
+          "8",
+          "10",
+          "35"
+        ],
+        "approval_checked": false,
+        "mass": {
+          "source": "calculated",
+          "display": "0,191",
+          "mass_kg": "0.190991226972800",
+          "approval_checked": false
+        }
+      },
+      "geometry": {
+        "faces": 19,
+        "bends": [
+          [
+            6.0,
+            -70.0,
+            -4.0,
+            90.0000000000059,
+            100.0,
+            942.4777960769998
+          ],
+          [
+            4.5,
+            -71.5,
+            -24.0,
+            180.00000000001185,
+            100.0,
+            1413.7166941155006
+          ],
+          [
+            2.5,
+            -71.5,
+            -24.0,
+            180.00000000001185,
+            100.0,
+            785.3981633975001
+          ],
+          [
+            4.0,
+            -70.0,
+            -4.0,
+            90.00000000000593,
+            100.0,
+            628.318530718
+          ]
+        ],
+        "actual_end_meridian_arcs": [
+          [
+            0.0,
+            6.0,
+            -70.0,
+            -4.0,
+            90.00000000000014
+          ],
+          [
+            100.0,
+            6.0,
+            -70.0,
+            -4.0,
+            90.00000000000014
+          ],
+          [
+            0.0,
+            4.5,
+            -71.5,
+            -24.0,
+            180.0
+          ],
+          [
+            0.0,
+            2.5,
+            -71.5,
+            -24.0,
+            180.0
+          ],
+          [
+            0.0,
+            4.0,
+            -70.0,
+            -4.0,
+            89.99999999999984
+          ],
+          [
+            100.0,
+            4.5,
+            -71.5,
+            -24.0,
+            180.0
+          ],
+          [
+            100.0,
+            2.5,
+            -71.5,
+            -24.0,
+            180.0
+          ],
+          [
+            100.0,
+            4.0,
+            -70.0,
+            -4.0,
+            89.99999999999984
+          ]
+        ],
+        "hole_addresses": [
+          [
+            3.0,
+            26.0,
+            -12.0,
+            23.0,
+            26.0,
+            -76.0,
+            -74.0,
+            -15.0,
+            -9.0,
+            18.849555921540002
+          ],
+          [
+            3.0,
+            38.0,
+            -12.0,
+            38.0,
+            41.0,
+            -76.0,
+            -74.0,
+            -15.0,
+            -9.0,
+            18.849555921540002
+          ],
+          [
+            2.5,
+            72.0,
+            -17.5,
+            69.5,
+            74.5,
+            -69.0,
+            -67.0,
+            -20.0,
+            -15.0,
+            31.415926535900002
+          ]
+        ],
+        "planar_edges": [
+          [
+            0.0,
+            100.0,
+            -70.0,
+            0.0,
+            2.0,
+            2.0,
+            7000.0
+          ],
+          [
+            0.0,
+            100.0,
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            200.0
+          ],
+          [
+            0.0,
+            0.0,
+            -76.0,
+            0.0,
+            -28.5,
+            2.0,
+            245.69911184307784
+          ],
+          [
+            100.0,
+            100.0,
+            -76.0,
+            0.0,
+            -28.5,
+            2.0,
+            245.69911184307784
+          ],
+          [
+            0.0,
+            100.0,
+            -70.0,
+            0.0,
+            -3.99952478947053e-28,
+            2.6645352591e-15,
+            7000.0
+          ],
+          [
+            0.0,
+            100.0,
+            -76.0,
+            -76.0,
+            -24.0,
+            -4.0,
+            1899.7256661176916
+          ],
+          [
+            0.0,
+            100.0,
+            -67.0,
+            -67.0,
+            -24.0,
+            -10.0,
+            1380.3650459150633
+          ],
+          [
+            0.0,
+            100.0,
+            -69.0,
+            -67.0,
+            -10.0,
+            -10.0,
+            200.0
+          ],
+          [
+            0.0,
+            100.0,
+            -69.0,
+            -69.0,
+            -24.0,
+            -10.0,
+            1380.3650459150633
+          ],
+          [
+            0.0,
+            100.0,
+            -74.0,
+            -74.0,
+            -24.0,
+            -4.0,
+            1899.7256661176914
+          ],
+          [
+            26.0,
+            38.0,
+            -76.0,
+            -74.0,
+            -15.0,
+            -15.0,
+            24.0
+          ],
+          [
+            26.0,
+            38.0,
+            -76.0,
+            -74.0,
+            -9.0,
+            -9.0,
+            24.0
+          ]
+        ],
+        "bend_wall_stations": 54,
+        "base_and_gap_stations": 18,
+        "volume_mm3": 24330.092608368424,
+        "independent_formula_mm3": 24330.092608373263,
+        "default_volume_mm3": 24330.09260837308,
+        "occt_relative_error_estimate": 1.8354066738226292e-15,
+        "section_loops": [
+          2,
+          2
+        ]
       }
     }
   },
-  "mutations_rejected": [
-    [
-      "STEP:length",
-      "formed profile extents"
-    ],
-    [
-      "STEP:base_width",
-      "formed profile extents"
-    ],
-    [
-      "STEP:thickness",
-      "formed profile extents"
-    ],
-    [
-      "STEP:first_inner_r",
-      "formed profile extents"
-    ],
-    [
-      "STEP:first_sweep",
-      "formed profile extents"
-    ],
-    [
-      "STEP:web_length",
-      "formed profile extents"
-    ],
-    [
-      "STEP:hem_inner_r",
-      "formed profile extents"
-    ],
-    [
-      "STEP:hem_sweep",
-      "actual concentric bend radii, centers, sweep and true cylindrical length"
-    ],
-    [
-      "STEP:return_length",
-      "('actual tangent flange/slot edge plane', (0, 100, -69, -67, -10, -10, 200))"
-    ],
-    [
-      "STEP:slot_x",
-      "slot radius caps and true return hole address"
-    ],
-    [
-      "STEP:slot_z",
-      "slot radius caps and true return hole address"
-    ],
-    [
-      "STEP:slot_length",
-      "slot radius caps and true return hole address"
-    ],
-    [
-      "STEP:slot_width",
-      "slot radius caps and true return hole address"
-    ],
-    [
-      "STEP:hole_x",
-      "slot radius caps and true return hole address"
-    ],
-    [
-      "STEP:hole_z",
-      "slot radius caps and true return hole address"
-    ],
-    [
-      "STEP:hole_diameter",
-      "slot radius caps and true return hole address"
-    ],
-    [
-      "STEP:wrong_face",
-      "slot radius caps and true return hole address"
-    ],
-    [
-      "PDF:small_A",
-      "('physical nominal size', 'А-А', 5.000000651615361, 7)"
-    ],
-    [
-      "PDF:wrong_B",
-      "('text address', 'Б-Б', 370, 195, [])"
-    ],
-    [
-      "PDF:length_dim",
-      "('text address', '100±0,2', 145, 62, [])"
-    ],
-    [
-      "PDF:swap_slot",
-      "('text address', '1', 144.5, 96, [])"
-    ],
-    [
-      "PDF:ra",
-      "('text address', 'Ra 3,2', 156, 131, [])"
-    ],
-    [
-      "PDF:reverse_cut",
-      "('text address', 'А', 121, 153, [])"
-    ],
-    [
-      "PDF:swap_hole",
-      "('text address', '2', 104.5, 383, [])"
-    ],
-    [
-      "PDF:base_dim",
-      "('text address', '70±0,2', 370, 80, [])"
-    ],
-    [
-      "PDF:web_dim",
-      "('text address', '20±0,2', 262, 128, [])"
-    ],
-    [
-      "PDF:return_dim",
-      "('text address', '14±0,2', 327, 261, [])"
-    ],
-    [
-      "PDF:r1",
-      "('text address', 'R4±0,1', 329, 113, [])"
-    ],
-    [
-      "PDF:r2",
-      "('text address', 'R2,5±0,1', 329, 155, [])"
-    ],
-    [
-      "PDF:angle1",
-      "('text address', '90°±1°', 281, 89, [])"
-    ],
-    [
-      "PDF:angle2",
-      "('text address', '180°±1°', 297, 302, [])"
-    ],
-    [
-      "PDF:thickness",
-      "('text address', '2±0,1', 399, 213, [])"
-    ],
-    [
-      "PDF:general_unscaled",
-      "roughness short leg"
-    ],
-    [
-      "PDF:bracket_oversized",
-      "roughness short leg"
-    ],
-    [
-      "PDF:slot_size",
-      "('text address', '18×6', 315.5, 361, [])"
-    ],
-    [
-      "PDF:hole_x",
-      "('text address', '72', 218, 371, [])"
-    ],
-    [
-      "PDF:hole_dia",
-      "('text address', '⌀5', 315.5, 371, [])"
-    ],
-    [
-      "PDF:omit_hatch",
-      "base hatch missing"
-    ],
-    [
-      "PDF:masked_table",
-      "missing visible label"
-    ],
-    [
-      "PDF:fake_org",
-      "graph9 empty"
-    ],
-    [
-      "PDF:fake_divider",
-      "graph9 extra divider"
-    ],
-    [
-      "PDF:masked_hem",
-      "raster contour"
-    ]
-  ],
-  "volume_deltas_mm3": {
-    "length": 245.6991118432452,
-    "base_width": 403.9269908171482,
-    "thickness": 2536.681818405981,
-    "first_inner_r": 314.1592653591506,
-    "first_sweep": -88.18253097370325,
-    "web_length": 200.00000000017826,
-    "hem_inner_r": 320.0497515846182,
-    "hem_sweep": -61.082157347493194,
-    "return_length": 200.00000000017099,
-    "slot_x": 1.673470251262188e-10,
-    "slot_z": 1.7462298274040222e-10,
-    "slot_length": -23.999999999829015,
-    "slot_width": -30.420352248154813,
-    "hole_x": 1.8917489796876907e-10,
-    "hole_z": 1.709850039333105e-10,
-    "hole_diameter": -17.278759594570147,
-    "wrong_face": 1.5279510989785194e-10
+  "manufacturing_release_allowed": false,
+  "exact_pdf_repeat": true,
+  "historical_profile_report": {
+    "sha256": "cb431e3b1293b103a4302130c5b68111b53a92ab7ff7d51dea624827c9cb7900",
+    "pdf_sha256": "60b37138a43fefafb719fe01104bc9ba3ef6ff03fc6e4ce35cd14421bde57c19",
+    "negative_cases_not_relabelled_current": true
   },
-  "pdf_byte_identical": true,
-  "step_semantically_rechecked": true,
   "sha256": {
     "SPURV-0160.step": "e845710861cef5511c3bf56ad6625da16846629f7a09dc77aff620d92519e708",
-    "SPURV-0160.pdf": "60b37138a43fefafb719fe01104bc9ba3ef6ff03fc6e4ce35cd14421bde57c19",
+    "SPURV-0160.pdf": "3fb1922b9ff1800997194890c6d9eb98b643875806804a9e2556ed7baf358a44",
     "requirements.json": "80b809001926efbb72bdef6f9eedd92836947499c6858f86531e23b8234c3a2f"
   }
 }

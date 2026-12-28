@@ -71,7 +71,7 @@ def check_pdf(path,s,geo):
         assert len(d)==1;p=d[0]
         stamp=verify_form1(p,page_format='А2',designation=R['designation'],name='Гайка корончатая',scale='4:1',material=R['material'],revision='01',mass_contract=mass_contract(s));assert '9' in stamp['fields_checked']
         txt=lambda rect:re.sub(r'\s+','',p.get_text(clip=fitz.Rect(*[q*U for q in rect])))
-        data=[((148,16,162,23),'30±0,1'),((239,54,256,61),'⌀25±0,1'),((100,229,107,243),'24±0,1'),((111,239,118,255),'13±0,05'),((196,211,203,225),'6±0,05'),((209,238,216,254),'14±0,05'),((144,195,166,202),'⌀19,5±0,05'),((227,244,234,250),'13'),((147,279,163,286),'M18×1,5'),((93,265,106,272),'1×45°'),((195,266,209,273),'Ra1,6'),((361,113,368,127),'4±0,05'),((513,71,527,88),'60°±0,5°'),((530,12,545,20),'Ra6,3')]
+        data=[((148,16,162,23),'30±0,1'),((239,54,256,61),'⌀25±0,1'),((100,229,107,243),'24±0,1'),((111,239,118,255),'13±0,05'),((207,222,227,231),'6±0,05'),((209,238,216,254),'14±0,05'),((144,195,166,202),'⌀19,5±0,05'),((227,244,234,250),'13'),((147,279,163,286),'M18×1,5'),((93,265,106,272),'1×45°'),((195,266,209,273),'Ra1,6'),((361,113,368,127),'4±0,05'),((528,62,542,79),'60°±0,5°'),((530,12,545,20),'Ra6,3')]
         for box,v in data:assert txt(box)==v,('addressed size',box,txt(box),v)
         assert all(q in re.sub(r'\s+','',p.get_text()) for q in ['Шестьпазовчерез60°;','перпендикулярнагранишестигранника.','Полныйпрофильрезьбыпослефаскидо13мм','Поледопускаисбегненазначены.','Недляпроизводства.'])
         angle=next(l for b in p.get_text('dict')['blocks'] for l in b.get('lines',[]) if any(v['text']=='60°±0,5°' for v in l['spans']))
@@ -94,10 +94,12 @@ def check_pdf(path,s,geo):
         def arrow_at(t,d):
             n=math.hypot(*d);d=tuple(v/n for v in d)
             assert any(any(eq(t,q,.025) for q in poly) and all((q[0]-t[0])*d[0]+(q[1]-t[1])*d[1]<.04 for q in poly) and any((q[0]-t[0])*d[0]+(q[1]-t[1])*d[1]<-1 for q in poly) for poly in arrows),('arrow',t,d)
-        dims=[((95,22),(215,22)),((106,212),(106,260)),((117,234),(117,260)),((202,212),(202,224)),((215,232),(215,260)),((135.5,201),(174.5,201)),((233,234),(233,260)),((137,285),(173,285)),((367,110),(367,130))]
+        dims=[((95,22),(215,22)),((106,212),(106,260)),((117,234),(117,260)),((215,232),(215,260)),((135.5,201),(174.5,201)),((233,234),(233,260)),((137,285),(173,285)),((367,110),(367,130))]
         for a,b in dims:
             assert exact(a,b,thin),('dimension line',a,b)
             dx,dy=b[0]-a[0],b[1]-a[1];arrow_at(a,(-dx,-dy));arrow_at(b,(dx,dy))
+        for a,b in [((180,212),(204,212)),((180,224),(204,224)),((202,207),(202,230)),((202,230),(232,230))]:assert exact(a,b,thin),'short external depth and shelf'
+        arrow_at((202,212),(0,1));arrow_at((202,224),(0,-1))
         for x in (88,222):arrow_at((x,105),(0,-1));assert exact((x-2.5,105),(x+2.5,105),thick)
         for x in (118,192):arrow_at((x,218),(0,1));assert exact((x-2.5,218),(x+2.5,218),thick)
         arrow_at((125,278),(0,-1))
@@ -114,8 +116,8 @@ def check_pdf(path,s,geo):
             if abs((dr.get('width') or 0)/U-.22)<.015 and any(i[0]=='c' for i in dr['items']):
                 curves.append([[(q.x/U,q.y/U) for q in i[1:]] for i in dr['items'] if i[0]=='c'])
         assert len(curves)==2,'two addressed arcs'
-        dimarc=next(q for q in curves if eq(q[0][0],(527,120),.025));assert len(dimarc)==1 and eq(dimarc[-1][-1],(488.5,120-77*math.sqrt(3)/2),.025),'actual 60-degree angular dimension arc'
-        arrow_at((527,120),(0,1));arrow_at((488.5,120-77*math.sqrt(3)/2),(-math.sqrt(3)/2,-.5))
+        dimarc=next(q for q in curves if eq(q[0][0],(544,120),.025));assert len(dimarc)==1 and eq(dimarc[-1][-1],(497,120-94*math.sqrt(3)/2),.025),'actual 60-degree angular dimension arc'
+        arrow_at((544,120),(0,1));arrow_at((497,120-94*math.sqrt(3)/2),(-math.sqrt(3)/2,-.5))
         threadarc=next(q for q in curves if eq(q[0][0],(450+18*math.cos(math.radians(40)),265-18*math.sin(math.radians(40))),.025))
         assert len(threadarc)==3 and eq(threadarc[-1][-1],(450+18*math.cos(math.radians(310)),265-18*math.sin(math.radians(310))),.025),'true three-quarter open thread arc'
         spans=[v for b in p.get_text('dict')['blocks'] for l in b.get('lines',[]) for v in l['spans']]
@@ -130,7 +132,11 @@ def check_pdf(path,s,geo):
                     for i in range(n):
                         v=(i+.39)/n;out.append((a[0]+(b[0]-a[0])*v,a[1]+(b[1]-a[1])*v))
             return out
-        pts=[samples(f['sharp']+f['silhouette'],F),samples(a['section']+a['full']['sharp']+a['full']['silhouette'],A),samples(b['section'],B),samples([row for row in t['sharp']+t['silhouette'] if not(len(row)>2 and max(abs(math.hypot(*p)-9.25) for p in row)<1e-5)],T)]
+        pts=[samples(f['sharp']+f['silhouette'],F),samples(a['section']+a['full']['sharp']+a['full']['silhouette'],A),samples(b['full']['sharp']+b['full']['silhouette'],B),samples([row for row in t['sharp']+t['silhouette'] if not(len(row)>2 and max(abs(math.hypot(*p)-9.25) for p in row)<1e-5)],T)]
+        section_edges=[(B(x),B(y)) for l in b['section'] for x,y in zip(l,l[1:])]
+        rear_only=[q for q in pts[2] if min(dist(q,x,y) for x,y in section_edges)>.25]
+        assert len(rear_only)>30,'§7.10 true background'
+        pts.append(rear_only)
         grid={}
         for a,b in thick:
             for i in range(math.floor(min(a[0],b[0])/5),math.floor(max(a[0],b[0])/5)+1):
@@ -142,6 +148,7 @@ def check_pdf(path,s,geo):
         def ink(q,rad=1):
             x,y=[round(v*U*3) for v in q];return any(buf[(y+dy)*pix.stride+x+dx]<160 for dy in range(-rad,rad+1) for dx in range(-rad,rad+1))
         for pp in pts:assert sum(map(ink,pp))/len(pp)>.965,'raster HLR and section'
+        assert all(ink((375,y)) for y in (114,116,118,120,122,124,126)),'§7.10 actual rear-only hex outline raster'
         local=[(x,110) for x in [498+i*.2 for i in range(66)]]
         assert sum(map(ink,local))/len(local)>.95,'local physical slot wall raster'
         # Excluded chamfer ring and retained real minor circle: checked against
@@ -163,7 +170,7 @@ def check_pdf(path,s,geo):
         for j in range(6):
             th=math.radians(j*60);q=(450+55*math.cos(th)-3*math.sin(th),120-55*math.sin(th)-3*math.cos(th))
             assert frac((q[0]-1,q[1]-1,q[0]+1,q[1]+1))<.02,('slot void hatch',j)
-        return {'stamp_graph9_blank':True,'actual_HLR_and_section_samples':[len(q) for q in pts],'dimension_lines_checked':len(dims),'actual_letter_size_ratio':2,'section_loops':[2,6],'three_quarter_thread_arc_verified':True,'thread_boundary_z_mm':13,'angle_tangent_verified':True,'roughness_size_and_stroke':rough,'local_roughness_h_mm':4,'local_roughness_H_mm':7.8,'local_roughness_stroke_mm':.22}
+        return {'stamp_graph9_blank':True,'actual_HLR_and_section_samples':[len(q) for q in pts],'dimension_lines_checked':len(dims),'actual_letter_size_ratio':2,'section_loops':[2,6],'three_quarter_thread_arc_verified':True,'thread_boundary_z_mm':13,'angle_tangent_verified':True,'roughness_size_and_stroke':rough,'local_roughness_h_mm':4,'local_roughness_H_mm':7.8,'local_roughness_stroke_mm':.22,'section_710_rear_samples':len(rear_only),'B_B_full_cut':True}
 def reject(fn,label):
     try:fn()
     except (AssertionError,ValueError) as e:return(label,str(e)[:250])
@@ -176,12 +183,16 @@ def main():
         tmp=Path(td)
         for label in ('hex_s','hex_h','crown_d','height','slot_width','slot_depth','slot_count','slot_phase','slot_pitch','clearance','step_z','minor','chamfer','one_wide','one_deep','offset_bore'):
             p=tmp/(label+'.step');m=make_model(p,label);deltas[label]=m.Volume(1e-10)-s.Volume(1e-10);neg.append(reject(lambda:check_model(p),label));print('rejected STEP',label,flush=True)
-        for label in ('hatch_A','hatch_B','hex_s','crown_d','height','hex_h','slot_depth','step_z','clearance','thread_length','thread_size','thread','thread_thick','chamfer','slot_width','angle','angle_direction','thread_circle','thread_chamfer_drawn','cut_direction','small_label','rough_main_1x','rough_bracket_1_5x'):
+        for label in ('hatch_A','hatch_B','hex_s','crown_d','height','hex_h','slot_depth','step_z','clearance','thread_length','thread_size','thread','thread_thick','chamfer','slot_width','angle','angle_direction','thread_circle','thread_chamfer_drawn','cut_direction','small_label','rough_main_1x','rough_bracket_1_5x','b_section_only','old_short_depth_overlap'):
             p=tmp/(label+'.pdf');render(step,p,label);neg.append(reject(lambda:check_pdf(p,s,g),label));print('rejected PDF',label,flush=True)
         p=tmp/'slot-mask.pdf'
         with fitz.open(pdf) as doc:
             doc[0].draw_rect(fitz.Rect(*[q*U for q in (501,108,508,112)]),color=None,fill=(1,1,1),overlay=True);doc.save(p)
         neg.append(reject(lambda:check_pdf(p,s,g),'physical crown slot wall mask'))
+        p=tmp/'rear-mask.pdf'
+        with fitz.open(pdf) as doc:
+            doc[0].draw_rect(fitz.Rect(*[q*U for q in (373,116,377,124)]),color=None,fill=(1,1,1),overlay=True);doc.save(p)
+        neg.append(reject(lambda:check_pdf(p,s,g),'B_B rear-only mask'))
         p=tmp/'repeat.pdf';render(step,p);assert p.read_bytes()==pdf.read_bytes(),'PDF deterministic'
         t=tmp/'repeat.step';subprocess.run([sys.executable,'-c','from geometry import make_model;import sys;make_model(sys.argv[1])',str(t)],cwd=ROOT,check=True)
         s2,g2=check_model(t)

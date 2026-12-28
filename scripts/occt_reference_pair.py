@@ -28,6 +28,18 @@ def audit(root,profile,step,pdf,passport):
         expected.update(revision=json.loads(req.read_text())["revision"],pdf_sha256=sha(pdf),release_blockers=release_blockers)
     if sid=="0248":
         expected.update(report_sha256=sha(folder/"report.json"),halfspace_audit_sha256=sha(folder/"halfspace-audit.json"),glyph_audit_sha256=sha(folder/"glyph-audit.json"),tt_diff_audit_sha256=sha(folder/"tt-diff-audit.json"))
+    if sid=="0248":
+        aux=folder/"auxiliary-diff-audit.json"
+        expected["auxiliary_diff_audit_sha256"]=sha(aux)
+        chain=json.loads(aux.read_text())
+        previous="1405433d883b16a62c99bfcd3e6cbceee0304a47c25b75fdcb83b5ef14a1f343"
+        if chain["old_sha256"]!=previous or chain["new_sha256"]!=sha(pdf) or chain["repeat_sha256"]!=sha(pdf) or chain["manufacturing_release_allowed"] is not False or any(x["outside"] for x in chain["raster"]):
+            raise ValueError("Invalid auxiliary graphic migration chain")
+        if json.loads((folder/"tt-diff-audit.json").read_text())["new_pdf_sha256"]!=previous:
+            raise ValueError("Invalid historical technical text migration chain")
+        report=json.loads((folder/"report.json").read_text());glyph=json.loads((folder/"glyph-audit.json").read_text())
+        if report["pdf"]["pdf_sha256"]!=sha(pdf) or glyph["pdf_sha256"]!=sha(pdf) or glyph["overlap_cases"] or report["negative_count"]!=42 or report["exact_pdf_replay"] is not True:
+            raise ValueError("Invalid exact current graphic verification evidence")
     if sid in {"0060","0061","0063","0066","0068","0069","0071","0072","0073","0076","0077","0081"}:
         # Corrected legacy sheets explicitly bind their revised PDF.
         # The exact expected hash is mandatory, not an optional weaker check.

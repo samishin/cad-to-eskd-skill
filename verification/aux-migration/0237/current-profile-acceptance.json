@@ -1,0 +1,95 @@
+{
+  "id": "СПУРВ.0237",
+  "pdf_sha256": "48e60413fa1c268f3cb9ab84b7e73bdc69e4e3aed4604fe9907b31ef1a441415",
+  "profile": "civil_measurement_panel_two_separate_axisymmetric_closed_conical_form_and_through_collar_ideal_normal_gauge",
+  "evidence": {
+    "pdf_sha256": "48e60413fa1c268f3cb9ab84b7e73bdc69e4e3aed4604fe9907b31ef1a441415",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "civil_measurement_panel_two_separate_axisymmetric_closed_conical_form_and_through_collar_ideal_normal_gauge_fixed_nominal_01",
+    "evidence": {
+      "native_HLR_segment_counts": [
+        448,
+        681,
+        588,
+        502
+      ],
+      "detail_actual_visible_segments": [
+        130,
+        73
+      ],
+      "addressed_texts": 21,
+      "hatch_sample_results": {
+        "A": {
+          "samples_void_material": [
+            1335,
+            93
+          ],
+          "black_ratios": [
+            0.018726591760299626,
+            1.0
+          ]
+        },
+        "B": {
+          "samples_void_material": [
+            1061,
+            89
+          ],
+          "black_ratios": [
+            0.029217719132893498,
+            1.0
+          ]
+        },
+        "C": {
+          "samples_void_material": [
+            978,
+            54
+          ],
+          "black_ratios": [
+            0.0081799591002045,
+            1.0
+          ]
+        },
+        "D": {
+          "samples_void_material": [
+            173,
+            20
+          ],
+          "black_ratios": [
+            0.005780346820809248,
+            1.0
+          ]
+        }
+      },
+      "angular_glyph_clearance_mm": 1.3870880100345169,
+      "local_detail_scales": [
+        "5:1",
+        "5:1"
+      ],
+      "release_allowed": false,
+      "geometry": {
+        "faces": 19,
+        "analytic_volume_mm3": 24071.587082743285,
+        "actual_volume_mm3": 24071.587082751124,
+        "tori": 6,
+        "cones": 2,
+        "cylinders": 2,
+        "planes": 9,
+        "normal_station_counts": {
+          "plateau": 16,
+          "convex torus": 32,
+          "cone": 40,
+          "concave torus": 32,
+          "collar torus": 32,
+          "collar cylinder": 24,
+          "flat": 8
+        },
+        "normal_station_count": 184,
+        "maximum_boundary_deviation_mm": 6.731383009387105e-12
+      }
+    }
+  },
+  "proof_sha256": "a6d244d9e26c10599d5e9efa386987da81b75568cfbd0611eb202215d57ff0c8",
+  "render_log_sha256": "5463b8bb4ae3d1fe0c30126506ffdf29fdaefa3c655768b53d9a82d332c0ed00",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

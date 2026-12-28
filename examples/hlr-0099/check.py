@@ -135,6 +135,10 @@ def check_pdf(path,s,geo):
         labs=[v for v in traces if tx(v) in ('А-А','Б-Б','В-В','Г-Г','Д-Д','Е-Е','Ж (4:1)','Ж','А','Б','В','Г','Д','Е')]
         hh=[heights(p,v,'letters',{}) for v in labs]
         assert dim and len(labs)==20 and all(h and 1.85<=h/dim<=2.25 for h in hh),'actual letter size ratio'
+        for yy,lab,xxs in [(215,'А',(34,266)),(185,'Б',(34,266)),(137,'В',(34,266)),(253,'Г',(34,266)),(293,'Д',(34,266)),(144,'Е',(45,255))]:
+            for xx in xxs:
+                q=[v for v in labs if tx(v)==lab and abs((v['bbox'][0]+v['bbox'][2])/2/U-xx)<.1 and abs(v['chars'][0][2][1]/U-(yy+19))<.1]
+                assert len(q)==1,'cut label clear of own arrow shaft'
         # Independent actual HLR/raster of every base image and removed
         # section, plus expanded slot contour within physical clip.
         f,t,a,ee,k=checked_views(s)
@@ -148,7 +152,11 @@ def check_pdf(path,s,geo):
                         if not clip or math.dist(q,(520,263))<36.5:out.append(q)
             return out
         pts=[samples(g['sharp']+g['silhouette'],fn) for g,fn in [(f,F),(t,T),(a['full'],A)]]
-        pts += [samples(g['section'],ear_fn(i)) for i,g in enumerate(ee)]
+        pts += [samples(g['full']['sharp']+g['full']['silhouette'] if i==0 else g['section'],ear_fn(i)) for i,g in enumerate(ee)]
+        section_edges=[(ear_fn(0)(x),ear_fn(0)(y)) for l in ee[0]['section'] for x,y in zip(l,l[1:])]
+        rear_only=[q for q in pts[3] if min(dist(q,x,y) for x,y in section_edges)>.25]
+        assert len(closed_loops(ee[0]['section']))==2 and len(rear_only)>30,'§7.10 disconnected material and real background'
+        pts.append(rear_only)
         pts += [samples(k['section'],E),samples(t['sharp']+t['silhouette'],J,True)]
         grid={}
         for a,b in thick:
@@ -161,6 +169,7 @@ def check_pdf(path,s,geo):
         def ink(q,rad=1):
             x,y=[round(v*U*3) for v in q];return any(buf[(y+dy)*pix.stride+x+dx]<160 for dy in range(-rad,rad+1) for dx in range(-rad,rad+1))
         for pp in pts:assert sum(map(ink,pp))/len(pp)>.965,'raster HLR and section'
+        assert all(ink((x,157)) for x in (361,363,365,367,369)),'§7.10 actual rear-only bottom outline raster'
         for i,(x,y,r,h,hr,depth) in enumerate(ears):
             fn=ear_fn(i)
             # Critical local witness, not a global fraction that can hide one
@@ -181,7 +190,7 @@ def check_pdf(path,s,geo):
             assert frac(box)<.035,('actual blind bore void',i)
         assert frac((403,183,418,198))<.01,'removed section shows rear material'
         assert frac((368,241,378,243.5))<.02,'slot void hatched'
-        return {'stamp_graph9_blank':True,'actual_HLR_and_section_samples':[len(q) for q in pts],'dimension_lines_checked':10,'unilateral_stacks':stack,'ear_table_cells':35,'blind_floor_vectors':4,'actual_letter_size_ratio':2,'casting_blank_not_inferred':True}
+        return {'stamp_graph9_blank':True,'actual_HLR_and_section_samples':[len(q) for q in pts],'dimension_lines_checked':10,'unilateral_stacks':stack,'ear_table_cells':35,'blind_floor_vectors':4,'actual_letter_size_ratio':2,'casting_blank_not_inferred':True,'section_710_rear_samples':len(rear_only),'B_B_full_cut':True}
 def reject(fn,label):
     try:fn()
     except (AssertionError,ValueError) as e:return(label,str(e)[:250])
@@ -193,12 +202,16 @@ def main():
         tmp=Path(td)
         for label in ('ring_diameter','base_height','boss_diameter','height','fillet','through_diameter','recess_diameter','recess_depth','chamfer','ear1_x','ear2_height','ear3_diameter','ear4_hole_diameter','ear1_hole_depth','swap_hole_depths','shift_hole','slot_x','slot_y','slot_length','slot_width','slot_depth'):
             p=tmp/(label+'.step');m=make_model(p,label);deltas[label]=m.Volume()-s.Volume();neg.append(reject(lambda:check_model(p),label))
-        for label in ('wrong_hatch','small_label','wrong_bore_tol','wrong_recess_depth','wrong_fillet_dim','wrong_datum','wrong_section_direction','wrong_ear_leader','wrong_removed_section','wrong_slot_depth','wrong_slot_width','wrong_ear_depth_table','wrong_hole_upper','wrong_slot_position'):
+        for label in ('wrong_hatch','small_label','wrong_bore_tol','wrong_recess_depth','wrong_fillet_dim','wrong_datum','wrong_section_direction','wrong_ear_leader','wrong_removed_section','wrong_slot_depth','wrong_slot_width','wrong_ear_depth_table','wrong_hole_upper','wrong_slot_position','b_section_only','old_cut_label_overlap'):
             p=tmp/(label+'.pdf');render(step,p,label);neg.append(reject(lambda:check_pdf(p,s,g),label))
         p=tmp/'floor-mask.pdf'
         with fitz.open(pdf) as doc:
             doc[0].draw_rect(fitz.Rect(*[q*U for q in (400,145,414,150)]),color=None,fill=(1,1,1),overlay=True);doc.save(p)
         neg.append(reject(lambda:check_pdf(p,s,g),'blind floor mask'))
+        p=tmp/'rear-mask.pdf'
+        with fitz.open(pdf) as doc:
+            doc[0].draw_rect(fitz.Rect(*[q*U for q in (363,156,367,158)]),color=None,fill=(1,1,1),overlay=True);doc.save(p)
+        neg.append(reject(lambda:check_pdf(p,s,g),'B_B rear-only mask'))
         p=tmp/'repeat.pdf';render(step,p);assert p.read_bytes()==pdf.read_bytes(),'PDF deterministic'
         t=tmp/'repeat.step';subprocess.run([sys.executable,'-c','from geometry import make_model;import sys;make_model(sys.argv[1])',str(t)],cwd=ROOT,check=True)
         s2,g2=check_model(t)

@@ -1,0 +1,237 @@
+{
+  "status": "pass",
+  "geometry": {
+    "faces": 15,
+    "volume_mm3": 388886.3281055898,
+    "analytic_volume_mm3": 388886.3281056073,
+    "web_lower_bounds_mm": [
+      4.823085463760208,
+      5.726136392623744
+    ]
+  },
+  "pdf": {
+    "native_HLR_segment_counts": [
+      140,
+      322,
+      139,
+      160,
+      161,
+      132,
+      117
+    ],
+    "addressed_texts": 32,
+    "hatch_sample_results": {
+      "A": {
+        "samples_void_material": [
+          168,
+          936
+        ],
+        "black_ratios": [
+          0.05357142857142857,
+          1.0
+        ]
+      },
+      "B": {
+        "samples_void_material": [
+          327,
+          1324
+        ],
+        "black_ratios": [
+          0.024464831804281346,
+          1.0
+        ]
+      }
+    },
+    "dedicated_view_arrows": [
+      {
+        "tip_mm": [
+          435.5647552145625,
+          160.5
+        ],
+        "head_mm": 5.500095247545644,
+        "free_shaft_mm": 13.99990804718444,
+        "angle_deg": 17.503074804297487,
+        "raster_stations": 34
+      },
+      {
+        "tip_mm": [
+          744.6482322781409,
+          379.6482322781408
+        ],
+        "head_mm": 5.500102427266778,
+        "free_shaft_mm": 14.000072886118982,
+        "angle_deg": 17.500228481672956,
+        "raster_stations": 35
+      }
+    ],
+    "release_allowed": false
+  },
+  "negatives": [
+    {
+      "case": "STEP length",
+      "rejected": true,
+      "reason": "independent analytical volume"
+    },
+    {
+      "case": "STEP chamber_shift",
+      "rejected": true,
+      "reason": "actual stadium arc/wall"
+    },
+    {
+      "case": "STEP chamber_floor",
+      "rejected": true,
+      "reason": "independent analytical volume"
+    },
+    {
+      "case": "STEP square_chamber",
+      "rejected": true,
+      "reason": "independent analytical volume"
+    },
+    {
+      "case": "STEP P1_connect",
+      "rejected": true,
+      "reason": "independent analytical volume"
+    },
+    {
+      "case": "STEP P2_connect",
+      "rejected": true,
+      "reason": "independent analytical volume"
+    },
+    {
+      "case": "STEP P1_depth",
+      "rejected": true,
+      "reason": "independent analytical volume"
+    },
+    {
+      "case": "STEP P2_depth",
+      "rejected": true,
+      "reason": "independent analytical volume"
+    },
+    {
+      "case": "STEP P1_angle",
+      "rejected": true,
+      "reason": "true oblique cylinder address and area"
+    },
+    {
+      "case": "STEP P2_angle",
+      "rejected": true,
+      "reason": "true oblique cylinder address and area"
+    },
+    {
+      "case": "STEP P1_diameter",
+      "rejected": true,
+      "reason": "independent analytical volume"
+    },
+    {
+      "case": "STEP P2_diameter",
+      "rejected": true,
+      "reason": "independent analytical volume"
+    },
+    {
+      "case": "STEP P1_shift",
+      "rejected": true,
+      "reason": "true oblique cylinder address and area"
+    },
+    {
+      "case": "STEP P2_shift",
+      "rejected": true,
+      "reason": "true oblique cylinder address and area"
+    },
+    {
+      "case": "PDF no_hatch_A",
+      "rejected": true,
+      "reason": "('actual hatch material/void', 'A', [168, 936], [0.05357142857142857, 0.004273504273504274])"
+    },
+    {
+      "case": "PDF no_hatch_B",
+      "rejected": true,
+      "reason": "('actual hatch material/void', 'B', [327, 1324], [0.024464831804281346, 0.0007552870090634441])"
+    },
+    {
+      "case": "PDF section_only_A",
+      "rejected": true,
+      "reason": "('native contour', 'A', (0.0, 12.381197846483001), (0.0, 12.577742618973087))"
+    },
+    {
+      "case": "PDF section_only_B",
+      "rejected": true,
+      "reason": "('native contour', 'B', (87.79795897113272, 44.0), (87.59800062478307, 44.0))"
+    },
+    {
+      "case": "PDF missing_C",
+      "rejected": true,
+      "reason": "('native contour', 'C', (0.0, 0.0), (0.0, 38.105117766515306))"
+    },
+    {
+      "case": "PDF wrong_section_label",
+      "rejected": true,
+      "reason": "('addressed text', 'А–А', (558, 47.2))"
+    },
+    {
+      "case": "PDF wrong_length",
+      "rejected": true,
+      "reason": "('addressed text', '116±0,1', (243, 171.5))"
+    },
+    {
+      "case": "PDF reverse_A",
+      "rejected": true,
+      "reason": "('physical arrow direction', (230, 222), (-1, 0))"
+    },
+    {
+      "case": "PDF reverse_B",
+      "rejected": true,
+      "reason": "('physical arrow direction', (177, 260), (0, -1))"
+    },
+    {
+      "case": "PDF wrong_depth_P1",
+      "rejected": true,
+      "reason": "('addressed text', '36±0,1', (510.93, 121.03))"
+    },
+    {
+      "case": "PDF wrong_depth_P2",
+      "rejected": true,
+      "reason": "('addressed text', '28±0,1', (687.73, 327.68))"
+    },
+    {
+      "case": "PDF wrong_angle",
+      "rejected": true,
+      "reason": "('addressed text', '30°±0,5°', (432, 152.1))"
+    },
+    {
+      "case": "PDF short_arrow",
+      "rejected": true,
+      "reason": "('aux view arrow ГОСТ 2.305-2008 fig14', (435.5647552145625, 160.5), 2.6999809550399236, 16.800022339690162, 17.497812383683797)"
+    },
+    {
+      "case": "PDF short_arrow_G",
+      "rejected": true,
+      "reason": "('aux view arrow ГОСТ 2.305-2008 fig14', (744.6482322781409, 379.6482322781408), 2.700197472310114, 16.799977841075645, 17.499587676758622)"
+    },
+    {
+      "case": "PDF reverse_view",
+      "rejected": true,
+      "reason": "('aux view arrow base/direction', (435.5647552145625, 160.5))"
+    },
+    {
+      "case": "PDF wrong_floor",
+      "rejected": true,
+      "reason": "('addressed text', '16±0,1', (647.3, 98))"
+    },
+    {
+      "case": "PDF wrong_ra_floor",
+      "rejected": true,
+      "reason": "('addressed text', 'Ra 3,2', (585.76, 59.4))"
+    },
+    {
+      "case": "PDF swap_diameter",
+      "rejected": true,
+      "reason": "('addressed text', '⌀8±0,1', (145.5, 484.6))"
+    }
+  ],
+  "negative_count": 32,
+  "exact_pdf_repeat": true,
+  "step_sha256": "35846259235d502d37fdfa6f2a3b08a9aadb56fdecd4f146acd13ca2ee512f3a",
+  "pdf_sha256": "e23bf7af26d2ac855ffc8db86242150e6b35fe1b02a5017e54b1bef732a056e5",
+  "requirements_sha256": "74394d65de76a2e26829a64b70b46a2d2e97bc86c279086b9e1d86a7dae33b95",
+  "manufacturing_release_allowed": false
+}

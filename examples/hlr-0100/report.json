@@ -1,196 +1,91 @@
 {
-  "status": "educational_verified_only",
-  "manufacturing_release_allowed": false,
-  "geometry": {
-    "faces": 14,
-    "planes": 13,
-    "cylinder": [
-      [
-        29.0,
-        0.0,
-        4.25,
-        1.0,
-        0.0,
-        18.0
-      ]
-    ],
-    "volume_mm3": 14516.589688501477,
-    "formula_mm3": 14516.58968850162,
-    "section_loops": 2
-  },
-  "pdf": {
-    "true_HLR_samples": [
-      833,
-      1354,
-      791,
-      568
-    ],
-    "dimensions": 12,
-    "arc_segments": 3,
-    "section_axis_segments": 17,
-    "thread_Ra_same_major_leader": true,
-    "section_letter_caps": [
-      7.000000118484927,
-      7.000000118484927,
-      7.000000118484927,
-      7.000000118484927,
-      7.000000118484927
-    ],
-    "dimension_cap": 3.5000000592424634,
-    "stamp": {
-      "format": "А2",
-      "page_mm": [
-        594.0,
-        420.0
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "545103208380a4a4535609e1b433385dc4ecaeb6fa008f23c6adedf8fa0820f3",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "asymmetric_t_slot_nut_fixed_nominal_01",
+    "evidence": {
+      "true_HLR_samples": [
+        833,
+        1354,
+        791,
+        568
       ],
-      "frame_margins_mm": [
-        20,
-        5,
-        5,
-        5
+      "dimensions": 12,
+      "arc_segments": 3,
+      "section_axis_segments": 17,
+      "thread_Ra_same_major_leader": true,
+      "section_letter_caps": [
+        7.000000118484927,
+        7.000000118484927,
+        7.000000118484927,
+        7.000000118484927,
+        7.000000118484927
       ],
-      "form1_mm": [
-        185,
-        55
-      ],
-      "fields_checked": [
-        "1",
-        "2",
-        "3",
-        "5",
-        "6",
-        "8",
-        "10",
-        "35"
-      ],
-      "approval_checked": false,
-      "mass": {
-        "source": "calculated",
-        "display": "0,114",
-        "mass_kg": "0.113955229058650",
-        "approval_checked": false
+      "dimension_cap": 3.5000000592424634,
+      "stamp": {
+        "format": "А2",
+        "page_mm": [
+          594.0,
+          420.0
+        ],
+        "frame_margins_mm": [
+          20,
+          5,
+          5,
+          5
+        ],
+        "form1_mm": [
+          185,
+          55
+        ],
+        "fields_checked": [
+          "1",
+          "2",
+          "3",
+          "5",
+          "6",
+          "8",
+          "10",
+          "35"
+        ],
+        "approval_checked": false,
+        "mass": {
+          "source": "calculated",
+          "display": "0,114",
+          "mass_kg": "0.113955229058650",
+          "approval_checked": false
+        }
+      },
+      "geometry": {
+        "faces": 14,
+        "planes": 13,
+        "cylinder": [
+          [
+            29.0,
+            0.0,
+            4.25,
+            1.0,
+            0.0,
+            18.0
+          ]
+        ],
+        "volume_mm3": 14516.589688501477,
+        "formula_mm3": 14516.58968850162,
+        "section_loops": 2
       }
     }
   },
-  "mutations_rejected": [
-    [
-      "STEP:length",
-      "plane dimension/step/chamfer address"
-    ],
-    [
-      "STEP:width",
-      "plane dimension/step/chamfer address"
-    ],
-    [
-      "STEP:height",
-      "plane dimension/step/chamfer address"
-    ],
-    [
-      "STEP:upper_width",
-      "plane dimension/step/chamfer address"
-    ],
-    [
-      "STEP:upper_height",
-      "plane dimension/step/chamfer address"
-    ],
-    [
-      "STEP:step_length",
-      "plane dimension/step/chamfer address"
-    ],
-    [
-      "STEP:step_height",
-      "plane dimension/step/chamfer address"
-    ],
-    [
-      "STEP:hole_x",
-      "through hole axis, radius or extent"
-    ],
-    [
-      "STEP:hole_y",
-      "through hole axis, radius or extent"
-    ],
-    [
-      "STEP:hole_dia",
-      "through hole axis, radius or extent"
-    ],
-    [
-      "STEP:chamfer_x",
-      "plane dimension/step/chamfer address"
-    ],
-    [
-      "STEP:chamfer_z",
-      "plane dimension/step/chamfer address"
-    ],
-    [
-      "PDF:missing_section",
-      "true HLR contour"
-    ],
-    [
-      "PDF:small_section",
-      "designation cap-height"
-    ],
-    [
-      "PDF:length",
-      "('missing requirement', ['44±0,2'])"
-    ],
-    [
-      "PDF:step_x",
-      "('address', (87, 26, 114, 33.5), '13±0,1', '12±0,1')"
-    ],
-    [
-      "PDF:step_h",
-      "('address', (48, 86, 56, 99), '14±0,1', '15±0,1')"
-    ],
-    [
-      "PDF:chamfer",
-      "('address', (295, 120, 302, 130), '3±0,1', '2±0,1')"
-    ],
-    [
-      "PDF:wrong_cut",
-      "('arrow', (38, 230), (0, -1))"
-    ],
-    [
-      "PDF:wrong_thread_arc",
-      "thread circle must be thin 270 degree arc"
-    ],
-    [
-      "PDF:hole_x",
-      "('missing requirement', ['29±0,1'])"
-    ],
-    [
-      "PDF:width",
-      "('missing requirement', ['26±0,1'])"
-    ],
-    [
-      "PDF:upper_width",
-      "('missing requirement', ['16±0,05'])"
-    ],
-    [
-      "PDF:thread",
-      "('missing requirement', ['M10×1,5–6H'])"
-    ],
-    [
-      "PDF:roughness",
-      "Ra value must remain on the M10 shelf"
-    ],
-    [
-      "PDF:missing_axis",
-      "section axis missing or incorrect"
-    ],
-    [
-      "PDF:thread_rough_minor",
-      "thread Ra symbol disconnected from M10 shelf (ГОСТ 2.309-73, 2.11)"
-    ],
-    [
-      "PDF:thread_rough_detached",
-      "thread Ra symbol disconnected from M10 shelf (ГОСТ 2.309-73, 2.11)"
-    ]
-  ],
-  "pdf_byte_identical": true,
-  "step_semantically_rechecked": true,
+  "manufacturing_release_allowed": false,
+  "exact_pdf_repeat": true,
+  "historical_profile_report": {
+    "sha256": "976a9b7e2f1d27f7cef57810b0ebbd5dfa0006e41bdce5520e8f1f689dd870e6",
+    "pdf_sha256": "0d958307779c91db6b7442cdc593edd6df9e9783b538e6b79c4af5b68d8edffb",
+    "negative_cases_not_relabelled_current": true
+  },
   "sha256": {
     "SPURV-0100.step": "6ff71bcd6e58989eb51bca200fa3740e2529a5310206ad4d7437ea08a86d4659",
-    "SPURV-0100.pdf": "0d958307779c91db6b7442cdc593edd6df9e9783b538e6b79c4af5b68d8edffb",
+    "SPURV-0100.pdf": "545103208380a4a4535609e1b433385dc4ecaeb6fa008f23c6adedf8fa0820f3",
     "requirements.json": "b63b2ea98bba0e26c17a937fd1a112f26858a14a858b58d1e7fcf3ef53eaffeb"
   }
 }

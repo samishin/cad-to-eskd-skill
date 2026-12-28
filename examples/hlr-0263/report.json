@@ -1,0 +1,186 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "analytical_volume_mm3": 43139.846562206454,
+    "actual_volume_mm3": 43139.846556213204,
+    "actual_faces": 37,
+    "physical_roof_probe_pairs": 448,
+    "central_bore_void_probes": 448,
+    "true_crest_valley_heights": [
+      13,
+      8
+    ],
+    "true_section_loops": [
+      2,
+      2,
+      1
+    ],
+    "tangent_section_extrema_mm": [
+      26.457513110645905,
+      19.8997487421324,
+      12.426406871192851
+    ]
+  },
+  "pdf": {
+    "native_top_samples": 11941,
+    "native_top_max_error_mm": 1.248758252359039e-08,
+    "actual_cut_segments": [
+      956,
+      1035,
+      221
+    ],
+    "hatch": [
+      [
+        [
+          233,
+          339
+        ],
+        [
+          0.09871244635193133,
+          1.0
+        ]
+      ],
+      [
+        [
+          233,
+          239
+        ],
+        [
+          0.09012875536480687,
+          1.0
+        ]
+      ],
+      [
+        [
+          138,
+          329
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    ],
+    "auxiliary": {
+      "checked_cells": 7,
+      "upper_mm": [
+        302.00017700195303,
+        422.00017700195303
+      ],
+      "lower_mm": [
+        444.00017700195303,
+        589.000177001953
+      ],
+      "gap_mm": 22,
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          841.0000013563367,
+          594.000177001953
+        ],
+        "bbox_mm": [
+          43.64465510050455,
+          8.38785876168145,
+          66.3496053483751,
+          13.587858973609075
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0263",
+        "glyphs": 10
+      },
+      "graphics_collision": false
+    },
+    "glyph_ink_audit": {
+      "pdf_sha256": "858704ffaec102fe84f2973984273323f37b929b9935eba4c005fa42ad569d25",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 60,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    }
+  },
+  "mutations_rejected": [
+    [
+      "od",
+      "bounds"
+    ],
+    [
+      "bore",
+      "analytical volume"
+    ],
+    [
+      "height",
+      "bounds"
+    ],
+    [
+      "band",
+      "analytical volume"
+    ],
+    [
+      "bandinner",
+      "analytical volume"
+    ],
+    [
+      "pitch",
+      "analytical volume"
+    ],
+    [
+      "missing",
+      "analytical volume"
+    ],
+    [
+      "no_hatch",
+      "('actual hatch', 0, [233, 339], [0.09871244635193133, 0.0])"
+    ],
+    [
+      "wrong_cut",
+      "cut stroke and arrow line"
+    ],
+    [
+      "false_valley",
+      "('native CAD contour', 'B', (-21.999999999992333, 8.0), (-22.197183098583892, 8.0))"
+    ],
+    [
+      "full_tangent",
+      "removed section no projected background"
+    ],
+    [
+      "missing_radial",
+      "addressed radial lines"
+    ],
+    [
+      "shift_radial",
+      "addressed radial lines"
+    ],
+    [
+      "wrong_note",
+      "TT authority"
+    ],
+    [
+      "masked_radial",
+      "visible radial line raster"
+    ],
+    [
+      "masked_TT",
+      "unsupported content operator"
+    ]
+  ],
+  "same_text_multiset_rejected": [
+    "no_hatch",
+    "wrong_cut",
+    "false_valley",
+    "full_tangent",
+    "missing_radial",
+    "shift_radial"
+  ],
+  "sha256": {
+    "SPURV-0263.step": "2c9190266a15e322f7a83e5c525bf72910168496c25459bc9f1429f5c6d96df2",
+    "SPURV-0263.pdf": "858704ffaec102fe84f2973984273323f37b929b9935eba4c005fa42ad569d25",
+    "requirements.json": "f344dae0477dde05117adc9c6984fe11b0d05874ad676aa41c972b58c4f0a571"
+  }
+}

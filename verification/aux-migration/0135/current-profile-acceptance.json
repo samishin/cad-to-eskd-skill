@@ -1,0 +1,368 @@
+{
+  "id": "СПУРВ.0135",
+  "pdf_sha256": "5efd031a9f811946b6ef9a0f7f70b5665edb8dd462de51d8877c54b50a350b92",
+  "profile": "asymmetric_insert_holder_conditional_screw",
+  "evidence": {
+    "pdf_sha256": "5efd031a9f811946b6ef9a0f7f70b5665edb8dd462de51d8877c54b50a350b92",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "asymmetric_insert_holder_conditional_screw_fixed_nominal_01",
+    "evidence": {
+      "HLR_sample_counts": [
+        565,
+        1026,
+        1007,
+        732,
+        1247
+      ],
+      "raster_dark_fractions": {
+        "A_holder": 0.08175110673880964,
+        "A_insert": 0.08607881136950904,
+        "A_screw": 0.0,
+        "B_holder": 0.08175675675675675,
+        "B_insert": 0.08449074074074074,
+        "B_screw": 0.0,
+        "D_holder": 0.08040523844823326,
+        "D_insert": 0.08270521566901408,
+        "D_screw": 0.0,
+        "D_clearance": 0.0
+      },
+      "hatch_direction_scores": {
+        "A_holder": [
+          1.0,
+          0.0
+        ],
+        "A_insert": [
+          0.0,
+          1.0
+        ],
+        "D_holder": [
+          1.0,
+          0.0
+        ],
+        "D_insert": [
+          0.0,
+          1.0
+        ]
+      },
+      "dimension_lines": 8,
+      "actual_positions": 3,
+      "physical_text_layout": {
+        "physical_label_heights": [
+          {
+            "label": "А-А",
+            "center_baseline_mm": [
+              413,
+              58
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 1.98
+          },
+          {
+            "label": "Б-Б",
+            "center_baseline_mm": [
+              400,
+              157
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 1.98
+          },
+          {
+            "label": "В",
+            "center_baseline_mm": [
+              160,
+              240
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 1.98
+          },
+          {
+            "label": "В",
+            "center_baseline_mm": [
+              504,
+              130.5
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 1.98
+          },
+          {
+            "label": "А",
+            "center_baseline_mm": [
+              47,
+              197
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 1.98
+          },
+          {
+            "label": "А",
+            "center_baseline_mm": [
+              262,
+              197
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 1.98
+          },
+          {
+            "label": "Б",
+            "center_baseline_mm": [
+              208,
+              74
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 1.98
+          },
+          {
+            "label": "Б",
+            "center_baseline_mm": [
+              208,
+              119
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 1.98
+          }
+        ],
+        "reference_dimension_ink_height_mm": 3.528,
+        "tt_header_omitted": true,
+        "tt_above_form1": true
+      },
+      "longitudinal_screw_uncut": true,
+      "specification": {
+        "separate_A4": true,
+        "three_positions": true,
+        "three_occurrences": true,
+        "form2": {
+          "form2_mm": [
+            185,
+            40
+          ],
+          "checked_graphs": [
+            "1",
+            "2",
+            "4",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13"
+          ],
+          "graph9": "unknown_blank_blocker",
+          "graph35": "not_inserted_without_authority",
+          "required_segments": 24,
+          "organization_verified": false,
+          "release_allowed": false
+        }
+      },
+      "geometry": {
+        "occurrences": {
+          "P1_HOLDER": {
+            "bbox_mm": [
+              0.0,
+              80.00000000000206,
+              0.0,
+              20.0,
+              0.0,
+              16.0
+            ],
+            "volume_mm3": 24374.769034783,
+            "analytic_volume_mm3": 24374.769034783683,
+            "cylinders": [
+              [
+                2.1,
+                69.0,
+                10.0,
+                5.0,
+                12.0
+              ]
+            ],
+            "position": 1,
+            "address_xcaf": [
+              "0:1:1:1",
+              "0:1:1:1:1"
+            ],
+            "definition_label": "0:1:1:2",
+            "world_matrix_mm": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "P2_INSERT": {
+            "bbox_mm": [
+              58.0,
+              83.00000000000053,
+              3.0,
+              17.000000000001215,
+              12.0,
+              17.0
+            ],
+            "volume_mm3": 1304.961297624476,
+            "analytic_volume_mm3": 1304.9612976244525,
+            "cylinders": [
+              [
+                2.2,
+                69.0,
+                10.0,
+                12.0,
+                14.5
+              ],
+              [
+                4.1,
+                69.0,
+                10.0,
+                14.5,
+                17.0
+              ]
+            ],
+            "position": 2,
+            "address_xcaf": [
+              "0:1:1:1",
+              "0:1:1:1:2"
+            ],
+            "definition_label": "0:1:1:3",
+            "world_matrix_mm": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                58.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                5.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                12.0
+              ],
+              [
+                0,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "P3_SCREW": {
+            "bbox_mm": [
+              65.0,
+              73.0,
+              6.0,
+              14.0,
+              6.0,
+              17.0
+            ],
+            "volume_mm3": 224.8267543553772,
+            "analytic_volume_mm3": 224.82675435537078,
+            "cylinders": [
+              [
+                4.0,
+                69.0,
+                10.0,
+                14.5,
+                17.0
+              ],
+              [
+                2.0,
+                69.0,
+                10.0,
+                6.0,
+                14.5
+              ]
+            ],
+            "position": 3,
+            "address_xcaf": [
+              "0:1:1:1",
+              "0:1:1:1:3"
+            ],
+            "definition_label": "0:1:1:4",
+            "world_matrix_mm": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                69.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                10.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                6.0
+              ],
+              [
+                0,
+                0,
+                0,
+                1
+              ]
+            ]
+          }
+        },
+        "quantities": {
+          "1": 1,
+          "2": 1,
+          "3": 1
+        },
+        "pairwise_overlap_mm3": {
+          "P1_HOLDER P2_INSERT": 0.0,
+          "P1_HOLDER P3_SCREW": 0.0,
+          "P2_INSERT P3_SCREW": 0.0
+        },
+        "actual_floor_contact_mm2": 266.85719155668573,
+        "actual_side_contacts_mm2": [
+          9.848857801796115,
+          83.99999999999999,
+          48.0,
+          68.46897107449479,
+          23.584952830141496
+        ],
+        "actual_head_contact_mm2": 35.060174014062085,
+        "nominal_bottom_clearance_mm": 1.0,
+        "material_witnesses": 19,
+        "thread_confirmed": false
+      },
+      "linked_sha256": {
+        "specification.pdf": "23c5054d0cda074dab69955cd1896702d03c558a7656ee6fa26df5bffab26a77",
+        "specification.csv": "f34be17e05335b233937413184718e6210037fe2837b7db03e4c391a3ce501e5",
+        "xcaf-inventory.json": "d75bbba69aeb56cbcf7dcbf6203a85a15fad1b5e58e89e885ab8f0989a17f2ae"
+      },
+      "xcaf_inventory_rechecked": true
+    }
+  },
+  "proof_sha256": "594b459a1914222f15e97a5c8548aa2c68862097d80b55e342d7c46d196712e6",
+  "render_log_sha256": "02e46fe3dc86d75c2b384125c8540dbc129f2ff1a4576d59da3f2b2aa6cc9b35",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

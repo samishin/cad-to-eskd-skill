@@ -1,0 +1,132 @@
+{
+  "id": "СПУРВ.0131",
+  "pdf_sha256": "f22a33c8f45ff8294f7d4380acd2c0f25b2f3b096ab362278a7812c7743b6d9b",
+  "profile": "semitubular_stepped_rivet",
+  "evidence": {
+    "pdf_sha256": "f22a33c8f45ff8294f7d4380acd2c0f25b2f3b096ab362278a7812c7743b6d9b",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "semitubular_stepped_rivet_fixed_nominal_01",
+    "evidence": {
+      "stamp_graph9_blank": true,
+      "actual_HLR_and_section_samples": [
+        1236,
+        2352,
+        1400,
+        108
+      ],
+      "dimension_lines_checked": 10,
+      "unilateral_stacks": [
+        {
+          "nominal": "⌀9",
+          "deviation": "+0,04",
+          "origin_mm": [
+            211.1,
+            105.692
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "⌀4,2",
+          "deviation": "+0,05",
+          "origin_mm": [
+            101.1,
+            274.107
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        }
+      ],
+      "actual_letter_size_ratio": 2,
+      "blind_bottom_and_fillet_raster_checked": true,
+      "axial_section_loops": 1,
+      "geometry": {
+        "faces": 13,
+        "cylinders": [
+          [
+            4.5,
+            12.0,
+            17.2
+          ],
+          [
+            6.614378277661,
+            18.0,
+            19.5
+          ],
+          [
+            3.5,
+            0.5,
+            11.6
+          ],
+          [
+            2.1,
+            0.4,
+            8.5
+          ]
+        ],
+        "tori": [
+          [
+            5.3,
+            0.8,
+            0.0,
+            0.0,
+            17.2,
+            17.2,
+            18.0
+          ],
+          [
+            3.9,
+            0.4,
+            0.0,
+            0.0,
+            11.6,
+            11.6,
+            12.0
+          ]
+        ],
+        "cones": [
+          [
+            44.999999999974314,
+            0.0,
+            0.5000000000000001,
+            3.5
+          ],
+          [
+            44.999999999974314,
+            0.0,
+            0.4,
+            2.5
+          ]
+        ],
+        "spherical_head_and_bottom": [
+          [
+            8.0,
+            0.0,
+            0.0,
+            15.0,
+            19.5,
+            23.0,
+            6.614378277661325
+          ],
+          [
+            2.1,
+            0.0,
+            0.0,
+            8.5,
+            8.5,
+            10.6,
+            2.1
+          ]
+        ],
+        "analytical_hole_volume_mm3": 138.28138943795952,
+        "volume_mm3": 1176.5746678761766,
+        "analytical_volume_mm3": 1176.5746678757405,
+        "stage": "nominal_before_upsetting_only"
+      }
+    }
+  },
+  "proof_sha256": "6e830b913e1fe2febefbd5beb37faa9334171239f1c1390ee17c589c6dadc012",
+  "render_log_sha256": "b2f86d1e27ea49cdfddf2238df0a85ee70433dcdd80d879d0b44dce45619f8e8",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

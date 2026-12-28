@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0260",
+  "name": "Палец регулировочный",
+  "revision": "02",
+  "material": "",
+  "authority": "Авторское гражданское учебное задание, новая восстановительная редакция 02. Регулировочный палец ручного измерительного приспособления. Номиналы геометрии, учебные отклонения, шероховатость и условные резьбы заданы явно. STEP — гладкая упрощенная геометрия без винтовых поверхностей, не подтверждение получения резьбы или посадки.",
+  "body": {
+    "length": 100,
+    "left_shoulder_x": 24,
+    "right_shoulder_x": 58,
+    "left_diameter": 24,
+    "middle_diameter": 34,
+    "right_diameter": 30,
+    "length_deviation_mm": 0.2,
+    "shoulder_dev_mm": 0.1,
+    "diameter_dev_mm": 0.1
+  },
+  "flats": {
+    "between_mm": 26,
+    "deviation_mm": 0.1,
+    "from_x": 24,
+    "to_x": 58,
+    "symmetric": true
+  },
+  "external_thread": {
+    "designation": "M24×2–6g",
+    "from": "left",
+    "full_length_mm": 20,
+    "length_dev_mm": 0.1,
+    "major_diameter_mm": 24,
+    "symbolic_root_line_offset_paper_mm": 1.4,
+    "no_helix": true
+  },
+  "internal_thread": {
+    "designation": "M12×1,5–6H",
+    "from": "right",
+    "full_length_mm": 22,
+    "length_dev_mm": 0.1,
+    "major_diameter_mm": 12,
+    "symbolic_major_line_offset_paper_mm": 1.5,
+    "no_helix": true
+  },
+  "blind_socket": {
+    "from": "right",
+    "smooth_diameter_mm": 10.5,
+    "depth_mm": 28,
+    "diameter_dev_mm": 0.1,
+    "depth_dev_mm": 0.1,
+    "floor": "flat"
+  },
+  "chamfers": [
+    {
+      "id": "F1",
+      "face": "left external",
+      "axial_mm": 1,
+      "angle_deg": 45
+    },
+    {
+      "id": "F2",
+      "face": "right external",
+      "axial_mm": 2,
+      "angle_deg": 45
+    },
+    {
+      "id": "F3",
+      "face": "right internal",
+      "axial_mm": 1,
+      "angle_deg": 45
+    }
+  ],
+  "chamfer_size_dev_mm": 0.1,
+  "finish": {
+    "two_flats_Ra": 3.2,
+    "right_smooth_cylinder_Ra": 1.6,
+    "general_Ra": 6.3
+  },
+  "manufacturing_release_allowed": false,
+  "no_material_or_process_confirmed": true,
+  "chamfer_angle_dev_deg": 1
+}

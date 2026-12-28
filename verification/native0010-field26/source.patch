@@ -1,0 +1,20 @@
+--- a/assets/a4-shaft-form1.svg
++++ b/assets/a4-shaft-form1.svg
+@@ -3,6 +3,7 @@
+   <title>СПУРВ — А4, проверяемая сетка формы 1</title>
+   <g fill="none" stroke="#181818" stroke-width=".55">
+     <rect x="20" y="5" width="185" height="287"/>
++    <rect x="20" y="5" width="70" height="14"/>
+     <path d="M20 237H205 M85 237V292 M85 252H205 M85 277H205 M155 252V292"/>
+   </g>
+   <g fill="none" stroke="#181818" stroke-width=".25">
+--- a/scripts/annotations.py
++++ b/scripts/annotations.py
+@@ -77,3 +77,7 @@
+         ("material","Material","Материал",120,284.5,3,64),
+         ("scale","Scale","Масштаб",196,264.5,2.8,15)):
+         add_text(doc,page,"Field"+name,fields[key],x,297-top,field_size(fields[key],width,size),label)
++
++    # Графа 26 формы 1: обозначение из подтверждённой графы 2, поворот 180°.
++    duplicate = add_text(doc,page,"FieldDesignation26",fields["designation"],55,285,field_size(fields["designation"],65,4),"Обозначение (графа 26)")
++    duplicate.Rotation = 180

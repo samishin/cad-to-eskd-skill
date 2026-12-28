@@ -1,0 +1,119 @@
+{
+  "id": "СПУРВ.0152",
+  "pdf_sha256": "4b4834360fcbdb15c2b0ecab85488ab81f2fbbdf786d293a5159864f45cde611",
+  "profile": "involute_sector_asymmetric_mount",
+  "evidence": {
+    "pdf_sha256": "4b4834360fcbdb15c2b0ecab85488ab81f2fbbdf786d293a5159864f45cde611",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "involute_sector_asymmetric_mount_fixed_nominal_01",
+    "evidence": {
+      "stamp_graph9_blank": true,
+      "actual_HLR_and_section_samples": [
+        794,
+        823,
+        372,
+        198
+      ],
+      "dimension_lines_checked": 7,
+      "unilateral_stacks": [
+        {
+          "nominal": "⌀10",
+          "deviation": "+0,05",
+          "origin_mm": [
+            145.007,
+            266.3
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        }
+      ],
+      "actual_letter_size_ratio": 2,
+      "section_loops": [
+        2,
+        2
+      ],
+      "roughness_size_and_stroke": {
+        "result": "pass",
+        "main_scale": 1.5,
+        "bracket_scale": 1,
+        "parameter": "Ra 6,3"
+      },
+      "gear_table_parts": 3,
+      "coordinate_vertices": 7,
+      "geometry": {
+        "faces": 59,
+        "surface_types": {
+          "CYLINDER": 26,
+          "EXTRUSION": 22,
+          "PLANE": 11
+        },
+        "actual_bores": [
+          [
+            3.0,
+            21.0,
+            -12.0,
+            0.0,
+            12.0
+          ],
+          [
+            5.0,
+            0.0,
+            0.0,
+            0.0,
+            8.0
+          ],
+          [
+            8.0,
+            0.0,
+            0.0,
+            8.0,
+            12.0
+          ]
+        ],
+        "three_profile_sections": [
+          {
+            "z_mm": 1,
+            "flanks": 22,
+            "tip_arcs": 11,
+            "root_arcs": 12,
+            "profile_points": 2222,
+            "max_polar_tangential_residual_mm": 1.5810782122496546e-06,
+            "ideal_span_5_mm": 27.801669990769767,
+            "analytic_span_5_mm": 27.80167038614164,
+            "contact_radius_mm": 43.62068591854198
+          },
+          {
+            "z_mm": 6,
+            "flanks": 22,
+            "tip_arcs": 11,
+            "root_arcs": 12,
+            "profile_points": 2222,
+            "max_polar_tangential_residual_mm": 1.5810782122496546e-06,
+            "ideal_span_5_mm": 27.801669990769767,
+            "analytic_span_5_mm": 27.80167038614164,
+            "contact_radius_mm": 43.62068591854198
+          },
+          {
+            "z_mm": 11,
+            "flanks": 22,
+            "tip_arcs": 11,
+            "root_arcs": 12,
+            "profile_points": 2222,
+            "max_polar_tangential_residual_mm": 1.5810782122496546e-06,
+            "ideal_span_5_mm": 27.801669990769767,
+            "analytic_span_5_mm": 27.80167038614164,
+            "contact_radius_mm": 43.62068591854198
+          }
+        ],
+        "volume_default_mm3": 23673.66768883236,
+        "independent_ideal_volume_mm3": 23673.66842065769,
+        "default_residual_mm3": -0.0007318253301491495,
+        "adaptive_1e_10_mm3": 23673.71036650861
+      }
+    }
+  },
+  "proof_sha256": "2f87918b83ad5ff47bca62d73d56c1ef502a079f66b18221a6510be7dc567893",
+  "render_log_sha256": "e8aec239b2d1e89d906b2d55a53d81ac2c83922083654bd2d7a61874a7aae32c",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

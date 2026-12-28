@@ -1,0 +1,231 @@
+{
+  "id": "СПУРВ.0061",
+  "pdf_sha256": "b29fd6f7b55d30558ec01e46f81e121425d573f7c9c60dbb24f6992fcb3bc6c4",
+  "profile": "double_keyway_shaft",
+  "evidence": {
+    "pdf_sha256": "b29fd6f7b55d30558ec01e46f81e121425d573f7c9c60dbb24f6992fcb3bc6c4",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "double_keyway_shaft_fixed_nominal_01",
+    "evidence": {
+      "source_tokens": 29,
+      "unilateral_deviations": [
+        {
+          "nominal": "⌀30h6",
+          "deviation": "(-0,013)",
+          "origin_mm": [
+            43.85,
+            80.856
+          ],
+          "baseline_offset_mm": 0.65,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "⌀32h6",
+          "deviation": "(-0,016)",
+          "origin_mm": [
+            266.85,
+            80.88
+          ],
+          "baseline_offset_mm": 0.65,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "28H15",
+          "deviation": "(+0,84)",
+          "origin_mm": [
+            116.157,
+            222.3
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "28H15",
+          "deviation": "(+0,84)",
+          "origin_mm": [
+            210.157,
+            320.3
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "8N9",
+          "deviation": "(-0,036)",
+          "origin_mm": [
+            368.74,
+            25.05
+          ],
+          "baseline_offset_mm": 0.65,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "4",
+          "deviation": "+0,2",
+          "origin_mm": [
+            454.1,
+            53.328
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "27",
+          "deviation": "-0,2",
+          "origin_mm": [
+            520.846,
+            187.646
+          ],
+          "baseline_offset_mm": 0.65,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "10N9",
+          "deviation": "(-0,036)",
+          "origin_mm": [
+            373.109,
+            224.842
+          ],
+          "baseline_offset_mm": 0.65,
+          "size_ratio": 0.714
+        }
+      ],
+      "native_HLR_edges": [
+        39,
+        36,
+        33
+      ],
+      "native_section_edges": [
+        6,
+        7
+      ],
+      "projection_samples": [
+        721,
+        814,
+        793
+      ],
+      "section_samples": [
+        163,
+        173
+      ],
+      "dimension_strokes_bound": 6,
+      "view_arrows_fig14": [
+        {
+          "tip_mm": [
+            103,
+            49
+          ],
+          "head_mm": 5.500028143988722,
+          "free_shaft_mm": 7.500059000651042,
+          "angle_deg": 17.49978139037514,
+          "raster_stations": 22
+        },
+        {
+          "tip_mm": [
+            363.53941758570716,
+            220.11226458128715
+          ],
+          "head_mm": 5.4999519536375505,
+          "free_shaft_mm": 9.500054722360794,
+          "angle_deg": 17.49988892881295,
+          "raster_stations": 26
+        }
+      ],
+      "axis_symbol_graphic": {
+        "height_mm": 3.5,
+        "apex_angle_deg": 60,
+        "frame_height_mm": 7,
+        "base_mm": [
+          [
+            42.97927405783631,
+            52
+          ],
+          [
+            47.02072594216369,
+            52
+          ]
+        ],
+        "vertex_mm": [
+          45,
+          48.5
+        ],
+        "diameter_line_mm": [
+          [
+            45,
+            52
+          ],
+          [
+            45,
+            112
+          ]
+        ],
+        "scope": "graphic only; functional authority not inferred"
+      },
+      "app_a": {
+        "dimension_numeric_glyphs": 33,
+        "dimension_font_h_range_mm": [
+          3.5000000592424634,
+          3.5115894634121405
+        ],
+        "datum_font_h_mm": 3.5000000592424634,
+        "symbols": [
+          {
+            "symbol": "runout",
+            "frame_height_mm": 7,
+            "symbol_extent_mm": 5.6,
+            "font_h_range_mm": [
+              3.5000000592424634,
+              3.5115894634121405
+            ]
+          },
+          {
+            "symbol": "perp",
+            "frame_height_mm": 7,
+            "symbol_extent_mm": 5.6,
+            "font_h_range_mm": [
+              3.5000000592424634,
+              3.5000000592424634
+            ]
+          }
+        ]
+      },
+      "mass_kg_calculated": 0.517026672,
+      "geometry": [
+        {
+          "id": "A",
+          "angle_deg": 3.3247843370312778e-16,
+          "floor_mm": 11.0,
+          "depth_t1_mm": 4,
+          "opposite_to_floor_mm": 26,
+          "chord_to_floor_mm": 3.456832,
+          "width": 8,
+          "radius": 0.2,
+          "interval": [
+            10,
+            38
+          ],
+          "section_edges": 6
+        },
+        {
+          "id": "B",
+          "angle_deg": 67.00000000000043,
+          "floor_mm": 11.0,
+          "depth_t1_mm": 5,
+          "opposite_to_floor_mm": 27,
+          "chord_to_floor_mm": 4.198684,
+          "width": 10,
+          "radius": 0.3,
+          "interval": [
+            57,
+            85
+          ],
+          "section_edges": 7
+        }
+      ]
+    }
+  },
+  "proof_sha256": "d7c30c99658c62c8255c4a0dc1bf0a71ec0a04a9d5e9bdef972729b371ba0813",
+  "render_log_sha256": "7e46adec392d6ae6ce93962ee61884b515805281013abaeb0230de478ef224ca",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

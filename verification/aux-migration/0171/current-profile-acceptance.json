@@ -1,0 +1,186 @@
+{
+  "id": "СПУРВ.0171",
+  "pdf_sha256": "0a7e502a65efb85b304d9ca13d37316aa653a22e63d1702220a07e061208b80d",
+  "profile": "inclined_stopped_asymmetric_undercut_prismatic_guide",
+  "evidence": {
+    "pdf_sha256": "0a7e502a65efb85b304d9ca13d37316aa653a22e63d1702220a07e061208b80d",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "inclined_stopped_asymmetric_undercut_prismatic_guide_fixed_nominal_01",
+    "evidence": {
+      "stamp_ok": true,
+      "real_hlr_samples": [
+        1278,
+        1319,
+        1284
+      ],
+      "actual_floor_raster_samples": 59,
+      "dimension_lines_checked": 6,
+      "local_coordinate_vertices": 4,
+      "numbered_holes": 2,
+      "actual_angular_arc": true,
+      "actual_letter_height_ratio": 2,
+      "unilateral_stacks": [
+        {
+          "nominal": "⌀7",
+          "deviation": "+0,15",
+          "origin_mm": [
+            377.979,
+            297.9
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "⌀7",
+          "deviation": "+0,15",
+          "origin_mm": [
+            377.979,
+            310.9
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        }
+      ],
+      "roughness_size_and_stroke": {
+        "result": "pass",
+        "main_scale": 1.5,
+        "bracket_scale": 1,
+        "parameter": "Ra 6,3"
+      },
+      "geometry": {
+        "faces": 13,
+        "volume_mm3": 129203.08025835804,
+        "analytic_volume_mm3": 129203.08025815479,
+        "actual_uv_sections": [
+          {
+            "plane_y": 16.1,
+            "uv_vertices": [
+              [
+                -4.999999999999754,
+                3.999023334699814e-13
+              ],
+              [
+                4.999999999999795,
+                -5.431211036466266e-13
+              ],
+              [
+                7.999999999999917,
+                6.999999999999579
+              ],
+              [
+                -10.000000000000025,
+                7.000000000000243
+              ]
+            ]
+          },
+          {
+            "plane_y": 40,
+            "uv_vertices": [
+              [
+                -4.999999999999754,
+                3.999023334699814e-13
+              ],
+              [
+                4.999999999999795,
+                -5.431211036466266e-13
+              ],
+              [
+                7.999999999999917,
+                6.999999999999579
+              ],
+              [
+                -10.000000000000025,
+                7.000000000000243
+              ]
+            ]
+          },
+          {
+            "plane_y": 64.1,
+            "uv_vertices": [
+              [
+                -4.999999999999754,
+                3.999023334699814e-13
+              ],
+              [
+                4.999999999999795,
+                -5.431211036466266e-13
+              ],
+              [
+                7.999999999999917,
+                6.999999999999579
+              ],
+              [
+                -10.000000000000025,
+                7.000000000000243
+              ]
+            ]
+          }
+        ],
+        "longitudinal_vertices": [
+          [
+            80.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            26.57437415777959
+          ],
+          [
+            0.0,
+            26.57437415777959
+          ],
+          [
+            16.0,
+            26.574374157787613
+          ],
+          [
+            65.0,
+            26.574374157787613
+          ],
+          [
+            16.0,
+            19.327440894920866
+          ],
+          [
+            65.0,
+            19.327440894920866
+          ]
+        ],
+        "mounting_cylinders": [
+          [
+            53.0,
+            68.0,
+            3.5,
+            0.0,
+            33.13912937236054
+          ],
+          [
+            12.0,
+            12.0,
+            3.5,
+            0.0,
+            22.153212482683536
+          ]
+        ],
+        "actual_stopped_end_wall_areas": [
+          [
+            16.0,
+            97.99999999996255
+          ],
+          [
+            65.0,
+            97.99999999996255
+          ]
+        ]
+      }
+    }
+  },
+  "proof_sha256": "6c0cfba6d8950019e3cbd3aa23ba962b3cc6297e796dc0df7854b50fa4396c30",
+  "render_log_sha256": "5a693f30892eef64f6a0f973e175a7535e03e6703761eb18afe55d2506109dc3",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

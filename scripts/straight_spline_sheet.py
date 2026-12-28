@@ -147,7 +147,7 @@ def draw(path,g,r,mode=""):
         s.text(408,290+9*i,t,3.65,False)
     s.text(408,349,"Учебный лист. Не для производства.",3.8,False)
     form1(s,designation=r["designation"],name=NAME,material=r["material"],
-          page_format="А2",scale="2:1",revision=r["revision"],auxiliary=False)
+          page_format="А2",scale="2:1",revision=r["revision"],auxiliary=True)
     s.finish()
 
 

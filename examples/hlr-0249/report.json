@@ -1,0 +1,514 @@
+{
+  "status": "pass",
+  "designation": "СПУРВ.0249",
+  "revision": "02",
+  "step_sha256": "4dcbaf215efcf29d6184dca702dee7a67eb5f649d046424add209e1dc6e5d2b8",
+  "pdf_sha256": "53f4e4b33d0bdb01ee49d47de833f68ca4a1645ce60d2f57af07785096cc519c",
+  "requirements_sha256": "a808b076a004b8a83dff9496b1e77671c088c785ed15c371d2226402bb9145fd",
+  "glyph_audit_sha256": "26b5c6bdef584ab0b2a0bb647e0832bdb508a3a3fd8ba0abe99987c4a04b04a2",
+  "CAD": {
+    "solid_count": 1,
+    "volume_mm3": 258289.1816075416,
+    "actual_cylinders": [
+      [
+        0.0,
+        18.0,
+        12.0
+      ],
+      [
+        18.0,
+        56.0,
+        25.0
+      ],
+      [
+        56.0,
+        62.0,
+        22.0
+      ],
+      [
+        62.0,
+        142.0,
+        25.0
+      ],
+      [
+        130.0,
+        160.0,
+        6.0
+      ],
+      [
+        142.0,
+        160.0,
+        15.0
+      ]
+    ],
+    "actual_classification_probes": 1368,
+    "treatment_geometry_intervals": [
+      [
+        "З1",
+        28,
+        56
+      ],
+      [
+        "З1",
+        62,
+        90
+      ],
+      [
+        "З2",
+        106,
+        132
+      ]
+    ],
+    "cut_loops": 1,
+    "remaining_volume_mm3": 129144.59080378056
+  },
+  "PDF": {
+    "native_contour_segments": [
+      1280,
+      1447,
+      445,
+      1280
+    ],
+    "local_contour_segments": 63,
+    "hatch_material": [
+      1725,
+      1725
+    ],
+    "hatch_void": [
+      0,
+      309
+    ],
+    "linear_dimension_count": 10,
+    "diameter_count": 5,
+    "physical_treatment_marks": 6,
+    "physical_treatment_ink_witnesses": 66,
+    "treatment_offset_mm": 0.9,
+    "thickness_mm": 0.38,
+    "treatment_leaders": 3,
+    "TT_rows": 11,
+    "view_arrow": {
+      "tip_mm": [
+        462,
+        125
+      ],
+      "head_mm": 5.199820285373221,
+      "free_shaft_mm": 12.800209214952247,
+      "angle_deg": 17.999558160057223,
+      "raster_stations": 32
+    },
+    "cut_trace_length_mm": 8,
+    "cut_arrow_outer_offset_mm": 2.5,
+    "auxiliary": {
+      "upper_start_mm": 302.0,
+      "lower_start_mm": 444.0,
+      "gap_mm": 22,
+      "actual_cells": 7,
+      "actual_divider_widths_mm": [
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          841.0000013563367,
+          594.000177001953
+        ],
+        "bbox_mm": [
+          43.540774705674906,
+          8.38785876168145,
+          66.45116568671332,
+          13.587858973609075
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0249",
+        "glyphs": 10
+      }
+    },
+    "manufacturing_release_allowed": false
+  },
+  "exact_replay": true,
+  "negative_count": 62,
+  "negatives": [
+    {
+      "mutation": "material:unknown assertion",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "manufacturing_technology:not authorized",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "hardness_method:not authorized",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "linear_tolerance:0.1",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "roughness:3.2",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "relief_excluded:False",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "manufacturing_release_allowed:True",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "zones:[{'address': 'З1', 'intervals_mm': [[28, 90]], 'diameter_mm': 50, 'entire_circumference': True, 'depth_mm': [0.7, 0.9], 'HRC': [48, 52]}, {'address': 'З2', 'intervals_mm': [[106, 132]], 'diameter_mm': 50, 'entire_circumference': True, 'depth_mm': [1.1, 1.3], 'HRC': [54, 58]}]",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "zones:[{'address': 'З1', 'intervals_mm': [[28, 56], [62, 90]], 'diameter_mm': 50, 'entire_circumference': True, 'depth_mm': [0.7, 0.9], 'HRC': [54, 58]}, {'address': 'З2', 'intervals_mm': [[106, 132]], 'diameter_mm': 50, 'entire_circumference': True, 'depth_mm': [1.1, 1.3], 'HRC': [54, 58]}]",
+      "kind": "requirements",
+      "rejected": true,
+      "reason": "authorial scope mismatch"
+    },
+    {
+      "mutation": "left_neck",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('cylinder', 0.12, 12.06, 0.0)"
+    },
+    {
+      "mutation": "roll_diameter",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "no_relief",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('cylinder', 56.12, 22.06, 0.0)"
+    },
+    {
+      "mutation": "relief_x",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('cylinder', 56.12, 22.06, 0.0)"
+    },
+    {
+      "mutation": "relief_width",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('cylinder', 62.12, 24.94, 0.0)"
+    },
+    {
+      "mutation": "right_neck",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('cylinder', 142.12, 15.06, 0.0)"
+    },
+    {
+      "mutation": "right_shoulder",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('cylinder', 141.88, 24.94, 0.0)"
+    },
+    {
+      "mutation": "wrong_length",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "bore_depth",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('bore', 130.2, 5.9, 0.0)"
+    },
+    {
+      "mutation": "through_bore",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('bore', 12, 5.9, 0.0)"
+    },
+    {
+      "mutation": "bore_diameter",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('bore', 130.2, 6.1, 0.0)"
+    },
+    {
+      "mutation": "no_bore",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('bore', 130.2, 5.9, 0.0)"
+    },
+    {
+      "mutation": "bore_eccentric",
+      "kind": "STEP",
+      "rejected": true,
+      "reason": "('bore', 130.2, 6.1, 0.0)"
+    },
+    {
+      "mutation": "no_hatch",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('actual hatch', 0, 1725, 0, 309)"
+    },
+    {
+      "mutation": "void_hatch",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('actual hatch', 1725, 1725, 74, 309)"
+    },
+    {
+      "mutation": "bad_cut_label",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "bad_end_label",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "reverse_cut",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "short_cut_trace",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "centered_cut_arrow",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "short_view_head",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('aux view arrow ГОСТ 2.305-2008 fig14', (462, 125), 2.700059000650981, 15.299970499674487, 17.996296483736483)"
+    },
+    {
+      "mutation": "bad_length",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('horizontal dimension', '160', '161')"
+    },
+    {
+      "mutation": "bad_relief_width",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('horizontal dimension', '6', '7')"
+    },
+    {
+      "mutation": "bad_left_dia",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('diameter', 'Ø24', 'Ø25')"
+    },
+    {
+      "mutation": "bad_right_dia",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('diameter', 'Ø30', 'Ø31')"
+    },
+    {
+      "mutation": "bad_relief_dia",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "bad_roll_dia",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('diameter', 'Ø50', 'Ø51')"
+    },
+    {
+      "mutation": "bad_bore_dia",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('diameter', 'Ø12', 'Ø13')"
+    },
+    {
+      "mutation": "bad_depth",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('horizontal dimension', '30', '29')"
+    },
+    {
+      "mutation": "no_detail",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "actual local detail contour"
+    },
+    {
+      "mutation": "bridged_relief",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('six separate actual treatment marks', [((175.99999143812389, 424.1001685248481), (299.99999152289496, 424.1001685248481), 0.3799998776780234, '[ 50.31496 3.968504 1.984252 3.968504 ] 0'), ((175.99999143812389, 525.9001563178168), (299.99999152289496, 525.9001563178168), 0.3799998776780234, '[ 50.31496 3.968504 1.984252 3.968504 ] 0'), ((332.00001932779946, 424.1001685248481), (384.0000322129991, 424.1001685248481), 0.3799998776780234, '[ 16.29921 3.968504 1.984252 3.968504 ] 0'), ((332.00001932779946, 525.9001563178168), (384.0000322129991, 525.9001563178168), 0.3799998776780234, '[ 16.29921 3.968504 1.984252 3.968504 ] 0')])"
+    },
+    {
+      "mutation": "swapped_extent",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('address', 176, 232, 424.1)"
+    },
+    {
+      "mutation": "missing_zone",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('six separate actual treatment marks', [((175.99999143812389, 424.1001685248481), (232.00000779893662, 424.1001685248481), 0.3799998776780234, '[ 18.18898 3.968504 1.984252 3.968504 ] 0'), ((175.99999143812389, 525.9001563178168), (232.00000779893662, 525.9001563178168), 0.3799998776780234, '[ 18.18898 3.968504 1.984252 3.968504 ] 0'), ((243.99998592800563, 424.1001685248481), (299.99999152289496, 424.1001685248481), 0.3799998776780234, '[ 18.18898 3.968504 1.984252 3.968504 ] 0'), ((243.99998592800563, 525.9001563178168), (299.99999152289496, 525.9001563178168), 0.3799998776780234, '[ 18.18898 3.968504 1.984252 3.968504 ] 0')])"
+    },
+    {
+      "mutation": "bad_offset",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('address', 176, 232, 424.1)"
+    },
+    {
+      "mutation": "zero_offset",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('address', 176, 232, 424.1)"
+    },
+    {
+      "mutation": "upper_only",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('six separate actual treatment marks', [((175.99999143812389, 424.1001685248481), (232.00000779893662, 424.1001685248481), 0.3799998776780234, '[ 18.18898 3.968504 1.984252 3.968504 ] 0'), ((243.99998592800563, 424.1001685248481), (299.99999152289496, 424.1001685248481), 0.3799998776780234, '[ 18.18898 3.968504 1.984252 3.968504 ] 0'), ((332.00001932779946, 424.1001685248481), (384.0000322129991, 424.1001685248481), 0.3799998776780234, '[ 16.29921 3.968504 1.984252 3.968504 ] 0')])"
+    },
+    {
+      "mutation": "solid_treatment",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('six separate actual treatment marks', [])"
+    },
+    {
+      "mutation": "thin_treatment",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "paper ink minimum"
+    },
+    {
+      "mutation": "too_thick_treatment",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "wrong_dash",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('dash pattern', [12.000000694444442, 1.400000022222222, 0.700000011111111, 1.400000022222222])"
+    },
+    {
+      "mutation": "bad_zone_start",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('horizontal dimension', '28', '27')"
+    },
+    {
+      "mutation": "swap_HRC",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('treatment values', 'З1:h1,1...1,3;54...58HRC')"
+    },
+    {
+      "mutation": "wrong_h",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('treatment values', 'З1:h0,6...0,8;48...52HRC')"
+    },
+    {
+      "mutation": "wrong_leader",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "actual treatment leader contact"
+    },
+    {
+      "mutation": "missing_leader",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "actual treatment leader contact"
+    },
+    {
+      "mutation": "mask_treatment",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "('masked dot', 194.08333597222222, 424.1)"
+    },
+    {
+      "mutation": "bad_TT",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "1.З1—участки28...56и62...90мм.2.З2—участок106...132мм.Отсчетотлевоготорца.3.З1иЗ2—повсейокружностиØ50.КанавкавключенавЗ1.4.hиHRC—учебныетребования.Методыконтролянезаданы.5.Материал,технологиянезаданы.ДопускиразмеровиRaнезаданы.6.Учебнаягеометрия.Недляпроизводства."
+    },
+    {
+      "mutation": "old_TT_position",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "aux_old_position",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "FORM1_AUX_GRAPH19_25: (302.00017700195303, 60, 'Перв. примен.', 0, 0, 0)"
+    },
+    {
+      "mutation": "field26_empty",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "FIELD26_EMPTY"
+    },
+    {
+      "mutation": "field26_wrong_angle",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "FIELD26_ANGLE"
+    },
+    {
+      "mutation": "field26_wrong_id",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "FIELD26_IDENTITY"
+    },
+    {
+      "mutation": "field26_mask",
+      "kind": "PDF",
+      "rejected": true,
+      "reason": "FIELD26_MASK"
+    }
+  ],
+  "manufacturing_release_allowed": false
+}

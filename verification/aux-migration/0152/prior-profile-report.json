@@ -1,0 +1,298 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 59,
+    "surface_types": {
+      "PLANE": 11,
+      "EXTRUSION": 22,
+      "CYLINDER": 26
+    },
+    "actual_bores": [
+      [
+        3.0,
+        21.0,
+        -12.0,
+        0.0,
+        12.0
+      ],
+      [
+        5.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0
+      ],
+      [
+        8.0,
+        0.0,
+        0.0,
+        8.0,
+        12.0
+      ]
+    ],
+    "three_profile_sections": [
+      {
+        "z_mm": 1,
+        "flanks": 22,
+        "tip_arcs": 11,
+        "root_arcs": 12,
+        "profile_points": 2222,
+        "max_polar_tangential_residual_mm": 1.5810782122496546e-06,
+        "ideal_span_5_mm": 27.801669990769767,
+        "analytic_span_5_mm": 27.80167038614164,
+        "contact_radius_mm": 43.62068591854198
+      },
+      {
+        "z_mm": 6,
+        "flanks": 22,
+        "tip_arcs": 11,
+        "root_arcs": 12,
+        "profile_points": 2222,
+        "max_polar_tangential_residual_mm": 1.5810782122496546e-06,
+        "ideal_span_5_mm": 27.801669990769767,
+        "analytic_span_5_mm": 27.80167038614164,
+        "contact_radius_mm": 43.62068591854198
+      },
+      {
+        "z_mm": 11,
+        "flanks": 22,
+        "tip_arcs": 11,
+        "root_arcs": 12,
+        "profile_points": 2222,
+        "max_polar_tangential_residual_mm": 1.5810782122496546e-06,
+        "ideal_span_5_mm": 27.801669990769767,
+        "analytic_span_5_mm": 27.80167038614164,
+        "contact_radius_mm": 43.62068591854198
+      }
+    ],
+    "volume_default_mm3": 23673.66768883236,
+    "independent_ideal_volume_mm3": 23673.66842065769,
+    "default_residual_mm3": -0.0007318253301491495,
+    "adaptive_1e_10_mm3": 23673.71036650861
+  },
+  "pdf": {
+    "stamp_graph9_blank": true,
+    "actual_HLR_and_section_samples": [
+      794,
+      823,
+      372,
+      198
+    ],
+    "dimension_lines_checked": 7,
+    "unilateral_stacks": [
+      {
+        "nominal": "⌀10",
+        "deviation": "+0,05",
+        "origin_mm": [
+          145.007,
+          266.3
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      }
+    ],
+    "actual_letter_size_ratio": 2,
+    "section_loops": [
+      2,
+      2
+    ],
+    "roughness_size_and_stroke": {
+      "result": "pass",
+      "main_scale": 1.5,
+      "bracket_scale": 1,
+      "parameter": "Ra 6,3"
+    },
+    "gear_table_parts": 3,
+    "coordinate_vertices": 7
+  },
+  "mutations_rejected": [
+    [
+      "pressure",
+      "independent ideal volume coarse check"
+    ],
+    [
+      "teeth_ref",
+      "envelope"
+    ],
+    [
+      "teeth_actual",
+      "('actual surfaces', {'PLANE': 11, 'EXTRUSION': 18, 'CYLINDER': 22})"
+    ],
+    [
+      "tooth_thickness",
+      "independent ideal volume coarse check"
+    ],
+    [
+      "width",
+      "envelope"
+    ],
+    [
+      "tip",
+      "envelope"
+    ],
+    [
+      "root",
+      "independent ideal volume coarse check"
+    ],
+    [
+      "primary_d",
+      "actual cylinders"
+    ],
+    [
+      "counterbore_d",
+      "actual cylinders"
+    ],
+    [
+      "counterbore_depth",
+      "actual cylinders"
+    ],
+    [
+      "secondary_d",
+      "actual cylinders"
+    ],
+    [
+      "tail_shift",
+      "envelope"
+    ],
+    [
+      "tail_chamfer",
+      "independent ideal volume coarse check"
+    ],
+    [
+      "not_involute",
+      "independent ideal volume coarse check"
+    ],
+    [
+      "tooth_phase",
+      "12 true root arcs / sector limits"
+    ],
+    [
+      "primary_shift",
+      "actual cylinders"
+    ],
+    [
+      "secondary_shift",
+      "actual cylinders"
+    ],
+    [
+      "counterbore_shift",
+      "actual cylinders"
+    ],
+    [
+      "pitch_continuous",
+      "('arc line style', 88, '[] 0')"
+    ],
+    [
+      "sector_angle",
+      "('addressed size', (257, 110, 263, 120), '91°*', '90°*')"
+    ],
+    [
+      "tip_d",
+      "('addressed size', (256, 40, 267, 47), '⌀93*', '⌀92*')"
+    ],
+    [
+      "tail_table",
+      "('coordinate table', 3, '-10')"
+    ],
+    [
+      "secondary_x",
+      "('addressed size', (158, 184, 174, 191), '22±0,05', '21±0,05')"
+    ],
+    [
+      "secondary_y",
+      "('addressed size', (92, 119, 99, 135), '13±0,05', '12±0,05')"
+    ],
+    [
+      "cut_direction",
+      "('arrow', (116, 115), (0.0, -1.0))"
+    ],
+    [
+      "small_label",
+      "actual letter size ratio"
+    ],
+    [
+      "hatched_tooth",
+      "tooth incorrectly hatched"
+    ],
+    [
+      "width",
+      "('addressed size', (104, 239, 111, 251), '13±0,1', '12±0,1')"
+    ],
+    [
+      "counterbore_d",
+      "('addressed size', (136, 220, 154, 227), '⌀17±0,05', '⌀16±0,05')"
+    ],
+    [
+      "counterbore_depth",
+      "('addressed size', (113, 230, 120, 244), '5±0,05', '4±0,05')"
+    ],
+    [
+      "fit",
+      "('addressed size', (137, 263, 153, 271), '⌀10+0,06', '⌀10+0,05')"
+    ],
+    [
+      "hatch_B",
+      "B-B right material hatch"
+    ],
+    [
+      "secondary_d",
+      "('addressed size', (343, 264, 361, 271), '⌀7±0,05', '⌀6±0,05')"
+    ],
+    [
+      "reference_z",
+      "('gear table', 1, '44')"
+    ],
+    [
+      "span",
+      "('gear table', 10, '27,802*')"
+    ],
+    [
+      "sector_z",
+      "('gear table', 14, '11')"
+    ],
+    [
+      "wrong_table_divider",
+      "table part divider"
+    ],
+    [
+      "rough_main_1x",
+      "roughness short leg"
+    ],
+    [
+      "rough_bracket_1_5x",
+      "roughness short leg"
+    ],
+    [
+      "physical flank mask",
+      "local physical flank raster"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "pressure": 1.982647738095693,
+    "teeth_ref": 667.5786434595175,
+    "teeth_actual": -1287.692214083214,
+    "tooth_thickness": 35.43749992493758,
+    "width": 604.0939035500487,
+    "tip": -2.5066825638423325,
+    "root": 18.51447621234911,
+    "primary_d": -25.38406859987299,
+    "counterbore_d": -20.23185664798075,
+    "counterbore_depth": -49.00884541527921,
+    "secondary_d": -22.996458183148206,
+    "tail_shift": 74.9999981153087,
+    "tail_chamfer": -39.00000001927765,
+    "not_involute": 26.474729214358376,
+    "tooth_phase": -6.179470801725984e-08,
+    "primary_shift": 4.640205588657409e-07,
+    "secondary_shift": -1.928128767758608e-08,
+    "counterbore_shift": 2.2237145458348095e-07
+  },
+  "deterministic_pdf": true,
+  "STEP_same_except_FILE_NAME_time": true,
+  "sha256": {
+    "SPURV-0152.step": "2e9cfbf75672404490cb2e9793e0f17ce8b006d628250ae68f8ad01de8b4c171",
+    "SPURV-0152.pdf": "643963d5ce722e3251c4c44ca9da7c2f89f0ddf5ae9b392fa164268941092d47",
+    "requirements.json": "be1502d24e933378f43e3d87a1f1f304e61c2f83ea6504739f9cdeb06ede71a5"
+  }
+}

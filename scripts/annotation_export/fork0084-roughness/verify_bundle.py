@@ -19,7 +19,7 @@ def paths(case,root):
 
 def check(bundle,root):
  doc=json.loads((bundle/'annotations.json').read_text());case=doc['profile'];pdf,req,steps=paths(case,root);r=json.loads(req.read_text());src=doc['source']
- assert case=='0084' and src['pdf_sha256']=='a617996a4f2d7a4937d2d60435bf33eb437b893b14f5ab37c1977f056cc88200' and src['step_sha256']=={'SPURV-0084.step':'ab2227b6aa8eb4776b1b97b820ff1db0b44a39b51e76e63310f8c713fe897d33'} and src['requirements_sha256']=='85a5a1c2215bccf19679cef2f91eed5e7258d776dd488a9d82aecfc409474320','pinned source identity'
+ assert case=='0084' and src['pdf_sha256']=='f77f2bbc64077068549f29dce9d48b03e6f1c3ee6658c9e1e86588e1d30e41b1' and src['step_sha256']=={'SPURV-0084.step':'ab2227b6aa8eb4776b1b97b820ff1db0b44a39b51e76e63310f8c713fe897d33'} and src['requirements_sha256']=='85a5a1c2215bccf19679cef2f91eed5e7258d776dd488a9d82aecfc409474320','pinned source identity'
  assert src['pdf_sha256']==sha(pdf) and src['requirements_sha256']==sha(req) and src['step_sha256']=={p.name:sha(p) for p in steps},'source hashes mismatch'
  assert doc['manufacturing_release_allowed'] is False,'no release' 
  assert doc['training_only'] is True and doc['split']=='unassigned','training/holdout gate'

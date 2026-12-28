@@ -1,0 +1,88 @@
+--- a/scripts/conical_sleeve_sheet.py
++++ b/scripts/conical_sleeve_sheet.py
+@@ -185,7 +185,7 @@
+     for y,t in notes(r):
+         s.text(294,y,t,3.7,False)
+     form1(s,designation=r['designation'],name=NAME,material=r['material'],
+-          page_format='А3',scale='2:1',revision=r['revision'],auxiliary=False)
++          page_format='А3',scale='2:1',revision=r['revision'],auxiliary=True)
+     s.finish()
+ 
+ 
+--- a/scripts/dovetail_guide_sheet.py
++++ b/scripts/dovetail_guide_sheet.py
+@@ -219,7 +219,7 @@
+     s.text(408,63,"3. Заусенцы удалить.",3.45,False)
+     s.text(408,75,"УЧЕБНЫЙ ЛИСТ. НЕ ДЛЯ ПРОИЗВОДСТВА.",3.55,False)
+     form1(s,designation=r["designation"],name=NAME,material=r["material"],
+-          page_format="А2",scale="2:1",revision=r["revision"],auxiliary=False)
++          page_format="А2",scale="2:1",revision=r["revision"],auxiliary=True)
+     s.finish()
+ 
+ 
+--- a/scripts/straight_spline_sheet.py
++++ b/scripts/straight_spline_sheet.py
+@@ -147,7 +147,7 @@
+         s.text(408,290+9*i,t,3.65,False)
+     s.text(408,349,"Учебный лист. Не для производства.",3.8,False)
+     form1(s,designation=r["designation"],name=NAME,material=r["material"],
+-          page_format="А2",scale="2:1",revision=r["revision"],auxiliary=False)
++          page_format="А2",scale="2:1",revision=r["revision"],auxiliary=True)
+     s.finish()
+ 
+ 
+--- a/scripts/grouped_plate_sheet.py
++++ b/scripts/grouped_plate_sheet.py
+@@ -156,7 +156,7 @@
+     for i,line in enumerate(lines):s.text(408,285+i*7,line,3.85,False)
+     s.text(57,375,"Учебный образец. Не для производства.",3.8,False)
+     form1(s,designation=req["designation"],name=req["name"],material=req["material"],
+-          scale="2:1",page_format="А2",revision=req["revision"],auxiliary=False)
++          scale="2:1",page_format="А2",revision=req["revision"],auxiliary=True)
+     s.finish()
+ 
+ 
+--- a/scripts/inclined_window_sheet.py
++++ b/scripts/inclined_window_sheet.py
+@@ -138,7 +138,7 @@
+     for i,t in enumerate(tt):s.text(231,78+i*8,t,3.65,False)
+     s.text(231,194,"Учебный образец. Не для производства.",3.7,False)
+     form1(s,designation=req["designation"],name=req["name"],material=req["material"],scale="2:1",
+-          page_format="А3",revision=req["revision"],auxiliary=False)
++          page_format="А3",revision=req["revision"],auxiliary=True)
+     s.finish()
+ 
+ 
+--- a/scripts/honed_sleeve_sheet.py
++++ b/scripts/honed_sleeve_sheet.py
+@@ -132,7 +132,7 @@
+     for i,t in enumerate(tt):s.text(242,60+i*8,t,3.65,False)
+     s.text(242,176,"Учебный образец. Не для производства.",3.7,False)
+     form1(s,designation=r["designation"],name=r["name"],material=r["material"],scale="2:1",
+-          page_format="А3",revision=r["revision"],auxiliary=False)
++          page_format="А3",revision=r["revision"],auxiliary=True)
+     s.finish()
+ 
+ 
+--- a/scripts/z_bracket_sheet.py
++++ b/scripts/z_bracket_sheet.py
+@@ -104,7 +104,7 @@
+         s.text(259,y,t,3.55,False)
+     s.text(49,265,"Учебный образец. Не для производства.",3.7,False)
+     form1(s,designation=r["designation"],name=r["name"],material=r["material"],scale="2:1",
+-          page_format="А3",revision=r["revision"],auxiliary=False)
++          page_format="А3",revision=r["revision"],auxiliary=True)
+     s.finish()
+ 
+ def audit(path,g,r):
+--- a/scripts/partial_datum_sheet.py
++++ b/scripts/partial_datum_sheet.py
+@@ -95,7 +95,7 @@
+         s.text(391,57+9*i,t,3.75,False)
+     s.text(391,129,"Учебный образец. Не для производства.",3.8,False)
+     form1(s,designation=r["designation"],name=r["name"],material=r["material"],scale="2:1",
+-          page_format="А2",revision=r["revision"],auxiliary=False)
++          page_format="А2",revision=r["revision"],auxiliary=True)
+     s.finish()
+ 
+ def audit(path,g,r):

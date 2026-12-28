@@ -1,0 +1,87 @@
+{
+  "id": "СПУРВ.0231",
+  "pdf_sha256": "12d41945ef50f7214cff24b1be0329014627c68cd0abc21c0b7c87c5bf4ca198",
+  "profile": "civilian_eye_adjustment_screw_tangent_neck_asymmetric_boss_symbolic_external_thread_relief_separate_groove",
+  "evidence": {
+    "pdf_sha256": "12d41945ef50f7214cff24b1be0329014627c68cd0abc21c0b7c87c5bf4ca198",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "civilian_eye_adjustment_screw_tangent_neck_asymmetric_boss_symbolic_external_thread_relief_separate_groove_fixed_nominal_01",
+    "evidence": {
+      "form1_checked": true,
+      "vector_raster_samples": [
+        2048,
+        1852,
+        1455,
+        1172
+      ],
+      "addressed_dimensions": 20,
+      "external_thread_3_views": true,
+      "thread_end_arc_deg": 270,
+      "thread_paper_gap_mm": 1.2,
+      "true_chamfer_dimension": true,
+      "thread_Ra_continuation": true,
+      "physical_thread_boundary_witnesses": 18,
+      "hatch_to_major_witnesses": 2,
+      "hatch_required_probes": 12,
+      "hatch_forbidden_probes": 6,
+      "paper_spacing": [
+        {
+          "id": "overall-to-hole",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "hole-to-neck",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "neck-to-shoulder",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "shoulder-to-groove",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "groove-to-thread",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        }
+      ],
+      "manufacturing_release_allowed": false,
+      "geometry": {
+        "faces": 22,
+        "analytic_cylinders": 9,
+        "actual_chamfer_cones": 1,
+        "tangent_planes": 2,
+        "material_witnesses": 708,
+        "section_loops": 2,
+        "volume_mm3": 48354.24815680247,
+        "thread_authority": "symbolic external envelope only, pitch/6g/hand from author requirements",
+        "manufacturing_release_allowed": false
+      }
+    }
+  },
+  "proof_sha256": "12c0392eb149d022b311770ea675681dda4b0c29dec68809e0c652f1f7eacbe1",
+  "render_log_sha256": "519705203277a923f9e07184ec3f849f200f16799a4260a1db442beaf24a50d6",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

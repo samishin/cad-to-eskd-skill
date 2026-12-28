@@ -1,0 +1,330 @@
+{
+  "pdf_sha256": "7b7c38f571a96dfb80955b0bee602901ac7554b3a096cee065e3161d7408fe03",
+  "step_sha256": "c4b3627123a186e85b12afe01be17fc210e7ee5f6f712544787b1e9d1c99f0f0",
+  "requirements_sha256": "6b03609f3421f9eaebc2451079474b0270ee709dc8d4f9ddc0835fe96c9e6024",
+  "audit": "recovered_educational_actual_cad_pdf_and_linked_replay",
+  "shape_signature": "civil_twosided_housing_internal_partition_side_window_one_blind_chamber_fixed_nominal_02",
+  "evidence": {
+    "geometry": {
+      "step_sha256": "c4b3627123a186e85b12afe01be17fc210e7ee5f6f712544787b1e9d1c99f0f0",
+      "solid_count": 1,
+      "volume_mm3": 292502.5048326603,
+      "actual_disconnected_voids_mm3": [
+        58292.06177910837,
+        36277.43338823121
+      ],
+      "analytic_voids_mm3": [
+        58292.061779107986,
+        36277.43338823081
+      ],
+      "physical_membership_witnesses": 4887,
+      "material_left_right": [
+        3764,
+        675,
+        448
+      ],
+      "actual_cylinders": [
+        [
+          "Y",
+          21.0,
+          35.0,
+          3.0,
+          0.0,
+          13.0
+        ],
+        [
+          "Y",
+          39.0,
+          35.0,
+          3.0,
+          0.0,
+          13.0
+        ],
+        [
+          "Y",
+          39.0,
+          27.0,
+          3.0,
+          0.0,
+          13.0
+        ],
+        [
+          "Y",
+          21.0,
+          27.0,
+          3.0,
+          0.0,
+          13.0
+        ],
+        [
+          "Z",
+          16.0,
+          55.0,
+          4.0,
+          16.0,
+          48.0
+        ],
+        [
+          "Z",
+          16.0,
+          17.0,
+          4.0,
+          16.0,
+          48.0
+        ],
+        [
+          "Z",
+          45.0,
+          55.0,
+          4.0,
+          16.0,
+          48.0
+        ],
+        [
+          "Z",
+          45.0,
+          17.0,
+          4.0,
+          16.0,
+          48.0
+        ],
+        [
+          "Z",
+          67.0,
+          23.0,
+          6.0,
+          23.0,
+          48.0
+        ],
+        [
+          "Z",
+          94.0,
+          23.0,
+          6.0,
+          23.0,
+          48.0
+        ],
+        [
+          "Z",
+          94.0,
+          49.0,
+          6.0,
+          23.0,
+          48.0
+        ],
+        [
+          "Z",
+          67.0,
+          49.0,
+          6.0,
+          23.0,
+          48.0
+        ]
+      ],
+      "target_planes": [
+        {
+          "z_mm": 0,
+          "area_mm2": 8063.999999999998
+        },
+        {
+          "z_mm": 16,
+          "area_mm2": 1688.2654824574365
+        },
+        {
+          "z_mm": 23,
+          "area_mm2": 1451.0973355292326
+        }
+      ],
+      "retained_halfspace_volumes_mm3": [
+        148385.03558656524,
+        75269.96911044595
+      ],
+      "analytic_halfspace_volumes_mm3": [
+        148385.03558656562,
+        75269.969110446
+      ],
+      "manufacturing_release_allowed": false
+    },
+    "pdf": {
+      "pdf_sha256": "7b7c38f571a96dfb80955b0bee602901ac7554b3a096cee065e3161d7408fe03",
+      "actual_contour_segments": [
+        136,
+        332,
+        142,
+        207
+      ],
+      "full_cut_rear_edges": [
+        130,
+        195
+      ],
+      "hatch": [
+        {
+          "cut": "A",
+          "section_loops": 1,
+          "material": [
+            953,
+            953
+          ],
+          "void_ink": [
+            0,
+            617
+          ]
+        },
+        {
+          "cut": "B",
+          "section_loops": 2,
+          "material": [
+            829,
+            829
+          ],
+          "void_ink": [
+            0,
+            770
+          ]
+        }
+      ],
+      "physical_dimensions": 17,
+      "physical_radius_addresses": 3,
+      "radius_geometry": [
+        {
+          "nominal": "R3",
+          "radius_paper_mm": 6,
+          "tip_mm": [
+            172.2426406871193,
+            90.75735931288071
+          ]
+        },
+        {
+          "nominal": "R4",
+          "radius_paper_mm": 8,
+          "tip_mm": [
+            116.34314575050762,
+            274.34314575050763
+          ]
+        },
+        {
+          "nominal": "R6",
+          "radius_paper_mm": 12,
+          "tip_mm": [
+            286.4852813742386,
+            283.5147186257614
+          ]
+        }
+      ],
+      "physical_Ra_addresses": 2,
+      "roughness_symbol_geometry": [
+        {
+          "value": "Ra3,2",
+          "h_mm": 3.5,
+          "H_mm": 7.0,
+          "side_angles_deg": [
+            60,
+            60
+          ],
+          "tip_mm": [
+            555,
+            133
+          ]
+        },
+        {
+          "value": "Ra1,6",
+          "h_mm": 3.5,
+          "H_mm": 7.0,
+          "side_angles_deg": [
+            60,
+            60
+          ],
+          "tip_mm": [
+            650,
+            119
+          ]
+        }
+      ],
+      "physical_flatness_address": true,
+      "flatness_appA": {
+        "h_mm": 3.5,
+        "measured_symbol_height_mm": 3.499915568033856,
+        "measured_bases_mm": [
+          5.600002712673586,
+          5.599959648980075
+        ],
+        "measured_slant_angles_deg": [
+          59.999993881405345,
+          59.99946514984232
+        ],
+        "frame_height_mm": 7.0
+      },
+      "physical_arrowheads": 42,
+      "min_painted_width_mm": 0.30000010927518206,
+      "TT_lines": 12,
+      "TT_bounds_mm": [
+        718.0001447889539,
+        453.7250613742404,
+        800.4609598795572,
+        529.9720438639322
+      ],
+      "auxiliary_form1": {
+        "upper_start_mm": 302.0,
+        "lower_start_mm": 444.0,
+        "gap_mm": 22,
+        "actual_cells": 7,
+        "actual_divider_widths_mm": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "field26": {
+          "status": "CHECKED",
+          "paper_mm": [
+            841.0000013563367,
+            594.000177001953
+          ],
+          "bbox_mm": [
+            43.640601730346674,
+            8.38785876168145,
+            66.35595186021592,
+            13.587858973609075
+          ],
+          "dir": [
+            -1.0,
+            0.0
+          ],
+          "text": "СПУРВ.0253",
+          "glyphs": 10
+        }
+      },
+      "manufacturing_release_allowed": false
+    },
+    "auxiliary_gate": {
+      "status": "CHECKED_SELECTED_GRAPH19_26",
+      "paper_mm": [
+        841,
+        594
+      ],
+      "full_designation": "СПУРВ.0253",
+      "graph26_direction": [
+        -1,
+        0
+      ],
+      "field26_width_mode": "paper_06",
+      "register_cells": 7,
+      "register_gap_mm": 22,
+      "ink_glyph_witnesses": 89,
+      "ink_line_witnesses": 351,
+      "pdf_sha256": "7b7c38f571a96dfb80955b0bee602901ac7554b3a096cee065e3161d7408fe03",
+      "manufacturing_release_allowed": false,
+      "complete_normative_review": false,
+      "scope": "selected physical graph19–26 address and visible ink only; not full glyph/manual/normative review"
+    },
+    "exact_pdf_replay": true,
+    "historical_recovered_negative_count": 61,
+    "historical_negative_report_sha256": "1714a3104638a7db3194363bc2788ca8baf3cc4cef5eb71688dc968dcc575b79",
+    "manufacturing_release_allowed": false
+  },
+  "manufacturing_release_allowed": false,
+  "prebind_verified_linked_assets_not_registry_accepted": false
+}

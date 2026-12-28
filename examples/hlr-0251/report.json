@@ -1,0 +1,325 @@
+{
+  "cad": {
+    "volume_mm3": 79649.07999441234,
+    "analytic_volume_mm3": 79649.07999441173,
+    "cylinders": 3,
+    "four_lateral_flat_faces": [
+      [
+        "z upper",
+        [
+          74,
+          112,
+          6,
+          26,
+          23,
+          23,
+          760
+        ]
+      ],
+      [
+        "z lower",
+        [
+          74,
+          112,
+          6,
+          26,
+          9,
+          9,
+          760
+        ]
+      ],
+      [
+        "y front",
+        [
+          74,
+          112,
+          6,
+          6,
+          9,
+          23,
+          532
+        ]
+      ],
+      [
+        "y rear",
+        [
+          74,
+          112,
+          26,
+          26,
+          9,
+          23,
+          532
+        ]
+      ]
+    ],
+    "end_face_excluded": [
+      "end excluded",
+      [
+        112,
+        112,
+        6,
+        26,
+        9,
+        23,
+        280
+      ]
+    ],
+    "material_void_probes": 310,
+    "section_loops": 3
+  },
+  "pdf": {
+    "cad_contour_segments": 1384,
+    "hatch_lines": 363,
+    "dimensions": 9,
+    "dimension_spacing_min_mm": 15,
+    "hole_table_cells": 18,
+    "local_band_zones": [
+      {
+        "face": "z upper",
+        "line_y_mm": 328.1,
+        "contour_y_mm": 329,
+        "x_extent_mm": [
+          553,
+          589
+        ],
+        "paper_offset_mm": 0.9,
+        "width_mm": 0.36,
+        "strokes": 5,
+        "gaps": 4
+      },
+      {
+        "face": "z lower",
+        "line_y_mm": 357.9,
+        "contour_y_mm": 357,
+        "x_extent_mm": [
+          553,
+          589
+        ],
+        "paper_offset_mm": 0.9,
+        "width_mm": 0.36,
+        "strokes": 5,
+        "gaps": 4
+      },
+      {
+        "face": "y rear",
+        "line_y_mm": 482.1,
+        "contour_y_mm": 483,
+        "x_extent_mm": [
+          553,
+          589
+        ],
+        "paper_offset_mm": 0.9,
+        "width_mm": 0.36,
+        "strokes": 5,
+        "gaps": 4
+      },
+      {
+        "face": "y front",
+        "line_y_mm": 523.9,
+        "contour_y_mm": 523,
+        "x_extent_mm": [
+          553,
+          589
+        ],
+        "paper_offset_mm": 0.9,
+        "width_mm": 0.36,
+        "strokes": 5,
+        "gaps": 4
+      }
+    ],
+    "form1_aux_cells": 7,
+    "graph26": "same validated designation;180deg",
+    "aux_glyph_raster_witnesses": 79,
+    "aux_grid_raster_witnesses": 351,
+    "release_allowed": false
+  },
+  "negatives": [
+    {
+      "mutation": "overall",
+      "kind": "STEP",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "base_length",
+      "kind": "STEP",
+      "reason": "analytic volume"
+    },
+    {
+      "mutation": "width",
+      "kind": "STEP",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "height",
+      "kind": "STEP",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "tang_width",
+      "kind": "STEP",
+      "reason": "analytic volume"
+    },
+    {
+      "mutation": "tang_height",
+      "kind": "STEP",
+      "reason": "analytic volume"
+    },
+    {
+      "mutation": "tang_y",
+      "kind": "STEP",
+      "reason": "('distinct flat surface', 'z upper')"
+    },
+    {
+      "mutation": "tang_z",
+      "kind": "STEP",
+      "reason": "('distinct flat surface', 'z upper')"
+    },
+    {
+      "mutation": "hole1_x",
+      "kind": "STEP",
+      "reason": "('true cylinder', (5, 22, 19, 1, 0, 26, 816.8140899333462))"
+    },
+    {
+      "mutation": "hole2_x",
+      "kind": "STEP",
+      "reason": "('true cylinder', (4, 54, 19, 1, 0, 21, 527.7875658030853))"
+    },
+    {
+      "mutation": "holes_y",
+      "kind": "STEP",
+      "reason": "('true cylinder', (5, 22, 19, 1, 0, 26, 816.8140899333462))"
+    },
+    {
+      "mutation": "hole1_d",
+      "kind": "STEP",
+      "reason": "analytic volume"
+    },
+    {
+      "mutation": "hole2_d",
+      "kind": "STEP",
+      "reason": "analytic volume"
+    },
+    {
+      "mutation": "counter_d",
+      "kind": "STEP",
+      "reason": "analytic volume"
+    },
+    {
+      "mutation": "counter_depth",
+      "kind": "STEP",
+      "reason": "analytic volume"
+    },
+    {
+      "mutation": "no_counter",
+      "kind": "STEP",
+      "reason": "analytic volume"
+    },
+    {
+      "mutation": "reverse_counter",
+      "kind": "STEP",
+      "reason": "('true cylinder', (4, 54, 19, 1, 0, 21, 527.7875658030853))"
+    },
+    {
+      "mutation": "wrong_length",
+      "kind": "PDF",
+      "reason": "('text address', '112±0,2', ['113±0,2'])"
+    },
+    {
+      "mutation": "wrong_section",
+      "kind": "PDF",
+      "reason": "('text address', 'А–А', ['Б–Б'])"
+    },
+    {
+      "mutation": "wrong_Ra",
+      "kind": "PDF",
+      "reason": "('text address', 'Ra 1,6', ['Ra 3,2'])"
+    },
+    {
+      "mutation": "wrong_hole",
+      "kind": "PDF",
+      "reason": "('text address', '8±0,1', ['9±0,1'])"
+    },
+    {
+      "mutation": "omit_hatch",
+      "kind": "PDF",
+      "reason": "actual clipped hatch"
+    },
+    {
+      "mutation": "omit_band",
+      "kind": "PDF",
+      "reason": "thermal stroke address"
+    },
+    {
+      "mutation": "wrong_offset",
+      "kind": "PDF",
+      "reason": "thermal stroke address"
+    },
+    {
+      "mutation": "wrong_band",
+      "kind": "PDF",
+      "reason": "thermal stroke address"
+    },
+    {
+      "mutation": "wrong_zone",
+      "kind": "PDF",
+      "reason": "thermal stroke address"
+    },
+    {
+      "mutation": "wrong_local",
+      "kind": "PDF",
+      "reason": "('text address', '52...55 HRC', ['38...42 HRC'])"
+    },
+    {
+      "mutation": "wrong_zone_length",
+      "kind": "PDF",
+      "reason": "('text address', '18±0,1', ['19±0,1'])"
+    },
+    {
+      "mutation": "wrong_general",
+      "kind": "PDF",
+      "reason": "('text address', '1. 38...42 HRC, кроме четырех участков', ['1. 52...55 HRC, кроме четырех участков'])"
+    },
+    {
+      "mutation": "wrong_scope",
+      "kind": "PDF",
+      "reason": "('text address', 'Правый торец хвостовика не включен.', ['    Правый торец хвостовика включен.'])"
+    },
+    {
+      "mutation": "missing_ra",
+      "kind": "PDF",
+      "reason": "('text address', 'Ra 6,3', [])"
+    },
+    {
+      "mutation": "aux_old_y",
+      "kind": "PDF",
+      "reason": ""
+    },
+    {
+      "mutation": "aux_wrong_designation",
+      "kind": "PDF",
+      "reason": "('text address', 'СПУРВ.0251', ['СПУРВ.9999'])"
+    },
+    {
+      "mutation": "aux_empty",
+      "kind": "PDF",
+      "reason": "('text address', 'СПУРВ.0251', [])"
+    },
+    {
+      "mutation": "aux_wrong_rotation",
+      "kind": "PDF",
+      "reason": "('text address', 'СПУРВ.0251', ['СПУРВ.0251'])"
+    },
+    {
+      "mutation": "mask_graph26",
+      "kind": "PDF",
+      "reason": "masked auxiliary glyph"
+    }
+  ],
+  "negative_count": 36,
+  "repeat_pdf_byte_exact": true,
+  "step_sha256": "1098bc3fed1aea971310bf94f8ced63cb592b9dce7f028d819d582fbf6db759f",
+  "pdf_sha256": "ec18e233ea3f7eb9fb21a8ecc57d4f11141bb30ed5edee245c60ff8919da3c24",
+  "requirements_sha256": "b07d3566108b48242f5eed7480048a0193a849b2a793d6a35801002ba725ed89",
+  "manufacturing_release_allowed": false
+}

@@ -137,7 +137,7 @@ def draw(out,g,swap=None,*,detail_factor=ZOOM,section_shift=0,reverse_section=Fa
     zones["technical_note"]=(note,(232,223,413,232),False)
     form1(s,designation=req["designation"],name="Плита с глухим карманом",
           material=req["material"],scale="1:1",page_format="А3",
-          revision=None,blank_organization=True,auxiliary=False)
+          revision=None,blank_organization=True,auxiliary=True)
     s.finish()
     return zones
 

@@ -1,325 +1,209 @@
 {
-  "status": "educational_verified_only",
-  "design_release": false,
-  "geometry": {
-    "faces": 32,
-    "cylinders": [
-      [
-        2,
-        4.5,
-        10.0,
-        12.0,
-        0.0,
-        9.5
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "f77f2bbc64077068549f29dce9d48b03e6f1c3ee6658c9e1e86588e1d30e41b1",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "asymmetric_bore_fork_support_fixed_nominal_01",
+    "evidence": {
+      "true_HLR_samples": [
+        1100,
+        2848,
+        1880,
+        709
       ],
-      [
-        2,
-        4.5,
-        90.0,
-        12.0,
-        0.0,
-        9.5
+      "fit_deviations": [
+        {
+          "nominal": "⌀16H7",
+          "deviation": "(+0,018)",
+          "origin_mm": [
+            429.1,
+            61.947
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "⌀20H8",
+          "deviation": "(+0,033)",
+          "origin_mm": [
+            553.1,
+            61.811
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        }
       ],
-      [
-        2,
-        4.5,
-        10.0,
-        52.0,
-        0.0,
-        9.5
-      ],
-      [
-        2,
-        4.5,
-        90.0,
-        52.0,
-        0.0,
-        9.5
-      ],
-      [
-        0,
-        8.0,
-        32.0,
-        40.0,
-        22.5,
-        41.5
-      ],
-      [
-        0,
-        10.0,
-        32.0,
-        40.0,
-        58.5,
-        74.0
-      ],
-      [
-        0,
-        12.0,
-        32.0,
-        40.0,
-        74.0,
-        77.5
-      ]
-    ],
-    "cones": [
-      [
-        44.999999999974314,
-        10.0,
-        12.0,
-        4.999999999995965
-      ],
-      [
-        44.999999999974314,
-        90.0,
-        12.0,
-        4.999999999995965
-      ],
-      [
-        44.999999999974314,
-        10.0,
-        52.0,
-        4.999999999995965
-      ],
-      [
-        44.999999999974314,
-        90.0,
-        52.0,
-        4.999999999995965
-      ],
-      [
-        44.999999999974314,
-        30.500000000007624,
-        32.0,
-        40.0
-      ],
-      [
-        44.999999999974314,
-        33.499999999992376,
-        32.0,
-        40.0
-      ],
-      [
-        44.999999999974314,
-        68.50000000000942,
-        32.0,
-        40.0
-      ],
-      [
-        44.999999999974314,
-        65.49999999998879,
-        32.0,
-        40.0
-      ]
-    ],
-    "checked_planes": 12,
-    "volume_mm3": 129319.77998044214,
-    "formula_mm3": 129319.77998044106,
-    "section_edges": [
-      32,
-      16
-    ],
-    "full_section_edges": [
-      41,
-      22
-    ]
-  },
-  "pdf": {
-    "true_HLR_samples": [
-      1100,
-      2848,
-      1880,
-      709
-    ],
-    "fit_deviations": [
-      {
-        "nominal": "⌀16H7",
-        "deviation": "(+0,018)",
-        "origin_mm": [
-          429.1,
-          61.947
+      "dimension_lines": 21,
+      "leader_addresses": 6,
+      "centre_crosses": 4,
+      "stamp": {
+        "format": "А2",
+        "page_mm": [
+          594.0,
+          420.0
         ],
-        "baseline_offset_mm": -2.1,
-        "size_ratio": 0.714
+        "frame_margins_mm": [
+          20,
+          5,
+          5,
+          5
+        ],
+        "form1_mm": [
+          185,
+          55
+        ],
+        "fields_checked": [
+          "1",
+          "2",
+          "3",
+          "5",
+          "6",
+          "8",
+          "10",
+          "35"
+        ],
+        "approval_checked": false,
+        "mass": {
+          "source": "calculated",
+          "display": "1,015",
+          "mass_kg": "1.015160272843000",
+          "approval_checked": false
+        }
       },
-      {
-        "nominal": "⌀20H8",
-        "deviation": "(+0,033)",
-        "origin_mm": [
-          553.1,
-          61.811
+      "geometry": {
+        "faces": 32,
+        "cylinders": [
+          [
+            2,
+            4.5,
+            10.0,
+            12.0,
+            0.0,
+            9.5
+          ],
+          [
+            2,
+            4.5,
+            90.0,
+            12.0,
+            0.0,
+            9.5
+          ],
+          [
+            2,
+            4.5,
+            10.0,
+            52.0,
+            0.0,
+            9.5
+          ],
+          [
+            2,
+            4.5,
+            90.0,
+            52.0,
+            0.0,
+            9.5
+          ],
+          [
+            0,
+            8.0,
+            32.0,
+            40.0,
+            22.5,
+            41.5
+          ],
+          [
+            0,
+            10.0,
+            32.0,
+            40.0,
+            58.5,
+            74.0
+          ],
+          [
+            0,
+            12.0,
+            32.0,
+            40.0,
+            74.0,
+            77.5
+          ]
         ],
-        "baseline_offset_mm": -2.1,
-        "size_ratio": 0.714
-      }
-    ],
-    "dimension_lines": 21,
-    "leader_addresses": 6,
-    "centre_crosses": 4,
-    "stamp": {
-      "format": "А2",
-      "page_mm": [
-        594.0,
-        420.0
-      ],
-      "frame_margins_mm": [
-        20,
-        5,
-        5,
-        5
-      ],
-      "form1_mm": [
-        185,
-        55
-      ],
-      "fields_checked": [
-        "1",
-        "2",
-        "3",
-        "5",
-        "6",
-        "8",
-        "10",
-        "35"
-      ],
-      "approval_checked": false,
-      "mass": {
-        "source": "calculated",
-        "display": "1,015",
-        "mass_kg": "1.015160272843000",
-        "approval_checked": false
+        "cones": [
+          [
+            44.999999999974314,
+            10.0,
+            12.0,
+            4.999999999995965
+          ],
+          [
+            44.999999999974314,
+            90.0,
+            12.0,
+            4.999999999995965
+          ],
+          [
+            44.999999999974314,
+            10.0,
+            52.0,
+            4.999999999995965
+          ],
+          [
+            44.999999999974314,
+            90.0,
+            52.0,
+            4.999999999995965
+          ],
+          [
+            44.999999999974314,
+            30.500000000007624,
+            32.0,
+            40.0
+          ],
+          [
+            44.999999999974314,
+            33.499999999992376,
+            32.0,
+            40.0
+          ],
+          [
+            44.999999999974314,
+            68.50000000000942,
+            32.0,
+            40.0
+          ],
+          [
+            44.999999999974314,
+            65.49999999998879,
+            32.0,
+            40.0
+          ]
+        ],
+        "checked_planes": 12,
+        "volume_mm3": 129319.77998044214,
+        "formula_mm3": 129319.77998044106,
+        "section_edges": [
+          32,
+          16
+        ],
+        "full_section_edges": [
+          41,
+          22
+        ]
       }
     }
   },
-  "mutations_rejected": [
-    [
-      "ear_shift",
-      "cylinder fit address, centre or depth"
-    ],
-    [
-      "ear_width",
-      "('plane missing', (22, 22, 13, 51, 12, 56))"
-    ],
-    [
-      "axis_shift",
-      "cylinder fit address, centre or depth"
-    ],
-    [
-      "left_dia",
-      "cylinder fit address, centre or depth"
-    ],
-    [
-      "bore_swap",
-      "cylinder fit address, centre or depth"
-    ],
-    [
-      "cb_depth",
-      "cylinder fit address, centre or depth"
-    ],
-    [
-      "chamfer",
-      "cylinder fit address, centre or depth"
-    ],
-    [
-      "mount_shift",
-      "cylinder fit address, centre or depth"
-    ],
-    [
-      "countersink",
-      "cylinder fit address, centre or depth"
-    ],
-    [
-      "removed_A",
-      "('true projected edge missing', 2)"
-    ],
-    [
-      "removed_B",
-      "('true projected edge missing', 3)"
-    ],
-    [
-      "caption",
-      "['Б-Б']"
-    ],
-    [
-      "gap",
-      "['16±0,1']"
-    ],
-    [
-      "reverse_A",
-      "('arrow', (50, 269), (0, -1))"
-    ],
-    [
-      "swap_fit",
-      "['⌀16H7(+0,018)', '⌀20H8(+0,033)']"
-    ],
-    [
-      "left_fit",
-      "['⌀16H7(+0,018)']"
-    ],
-    [
-      "step_depth",
-      "counterbore depth address"
-    ],
-    [
-      "chamfer_size",
-      "['0,5±0,1×45°']"
-    ],
-    [
-      "left_ra",
-      "left Ra address"
-    ],
-    [
-      "wrong_datum",
-      "['⌀0,05В']"
-    ],
-    [
-      "mount_dia",
-      "['4отв.⌀9±0,1']"
-    ],
-    [
-      "stamp_divider",
-      "graph 9 has internal illegal divider"
-    ],
-    [
-      "stamp_org",
-      "graph 9 unconfirmed, must remain empty"
-    ],
-    [
-      "general_unscaled",
-      "roughness short leg"
-    ],
-    [
-      "bracket_oversized",
-      "roughness short leg"
-    ],
-    [
-      "general_wrong_value",
-      "roughness parameter text"
-    ],
-    [
-      "masked_hatch",
-      "('material hatch missing', 385, 35)"
-    ]
-  ],
-  "volume_deltas_mm3": {
-    "ear_shift": -1.076841726899147e-09,
-    "ear_width": 1759.999999998894,
-    "axis_shift": -1.0477378964424133e-09,
-    "left_dia": 487.73225946872844,
-    "bore_swap": -453.96013844478875,
-    "cb_depth": -138.23007675902045,
-    "chamfer": -48.17946493657655,
-    "mount_shift": -1.1059455573558807e-09,
-    "countersink": 159.17402778078394
-  },
-  "reproducibility": {
-    "pdf_byte_identical": true,
-    "step_byte_identical": false,
-    "step_semantically_rechecked": true,
-    "regenerated_step_sha256": "957d0af893280f805910020b930839e8434c7b14593ae4c70d4f2bbaedadf767"
+  "manufacturing_release_allowed": false,
+  "exact_pdf_repeat": true,
+  "historical_profile_report": {
+    "sha256": "f86bd2916144cd8ce9bfeacbb1cf8b681d37a17feb3fd6f11985562c6896fac7",
+    "pdf_sha256": "a617996a4f2d7a4937d2d60435bf33eb437b893b14f5ab37c1977f056cc88200",
+    "negative_cases_not_relabelled_current": true
   },
   "sha256": {
     "SPURV-0084.step": "ab2227b6aa8eb4776b1b97b820ff1db0b44a39b51e76e63310f8c713fe897d33",
-    "SPURV-0084.pdf": "a617996a4f2d7a4937d2d60435bf33eb437b893b14f5ab37c1977f056cc88200",
+    "SPURV-0084.pdf": "f77f2bbc64077068549f29dce9d48b03e6f1c3ee6658c9e1e86588e1d30e41b1",
     "requirements.json": "85a5a1c2215bccf19679cef2f91eed5e7258d776dd488a9d82aecfc409474320"
   }
 }

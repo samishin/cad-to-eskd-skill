@@ -1,460 +1,278 @@
 {
-  "status": "educational_verified_only",
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "93607ba5a113fa92b0b637c888ecaf2038de52e365edd2ca55b8c9bfdbc74675",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "asymmetric_flanged_formed_instrument_cup_fixed_nominal_01",
+    "evidence": {
+      "HLR_sample_counts": [
+        1607,
+        2084,
+        1552,
+        1407,
+        1773,
+        116,
+        137
+      ],
+      "raster_dark_fractions": {
+        "A_bottom": 0.07812876778394019,
+        "A_cavity": 0.0,
+        "A_slot_void": 0.0,
+        "A_wall": 0.05012028869286287,
+        "B_wall": 0.09674329501915709,
+        "B_slot_void": 0.0,
+        "B_cavity": 0.0,
+        "D_lower_bend": 0.07334710743801653,
+        "E_upper_bend": 0.08781074578989576
+      },
+      "dimension_lines": 10,
+      "addressed_texts": 18,
+      "crosses": 2,
+      "actual_text_layout": {
+        "physical_label_heights": [
+          {
+            "label": "А-А",
+            "center_baseline_mm": [
+              280,
+              35
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "Б-Б",
+            "center_baseline_mm": [
+              320,
+              165
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "В",
+            "center_baseline_mm": [
+              500,
+              145
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "В",
+            "center_baseline_mm": [
+              228,
+              109
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "Г",
+            "center_baseline_mm": [
+              270,
+              333
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "Д",
+            "center_baseline_mm": [
+              367,
+              333
+            ],
+            "ink_height_mm": 7.267,
+            "ratio_to_dimension": 2.102
+          },
+          {
+            "label": "Г",
+            "center_baseline_mm": [
+              447,
+              132.5
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "Д",
+            "center_baseline_mm": [
+              458,
+              36.5
+            ],
+            "ink_height_mm": 7.338,
+            "ratio_to_dimension": 2.122
+          },
+          {
+            "label": "Б",
+            "center_baseline_mm": [
+              31,
+              53
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "Б",
+            "center_baseline_mm": [
+              210,
+              53
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "А",
+            "center_baseline_mm": [
+              33,
+              247
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "А",
+            "center_baseline_mm": [
+              230,
+              247
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          }
+        ],
+        "reference_dimension_ink_height_mm": 3.457,
+        "tt_header_omitted": true,
+        "tt_above_form1": true
+      },
+      "actual_radius_leaders": 5,
+      "reference_inner_diameter_and_paired_radii": true,
+      "geometry": {
+        "faces": 20,
+        "cylinders": [
+          [
+            30.0,
+            6.0,
+            28.0,
+            4110.842031120231,
+            -30.0,
+            30.0,
+            -30.0,
+            30.0,
+            6.0,
+            28.0
+          ],
+          [
+            28.0,
+            6.0,
+            28.0,
+            3834.372913412377,
+            -28.0,
+            28.0,
+            -28.0,
+            28.0,
+            6.0,
+            28.0
+          ],
+          [
+            42.0,
+            30.0,
+            32.0,
+            76.47075878652002,
+            5.0,
+            36.0,
+            21.633307652783984,
+            41.701318923986086,
+            30.0,
+            32.0
+          ],
+          [
+            42.0,
+            30.0,
+            32.0,
+            340.36454168799605,
+            -42.0,
+            36.000000000001734,
+            -42.0,
+            41.701318923986086,
+            30.0,
+            32.0
+          ]
+        ],
+        "tori": [
+          [
+            24.0,
+            6.0,
+            6.0,
+            1647.4177048152935,
+            -30.0000001,
+            30.0,
+            -30.0000001,
+            30.0,
+            0.0,
+            6.000000000000001
+          ],
+          [
+            32.0,
+            2.0,
+            28.0,
+            606.5219404410457,
+            -32.0,
+            32.0,
+            -32.0,
+            32.0,
+            28.0,
+            30.0
+          ],
+          [
+            24.0,
+            4.0,
+            6.0,
+            1048.012987419521,
+            -28.0,
+            28.0,
+            -28.0,
+            28.0000001,
+            2.0,
+            6.000000000000002
+          ],
+          [
+            32.0,
+            4.0,
+            28.0,
+            1162.7783984244786,
+            -32.0,
+            32.00000000000001,
+            -32.0,
+            32.0,
+            28.0,
+            32.0000001
+          ]
+        ],
+        "planes": 12,
+        "actual_thickness_mm_by_area": {
+          "bottom": 2.0,
+          "cylindrical_wall": 2.0,
+          "flange": 2.0,
+          "bottom_bend": 2.0,
+          "flange_bend": 2.0
+        },
+        "material_witnesses": 26,
+        "analytic_integrated_volume_mm3": 20209.205540860203,
+        "volume_mm3": 20209.205540857358,
+        "high_precision_brep_volume_mm3": 20209.205540858497,
+        "forming_process_confirmed": false
+      }
+    }
+  },
   "manufacturing_release_allowed": false,
-  "geometry": {
-    "faces": 20,
-    "cylinders": [
-      [
-        30.0,
-        6.0,
-        28.0,
-        4110.842031120231,
-        -30.0,
-        30.0,
-        -30.0,
-        30.0,
-        6.0,
-        28.0
-      ],
-      [
-        28.0,
-        6.0,
-        28.0,
-        3834.372913412377,
-        -28.0,
-        28.0,
-        -28.0,
-        28.0,
-        6.0,
-        28.0
-      ],
-      [
-        42.0,
-        30.0,
-        32.0,
-        76.47075878652002,
-        5.0,
-        36.0,
-        21.633307652783984,
-        41.701318923986086,
-        30.0,
-        32.0
-      ],
-      [
-        42.0,
-        30.0,
-        32.0,
-        340.36454168799605,
-        -42.0,
-        36.000000000001734,
-        -42.0,
-        41.701318923986086,
-        30.0,
-        32.0
-      ]
-    ],
-    "tori": [
-      [
-        24.0,
-        6.0,
-        6.0,
-        1647.4177048152935,
-        -30.0000001,
-        30.0,
-        -30.0000001,
-        30.0,
-        0.0,
-        6.000000000000001
-      ],
-      [
-        32.0,
-        2.0,
-        28.0,
-        606.5219404410457,
-        -32.0,
-        32.0,
-        -32.0,
-        32.0,
-        28.0,
-        30.0
-      ],
-      [
-        24.0,
-        4.0,
-        6.0,
-        1048.012987419521,
-        -28.0,
-        28.0,
-        -28.0,
-        28.0000001,
-        2.0,
-        6.000000000000002
-      ],
-      [
-        32.0,
-        4.0,
-        28.0,
-        1162.7783984244786,
-        -32.0,
-        32.00000000000001,
-        -32.0,
-        32.0,
-        28.0,
-        32.0000001
-      ]
-    ],
-    "planes": 12,
-    "actual_thickness_mm_by_area": {
-      "bottom": 2.0,
-      "cylindrical_wall": 2.0,
-      "flange": 2.0,
-      "bottom_bend": 2.0,
-      "flange_bend": 2.0
-    },
-    "material_witnesses": 26,
-    "analytic_integrated_volume_mm3": 20209.205540860203,
-    "volume_mm3": 20209.205540857358,
-    "high_precision_brep_volume_mm3": 20209.205540858497,
-    "forming_process_confirmed": false
-  },
-  "pdf": {
-    "HLR_sample_counts": [
-      1607,
-      2084,
-      1552,
-      1407,
-      1773,
-      116,
-      137
-    ],
-    "raster_dark_fractions": {
-      "A_bottom": 0.07812876778394019,
-      "A_cavity": 0.0,
-      "A_slot_void": 0.0,
-      "A_wall": 0.05012028869286287,
-      "B_wall": 0.09674329501915709,
-      "B_slot_void": 0.0,
-      "B_cavity": 0.0,
-      "D_lower_bend": 0.07334710743801653,
-      "E_upper_bend": 0.08781074578989576
-    },
-    "dimension_lines": 10,
-    "addressed_texts": 18,
-    "crosses": 2,
-    "actual_text_layout": {
-      "physical_label_heights": [
-        {
-          "label": "А-А",
-          "center_baseline_mm": [
-            280,
-            35
-          ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        },
-        {
-          "label": "Б-Б",
-          "center_baseline_mm": [
-            320,
-            165
-          ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        },
-        {
-          "label": "В",
-          "center_baseline_mm": [
-            500,
-            145
-          ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        },
-        {
-          "label": "В",
-          "center_baseline_mm": [
-            228,
-            109
-          ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        },
-        {
-          "label": "Г",
-          "center_baseline_mm": [
-            270,
-            333
-          ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        },
-        {
-          "label": "Д",
-          "center_baseline_mm": [
-            367,
-            333
-          ],
-          "ink_height_mm": 7.267,
-          "ratio_to_dimension": 2.102
-        },
-        {
-          "label": "Г",
-          "center_baseline_mm": [
-            447,
-            132.5
-          ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        },
-        {
-          "label": "Д",
-          "center_baseline_mm": [
-            458,
-            36.5
-          ],
-          "ink_height_mm": 7.338,
-          "ratio_to_dimension": 2.122
-        },
-        {
-          "label": "Б",
-          "center_baseline_mm": [
-            31,
-            53
-          ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        },
-        {
-          "label": "Б",
-          "center_baseline_mm": [
-            210,
-            53
-          ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        },
-        {
-          "label": "А",
-          "center_baseline_mm": [
-            33,
-            247
-          ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        },
-        {
-          "label": "А",
-          "center_baseline_mm": [
-            230,
-            247
-          ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        }
-      ],
-      "reference_dimension_ink_height_mm": 3.457,
-      "tt_header_omitted": true,
-      "tt_above_form1": true
-    },
-    "actual_radius_leaders": 5,
-    "reference_inner_diameter_and_paired_radii": true
-  },
-  "mutations_rejected": [
-    [
-      "thickness",
-      "outer/inner actual wall, slot and height"
-    ],
-    [
-      "diameter",
-      "outer/inner actual wall, slot and height"
-    ],
-    [
-      "height",
-      "asymmetric flange bounds"
-    ],
-    [
-      "bottom_radius",
-      "outer/inner actual wall, slot and height"
-    ],
-    [
-      "top_radius",
-      "outer/inner actual wall, slot and height"
-    ],
-    [
-      "flange_radius",
-      "asymmetric flange bounds"
-    ],
-    [
-      "chord_x",
-      "asymmetric flange bounds"
-    ],
-    [
-      "notch_width",
-      "asymmetric flange bounds"
-    ],
-    [
-      "notch_root",
-      "bottom/flange planes, chord/notch and side slot addresses"
-    ],
-    [
-      "notch_shift",
-      "asymmetric flange bounds"
-    ],
-    [
-      "slot_width",
-      "outer/inner actual wall, slot and height"
-    ],
-    [
-      "slot_height",
-      "outer/inner actual wall, slot and height"
-    ],
-    [
-      "slot_bottom",
-      "bottom/flange planes, chord/notch and side slot addresses"
-    ],
-    [
-      "slot_shift",
-      "outer/inner actual wall, slot and height"
-    ],
-    [
-      "slot_side",
-      "bottom/flange planes, chord/notch and side slot addresses"
-    ],
-    [
-      "bottom_thick",
-      "actual concentric quarter torus radii or stations"
-    ],
-    [
-      "wall_thick",
-      "asymmetric flange bounds"
-    ],
-    [
-      "detail_missing",
-      "('missing HLR', 5)"
-    ],
-    [
-      "missing_right",
-      "('missing HLR', 2)"
-    ],
-    [
-      "no_A_hatch",
-      "('section hatch or void', {'A_bottom': 0.0, 'A_cavity': 0.0, 'A_slot_void': 0.0, 'A_wall': 0.0, 'B_wall': 0.09674329501915709, 'B_slot_void': 0.0, 'B_cavity': 0.0, 'D_lower_bend': 0.07334710743801653, 'E_upper_bend': 0.08781074578"
-    ],
-    [
-      "no_B_hatch",
-      "('section hatch or void', {'A_bottom': 0.07812876778394019, 'A_cavity': 0.0, 'A_slot_void': 0.0, 'A_wall': 0.05012028869286287, 'B_wall': 0.0, 'B_slot_void': 0.0, 'B_cavity': 0.0, 'D_lower_bend': 0.07334710743801653, 'E_upper_bend"
-    ],
-    [
-      "wrong_caption",
-      "('addressed normative text', 'Б-Б', (320, 165), 0)"
-    ],
-    [
-      "wrong_diameter",
-      "('addressed text', '⌀60±0,1', (125.001, 112.498))"
-    ],
-    [
-      "small_view_arrow",
-      "displaced view arrow physical size and direction"
-    ],
-    [
-      "reverse_B",
-      "('addressed normative text', 'Б', (31, 53), 0)"
-    ],
-    [
-      "reverse_A",
-      "('addressed normative text', 'А', (33, 247), 0)"
-    ],
-    [
-      "wrong_chord",
-      "('addressed text', '36±0,1', (161, 129.498))"
-    ],
-    [
-      "wrong_notch_width",
-      "('addressed text', '10±0,1', (125.001, 165.498))"
-    ],
-    [
-      "wrong_notch_root",
-      "('addressed text', '36±0,1', (213.298, 194))"
-    ],
-    [
-      "wrong_flange_r",
-      "('addressed text', 'R42±0,2', (40.733, 301.137))"
-    ],
-    [
-      "wrong_slot_width",
-      "('addressed text', '6±0,1', (500.001, 168.498))"
-    ],
-    [
-      "wrong_slot_height",
-      "('addressed text', '6±0,1', (522.299, 189.999))"
-    ],
-    [
-      "wrong_slot_z",
-      "('addressed text', '12±0,1', (537.298, 207.999))"
-    ],
-    [
-      "wrong_ref_d",
-      "('addressed text', '⌀56*', (364.999, 36.498))"
-    ],
-    [
-      "wrong_thickness",
-      "('addressed text', '2±0,1', (225.298, 379.998))"
-    ],
-    [
-      "bad_radius_arrow",
-      "('addressed text', 'R4±0,2', (238.966, 345.527))"
-    ],
-    [
-      "wrong_bottom_r",
-      "('addressed text', 'R4±0,2', (238.966, 345.527))"
-    ],
-    [
-      "wrong_ref_bottom",
-      "('addressed text', 'R6*', (297.971, 386.539))"
-    ],
-    [
-      "wrong_top_r",
-      "('addressed text', 'R2±0,2', (391.744, 381.084))"
-    ],
-    [
-      "wrong_ref_top",
-      "('addressed text', 'R4*', (340.273, 347.142))"
-    ],
-    [
-      "small_labels",
-      "('physical label cap height', 'А-А', (280, 35), 5.009444444444444, 3.4572222222222218)"
-    ],
-    [
-      "old_tt_header",
-      "TT header without characteristic"
-    ],
-    [
-      "B wall hatch masked",
-      "('section hatch or void', {'A_bottom': 0.07812876778394019, 'A_cavity': 0.0, 'A_slot_void': 0.0, 'A_wall': 0.05012028869286287, 'B_wall': 0.0, 'B_slot_void': 0.0, 'B_cavity': 0.0, 'D_lower_bend': 0.07334710743801653, 'E_upper_bend"
-    ]
-  ],
-  "volume_deltas_mm3": {
-    "thickness": 1869.6163011205463,
-    "diameter": 100.15550547603925,
-    "height": 109.32742434774264,
-    "bottom_radius": -49.67275950921612,
-    "top_radius": -45.242288163659396,
-    "flange_radius": 125.2211752857911,
-    "chord_x": 34.07316868745693,
-    "notch_width": -4.551333324925508,
-    "notch_root": 8.000000002837623,
-    "notch_shift": 0.05995233080466278,
-    "slot_width": -4.827705412681098,
-    "slot_height": -4.808613084642275,
-    "slot_bottom": 2.852175384759903e-09,
-    "slot_shift": -0.010891602891206276,
-    "slot_side": 2.8303475119173527e-09,
-    "bottom_thick": 875.6528484053633,
-    "wall_thick": 2253.0929743105917
+  "exact_pdf_repeat": true,
+  "historical_profile_report": {
+    "sha256": "a0b08a83053b29294850281c9b99c6d0d1863d5c8cfbe149a20d481a549aae67",
+    "pdf_sha256": "3129aebfea82116e8e678d7aa88ecb9e678cace88dc0107061f97545e05187a8",
+    "negative_cases_not_relabelled_current": true
   },
   "sha256": {
     "SPURV-0130.step": "b48cf529209586111672076b5182dad81d3819e88f8fb001a4f5c1c896415c76",
-    "SPURV-0130.pdf": "3129aebfea82116e8e678d7aa88ecb9e678cace88dc0107061f97545e05187a8",
+    "SPURV-0130.pdf": "93607ba5a113fa92b0b637c888ecaf2038de52e365edd2ca55b8c9bfdbc74675",
     "requirements.json": "a8618c3323cd9950315940d184d82114dc89a2449633e7d5ff8928794f27ea26"
   }
 }

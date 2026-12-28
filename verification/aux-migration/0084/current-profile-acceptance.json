@@ -1,0 +1,203 @@
+{
+  "id": "СПУРВ.0084",
+  "pdf_sha256": "f77f2bbc64077068549f29dce9d48b03e6f1c3ee6658c9e1e86588e1d30e41b1",
+  "profile": "asymmetric_bore_fork_support",
+  "evidence": {
+    "pdf_sha256": "f77f2bbc64077068549f29dce9d48b03e6f1c3ee6658c9e1e86588e1d30e41b1",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "asymmetric_bore_fork_support_fixed_nominal_01",
+    "evidence": {
+      "true_HLR_samples": [
+        1100,
+        2848,
+        1880,
+        709
+      ],
+      "fit_deviations": [
+        {
+          "nominal": "⌀16H7",
+          "deviation": "(+0,018)",
+          "origin_mm": [
+            429.1,
+            61.947
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "⌀20H8",
+          "deviation": "(+0,033)",
+          "origin_mm": [
+            553.1,
+            61.811
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        }
+      ],
+      "dimension_lines": 21,
+      "leader_addresses": 6,
+      "centre_crosses": 4,
+      "stamp": {
+        "format": "А2",
+        "page_mm": [
+          594.0,
+          420.0
+        ],
+        "frame_margins_mm": [
+          20,
+          5,
+          5,
+          5
+        ],
+        "form1_mm": [
+          185,
+          55
+        ],
+        "fields_checked": [
+          "1",
+          "2",
+          "3",
+          "5",
+          "6",
+          "8",
+          "10",
+          "35"
+        ],
+        "approval_checked": false,
+        "mass": {
+          "source": "calculated",
+          "display": "1,015",
+          "mass_kg": "1.015160272843000",
+          "approval_checked": false
+        }
+      },
+      "geometry": {
+        "faces": 32,
+        "cylinders": [
+          [
+            2,
+            4.5,
+            10.0,
+            12.0,
+            0.0,
+            9.5
+          ],
+          [
+            2,
+            4.5,
+            90.0,
+            12.0,
+            0.0,
+            9.5
+          ],
+          [
+            2,
+            4.5,
+            10.0,
+            52.0,
+            0.0,
+            9.5
+          ],
+          [
+            2,
+            4.5,
+            90.0,
+            52.0,
+            0.0,
+            9.5
+          ],
+          [
+            0,
+            8.0,
+            32.0,
+            40.0,
+            22.5,
+            41.5
+          ],
+          [
+            0,
+            10.0,
+            32.0,
+            40.0,
+            58.5,
+            74.0
+          ],
+          [
+            0,
+            12.0,
+            32.0,
+            40.0,
+            74.0,
+            77.5
+          ]
+        ],
+        "cones": [
+          [
+            44.999999999974314,
+            10.0,
+            12.0,
+            4.999999999995965
+          ],
+          [
+            44.999999999974314,
+            90.0,
+            12.0,
+            4.999999999995965
+          ],
+          [
+            44.999999999974314,
+            10.0,
+            52.0,
+            4.999999999995965
+          ],
+          [
+            44.999999999974314,
+            90.0,
+            52.0,
+            4.999999999995965
+          ],
+          [
+            44.999999999974314,
+            30.500000000007624,
+            32.0,
+            40.0
+          ],
+          [
+            44.999999999974314,
+            33.499999999992376,
+            32.0,
+            40.0
+          ],
+          [
+            44.999999999974314,
+            68.50000000000942,
+            32.0,
+            40.0
+          ],
+          [
+            44.999999999974314,
+            65.49999999998879,
+            32.0,
+            40.0
+          ]
+        ],
+        "checked_planes": 12,
+        "volume_mm3": 129319.77998044214,
+        "formula_mm3": 129319.77998044106,
+        "section_edges": [
+          32,
+          16
+        ],
+        "full_section_edges": [
+          41,
+          22
+        ]
+      }
+    }
+  },
+  "proof_sha256": "30bb7408d02b5eb54c047bdb399d93ef33bc2cc981ad3d442fff6202d15e725e",
+  "render_log_sha256": "23105e20230f828bdbdd2fb77915ec82ab0925e00642fe1a92c39c163a58156a",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

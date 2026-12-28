@@ -1,0 +1,119 @@
+{
+  "id": "СПУРВ.0103",
+  "pdf_sha256": "3b03bc64401dd25adda4da375f95790a99f51c46774d913f4ed982d2ba869420",
+  "profile": "fixture_adjustment_pin_screw",
+  "evidence": {
+    "pdf_sha256": "3b03bc64401dd25adda4da375f95790a99f51c46774d913f4ed982d2ba869420",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "fixture_adjustment_pin_screw_fixed_nominal_01",
+    "evidence": {
+      "stamp_graph9_blank": true,
+      "actual_HLR_and_section_samples": [
+        2044,
+        893,
+        277,
+        914,
+        308
+      ],
+      "dimension_lines_checked": 11,
+      "unilateral_stacks": [
+        {
+          "nominal": "⌀20h6",
+          "deviation": "(-0,013)",
+          "origin_mm": [
+            273.85,
+            128.886
+          ],
+          "baseline_offset_mm": 0.65,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "⌀5",
+          "deviation": "+0,1",
+          "origin_mm": [
+            322.3,
+            68.4
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        }
+      ],
+      "actual_letter_size_ratio": 2,
+      "thread_convention": {
+        "radius_mm": 46.4,
+        "sweep_deg": 269.9998,
+        "fixed_start_deg": 23.0001,
+        "line_mm": 0.22
+      },
+      "pin_hole_true_section_loops": 2,
+      "full_cut_scale": "2:1",
+      "full_cut_HLR_samples": 914,
+      "retained_hex_rear_edges": 6,
+      "pin_hole_wall_raster_checked": true,
+      "geometry": {
+        "faces": 21,
+        "coaxial_cylinders": [
+          [
+            10.25,
+            32.4,
+            34.6
+          ],
+          [
+            10.0,
+            49.0,
+            66.0
+          ],
+          [
+            12.0,
+            1.5,
+            32.0
+          ],
+          [
+            8.0,
+            65.9999999,
+            83.0000001
+          ]
+        ],
+        "thread_nominal_only": true,
+        "groove_tori": [
+          [
+            10.65,
+            0.4,
+            0.0,
+            0.0,
+            34.6,
+            34.6,
+            35.0
+          ],
+          [
+            10.65,
+            0.4,
+            0.0,
+            0.0,
+            32.4,
+            32.0,
+            32.4
+          ]
+        ],
+        "pin_hole": [
+          2.5,
+          0.0,
+          77.0,
+          -8.000000104076618,
+          8.000000104076612,
+          74.49999990672688,
+          79.5000001
+        ],
+        "hex_planes": 6,
+        "analytical_pin_hole_volume_mm3": 310.2760070206066,
+        "volume_mm3": 34927.203005651536,
+        "OCCT_default_volume_mm3": 34927.23471735441,
+        "analytical_volume_mm3": 34927.20300569821
+      }
+    }
+  },
+  "proof_sha256": "3ee53f1858ef86ecb91cdb1ce52e96c0ecd37bf81751ef7c9eebf6fd7cb12511",
+  "render_log_sha256": "65c70d986fb295dc7531d2b8075ab17ed9cbc7148000e1acc8f0ee78715c6d77",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

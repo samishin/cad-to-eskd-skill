@@ -1,0 +1,83 @@
+{
+  "id": "СПУРВ.0133",
+  "pdf_sha256": "9a42a364a8fbe65ebf7f0663cacc2a8e90b01b707703147147bf8121c55dc22c",
+  "profile": "helical_involute_gear",
+  "evidence": {
+    "pdf_sha256": "9a42a364a8fbe65ebf7f0663cacc2a8e90b01b707703147147bf8121c55dc22c",
+    "audit": "occt_gear_geometry_and_conditional_teeth_fixed_fixture",
+    "shape_signature": "helical_involute_gear_fixed_nominal_01",
+    "evidence": {
+      "stamp_graph9_blank": true,
+      "three_part_table_width_mm": 110,
+      "three_part_table_rows": 20,
+      "dimension_lines_checked": 5,
+      "unilateral_stacks": [
+        {
+          "nominal": "⌀16H7",
+          "deviation": "+0,018",
+          "origin_mm": [
+            316.1,
+            108.153
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        }
+      ],
+      "actual_letter_size_ratio": 2,
+      "actual_core_and_detail_samples": [
+        250,
+        178
+      ],
+      "axial_section_loops": 2,
+      "normative_unhatched_teeth": true,
+      "production_control_unassigned": true,
+      "geometry": {
+        "faces": 126,
+        "actual_helical_bspline_faces": 120,
+        "section_results": [
+          {
+            "z_mm": 0.2,
+            "tooth_tip_count": 30,
+            "root_count": 30,
+            "flank_count": 60,
+            "flank_samples": 1020,
+            "max_involute_tangential_residual_mm": 5.008737956304771e-07,
+            "max_root_tip_radius_residual_mm": 5.647431748911913e-07,
+            "measured_phase_deg_mod_pitch": 0.19098590901507628
+          },
+          {
+            "z_mm": 4,
+            "tooth_tip_count": 30,
+            "root_count": 30,
+            "flank_count": 60,
+            "flank_samples": 1020,
+            "max_involute_tangential_residual_mm": 1.6958758381517554e-05,
+            "max_root_tip_radius_residual_mm": 3.042680884135507e-05,
+            "measured_phase_deg_mod_pitch": 3.8197186342054485
+          },
+          {
+            "z_mm": 7.8,
+            "tooth_tip_count": 30,
+            "root_count": 30,
+            "flank_count": 60,
+            "flank_samples": 1020,
+            "max_involute_tangential_residual_mm": 5.008732019627071e-07,
+            "max_root_tip_radius_residual_mm": 5.647434448974309e-07,
+            "measured_phase_deg_mod_pitch": -4.551548640604322
+          }
+        ],
+        "measured_helix_beta_deg": 30.00000015516728,
+        "geometry_hand": "right",
+        "volume_mm3": 28187.225563350232,
+        "independent_ideal_analytic_volume_mm3": 28187.258271058476,
+        "volume_delta_mm3": -0.03270770824383362,
+        "root_transition_not_modeled": true,
+        "normal_rack_not_defined": true
+      }
+    }
+  },
+  "proof_sha256": "6af0ac945c6ffe0d7c93b223c9ede6b78aeceab873a83fd201a1f80368f5256a",
+  "render_log_sha256": "9b402616709f3d668d3f85c5ca40a0ca5dba17179fdc31575464421c27d8efbe",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}
