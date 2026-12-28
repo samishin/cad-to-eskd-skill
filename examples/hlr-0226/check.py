@@ -2,7 +2,8 @@ from geometry import *
 from drawing import render,F,P,A,B,U
 from form1_layout import verify_form1
 from centerlines import check_cross,check_raster_cross
-import fitz,numpy as np,tempfile
+import fitz,numpy as np,tempfile,io
+from fontTools.ttLib import TTFont
 REQHASH='c376f7ee4e6b0d14c90072b5e92ea0521c09ed9d32d4ee177ae1070549600c2f'
 def eq(a,b,t=.00003):return len(a)==len(b) and all(abs(x-y)<t for x,y in zip(a,b))
 def check_model(path):
@@ -71,18 +72,30 @@ def check_pdf(path,s,gs):
         arr((x,y1),(0,-1));arr((x,y2),(0,1))
     for a0,b0 in [((88,276),(88,305)),((108,273),(108,305)),((260,273),(260,305)),((144,208),(144,141)),((224,208),(224,141)),((124,196),(124,155)),((244,196),(244,155)),((280,224),(330,224))]:
         assert exact(a0,b0,.22),'dim witness'
-    arr((88,32),(1,0));arr((90,32),(-1,0))
-    for x1,x2,y,q in ((375,395,192,201),(379,391,288,273)):
+    assert exact((70,30),(98,30),.22),'chamfer dimension offset 10 mm'
+    assert exact((90,40),(90,28),.22),'chamfer extension 2 mm'
+    arr((88,30),(1,0));arr((90,30),(-1,0))
+    for x1,x2,y,q in ((375,395,190,201),(379,391,288,273)):
         assert exact((x1-5,y),(x2+32,y),.22),'two hole diameter continuations'
+        for x in (x1,x2):assert exact((x,q),(x,y+(-2 if y<q else 2)),.22),'hole extension protrusion 2 mm'
         arr((x1,y),(1,0));arr((x2,y),(-1,0))
     for y,xx in ((224,(78,290)),(260,(83,285))):
         for x in xx:assert exact((x-3,y),(x+3,y),.6),'section mark';arr((x,y),(0,-1))
     for xy in ((108,260),(260,260)):assert check_cross(p,xy) and check_raster_cross(p,xy),'true hole center cross'
     traces=p.get_texttrace()
     def trace(txt):return [r for r in traces if ''.join(chr(c[0]) for c in r['chars'])==txt]
-    targets=[('96',(184,19.5)),('36',(63.3,76)),('1×45°',(83,29.5)),('52',(37.3,224)),('18',(106,154.5)),('60',(184,154.5)),('28',(116,140.5)),('40',(184,140.5)),('12',(50.3,264)),('28',(50.3,224)),('18',(309.3,258)),('16',(309.3,217)),('10',(98,298.5)),('76',(184,298.5)),('8',(73.3,268)),('26',(325.3,250)),('12±0,1',(339.3,55)),('24±0,1',(576.3,67)),('18',(339.3,97)),('⌀10H7',(349.3,54.2)),('(+0,015)',(347.5,43.3)),('⌀8H8',(565.3,54.3)),('(+0,022)',(563.5,43.9)),('2 отв. ⌀10',(412,189.5)),('2 отв. ⌀6',(408,285.5)),('5',(569.3,206)),('А-А',(461,20.2)),('Б-Б',(461,179.2))]
+    targets=[('96',(184,19.5)),('36',(63.3,76)),('1×45°',(77,27.5)),('52',(37.3,224)),('18',(106,154.5)),('60',(184,154.5)),('28',(116,140.5)),('40',(184,140.5)),('12',(50.3,264)),('28',(50.3,224)),('18',(309.3,258)),('16',(309.3,217)),('10',(98,298.5)),('76',(184,298.5)),('8',(73.3,268)),('26',(325.3,250)),('12±0,1',(339.3,55)),('24±0,1',(576.3,67)),('18',(339.3,97)),('⌀10H7',(349.3,54.2)),('(+0,015)',(347.5,43.3)),('⌀8H8',(565.3,54.3)),('(+0,022)',(563.5,43.9)),('2 отв. ⌀10',(412,187.5)),('2 отв. ⌀6',(408,285.5)),('5',(569.3,206)),('А-А',(461,20.2)),('Б-Б',(461,179.2))]
     for txt,xy in targets:
         assert sum(eq(((r['bbox'][0]+r['bbox'][2])/2/U,(r['bbox'][1]+r['bbox'][3])/2/U),xy,.25) for r in trace(txt))==1,('addressed text',txt,xy)
+    # Physical address-specific outer offsets: known contour and dimension segments, not arbitrary nearest strokes.
+    assert exact((280,40),(90,40),.6) and exact((70,30),(98,30),.22),'chamfer contour/dimension actual pair'
+    assert exact((527,201),(395,201),.6) and exact((370,190),(427,190),.22),'counterbore contour/dimension actual pair'
+    tr=trace('1×45°');assert len(tr)==1
+    font=next(x for x in p.get_fonts(full=True) if 'osifont-italic' in x[3])
+    tt=TTFont(io.BytesIO(d.extract_font(font[0])[3]));upm=tt['head'].unitsPerEm
+    ch=tr[0]['chars'][-1];g=tt['glyf'][tt.getGlyphOrder()[ch[1]]]
+    degree_right=(ch[2][0]+g.xMax/upm*tr[0]['size'])/U
+    assert degree_right+2<88,'physical degree glyph vs shared extension'
     roughs=[(A((42,24)),(441,58),'Ra 3,2'),(A((48,12)),(463,82),'Ra 1,6'),(A((16,23)),(404,58),'Ra 0,8'),(A((82,22)),(478,58),'Ra 1,6')]
     for tip,el,val in roughs:
         x,y=el;assert exact(tip,el,.22),'Ra leader actual address'
@@ -119,7 +132,7 @@ def check_pdf(path,s,gs):
         ratios=[hit[i]/count[i] for i in (0,1)]
         assert ratios[1]>.95 and ratios[0]<.16,('actual hatch material/void',which,count,ratios)
         hatch[which]={'samples_void_material':count,'black_ratios':ratios}
-    return {'native_HLR_segment_counts':counts,'addressed_texts':len(targets),'hatch_sample_results':hatch,'release_allowed':False}
+    return {'native_HLR_segment_counts':counts,'addressed_texts':len(targets),'outer_dimension_offsets_mm':{'chamfer_to_contour':10,'counterbore_to_contour':11,'chamfer_to_length':8,'chamfer_degree_actual_right':degree_right,'shared_extension_x':88},'hatch_sample_results':hatch,'release_allowed':False}
 def main():
     step=ROOT/'SPURV-0226.step';pdf=ROOT/'SPURV-0226.pdf'
     s,geom=check_model(step);gs=views(s);out=check_pdf(pdf,s,gs);cases=[]
@@ -130,7 +143,7 @@ def main():
             try:check_model(q)
             except Exception as e:cases.append({'case':'STEP '+m,'rejected':True,'reason':str(e)})
             else:raise AssertionError('ACCEPTED STEP '+m)
-        for m in ('no_hatch_A','no_hatch_B','wrong_chamfer','missing_cut_mark','wrong_cut_dir','wrong_depth_tol','wrong_fit','swap_ra','wrong_tt','old_tt'):
+        for m in ('no_hatch_A','no_hatch_B','wrong_chamfer','missing_cut_mark','wrong_cut_dir','wrong_depth_tol','wrong_fit','swap_ra','wrong_tt','old_tt','old_chamfer_offset','old_counter_offset'):
             q=tmp/'neg.pdf';render(step,q,m)
             try:check_pdf(q,s,gs)
             except Exception as e:cases.append({'case':'PDF '+m,'rejected':True,'reason':str(e)})

@@ -8,6 +8,7 @@ from assembly_intake import read_inventory
 from drawing import render,specification,spec_csv,occurrences_csv,F,T,A,B,U,CAP
 from form1_layout import verify_form1
 from form2_layout import verify_form2
+from centerlines import check_cross,check_raster_cross
 REQ='d7bfcc5bf72c1b53174051c5d020e136f10143ca0495dad3efb6912c444c54be'
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 def eq(a,b,t=3e-5):return len(a)==len(b) and all(abs(x-y)<t for x,y in zip(a,b))
@@ -136,6 +137,12 @@ def check_pdf(path,a,d,g):
   for label,point in [('А-А',(540,30)),('Б-Б',(532,255))]:
    q=[t for t in traces if ''.join(chr(c[0]) for c in t['chars'])==label and fitz.Rect(t['bbox']).contains(fitz.Point(point[0]*U,point[1]*U))]
    assert len(q)==1 and abs(q[0]['size']*CAP/U-7)<.03,'section cap'
+  # ГОСТ 2.303-68 п.11: visible diameter <12 paper mm requires solid thin centre lines.
+  small_crosses=[]
+  for x,y in ((28,28),(28,44),(93,28),(93,44)):
+   c=T((x,y));assert 2*5<12 and 2*5.4<12
+   w=check_cross(p,c,solid=True,radius=8.5);check_raster_cross(p,c,half=8.5)
+   w['pin_paper_diameter_mm']=10;w['hole_paper_diameter_mm']=10.8;small_crosses.append(w)
   # All six representative position shelf ends and literal numbers,
   # separately mapped to the actual section address in the exact named solid.
   leads=[('P1_BASE',(444,165),(400,192),(382,192),1,(12,28,5)),
@@ -187,7 +194,7 @@ def check_pdf(path,a,d,g):
   # actual raster direction, not un-clipped drawing path metadata.
   orient={k:orientation(probes[k]) for k in ('pad_A','pad_B','base_A','base_B')}
   assert all(orient[k][1]>orient[k][0]*2 for k in ('pad_A','pad_B')) and all(orient[k][0]>orient[k][1]*2 for k in ('base_A','base_B')),('adjacent hatch directions',orient)
-  return {'form1':stamp,'real_HLR_segments':counts,'raster_HLR_stations':[len(x) for x in raster_pts],'representative_position_count':6,'section_A_occurrences':len(ac[1]),'section_B_occurrences':len(bc[1]),'actual_hatch_ink':fractions,'void_or_pin_ink':vf,'raster_hatch_orientation':orient,'reference_dimension_count':7}
+  return {'form1':stamp,'real_HLR_segments':counts,'raster_HLR_stations':[len(x) for x in raster_pts],'representative_position_count':6,'section_A_occurrences':len(ac[1]),'section_B_occurrences':len(bc[1]),'actual_hatch_ink':fractions,'void_or_pin_ink':vf,'raster_hatch_orientation':orient,'reference_dimension_count':7,'solid_small_circle_crosses':small_crosses}
 def reject(fn,label):
  try:fn()
  except (AssertionError,ValueError) as e:return (label,str(e)[:250])
@@ -199,7 +206,7 @@ def main():
   q=Path(td)
   for label in ('pad_missing','pad_shift','bridge_lift','pin_missing','swap_pins','pin_shift','pin_lift','extra_hole','base_window_shift','bridge_window_shift','left_recess_shift','right_recess_shift'):
    pp=q/(label+'.step');make_model(pp,label);neg.append(reject(lambda:check_model(pp),'STEP:'+label));print(neg[-1],flush=True)
-  for label in ('wrong_gabarit','reverse_cut','wrong_position','missing_position','wrong_note','hatched_pin','base_unhatched','same_hatch','section_only','wrong_mount_tip','wrong_mount_dia'):
+  for label in ('wrong_gabarit','reverse_cut','wrong_position','missing_position','wrong_note','hatched_pin','base_unhatched','same_hatch','section_only','wrong_mount_tip','wrong_mount_dia','old_small_cross_dash'):
    pp=q/(label+'.pdf');render(step,pp,label);neg.append(reject(lambda:check_pdf(pp,a,d,g),'PDF:'+label));print(neg[-1],flush=True)
   pp=q/'masked_front.pdf'
   with fitz.open(str(pdf)) as doc:

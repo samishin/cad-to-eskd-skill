@@ -37,7 +37,8 @@ def render(step,pdf,mut=None):
     s.text(461,22,'А-А',7);s.text(461,181,'Б-Б',7)
     s.hd(88,280,22,42,40,'96')
     s.vd(66,40,112,90,88,'36')
-    s.line((90,40),(90,30),.22);s.line((79,32),(98,32),.22);s.arrow(88,32,1,0);s.arrow(90,32,-1,0);s.text(83,30.4,'1×45°' if mut!='wrong_chamfer' else '2×45°')
+    cy=32 if mut=='old_chamfer_offset' else 30; tx=83 if mut=='old_chamfer_offset' else 77; lx=79 if mut=='old_chamfer_offset' else 70
+    s.line((90,40),(90,cy-2),.22);s.line((lx,cy),(98,cy),.22);s.arrow(88,cy,1,0);s.arrow(90,cy,-1,0);s.text(tx,cy-1.6,'1×45°' if mut!='wrong_chamfer' else '2×45°')
     s.vd(40,172,276,88,88,'52')
     # Two pocket x-limits located from common left datum and own widths.
     for x,y0,y1 in ((88,172,141),(124,196,155),(244,196,155),(144,208,141),(224,208,141)):s.line((x,y0),(x,y1),.22)
@@ -81,7 +82,7 @@ def render(step,pdf,mut=None):
     rough(s,A((16,23)),'Ra 0,8',(404,58))
     rough(s,A((82,22)),'Ra 1,6',(478,58))
     # B: two identical true counterbores. Group quantity on diameter dimension.
-    for x1,x2,y,q,t in ((375,395,192,201,'2 отв. ⌀10'),(379,391,288,273,'2 отв. ⌀6')):
+    for x1,x2,y,q,t in ((375,395,192 if mut=='old_counter_offset' else 190,201,'2 отв. ⌀10'),(379,391,288,273,'2 отв. ⌀6')):
         s.line((x1,q),(x1,y+(-2 if y<q else 2)),.22)
         s.line((x2,q),(x2,y+(-2 if y<q else 2)),.22)
         s.line((x1-5,y),(x2+32,y),.22)

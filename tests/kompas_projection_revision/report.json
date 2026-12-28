@@ -1,0 +1,58 @@
+{
+  "positive": {
+    "A": {
+      "status": "PASS",
+      "revision": "A",
+      "native_proven": false,
+      "manufacturing_release_allowed": false,
+      "step_sha256": "3e2522759e10ab3f9170f3e181712d428ff4549144ea13fed5ebf0e27bcf87b2",
+      "requirements_sha256": "4eaaace2befa44b71d6a2e175551feb46f43057577944e8b2c3d923e105ad833",
+      "pdf_sha256": "b4b7d42d2d11b314c4c6f2fd9c110082d4dadeff98343630d14e0e4c3896732f",
+      "dimensions": 2,
+      "datum_attachments": 2,
+      "gdt_frame": 1,
+      "vectors": 22
+    },
+    "B": {
+      "status": "PASS",
+      "revision": "B",
+      "native_proven": false,
+      "manufacturing_release_allowed": false,
+      "step_sha256": "3e2522759e10ab3f9170f3e181712d428ff4549144ea13fed5ebf0e27bcf87b2",
+      "requirements_sha256": "d2e02865e5484608e62f808d5df91b86531285549af1d8c160be5334b6754ac8",
+      "pdf_sha256": "c7c616cc028416f7c3653910907475495ed7b189c004ae298274b65e415b1795",
+      "dimensions": 2,
+      "datum_attachments": 2,
+      "gdt_frame": 1,
+      "vectors": 22
+    }
+  },
+  "same_step": true,
+  "negative_count": 23,
+  "negative": {
+    "hide_H7": "visible class/value/label ⌀20+0,021 != ⌀20H7(+0,021)",
+    "wrong_class": "visible class/value/label ⌀20H8(+0,021) != ⌀20H7(+0,021)",
+    "wrong_deviation": "visible class/value/label ⌀20H7(+0,033) != ⌀20H7(+0,021)",
+    "swap_dimension_labels": "visible class/value/label ⌀20H8(+0,033) != ⌀20H7(+0,021)",
+    "class_only": "visible class/value/label ⌀20H7 != ⌀20H7(+0,021)",
+    "print_zero": "visible class/value/label ⌀20H7(+0,021/0) != ⌀20H7(+0,021)",
+    "text_shift": "text address (154.0, 148.0)",
+    "dimension_wrong_tip": "physical arrow/base attachment [(174.0, 145.0), (171.0, 145.45), (171.0, 144.55)]",
+    "swap_datums": "visible class/value/label B != A",
+    "wrong_base_tip": "physical arrow/base attachment [(90, 116.6), (90, 113.4), (86.8, 115)]",
+    "wrong_base_tip_along": "physical arrow/base attachment [(90, 116.6), (90, 113.4), (86.8, 115)]",
+    "stale_frame": "visible class/value/label A != B",
+    "white_mask": "unexpected vector objects",
+    "mock_source_revision": "mock association/revision/identity",
+    "mock_source_requirements_sha256": "mock association/revision/identity",
+    "mock_projection_constraint_confirmed": "mock association/revision/identity",
+    "mock_saved_model": "mock association/revision/identity",
+    "mock_rebuilt": "mock association/revision/identity",
+    "mock_opened_again": "mock association/revision/identity",
+    "mock_native_proven": "mock association/revision/identity",
+    "mock_pdf_sha256": "mock association/revision/identity",
+    "mock_association": "mock association/revision/identity",
+    "stale_pdf_rehashed": "visible class/value/label ⌀20+0,021 != ⌀20H7(+0,021)"
+  },
+  "exact_pdf_repeat": true
+}

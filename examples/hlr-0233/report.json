@@ -1,0 +1,256 @@
+{
+  "status": "pass",
+  "geometry": {
+    "faces": 19,
+    "analytic_volume_mm3": 60274.27410335869,
+    "actual_volume_mm3": 60274.27410336023,
+    "coaxial_cylinders": 4,
+    "planes": 14,
+    "window_radial_plane_witnesses": 4,
+    "window_material_void_points": 150
+  },
+  "pdf": {
+    "native_HLR_segment_counts": [
+      1591,
+      3251,
+      631,
+      417,
+      1271,
+      1289
+    ],
+    "addressed_texts": 25,
+    "hatch_sample_results": {
+      "A": {
+        "samples_void_material": [
+          1022,
+          383
+        ],
+        "black_ratios": [
+          0.036203522504892366,
+          1.0
+        ]
+      },
+      "B": {
+        "samples_void_material": [
+          1021,
+          380
+        ],
+        "black_ratios": [
+          0.031341821743388835,
+          1.0
+        ]
+      },
+      "D": {
+        "samples_void_material": [
+          1106,
+          278
+        ],
+        "black_ratios": [
+          0.003616636528028933,
+          1.0
+        ]
+      },
+      "E": {
+        "samples_void_material": [
+          1084,
+          295
+        ],
+        "black_ratios": [
+          0.004612546125461255,
+          1.0
+        ]
+      }
+    },
+    "angular_glyph_clearance_mm": {
+      "50°±30'": 1.631116110585878,
+      "60°": 2.851940123612763,
+      "40°±30'": 2.9126388400236176,
+      "65°": 3.8916296003728514
+    },
+    "local_detail_scale": "5:1",
+    "release_allowed": false
+  },
+  "negatives": [
+    {
+      "case": "STEP outer_dia",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP flange_dia",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP height",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP flange_h",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP flat",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP bore_dia",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP bore_depth",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP rim_dia",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP rim_level",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP chamfer",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP win0_z",
+      "rejected": true,
+      "reason": "actual sector floor or roof"
+    },
+    {
+      "case": "STEP win0_h",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP win0_phase",
+      "rejected": true,
+      "reason": "actual radial plane endpoint"
+    },
+    {
+      "case": "STEP win0_span",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP win1_z",
+      "rejected": true,
+      "reason": "actual sector floor or roof"
+    },
+    {
+      "case": "STEP win1_h",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP win1_phase",
+      "rejected": true,
+      "reason": "actual radial plane endpoint"
+    },
+    {
+      "case": "STEP win1_span",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "PDF no_hatch_A",
+      "rejected": true,
+      "reason": "('actual material/void hatch', 'A', [1022, 383], [0.036203522504892366, 0.005221932114882507])"
+    },
+    {
+      "case": "PDF no_hatch_B",
+      "rejected": true,
+      "reason": "('actual material/void hatch', 'B', [1021, 380], [0.031341821743388835, 0.0])"
+    },
+    {
+      "case": "PDF no_hatch_D",
+      "rejected": true,
+      "reason": "('actual material/void hatch', 'D', [1106, 278], [0.003616636528028933, 0.0035971223021582736])"
+    },
+    {
+      "case": "PDF no_hatch_E",
+      "rejected": true,
+      "reason": "('actual material/void hatch', 'E', [1084, 295], [0.004612546125461255, 0.0])"
+    },
+    {
+      "case": "PDF wrong_cut_dir",
+      "rejected": true,
+      "reason": "('arrow direction', (74.38274872261461, 280.5553437100226), (0.573576436351046, -0.8191520442889918))"
+    },
+    {
+      "case": "PDF missing_cut_mark",
+      "rejected": true,
+      "reason": "transverse mark"
+    },
+    {
+      "case": "PDF wrong_fit",
+      "rejected": true,
+      "reason": "('addressed text', '⌀40H7', (609.64, 101.5))"
+    },
+    {
+      "case": "PDF wrong_height_A",
+      "rejected": true,
+      "reason": "('addressed text', '9±0,1', (451.3, 148))"
+    },
+    {
+      "case": "PDF wrong_height_B",
+      "rejected": true,
+      "reason": "('addressed text', '8±0,1', (701.3, 121))"
+    },
+    {
+      "case": "PDF swap_ra",
+      "rejected": true,
+      "reason": "Ra address text"
+    },
+    {
+      "case": "PDF wrong_angle_D",
+      "rejected": true,
+      "reason": "angular label"
+    },
+    {
+      "case": "PDF wrong_angle_E",
+      "rejected": true,
+      "reason": "angular label"
+    },
+    {
+      "case": "PDF old_angle_overlap",
+      "rejected": true,
+      "reason": "('lower angular glyph overlaps or is outside concave side', \"50°±30'\", -3.3527646564843967)"
+    },
+    {
+      "case": "PDF missing_detail_shelf",
+      "rejected": true,
+      "reason": "detail source leader and designation shelf"
+    },
+    {
+      "case": "PDF wrong_chamfer",
+      "rejected": true,
+      "reason": "('addressed text', '1×45°', (159, 457.5))"
+    },
+    {
+      "case": "PDF wrong_tt",
+      "rejected": true,
+      "reason": "('TT', '2. +X направлена к лыске фланца; оси')"
+    },
+    {
+      "case": "PDF old_tt",
+      "rejected": true,
+      "reason": "TT within stamp width"
+    }
+  ],
+  "negative_count": 35,
+  "exact_pdf_repeat": true,
+  "step_sha256": "62ae1adccd20353decce7c57bd9a7750221c6bf9b61f28caa2e943803807aaf8",
+  "pdf_sha256": "39b8ca017f676252f4bdb8a7fc243f833089965208dc4eba000421b6ada7488e",
+  "requirements_sha256": "016f21882508a90e2b5b9bf398731e757ede7fa354a2882c9423f5c1afb923d7",
+  "manufacturing_release_allowed": false
+}

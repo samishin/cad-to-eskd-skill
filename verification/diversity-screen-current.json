@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "scope": "selected actual BRep near-duplicate screen; not proof of distinct functional designs; unknown imports not passes",
-  "manifest_sha256": "3fc10e3c3699bb6958a8b75f46fde8c23b2afba87aee69cef8e5d8fbc0640d47",
-  "registered": 198,
-  "observed": 198,
+  "manifest_sha256": "6577df50e1dce66a7a32b1531341f890ede2c633678e458805b0a1e9332e7119",
+  "registered": 204,
+  "observed": 204,
   "unknown": 0,
   "candidate_pairs": [],
   "manufacturing_release_allowed": false,
@@ -13657,6 +13657,330 @@
       ]
     },
     {
+      "id": "СПУРВ.0229",
+      "profile": "orthogonal_opposed_partial_bends_corner_relief_sensor_bracket",
+      "cad_sha256": "67170c65f40c13db62ddb631c3476a1d058ba9d8d1870e60e4a189eac0f0d930",
+      "status": "observed",
+      "signature": [
+        {
+          "volume_mm3": 22136.676862710858,
+          "face_area_by_type_mm2": [
+            [
+              "CYLINDER",
+              6.28318530718
+            ],
+            [
+              "CYLINDER",
+              18.84955592154
+            ],
+            [
+              "CYLINDER",
+              18.849555921540002
+            ],
+            [
+              "CYLINDER",
+              37.69911184308193
+            ],
+            [
+              "CYLINDER",
+              50.26548245744
+            ],
+            [
+              "CYLINDER",
+              56.54866776462292
+            ],
+            [
+              "CYLINDER",
+              351.8583772020799
+            ],
+            [
+              "CYLINDER",
+              408.40704496683
+            ],
+            [
+              "CYLINDER",
+              527.78756580312
+            ],
+            [
+              "CYLINDER",
+              571.769862953562
+            ],
+            [
+              "PLANE",
+              15.999999999999986
+            ],
+            [
+              "PLANE",
+              20.0
+            ],
+            [
+              "PLANE",
+              20.0
+            ],
+            [
+              "PLANE",
+              24.0
+            ],
+            [
+              "PLANE",
+              63.707963267948934
+            ],
+            [
+              "PLANE",
+              71.70796326794895
+            ],
+            [
+              "PLANE",
+              72.56637061438956
+            ],
+            [
+              "PLANE",
+              80.56637061448296
+            ],
+            [
+              "PLANE",
+              112.0
+            ],
+            [
+              "PLANE",
+              140.0
+            ],
+            [
+              "PLANE",
+              156.00000000000747
+            ],
+            [
+              "PLANE",
+              192.0
+            ],
+            [
+              "PLANE",
+              1255.725666117692
+            ],
+            [
+              "PLANE",
+              1255.725666117692
+            ],
+            [
+              "PLANE",
+              2248.1084148822856
+            ],
+            [
+              "PLANE",
+              2248.1084148822856
+            ],
+            [
+              "PLANE",
+              6634.592924888973
+            ],
+            [
+              "PLANE",
+              6634.592924888973
+            ]
+          ],
+          "edge_count": 74,
+          "vertex_count": 48,
+          "face_count": 28
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0231",
+      "profile": "civilian_eye_adjustment_screw_tangent_neck_asymmetric_boss_symbolic_external_thread_relief_separate_groove",
+      "cad_sha256": "6e7dfc1f0fa78a1022cc10398376c04a8625a720386d8037e84db10a736a30bd",
+      "status": "observed",
+      "signature": [
+        {
+          "volume_mm3": 48354.24815680247,
+          "face_area_by_type_mm2": [
+            [
+              "CONE",
+              84.41477582501253
+            ],
+            [
+              "CYLINDER",
+              201.06192982976
+            ],
+            [
+              "CYLINDER",
+              213.62830044412001
+            ],
+            [
+              "CYLINDER",
+              565.4866776462
+            ],
+            [
+              "CYLINDER",
+              565.4866776462001
+            ],
+            [
+              "CYLINDER",
+              603.18578948928
+            ],
+            [
+              "CYLINDER",
+              816.8140899334
+            ],
+            [
+              "CYLINDER",
+              1244.0706908216405
+            ],
+            [
+              "CYLINDER",
+              1286.4730260320002
+            ],
+            [
+              "CYLINDER",
+              2576.1059759438003
+            ],
+            [
+              "PLANE",
+              87.1791961371168
+            ],
+            [
+              "PLANE",
+              87.1791961371168
+            ],
+            [
+              "PLANE",
+              113.0973355292326
+            ],
+            [
+              "PLANE",
+              113.0973355292326
+            ],
+            [
+              "PLANE",
+              138.230076757951
+            ],
+            [
+              "PLANE",
+              196.38934211693032
+            ],
+            [
+              "PLANE",
+              254.46900494077323
+            ],
+            [
+              "PLANE",
+              379.9789467850875
+            ],
+            [
+              "PLANE",
+              379.9789467851282
+            ],
+            [
+              "PLANE",
+              452.3893421169304
+            ],
+            [
+              "PLANE",
+              812.1609776937173
+            ],
+            [
+              "PLANE",
+              1264.5503198106478
+            ]
+          ],
+          "edge_count": 38,
+          "vertex_count": 25,
+          "face_count": 22
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0233",
+      "profile": "civil_measurement_cup_stepped_flange_two_unequal_angular_through_windows_at_separate_axial_levels",
+      "cad_sha256": "62ae1adccd20353decce7c57bd9a7750221c6bf9b61f28caa2e943803807aaf8",
+      "status": "observed",
+      "signature": [
+        {
+          "volume_mm3": 60274.27410336023,
+          "face_area_by_type_mm2": [
+            [
+              "CONE",
+              244.35856159872824
+            ],
+            [
+              "CYLINDER",
+              879.6459430051999
+            ],
+            [
+              "CYLINDER",
+              1426.5197833725438
+            ],
+            [
+              "CYLINDER",
+              4757.767540936199
+            ],
+            [
+              "CYLINDER",
+              5204.920895297837
+            ],
+            [
+              "PLANE",
+              48.00000000000006
+            ],
+            [
+              "PLANE",
+              48.000000000006395
+            ],
+            [
+              "PLANE",
+              53.9999999999969
+            ],
+            [
+              "PLANE",
+              54.00000000002625
+            ],
+            [
+              "PLANE",
+              96.34217471010169
+            ],
+            [
+              "PLANE",
+              96.34217471010169
+            ],
+            [
+              "PLANE",
+              120.42771838761193
+            ],
+            [
+              "PLANE",
+              120.42771838761193
+            ],
+            [
+              "PLANE",
+              178.16845961056003
+            ],
+            [
+              "PLANE",
+              339.29200658769787
+            ],
+            [
+              "PLANE",
+              1033.5839830310415
+            ],
+            [
+              "PLANE",
+              1063.3887946882587
+            ],
+            [
+              "PLANE",
+              1256.6370614359173
+            ],
+            [
+              "PLANE",
+              3187.1054285149585
+            ]
+          ],
+          "edge_count": 41,
+          "vertex_count": 27,
+          "face_count": 19
+        }
+      ]
+    },
+    {
       "id": "СПУРВ.0010",
       "profile": "native_shaft",
       "cad_sha256": "9503d3cccc1d259a0e4f8cc33eeb4507d03fa77c884770fc28d5adc68cf47ef4",
@@ -26101,6 +26425,274 @@
           "edge_count": 44,
           "vertex_count": 28,
           "face_count": 24
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0230",
+      "profile": "left_torsion_spring_unequal_tangent_legs",
+      "cad_sha256": "c82b79fd03c8149b3efcd6225f1692326ae50f3fef3609b79a3d791adf7a2416",
+      "status": "observed",
+      "signature": [
+        {
+          "volume_mm3": 1377.0654872076093,
+          "face_area_by_type_mm2": [
+            [
+              "BSPLINE",
+              1928.391775711553
+            ],
+            [
+              "CYLINDER",
+              109.95574287563552
+            ],
+            [
+              "CYLINDER",
+              164.9336143134532
+            ],
+            [
+              "PLANE",
+              4.908738521234038
+            ],
+            [
+              "PLANE",
+              4.908738521234052
+            ]
+          ],
+          "edge_count": 7,
+          "vertex_count": 4,
+          "face_count": 5
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0232",
+      "profile": "opposed_unequal_polar_blind_hole_arrays_eccentric_octagonal_through_passage_civilian_measurement_flange",
+      "cad_sha256": "ea5eaf0149032391553e66fe1632afc76c1e84a2bf76621b137e2fb612b07afe",
+      "status": "observed",
+      "signature": [
+        {
+          "volume_mm3": 332534.2062352955,
+          "face_area_by_type_mm2": [
+            [
+              "CONE",
+              493.16000613560914
+            ],
+            [
+              "CONE",
+              493.1600061356132
+            ],
+            [
+              "CYLINDER",
+              226.19467105848
+            ],
+            [
+              "CYLINDER",
+              314.159265359
+            ],
+            [
+              "CYLINDER",
+              326.72563597336
+            ],
+            [
+              "CYLINDER",
+              376.99111843080004
+            ],
+            [
+              "CYLINDER",
+              439.8229715026
+            ],
+            [
+              "CYLINDER",
+              11963.18482487072
+            ],
+            [
+              "PLANE",
+              50.26548245743667
+            ],
+            [
+              "PLANE",
+              50.26548245743667
+            ],
+            [
+              "PLANE",
+              78.53981633974483
+            ],
+            [
+              "PLANE",
+              78.53981633974483
+            ],
+            [
+              "PLANE",
+              78.53981633974483
+            ],
+            [
+              "PLANE",
+              101.82337649086284
+            ],
+            [
+              "PLANE",
+              101.82337649086284
+            ],
+            [
+              "PLANE",
+              101.82337649086284
+            ],
+            [
+              "PLANE",
+              101.82337649086284
+            ],
+            [
+              "PLANE",
+              503.9999999999999
+            ],
+            [
+              "PLANE",
+              503.9999999999999
+            ],
+            [
+              "PLANE",
+              864.0
+            ],
+            [
+              "PLANE",
+              864.0
+            ],
+            [
+              "PLANE",
+              8771.69832808989
+            ],
+            [
+              "PLANE",
+              8906.78681219425
+            ]
+          ],
+          "edge_count": 46,
+          "vertex_count": 30,
+          "face_count": 23
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0234",
+      "profile": "dual_nonparallel_inclined_pads_offset_spherical_blind_chamber_housing",
+      "cad_sha256": "f61f3d19c82ac987c9018866a434d0e3793687ba2023a52fcabb78a761c6fb85",
+      "status": "observed",
+      "signature": [
+        {
+          "volume_mm3": 141839.9322797502,
+          "face_area_by_type_mm2": [
+            [
+              "PLANE",
+              64.0
+            ],
+            [
+              "PLANE",
+              64.0
+            ],
+            [
+              "PLANE",
+              72.0
+            ],
+            [
+              "PLANE",
+              72.0
+            ],
+            [
+              "PLANE",
+              84.0
+            ],
+            [
+              "PLANE",
+              84.0
+            ],
+            [
+              "PLANE",
+              120.0
+            ],
+            [
+              "PLANE",
+              120.0
+            ],
+            [
+              "PLANE",
+              153.99999999999997
+            ],
+            [
+              "PLANE",
+              160.0
+            ],
+            [
+              "PLANE",
+              279.99999999999994
+            ],
+            [
+              "PLANE",
+              286.00000000006355
+            ],
+            [
+              "PLANE",
+              286.00000000006355
+            ],
+            [
+              "PLANE",
+              288.0
+            ],
+            [
+              "PLANE",
+              308.0000000000336
+            ],
+            [
+              "PLANE",
+              308.0000000000336
+            ],
+            [
+              "PLANE",
+              360.0
+            ],
+            [
+              "PLANE",
+              461.99999999999994
+            ],
+            [
+              "PLANE",
+              483.3218389437829
+            ],
+            [
+              "PLANE",
+              573.689811657833
+            ],
+            [
+              "PLANE",
+              1279.9999999999998
+            ],
+            [
+              "PLANE",
+              1279.9999999999998
+            ],
+            [
+              "PLANE",
+              1999.9999999999995
+            ],
+            [
+              "PLANE",
+              1999.9999999999995
+            ],
+            [
+              "PLANE",
+              4534.150474222795
+            ],
+            [
+              "PLANE",
+              6400.0
+            ],
+            [
+              "SPHERE",
+              527.7875658030923
+            ]
+          ],
+          "edge_count": 62,
+          "vertex_count": 42,
+          "face_count": 27
         }
       ]
     }

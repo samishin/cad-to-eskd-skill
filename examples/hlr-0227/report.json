@@ -1386,7 +1386,133 @@
         0
       ]
     },
-    "reference_dimension_count": 7
+    "reference_dimension_count": 7,
+    "solid_small_circle_crosses": [
+      {
+        "center_mm": [
+          116,
+          334
+        ],
+        "solid_small_circle": true,
+        "strokes": [
+          {
+            "axis": [
+              1,
+              0
+            ],
+            "stroke": [
+              -8.999995846218539,
+              8.999992879231755
+            ]
+          },
+          {
+            "axis": [
+              0,
+              1
+            ],
+            "stroke": [
+              -8.99983334011506,
+              9.000166151258668
+            ]
+          }
+        ],
+        "pin_paper_diameter_mm": 10,
+        "hole_paper_diameter_mm": 10.8
+      },
+      {
+        "center_mm": [
+          116,
+          302
+        ],
+        "solid_small_circle": true,
+        "strokes": [
+          {
+            "axis": [
+              1,
+              0
+            ],
+            "stroke": [
+              -8.999995846218539,
+              8.999992879231755
+            ]
+          },
+          {
+            "axis": [
+              0,
+              1
+            ],
+            "stroke": [
+              -8.999796549479186,
+              9.00018141004773
+            ]
+          }
+        ],
+        "pin_paper_diameter_mm": 10,
+        "hole_paper_diameter_mm": 10.8
+      },
+      {
+        "center_mm": [
+          246,
+          334
+        ],
+        "solid_small_circle": true,
+        "strokes": [
+          {
+            "axis": [
+              1,
+              0
+            ],
+            "stroke": [
+              -9.000017462836382,
+              8.99998202853729
+            ]
+          },
+          {
+            "axis": [
+              0,
+              1
+            ],
+            "stroke": [
+              -8.99983334011506,
+              9.000166151258668
+            ]
+          }
+        ],
+        "pin_paper_diameter_mm": 10,
+        "hole_paper_diameter_mm": 10.8
+      },
+      {
+        "center_mm": [
+          246,
+          302
+        ],
+        "solid_small_circle": true,
+        "strokes": [
+          {
+            "axis": [
+              1,
+              0
+            ],
+            "stroke": [
+              -9.000017462836382,
+              8.99998202853729
+            ]
+          },
+          {
+            "axis": [
+              0,
+              1
+            ],
+            "stroke": [
+              -8.999796549479186,
+              9.00018141004773
+            ]
+          }
+        ],
+        "pin_paper_diameter_mm": 10,
+        "hole_paper_diameter_mm": 10.8
+      }
+    ]
   },
   "specification": {
     "form2": {
@@ -1512,6 +1638,10 @@
       "mount annotation address"
     ],
     [
+      "PDF:old_small_cross_dash",
+      "центр (116, 334): нет непрерывного штриха по оси (1, 0)"
+    ],
+    [
       "PDF:masked_front",
       "raster full contour missing"
     ],
@@ -1536,11 +1666,11 @@
       "occurrence CSV mismatch"
     ]
   ],
-  "negative_count": 29,
+  "negative_count": 30,
   "exact_pdf_spec_and_csv_repeat": true,
   "sha256": {
     "SPURV-0227.step": "16f10948a8be207ae1f5423c9cf5e232226341b924f6584a3fb04f8b835e8e08",
-    "SPURV-0227.pdf": "386ebb6855f6a88eddd11b121c8ae408542232d94533494d0a3af1b71d649f35",
+    "SPURV-0227.pdf": "502ef49e0cccedd4686bfc3948bcf6e12060e740a783f2c54a40cbad3c434d05",
     "specification.pdf": "fade5db712116cf9e717803ce4da1f21c3af0ed87ebf02e72b2ef255e85a66c5",
     "specification.csv": "6a87398afaad46023b61a4ac024f1d7e2006bd73c0c7c21c0741e4178e6b9aa8",
     "occurrences.csv": "68003e463baf0c7979ef6dd66cef680047b2b993de44be75f5b9da33b5a8acfb",

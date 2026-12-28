@@ -75,7 +75,7 @@ def render(step,pdf,mutation=None):
     tip=T((10+7/math.sqrt(2),10-7/math.sqrt(2)));s.leader(tip,(94,434),(125,434),'4 цек. ⌀14*',3.5)
     # Full depth information is an explicit authorial reference, not tolerance.
     for x,y in R['pin_centres']:
-        xx,yy=T((x,y));s.center((xx-9,yy),(xx+9,yy),anchors=[(xx,yy)]);s.center((xx,yy-9),(xx,yy+9),anchors=[(xx,yy)])
+        xx,yy=T((x,y));s.center((xx-9,yy),(xx+9,yy),anchors=[(xx,yy)],solid=mutation!='old_small_cross_dash');s.center((xx,yy-9),(xx,yy+9),anchors=[(xx,yy)],solid=mutation!='old_small_cross_dash')
     for xx in (50,310):mark(s,xx,334,'А',(0,1) if mutation=='reverse_cut' else (0,-1))
     for yy in (237,399):mark(s,246,yy,'Б',(-1,0))
     for n,view,xy,el,end,k in LEADS:

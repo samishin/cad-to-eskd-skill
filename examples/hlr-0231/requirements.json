@@ -1,0 +1,15 @@
+{
+ "schema":1,"designation":"СПУРВ.0231","name":"Винт с проушиной","material":"Сталь 45 ГОСТ 1050-2013","revision":"01",
+ "authority":"Авторское учебное задание: регулировочный винт лабораторной измерительной оснастки. Номиналы CAD, отклонения и Ra назначены отдельно только для примера; не утверждённая КД.",
+ "manufacturing_release_allowed":false,
+ "axial_stations":{"thread_end":42,"relief_end":46,"groove_start":59,"groove_end":63,"shoulder_start":72,"neck_start":80,"eye_center":110,"overall_reference":130},
+ "station_deviation_mm":0.1,"thread_length_deviation_mm":0.2,"groove_width_deviation_mm":0.1,
+ "external_thread":{"designation":"M20×1,5-6g","major":20,"pitch":1.5,"tolerance_class":"6g","right_hand":true,"length_including_chamfer":42,"entry_chamfer_mm":1,"entry_chamfer_deg":45,"entry_deviation_mm":0.1,"angle_deviation_deg":1,"representation":"Номинальная гладкая цилиндрическая оболочка и действительная фаска; no helical flanks. Графический бумажный зазор 1,2 мм, не реальный размер впадин."},
+ "relief":{"start":42,"width":4,"diameter":16,"deviation_mm":0.1},"separate_groove":{"start":59,"width":4,"diameter":17,"deviation_mm":0.1},
+ "plain_lands":{"diameter":20,"deviation_mm":0.1},"shoulder":{"diameter":24,"deviation_mm":0.1},
+ "eye":{"center_x":110,"center_z":0,"outer_radius":20,"neck_width_z":16,"plate_thickness_y":16,"neck_start_x":80,"side_lines_tangent_to_eye_circle":true,"bore_diameter":18,"deviation_mm":0.1},
+ "asymmetric_boss":{"axis":"Y","side":"+Y","diameter":30,"height_from_plate":6,"deviation_mm":0.1},
+ "local_Ra":{"thread_profile":3.2,"bore":1.6,"two_plain_lands":1.6},"general_Ra":6.3,"general_scope":"Все прочие поверхности, кроме явно названных профиля резьбы, отверстия Ø18 и двух гладких шеек Ø20.",
+ "section_plane":{"A":{"axis":"Z","coordinate":0,"observer":1,"type":"full"}},
+ "organization_confirmed":false,"mass_confirmed":false,"no_load_or_process_claim":true
+}
