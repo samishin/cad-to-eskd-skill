@@ -6,7 +6,7 @@
     "UNKNOWN_NO_PRINTED_RA_CANDIDATE": 75,
     "REVIEW_AMBIGUOUS_GENERAL_SYMBOL": 7,
     "REVIEW_LOCAL_WITNESS_NOT_IDENTIFIED": 14,
-    "WITNESS_SHARED_STYLE_RATIO": 60,
+    "WITNESS_SHARED_STYLE_RATIO": 61,
     "REVIEW_GENERAL_OR_BRACKET_RATIO": 36,
     "REVIEW_PROCESS_SPECIFIC_SYMBOL": 1
   },
@@ -10139,6 +10139,101 @@
       "state": "UNKNOWN_NO_PRINTED_RA_CANDIDATE",
       "upper_right": [],
       "local_shared_witnesses": []
+    },
+    {
+      "id": "СПУРВ.0224",
+      "pdf_sha": "0c711e9d0158387047699cdb7327093df2f86af527f8acba3fac0383a192993b",
+      "state": "WITNESS_SHARED_STYLE_RATIO",
+      "upper_right": [
+        {
+          "value": "Ra 6,3",
+          "main": {
+            "tip": [
+              760.0,
+              30.0
+            ],
+            "short": [
+              756.25,
+              24.0
+            ],
+            "long": [
+              766.75,
+              18.3
+            ],
+            "h": 6.0,
+            "H": 11.7,
+            "width": 0.33,
+            "shelf": true,
+            "removal_connector": false,
+            "circle_candidates": [],
+            "physical_type_candidate": "basic_V_no_method_candidate"
+          },
+          "bracket_candidates": [
+            {
+              "tip": [
+                817.0,
+                26.0
+              ],
+              "short": [
+                814.5,
+                22.0
+              ],
+              "long": [
+                821.5,
+                18.2
+              ],
+              "h": 4.0,
+              "H": 7.800000000000001,
+              "width": 0.22,
+              "shelf": false,
+              "removal_connector": false,
+              "circle_candidates": [],
+              "physical_type_candidate": "basic_V_no_method_candidate"
+            }
+          ],
+          "state": "paired_candidate",
+          "main_to_bracket_ratios": [
+            1.5,
+            1.5,
+            1.5
+          ]
+        }
+      ],
+      "local_shared_witnesses": [
+        {
+          "tip": [
+            160.0,
+            194.0
+          ],
+          "rotation": 0,
+          "h": 4.0,
+          "H": 7.8,
+          "width": 0.22,
+          "actual_Ra": "Ra 3,2"
+        },
+        {
+          "tip": [
+            755.0,
+            130.0
+          ],
+          "rotation": 0,
+          "h": 4.0,
+          "H": 7.8,
+          "width": 0.22,
+          "actual_Ra": "Ra 1,6"
+        },
+        {
+          "tip": [
+            312.0,
+            570.0
+          ],
+          "rotation": 0,
+          "h": 4.0,
+          "H": 7.8,
+          "width": 0.22,
+          "actual_Ra": "Ra 1,6"
+        }
+      ]
     }
   ]
 }

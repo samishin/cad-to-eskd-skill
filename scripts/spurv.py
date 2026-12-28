@@ -782,6 +782,8 @@ def main():
     s=sub.add_parser('spacing-review',help='Адресная проверка внешних размерных линий по бумажным мм');s.add_argument('pdf',type=Path);s.add_argument('witnesses',type=Path)
     s=sub.add_parser('normcheck',help='Предварительный текстовый нормоконтроль PDF');s.add_argument('pdf',type=Path)
     s=sub.add_parser('plan',help='Минимум среди явно проверенных кандидатов изображений');s.add_argument('witnesses',type=Path)
+    s=sub.add_parser('sketch-review',help='Ограниченный фото-эскиз: явные адресные наблюдения, не OCR');s.add_argument('image',type=Path);s.add_argument('observations',type=Path)
+    s=sub.add_parser('sketch-step',help='Номинальная пластина из отдельно подтверждённого эскиза');s.add_argument('image',type=Path);s.add_argument('observations',type=Path);s.add_argument('--confirmation',type=Path,required=True);s.add_argument('--step',type=Path,required=True);s.add_argument('--synthetic-fixture',action='store_true',help='Только собственная демонстрационная фикстура')
     s=sub.add_parser('inspect',help='Независимая от профиля ведомость геометрии STEP');s.add_argument('step',type=Path);s.add_argument('--expect-sha256');s.add_argument('--candidates',action='store_true',help='Адресные цилиндрические кандидаты, без назначения требований')
     s=sub.add_parser('section',help='Геометрия сечения и разреза для заданной секущей плоскости');s.add_argument('step',type=Path);s.add_argument('--axis',choices=['X','Y','Z'],required=True);s.add_argument('--coord-mm',type=float,required=True);s.add_argument('--observer',type=int,choices=[-1,1],required=True);s.add_argument('--expect-sha256')
     for name in ['prepare','draw']:
@@ -839,6 +841,14 @@ def main():
             emit({'status':'screening_only_not_release','pdf_sha256':sha(a.pdf),'findings':inspect(a.pdf),'physical_font_screen':font_screen,'manufacturing_release_allowed':False,'scope':'selected text and embedded outline screening; no full ESKD conclusion or visibility guarantee'})
             return 0
         if a.command=='verify':return verify(a.out)
+        if a.command in {'sketch-review','sketch-step'}:
+            spec=importlib.util.spec_from_file_location('spurv_sketch_intake',ROOT/'examples'/'sketch-intake-S01'/'intake.py')
+            module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+            d=read_json(a.observations)
+            if a.command=='sketch-review':
+                emit(module.review(a.image,d));return 3
+            result=module.create_step(a.image,d,read_json(a.confirmation),a.step,allow_synthetic_fixture=a.synthetic_fixture)
+            emit(result);return 0
         if a.command=='plan':
             from view_selection import solve
             record=read_json(a.witnesses)
