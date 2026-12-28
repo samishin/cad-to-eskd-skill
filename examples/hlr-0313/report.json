@@ -1,0 +1,334 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 15,
+    "floor_planes": [
+      {
+        "nodes": [
+          0,
+          1,
+          3
+        ],
+        "z_coefficients": [
+          -0.16666666666666666,
+          -0.2916666666666667,
+          4
+        ],
+        "normal": [
+          0.15799050110667284,
+          0.2764833769366775,
+          0.9479430066400372
+        ],
+        "area_mm2": 379.7696670350748
+      },
+      {
+        "nodes": [
+          1,
+          2,
+          3
+        ],
+        "z_coefficients": [
+          0.3333333333333333,
+          0.08333333333333333,
+          4
+        ],
+        "normal": [
+          -0.31524416249564025,
+          -0.07881104062391006,
+          0.9457324874869208
+        ],
+        "area_mm2": 456.7887914559498
+      },
+      {
+        "nodes": [
+          2,
+          0,
+          3
+        ],
+        "z_coefficients": [
+          -0.16666666666666666,
+          0.4583333333333333,
+          4
+        ],
+        "normal": [
+          0.14980117725462763,
+          -0.411953237450226,
+          0.8988070635277658
+        ],
+        "area_mm2": 400.53089768463667
+      }
+    ],
+    "shared_crease_lines": 3,
+    "actual_bridge_underside_area_mm2": 119.99999999999761,
+    "actual_bridge_volume_mm3": 480,
+    "surface_points": 247,
+    "max_surface_error_mm": 1.1525895698546932e-11,
+    "material_void_probes": 1233,
+    "connected_underpass_probes": 423,
+    "two_anchor_regions_material": true,
+    "two_other_seams_open": true,
+    "independent_volume_mm3": 84336.0,
+    "actual_volume_mm3": 84336.00000000131
+  },
+  "pdf": {
+    "native_vector_raster_segments": [
+      4,
+      19,
+      17,
+      12
+    ],
+    "full_cut_rear_visible_segments": [
+      4,
+      3
+    ],
+    "addressed_dimension_spans": 8,
+    "actual_extension_checks": 15,
+    "section_arrows": 4,
+    "full_cuts": 2,
+    "actual_node_leads": 4,
+    "table_cells": 20,
+    "material_hatch_fractions": [
+      0.10931852243674513,
+      0.11292411292411292,
+      0.10523186682520809,
+      0.11106992834198172,
+      0.10600444773906598
+    ],
+    "void_ink_fractions": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "glyph_screen": {
+      "pdf_sha256": "8f4c88af155222615829f694cd3a977a36aa5075f848d83266b81cc77ae8eab0",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 77,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    },
+    "paper_line_width_screen": {
+      "pdf_sha256": "8f4c88af155222615829f694cd3a977a36aa5075f848d83266b81cc77ae8eab0",
+      "pages": [
+        {
+          "page": 1,
+          "paper_mm": [
+            594.0,
+            420.0
+          ],
+          "provisional_min_width_mm": 0.2,
+          "candidate_paths_below": 0,
+          "width_histogram": {
+            "0.6": 53,
+            "0.3": 643,
+            "0.8": 4,
+            "0.55": 1,
+            "0.52": 4,
+            "0.35": 7,
+            "0.48": 1
+          },
+          "sample_addresses": [],
+          "status": "UNKNOWN_NO_BELOW_THRESHOLD_CANDIDATES"
+        }
+      ],
+      "manufacturing_release_allowed": false,
+      "scope": "selected black vector strokes, paper ink-like reference table; role/print path and absolute applicability require separate review"
+    }
+  },
+  "negatives": [
+    [
+      "floor0_height",
+      "independent triangle integrals and retained bridge volume"
+    ],
+    [
+      "floor1_height",
+      "independent triangle integrals and retained bridge volume"
+    ],
+    [
+      "floor2_height",
+      "independent triangle integrals and retained bridge volume"
+    ],
+    [
+      "node_height",
+      "independent triangle integrals and retained bridge volume"
+    ],
+    [
+      "mirror_slope",
+      "three actual uniquely addressed nonparallel floor faces"
+    ],
+    [
+      "center_shift",
+      "independent triangle integrals and retained bridge volume"
+    ],
+    [
+      "opening_shift",
+      "independent triangle integrals and retained bridge volume"
+    ],
+    [
+      "removed_slope",
+      "independent triangle integrals and retained bridge volume"
+    ],
+    [
+      "missing_facet",
+      "independent triangle integrals and retained bridge volume"
+    ],
+    [
+      "bridge_missing",
+      "15 actual plane BRep faces"
+    ],
+    [
+      "bridge_shift",
+      "independent triangle integrals and retained bridge volume"
+    ],
+    [
+      "bridge_width",
+      "independent triangle integrals and retained bridge volume"
+    ],
+    [
+      "bridge_thickness",
+      "independent triangle integrals and retained bridge volume"
+    ],
+    [
+      "bridge_wrong_seam",
+      "independent triangle integrals and retained bridge volume"
+    ],
+    [
+      "bridge_not_overhang",
+      "15 actual plane BRep faces"
+    ],
+    [
+      "bridge_hidden",
+      "15 actual plane BRep faces"
+    ],
+    [
+      "thickness",
+      "actual outer dimensions"
+    ],
+    [
+      "blocked_underpass",
+      "15 actual plane BRep faces"
+    ],
+    [
+      "bridge_left_anchor_cut",
+      "15 actual plane BRep faces"
+    ],
+    [
+      "through_floor",
+      "15 actual plane BRep faces"
+    ],
+    [
+      "wrong_length",
+      "('addressed text', '72', 123, 99)"
+    ],
+    [
+      "wrong_thickness",
+      "('addressed text', '20', 31, 63)"
+    ],
+    [
+      "wrong_width",
+      "('addressed text', '68', 27, 215)"
+    ],
+    [
+      "wrong_x_origin",
+      "('addressed text', '42', 93, 296)"
+    ],
+    [
+      "wrong_y_origin",
+      "('addressed text', '34', 217, 249)"
+    ],
+    [
+      "wrong_node_address",
+      "actual projected node identity"
+    ],
+    [
+      "wrong_cut",
+      "section shaft"
+    ],
+    [
+      "wrong_cut_B",
+      "section shaft"
+    ],
+    [
+      "wrong_cut_A_station",
+      "section stroke"
+    ],
+    [
+      "wrong_cut_B_station",
+      "section stroke"
+    ],
+    [
+      "wrong_bridge_position",
+      "('addressed text', '29', 310, 33)"
+    ],
+    [
+      "wrong_bridge_width",
+      "('addressed text', '6', 345, 33)"
+    ],
+    [
+      "wrong_bridge_thick",
+      "('addressed text', '4', 361, 60)"
+    ],
+    [
+      "wrong_node_height",
+      "('addressed text', '8', 565.0, 171)"
+    ],
+    [
+      "swap_node_heights",
+      "('addressed text', '8', 565.0, 171)"
+    ],
+    [
+      "false_authority",
+      "('TT identity', '    доступ инструмента и нагрузки не заданы.')"
+    ],
+    [
+      "no_hatch",
+      "('actual material hatch including isolated bridge island', [0.0, 0.0, 0.0, 0.0, 0.0])"
+    ],
+    [
+      "removed_sections",
+      "actual rear-visible contour"
+    ],
+    [
+      "masked_bridge_hatch",
+      "('actual material hatch including isolated bridge island', [0.10931852243674513, 0.0, 0.10523186682520809, 0.11106992834198172, 0.10600444773906598])"
+    ],
+    [
+      "masked_contour",
+      "('visible native contour', (351.0, 56.0), (339.0, 56.0))"
+    ],
+    [
+      "masked_table_value",
+      "masked glyph / unknown unsupported"
+    ]
+  ],
+  "negative_volume_deltas_mm3": {
+    "floor0_height": 239.99999999869033,
+    "floor1_height": -264.0000000013242,
+    "floor2_height": -264.0000000013242,
+    "node_height": 383.9999999986903,
+    "mirror_slope": -1.3096723705530167e-09,
+    "center_shift": -16.000000001324224,
+    "opening_shift": 281.7021276582818,
+    "removed_slope": -2256.0000000013097,
+    "missing_facet": 3959.999999998676,
+    "bridge_missing": -480.0000000013097,
+    "bridge_shift": 23.999999998690328,
+    "bridge_width": 191.99999999869033,
+    "bridge_thickness": 119.99999999870488,
+    "bridge_wrong_seam": 503.9999999987049,
+    "bridge_not_overhang": 1016.3124999986903,
+    "bridge_hidden": -240.00000000129512,
+    "thickness": 3863.999999998705,
+    "blocked_underpass": 323.65300324546115,
+    "bridge_left_anchor_cut": -576.0000000013242,
+    "through_floor": -16.968750001338776
+  },
+  "exact_replay": true,
+  "sha256": {
+    "SPURV-0313.step": "b2befa5b76980005c7833f91af2ae8980f4cdb06ced09560cae1f9b8d76a65a9",
+    "SPURV-0313.pdf": "8f4c88af155222615829f694cd3a977a36aa5075f848d83266b81cc77ae8eab0",
+    "requirements.json": "017180226044ba3878ba39bcf93d6ffb1db3a8ccfd39ae6c25f04a92838cdfa4"
+  }
+}

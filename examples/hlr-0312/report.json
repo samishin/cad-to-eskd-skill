@@ -1,0 +1,141 @@
+{
+  "cad": {
+    "solid_volume_mm3": 157126.501092502,
+    "default_volume_mm3": 157126.44315691103,
+    "adaptive_integral_error_estimate": 2.6966641620564853e-13,
+    "analytic_volume_mm3": 157126.50111124516,
+    "actual_torus_areas_mm2": [
+      1986.532026148014,
+      1311.89933904977
+    ],
+    "analytic_torus_areas_mm2": [
+      1986.533683560735,
+      1311.9016937776169
+    ],
+    "actual_flat_areas_mm2": [
+      123.4407811464403,
+      59.66990025167101
+    ],
+    "analytic_flat_areas_mm2": [
+      123.4407755095042,
+      59.669925929139595
+    ],
+    "actual_flat_z_limits": [
+      [
+        1.0717967697244912,
+        6.5
+      ],
+      [
+        60.5,
+        63.58257569495584
+      ]
+    ],
+    "removed_flat_volumes_mm3": [
+      234.73135426532568,
+      79.98370238591322
+    ],
+    "actual_material_void_probes": 5100,
+    "actual_section_loops": [
+      2,
+      2
+    ]
+  },
+  "pdf": {
+    "actual_HLR_and_section_segments": 5260,
+    "actual_hatch_clips": 2,
+    "actual_radius_diameter_leaders": 3,
+    "actual_dimension_lines": 6
+  },
+  "negative_count": 21,
+  "negatives": [
+    {
+      "mutation": "height",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "outer_d",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "bore",
+      "reason": "('independent volume', 155065.61631174927, 155065.55836577844, 157126.50111124516)"
+    },
+    {
+      "mutation": "lower_R",
+      "reason": "('independent volume', 156848.87032725397, 156848.82705702365, 157126.50111124516)"
+    },
+    {
+      "mutation": "upper_R",
+      "reason": "('independent volume', 156940.55600744797, 156940.5564866707, 157126.50111124516)"
+    },
+    {
+      "mutation": "lower_chamfer",
+      "reason": "('independent volume', 154261.32088027557, 154261.28389349324, 157126.50111124516)"
+    },
+    {
+      "mutation": "upper_chamfer",
+      "reason": "('independent volume', 155943.88025321474, 155943.85942159547, 157126.50111124516)"
+    },
+    {
+      "mutation": "no_lower_flat",
+      "reason": "('independent volume', 157361.23249120128, 157361.20020621826, 157126.50111124516)"
+    },
+    {
+      "mutation": "no_upper_flat",
+      "reason": "('independent volume', 157206.4847678229, 157206.46626496734, 157126.50111124516)"
+    },
+    {
+      "mutation": "lower_flat_offset",
+      "reason": "('independent volume', 157184.41392346116, 157184.3816835496, 157126.50111124516)"
+    },
+    {
+      "mutation": "upper_flat_offset",
+      "reason": "('independent volume', 157153.7000647706, 157153.7158006206, 157126.50111124516)"
+    },
+    {
+      "mutation": "lower_flat_end",
+      "reason": "('independent volume', 157087.57463658738, 157087.53193304353, 157126.50111124516)"
+    },
+    {
+      "mutation": "upper_flat_start",
+      "reason": "('independent volume', 157148.74761901627, 157148.71156578066, 157126.50111124516)"
+    },
+    {
+      "mutation": "lower_mirror",
+      "reason": "('actual flat plane and address', (1, 0, 0), 26, 1.0717967697244912, 6.5, 123.4407755095042)"
+    },
+    {
+      "mutation": "upper_mirror",
+      "reason": "('actual flat plane and address', (0, -1, 0), -27, 60.5, 63.58257569495584, 59.669925929139595)"
+    },
+    {
+      "mutation": "lower_swap_direction",
+      "reason": "('actual flat plane and address', (1, 0, 0), 26, 1.0717967697244912, 6.5, 123.4407755095042)"
+    },
+    {
+      "mutation": "upper_swap_direction",
+      "reason": "('actual flat plane and address', (0, -1, 0), -27, 60.5, 63.58257569495584, 59.669925929139595)"
+    },
+    {
+      "mutation": "no_hatch",
+      "reason": "actual hatch clipping"
+    },
+    {
+      "mutation": "wrong_section",
+      "reason": "('missing text', 'А–А')"
+    },
+    {
+      "mutation": "wrong_flat_depth",
+      "reason": "('missing text', '6,5')"
+    },
+    {
+      "mutation": "wrong_radius",
+      "reason": "('missing text', 'R8')"
+    }
+  ],
+  "repeat_pdf_byte_exact": true,
+  "step_sha256": "3206367310425556b6e6641a35ceb5ba5bf6038625616b14b0b32905067aca64",
+  "pdf_sha256": "9e929a0505636cf7b2395f7aa63e2acbb8a49b40f10301e61b0386cdd8c2ec12",
+  "requirements_sha256": "1f8585fdcefd079baf2d782d36db4b6c8d00f2254bfd1531e46f8c1ba1631353",
+  "manufacturing_release_allowed": false
+}

@@ -1,0 +1,62 @@
+{
+  "aux_grid_raster_witnesses": 351,
+  "actual_contour_raster_samples": 198,
+  "actual_directed_arrows": 12,
+  "actual_axis_strokes": 39,
+  "position_leader_dots": 5,
+  "hatch_black_white_witnesses": 12,
+  "actual_dimension_line_samples": 27,
+  "selected_outer_spacing_mm": [
+    32,
+    30,
+    20
+  ],
+  "dpi": 600,
+  "spec_quantity_glyphs": 5,
+  "negative_cases": [
+    {
+      "mutation": "graph26_mask",
+      "rejected": "masked graph26"
+    },
+    {
+      "mutation": "aux_grid_mask",
+      "rejected": "masked auxiliary grid"
+    },
+    {
+      "mutation": "contour_mask",
+      "rejected": "CAD contour white mask"
+    },
+    {
+      "mutation": "arrow_mask",
+      "rejected": "masked directed arrow"
+    },
+    {
+      "mutation": "axis_mask",
+      "rejected": "центр (190, 242): разрыв в фактической печати"
+    },
+    {
+      "mutation": "position_mask",
+      "rejected": "position dot or leader absent"
+    },
+    {
+      "mutation": "hatchA_mask",
+      "rejected": "physical selected material hatch"
+    },
+    {
+      "mutation": "hatchB_mask",
+      "rejected": "physical selected material hatch"
+    },
+    {
+      "mutation": "hatchC_mask",
+      "rejected": "physical selected material hatch"
+    },
+    {
+      "mutation": "spec_qty_mask",
+      "rejected": "spec quantity physically masked"
+    }
+  ],
+  "negative_count": 10,
+  "pdf_sha256": "9c111bdc07a54d6467dbd91ef0841bcfa2f60c0ed841887196279ec4ddde3e66",
+  "spec_pdf_sha256": "64bab7331f6778dd218274d4cab533aaa2cf7b7bee0014e18edf3ae84b87c136",
+  "manufacturing_release_allowed": false
+}

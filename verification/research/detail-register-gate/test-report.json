@@ -1,0 +1,255 @@
+{
+  "schema": "detail-register-gate-tests/1",
+  "positive_cases": {
+    "actual_0324_pending": {
+      "state": "PENDING_DETAIL_NO_DOCUMENT",
+      "row_count": 4
+    },
+    "explicit_pending_register": {
+      "state": "PENDING_DETAIL_NO_DOCUMENT",
+      "row_count": 1
+    },
+    "structured_paper_A3": "DOCUMENT_SUPPLIED",
+    "structured_paper_repeated_format": "DOCUMENT_SUPPLIED",
+    "structured_paper_multi_format": "DOCUMENT_SUPPLIED",
+    "structured_electronic_blank": "DOCUMENT_SUPPLIED",
+    "structured_electronic_dash": "DOCUMENT_SUPPLIED",
+    "structured_release_attested": "DOCUMENT_RELEASE_ATTESTED_NOT_AUTHENTICATED",
+    "structured_authorized_BD_6_2_a": "AUTHORIZED_BD_STRUCTURED_ONLY",
+    "structured_authorized_BD_6_2_v": "AUTHORIZED_BD_STRUCTURED_ONLY"
+  },
+  "negative_cases": {
+    "actual_0324_fictitious_BD": [
+      "ROW_FORMAT_OR_BD_WITHOUT_REGISTRY_AUTHORITY",
+      "DETAIL_DOCUMENT_NOT_SUPPLIED",
+      "DETAIL_DOCUMENT_NOT_SUPPLIED",
+      "DETAIL_DOCUMENT_NOT_SUPPLIED"
+    ],
+    "actual_0324_fake_A3": [
+      "ROW_FORMAT_OR_BD_WITHOUT_REGISTRY_AUTHORITY",
+      "DETAIL_DOCUMENT_NOT_SUPPLIED",
+      "DETAIL_DOCUMENT_NOT_SUPPLIED",
+      "DETAIL_DOCUMENT_NOT_SUPPLIED"
+    ],
+    "actual_0324_wrong_row_id": [
+      "ROW_PART_OR_QUANTITY_MISMATCH",
+      "DETAIL_DOCUMENT_NOT_SUPPLIED",
+      "DETAIL_DOCUMENT_NOT_SUPPLIED",
+      "DETAIL_DOCUMENT_NOT_SUPPLIED",
+      "DETAIL_DOCUMENT_NOT_SUPPLIED"
+    ],
+    "actual_0324_wrong_quantity": [
+      "ROW_PART_OR_QUANTITY_MISMATCH",
+      "DETAIL_DOCUMENT_NOT_SUPPLIED",
+      "DETAIL_DOCUMENT_NOT_SUPPLIED",
+      "DETAIL_DOCUMENT_NOT_SUPPLIED",
+      "DETAIL_DOCUMENT_NOT_SUPPLIED"
+    ],
+    "actual_0324_stale_spec_sha": [
+      "SPEC_ASSEMBLY_REV_BINDING"
+    ],
+    "actual_0324_wrong_assembly_rev": [
+      "SPEC_ASSEMBLY_REV_BINDING"
+    ],
+    "actual_0324_wrong_occurrence_count": [
+      "EXPECTED_OCCURRENCE_QUANTITY",
+      "REUSED_OCCURRENCE"
+    ],
+    "actual_0324_duplicated_position": [
+      "DUPLICATE_OBSERVED_POSITION"
+    ],
+    "actual_0324_missing_row": [
+      "DETAIL_POSITION_SET"
+    ],
+    "actual_0324_wrong_required_artifact": [
+      "ASSEMBLY_HASH:drawing_sha256"
+    ],
+    "pending_fake_BD": [
+      "PENDING_ROW_CONTRADICTS_STATE",
+      "DETAIL_DOCUMENT_NOT_SUPPLIED"
+    ],
+    "pending_fake_electronic_attestation": [
+      "UNKNOWN_PART_OR_DOCUMENT_REV",
+      "DOCUMENT_PART_REV_BINDING",
+      "DOCUMENT_MISSING_OR_HASH_MISMATCH",
+      "OBSERVED_DOCUMENT_ID_REV_KIND",
+      "DETAIL_NAME_MISMATCH",
+      "DOCUMENT_CONFLICTS_WITH_PENDING_NOTE",
+      "UNKNOWN_DOCUMENT_REPRESENTATION"
+    ],
+    "paper_blank": [
+      "PAPER_ROW_FORMAT_MISMATCH"
+    ],
+    "paper_wrong_format": [
+      "PAPER_ROW_FORMAT_MISMATCH"
+    ],
+    "paper_fictitious_BD": [
+      "PAPER_ROW_FORMAT_MISMATCH"
+    ],
+    "paper_multi_bad_sort": [
+      "PAPER_MULTIFORMAT_NOTE_MISMATCH"
+    ],
+    "paper_multi_missing_marker": [
+      "PAPER_MULTIFORMAT_NOTE_MISMATCH"
+    ],
+    "unsupported_derived_format": [
+      "UNSUPPORTED_OR_MISSING_PAPER_FORMATS"
+    ],
+    "observed_paper_wrong_format": [
+      "OBSERVED_PAPER_FORMATS_MISMATCH"
+    ],
+    "electronic_fictitious_A4": [
+      "ELECTRONIC_FORMAT_MUST_BE_BLANK_OR_DASH"
+    ],
+    "electronic_pending_note": [
+      "DOCUMENT_CONFLICTS_WITH_PENDING_NOTE"
+    ],
+    "electronic_wrong_representation": [
+      "REPRESENTATION_NOT_CORROBORATED"
+    ],
+    "electronic_fake_pdf_fallback": [
+      "ELECTRONIC_PAPER_REPRESENTATION_CONFLICT"
+    ],
+    "document_wrong_revision": [
+      "DOCUMENT_PART_REV_BINDING"
+    ],
+    "document_wrong_designation": [
+      "DOCUMENT_PART_REV_BINDING"
+    ],
+    "document_observed_wrong_revision": [
+      "OBSERVED_DOCUMENT_ID_REV_KIND"
+    ],
+    "document_observed_wrong_kind": [
+      "OBSERVED_DOCUMENT_ID_REV_KIND"
+    ],
+    "document_observed_wrong_name": [
+      "DETAIL_NAME_MISMATCH"
+    ],
+    "document_missing_bytes": [
+      "DOCUMENT_MISSING_OR_HASH_MISMATCH"
+    ],
+    "document_wrong_bytes": [
+      "DOCUMENT_MISSING_OR_HASH_MISMATCH"
+    ],
+    "document_missing_observation": [
+      "OBSERVED_DOCUMENT_ID_REV_KIND",
+      "DETAIL_NAME_MISMATCH",
+      "REPRESENTATION_NOT_CORROBORATED",
+      "OBSERVED_PAPER_FORMATS_MISMATCH"
+    ],
+    "authority_changed_without_digest": [
+      "DETAIL_AUTHORITY_BINDING"
+    ],
+    "authority_wrong_assembly": [
+      "DETAIL_AUTHORITY_BINDING"
+    ],
+    "authority_wrong_occurrence": [
+      "DETAIL_AUTHORITY_BINDING"
+    ],
+    "authority_wrong_part_revision": [
+      "DETAIL_AUTHORITY_BINDING"
+    ],
+    "release_missing_attestation": [
+      "RELEASE_ATTESTATION_MISSING_OR_WRONG_REV"
+    ],
+    "release_wrong_doc_record": [
+      "RELEASE_ATTESTATION_MISSING_OR_WRONG_REV"
+    ],
+    "unknown_register_state": [
+      "UNKNOWN_REGISTER_STATE"
+    ],
+    "duplicate_registry": [
+      "DUPLICATE_DETAIL_REGISTER_ID"
+    ],
+    "unexpected_registry": [
+      "UNEXPECTED_REGISTRY_DETAIL"
+    ],
+    "BD_fake_latin_format": [
+      "BD_FORMAT_REQUIRED"
+    ],
+    "BD_unknown_exception": [
+      "BD_EXCEPTION_NOT_VERIFIED"
+    ],
+    "BD_stock_processing_missing": [
+      "BD_6_2_A_FACTS_MISSING"
+    ],
+    "BD_series_nonremovable": [
+      "BD_6_2_V_FACTS_MISSING"
+    ],
+    "BD_no_material": [
+      "BD_MATERIAL_AUTHORITY_MISSING"
+    ],
+    "BD_material_wrong_authority": [
+      "BD_MATERIAL_AUTHORITY_MISSING"
+    ],
+    "BD_mass_missing": [
+      "BD_MASS_AUTHORITY_MISSING"
+    ],
+    "BD_mass_zero": [
+      "BD_MASS_AUTHORITY_MISSING"
+    ],
+    "BD_mass_nan": [
+      "BD_MASS_AUTHORITY_MISSING"
+    ],
+    "BD_mass_wrong_unit": [
+      "BD_MASS_AUTHORITY_MISSING"
+    ],
+    "BD_name_missing_material": [
+      "BD_ROW_NAME_MATERIAL_DATA_MISMATCH"
+    ],
+    "BD_mass_row_wrong": [
+      "BD_ROW_MASS_MISMATCH"
+    ],
+    "BD_mass_row_blank": [
+      "BD_ROW_MASS_MISMATCH"
+    ],
+    "BD_manufacturing_data_empty": [
+      "BD_MANUFACTURING_DATA_MISSING"
+    ],
+    "BD_no_addresses": [
+      "BD_ASSEMBLY_REQUIRED_DATA_UNADDRESSED"
+    ],
+    "BD_wrong_assembly_pdf": [
+      "BD_ASSEMBLY_DRAWING_BINDING"
+    ],
+    "BD_missing_inspection_category": [
+      "BD_ASSEMBLY_DATA_COVERAGE"
+    ],
+    "BD_wrong_address_authority": [
+      "BD_ASSEMBLY_DATA_AUTHORITY"
+    ],
+    "BD_geometry_cannot_be_NA": [
+      "BD_REQUIRED_DATA_NOT_ADDRESSED:geometry"
+    ],
+    "BD_conflicting_document_record": [
+      "BD_CONFLICTS_WITH_DETAIL_DOCUMENT"
+    ],
+    "BD_conflicting_actual_observed_doc": [
+      "BD_CONFLICTS_WITH_OBSERVED_DETAIL_DOCUMENT"
+    ],
+    "actual_0324_fake_electronic_registry": [
+      "UNKNOWN_PART_OR_DOCUMENT_REV",
+      "DOCUMENT_CONFLICTS_WITH_PENDING_NOTE",
+      "DETAIL_DOCUMENT_NOT_SUPPLIED",
+      "DETAIL_DOCUMENT_NOT_SUPPLIED",
+      "DETAIL_DOCUMENT_NOT_SUPPLIED"
+    ],
+    "BD_malformed_clause_list": [
+      "MALFORMED_DETAIL_EVIDENCE"
+    ],
+    "malformed_expected_parts": [
+      "EXPECTED_PART_SCHEMA"
+    ],
+    "duplicate_authority_json_field": [
+      "DETAIL_AUTHORITY_BINDING"
+    ],
+    "BD_numeric_boolean_not_authority": [
+      "BD_6_2_A_FACTS_MISSING"
+    ]
+  },
+  "positive_count": 10,
+  "negative_count": 66,
+  "actual_pending_rows": 4,
+  "synthetic_document_cases_are_not_real_KD": true,
+  "manufacturing_release_allowed": false
+}

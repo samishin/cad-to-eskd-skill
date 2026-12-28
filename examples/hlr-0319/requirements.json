@@ -1,0 +1,10 @@
+{
+ "designation":"СПУРВ.0319","revision":"01","name":"Секторная панель",
+ "profile":"civil_sheet_circular_sector_two_formed_local_offset_flange_segments",
+ "source":"Собственная гражданская учебная геометрия листовой секторной панели. Назначение, материал, рабочие требования и технология не заданы.",
+ "base":{"inner_radius_mm":35,"outer_radius_mm":90,"angle_deg":110,"thickness_mm":2,"z_mm":[0,2]},
+ "outer":{"address":"П1","angle_deg":[12,42],"bend_inner_radius_mm":3,"bend_angle_deg":90,"bend_center_radial_z_mm":[90,5],"flange_end_z_mm":16,"direction":"outward_up"},
+ "inner":{"address":"П2","angle_deg":[64,92],"bend_inner_radius_mm":3,"bend_angle_deg":90,"bend_center_radial_z_mm":[35,-3],"flange_end_z_mm":-13,"direction":"inward_down"},
+ "sections":[{"designation":"А","azimuth_deg":27,"observer":"negative_tangential"},{"designation":"Б","azimuth_deg":78,"observer":"negative_tangential"}],
+ "material":null,"fits":null,"tolerances":null,"roughness":null,"technology":null,"flat_pattern":null,"manufacturing_release_allowed":false
+}

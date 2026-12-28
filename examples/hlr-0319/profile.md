@@ -1,0 +1,2 @@
+# civil_sheet_circular_sector_two_formed_local_offset_flange_segments
+Один зарегистрируемый только после проверки учебный профиль, не универсальный распознаватель листовых форм. П1 и П2 секторные локальные сгибы на разных радиусах и в противоположные стороны. geometry.read(path); check_model.check_model(path) -> solid,report; drawing.actual(str(step.resolve()),sha(step)) -> tuple t,a,b; drawing.render(step,pdf); check.verify_pdf(pdf,gs,heavy=True,contours=True). Не технология и не производство.

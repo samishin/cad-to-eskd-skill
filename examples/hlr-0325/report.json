@@ -1,0 +1,295 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "geometry": {
+    "one_valid_solid": true,
+    "actual_faces": 12,
+    "actual_unique_cylinder_addresses": 7,
+    "actual_cylinder_face_count": 7,
+    "actual_planar_faces": 5,
+    "actual_tangent_seams": 6,
+    "actual_chord_edges": 2,
+    "lower_curve_normal_pairs": 126,
+    "upper_curve_normal_pairs": 117,
+    "actual_upper_flat_pairs": 65,
+    "local_ledge_pairs": 12,
+    "phase_reference_pairs": 25,
+    "analytic_volume_mm3": 145375.50598771428,
+    "imported_volume_mm3": 145375.50598772193,
+    "actual_section_areas": [
+      {
+        "actual_area_mm2": 1758.0032102815721,
+        "analytic_mm2": 1758.0032102811442,
+        "material_components": 2
+      },
+      {
+        "actual_area_mm2": 2899.389357882229,
+        "analytic_mm2": 2899.386773123007,
+        "material_components": 1
+      },
+      {
+        "actual_area_mm2": 2913.890385043415,
+        "analytic_mm2": 2913.8927492502908,
+        "material_components": 1
+      }
+    ]
+  },
+  "pdf": {
+    "actual_section_scale_measurements": [
+      {
+        "center_mm": [
+          200,
+          320
+        ],
+        "actual_contour_width_mm": 134.00002492268877,
+        "actual_contour_height_mm": 140.0000032212999,
+        "physical_ratio_width": 2.000000371980429,
+        "physical_ratio_height": 2.00000004601857
+      },
+      {
+        "center_mm": [
+          490,
+          320
+        ],
+        "actual_contour_width_mm": 134.0001756456163,
+        "actual_contour_height_mm": 140.0000032212999,
+        "physical_ratio_width": 2.0000026215763627,
+        "physical_ratio_height": 2.00000004601857
+      }
+    ],
+    "actual_HLR_contour_segments": [
+      674,
+      1589,
+      334,
+      1645,
+      1589
+    ],
+    "dense_raster_witnesses": 7734,
+    "full_cut_rear_only_raster_points": 948,
+    "hatch": [
+      {
+        "counts": [
+          347,
+          380
+        ],
+        "ratios": [
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "counts": [
+          197,
+          653
+        ],
+        "ratios": [
+          0.030456852791878174,
+          1.0
+        ]
+      },
+      {
+        "counts": [
+          192,
+          657
+        ],
+        "ratios": [
+          0.0,
+          1.0
+        ]
+      }
+    ],
+    "scope": "selected dimensions and actual section topology",
+    "selected_auxiliary": {
+      "cells": 7,
+      "upper_mm": [
+        302.00017700195303,
+        422.00017700195303
+      ],
+      "lower_mm": [
+        444.00017700195303,
+        589.000177001953
+      ],
+      "gap_mm": 22,
+      "field26_designation": "СПУРВ.0325",
+      "rotation_deg": 180,
+      "glyph_dark_pixels": [
+        1003,
+        1350,
+        1306,
+        1364,
+        2213,
+        233,
+        1268,
+        1326,
+        1265,
+        1522
+      ]
+    },
+    "glyph_screen": {
+      "pdf_sha256": "c11a27992c38524bd79f26a212746e79446a8897ee18d8e2f08c00cfa1faa7a8",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 74,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    }
+  },
+  "negative_rejections": [
+    [
+      "mask_outer_contour",
+      "actual dense contour raster"
+    ],
+    [
+      "mask_diameter_label",
+      "('actual embedded glyph ink missing', '⌀70', '⌀')"
+    ],
+    [
+      "mask_resized_section_contour",
+      "actual dense contour raster"
+    ],
+    [
+      "mask_section_dimension_partial",
+      "('actual embedded glyph ink missing', '15', '1')"
+    ],
+    [
+      "outer_d",
+      "independent signed-arc cap and outer segment volume"
+    ],
+    [
+      "outer_flat",
+      "independent signed-arc cap and outer segment volume"
+    ],
+    [
+      "length",
+      "independent signed-arc cap and outer segment volume"
+    ],
+    [
+      "convex_radius",
+      "independent signed-arc cap and outer segment volume"
+    ],
+    [
+      "concave_radius",
+      "independent signed-arc cap and outer segment volume"
+    ],
+    [
+      "center_distance",
+      "independent signed-arc cap and outer segment volume"
+    ],
+    [
+      "phase",
+      "no unknown actual cylinder addresses"
+    ],
+    [
+      "station",
+      "independent signed-arc cap and outer segment volume"
+    ],
+    [
+      "chord_position",
+      "independent signed-arc cap and outer segment volume"
+    ],
+    [
+      "chord_missing",
+      "independent signed-arc cap and outer segment volume"
+    ],
+    [
+      "chord_both",
+      "independent signed-arc cap and outer segment volume"
+    ],
+    [
+      "chord_wrong_lobe",
+      "actual cylinder radius/center/address area"
+    ],
+    [
+      "wrong_tangent",
+      "independent signed-arc cap and outer segment volume"
+    ],
+    [
+      "removed_A",
+      "actual addressed HLR/section contour missing"
+    ],
+    [
+      "missing_hatch",
+      "actual hatch material/void"
+    ],
+    [
+      "swap_sections",
+      "actual addressed HLR/section contour missing"
+    ],
+    [
+      "reverse_A",
+      "physical section mark direction"
+    ],
+    [
+      "wrong_caption",
+      "actual section titles and scales"
+    ],
+    [
+      "wrong_length",
+      "('addressed text', '50', 43.2, 100)"
+    ],
+    [
+      "wrong_station",
+      "('addressed text', '22', 475.2, 128)"
+    ],
+    [
+      "wrong_outer",
+      "('addressed text', '⌀70', 553.2, 100)"
+    ],
+    [
+      "wrong_outer_flat",
+      "('addressed text', '32', 697, 186.4)"
+    ],
+    [
+      "wrong_r8",
+      "('addressed text', 'R8', 210.93782217350895, 325.5)"
+    ],
+    [
+      "wrong_r10",
+      "('addressed text', 'R10', 192.5691203969843, 303.1666666666667)"
+    ],
+    [
+      "wrong_center_distance",
+      "('addressed text', '15', 215, 410.4)"
+    ],
+    [
+      "wrong_chord",
+      "('addressed text', '21', 511, 410.4)"
+    ],
+    [
+      "wrong_table",
+      "('addressed text', '4', 706.5, 278.6)"
+    ],
+    [
+      "wrong_tt",
+      "explicit phase role"
+    ],
+    [
+      "thin_old",
+      "physical section mark direction"
+    ],
+    [
+      "old_section_labels",
+      "('addressed text', 'Б', 65, 112)"
+    ],
+    [
+      "old_scale_3",
+      "('actual physical section scale not 2:1', 200, 201.00001585218638, 210.00010172526038)"
+    ],
+    [
+      "label_only_2",
+      "('actual physical section scale not 2:1', 200, 201.00001585218638, 210.00010172526038)"
+    ],
+    [
+      "old_axis_scale",
+      "actual resized section centreline"
+    ]
+  ],
+  "pdf_byte_exact_repeat": true,
+  "sha256": {
+    "SPURV-0325.step": "dc4db4aca4aa7dca9b009cb4c74733f892e4ec07056416d9a81084db0d2e9ca7",
+    "SPURV-0325.pdf": "c11a27992c38524bd79f26a212746e79446a8897ee18d8e2f08c00cfa1faa7a8",
+    "requirements.json": "3ed226e91ea3e3560e6c80f69396fd9e685669c68e7b95ff3e4fa0e364ce604a"
+  }
+}

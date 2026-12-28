@@ -1,0 +1,65 @@
+{
+  "aux_grid_raster_witnesses": 351,
+  "actual_contour_raster_samples": 306,
+  "actual_directed_arrows": 18,
+  "step_address_physical_samples": 36,
+  "hatch_black_white_witnesses": 40,
+  "actual_dimension_line_samples": 45,
+  "selected_outer_spacing_mm": [
+    20,
+    48,
+    20,
+    20,
+    20
+  ],
+  "dpi": 600,
+  "negative_cases": [
+    {
+      "mutation": "graph26_mask",
+      "rejected": "masked graph26"
+    },
+    {
+      "mutation": "aux_grid_mask",
+      "rejected": "masked auxiliary grid"
+    },
+    {
+      "mutation": "contour_mask",
+      "rejected": "CAD contour white mask"
+    },
+    {
+      "mutation": "arrow_mask",
+      "rejected": "masked directed arrow"
+    },
+    {
+      "mutation": "step_edge_mask",
+      "rejected": "CAD contour white mask"
+    },
+    {
+      "mutation": "step_extension_mask",
+      "rejected": "actual step address ink masked"
+    },
+    {
+      "mutation": "step_text_mask",
+      "rejected": "masked reference dimension text"
+    },
+    {
+      "mutation": "hatchA_mask",
+      "rejected": "physical selected material hatch"
+    },
+    {
+      "mutation": "hatchB_mask",
+      "rejected": "physical selected material hatch"
+    },
+    {
+      "mutation": "hatchC_mask",
+      "rejected": "physical selected material hatch"
+    },
+    {
+      "mutation": "hatchD_mask",
+      "rejected": "physical selected material hatch"
+    }
+  ],
+  "negative_count": 11,
+  "pdf_sha256": "8057a7f555e7ef111de5e4b3955eff91d6dcfc32f339e2d6f508d146615535f0",
+  "manufacturing_release_allowed": false
+}

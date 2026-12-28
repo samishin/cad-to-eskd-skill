@@ -1,0 +1,32 @@
+{
+  "designation": "СПУРВ.0320",
+  "name": "Панель с наклонным интегральным мостиком",
+  "revision": "01",
+  "profile": "civil_thin_rectangular_cover_one_integral_offset_bridge_two_unequal_apertures",
+  "source": "Авторское гражданское учебное задание: номинальная проверяемая геометрия листовой панели без проектирования технологии",
+  "panel": {"length_mm": 130, "width_mm": 80, "normal_thickness_mm": 2, "midplane_z_mm": 0},
+  "windows": {
+    "x_mm": [26, 104],
+    "first_y_mm": [20, 31],
+    "second_y_mm": [49, 66],
+    "note": "Два раздельных окна в плановой проекции; пространство под поднятым мостиком открыто и сообщается, это не замкнутые полости."
+  },
+  "bridge": {
+    "y_mm": [31, 49],
+    "midcurve_vertices_xz_mm": [[24,0],[35,0],[48,7],[76,15],[95,0],[106,0]],
+    "midcurve_bend_radius_mm": 4,
+    "inner_bend_radius_mm": 3,
+    "outer_bend_radius_mm": 5,
+    "note": "Четыре касательных круговых перехода, разные высоты воображаемых пересечений прямых. Средняя линия — номинальное построение геометрии, не развёртка."
+  },
+  "section_A": {"plane": "Y=40", "view_direction": "-Y"},
+  "section_B": {"plane": "X=64", "view_direction": "+X"},
+  "material": null,
+  "size_tolerances": null,
+  "roughness": null,
+  "geometric_tolerances": null,
+  "technology": null,
+  "flat_pattern": null,
+  "functional_performance": null,
+  "manufacturing_release_allowed": false
+}

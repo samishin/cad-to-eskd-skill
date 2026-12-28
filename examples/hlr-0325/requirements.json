@@ -1,0 +1,11 @@
+{
+ "designation":"СПУРВ.0325","name":"Втулка с трёхлепестковым некруглым проходом","revision":"01",
+ "profile":"civil_authorial_internal_three_lobe_profile_alternating_convex_concave_two_end_sections",
+ "source":"Авторское гражданское учебное задание: некруглая проходная втулка без нормативного зацепления, нагрузки и рабочей функции",
+ "outer":{"diameter_mm":70,"flat_x_mm":32,"length_mm":50,"axis":"Z","phase_reference":"positive X from common axis toward external flat"},
+ "void_profile":{"convex_radius_mm":8,"concave_radius_mm":10,"convex_center_distance_mm":15,"count":3,"pitch_deg":120,"phase_deg":0,"tangent_external_circle_construction":true,"description":"Выпуклость/вогнутость относительно области прохода; шесть чередующихся касательных дуг."},
+ "lower":{"z_mm":[0,22],"profile":"six tangent arcs"},
+ "upper":{"z_mm":[22,50],"profile":"same profile with local flat replacing middle of one convex apex","flat_x_mm":21,"lobe_index":0,"transition":"actual abrupt local ledge at z22; corners at chord intersections are intentionally non-tangent"},
+ "material":null,"size_tolerances":null,"roughness":null,"geometric_tolerances":null,"functional_performance":null,"technology":null,
+ "manufacturing_release_allowed":false
+}

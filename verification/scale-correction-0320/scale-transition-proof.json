@@ -1,0 +1,29 @@
+{
+  "scope": "actual physical 3x contour old vs same geometry label-only2x, both rejected by physical gate",
+  "old_pdf_sha256": "d62e91be5e9e75b87802a66b6bdbe4c922a99f9715fd16e65511284752ee7fb4",
+  "old_drawing_sha256": "d81d10d28ad2f272b9c6aa602802de98d30aaff32ec8318ab60af1134ce09b61",
+  "corrected_pdf_sha256": "72264d6b911a54c849dcdd3b221bf28876a074f85a3b670ad37988b7fb0981c2",
+  "old_replay_byte_exact": true,
+  "label_only_all_vector_drawings_exact": true,
+  "old_labels": "3:1",
+  "label_only_labels": "2:1",
+  "negatives": [
+    {
+      "case": "old_exact_replay",
+      "pdf_sha256": "d62e91be5e9e75b87802a66b6bdbe4c922a99f9715fd16e65511284752ee7fb4",
+      "reason": "('actual section physical scale', 3.0000004121177217, 3.0000015228813792)"
+    },
+    {
+      "case": "old_label_only_2x",
+      "pdf_sha256": "2ea4558098420915e87ccdf5d211f5e32be8879411d5128274f74c04516fdaf6",
+      "reason": "('actual section physical scale', 3.0000004121177217, 3.0000015228813792)"
+    }
+  ],
+  "manufacturing_release_allowed": false,
+  "sources": [
+    "https://protect.gost.ru/gost/details/b8e1f82a-8ad2-4133-8c49-2570711b7e22",
+    "https://protect.gost.ru/gost/details/c8a1ab70-2670-4e27-b74e-59b7c3f7e060"
+  ],
+  "current_edition": "ГОСТ 2.302-68, п.2",
+  "future_edition_transition": "01.10.2027, раннее допускается; не применена здесь"
+}

@@ -238,7 +238,7 @@
 
 ## Дополнение каталога preview.29: СПУРВ.0224–0308
 
-Все перечисленные фиксированные комплекты входят в точный текущий реестр и прошли общий строгий прогон. Каталог целиком содержит 278 уникальных обозначений. Названия взяты из требований или основной надписи; профиль описывает подтверждённую учебную геометрию, а не производственный выпуск.
+Все перечисленные фиксированные комплекты входят в точный текущий реестр и прошли общий строгий прогон. В этом завершённом историческом выпуске каталог содержал 278 уникальных обозначений. Названия взяты из требований или основной надписи; профиль описывает подтверждённую учебную геометрию, а не производственный выпуск.
 
 | Обозначение | Деталь | Комплект |
 | --- | --- | --- |
@@ -327,3 +327,49 @@
 | СПУРВ.0306 | **Диск профильный** | [PDF](../examples/hlr-0306/SPURV-0306.pdf) · [STEP](../examples/hlr-0306/SPURV-0306.step) · [Требования](../examples/hlr-0306/requirements.json) · [Паспорт](../examples/hlr-0306/corpus-passport.json) · [Профиль](../examples/hlr-0306/profile.md) |
 | СПУРВ.0308 | **Полоса криволинейная** | [PDF](../examples/hlr-0308/SPURV-0308.pdf) · [STEP](../examples/hlr-0308/SPURV-0308.step) · [Требования](../examples/hlr-0308/requirements.json) · [Паспорт](../examples/hlr-0308/corpus-passport.json) · [Профиль](../examples/hlr-0308/profile.md) |
 | СПУРВ.0307 | **Канал переходный** | [PDF](../examples/hlr-0307/SPURV-0307.pdf) · [STEP](../examples/hlr-0307/SPURV-0307.step) · [Требования](../examples/hlr-0307/requirements.json) · [Паспорт](../examples/hlr-0307/corpus-passport.json) · [Профиль](../examples/hlr-0307/profile.md) |
+
+## Дополнение каталога preview.30: СПУРВ.0309–0328
+
+20 новых зарегистрированных комплектов; всего 298 уникальных обозначений. Спецификации не входят в счётчик.
+
+| Обозначение | Деталь | Комплект |
+| --- | --- | --- |
+| СПУРВ.0309 | **Кольцо с карманами** | [PDF](../examples/hlr-0309/SPURV-0309.pdf) · [STEP](../examples/hlr-0309/SPURV-0309.step) · [Требования](../examples/hlr-0309/requirements.json) · [Паспорт](../examples/hlr-0309/corpus-passport.json) · [Профиль](../examples/hlr-0309/profile.md) |
+| СПУРВ.0310 | **Вал с плоской гранью** | [PDF](../examples/hlr-0310/SPURV-0310.pdf) · [STEP](../examples/hlr-0310/SPURV-0310.step) · [Требования](../examples/hlr-0310/requirements.json) · [Паспорт](../examples/hlr-0310/corpus-passport.json) · [Профиль](../examples/hlr-0310/profile.md) |
+| СПУРВ.0311 | **Диск кольцевой** | [PDF](../examples/hlr-0311/SPURV-0311.pdf) · [STEP](../examples/hlr-0311/SPURV-0311.step) · [Требования](../examples/hlr-0311/requirements.json) · [Паспорт](../examples/hlr-0311/corpus-passport.json) · [Профиль](../examples/hlr-0311/profile.md) |
+| СПУРВ.0312 | **Ролик с лысками** | [PDF](../examples/hlr-0312/SPURV-0312.pdf) · [STEP](../examples/hlr-0312/SPURV-0312.step) · [Требования](../examples/hlr-0312/requirements.json) · [Паспорт](../examples/hlr-0312/corpus-passport.json) · [Профиль](../examples/hlr-0312/profile.md) |
+| СПУРВ.0313 | **Плита с мостиком** | [PDF](../examples/hlr-0313/SPURV-0313.pdf) · [STEP](../examples/hlr-0313/SPURV-0313.step) · [Требования](../examples/hlr-0313/requirements.json) · [Паспорт](../examples/hlr-0313/corpus-passport.json) · [Профиль](../examples/hlr-0313/profile.md) |
+| СПУРВ.0314 | **Блок с проёмом** | [PDF](../examples/hlr-0314/SPURV-0314.pdf) · [STEP](../examples/hlr-0314/SPURV-0314.step) · [Требования](../examples/hlr-0314/requirements.json) · [Паспорт](../examples/hlr-0314/corpus-passport.json) · [Профиль](../examples/hlr-0314/profile.md) |
+| СПУРВ.0315 | **Угольник с дорожками** | [PDF](../examples/hlr-0315/SPURV-0315.pdf) · [STEP](../examples/hlr-0315/SPURV-0315.step) · [Требования](../examples/hlr-0315/requirements.json) · [Паспорт](../examples/hlr-0315/corpus-passport.json) · [Профиль](../examples/hlr-0315/profile.md) |
+| СПУРВ.0316 | **Плита с буртами** | [PDF](../examples/hlr-0316/SPURV-0316.pdf) · [STEP](../examples/hlr-0316/SPURV-0316.step) · [Требования](../examples/hlr-0316/requirements.json) · [Паспорт](../examples/hlr-0316/corpus-passport.json) · [Профиль](../examples/hlr-0316/profile.md) |
+| СПУРВ.0317 | **Панель седловая** | [PDF](../examples/hlr-0317/SPURV-0317.pdf) · [STEP](../examples/hlr-0317/SPURV-0317.step) · [Требования](../examples/hlr-0317/requirements.json) · [Паспорт](../examples/hlr-0317/corpus-passport.json) · [Профиль](../examples/hlr-0317/profile.md) |
+| СПУРВ.0318 | **Панель Z-образная** | [PDF](../examples/hlr-0318/SPURV-0318.pdf) · [STEP](../examples/hlr-0318/SPURV-0318.step) · [Требования](../examples/hlr-0318/requirements.json) · [Паспорт](../examples/hlr-0318/corpus-passport.json) · [Профиль](../examples/hlr-0318/profile.md) |
+| СПУРВ.0319 | **Секторная панель** | [PDF](../examples/hlr-0319/SPURV-0319.pdf) · [STEP](../examples/hlr-0319/SPURV-0319.step) · [Требования](../examples/hlr-0319/requirements.json) · [Паспорт](../examples/hlr-0319/corpus-passport.json) · [Профиль](../examples/hlr-0319/profile.md) |
+| СПУРВ.0320 | **Панель с наклонным интегральным мостиком** | [PDF](../examples/hlr-0320/SPURV-0320.pdf) · [STEP](../examples/hlr-0320/SPURV-0320.step) · [Требования](../examples/hlr-0320/requirements.json) · [Паспорт](../examples/hlr-0320/corpus-passport.json) · [Профиль](../examples/hlr-0320/profile.md) |
+| СПУРВ.0321 | **Узел с опорными плитами** | [PDF](../examples/hlr-0321/SPURV-0321.pdf) · [STEP](../examples/hlr-0321/SPURV-0321.step) · [Требования](../examples/hlr-0321/requirements.json) · [Паспорт](../examples/hlr-0321/corpus-passport.json) · [Профиль](../examples/hlr-0321/profile.md) · [Спецификация specification-A](../examples/hlr-0321/specification-A.pdf) · [Спецификация specification](../examples/hlr-0321/specification.pdf) |
+| СПУРВ.0322 | **Плита с втулочными группами** | [PDF](../examples/hlr-0322/SPURV-0322.pdf) · [STEP](../examples/hlr-0322/SPURV-0322.step) · [Требования](../examples/hlr-0322/requirements.json) · [Паспорт](../examples/hlr-0322/corpus-passport.json) · [Профиль](../examples/hlr-0322/profile.md) · [Спецификация specification](../examples/hlr-0322/specification.pdf) |
+| СПУРВ.0323 | **Узел с планками** | [PDF](../examples/hlr-0323/SPURV-0323.pdf) · [STEP](../examples/hlr-0323/SPURV-0323.step) · [Требования](../examples/hlr-0323/requirements.json) · [Паспорт](../examples/hlr-0323/corpus-passport.json) · [Профиль](../examples/hlr-0323/profile.md) · [Спецификация specification](../examples/hlr-0323/specification.pdf) |
+| СПУРВ.0324 | **Блок склеиваемый** | [PDF](../examples/hlr-0324/SPURV-0324.pdf) · [STEP](../examples/hlr-0324/SPURV-0324.step) · [Требования](../examples/hlr-0324/requirements.json) · [Паспорт](../examples/hlr-0324/corpus-passport.json) · [Профиль](../examples/hlr-0324/profile.md) · [Спецификация specification](../examples/hlr-0324/specification.pdf) |
+| СПУРВ.0325 | **Втулка с трёхлепестковым некруглым проходом** | [PDF](../examples/hlr-0325/SPURV-0325.pdf) · [STEP](../examples/hlr-0325/SPURV-0325.step) · [Требования](../examples/hlr-0325/requirements.json) · [Паспорт](../examples/hlr-0325/corpus-passport.json) · [Профиль](../examples/hlr-0325/profile.md) |
+| СПУРВ.0326 | **Диск с дорожками** | [PDF](../examples/hlr-0326/SPURV-0326.pdf) · [STEP](../examples/hlr-0326/SPURV-0326.step) · [Требования](../examples/hlr-0326/requirements.json) · [Паспорт](../examples/hlr-0326/corpus-passport.json) · [Профиль](../examples/hlr-0326/profile.md) |
+| СПУРВ.0327 | **Профиль фасонный** | [PDF](../examples/hlr-0327/SPURV-0327.pdf) · [STEP](../examples/hlr-0327/SPURV-0327.step) · [Требования](../examples/hlr-0327/requirements.json) · [Паспорт](../examples/hlr-0327/corpus-passport.json) · [Профиль](../examples/hlr-0327/profile.md) |
+| СПУРВ.0328 | **Корпус с тремя ячейками** | [PDF](../examples/hlr-0328/SPURV-0328.pdf) · [STEP](../examples/hlr-0328/SPURV-0328.step) · [Требования](../examples/hlr-0328/requirements.json) · [Паспорт](../examples/hlr-0328/corpus-passport.json) · [Профиль](../examples/hlr-0328/profile.md) |
+
+## Восстановленные строки ранее проверенных комплектов
+
+Эти 12 листов уже были в реестре до preview.30; добавлены только пропущенные строки каталога, не чертежи.
+
+| Обозначение | Деталь | Комплект |
+| --- | --- | --- |
+| СПУРВ.0063 | **Нестандартный Т-паз** | [PDF](../examples/hlr-0063/SPURV-0063.pdf) · [STEP](../examples/hlr-0063/SPURV-0063.step) · [Требования](../examples/hlr-0063/requirements.json) · [Паспорт](../examples/hlr-0063/corpus-passport.json) · [Профиль](../examples/hlr-0063/profile.md) |
+| СПУРВ.0064 | **Установочная плита с двумя посадками** | [PDF](../examples/hlr-0064/SPURV-0064.pdf) · [STEP](../examples/hlr-0064/SPURV-0064.step) · [Требования](../examples/hlr-0064/requirements.json) · [Паспорт](../examples/hlr-0064/corpus-passport.json) · [Профиль](../examples/hlr-0064/profile.md) |
+| СПУРВ.0214 | **Упор измерительный** | [PDF](../examples/hlr-0214/SPURV-0214.pdf) · [STEP](../examples/hlr-0214/SPURV-0214.step) · [Требования](../examples/hlr-0214/requirements.json) · [Паспорт](../examples/hlr-0214/corpus-passport.json) · [Профиль](../examples/hlr-0214/profile.md) |
+| СПУРВ.0215 | **Плита контрольная** | [PDF](../examples/hlr-0215/SPURV-0215.pdf) · [STEP](../examples/hlr-0215/SPURV-0215.step) · [Требования](../examples/hlr-0215/requirements.json) · [Паспорт](../examples/hlr-0215/corpus-passport.json) · [Профиль](../examples/hlr-0215/profile.md) |
+| СПУРВ.0216 | **Опора измерительная** | [PDF](../examples/hlr-0216/SPURV-0216.pdf) · [STEP](../examples/hlr-0216/SPURV-0216.step) · [Требования](../examples/hlr-0216/requirements.json) · [Паспорт](../examples/hlr-0216/corpus-passport.json) · [Профиль](../examples/hlr-0216/profile.md) |
+| СПУРВ.0217 | **Планка прижимная** | [PDF](../examples/hlr-0217/SPURV-0217.pdf) · [STEP](../examples/hlr-0217/SPURV-0217.step) · [Требования](../examples/hlr-0217/requirements.json) · [Паспорт](../examples/hlr-0217/corpus-passport.json) · [Профиль](../examples/hlr-0217/profile.md) |
+| СПУРВ.0218 | **Направляющая стола** | [PDF](../examples/hlr-0218/SPURV-0218.pdf) · [STEP](../examples/hlr-0218/SPURV-0218.step) · [Требования](../examples/hlr-0218/requirements.json) · [Паспорт](../examples/hlr-0218/corpus-passport.json) · [Профиль](../examples/hlr-0218/profile.md) |
+| СПУРВ.0219 | **Стакан измерительный** | [PDF](../examples/hlr-0219/SPURV-0219.pdf) · [STEP](../examples/hlr-0219/SPURV-0219.step) · [Требования](../examples/hlr-0219/requirements.json) · [Паспорт](../examples/hlr-0219/corpus-passport.json) · [Профиль](../examples/hlr-0219/profile.md) |
+| СПУРВ.0220 | **Рычаг индикаторный** | [PDF](../examples/hlr-0220/SPURV-0220.pdf) · [STEP](../examples/hlr-0220/SPURV-0220.step) · [Требования](../examples/hlr-0220/requirements.json) · [Паспорт](../examples/hlr-0220/corpus-passport.json) · [Профиль](../examples/hlr-0220/profile.md) |
+| СПУРВ.0221 | **Колодка наклонная** | [PDF](../examples/hlr-0221/SPURV-0221.pdf) · [STEP](../examples/hlr-0221/SPURV-0221.step) · [Требования](../examples/hlr-0221/requirements.json) · [Паспорт](../examples/hlr-0221/corpus-passport.json) · [Профиль](../examples/hlr-0221/profile.md) |
+| СПУРВ.0222 | **Ролик направляющий** | [PDF](../examples/hlr-0222/SPURV-0222.pdf) · [STEP](../examples/hlr-0222/SPURV-0222.step) · [Требования](../examples/hlr-0222/requirements.json) · [Паспорт](../examples/hlr-0222/corpus-passport.json) · [Профиль](../examples/hlr-0222/profile.md) |
+| СПУРВ.0223 | **Колодка направляющая** | [PDF](../examples/hlr-0223/SPURV-0223.pdf) · [STEP](../examples/hlr-0223/SPURV-0223.step) · [Требования](../examples/hlr-0223/requirements.json) · [Паспорт](../examples/hlr-0223/corpus-passport.json) · [Профиль](../examples/hlr-0223/profile.md) |

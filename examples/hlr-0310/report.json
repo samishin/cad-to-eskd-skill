@@ -1,0 +1,324 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": {
+      "SPHERE": 1,
+      "PLANE": 7,
+      "CYLINDER": 4
+    },
+    "sphere_radius_mm": 25,
+    "sphere_center_xyz_mm": [
+      0,
+      0,
+      40
+    ],
+    "sphere_axial_range_mm": [
+      25,
+      55
+    ],
+    "flat_plane": "Y=18, retained Y<=18",
+    "flat_area_mm2": 890.2176697790368,
+    "cylinder_addresses": [
+      [
+        14.0,
+        16.0,
+        25.0
+      ],
+      [
+        12.0,
+        55.0,
+        80.0
+      ],
+      [
+        17.0,
+        10.0,
+        16.0
+      ],
+      [
+        14.0,
+        0.0,
+        10.0
+      ]
+    ],
+    "sphere_circle_addresses": [
+      [
+        20.0,
+        0.0,
+        0.0,
+        25.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        17.349351572897,
+        0.0,
+        18.0,
+        40.0,
+        -0.0,
+        1.0,
+        0.0
+      ],
+      [
+        20.0,
+        0.0,
+        0.0,
+        55.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      [
+        17.349351572897,
+        0.0,
+        18.0,
+        40.0,
+        -0.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "max_surface_error_mm": 4.749487904708872e-13,
+    "surface_points": 573,
+    "material_void_probes": 1602,
+    "independent_volume_mm3": 76849.63581610764,
+    "occ_trimmed_surface_bbox_ymax_conservative_mm": 22.50000001090048,
+    "actual_volume_mm3": 76849.63581682669
+  },
+  "pdf": {
+    "native_vector_raster_segments": [
+      1524,
+      1599,
+      444,
+      595
+    ],
+    "addressed_dimension_spans": 10,
+    "actual_extension_checks": 17,
+    "section_arrows": 4,
+    "full_cuts": 2,
+    "actual_sphere_diameter_leader": 1,
+    "material_hatch_fractions": [
+      0.11108389467238212,
+      0.10586811857229281,
+      0.12915454465309,
+      0.11031211750305997,
+      0.11449676823638043
+    ],
+    "void_ink_fractions": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "glyph_screen": {
+      "pdf_sha256": "96ab888f9afd979aaccee45557a2f6f5d5f4a3fd9a3e30abe286af26fe3b179c",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 51,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    },
+    "paper_line_width_screen": {
+      "pdf_sha256": "96ab888f9afd979aaccee45557a2f6f5d5f4a3fd9a3e30abe286af26fe3b179c",
+      "pages": [
+        {
+          "page": 1,
+          "paper_mm": [
+            594.0,
+            420.0
+          ],
+          "provisional_min_width_mm": 0.2,
+          "candidate_paths_below": 0,
+          "width_histogram": {
+            "0.6": 32,
+            "0.3": 739,
+            "0.8": 4,
+            "0.55": 1,
+            "0.52": 4,
+            "0.35": 7,
+            "0.48": 1
+          },
+          "sample_addresses": [],
+          "status": "UNKNOWN_NO_BELOW_THRESHOLD_CANDIDATES"
+        }
+      ],
+      "manufacturing_release_allowed": false,
+      "scope": "selected black vector strokes, paper ink-like reference table; role/print path and absolute applicability require separate review"
+    }
+  },
+  "negatives": [
+    [
+      "band_start",
+      "sphere truncation axial addresses"
+    ],
+    [
+      "band_end",
+      "sphere truncation axial addresses"
+    ],
+    [
+      "sphere_center",
+      "actual sphere radius and axial center"
+    ],
+    [
+      "sphere_radius",
+      "signed envelope and exact plane orientation"
+    ],
+    [
+      "torus",
+      "('analytic topology', Counter({'PLANE': 7, 'CYLINDER': 4, 'REVOLUTION': 1}))"
+    ],
+    [
+      "flat_offset",
+      "signed flat plane Y=+18"
+    ],
+    [
+      "flat_mirror",
+      "signed envelope and exact plane orientation"
+    ],
+    [
+      "flat_rotated",
+      "signed envelope and exact plane orientation"
+    ],
+    [
+      "flat_partial",
+      "('analytic topology', Counter({'PLANE': 8, 'CYLINDER': 4, 'SPHERE': 1}))"
+    ],
+    [
+      "flat_missing",
+      "('analytic topology', Counter({'PLANE': 6, 'CYLINDER': 4, 'SPHERE': 1}))"
+    ],
+    [
+      "left_diameter",
+      "independent clipped sphere and cylinder volume + flat area"
+    ],
+    [
+      "right_diameter",
+      "independent clipped sphere and cylinder volume + flat area"
+    ],
+    [
+      "total_length",
+      "signed envelope and exact plane orientation"
+    ],
+    [
+      "ring_missing",
+      "('analytic topology', Counter({'PLANE': 5, 'CYLINDER': 2, 'SPHERE': 1}))"
+    ],
+    [
+      "ring_shift",
+      "four exact cylinder axial addresses, ring separate"
+    ],
+    [
+      "ring_width",
+      "independent clipped sphere and cylinder volume + flat area"
+    ],
+    [
+      "ring_mirror",
+      "independent clipped sphere and cylinder volume + flat area"
+    ],
+    [
+      "ring_radius",
+      "independent clipped sphere and cylinder volume + flat area"
+    ],
+    [
+      "ring_flat",
+      "('analytic topology', Counter({'PLANE': 8, 'CYLINDER': 4, 'SPHERE': 1}))"
+    ],
+    [
+      "wrong_length",
+      "('addressed text', '80', 240, 177)"
+    ],
+    [
+      "wrong_ring_width",
+      "('addressed text', '6', 186, 33)"
+    ],
+    [
+      "wrong_band",
+      "('addressed text', '30', 240, 33)"
+    ],
+    [
+      "wrong_left_dia",
+      "('addressed text', '⌀28', 141, 113)"
+    ],
+    [
+      "swap_right",
+      "('addressed text', '⌀24', 334, 113)"
+    ],
+    [
+      "swap_ring",
+      "('addressed text', '⌀34', 140, 260)"
+    ],
+    [
+      "wrong_cut",
+      "section shaft"
+    ],
+    [
+      "wrong_cut_B",
+      "section shaft"
+    ],
+    [
+      "wrong_sphere_center",
+      "('addressed text', '40', 200, 194)"
+    ],
+    [
+      "wrong_sphere",
+      "('addressed text', 'Сфера ⌀50', 301.5, 329)"
+    ],
+    [
+      "wrong_sphere_address",
+      "actual sphere diameter leader address"
+    ],
+    [
+      "wrong_flat_offset",
+      "('addressed text', '18', 452, 139)"
+    ],
+    [
+      "false_authority",
+      "('TT identity', '    технология и рабочая нагрузка не заданы.')"
+    ],
+    [
+      "no_hatch",
+      "('actual material hatch', [0.0, 0.0, 0.021863704487349027, 0.0, 0.0])"
+    ],
+    [
+      "masked_sphere_hatch",
+      "('actual material hatch', [0.11108389467238212, 0.10586811857229281, 0.015516177378118664, 0.11031211750305997, 0.11449676823638043])"
+    ],
+    [
+      "masked_contour",
+      "('visible native contour', (243.79340764593138, 309.8558929158007), (243.39475252390827, 309.8846234354978))"
+    ],
+    [
+      "masked_sphere_label",
+      "masked glyph / unknown unsupported"
+    ]
+  ],
+  "negative_volume_deltas_mm3": {
+    "band_start": 575.699797459878,
+    "band_end": 739.0626195085206,
+    "sphere_center": -80.81026419809496,
+    "sphere_radius": -3659.4566065307154,
+    "torus": -536.4962242218462,
+    "flat_offset": -926.0240997853398,
+    "flat_mirror": -8.147326298058033e-07,
+    "flat_rotated": -2.2773747332394123e-08,
+    "flat_partial": 512.9659957653494,
+    "flat_missing": 3443.1892236212007,
+    "left_diameter": -1611.637031277598,
+    "right_diameter": 1963.4954085076606,
+    "total_length": 452.38934212712047,
+    "ring_missing": -1753.0087011148426,
+    "ring_shift": -1.3387762010097504e-09,
+    "ring_width": 292.1681167901843,
+    "ring_mirror": 980.1769071043091,
+    "ring_radius": 1357.168026364874,
+    "ring_flat": -46.233831584162544
+  },
+  "exact_replay": true,
+  "sha256": {
+    "SPURV-0310.step": "3f85f1c6c48c157fc033cc227bc6546836cb6261452f3155ce5a50f3c2be5a1e",
+    "SPURV-0310.pdf": "96ab888f9afd979aaccee45557a2f6f5d5f4a3fd9a3e30abe286af26fe3b179c",
+    "requirements.json": "320b0e6601e58a846e83a91e10ee3453845a5382cd020a20d33d38ca5b96c8a7"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "scope": "actual physical scale correction 0320; old immutable archive untouched; no count",
+  "designation": "СПУРВ.0320",
+  "old_pdf_sha256": "d62e91be5e9e75b87802a66b6bdbe4c922a99f9715fd16e65511284752ee7fb4",
+  "new_pdf_sha256": "72264d6b911a54c849dcdd3b221bf28876a074f85a3b670ad37988b7fb0981c2",
+  "step_sha256": "7430d5e2d952c45e7cc5830ca8159224998615eab24d664fc485f3b502714c76",
+  "raw_requirements_sha256": "4042dfc18797b1a99f9085958c56ca6df95e4acf7875761d64262778b5776f50",
+  "passport_sha256": "d3fbf368fe4e03cc77caae8d6dc11100972a4816a2b1b1b837893fd64bb6c3e8",
+  "report_sha256": "94a5f40c622092ac7519b82bc5b6945b768f927ba67337ee231937f647c721fb",
+  "structured_raw_sha256": "6909acc18a1461113ce9e25eeab5a2a651f3d5a5a74a73266057ab8e9a53c743",
+  "negative_count": 40,
+  "additional_exact_old_and_label_only_negatives": 2,
+  "exact_pdf_replay": true,
+  "exact_structured_raw_replay": true,
+  "old_to_new": {
+    "examples/hlr-0320/raw_addresses.py": {
+      "before": "b84e4081c49d55dccc8399d21c7dab4e361f17c1e744c7a23387025ea4ea0929",
+      "after": "07ab616692cafcd8015dd2145812761499d3de0e92b09293599f79781f262e75"
+    },
+    "examples/hlr-0320/report.json": {
+      "before": "91c6b452cf55785f2ed5214d22a11c4984c3dc78063c20d6c46874d1dff5c5ce",
+      "after": "94a5f40c622092ac7519b82bc5b6945b768f927ba67337ee231937f647c721fb"
+    },
+    "examples/hlr-0320/structured-raw.json": {
+      "before": "8c6e3d9f13530ffc3e4188d77535fdf5d2f168ba9897f2d4da0d735937202eac",
+      "after": "6909acc18a1461113ce9e25eeab5a2a651f3d5a5a74a73266057ab8e9a53c743"
+    },
+    "examples/hlr-0320/layout-correction.json": {
+      "before": "4cb66bced1204da1d3e4f972241471993dab39b6abdb699bb463a35c1060e739",
+      "after": "e8fc0cbd00467175975e70eb15cb732e55006f5a0d056e48f9c1598379850fac"
+    },
+    "examples/hlr-0320/README.md": {
+      "before": "8df08f17936a1eff92346e5d3f137226518c216bce7757e09b06741a561820d8",
+      "after": "3bdce79b6d9e9c4ec4821212ee401eebf939ebf06dda0963c4f0c8cbe525d0eb"
+    },
+    "examples/hlr-0320/check.py": {
+      "before": "966b925c54c90bf451b66d20d7bd16660242edb8f7bd2c0f7f6e2e0d834e9238",
+      "after": "0664fc8a95bd3a6b460d84b0a335a687e073c5b305472fdf7251445c70a491f7"
+    },
+    "examples/hlr-0320/preview.png": {
+      "before": "619b3a97b80bddd489b219ddd9fceefc0a4749c7de53dcd390a09f11fe23a243",
+      "after": "13e9ae0162a079d7fb106a326ebbb508dc9ce9692b7aa836cbd1e81ac845c31c"
+    },
+    "examples/hlr-0320/checkpoint-provenance.json": {
+      "before": "020081ccda1ebb04a0a214275346dd17e1ed3be0f179b8ac0ab39a4e04813b5d",
+      "after": "bd7b878418c2b057a332913baa9af1231931091393ea074daf007c85b74fb349"
+    },
+    "examples/hlr-0320/normcheck.json": {
+      "before": "e3e84294492bc24d309d5c98833309a1ad0536a692ec0ab119928ec6bf39b9c5",
+      "after": "4a23331903b1b86fe363be89d6d84385f3e9856e805e43ddb60df226d5574525"
+    },
+    "examples/hlr-0320/SPURV-0320.pdf": {
+      "before": "d62e91be5e9e75b87802a66b6bdbe4c922a99f9715fd16e65511284752ee7fb4",
+      "after": "72264d6b911a54c849dcdd3b221bf28876a074f85a3b670ad37988b7fb0981c2"
+    },
+    "examples/hlr-0320/profile.md": {
+      "before": "0cabd1c7698f2c2b942a2e1b20b99e2783cba735686c53c2a3635d178a993c57",
+      "after": "48c406b8ec073eeba3390df17f09cadc04b2ccacf1adc593f3603053ced317e8"
+    },
+    "examples/hlr-0320/drawing.py": {
+      "before": "d81d10d28ad2f272b9c6aa602802de98d30aaff32ec8318ab60af1134ce09b61",
+      "after": "af2852c7cd2b7b003f503e41d2b87539bc40a0b65f5b0e1a405c4effcfb56eb9"
+    },
+    "examples/hlr-0320/registry-row.json": {
+      "before": "c22c1a93ed5e1bbe28e402aef39779d4004e1ded9044733d17b3d4eecb7417d7",
+      "after": "18a8f22509dd39c60c48726048567c95e8795b018eaa685ef3d5a05bfb93a351"
+    },
+    "examples/hlr-0320/corpus-passport.json": {
+      "before": "a4f4e50d712a9f330a3b0d988f61af863b44a5c814b58ca5d988064c82827bc8",
+      "after": "d3fbf368fe4e03cc77caae8d6dc11100972a4816a2b1b1b837893fd64bb6c3e8"
+    },
+    "verification/scale-correction-0320/scale-transition-proof.json": {
+      "before": null,
+      "after": "61615ff27259c2265c6cd0ade5ba5421efbde1aff612b4693103b08b76ef0aeb"
+    },
+    "verification/scale-correction-0320/locality-proof.json": {
+      "before": null,
+      "after": "33dcef7235c65fdb059380df5b2822366e9e95647d83355c597c9fc4a31260b1"
+    },
+    "verification/scale-correction-0320/old_exact_replay.pdf": {
+      "before": null,
+      "after": "d62e91be5e9e75b87802a66b6bdbe4c922a99f9715fd16e65511284752ee7fb4"
+    },
+    "verification/scale-correction-0320/old_label_only_2x.pdf": {
+      "before": null,
+      "after": "2ea4558098420915e87ccdf5d211f5e32be8879411d5128274f74c04516fdaf6"
+    }
+  },
+  "files": {
+    "examples/hlr-0320/raw_addresses.py": "07ab616692cafcd8015dd2145812761499d3de0e92b09293599f79781f262e75",
+    "examples/hlr-0320/report.json": "94a5f40c622092ac7519b82bc5b6945b768f927ba67337ee231937f647c721fb",
+    "examples/hlr-0320/structured-raw.json": "6909acc18a1461113ce9e25eeab5a2a651f3d5a5a74a73266057ab8e9a53c743",
+    "examples/hlr-0320/layout-correction.json": "e8fc0cbd00467175975e70eb15cb732e55006f5a0d056e48f9c1598379850fac",
+    "examples/hlr-0320/README.md": "3bdce79b6d9e9c4ec4821212ee401eebf939ebf06dda0963c4f0c8cbe525d0eb",
+    "examples/hlr-0320/check.py": "0664fc8a95bd3a6b460d84b0a335a687e073c5b305472fdf7251445c70a491f7",
+    "examples/hlr-0320/preview.png": "13e9ae0162a079d7fb106a326ebbb508dc9ce9692b7aa836cbd1e81ac845c31c",
+    "examples/hlr-0320/checkpoint-provenance.json": "bd7b878418c2b057a332913baa9af1231931091393ea074daf007c85b74fb349",
+    "examples/hlr-0320/normcheck.json": "4a23331903b1b86fe363be89d6d84385f3e9856e805e43ddb60df226d5574525",
+    "examples/hlr-0320/SPURV-0320.pdf": "72264d6b911a54c849dcdd3b221bf28876a074f85a3b670ad37988b7fb0981c2",
+    "examples/hlr-0320/profile.md": "48c406b8ec073eeba3390df17f09cadc04b2ccacf1adc593f3603053ced317e8",
+    "examples/hlr-0320/drawing.py": "af2852c7cd2b7b003f503e41d2b87539bc40a0b65f5b0e1a405c4effcfb56eb9",
+    "examples/hlr-0320/registry-row.json": "18a8f22509dd39c60c48726048567c95e8795b018eaa685ef3d5a05bfb93a351",
+    "examples/hlr-0320/corpus-passport.json": "d3fbf368fe4e03cc77caae8d6dc11100972a4816a2b1b1b837893fd64bb6c3e8",
+    "verification/scale-correction-0320/scale-transition-proof.json": "61615ff27259c2265c6cd0ade5ba5421efbde1aff612b4693103b08b76ef0aeb",
+    "verification/scale-correction-0320/locality-proof.json": "33dcef7235c65fdb059380df5b2822366e9e95647d83355c597c9fc4a31260b1",
+    "verification/scale-correction-0320/old_exact_replay.pdf": "d62e91be5e9e75b87802a66b6bdbe4c922a99f9715fd16e65511284752ee7fb4",
+    "verification/scale-correction-0320/old_label_only_2x.pdf": "2ea4558098420915e87ccdf5d211f5e32be8879411d5128274f74c04516fdaf6"
+  },
+  "manufacturing_release_allowed": false
+}

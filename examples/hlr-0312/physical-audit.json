@@ -1,0 +1,45 @@
+{
+  "aux_grid_raster_witnesses": 351,
+  "actual_contour_raster_samples": 188,
+  "actual_arrow_tips": 20,
+  "actual_axis_strokes": 153,
+  "selected_outer_spacing_mm": [
+    13.999990632798937,
+    23.99991149902344
+  ],
+  "dpi": 600,
+  "negative_cases": [
+    {
+      "mutation": "graph26_mask",
+      "rejected": "masked graph26"
+    },
+    {
+      "mutation": "aux_grid_mask",
+      "rejected": "masked auxiliary grid"
+    },
+    {
+      "mutation": "contour_mask",
+      "rejected": "masked main contour"
+    },
+    {
+      "mutation": "arrow_mask",
+      "rejected": "masked dimension or address arrow"
+    },
+    {
+      "mutation": "axis_mask",
+      "rejected": "masked axis stroke"
+    },
+    {
+      "mutation": "lower_radius_mask",
+      "rejected": "CAD contour white mask"
+    },
+    {
+      "mutation": "upper_radius_mask",
+      "rejected": "CAD contour white mask"
+    }
+  ],
+  "negative_count": 7,
+  "pdf_sha256": "9e929a0505636cf7b2395f7aa63e2acbb8a49b40f10301e61b0386cdd8c2ec12",
+  "manufacturing_release_allowed": false,
+  "actual_radius_raster_samples": 18
+}

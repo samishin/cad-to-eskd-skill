@@ -1,0 +1,36 @@
+{
+  "old_pdf_sha256": "b486a0e3d6a440b4897e499ccf91f67df43d4920d39673b182d197801326efe3",
+  "new_pdf_sha256": "035ffcfcd1f6ad7b46abd542383ee4e54a40d4e22967b865d19706cbd9db5083",
+  "negative_count": 1,
+  "observed_old_glyph_collisions": [
+    {
+      "text": "Б",
+      "bbox_mm": [
+        120.014,
+        203.921,
+        125.986,
+        214.473
+      ],
+      "old_overlap_pixels": 210,
+      "new_overlap_pixels": 210,
+      "added_pixels": 0,
+      "removed_pixels": 0
+    },
+    {
+      "text": "В",
+      "bbox_mm": [
+        235.963,
+        203.921,
+        242.037,
+        214.473
+      ],
+      "old_overlap_pixels": 160,
+      "new_overlap_pixels": 160,
+      "added_pixels": 0,
+      "removed_pixels": 0
+    }
+  ],
+  "current_collisions": [],
+  "physical_check_rejected": "('cut label', 'Б', (123, 225), '')",
+  "manufacturing_release_allowed": false
+}

@@ -1,0 +1,283 @@
+{
+  "status": "pass",
+  "designation": "СПУРВ.0326",
+  "cad": {
+    "faces": 16,
+    "actual_cylinders": [
+      [
+        60.0,
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        6785.840131754399
+      ],
+      [
+        10.0,
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        1130.9733552924001
+      ],
+      [
+        14.0,
+        [
+          -32.0,
+          4.0,
+          -1.0
+        ],
+        [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        109.95574287564997
+      ],
+      [
+        18.0,
+        [
+          -32.0,
+          4.0,
+          -1.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        141.37166941155004
+      ],
+      [
+        18.0,
+        [
+          4.0,
+          4.0,
+          -1.0
+        ],
+        [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        141.37166941155
+      ],
+      [
+        22.0,
+        [
+          4.0,
+          4.0,
+          -1.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        172.78759594745
+      ]
+    ],
+    "spline_edge_samples": [
+      {
+        "z_mm": 18.0,
+        "radial_offset_mm": 3,
+        "angle_limits_deg": [
+          -80.0,
+          64.99999999999947
+        ],
+        "samples": 401
+      },
+      {
+        "z_mm": 18.0,
+        "radial_offset_mm": -3,
+        "angle_limits_deg": [
+          -79.9999999999981,
+          64.99999999999888
+        ],
+        "samples": 401
+      },
+      {
+        "z_mm": 14.0,
+        "radial_offset_mm": -3,
+        "angle_limits_deg": [
+          -79.9999999999981,
+          64.99999999999888
+        ],
+        "samples": 401
+      },
+      {
+        "z_mm": 14.0,
+        "radial_offset_mm": 3,
+        "angle_limits_deg": [
+          -80.0,
+          64.99999999999947
+        ],
+        "samples": 401
+      }
+    ],
+    "max_radial_master_error_mm": 3.175571450242387e-07,
+    "max_tangent_angle_error_deg": 0.00022451487382381996,
+    "analytic_volume_mm3": 195085.1156831374,
+    "imported_volume_mm3": 195085.11732618554,
+    "actual_tangent_shared_seam_normal_probes": 26,
+    "material_void_witnesses": {
+      "void": 1551,
+      "material": 3850
+    },
+    "actual_section_areas": [
+      {
+        "actual_areas_mm2": [
+          876.0000000006149,
+          899.9999999999998
+        ],
+        "analytical_areas_mm2": [
+          876,
+          900
+        ],
+        "material_islands": 2,
+        "normal": [
+          0.7071067811865475,
+          -0.7071067811865475,
+          0.0
+        ]
+      },
+      {
+        "actual_areas_mm2": [
+          888.9348038339643,
+          892.6246023724848
+        ],
+        "analytical_areas_mm2": [
+          888.9348039075945,
+          892.6246023724849
+        ],
+        "material_islands": 2,
+        "normal": [
+          0,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  "pdf": {
+    "actual_native_segments": [
+      1202,
+      6128,
+      2769,
+      385,
+      532
+    ],
+    "physical_contour_probe_count": 12147,
+    "actual_dimension_text_count": 44,
+    "hatch_witnesses": 8,
+    "white_witnesses": 5,
+    "curve_axis_ink_strokes": 42,
+    "curve_axis_white_gaps": 40,
+    "aux": {
+      "cells": 7,
+      "upper_mm": [
+        302.00017700195303,
+        422.00017700195303
+      ],
+      "lower_mm": [
+        444.00017700195303,
+        589.000177001953
+      ],
+      "gap_mm": 22,
+      "field26_designation": "СПУРВ.0326",
+      "rotation_deg": 180,
+      "glyph_dark_pixels": [
+        1003,
+        1350,
+        1306,
+        1364,
+        2172,
+        281,
+        1268,
+        1326,
+        1265,
+        1771
+      ]
+    }
+  },
+  "glyph": {
+    "dpi": 600,
+    "glyph_source_identity": true,
+    "exact_painting_paths_and_clips_identity": true,
+    "all_text_runs": 92,
+    "overlap_cases": [],
+    "new_only_cases": [],
+    "total_added_pixels": 0,
+    "manufacturing_release_allowed": false
+  },
+  "rejected_negatives": {
+    "outer": "('analytic volume vs spline approximation', 201927.50614221257, 195085.1156831374)",
+    "bore": "('analytic volume vs spline approximation', 193897.59530296628, 195085.1156831374)",
+    "upper_missing": "true surface classes",
+    "lower_missing": "true surface classes",
+    "upper_amplitude": "('analytic volume vs spline approximation', 195084.49738274928, 195085.1156831374)",
+    "upper_phase": "('analytic volume vs spline approximation', 195080.82149834838, 195085.1156831374)",
+    "upper_start": "('analytic volume vs spline approximation', 195106.8923122071, 195085.1156831374)",
+    "upper_end": "('analytic volume vs spline approximation', 195048.2174000514, 195085.1156831374)",
+    "upper_width": "('analytic volume vs spline approximation', 194971.5014966345, 195085.1156831374)",
+    "upper_depth": "('analytic volume vs spline approximation', 194659.05532163093, 195085.1156831374)",
+    "lower_width": "('analytic volume vs spline approximation', 194858.92265512707, 195085.1156831374)",
+    "lower_radius": "('analytic volume vs spline approximation', 195053.7013996099, 195085.1156831374)",
+    "lower_tangent": "true surface classes",
+    "lower_end": "('analytic volume vs spline approximation', 195050.21074055787, 195085.1156831374)",
+    "lower_depth": "('analytic volume vs spline approximation', 194858.92261395056, 195085.1156831374)",
+    "upper_copied": "true surface classes",
+    "lower_copied": "true surface classes",
+    "upper_closed": "true surface classes",
+    "connected": "true surface classes",
+    "missing_rear_A": "('native actual full contour', (501.0800203510843, 89.0), (501.2849620808952, 89.0))",
+    "missing_rear_B": "('native actual full contour', (753.0391483997056, 89.0), (753.4088317606897, 89.0))",
+    "missing_hatch_A": "material hatch real ink",
+    "missing_hatch_B": "material hatch real ink",
+    "outer_text": "('addressed text', '⌀120', (175, 147.499))",
+    "height_text": "('addressed text', '18', (312.298, 107.001))",
+    "bore_text": "('addressed text', '⌀20', (95, 251.599))",
+    "width1_text": "('addressed text', '6', (501.638, 72.498))",
+    "width2_text": "('addressed text', '4', (668, 142.499))",
+    "reverse_А": "actual section address",
+    "reverse_Б": "actual section address",
+    "reverse_V": "('physical arrow vector', (245, 129), (0, -1))",
+    "swap_labels": "('addressed text', 'P1', (306.5, 247.599))",
+    "solid_axis": "actual center path gaps, not continuous contour",
+    "wrong_depth": "('addressed text', '5', (255.0, 483.1))",
+    "wrong_face": "('addressed text', 'Верхний', (173.5, 471.1))",
+    "wrong_amplitude": "('addressed text', 'P1: r = 28 + 3 sin(2θ + 20°), мм.', (60, 501))",
+    "wrong_arc": "('addressed text', '20', (519.5, 483.1))",
+    "wrong_note": "('addressed text', '   Концы обеих дорожек незамкнутые.', (652, 480))",
+    "masked_field26": "field26 actual ink",
+    "masked_contour": "('physical contour ink', (55.4858151551249, 289.2148424774266))",
+    "masked_A_arrow": "physical arrow ink",
+    "masked_table": "actual text visible away from adjacent line",
+    "masked_formula": "('actual formula glyph ink', 'P')",
+    "masked_formula_amplitude": "('actual formula glyph ink', '3')",
+    "masked_width": "actual text visible away from adjacent line",
+    "authority_amplitude": "raw authority SHA mismatch: manual review",
+    "authority_phase": "raw authority SHA mismatch: manual review",
+    "authority_end": "raw authority SHA mismatch: manual review",
+    "authority_material": "raw authority SHA mismatch: manual review",
+    "authority_release": "raw authority SHA mismatch: manual review"
+  },
+  "negative_count": 50,
+  "exact_pdf_replay": true,
+  "step_sha256": "0f4c3b0f7244432e2b739b9672d5c86cb69d94084a52d3d543b41c966b328726",
+  "pdf_sha256": "1236cb9845bb058185dfcfc6737ccb3413fc409f25c862ee61710bc9a3e3cc6d",
+  "raw_authority_sha256": "f4b247447daf6fafe92ea39ab4121183ee13e521851a3f5b2f31da91dd5bc51d",
+  "manufacturing_release_allowed": false
+}

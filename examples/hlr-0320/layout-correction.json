@@ -1,0 +1,89 @@
+{
+  "scope": "current actual section scale correction to 2:1, same main scale; R3 shelf clear",
+  "historical_pre_scale_correction": {
+    "scope": "one section mark letter relocated, all PDF vectors unchanged, old actual glyph collision rejected",
+    "old": {
+      "pdf_sha256": "15f063a6a26dee57281e9703b916fffa6b2e7fd6689502b470dd6ee583bd49ba",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "REVIEW_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 78,
+      "findings": [
+        {
+          "text": "А",
+          "bbox_mm": [
+            316.771,
+            275.921,
+            323.229,
+            286.473
+          ],
+          "overlap_pixels": 215
+        }
+      ],
+      "manufacturing_release_allowed": false
+    },
+    "new": {
+      "pdf_sha256": "d62e91be5e9e75b87802a66b6bdbe4c922a99f9715fd16e65511284752ee7fb4",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 78,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    },
+    "changed_text_run_count": 1,
+    "unchanged_vector_paths": true
+  },
+  "current_glyph_screen": {
+    "pdf_sha256": "72264d6b911a54c849dcdd3b221bf28876a074f85a3b670ad37988b7fb0981c2",
+    "scope": "source-separated flat vector page; candidate intersections require contextual review",
+    "state": "NO_SELECTED_INK_OVERLAP",
+    "dpi": 600,
+    "all_text_runs": 76,
+    "findings": [],
+    "manufacturing_release_allowed": false
+  },
+  "current_scale_witness": {
+    "A": {
+      "observed_bbox_paper_mm": [
+        419.99994506835935,
+        679.999966430664,
+        113.81846177842881,
+        147.0000281439887
+      ],
+      "actual_model_bbox_mm": [
+        0.0,
+        130.0,
+        -1.0,
+        15.59078193813125
+      ],
+      "actual_scale_ratio_xy": [
+        2.0000001643254204,
+        2.0000001500409916
+      ],
+      "contour_vectors": 270
+    },
+    "B": {
+      "observed_bbox_paper_mm": [
+        419.99994506835935,
+        579.9998257107204,
+        284.77729882134327,
+        312.00016343858505
+      ],
+      "actual_model_bbox_mm": [
+        0.0,
+        80.0,
+        -1.0,
+        12.611444269890361
+      ],
+      "actual_scale_ratio_xy": [
+        1.9999985080295133,
+        1.9999982424687295
+      ],
+      "contour_vectors": 149
+    }
+  },
+  "scale_transition_proof_sha256": "61615ff27259c2265c6cd0ade5ba5421efbde1aff612b4693103b08b76ef0aeb",
+  "locality_proof_sha256": "33dcef7235c65fdb059380df5b2822366e9e95647d83355c597c9fc4a31260b1",
+  "manufacturing_release_allowed": false
+}

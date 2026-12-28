@@ -1,0 +1,10 @@
+{
+ "designation":"СПУРВ.0315","name":"Угольник с дорожками","revision":"01","profile":"civil_corner_gauge_plate_two_disjoint_curved_blind_grooves_one_tangent_exit",
+ "manufacturing_release_allowed":false,
+ "authority":{"type":"authorial_educational_geometry_only","units":"mm","origin":"left bottom front corner, x along length, y over width, z upward",
+ "features":[
+ {"id":"D0","length_mm":100,"width_mm":60,"flat_length_mm":44,"low_height_mm":18,"rise_mm":28,"slope_run_mm":56},
+ {"id":"P1","face":"flat top","path_center_xy_mm":[15,30],"path_radius_mm":15,"arc_deg":[-90,0],"round_bottom_radius_mm":4,"start":"open x=0, straight tangent to arc","end":"flat blind end at x=30,y=30"},
+ {"id":"P2","face":"inclined top","local_origin_xyz_mm":[44,0,18],"local_u_direction":[0.8944271909999159,0,0.4472135954999579],"local_v_direction":[0,1,0],"path_center_uv_mm":[25,35],"path_radius_mm":12,"arc_deg":[180,270],"round_bottom_radius_mm":3,"start":"flat blind at u=13,v=35","end":"flat blind at u=25,v=23"}],
+ "material":null,"roughness":null,"tolerances":null,"function":null,"loads":null,"technology":null}
+}

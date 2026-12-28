@@ -1,0 +1,315 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "geometry": {
+    "faces": 28,
+    "one_valid_solid": true,
+    "analytic_volume_mm3": 16706.80386140481,
+    "imported_volume_mm3": 16706.80386140048,
+    "actual_bend_cylinders": 8,
+    "actual_straight_faces": 6,
+    "actual_tangent_seams": 16,
+    "normal_thickness_witnesses": 1225,
+    "continuous_midline_witnesses": 245,
+    "two_unequal_window_void_witnesses": [
+      126,
+      126
+    ],
+    "open_under_bridge_witnesses": 340,
+    "actual_section_areas": [
+      {
+        "islands": 1,
+        "actual_area_mm2": 275.26521825725496,
+        "analytic_mm2": 275.26688118915604
+      },
+      {
+        "islands": 3,
+        "actual_area_mm2": 105.44056514467158,
+        "analytic_mm2": 105.44056514487124
+      }
+    ],
+    "height_mm": 14.591146235332905
+  },
+  "pdf": {
+    "actual_HLR_contour_segments": [
+      202,
+      276,
+      270,
+      149
+    ],
+    "actual_contour_raster_witnesses": 7869,
+    "full_cut_rear_only_raster_points": [
+      6,
+      411
+    ],
+    "actual_hatch_samples": [
+      {
+        "sample_counts": [
+          1841,
+          173
+        ],
+        "ratios": [
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "sample_counts": [
+          1144,
+          88
+        ],
+        "ratios": [
+          0.0,
+          1.0
+        ]
+      }
+    ],
+    "physical_angle_reference_only": true,
+    "addressed_dimensions": 10,
+    "construction_table_cells": 15,
+    "selected_auxiliary": {
+      "cells": 7,
+      "upper_mm": [
+        302.00017700195303,
+        422.00017700195303
+      ],
+      "lower_mm": [
+        444.00017700195303,
+        589.000177001953
+      ],
+      "gap_mm": 22,
+      "field26_designation": "СПУРВ.0320",
+      "rotation_deg": 180,
+      "glyph_dark_pixels": [
+        1006,
+        1347,
+        1306,
+        1387,
+        2152,
+        281,
+        1214,
+        1383,
+        1285,
+        1523
+      ]
+    },
+    "actual_section_scale": {
+      "A": {
+        "observed_bbox_paper_mm": [
+          419.99994506835935,
+          679.999966430664,
+          113.81846177842881,
+          147.0000281439887
+        ],
+        "actual_model_bbox_mm": [
+          0.0,
+          130.0,
+          -1.0,
+          15.59078193813125
+        ],
+        "actual_scale_ratio_xy": [
+          2.0000001643254204,
+          2.0000001500409916
+        ],
+        "contour_vectors": 270
+      },
+      "B": {
+        "observed_bbox_paper_mm": [
+          419.99994506835935,
+          579.9998257107204,
+          284.77729882134327,
+          312.00016343858505
+        ],
+        "actual_model_bbox_mm": [
+          0.0,
+          80.0,
+          -1.0,
+          12.611444269890361
+        ],
+        "actual_scale_ratio_xy": [
+          1.9999985080295133,
+          1.9999982424687295
+        ],
+        "contour_vectors": 149
+      }
+    },
+    "glyph_screen": {
+      "pdf_sha256": "72264d6b911a54c849dcdd3b221bf28876a074f85a3b670ad37988b7fb0981c2",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 76,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    }
+  },
+  "negative_rejections": [
+    [
+      "length",
+      "analytic normal-thickness integral volume"
+    ],
+    [
+      "width",
+      "analytic normal-thickness integral volume"
+    ],
+    [
+      "window_x",
+      "analytic normal-thickness integral volume"
+    ],
+    [
+      "window_first",
+      "analytic normal-thickness integral volume"
+    ],
+    [
+      "window_second",
+      "analytic normal-thickness integral volume"
+    ],
+    [
+      "equal_windows",
+      "analytic normal-thickness integral volume"
+    ],
+    [
+      "bridge_shift",
+      "eight actual cylindrical bends, distinct addressed radius/axis/area"
+    ],
+    [
+      "bridge_width",
+      "analytic normal-thickness integral volume"
+    ],
+    [
+      "low_height",
+      "analytic normal-thickness integral volume"
+    ],
+    [
+      "high_height",
+      "analytic normal-thickness integral volume"
+    ],
+    [
+      "swap_heights",
+      "analytic normal-thickness integral volume"
+    ],
+    [
+      "separate_bridge",
+      "one valid integral sheet solid"
+    ],
+    [
+      "bend_radius",
+      "analytic normal-thickness integral volume"
+    ],
+    [
+      "bridge_thickness",
+      "analytic normal-thickness integral volume"
+    ],
+    [
+      "thickness",
+      "analytic normal-thickness integral volume"
+    ],
+    [
+      "bridge_missing",
+      "analytic normal-thickness integral volume"
+    ],
+    [
+      "window_filled",
+      "analytic normal-thickness integral volume"
+    ],
+    [
+      "removed_B",
+      "actual addressed HLR contour missing"
+    ],
+    [
+      "missing_hatch",
+      "('actual hatch material/void', [1841, 173], [np.float64(0.0), np.float64(0.0)])"
+    ],
+    [
+      "reverse_A",
+      "physical section mark direction"
+    ],
+    [
+      "wrong_caption",
+      "actual section title; same scale as main 2:1"
+    ],
+    [
+      "wrong_length",
+      "('addressed text', '130', 180, 63.4)"
+    ],
+    [
+      "wrong_width",
+      "('addressed text', '80', 28.2, 260)"
+    ],
+    [
+      "wrong_window_len",
+      "('addressed text', '78', 180, 368.4)"
+    ],
+    [
+      "wrong_window_a",
+      "('addressed text', '11', 348.2, 289)"
+    ],
+    [
+      "wrong_window_b",
+      "('addressed text', '17', 348.2, 225)"
+    ],
+    [
+      "wrong_bridge_width",
+      "('addressed text', '18', 348.2, 260)"
+    ],
+    [
+      "wrong_t",
+      "('addressed text', '2', 392.8, 154)"
+    ],
+    [
+      "wrong_radius_address",
+      "true convex/concave bend radius leader address"
+    ],
+    [
+      "wrong_r",
+      "('addressed text', 'R3 (4 места)', 535.4210322759136, 174.5)"
+    ],
+    [
+      "wrong_rise_ref",
+      "('addressed text', '14,59*', 706.2, 128.4088537646671)"
+    ],
+    [
+      "wrong_table",
+      "('addressed text', '7', 559.5, 391.6)"
+    ],
+    [
+      "wrong_tt",
+      "explicit authority and scope technical notes"
+    ],
+    [
+      "thin_old",
+      "physical section mark direction"
+    ],
+    [
+      "old_mark_collision",
+      "('addressed text', 'А', 328, 271)"
+    ],
+    [
+      "old_scale_3x",
+      "('actual section physical scale', 3.0000004121177217, 3.0000015228813792)"
+    ],
+    [
+      "label_only_2x",
+      "('actual section physical scale', 3.0000004121177217, 3.0000015228813792)"
+    ],
+    [
+      "mask_table",
+      "actual table glyph masked"
+    ],
+    [
+      "mask_cut",
+      "actual scale contour ink"
+    ],
+    [
+      "mask_cut_small",
+      "actual contour raster missing"
+    ]
+  ],
+  "pdf_byte_exact_repeat": true,
+  "sha256": {
+    "SPURV-0320.step": "7430d5e2d952c45e7cc5830ca8159224998615eab24d664fc485f3b502714c76",
+    "SPURV-0320.pdf": "72264d6b911a54c849dcdd3b221bf28876a074f85a3b670ad37988b7fb0981c2",
+    "requirements.json": "4042dfc18797b1a99f9085958c56ca6df95e4acf7875761d64262778b5776f50"
+  }
+}
