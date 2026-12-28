@@ -1,0 +1,265 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "cylinders": [
+      [
+        1.0,
+        50.0,
+        12.0
+      ],
+      [
+        50.0,
+        53.0,
+        10.5
+      ],
+      [
+        53.0,
+        565.0,
+        15.0
+      ],
+      [
+        565.0,
+        570.0,
+        8.75
+      ],
+      [
+        570.0,
+        619.0,
+        10.0
+      ]
+    ],
+    "cones": [
+      [
+        0.0,
+        1.0000000000000002,
+        44.999999999974314,
+        12.0
+      ],
+      [
+        619.0,
+        620.0,
+        44.999999999974314,
+        10.0
+      ]
+    ],
+    "planes": [
+      [
+        0.0,
+        0.0,
+        11.0
+      ],
+      [
+        50.0,
+        50.0,
+        12.0
+      ],
+      [
+        53.0,
+        53.0,
+        15.0
+      ],
+      [
+        565.0,
+        565.0,
+        15.0
+      ],
+      [
+        570.0,
+        570.0,
+        10.0
+      ],
+      [
+        620.0,
+        620.0,
+        9.0
+      ]
+    ],
+    "faces": 13,
+    "volume_mm3": 402413.6061319292
+  },
+  "pdf": {
+    "detail_letters": {
+      "dimension_digit_height_mm": 3.5,
+      "dimension_digit_raster_height_mm": 3.484,
+      "letters": [
+        {
+          "letter": "А",
+          "glyph_height_mm": 7.014,
+          "raster_height_mm": 7.011,
+          "ratio": 2.013
+        },
+        {
+          "letter": "Б",
+          "glyph_height_mm": 6.977,
+          "raster_height_mm": 6.967,
+          "ratio": 2.0
+        },
+        {
+          "letter": "А",
+          "glyph_height_mm": 7.014,
+          "raster_height_mm": 7.011,
+          "ratio": 2.013
+        },
+        {
+          "letter": "Б",
+          "glyph_height_mm": 6.977,
+          "raster_height_mm": 6.967,
+          "ratio": 2.0
+        }
+      ],
+      "circles_checked": 2,
+      "shelves_checked": 2
+    },
+    "dimension_terminators": 3,
+    "end_thread_arcs": [
+      {
+        "radius_mm": 9.08,
+        "sweep_deg": 270.0001,
+        "fixed_start_deg": 40.0003,
+        "line_mm": 0.22
+      },
+      {
+        "radius_mm": 10.775,
+        "sweep_deg": 269.9999,
+        "fixed_start_deg": 40.0006,
+        "line_mm": 0.22
+      }
+    ],
+    "axis_crosses": 2,
+    "hlr_sample_counts": [
+      946,
+      891,
+      784,
+      737,
+      787,
+      849
+    ],
+    "checked_leaders": 2,
+    "checked_thread_diameter_lines": 2,
+    "checked_chamfer_dimensions": 2
+  },
+  "mutations_rejected": [
+    [
+      "left_relief_width",
+      "physical cylinder address"
+    ],
+    [
+      "right_relief_diameter",
+      "physical cylinder address"
+    ],
+    [
+      "end_chamfer",
+      "physical cylinder address"
+    ],
+    [
+      "length",
+      "overall bounds"
+    ],
+    [
+      "left_thread_end",
+      "physical cylinder address"
+    ],
+    [
+      "broken_overall",
+      "('overall620', ['no continuous dimension line'])"
+    ],
+    [
+      "shortened_value",
+      "('overall620', ['dimension text'])"
+    ],
+    [
+      "inside_step",
+      "('left_relief3', ['dimension text', 'missing outside extensions', 'wrong tip or direction'])"
+    ],
+    [
+      "wrong_tolerance",
+      "('⌀30-0,05', 1, 0)"
+    ],
+    [
+      "wrong_Ra",
+      "('Ra3,2', 3, 2)"
+    ],
+    [
+      "wrong_pitch",
+      "('M24×2-6g', 1, 0)"
+    ],
+    [
+      "wrong_thread_leader",
+      "left thread label must attach to diameter line shelf"
+    ],
+    [
+      "thread_second_arrow_missing",
+      "('arrow', (135, 264), (0, 1))"
+    ],
+    [
+      "wrong_thread_gap",
+      "left enlarged minor line clipped to chamfer"
+    ],
+    [
+      "omit_thread",
+      "left minor line"
+    ],
+    [
+      "end_arc",
+      "thread major arc missing or duplicated"
+    ],
+    [
+      "end_chamfer_visible",
+      "ordinary end chamfer incorrectly drawn"
+    ],
+    [
+      "small_detail_mark",
+      "('DETAIL_HEIGHT', 'А', 4.208343746158707, 4.189236111111111, 3.483680555555555)"
+    ],
+    [
+      "small_detail_heading",
+      "('DETAIL_HEIGHT', 'А', 5.009934427744398, 4.982986111111111, 3.483680555555555)"
+    ],
+    [
+      "swap_detail_labels",
+      "('DETAIL_LABEL_BINDING', 'А', (98, 145, 111, 158))"
+    ],
+    [
+      "wrong_detail_circle",
+      "DETAIL_CIRCLE"
+    ],
+    [
+      "missing_detail_shelf",
+      "DETAIL_SHELF"
+    ],
+    [
+      "general_unscaled",
+      "roughness short leg"
+    ],
+    [
+      "bracket_oversized",
+      "roughness short leg"
+    ],
+    [
+      "general_wrong_value",
+      "roughness parameter text"
+    ],
+    [
+      "main contour white mask",
+      "main shank silhouette masked"
+    ],
+    [
+      "detail letter white mask",
+      "('DETAIL_HEIGHT', 'А', 7.013907403488539, 0.0, 3.483680555555555)"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "left_relief_width": -144.19910278875614,
+    "right_relief_diameter": 27.64601536252303,
+    "end_chamfer": -24.75889169186121,
+    "length": 314.1592653701082,
+    "left_thread_end": 31.808625628531445
+  },
+  "repeat_pdf_byte_exact": true,
+  "sha256": {
+    "SPURV-0066.step": "8cb35e5cab11bc7501f9001215b42a67b73ffbecf4a189e6ba6ca7d8da31c7f4",
+    "SPURV-0066.pdf": "6abcf15fcaa4f00ca4159a200ea98a9281375e4a4a3b3beeb4c2e3733193e966",
+    "requirements.json": "58e0190eab07985bbe7c32ba84a11a811d792c04bc991f374ba616cf84c9ff24"
+  }
+}

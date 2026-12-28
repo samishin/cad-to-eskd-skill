@@ -9,6 +9,7 @@ from partial_datum_sheet import vertical
 from z_bracket_sheet import dim,leader
 from mmc_shoe_sheet import datum
 from slot_datum_group import frame_roles
+from early_roughness import draw_basic,general,S40
 
 PAGE={"page_format":"А2","scale":"2:1"}
 GEOMETRY={"size_mm":[100,60,16],"hole_centres_xy_mm":[[20,24],[80,24]],
@@ -45,9 +46,8 @@ def basic(s,x,y,t,boxed=True):
 
 
 def ra(s,x,y,t):
-    # Знак с полкой для снятия слоя материала.
-    s.line((x-2.7,y-4.5),(x,y),.25);s.line((x,y),(x+5.5,y-9),.25)
-    s.line((x+5.5,y-9),(x+22,y-9),.25);s.text(x+7,y-10.2,t,3.55,False)
+    # Базовый знак (вид обработки не установлен), параметр под полкой.
+    draw_basic(s,(x,y),S40,value=t)
 
 
 def group_frame(s,defect):
@@ -71,7 +71,7 @@ def draw(path,g,r,defect=""):
     s.rect(20,5,589,415,.5)
 
     # Вынесенный разрез Г–Г по осям отверстий и средней плоскости паза.
-    s.text(195,30,"Г–Г",4.55)
+    s.text(195,30,"Г–Г",7.24)
     top,bottom=52,84
     outlines=[
         [(95,52),(127,52),(127,76),(121,76),(121,84),(95,84)],
@@ -105,7 +105,7 @@ def draw(path,g,r,defect=""):
     center(s,(121,y),(270,y))
     for x,l,rgt in ((87,82,91),(303,299,308)):
         s.line((l,y),(rgt,y),.6);s.line((x,y+8),(x,y),.42);s.arrow(x,y,0,-1)
-        s.text(x,y+14,"Г",3.9)
+        s.text(x,y+16,"Г",7.24)
     datum(s,95,223,"Б","left")
     dim(s,(95,124),(295,124),(95,111),(295,111),"100 ±0,20")
     vertical(s,61,124,244,95,95,"60 ±0,20")
@@ -131,11 +131,9 @@ def draw(path,g,r,defect=""):
     group_frame(s,defect)
 
     # Правый вынесенный профиль показывает уступ и глубину от верхней плоскости.
-    s.text(498,33,"Д",4.55)
-    ra(s,537,27,"Ra 6,3")
-    s.text(561,26.5,"(",6);s.text(577,26.5,")",6)
-    s.line((565,23),(568,27),.25);s.line((568,27),(573,18),.25)
-    s.line((321,228),(300,228),.42);s.arrow(300,228,-1,0);s.text(322,224,"Д",3.9)
+    s.text(498,33,"Д",7.24)
+    general(s,(530,26),S40,value="Ra 6,3",bracket_tip=(574,26),brackets=(567,582,25),bracket_size=6)
+    s.line((321,228),(300,228),.42);s.arrow(300,228,-1,0);s.text(322,224,"Д",7.24)
     s.poly([(438,52),(528,52),(528,60),(558,60),(558,84),(438,84)],.6)
     vertical(s,570,52,60,528,558,"4 ±0,10",short=True)
 
@@ -147,16 +145,16 @@ def draw(path,g,r,defect=""):
     for y,t,xval in ((239,"I","20"),(248,"II","80")):
         s.text(410,y,t,3.55);basic(s,457,y,xval,defect!="unbox");basic(s,532,y,"0")
 
-    s.text(68,292,"Технические требования",4.1,False)
     lines=(
         "1. Паз сквозной; концы сопрячь полуокружностями радиуса, равного половине ширины.",
         "2. Позиционная рамка относится одновременно к отверстиям I и II.",
         "3. Для каждой расточки ⌀14: позиционный допуск ⌀0,10 относительно оси её отверстия ⌀8.",
-        "4. Ra подошвы А ≤ 1,6 мкм; стенок паза и отверстий ⌀8 ≤ 3,2 мкм; прочих поверхностей ≤ 6,3 мкм.",
+        "4. Ra подошвы А ≤ 1,6 мкм; стенок паза и отверстий ⌀8 ≤ 3,2 мкм;",
+        "    прочих поверхностей ≤ 6,3 мкм.",
         "5. Острые кромки притупить до 0,15 мм; грани базового паза не заваливать.",
     )
     for n,line in enumerate(lines):
-        if not (defect=="omit_group" and n==1):s.text(68,304+8*n,line,3.55,False)
+        if not (defect=="omit_group" and n==1):s.text(405,284+8*n,line,3.55,False)
     s.text(68,367,"Учебный образец. Не для производства.",3.7,False)
     form1(s,**PAGE,designation=r["designation"],name=r["name"],material=r["material"],
           revision=r["revision"],auxiliary=False)
@@ -169,6 +167,8 @@ def audit(path,g,r):
         draw(ref,g,r)
         with fitz.open(path) as a,fitz.open(ref) as b:
             page,=a
+            from pdf_early_roughness import check_early
+            check_early(page,"0040")
             verify_form1(page,**PAGE,designation=r["designation"],name=r["name"],
                          material=r["material"],revision=r["revision"])
             checks=(
@@ -178,7 +178,7 @@ def audit(path,g,r):
                 ((394,215,576,254),"PLATE_PDF_THEORETICALLY_EXACT"),
                 ((60,105,327,269),"PLATE_PDF_DATUM_AND_DIMENSIONS"),
                 ((435,16,582,102),"PLATE_PDF_LEDGE"),
-                ((65,283,390,342),"PLATE_PDF_REQUIREMENTS"),
+                ((404,275,588,330),"PLATE_PDF_REQUIREMENTS"),
             )
             for box,code in checks:
                 args={"clip":fitz.Rect(*(v*U for v in box)),

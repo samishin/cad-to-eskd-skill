@@ -1,0 +1,11 @@
+{
+ "designation":"СПУРВ.0075","revision":"01","source":"Авторское учебное задание: фланцевая регулировочная гайка измерительного стенда",
+ "manufacturing_release_allowed":false,"material":"Сталь 45 ГОСТ 1050-2013","density_kg_m3":7850,
+ "flange":{"diameter":80,"height":10,"diameter_pm":0.2,"height_pm":0.1},
+ "hex":{"across_flats":44,"height_total":38,"width_deviation_mm":[0,-0.2],"height_pm":0.1,"vertex_angle_deg":0},
+ "thread":{"designation":"M24×2-6H","major":24,"pilot":22,"entry_z":38,"full_profile_end_z":14,"runout_end_z":12,"entry_chamfer":1.5,"symbolic_only":true,"right_hand":true},
+ "relief":{"diameter":26,"fit":"H8","limits_mm":[0.033,0],"depth":12,"depth_pm":0.1,"exit_chamfer":0.8,"Ra":1.6},
+ "mounts":{"centers_polar_deg":[0,120,240],"pitch_diameter":64,"diameter":6.6,"upper_deviation":0.1,"radial_diameter_pm":0.1,"angle_pm_deg":0.5},
+ "requirements":{"chamfer_pm":0.1,"thread_length_pm":0.1,"bottom_Ra":3.2,"general_Ra":6.3,"bottom_datum":"Б","flange_top_parallelism":0.05,"general_tolerance_class":"ГОСТ 30893.1-2002, m"},
+ "notes":"Геометрия STEP условная по резьбе, без винтовых поверхностей. Номиналы резьбы и сбега заданы отдельно. Не для производства."
+}

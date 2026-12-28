@@ -1,0 +1,11 @@
+{
+ "designation":"СПУРВ.0126","revision":"01","material":"Сталь 45 ГОСТ 1050-2013","density_kg_m3":7850,
+ "purpose":"Учебная гражданская чистовая геометрия дискового кулачка упаковочного механизма. Не определены закон движения, нагрузка, скорость, сопряжённые детали и ресурс.",
+ "contour":{"arcs":[{"id":"К1","x":-18,"y":-12,"radius":18},{"id":"К2","x":22,"y":-6,"radius":14},{"id":"К3","x":3,"y":24,"radius":12}],"order":"CCW, external common tangents"},
+ "base_thickness":12,"hub":{"diameter":28,"height_total":22},
+ "bore":{"diameter":16,"fit":"H7","upper":0.018,"ra":0.8},
+ "keyway":{"axis":"+X","width":5,"floor_x":10.3,"depth_from_opposite_bore_wall":18.3,"author_profile":true},
+ "holes":[{"id":"1","center":"К1","diameter":6,"upper":0.15,"through":true},{"id":"2","center":"К2","diameter":5,"upper":0.15,"through":true,"cb_diameter":10,"cb_upper":0.2,"cb_depth":3,"cb_side":"top"}],
+ "requirements":{"linear_pm":0.2,"angle_pm_deg":1,"center_pm":0.1,"radius_pm":0.1,"thickness_pm":0.1,"keyway_pm":0.05,"contour_Ra":1.6,"hub_face_Ra":3.2,"general_Ra":6.3},
+ "manufacturing_release_allowed":false
+}

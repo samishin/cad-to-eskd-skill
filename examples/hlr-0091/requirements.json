@@ -1,0 +1,87 @@
+{
+  "designation": "СПУРВ.0091",
+  "name": "Башмак зажимной",
+  "revision": "01",
+  "source": "Авторский гражданский учебный образец фрезерованной инструментальной оснастки",
+  "manufacturing_release_allowed": false,
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "density_kg_m3": 7850,
+  "outline": {
+    "length_mm": 100,
+    "width_mm": 50,
+    "thickness_mm": 20,
+    "end_center_xy": [
+      75,
+      25
+    ],
+    "radius_mm": 25
+  },
+  "holes": [
+    {
+      "id": "1",
+      "xy": [
+        12,
+        12
+      ],
+      "diameter_mm": 7,
+      "pm_mm": 0.1,
+      "through": true
+    },
+    {
+      "id": "2",
+      "xy": [
+        15,
+        38
+      ],
+      "diameter_mm": 10,
+      "fit": "H7",
+      "deviation_upper_mm": 0.015,
+      "deviation_lower_mm": 0,
+      "through": true
+    },
+    {
+      "id": "3",
+      "xy": [
+        82,
+        25
+      ],
+      "diameter_mm": 12,
+      "pm_mm": 0.1,
+      "through": true,
+      "counterbore_diameter_mm": 18,
+      "counterbore_depth_mm": 5,
+      "counterbore_pm_mm": 0.1
+    }
+  ],
+  "slot": {
+    "first_center_xy": [
+      38,
+      15
+    ],
+    "angle_deg": 30,
+    "center_spacing_mm": 24,
+    "width_mm": 8,
+    "depth_mm": 6,
+    "ends_radius_mm": 4
+  },
+  "tolerances": {
+    "outer_length_pm": 0.2,
+    "radius_pm": 0.1,
+    "thickness_pm": 0.1,
+    "hole_xy_pm": 0.1,
+    "slot_first_xy_pm": 0.1,
+    "slot_angle_pm_deg": 0.5,
+    "slot_spacing_pm": 0.1,
+    "slot_width_pm": 0.1,
+    "slot_depth_pm": 0.1,
+    "general_linear_pm": 0.2,
+    "general_angle_pm_deg": 0.5
+  },
+  "roughness": {
+    "slot_floor_Ra": 1.6,
+    "back_face_Ra": 3.2,
+    "unmarked_Ra": 6.3,
+    "hole_2_Ra": 1.6
+  },
+  "notes": "Авторские учебные значения. Функциональное сопряжение и сила зажима не проверены, без допуска к выпуску."
+}

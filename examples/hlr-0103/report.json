@@ -1,0 +1,279 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 21,
+    "coaxial_cylinders": [
+      [
+        10.25,
+        32.4,
+        34.6
+      ],
+      [
+        10.0,
+        49.0,
+        66.0
+      ],
+      [
+        12.0,
+        1.5,
+        32.0
+      ],
+      [
+        8.0,
+        65.9999999,
+        83.0000001
+      ]
+    ],
+    "thread_nominal_only": true,
+    "groove_tori": [
+      [
+        10.65,
+        0.4,
+        0.0,
+        0.0,
+        34.6,
+        34.6,
+        35.0
+      ],
+      [
+        10.65,
+        0.4,
+        0.0,
+        0.0,
+        32.4,
+        32.0,
+        32.4
+      ]
+    ],
+    "pin_hole": [
+      2.5,
+      0.0,
+      77.0,
+      -8.000000104076618,
+      8.000000104076612,
+      74.49999990672688,
+      79.5000001
+    ],
+    "hex_planes": 6,
+    "analytical_pin_hole_volume_mm3": 310.2760070206066,
+    "volume_mm3": 34927.203005651536,
+    "OCCT_default_volume_mm3": 34927.23471735441,
+    "analytical_volume_mm3": 34927.20300569821
+  },
+  "pdf": {
+    "stamp_graph9_blank": true,
+    "actual_HLR_and_section_samples": [
+      2044,
+      893,
+      353,
+      308
+    ],
+    "dimension_lines_checked": 11,
+    "unilateral_stacks": [
+      {
+        "nominal": "⌀20h6",
+        "deviation": "(-0,013)",
+        "origin_mm": [
+          273.85,
+          128.886
+        ],
+        "baseline_offset_mm": 0.65,
+        "size_ratio": 0.714
+      },
+      {
+        "nominal": "⌀5",
+        "deviation": "+0,1",
+        "origin_mm": [
+          322.3,
+          68.4
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      }
+    ],
+    "actual_letter_size_ratio": 2,
+    "thread_convention": {
+      "radius_mm": 46.4,
+      "sweep_deg": 269.9998,
+      "fixed_start_deg": 23.0001,
+      "line_mm": 0.22
+    },
+    "pin_hole_true_section_loops": 2,
+    "pin_hole_wall_raster_checked": true
+  },
+  "mutations_rejected": [
+    [
+      "thread_major",
+      "coaxial diameters, nominal thread/groove/steps"
+    ],
+    [
+      "thread_extent",
+      "coaxial diameters, nominal thread/groove/steps"
+    ],
+    [
+      "thread_chamfer",
+      "coaxial diameters, nominal thread/groove/steps"
+    ],
+    [
+      "groove_diameter",
+      "coaxial diameters, nominal thread/groove/steps"
+    ],
+    [
+      "groove_width",
+      "coaxial diameters, nominal thread/groove/steps"
+    ],
+    [
+      "groove_radius",
+      "coaxial diameters, nominal thread/groove/steps"
+    ],
+    [
+      "hex_flats",
+      "envelope"
+    ],
+    [
+      "hex_length",
+      "coaxial diameters, nominal thread/groove/steps"
+    ],
+    [
+      "hex_phase",
+      "envelope"
+    ],
+    [
+      "journal_diameter",
+      "coaxial diameters, nominal thread/groove/steps"
+    ],
+    [
+      "journal_length",
+      "coaxial diameters, nominal thread/groove/steps"
+    ],
+    [
+      "pin_end_diameter",
+      "coaxial diameters, nominal thread/groove/steps"
+    ],
+    [
+      "total_length",
+      "envelope"
+    ],
+    [
+      "pin_chamfer",
+      "coaxial diameters, nominal thread/groove/steps"
+    ],
+    [
+      "pin_hole_diameter",
+      "pin hole position, diameter and through condition"
+    ],
+    [
+      "pin_hole_position",
+      "pin hole position, diameter and through condition"
+    ],
+    [
+      "pin_hole_axis",
+      "pin bore axis"
+    ],
+    [
+      "pin_hole_offset",
+      "pin hole position, diameter and through condition"
+    ],
+    [
+      "pin_hole_blind",
+      "faces"
+    ],
+    [
+      "wrong_hatch",
+      "through hole empty section hatched"
+    ],
+    [
+      "missing_thread",
+      "thread graphic minor line and chamfer crossing"
+    ],
+    [
+      "wrong_thread_offset",
+      "thread graphic minor line and chamfer crossing"
+    ],
+    [
+      "full_thread_arc",
+      "fixed profile arc signed extent"
+    ],
+    [
+      "show_end_chamfer",
+      "physical bevel circle wrongly visible in thread end view"
+    ],
+    [
+      "wrong_journal_length",
+      "('addressed size', (272, 47, 289, 54), '18±0,1', '17±0,1')"
+    ],
+    [
+      "wrong_thread",
+      "('addressed size', (28, 119, 35, 141), 'M24×1,5-6g', 'M24×2-6g')"
+    ],
+    [
+      "wrong_groove_dim",
+      "('addressed size', (177, 118, 184, 142), '⌀21,5±0,05', '⌀20,5±0,05')"
+    ],
+    [
+      "wrong_fit_limit",
+      "('addressed size', (268, 118, 276, 142), '⌀20h6(-0,016)', '⌀20h6(-0,013)')"
+    ],
+    [
+      "wrong_datum",
+      "radial runout datum"
+    ],
+    [
+      "wrong_hole_tol",
+      "('addressed size', (314, 65, 329, 73), '⌀5+0,2', '⌀5+0,1')"
+    ],
+    [
+      "wrong_hole_offset",
+      "('addressed size', (365, 208, 379, 216), '8±0,1', '7±0,1')"
+    ],
+    [
+      "wrong_cut_direction",
+      "('arrow', (358, 88), (-1, 0))"
+    ],
+    [
+      "small_label",
+      "actual letter size ratio"
+    ],
+    [
+      "wrong_groove_width",
+      "('addressed size', (167, 226, 183, 234), '4±0,05', '3±0,05')"
+    ],
+    [
+      "wrong_fillet_dim",
+      "('addressed size', (95, 288, 129, 296), '2скр.R0,6±0,05', '2скр.R0,4±0,05')"
+    ],
+    [
+      "pin hole wall mask",
+      "raster HLR and section"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "thread_major": 363.1131328854899,
+    "thread_extent": 100.5309649160481,
+    "thread_chamfer": -34.74915633947967,
+    "groove_diameter": 29.257972124541993,
+    "groove_width": 38.70049450285296,
+    "groove_radius": 2.52451147143438,
+    "hex_flats": 219.32959376437066,
+    "hex_length": 231.3443734320972,
+    "hex_phase": 1.928128767758608e-09,
+    "journal_diameter": 161.42288452501816,
+    "journal_length": 45.23893421354296,
+    "pin_end_diameter": 174.63832918190747,
+    "total_length": 80.42477193466038,
+    "pin_chamfer": -16.08809597708023,
+    "pin_hole_diameter": -37.803006631591415,
+    "pin_hole_position": 9.968061931431293e-10,
+    "pin_hole_axis": -7.791823009029031e-08,
+    "pin_hole_offset": 0.40832358560874127,
+    "pin_hole_blind": 56.96323311076412
+  },
+  "deterministic_pdf": true,
+  "STEP_same_except_FILE_NAME_time": true,
+  "sha256": {
+    "SPURV-0103.step": "8303e679e9facbb374c276423b9d53fabfbb141e5a6b6bab1f90d430a45ead99",
+    "SPURV-0103.pdf": "73fa07ac311787c6d31f0be955481f42b71955ea0e6f716b908b9b119bc70851",
+    "requirements.json": "57fdf11cb806af10943f8027b5433427e118feade3b0b518ca4026a9a3161797"
+  }
+}

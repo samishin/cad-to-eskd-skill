@@ -1,0 +1,18 @@
+{
+ "designation":"СПУРВ.0085","drawing_designation":"СПУРВ.0085 СБ","revision":"01",
+ "source":"Авторский учебный узел регулируемой винтовой опоры общей станочной оснастки",
+ "manufacturing_release_allowed":false,
+ "assembly_state":"nominal",
+ "parts":[
+ {"position":1,"designation":"СПУРВ.0085.001","name":"Корпус","quantity":1,"section":"Детали"},
+ {"position":2,"designation":"СПУРВ.0085.002","name":"Винт","quantity":1,"section":"Детали"},
+ {"position":3,"designation":"СПУРВ.0085.003","name":"Контргайка","quantity":1,"section":"Детали"},
+ {"position":4,"designation":"СПУРВ.0085.004","name":"Пята","quantity":1,"section":"Детали"}
+ ],
+ "body":{"flange_xyz":[10,60,50],"boss_x":[10,35],"boss_dia":34,"blind_bore_x":[3,35],"bore_dia":16,"mount_yz":[[8,25],[52,25]],"mount_dia":7},
+ "screw":{"thread_envelope_x":[15,57],"dia":16,"hex_x":[57,64],"hex_af":22,"journal_x":[64,71],"journal_dia":10},
+ "locknut":{"hex_x":[35,43],"hex_af":27,"bore_dia":16},
+ "foot":{"x":[64,79],"dia":30,"blind_socket_x":[64,71],"socket_dia":10},
+ "mounting_tolerance":{"hole_diameter_pm":0.1,"hole_spacing_pm":0.2,"edge_offset_pm":0.1},
+ "notes":"Резьбовые поверхности представлены номинальными цилиндрами; профиль, шаг и посадки не разработаны. Положение условное; не проверены фиксация пяты, ход, прочность, нагрузки и работоспособность. Материал и масса не назначены. Деталировки не входят в комплект."
+}

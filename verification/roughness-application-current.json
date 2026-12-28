@@ -1,0 +1,144 @@
+{
+  "scope": "selected synthetic final PDF and explicit surface-authority contract, not full ESKD or production",
+  "positive": [
+    {
+      "case": "all_same",
+      "state": "selected_address_checks_passed",
+      "pdf_sha256": "c948c8ecba221954cfb6df1b0aaef06cb54312e7f0a095c027c415232323c4c6",
+      "byte_exact_repeat": true
+    },
+    {
+      "case": "local_thread_and_general",
+      "state": "selected_address_checks_passed",
+      "pdf_sha256": "4f6e9865336d429074cade5333ef31cab769bd8bc69b89ba1b3420608e9381ab",
+      "byte_exact_repeat": true
+    },
+    {
+      "case": "unnormalized_residue",
+      "state": "selected_address_checks_passed",
+      "pdf_sha256": "f95e346c7561b33beebc543b218131c2f797db308f54a528c4063ee1a71b5a55",
+      "byte_exact_repeat": true
+    },
+    {
+      "case": "unknown_thread",
+      "state": "requires_author_input",
+      "pdf_sha256": "ea2905c3988f1df7783d3cfd26b4e44a1cccaaa5dc93e377260d23056ef4359c",
+      "byte_exact_repeat": true
+    },
+    {
+      "case": "same_ra_local_thread_only",
+      "state": "selected_address_checks_passed",
+      "pdf_sha256": "c5c72183d6ae4a22fa7f55eaaac5d87244161c4d42a4fa078df1d2b4422333df",
+      "byte_exact_repeat": true
+    },
+    {
+      "case": "thread_shared_shelf",
+      "state": "selected_address_checks_passed",
+      "pdf_sha256": "7b429d69dc0bec68a0478b351c95c177699bff66fbc73e5cc605bd1a44ee4220",
+      "byte_exact_repeat": true
+    }
+  ],
+  "negative_rejected": [
+    {
+      "case": "wrong_address_same_ra",
+      "reason": "RA_APPLICATION: missing or duplicate addressed physical stroke"
+    },
+    {
+      "case": "descoped_shared_thread_shelf",
+      "reason": "RA_APPLICATION: missing or duplicate addressed physical stroke"
+    },
+    {
+      "case": "missing_local",
+      "reason": "RA_APPLICATION: missing or duplicate addressed physical stroke"
+    },
+    {
+      "case": "mutated_ra",
+      "reason": "RA_APPLICATION: wrong, missing or duplicated Ra text at actual symbol"
+    },
+    {
+      "case": "wrong_stroke",
+      "reason": "RA_APPLICATION: missing or duplicate addressed physical stroke"
+    },
+    {
+      "case": "same_Ra_wrong_thread_dimension",
+      "reason": "RA_APPLICATION: thread dimension text absent or ambiguous in its addressed zone"
+    },
+    {
+      "case": "missing_general",
+      "reason": "RA_APPLICATION: missing or duplicate addressed physical stroke"
+    },
+    {
+      "case": "missing_bracket",
+      "reason": "RA_APPLICATION: missing or duplicate addressed physical stroke"
+    },
+    {
+      "case": "extra_general_on_unnormalized",
+      "reason": "RA_APPLICATION: additional or missing Ra labels"
+    },
+    {
+      "case": "extra_general_on_unknown",
+      "reason": "RA_APPLICATION: additional or missing Ra labels"
+    },
+    {
+      "case": "extraneous_Ra",
+      "reason": "RA_APPLICATION: additional or missing Ra labels"
+    },
+    {
+      "case": "unsupported_Rz",
+      "reason": "RA_APPLICATION: unsupported roughness parameter or look-alike symbol in selected template"
+    },
+    {
+      "case": "masked_local",
+      "reason": "RA_APPLICATION: addressed stroke occluded"
+    },
+    {
+      "case": "general_with_unnormalized",
+      "reason": "RA_APPLICATION: general sign forbidden with unnormalised surface or blocked by unknown authority"
+    },
+    {
+      "case": "general_with_unknown",
+      "reason": "RA_APPLICATION: general sign forbidden with unnormalised surface or blocked by unknown authority"
+    },
+    {
+      "case": "missing_surface",
+      "reason": "RA_APPLICATION: surface coverage incomplete or extra"
+    },
+    {
+      "case": "wrong_residue_coverage",
+      "reason": "RA_APPLICATION: general sign must cover exactly remaining surfaces"
+    },
+    {
+      "case": "wrong_numeric_general",
+      "reason": "RA_APPLICATION: general Ra differs from confirmed residual surfaces"
+    },
+    {
+      "case": "unknown_local",
+      "reason": "RA_APPLICATION: local Ra on unassigned surface"
+    },
+    {
+      "case": "wrong_role",
+      "reason": "RA_APPLICATION: wrong smooth/thread indication role"
+    },
+    {
+      "case": "wrong_surface_ID",
+      "reason": "RA_APPLICATION: unknown or duplicate local surface"
+    },
+    {
+      "case": "wrong_locale_value",
+      "reason": "RA_APPLICATION: Ra must be an explicit decimal string"
+    },
+    {
+      "case": "duplicate_local",
+      "reason": "RA_APPLICATION: unknown or duplicate local surface"
+    },
+    {
+      "case": "unsupported_edition",
+      "reason": "RA_APPLICATION: unsupported edition/format"
+    },
+    {
+      "case": "missing_assigned_mark",
+      "reason": "RA_APPLICATION: confirmed surface missing its Ra indication"
+    }
+  ],
+  "manufacturing_release_allowed": false
+}

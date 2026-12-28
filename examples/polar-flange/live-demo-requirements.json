@@ -1,0 +1,43 @@
+{
+  "designation": "СПУРВ.0021",
+  "revision": "01",
+  "step_sha256": "1b1c643af071e32ab8e6963bef759146bf354c5c29c466e45686d75a38878755",
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "source": "Авторское учебное задание",
+  "title": "Фланец индексируемый",
+  "orientation": "positive_Z_pin_plus_X_CCW",
+  "deviations": {
+    "outer": "±0,20",
+    "thickness": "±0,10",
+    "bore": "+0,05",
+    "pin_diameter": "+0,08",
+    "pin_radius": "±0,10",
+    "G1_diameter": "+0,15",
+    "G1_pcd": "±0,15",
+    "G1_phase": "±0,25",
+    "G2_diameter": "+0,12",
+    "G2_pcd": "±0,15",
+    "G2_phase": "±0,25"
+  },
+  "roughness": {
+    "bore": "1,6",
+    "pin": "6,3",
+    "G1": "6,3",
+    "G2": "6,3",
+    "general": "6,3"
+  },
+  "group_nominals": {
+    "G1": {
+      "count": 6,
+      "diameter_mm": 8,
+      "pcd_mm": 100,
+      "phase_deg": 12
+    },
+    "G2": {
+      "count": 4,
+      "diameter_mm": 6,
+      "pcd_mm": 64,
+      "phase_deg": -18
+    }
+  }
+}

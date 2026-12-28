@@ -1,0 +1,11 @@
+{
+ "designation":"СПУРВ.0071","revision":"01","source":"Авторское учебное задание: наклонная измерительная опора для гражданского контрольного приспособления",
+ "manufacturing_release_allowed":false,"material":"Сталь 45 ГОСТ 1050-2013","density_kg_m3":7850,
+ "base":[100,70,12],
+ "wedge":{"x":[20,80],"y":[10,60],"low_top_z":26,"angle_deg":30},
+ "seat":{"offset_along_plane":35,"offset_from_wedge_front":25,"diameter":16,"fit":"H7","limits_mm":[0.018,0],"depth_from_top":18,"counterbore":26,"counterbore_depth":3,"chamfer":1,"Ra":1.6},
+ "mounts":{"centers":[[10,35],[90,35]],"diameter":9,"upper_deviation":0.15},
+ "cross_bore":{"center_xz":[30,21],"diameter":8,"upper_deviation":0.1},
+ "requirements":{"linear_general_pm":0.2,"angle_general_pm_deg":1,"base_height_pm":0.1,"wedge_height_pm":0.1,"wedge_offset_pm":0.1,"angle_deviation_minutes":15,"seat_position_pm":0.1,"seat_counterbore_upper":0.2,"seat_depth_pm":0.1,"chamfer_pm":0.1,"mount_position_pm":0.1,"cross_position_pm":0.1,"slope_Ra":3.2,"general_Ra":6.3,"bottom_datum":"А","left_end_perpendicularity":0.05},
+ "notes":"Глухое гнездо с плоским дном. Размеры глубин от наклонной поверхности; оси гнезда перпендикулярно ей. Учебное задание. Не для производства."
+}

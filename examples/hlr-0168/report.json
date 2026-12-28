@@ -1,0 +1,411 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 24,
+    "bends": [
+      [
+        3.0,
+        28.0,
+        5.5,
+        45.0,
+        100.0,
+        235.61944901909993
+      ],
+      [
+        5.5,
+        28.0,
+        5.5,
+        45.0,
+        100.0,
+        431.9689898683499
+      ],
+      [
+        7.5,
+        59.466251762801,
+        22.117009357884,
+        45.0,
+        100.0,
+        589.0486225477501
+      ],
+      [
+        5.0,
+        59.466251762801,
+        22.117009357884,
+        44.99999999999191,
+        100.0,
+        392.6990816984998
+      ]
+    ],
+    "normal_pad_holes": [
+      [
+        3.0,
+        18.0,
+        13.0,
+        4.440892098500626e-16,
+        2.5,
+        47.12388980384999
+      ],
+      [
+        4.0,
+        76.0,
+        70.466251762801,
+        27.117009357884,
+        29.617009357884,
+        62.8318530718
+      ]
+    ],
+    "normal_web_slot_caps": [
+      [
+        2.5,
+        46.5,
+        23.999999999999808,
+        19.63495408494453
+      ],
+      [
+        2.5,
+        57.5,
+        23.999999999999808,
+        19.63495408493897
+      ]
+    ],
+    "open_notch_planes": [
+      [
+        10.000000000000036,
+        30.00000000000223
+      ],
+      [
+        18.000000000000206,
+        30.000000000002228
+      ]
+    ],
+    "bend_wall_stations": 30,
+    "web_wall_stations": 12,
+    "pad_stations": 12,
+    "volume_mm3": 22438.73325285284,
+    "independent_formula_mm3": 22438.7332528566,
+    "default_volume_mm3": 22438.733252852624,
+    "occt_relative_error_estimate": 8.235838614659635e-16,
+    "section_loops": [
+      2,
+      2
+    ]
+  },
+  "pdf": {
+    "true_HLR_samples": [
+      1376,
+      1585,
+      608,
+      530,
+      1109,
+      544,
+      530
+    ],
+    "leader_addresses": 7,
+    "sweep_arcs": [
+      44.99986056105744,
+      44.99969850622048
+    ],
+    "table_cells": 25,
+    "actual_heading_outline_heights_mm": [
+      [
+        "А-А",
+        7.01390740348854
+      ],
+      [
+        "Б-Б",
+        6.9768213101455725
+      ],
+      [
+        "А",
+        7.01390740348854
+      ],
+      [
+        "А",
+        7.01390740348854
+      ],
+      [
+        "Б",
+        6.9768213101455725
+      ],
+      [
+        "Б",
+        6.9768213101455725
+      ],
+      [
+        "Г",
+        7.004635880152798
+      ],
+      [
+        "Г",
+        7.004635880152798
+      ]
+    ],
+    "dimension_cap_mm": 3.5,
+    "centre_crosses": 3,
+    "bend_arc_station_count": 40,
+    "max_paper_curve_deviation_mm": 0.0011345797454396583,
+    "roughness_witness": {
+      "result": "pass",
+      "main_scale": 1.5,
+      "bracket_scale": 1,
+      "parameter": "Ra 6,3"
+    },
+    "stamp": {
+      "format": "А2",
+      "page_mm": [
+        594.0,
+        420.0
+      ],
+      "frame_margins_mm": [
+        20,
+        5,
+        5,
+        5
+      ],
+      "form1_mm": [
+        185,
+        55
+      ],
+      "fields_checked": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "6",
+        "8",
+        "10",
+        "35"
+      ],
+      "approval_checked": false,
+      "mass": {
+        "source": "calculated",
+        "display": "0,176",
+        "mass_kg": "0.176144056036050",
+        "approval_checked": false
+      }
+    }
+  },
+  "mutations_rejected": [
+    [
+      "STEP:length",
+      "formed profile extents"
+    ],
+    [
+      "STEP:thickness",
+      "formed profile extents"
+    ],
+    [
+      "STEP:low_pad",
+      "formed profile extents"
+    ],
+    [
+      "STEP:web",
+      "formed profile extents"
+    ],
+    [
+      "STEP:high_pad",
+      "formed profile extents"
+    ],
+    [
+      "STEP:r1",
+      "formed profile extents"
+    ],
+    [
+      "STEP:r2",
+      "formed profile extents"
+    ],
+    [
+      "STEP:a1",
+      "formed profile extents"
+    ],
+    [
+      "STEP:a2",
+      "formed profile extents"
+    ],
+    [
+      "STEP:low_hole_x",
+      "normal pad holes, diameters/addresses"
+    ],
+    [
+      "STEP:low_hole_u",
+      "normal pad holes, diameters/addresses"
+    ],
+    [
+      "STEP:low_hole_diameter",
+      "normal pad holes, diameters/addresses"
+    ],
+    [
+      "STEP:high_hole_x",
+      "normal pad holes, diameters/addresses"
+    ],
+    [
+      "STEP:high_hole_u",
+      "normal pad holes, diameters/addresses"
+    ],
+    [
+      "STEP:high_hole_diameter",
+      "normal pad holes, diameters/addresses"
+    ],
+    [
+      "STEP:web_slot_x",
+      "true oblique slot cap addresses"
+    ],
+    [
+      "STEP:web_slot_s",
+      "true oblique slot cap addresses"
+    ],
+    [
+      "STEP:web_slot_length",
+      "true oblique slot cap addresses"
+    ],
+    [
+      "STEP:web_slot_width",
+      "true oblique slot cap addresses"
+    ],
+    [
+      "STEP:web_notch_length",
+      "sloped straight wall real two faces"
+    ],
+    [
+      "STEP:web_notch_s",
+      "notch true side planes at s10 and18"
+    ],
+    [
+      "STEP:web_notch_width",
+      "sloped straight wall real two faces"
+    ],
+    [
+      "STEP:web_notch_start_x",
+      "notch true side planes at s10 and18"
+    ],
+    [
+      "PDF:small_A",
+      "('physical nominal size', 'А-А', 5.000000651615361, 7)"
+    ],
+    [
+      "PDF:wrong_B",
+      "('text address', 'Б-Б', 435, 181, [])"
+    ],
+    [
+      "PDF:length_dim",
+      "('text address', '100±0,2', 145, 27, [])"
+    ],
+    [
+      "PDF:swap_flat",
+      "('text address', '1', 106, 270, [])"
+    ],
+    [
+      "PDF:ra",
+      "('text address', 'Ra 3,2', 120, 298, [])"
+    ],
+    [
+      "PDF:reverse_cut",
+      "('text address', 'А', 161, 144, [])"
+    ],
+    [
+      "PDF:swap_web",
+      "('text address', '3', 351, 334, [])"
+    ],
+    [
+      "PDF:low",
+      "('text address', '28±0,2', 383, 156, [])"
+    ],
+    [
+      "PDF:high",
+      "('text address', '22±0,2', 495.9325035256027, 66, [])"
+    ],
+    [
+      "PDF:r1",
+      "('text address', 'R3±0,1', 389.61905390607444, 116.4990754074136, [])"
+    ],
+    [
+      "PDF:r2",
+      "('text address', 'R5±0,1', 501.0444330527324, 114.6804484583786, [])"
+    ],
+    [
+      "PDF:a1",
+      "('text address', '45°±0,5°', 436, 155, [])"
+    ],
+    [
+      "PDF:a2",
+      "('text address', '45°±0,5°', 451, 75, [])"
+    ],
+    [
+      "PDF:web",
+      "('text address', '34±0,2', 424.71787155501903, 204.6346104343338, [])"
+    ],
+    [
+      "PDF:thickness",
+      "('text address', '2,5±0,1', 522.4662517628013, 180.76598128423225, [])"
+    ],
+    [
+      "PDF:general_unscaled",
+      "roughness short leg"
+    ],
+    [
+      "PDF:bracket_oversized",
+      "roughness short leg"
+    ],
+    [
+      "PDF:slot_size",
+      "('text address', '16×5±0,1', 176.5, 382, [])"
+    ],
+    [
+      "PDF:notch_s",
+      "('text address', '14', 129.5, 392, [])"
+    ],
+    [
+      "PDF:omit_hatch",
+      "low pad hatch missing"
+    ],
+    [
+      "PDF:masked_table",
+      "missing visible label"
+    ],
+    [
+      "PDF:fake_org",
+      "graph9 empty"
+    ],
+    [
+      "PDF:fake_divider",
+      "graph9 extra divider"
+    ],
+    [
+      "PDF:masked_slot",
+      "raster contour"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "length": 230.6167017931548,
+    "thickness": 2758.621436072157,
+    "low_pad": 250.00000000399086,
+    "web": 250.00000000397995,
+    "high_pad": 250.0000000039763,
+    "r1": 196.3495408533381,
+    "r2": 196.3495408533454,
+    "a1": 92.72061651616968,
+    "a2": -136.35384780807362,
+    "low_hole_x": 3.969034878537059e-09,
+    "low_hole_u": 3.969034878537059e-09,
+    "low_hole_diameter": -25.525440306439123,
+    "high_hole_x": 3.969034878537059e-09,
+    "high_hole_u": 3.969034878537059e-09,
+    "high_hole_diameter": -33.379421940426255,
+    "web_slot_x": 3.976310836151242e-09,
+    "web_slot_s": 3.976310836151242e-09,
+    "web_slot_length": -24.999999996027327,
+    "web_slot_width": -34.09844948945829,
+    "web_notch_length": -19.999999996030965,
+    "web_notch_s": 3.965396899729967e-09,
+    "web_notch_width": -29.999999996027327,
+    "web_notch_start_x": 3.969034878537059e-09
+  },
+  "pdf_byte_identical": true,
+  "step_semantically_rechecked": true,
+  "sha256": {
+    "SPURV-0168.step": "b1b2dd91251b9e097d04a744486b877437b18ef7afc170d209ad0794bcb6e3c1",
+    "SPURV-0168.pdf": "015389e88e0d1bba206a996c30222feea258715f16d41864e3510a0562f398df",
+    "requirements.json": "519f4fa898e137ac46f5a7dd3d2a38c20ac6801c29fd565b47d376ded91daa26"
+  }
+}

@@ -1,0 +1,11 @@
+{
+ "designation":"СПУРВ.0107","revision":"01","material":"Сталь 45 ГОСТ 1050-2013","density_kg_m3":7850,
+ "purpose":"Учебная гражданская клиновая установочная опора измерительного стенда, без расчёта нагрузок.",
+ "base":{"length":96,"width":60,"left_height":20,"right_height":60},
+ "normal_frame":{"origin":[0,0,20],"u":[0.9230769230769231,0,0.38461538461538464],"v":[0,1,0],"n":[-0.38461538461538464,0,0.9230769230769231]},
+ "holes":[{"id":"1","u":26,"v":14,"diameter":10,"depth":12,"fit":"H7","upper":0.015,"ra":1.6,"blind":true},{"id":"2","u":71.5,"v":42,"diameter":8,"fit":"H7","upper":0.015,"ra":1.6,"blind":false}],
+ "window":{"x_min":38,"x_max":54,"y_min":23,"y_max":37,"through":true},
+ "understep":{"x_min":68,"x_max":96,"y_min":0,"y_max":32,"depth":6},
+ "requirements":{"linear_pm":0.2,"angle_pm_deg":1,"position_pm":0.1,"height_pm":0.1,"base_Ra":1.6,"incline_Ra":3.2,"step_Ra":3.2,"general_Ra":6.3,"bottom_flatness":0.04},
+ "manufacturing_release_allowed":false
+}

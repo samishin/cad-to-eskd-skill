@@ -1,0 +1,10 @@
+{
+  "designation":"СПУРВ.0092","revision":"01","material":"Сталь 45 ГОСТ 1050-2013","density_kg_m3":7850,
+  "purpose":"Учебная гражданская крышка фрезерованного редуктора; требования заданы автором учебной задачи, не восстановлены из STEP.",
+  "outer":[110,74,16],"pocket":{"x":[14,96],"y":[14,60],"depth":10,"corner_radius":4},
+  "ribs":[{"id":"Р1","x":[14,96],"y":[32,39],"z":[6,12],"width_pm":0.1},{"id":"Р2","x":[58,66],"y":[43,60],"z":[6,10],"width_pm":0.1}],
+  "holes":[{"id":"1","x":7,"y":8,"diameter":6,"upper":0.15,"counterbore":10,"cb_depth":3,"cb_upper":0.2},{"id":"2","x":7,"y":64,"diameter":6,"upper":0.15},{"id":"3","x":103,"y":20,"diameter":6,"upper":0.15},{"id":"4","x":103,"y":64,"diameter":8,"fit":"H7","upper":0.015}],
+  "chamfer":{"hole":"4","side":"top","width":0.6,"angle":45,"pm":0.1},
+  "general":{"linear_pm":0.2,"angle_pm_deg":1,"position_pm":0.1,"floor_Ra":3.2,"datum_bottom_Ra":1.6,"hole4_Ra":1.6,"general_Ra":6.3,"bottom_datum":"А","parallelism":0.05},
+  "manufacturing_release_allowed":false
+}

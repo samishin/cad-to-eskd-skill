@@ -1,0 +1,12 @@
+{
+ "designation":"СПУРВ.0122","revision":"01","material":"Сталь 45 ГОСТ 1050-2013","density_kg_m3":7850,
+ "purpose":"Учебный гражданский ролик направляющей с двумя различными цилиндрическими дорожками и четырьмя радиусными переходами. Не рассчитаны нагрузки, ресурс, скорость и условия эксплуатации.",
+ "length":70,"track1":{"diameter":48,"fit":"h6","lower":-0.016,"end_tangent_x":25,"chamfer":1,"ra":0.8},
+ "neck":{"diameter":36,"flat_length":10,"ra":3.2},
+ "track2":{"diameter":42,"fit":"h7","lower":-0.025,"chamfer":1.5,"ra":1.6},
+ "radii":[2,2,1.5,1],
+ "bore":{"diameter":16,"fit":"H7","upper":0.018,"ra":0.8},
+ "counterbores":[{"side":"left","diameter":28,"depth":12,"ra":1.6},{"side":"right","diameter":22,"depth":8,"ra":3.2}],
+ "requirements":{"linear_pm":0.2,"angle_pm_deg":1,"diameter_pm":0.1,"length_pm":0.1,"radius_pm":0.2,"chamfer_pm":0.1,"general_Ra":6.3},
+ "manufacturing_release_allowed":false
+}

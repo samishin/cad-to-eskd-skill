@@ -1,0 +1,451 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 35,
+    "bends": [
+      [
+        6.0,
+        3.774758283726e-15,
+        24.0,
+        0.0,
+        120.0,
+        -6.0,
+        2.987397750310557e-16,
+        24.0,
+        30.0
+      ],
+      [
+        6.0,
+        60.0,
+        24.0,
+        0.0,
+        120.0,
+        60.0,
+        65.196152422707,
+        26.99999999999984,
+        30.0
+      ],
+      [
+        4.0,
+        60.0,
+        24.0,
+        0.0,
+        120.0,
+        60.0,
+        63.464101615138,
+        26.0,
+        28.0
+      ],
+      [
+        4.0,
+        -1.221245327088e-15,
+        24.0,
+        0.0,
+        120.0,
+        -4.000000000000001,
+        -1.972152263053e-31,
+        24.0,
+        28.0
+      ]
+    ],
+    "vertical_slot_cylinders": [
+      [
+        4.0,
+        37.0,
+        30.0,
+        28.0,
+        30.0,
+        33.0,
+        37.0
+      ],
+      [
+        4.0,
+        51.0,
+        30.0,
+        28.0,
+        30.0,
+        51.0,
+        55.0
+      ],
+      [
+        6.0,
+        132.0,
+        30.0,
+        28.0,
+        30.0,
+        132.0,
+        138.0
+      ],
+      [
+        3.0,
+        132.0,
+        30.0,
+        28.0,
+        30.0,
+        129.0,
+        135.0
+      ]
+    ],
+    "side_slot_cylinders": [
+      [
+        3.0,
+        95.0,
+        16.0,
+        -6.0,
+        -4.0,
+        95.0,
+        98.0
+      ],
+      [
+        3.0,
+        85.0,
+        16.0,
+        -6.0,
+        -4.0,
+        82.0,
+        85.0
+      ],
+      [
+        3.0,
+        25.0,
+        16.0,
+        -6.0,
+        -4.0,
+        22.0,
+        25.0
+      ],
+      [
+        3.0,
+        35.0,
+        16.0,
+        -6.0,
+        -4.0,
+        35.0,
+        38.0
+      ]
+    ],
+    "inclined_slot_cylinders": [
+      [
+        2.5,
+        68.5,
+        9.999999999999508,
+        4.000000000000362,
+        6.000000000000559,
+        66.0,
+        68.5
+      ],
+      [
+        2.5,
+        81.5,
+        9.999999999999508,
+        4.000000000000362,
+        6.000000000000559,
+        81.5,
+        84.0
+      ]
+    ],
+    "included_angles_deg": [
+      89.99999999999999,
+      120.00000000001256
+    ],
+    "plane_addresses_checked": 11,
+    "void_probes": [
+      [
+        44,
+        30,
+        29
+      ],
+      [
+        30,
+        -5,
+        16
+      ],
+      [
+        90,
+        -5,
+        16
+      ],
+      [
+        75,
+        69.3301270189222,
+        17.839745962155614
+      ],
+      [
+        132,
+        30,
+        29
+      ]
+    ],
+    "solid_probes": [
+      [
+        44,
+        36,
+        29
+      ],
+      [
+        30,
+        -5,
+        12
+      ],
+      [
+        90,
+        -5,
+        20
+      ],
+      [
+        75,
+        71.3301270189222,
+        14.37564434701786
+      ],
+      [
+        132,
+        34,
+        29
+      ],
+      [
+        10,
+        30,
+        29
+      ]
+    ],
+    "volume_mm3": 25679.24311274932,
+    "formula_mm3": 25679.24311274043,
+    "section_edges": [
+      12,
+      16
+    ],
+    "full_section_edges": [
+      12,
+      18
+    ],
+    "A_note": "empty cross section has same visible geometry as removed section; B full projection has extra visible edges"
+  },
+  "pdf": {
+    "true_HLR_samples": [
+      1261,
+      1960,
+      634,
+      680,
+      1175
+    ],
+    "smooth_HLR_samples": [
+      305,
+      908,
+      0,
+      0,
+      456
+    ],
+    "linear_dims": 7,
+    "true_angle_dimensions": 2,
+    "leader_addresses": 7,
+    "centre_crosses": 5,
+    "table_cells": 25,
+    "section_and_aux_cap_height_mm": [
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927
+    ],
+    "dim_cap_height_mm": 3.5000000592424634,
+    "stamp": {
+      "format": "А2",
+      "page_mm": [
+        594.0,
+        420.0
+      ],
+      "frame_margins_mm": [
+        20,
+        5,
+        5,
+        5
+      ],
+      "form1_mm": [
+        185,
+        55
+      ],
+      "fields_checked": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "6",
+        "8",
+        "10",
+        "35"
+      ],
+      "approval_checked": false,
+      "mass": {
+        "source": "calculated",
+        "display": "0,202",
+        "mass_kg": "0.201582058437050",
+        "approval_checked": false
+      }
+    }
+  },
+  "mutations_rejected": [
+    [
+      "STEP:thickness",
+      "bounds including bent flange and lug"
+    ],
+    [
+      "STEP:right_angle",
+      "bounds including bent flange and lug"
+    ],
+    [
+      "STEP:radius",
+      "bounds including bent flange and lug"
+    ],
+    [
+      "STEP:left_length",
+      "bounds including bent flange and lug"
+    ],
+    [
+      "STEP:right_length",
+      "bounds including bent flange and lug"
+    ],
+    [
+      "STEP:base_slot_x",
+      "base slot/lug address and width"
+    ],
+    [
+      "STEP:base_slot_y",
+      "base slot/lug address and width"
+    ],
+    [
+      "STEP:left_slot_shift",
+      "left slot addresses and width"
+    ],
+    [
+      "STEP:left_slot_width",
+      "left slot addresses and width"
+    ],
+    [
+      "STEP:right_slot_s",
+      "angled slot true-plane address, width or sheet thickness"
+    ],
+    [
+      "STEP:right_slot_length",
+      "angled slot true-plane address, width or sheet thickness"
+    ],
+    [
+      "STEP:lug_shift",
+      "base slot/lug address and width"
+    ],
+    [
+      "STEP:lug_hole_shift",
+      "base slot/lug address and width"
+    ],
+    [
+      "STEP:lug_hole_dia",
+      "base slot/lug address and width"
+    ],
+    [
+      "PDF:removed_B",
+      "('true projected edge missing', 3)"
+    ],
+    [
+      "PDF:caption",
+      "['Б-Б']"
+    ],
+    [
+      "PDF:small_section",
+      "section/view letters actual 2× cap height"
+    ],
+    [
+      "PDF:wrong_slot_address",
+      "left slot addresses"
+    ],
+    [
+      "PDF:wrong_ra",
+      "slot roughness addressed"
+    ],
+    [
+      "PDF:reverse_cut",
+      "('arrow', (60, 142), (-1, 0))"
+    ],
+    [
+      "PDF:wrong_thickness",
+      "('addressed size or angle', '2±0,1', '3±0,1')"
+    ],
+    [
+      "PDF:wrong_angle",
+      "['120°±1°']"
+    ],
+    [
+      "PDF:right_dim",
+      "('addressed size or angle', '20±0,2', '21±0,2')"
+    ],
+    [
+      "PDF:slot_s",
+      "('aperture address table', 3, 2, 's=11')"
+    ],
+    [
+      "PDF:slot_width",
+      "('aperture address table', 3, 3, '18×6')"
+    ],
+    [
+      "PDF:wrong_lug_size",
+      "['18±0,1']"
+    ],
+    [
+      "PDF:wrong_radius",
+      "['2×R4±0,1']"
+    ],
+    [
+      "PDF:wrong_aux_direction",
+      "('arrow', (533, 196), (-0.8660254037844386, 0.5000000000000001))"
+    ],
+    [
+      "PDF:wrong_aux_scale",
+      "('true projected edge missing', 4)"
+    ],
+    [
+      "PDF:masked_table_address",
+      "('text masked', 's=10', (123.3, 370.3, 206.7, 377.7))"
+    ],
+    [
+      "PDF:masked_hatch",
+      "('sheet hatch missing', 410, 66)"
+    ],
+    [
+      "PDF:fake_org",
+      "graph9 blank"
+    ],
+    [
+      "PDF:fake_divider",
+      "graph9 extra divider"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "thickness": 2637.039349644103,
+    "right_angle": 104.71975511077835,
+    "radius": 251.32741227820952,
+    "left_length": 239.99999999110878,
+    "right_length": 239.99999999111606,
+    "base_slot_x": -8.894858183339238e-09,
+    "base_slot_y": -8.905772119760513e-09,
+    "left_slot_shift": -8.89849616214633e-09,
+    "left_slot_width": -52.84070450557556,
+    "right_slot_s": -8.931237971410155e-09,
+    "right_slot_length": -10.000000008898496,
+    "lug_shift": -8.891220204532146e-09,
+    "lug_hole_shift": -8.89849616214633e-09,
+    "lug_hole_dia": -20.42035225724976
+  },
+  "reproducibility": {
+    "pdf_byte_identical": true,
+    "step_byte_identical": false,
+    "step_semantically_rechecked": true,
+    "regenerated_step_sha256": "d9ee0f743255668eb2155da1d08a2e6fae2457a16d5dc4a6361cb166ce1a3232"
+  },
+  "sha256": {
+    "SPURV-0094.step": "bddd5a4de19eb1841b0e30f0b5349231aa42e5f4fbd45be18e51cf6b39fedc6b",
+    "SPURV-0094.pdf": "d677df083a95f20eaab4197e02fda17225ddce92f113d41edeb2dbdab6a159a0",
+    "requirements.json": "ab557ff507c77cb900f7af486bf5c91214121f38dbdb1692c9a078a783e39b1b"
+  }
+}

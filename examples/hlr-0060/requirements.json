@@ -1,0 +1,14 @@
+{
+  "designation":"СПУРВ.0060",
+  "revision":"01",
+  "source":"Авторское учебное задание, не утверждённые требования изделия",
+  "manufacturing_release_allowed":false,
+  "axis":"Z",
+  "index_flat":{"normal":[1,0,0],"distance":32,"axial_interval":[0,12]},
+  "ports":[
+    {"id":"A","angle_deg":45,"plane_distance":25,"pad_axial_interval":[18,38],"axis_z":28,"pilot_diameter":7,"role":"through to axial bore","thread":"M8×1-6H","thread_boundary_depth":7,"section":"А-А","view":"В","Ra_pad":3.2},
+    {"id":"B","angle_deg":-45,"plane_distance":25,"pad_axial_interval":[18,38],"axis_z":28,"pilot_diameter":7,"role":"blind","cylindrical_depth":10,"cone_included_angle_deg":118,"section":"Б-Б","view":"Г","Ra_pad":3.2}
+  ],
+  "nominal":{"length":60,"flange_diameter":72,"flange_thickness":12,"body_diameter":60,"seat_diameter":48,"seat_length":14,"bore_diameter":20,"counterbore_diameter":28,"counterbore_depth":12,"axial_chamfers_45":5,"port_chamfers_45":2,"material":"Сталь 45 ГОСТ 1050-2013"},
+  "note":"The M8×1-6H zone is author-defined conventional geometry; exact full-thread profile and production acceptance are not implied."
+}

@@ -1,0 +1,69 @@
+{
+  "designation": "СПУРВ.0150",
+  "revision": "01",
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "density_kg_m3": 7850,
+  "purpose": "Гражданская учебная плита измерительной оснастки. Сферические лунки авторские, без расчёта контакта, нагрузки и функциональной посадки.",
+  "plate": {
+    "length": 100,
+    "width": 70,
+    "height": 18
+  },
+  "sockets": [
+    {
+      "id": "Л1",
+      "center": [
+        25,
+        25
+      ],
+      "radius": 14,
+      "depth": 5
+    },
+    {
+      "id": "Л2",
+      "center": [
+        65,
+        42
+      ],
+      "radius": 18,
+      "depth": 7
+    }
+  ],
+  "holes": [
+    {
+      "id": "1",
+      "center": [
+        12,
+        62
+      ],
+      "diameter": 6
+    },
+    {
+      "id": "2",
+      "center": [
+        85,
+        15
+      ],
+      "diameter": 8
+    }
+  ],
+  "bottom_step": {
+    "x_start": 80,
+    "y_start": 45,
+    "depth": 4
+  },
+  "requirements": {
+    "linear_pm": 0.2,
+    "angle_pm_deg": 1,
+    "general_Ra": 6.3,
+    "socket1_Ra": 1.6,
+    "socket2_Ra": 3.2,
+    "hole_upper_deviation_mm": 0.1,
+    "hole_lower_deviation_mm": 0,
+    "socket_radius_pm_mm": 0.1,
+    "socket_depth_pm_mm": 0.1,
+    "center_position_pm_mm": 0.1,
+    "step_pm_mm": 0.1
+  },
+  "manufacturing_release_allowed": false
+}

@@ -1,0 +1,12 @@
+{
+ "designation":"СПУРВ.0068","revision":"01","source":"Авторский учебный корпус измерительного прибора; гражданский стенд",
+ "manufacturing_release_allowed":false,"material":"Сталь 45 ГОСТ 1050-2013","density_kg_m3":7850,
+ "block":[100,70,38],
+ "top_pocket":{"x":[12,65],"y":[10,54],"floor_z":18,"corner_radius":5},
+ "front_pocket":{"x":[70,94],"z":[7,25],"floor_y":14,"corner_radius":3},
+ "seat":{"center_xy":[35,32],"diameter":12,"fit":"H7","limits_mm":[0.018,0],"bottom_chamfer":0.6,"Ra":1.6},
+ "front_bore":{"center_xz":[82,16],"entry_y":14,"diameter":8,"depth":12,"drill_angle_deg":118,"Ra":3.2},
+ "top_bore":{"center_xy":[82,48],"entry_z":38,"diameter":10,"depth":13,"drill_angle_deg":118,"Ra":3.2},
+ "requirements":{"linear_general_pm":0.2,"angle_general_pm_deg":1,"location_pm":0.1,"depth_pm":0.1,"pocket_Ra":3.2,"general_Ra":6.3,"bottom_datum":"А","top_parallelism":0.05},
+ "notes":"Геометрия номинальная. Допуски, материал и Ra назначены автором учебной задачи, а не определены из STEP; не для производства."
+}

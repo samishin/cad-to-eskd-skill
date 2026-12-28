@@ -15,6 +15,7 @@ with fitz.open(src/"shaft/drawing.pdf") as doc:
     dim_lines=set()
     contours=set()
     dashed_axis=set()
+    explicit=[]
     for path in paths:
         w=round((path.get("width") or 0)*f,2)
         for seg in path["items"]:
@@ -27,11 +28,23 @@ with fitz.open(src/"shaft/drawing.pdf") as doc:
                 dim_lines.add(round(y,2))
             if w==.6 and 100<y<135 and span>16:
                 contours.add(round(y,2))
-            if 135.9<y<136.1 and .20<=w<=.30 and path["dashes"] not in (None,"[] 0"):
-                dashed_axis.add(w)
+            if 135.9<y<136.1 and .20<=w<=.30:
+                if path["dashes"] not in (None,"[] 0"):dashed_axis.add(w)
+                else:explicit.append(tuple(sorted((a.x*f,b.x*f))))
     d=sorted(dim_lines)
     assert len(d)==5 and min(b-a for a,b in zip(d,d[1:]))>=7
-    assert min(contours)-max(d)>=10 and dashed_axis,(d,contours,dashed_axis)
+    shaft=json.loads((src/"shaft/report.json").read_text())["shaft"]
+    if "axis_strokes" in shaft:
+        ax=shaft["axis_strokes"];cx,cy=ax["center_mm"]
+        expected=sorted((cx+a,cx+b) for a,b in ax["segments_local_mm"])
+        explicit.sort()
+        assert len(explicit)==len(expected) and not dashed_axis
+        assert all(max(abs(a-c),abs(b-d))<.08 for (a,b),(c,d) in zip(explicit,expected))
+        length=[b-a for a,b in explicit]
+        assert all(5-.04<=l<=30+.04 or .45<=l<=.65 for l in length)
+        assert min(length[0],length[-1])>=4.96
+    else:assert dashed_axis
+    assert min(contours)-max(d)>=10,(d,contours)
     print("A4: контур 0,60 и размерные 0,25 мм; между осевыми размерными линиями",round(min(b-a for a,b in zip(d,d[1:])),2),"мм")
 r=json.loads((src/"housing/report.json").read_text())["housing"]["detail_section"]
 assert r["hole"]==3 and r["shoulder_depth_mm"]==6 and r["bottom_depth_mm"]==22

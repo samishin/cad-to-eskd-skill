@@ -1,0 +1,12 @@
+{
+ "designation":"СПУРВ.0158","revision":"01","name":"Втулка эксцентрическая",
+ "source":"Авторский учебный образец гражданской втулки станочной оснастки",
+ "manufacturing_release_allowed":false,
+ "outer":{"diameter_mm":50,"length_mm":64,"left_outer_chamfer_mm":1.5,"chamfer_angle_deg":45},
+ "bore":{"eccentricity_mm":5,"azimuth_y_to_z_deg":25,"through_diameter_mm":22,"left_counterbore_diameter_mm":32,"left_depth_mm":14,"right_counterbore_diameter_mm":26,"right_depth_mm":16},
+ "slots":[{"id":"П1","x_start_mm":18,"x_end_mm":38,"azimuth_y_to_z_deg":95,"width_mm":6,"floor_radial_mm":21,"depth_mm_reference":4},
+          {"id":"П2","x_start_mm":45,"x_end_mm":64,"azimuth_y_to_z_deg":220,"width_mm":8,"floor_radial_mm":19,"depth_mm_reference":6}],
+ "educational_roughness":{"through_bore":"Ra 1,6","slot_floors":"Ra 3,2","otherwise":"Ra 6,3","method":"unspecified"},
+ "educational_tolerance":{"linear_mm":0.1,"angular_deg":0.5},
+ "release_blockers":["Материал, термообработка, функциональные посадки и способ обработки не утверждены.","Допуски и Ra учебные; не рассчитывались нагрузки, работоспособность, прочность, ресурс и технологичность."]
+}

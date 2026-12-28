@@ -1,0 +1,681 @@
+{
+  "schema_version": 1,
+  "status": "observed_inventory",
+  "route": "manual",
+  "release_allowed": false,
+  "specification_authority": "unknown_not_provided",
+  "source_observation": {
+    "schema_marker": "'AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }'",
+    "local_usage_entity_count": 7,
+    "usage_labels_observed": 7,
+    "usage_label_parse_complete": true,
+    "external_reference_markers": []
+  },
+  "hierarchy_status": "xcaf_tree_observed_not_source_equivalence",
+  "source_name_status": "matching_name_multiset_only_not_address_verified",
+  "material_status": "unknown_not_extracted",
+  "warnings": [],
+  "root_count": 1,
+  "roots": [
+    {
+      "label": "0:1:1:1",
+      "root_shape_solids": 7,
+      "root_shape_volume_mm3_observed": 149391.0560444
+    }
+  ],
+  "local_usage_count": 7,
+  "expanded_node_count": 8,
+  "expanded_leaf_occurrence_count": 7,
+  "unique_leaf_definition_count": 5,
+  "unique_assembly_definition_count": 1,
+  "expanded_leaf_solid_count": 7,
+  "root_solid_count": 7,
+  "definitions": [
+    {
+      "definition_label": "0:1:1:1",
+      "kind": "assembly",
+      "observed_name": "SPURV_0106",
+      "shape_solids": 7,
+      "direct_component_labels": [
+        "0:1:1:1:1",
+        "0:1:1:1:2",
+        "0:1:1:1:3",
+        "0:1:1:1:4",
+        "0:1:1:1:5",
+        "0:1:1:1:6",
+        "0:1:1:1:7"
+      ],
+      "material": null,
+      "material_status": "unknown_not_extracted",
+      "expanded_occurrence_count_including_root": 1,
+      "expanded_leaf_occurrence_count": 0,
+      "direct_child_definition_counts": {
+        "0:1:1:2": 1,
+        "0:1:1:3": 1,
+        "0:1:1:4": 1,
+        "0:1:1:5": 2,
+        "0:1:1:6": 2
+      }
+    },
+    {
+      "definition_label": "0:1:1:2",
+      "kind": "leaf",
+      "observed_name": "P1_ANGLE",
+      "shape_solids": 1,
+      "direct_component_labels": [],
+      "material": null,
+      "material_status": "unknown_not_extracted",
+      "shape_valid": true,
+      "expanded_occurrence_count_including_root": 1,
+      "expanded_leaf_occurrence_count": 1,
+      "direct_child_definition_counts": {}
+    },
+    {
+      "definition_label": "0:1:1:3",
+      "kind": "leaf",
+      "observed_name": "P2_CLAMP_L",
+      "shape_solids": 1,
+      "direct_component_labels": [],
+      "material": null,
+      "material_status": "unknown_not_extracted",
+      "shape_valid": true,
+      "expanded_occurrence_count_including_root": 1,
+      "expanded_leaf_occurrence_count": 1,
+      "direct_child_definition_counts": {}
+    },
+    {
+      "definition_label": "0:1:1:4",
+      "kind": "leaf",
+      "observed_name": "P3_CLAMP_R",
+      "shape_solids": 1,
+      "direct_component_labels": [],
+      "material": null,
+      "material_status": "unknown_not_extracted",
+      "shape_valid": true,
+      "expanded_occurrence_count_including_root": 1,
+      "expanded_leaf_occurrence_count": 1,
+      "direct_child_definition_counts": {}
+    },
+    {
+      "definition_label": "0:1:1:5",
+      "kind": "leaf",
+      "observed_name": "P4_BOLT_L",
+      "shape_solids": 1,
+      "direct_component_labels": [],
+      "material": null,
+      "material_status": "unknown_not_extracted",
+      "shape_valid": true,
+      "expanded_occurrence_count_including_root": 2,
+      "expanded_leaf_occurrence_count": 2,
+      "direct_child_definition_counts": {}
+    },
+    {
+      "definition_label": "0:1:1:6",
+      "kind": "leaf",
+      "observed_name": "P5_BUSH_L",
+      "shape_solids": 1,
+      "direct_component_labels": [],
+      "material": null,
+      "material_status": "unknown_not_extracted",
+      "shape_valid": true,
+      "expanded_occurrence_count_including_root": 2,
+      "expanded_leaf_occurrence_count": 2,
+      "direct_child_definition_counts": {}
+    }
+  ],
+  "occurrences": [
+    {
+      "address_xcaf": [
+        "0:1:1:1"
+      ],
+      "parent_address_xcaf": null,
+      "occurrence_label": "0:1:1:1",
+      "definition_label": "0:1:1:1",
+      "kind": "assembly",
+      "occurrence_name_observed": "SPURV_0106",
+      "definition_name_observed": "SPURV_0106",
+      "name_status": "observed_xcaf_not_verified_source",
+      "local_matrix_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "world_matrix_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "material": null,
+      "material_status": "unknown_not_extracted"
+    },
+    {
+      "address_xcaf": [
+        "0:1:1:1",
+        "0:1:1:1:1"
+      ],
+      "parent_address_xcaf": [
+        "0:1:1:1"
+      ],
+      "occurrence_label": "0:1:1:1:1",
+      "definition_label": "0:1:1:2",
+      "kind": "leaf",
+      "occurrence_name_observed": "P1_ANGLE",
+      "definition_name_observed": "P1_ANGLE",
+      "name_status": "observed_xcaf_not_verified_source",
+      "local_matrix_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "world_matrix_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "material": null,
+      "material_status": "unknown_not_extracted"
+    },
+    {
+      "address_xcaf": [
+        "0:1:1:1",
+        "0:1:1:1:2"
+      ],
+      "parent_address_xcaf": [
+        "0:1:1:1"
+      ],
+      "occurrence_label": "0:1:1:1:2",
+      "definition_label": "0:1:1:3",
+      "kind": "leaf",
+      "occurrence_name_observed": "P2_CLAMP_L",
+      "definition_name_observed": "P2_CLAMP_L",
+      "name_status": "observed_xcaf_not_verified_source",
+      "local_matrix_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "world_matrix_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "material": null,
+      "material_status": "unknown_not_extracted"
+    },
+    {
+      "address_xcaf": [
+        "0:1:1:1",
+        "0:1:1:1:3"
+      ],
+      "parent_address_xcaf": [
+        "0:1:1:1"
+      ],
+      "occurrence_label": "0:1:1:1:3",
+      "definition_label": "0:1:1:4",
+      "kind": "leaf",
+      "occurrence_name_observed": "P3_CLAMP_R",
+      "definition_name_observed": "P3_CLAMP_R",
+      "name_status": "observed_xcaf_not_verified_source",
+      "local_matrix_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "world_matrix_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "material": null,
+      "material_status": "unknown_not_extracted"
+    },
+    {
+      "address_xcaf": [
+        "0:1:1:1",
+        "0:1:1:1:4"
+      ],
+      "parent_address_xcaf": [
+        "0:1:1:1"
+      ],
+      "occurrence_label": "0:1:1:1:4",
+      "definition_label": "0:1:1:5",
+      "kind": "leaf",
+      "occurrence_name_observed": "P4_BOLT_L",
+      "definition_name_observed": "P4_BOLT_L",
+      "name_status": "observed_xcaf_not_verified_source",
+      "local_matrix_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          38.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "world_matrix_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          38.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "material": null,
+      "material_status": "unknown_not_extracted"
+    },
+    {
+      "address_xcaf": [
+        "0:1:1:1",
+        "0:1:1:1:5"
+      ],
+      "parent_address_xcaf": [
+        "0:1:1:1"
+      ],
+      "occurrence_label": "0:1:1:1:5",
+      "definition_label": "0:1:1:5",
+      "kind": "leaf",
+      "occurrence_name_observed": "P4_BOLT_R",
+      "definition_name_observed": "P4_BOLT_L",
+      "name_status": "observed_xcaf_not_verified_source",
+      "local_matrix_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          90.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          38.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "world_matrix_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          90.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          38.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "material": null,
+      "material_status": "unknown_not_extracted"
+    },
+    {
+      "address_xcaf": [
+        "0:1:1:1",
+        "0:1:1:1:6"
+      ],
+      "parent_address_xcaf": [
+        "0:1:1:1"
+      ],
+      "occurrence_label": "0:1:1:1:6",
+      "definition_label": "0:1:1:6",
+      "kind": "leaf",
+      "occurrence_name_observed": "P5_BUSH_L",
+      "definition_name_observed": "P5_BUSH_L",
+      "name_status": "observed_xcaf_not_verified_source",
+      "local_matrix_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          38.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          10.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "world_matrix_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          38.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          10.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "material": null,
+      "material_status": "unknown_not_extracted"
+    },
+    {
+      "address_xcaf": [
+        "0:1:1:1",
+        "0:1:1:1:7"
+      ],
+      "parent_address_xcaf": [
+        "0:1:1:1"
+      ],
+      "occurrence_label": "0:1:1:1:7",
+      "definition_label": "0:1:1:6",
+      "kind": "leaf",
+      "occurrence_name_observed": "P5_BUSH_R",
+      "definition_name_observed": "P5_BUSH_L",
+      "name_status": "observed_xcaf_not_verified_source",
+      "local_matrix_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          90.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          38.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          10.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "world_matrix_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          90.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          38.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          10.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "material": null,
+      "material_status": "unknown_not_extracted"
+    }
+  ],
+  "identity_scope": "XCAF document-local definition label; never part-number authority or cross-file identity",
+  "snapshot_sha256": "b0240a5f6e48c3a8509ea1a1ff63a57095a533cb798ccd66ea125d791e531ee1",
+  "source_sha256_before": "b0240a5f6e48c3a8509ea1a1ff63a57095a533cb798ccd66ea125d791e531ee1",
+  "source_sha256_after": "b0240a5f6e48c3a8509ea1a1ff63a57095a533cb798ccd66ea125d791e531ee1"
+}

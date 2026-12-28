@@ -6,9 +6,10 @@ from pathlib import Path
 import subprocess
 import sys
 import tempfile
+import time
 
 ROOT=Path(__file__).resolve().parents[1]
-ROUTES={"native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup","stepped_section","bent_section","polar_flange","eccentric_bush","conical_sleeve","dovetail_guide","two_gear_shaft","straight_spline","reworked_assembly","grouped_plate","inclined_window","honed_sleeve","z_bracket","partial_datum","cz_beam","mmc_shoe","matched_guide","runout_shaft","selective_support","balanced_rotor","seal_journal","slot_datum_plate","back_counterbore","blind_depth_plate","indexed_flats","cross_channel","inclined_bores","leaf_spring","external_adapter","external_upright","external_insert","keyed_ring","split_instrument_holder","opposite_cones","opposed_bores","coating_address","ramp_pocket","island_pocket"}
+ROUTES={"dual_oblique_rounded_slots_nested_step_civilian_inspection_plate","crossed_unequal_depth_open_stopped_grooves_inspection_block","native_shaft","native_manifold","section_rib","flange","pocket","slotted_plate","bearing_cup","stepped_section","bent_section","polar_flange","eccentric_bush","conical_sleeve","dovetail_guide","two_gear_shaft","straight_spline","reworked_assembly","grouped_plate","inclined_window","honed_sleeve","z_bracket","partial_datum","cz_beam","mmc_shoe","matched_guide","runout_shaft","selective_support","balanced_rotor","seal_journal","slot_datum_plate","back_counterbore","blind_depth_plate","indexed_flats","cross_channel","inclined_bores","leaf_spring","external_adapter","external_upright","external_insert","keyed_ring","split_instrument_holder","opposite_cones","opposed_bores","coating_address","ramp_pocket","island_pocket","double_eccentric","flats_slotted_bushing","radial_ports_bushing","double_keyway_shaft","bend_window","asymmetric_t_slot","equal_bore_dual_fit","upright_full_cut","long_threaded_stud","v_block_relief","orthogonal_pocket_housing","fixture_flat_flange","asymmetric_channel_bracket","asymmetric_bearing_cup","inclined_metrology_seat","shouldered_fixture_bolt","adjustable_support_assembly","cast_dual_rib_bearing_housing","stepped_l_window_plate","flange_adjustment_nut","tangent_arc_adjustment_cam","cantilever_bearing_roller_assembly","socket_shoulder_screw","fixture_pin_cross_hole","involute_spur_gear","slotted_adjustment_nut","asymmetric_bore_fork_support","adjustable_screw_support_assembly","split_tab_washer","adjustable_measurement_stop_assembly","rectangular_open_constant_gauge_rounded_tray_notch","inclined_through_bore_bushing_independent_flange_annular_groove","double_draft_unequal_longitudinal_rib_offset_pad_blind_bore_support","stepped_dual_external_nominal_metric_left_right_threads_hex_separate_reliefs","reuleaux_three_arc_asymmetric_bore_rotary_plate","stepped_pin_rotated_square_through_hole_open_end_rounded_slot","oblong_flange_eccentric_round_boss_local_sector_groove","exact_parabolic_saddle_two_unequal_lands_four_blind_bores","shaft_triangular_intermediate_stage_blind_axial_counterbore_groove","slanted_face_stepped_cup_longitudinal_nonaxisymmetric_channel_two_blind_bores","opposed_unequal_level_side_pockets_open_ramp_fixture_body","open_annular_sector_opposed_toroidal_flanged_lips","eccentric_pin_square_neck_polygon_stop_open_flat_notch_cross_bore","independent_dual_v_prism_integral_guide_assembly","noninvolute_analytic_circular_crest_straight_flank_sector","half_annular_insert_local_sector_recess_opposite_blind_holes","orthogonal_offset_planar_seats_toroidal_elbow_open_step_housing","clipped_flange_nested_spherical_seat_three_true_countersinks","eccentric_rotated_elliptical_closed_variable_width_cam_groove","asymmetric_octagonal_collar_hollow_roller_blind_oblique_bore","asymmetric_single_bend_tapered_fixture_plate","inclined_stopped_asymmetric_undercut_prismatic_guide","annular_flange_nut_unequal_same_end_slots_opposing_face_torus","opposed_dual_cone_shaft_open_round_end_keyway_relief","unequal_radius_z_offset_web_slot_open_notch","inclined_link_dual_nominal_vertical_rollers_assembly","internal_semicircular_torus_stepped_sleeve_asymmetric_end_slot","shaped_locking_washer_D_profile_asymmetric_ears_radial_notch_stepped_pad","asymmetric_stepped_semicircular_cover_opposite_blind_bores","removable_hinge_clamp_arm_mixed_ears_assembly","dual_open_cylindrical_segment_prismatic_key_oblique_pocket","spherical_tip_adjustment_screw_dual_groove_cross_recess_symbolic_thread","serial_open_return_hem_cover","asymmetric_heptagon_flange_adapter_independent_crosschannels","stepped_annular_sector_whole_inclined_face","eccentric_bushing_two_azimuthal_longitudinal_slots_stepped_bore","dual_nominal_bushing_jig_plate_assembly","six_tangent_arc_trilobed_inspection_shaft","asymmetric_support_cover_split_semicircular_seats_inclined_ribbed_wall","semicircular_shroud_integral_flanges","involute_sector_asymmetric_mount","intersecting_blind_cylindrical_pockets_open_saddle_housing","asymmetric_t_head_fixture_bolt","dual_spherical_cap_inspection_plate","castellated_hex_nut","asymmetric_guide_plate_sloped_top_slot_opposed_stepped_side_groove","open_parabolic_track_independent_station_control_civilian_disk","asymmetric_hex_shaft_oblique_cross_bore_open_slot","unequal_width_nonuniform_angle_internal_keyed_profile_civilian_bushing","round_rounded_rectangle_loft_guard","asymmetric_open_ring_two_ears","square_instrument_flange_closed_rounded_rectangular_groove","skew_stepped_rounded_channel_guide","analytic_ellipses_offset_asymmetric_rounded_window_civilian_flange","polygon_socket_stepped_inspection_spindle","dual_crankshaft_distinct_cheeks","communicating_stepped_pockets_offset_bosses_oblique_rib_civilian_cover","helical_involute_gear","asymmetric_insert_holder_conditional_screw","interleaved_tubular_knuckle_hinge_assembly","two_left_trapezoid_threads_symbolic_civilian_hand_feed_screw","asymmetric_flanged_formed_instrument_cup","variable_pitch_cylindrical_compression_spring","semitubular_stepped_rivet","alternating_rounded_slots_civilian_collet","helical_lubrication_sleeve","noncollinear_three_center_packaging_cam","welded_fixture_bracket","keyed_dual_bush_sleeve_coupling_assembly","rotary_plate_two_true_arc_slots","asymmetric_dual_track_toroidal_guide_roller","circular_positioning_base_assembly","eccentric_tangent_cam","conical_adapter_two_radial_slots","asymmetric_oblique_ribbed_radial_cover","nested_stepped_sliding_carriage_assembly","rounded_window_hemisphere_pin","dual_radial_lubrication_adapter","three_bend_stepped_sheet_cover","opposed_unequal_end_slot_fixture_nut","fixture_square_end_spindle","asymmetric_bushed_pulley_shaft_assembly","asymmetric_orthogonal_ears_mounting_flange","blind_threaded_fixture_pin_two_grooves","inclined_blind_pocket_instrument_housing","asymmetric_wedge_two_normal_bores","fixture_adjustment_pin_screw","asymmetric_clamp_angle_fixture_assembly","nonparallel_integral_bent_bracket","asymmetric_dual_flat_inspection_support","eccentric_counterbore_instrument_flange","asymmetric_four_boss_bearing_cover","asymmetric_hollow_inspection_spindle","asymmetric_t_slot_nut","double_supported_bushed_roller_assembly","labyrinth_groove_sleeve","asymmetric_educational_straight_rack","unequal_angle_bent_cable_cover","internal_straight_spline_sleeve","asymmetric_milled_reducer_cover","asymmetric_double_groove_pulley","asymmetric_oblique_pocket_clamping_shoe","cast_offset_pocket_rib_housing","stopped_groove_stepped_guide_housing","spherical_alignment_washer"}
 
 def canonical(base,rel):
     if not isinstance(rel,str) or not rel.strip():
@@ -88,14 +89,17 @@ def _geometry_process(base,row,lib,cad_python,folder):
     if p.returncode:raise ValueError((p.stderr or p.stdout)[-1500:])
     return json.loads(p.stdout)
 
-def _run(base,script,*arguments,interpreter=sys.executable):
-    p=subprocess.run([interpreter,str(base/script),*map(str,arguments)],capture_output=True,text=True,timeout=100)
+def _run(base,script,*arguments,interpreter=sys.executable,timeout=100):
+    p=subprocess.run([interpreter,str(base/script),*map(str,arguments)],capture_output=True,text=True,timeout=timeout)
     if p.returncode:
         raise ValueError(f"{script}: {(p.stdout+p.stderr)[-1800:]}")
     return p.stdout
 
 def _measure_archived(row,base,lib,cad_python,folder):
     kind=row["profile"]
+    if kind in {"dual_oblique_rounded_slots_nested_step_civilian_inspection_plate","crossed_unequal_depth_open_stopped_grooves_inspection_block","flats_slotted_bushing","radial_ports_bushing","double_keyway_shaft","bend_window","asymmetric_t_slot","equal_bore_dual_fit","upright_full_cut","long_threaded_stud","v_block_relief","orthogonal_pocket_housing","fixture_flat_flange","asymmetric_channel_bracket","asymmetric_bearing_cup","inclined_metrology_seat","shouldered_fixture_bolt","adjustable_support_assembly","cast_dual_rib_bearing_housing","stepped_l_window_plate","flange_adjustment_nut","tangent_arc_adjustment_cam","cantilever_bearing_roller_assembly","socket_shoulder_screw","fixture_pin_cross_hole","involute_spur_gear","slotted_adjustment_nut","asymmetric_bore_fork_support","adjustable_screw_support_assembly","split_tab_washer","adjustable_measurement_stop_assembly","rectangular_open_constant_gauge_rounded_tray_notch","inclined_through_bore_bushing_independent_flange_annular_groove","double_draft_unequal_longitudinal_rib_offset_pad_blind_bore_support","stepped_dual_external_nominal_metric_left_right_threads_hex_separate_reliefs","reuleaux_three_arc_asymmetric_bore_rotary_plate","stepped_pin_rotated_square_through_hole_open_end_rounded_slot","oblong_flange_eccentric_round_boss_local_sector_groove","exact_parabolic_saddle_two_unequal_lands_four_blind_bores","shaft_triangular_intermediate_stage_blind_axial_counterbore_groove","slanted_face_stepped_cup_longitudinal_nonaxisymmetric_channel_two_blind_bores","opposed_unequal_level_side_pockets_open_ramp_fixture_body","open_annular_sector_opposed_toroidal_flanged_lips","eccentric_pin_square_neck_polygon_stop_open_flat_notch_cross_bore","independent_dual_v_prism_integral_guide_assembly","noninvolute_analytic_circular_crest_straight_flank_sector","half_annular_insert_local_sector_recess_opposite_blind_holes","orthogonal_offset_planar_seats_toroidal_elbow_open_step_housing","clipped_flange_nested_spherical_seat_three_true_countersinks","eccentric_rotated_elliptical_closed_variable_width_cam_groove","asymmetric_octagonal_collar_hollow_roller_blind_oblique_bore","asymmetric_single_bend_tapered_fixture_plate","inclined_stopped_asymmetric_undercut_prismatic_guide","annular_flange_nut_unequal_same_end_slots_opposing_face_torus","opposed_dual_cone_shaft_open_round_end_keyway_relief","unequal_radius_z_offset_web_slot_open_notch","inclined_link_dual_nominal_vertical_rollers_assembly","internal_semicircular_torus_stepped_sleeve_asymmetric_end_slot","shaped_locking_washer_D_profile_asymmetric_ears_radial_notch_stepped_pad","asymmetric_stepped_semicircular_cover_opposite_blind_bores","removable_hinge_clamp_arm_mixed_ears_assembly","dual_open_cylindrical_segment_prismatic_key_oblique_pocket","spherical_tip_adjustment_screw_dual_groove_cross_recess_symbolic_thread","serial_open_return_hem_cover","asymmetric_heptagon_flange_adapter_independent_crosschannels","stepped_annular_sector_whole_inclined_face","eccentric_bushing_two_azimuthal_longitudinal_slots_stepped_bore","dual_nominal_bushing_jig_plate_assembly","six_tangent_arc_trilobed_inspection_shaft","asymmetric_support_cover_split_semicircular_seats_inclined_ribbed_wall","semicircular_shroud_integral_flanges","involute_sector_asymmetric_mount","intersecting_blind_cylindrical_pockets_open_saddle_housing","asymmetric_t_head_fixture_bolt","dual_spherical_cap_inspection_plate","castellated_hex_nut","asymmetric_guide_plate_sloped_top_slot_opposed_stepped_side_groove","open_parabolic_track_independent_station_control_civilian_disk","asymmetric_hex_shaft_oblique_cross_bore_open_slot","unequal_width_nonuniform_angle_internal_keyed_profile_civilian_bushing","round_rounded_rectangle_loft_guard","asymmetric_open_ring_two_ears","square_instrument_flange_closed_rounded_rectangular_groove","skew_stepped_rounded_channel_guide","analytic_ellipses_offset_asymmetric_rounded_window_civilian_flange","polygon_socket_stepped_inspection_spindle","dual_crankshaft_distinct_cheeks","communicating_stepped_pockets_offset_bosses_oblique_rib_civilian_cover","helical_involute_gear","asymmetric_insert_holder_conditional_screw","interleaved_tubular_knuckle_hinge_assembly","two_left_trapezoid_threads_symbolic_civilian_hand_feed_screw","asymmetric_flanged_formed_instrument_cup","variable_pitch_cylindrical_compression_spring","semitubular_stepped_rivet","alternating_rounded_slots_civilian_collet","helical_lubrication_sleeve","noncollinear_three_center_packaging_cam","welded_fixture_bracket","keyed_dual_bush_sleeve_coupling_assembly","rotary_plate_two_true_arc_slots","asymmetric_dual_track_toroidal_guide_roller","circular_positioning_base_assembly","eccentric_tangent_cam","conical_adapter_two_radial_slots","asymmetric_oblique_ribbed_radial_cover","nested_stepped_sliding_carriage_assembly","rounded_window_hemisphere_pin","dual_radial_lubrication_adapter","three_bend_stepped_sheet_cover","opposed_unequal_end_slot_fixture_nut","fixture_square_end_spindle","asymmetric_bushed_pulley_shaft_assembly","asymmetric_orthogonal_ears_mounting_flange","blind_threaded_fixture_pin_two_grooves","inclined_blind_pocket_instrument_housing","asymmetric_wedge_two_normal_bores","fixture_adjustment_pin_screw","asymmetric_clamp_angle_fixture_assembly","nonparallel_integral_bent_bracket","asymmetric_dual_flat_inspection_support","eccentric_counterbore_instrument_flange","asymmetric_four_boss_bearing_cover","asymmetric_hollow_inspection_spindle","asymmetric_t_slot_nut","double_supported_bushed_roller_assembly","labyrinth_groove_sleeve","asymmetric_educational_straight_rack","unequal_angle_bent_cable_cover","internal_straight_spline_sleeve","asymmetric_milled_reducer_cover","asymmetric_double_groove_pulley","asymmetric_oblique_pocket_clamping_shoe","cast_offset_pocket_rib_housing","stopped_groove_stepped_guide_housing","spherical_alignment_washer"}:
+        # Изолированные фиксированные профили CadQuery; проверяется именно архивный STEP/PDF.
+        return json.loads(_run(base,"scripts/occt_reference_pair.py",kind,row["step"],row["pdf"],row["requirements"],timeout=240 if kind=="involute_spur_gear" else 100))
     if kind in {"native_shaft","native_manifold"}:
         # Встроенный генератор нативных черновиков всё ещё имеет фиксированные fixtures.
         # Нельзя приписывать результат этой пары произвольному пути или изменённой ревизии.
@@ -106,6 +110,10 @@ def _measure_archived(row,base,lib,cad_python,folder):
             raise ValueError("Архив не совпадает с проверенным нативным протоколом.")
         return {"pdf_sha256":row["pdf_sha256"],"audit":"native_bound_fixture"}
     if kind=="section_rib":
+        rebuilt_geometry=folder/"rib-geometry.json"
+        _run(base,"scripts/rib_sections_cad.py",row["step"],"--requirements",row["requirements"],"--out",rebuilt_geometry,"--freecad-lib",lib,interpreter=cad_python)
+        if json.loads(rebuilt_geometry.read_text())!=json.loads((row["pdf"].parent/"geometry.json").read_text()):
+            raise ValueError("Геометрия и параметры разрезов не соответствуют текущим требованиям кронштейна.")
         audit=json.loads(_run(base,"scripts/rib_sheet_audit.py",row["pdf"]))
         _run(base,"scripts/dimension_closure.py",row["pdf"],"--out",folder/"rib.json")
         _run(base,"scripts/rebuild_rib_from_dimensions.py",folder/"rib.json",row["step"],folder/"rib-proof",
@@ -281,6 +289,17 @@ def _measure_archived(row,base,lib,cad_python,folder):
             raise ValueError("INCLINED_PDF_REPRODUCIBILITY")
         return dict(evidence,audit="reopened_inclined_bore_addresses_and_geometry",cad=g,
                     shape_signature="inclined_bores_fixed_nominal_v1")
+    if kind=="double_eccentric":
+        from double_eccentric_sheet import audit,draw
+        req=json.loads(row["requirements"].read_text())
+        g=_geometry_process(base,row,lib,cad_python,folder)
+        evidence=audit(row["pdf"],g,req)
+        candidate=folder/"drawing.pdf"
+        draw(candidate,g,req)
+        if digest(candidate)!=evidence["pdf_sha256"]:
+            raise ValueError("ECC_PDF_REPRODUCIBILITY")
+        return dict(evidence,audit="reopened_double_eccentric_phase_and_address",
+                    shape_signature="double_eccentric_shaft_v1",cad=g)
     if kind=="island_pocket":
         from island_pocket_sheet import audit,draw
         req=json.loads(row["requirements"].read_text())
@@ -625,26 +644,50 @@ def checked(m,base,lib,cad_python):
         except (ValueError,OSError,subprocess.TimeoutExpired) as exc:error_native=str(exc)
     with tempfile.TemporaryDirectory() as work:
         for i,row in enumerate(entries):
+            begun=time.monotonic()
             result={k:row[k] for k in ("id","profile","pdf_sha256")}
             try:
                 if row["profile"] in {"native_shaft","native_manifold"} and error_native:
                     raise ValueError(error_native)
                 folder=Path(work)/str(i);folder.mkdir()
+                # Width norm is independent from template hashes and CAD reconstruction.
+                width_evidence=None
+                from pdf_section_line_weights import PROFILES as WIDTH_PROFILES,audit as section_width_audit
+                sid=row["id"].removeprefix("СПУРВ.")
+                if sid in WIDTH_PROFILES:
+                    width_evidence=section_width_audit(row["pdf"],sid)
+                    if width_evidence["findings"]:
+                        raise ValueError("SECTION_LINE_WEIGHTS: "+json.dumps(width_evidence["findings"],ensure_ascii=False))
+                native_style_evidence=None
+                if row["profile"]=="native_manifold" and sid=="0011":
+                    from native_housing_pdf_style import audit as native_style_audit
+                    native_style_evidence=native_style_audit(row["pdf"])
+                    if native_style_evidence["findings"]:raise ValueError("NATIVE_HOUSING_PDF_STYLE: "+json.dumps(native_style_evidence["findings"],ensure_ascii=False))
                 evidence=_measure_archived(row,base,lib,cad_python,folder)
+                if native_style_evidence is not None:evidence["native_pdf_style"]=native_style_evidence["roles"]
+                if width_evidence is not None:evidence["section_line_weights"]=width_evidence["sections"]
                 if evidence.get("pdf_sha256")!=row["pdf_sha256"]:
                     raise ValueError("Аудитор не подтвердил хеш хранимого PDF.")
                 if sig:=evidence.get("shape_signature"):
                     k=(row["profile"],sig)
                     if k in shapes:raise ValueError("Номинальная геометрия уже зарегистрирована под другим номером.")
                     shapes.add(k)
-                result.update(status="passed",evidence=evidence)
+                # Independent screening output remains separate from profile
+                # acceptance. The absence of text flags never approves ЕСКД.
+                from pdf_text_normcheck import inspect as text_screen
+                result.update(status="passed",evidence=evidence,normative_screen={
+                    "scope":"selected text rules, context review required",
+                    "findings":text_screen(row["pdf"]),"complete_normative_review":False})
             except BindingError as exc:
                 result.update(status="blocked",reason=str(exc),findings=[exc.finding])
             except (ValueError,TypeError,KeyError,OSError,EOFError,subprocess.TimeoutExpired) as exc:
                 result.update(status="blocked",reason=str(exc))
+            result["elapsed_ms"]=round((time.monotonic()-begun)*1000)
             sheets.append(result)
     return {"target":m["target"],"verified_training_sheets":sum(r["status"]=="passed" for r in sheets),
-            "sheets":sheets,"manufacturing_release_allowed":False}
+            "sheets":sheets,"manufacturing_release_allowed":False,
+            "normative_screen_flag_count":sum(len(r.get("normative_screen",{}).get("findings",[])) for r in sheets),
+            "complete_normative_review":False}
 
 if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)

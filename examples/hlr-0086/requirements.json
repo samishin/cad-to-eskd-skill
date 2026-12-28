@@ -1,0 +1,76 @@
+{
+  "designation": "СПУРВ.0086",
+  "revision": "01",
+  "source": "Авторское учебное задание: фасонная разрезная шайба измерительной оснастки, нестандартизованная",
+  "manufacturing_release_allowed": false,
+  "material": "Сталь 65Г ГОСТ 14959-2016",
+  "density_kg_m3": 7850,
+  "ring": {
+    "outer_diameter": 56,
+    "inner_diameter": 34,
+    "thickness": 2,
+    "slit_width": 3,
+    "slit_direction_deg": 0
+  },
+  "inner_tongue": {
+    "angle_deg": 180,
+    "width": 6,
+    "face_distance_from_center": 12.5,
+    "tip_radius": 0.8
+  },
+  "tabs": [
+    {
+      "id": "1",
+      "role": "Ориентационный",
+      "angle_deg": 90,
+      "width": 8,
+      "face_distance_from_center": 37,
+      "tip_radius": 2
+    },
+    {
+      "id": "2",
+      "role": "Регистрационный",
+      "angle_deg": 210,
+      "width": 12,
+      "face_distance_from_center": 35,
+      "tip_radius": 3,
+      "hole": {
+        "diameter": 3.2,
+        "center_radial_distance": 31.5
+      }
+    },
+    {
+      "id": "3",
+      "role": "Отличительный",
+      "angle_deg": 315,
+      "width": 6,
+      "face_distance_from_center": 33,
+      "tip_radius": 1
+    }
+  ],
+  "requirements": {
+    "diameter_pm": 0.1,
+    "thickness_pm": 0.1,
+    "slit_width_pm": 0.1,
+    "tab_angle_pm_deg": 0.5,
+    "tab_width_pm": 0.1,
+    "tab_distance_pm": 0.1,
+    "tab_tip_radius_pm": 0.1,
+    "inner_tongue_width_pm": 0.1,
+    "inner_tongue_distance_pm": 0.1,
+    "inner_tongue_tip_radius_pm": 0.1,
+    "hole_diameter_upper": 0.1,
+    "hole_position_pm": 0.1,
+    "sheet_Ra": 3.2,
+    "edge_Ra": 6.3,
+    "edge_break_max": 0.1,
+    "inner_tongue_angle_pm_deg": 0.5,
+    "hole_transverse_position_pm": 0.1
+  },
+  "notes": "Готовая номинальная плоская деталь. Углы от оси разреза против часовой стрелки. Функции лепестков — только учебные адресные названия, работоспособность, упругость, термообработка, твердость и стандарт на изделие не назначены. Не для производства.",
+  "form1_graph9": {
+    "organization": null,
+    "status": "blocked_unconfirmed",
+    "note": "Разработчик/организация не подтверждены. Графа 9 оставлена пустой; учебный статус указан отдельно в ТТ."
+  }
+}

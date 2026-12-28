@@ -53,7 +53,7 @@ def zmarker(s,z,y,letter):
     s.line((xx,y-3),(xx,y+3),.80)
     s.line((xx-9,y),(xx,y))
     s.arrow(xx,y,1,0)
-    s.text(xx-12,y+1.5,letter,4.2)
+    s.text(xx-15,y+1.5+(6 if y>Y else 0),letter,7.35)
 
 
 def axis(s,p,q):
@@ -142,11 +142,10 @@ def draw(path,g,r,mode=""):
             if not (mode=="lost_profile" and e==sec[0]):s.line(a,b,.23 if root else .60)
     axis(s,(CX-46,CY),(CX+46,CY))
     axis(s,(CX,CY-46),(CX,CY+46))
-    s.text(CX,CY-53,"А–А",4.8)
-    s.text(217,222,"Технические требования",4.2,False)
+    s.text(CX,CY-53,"А–А",7.35)
     for i,t in enumerate(technical(r)):
-        s.text(217,236+9*i,t,3.65,False)
-    s.text(217,313,"Учебный лист. Не для производства.",3.8,False)
+        s.text(408,290+9*i,t,3.65,False)
+    s.text(408,349,"Учебный лист. Не для производства.",3.8,False)
     form1(s,designation=r["designation"],name=NAME,material=r["material"],
           page_format="А2",scale="2:1",revision=r["revision"],auxiliary=False)
     s.finish()

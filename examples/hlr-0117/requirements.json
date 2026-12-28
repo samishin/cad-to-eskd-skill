@@ -1,0 +1,9 @@
+{
+ "designation":"СПУРВ.0117","drawing_designation":"СПУРВ.0117 СБ","revision":"01","source":"Авторская учебная сборка направляющей с подвижной ступенчатой кареткой","manufacturing_release_allowed":false,
+ "parts":[{"position":1,"designation":"СПУРВ.0117.100","name":"Каретка в сборе","quantity":1,"section":"Сборочные единицы"},{"position":2,"designation":"СПУРВ.0117.002","name":"Направляющая","quantity":1,"section":"Детали"},{"position":3,"designation":"СПУРВ.0117.003","name":"Упор","quantity":2,"section":"Детали"}],
+ "subassembly_parts":[{"position":1,"designation":"СПУРВ.0117.101","name":"Каретка","quantity":1,"section":"Детали"},{"position":2,"designation":"СПУРВ.0117.102","name":"Вставка левая","quantity":1,"section":"Детали"},{"position":3,"designation":"СПУРВ.0117.103","name":"Вставка правая","quantity":1,"section":"Детали"},{"position":4,"designation":"СПУРВ.0117.104","name":"Штифт с головкой","quantity":2,"section":"Детали"}],
+ "guide":{"base":[120,64,8],"rails":[[0,10,24],[54,64,18]],"mount_xy":[[10,16],[110,16],[10,48],[110,48]],"mount_dia":6},
+ "carriage":{"upper_bounds":[30,90,12,52,18,28],"lower_bounds":[30,90,18,46,10,18],"pin_xy":[[50,24],[70,40]],"pin_bore":4.5},
+ "left_insert":{"bounds":[35,85,20,28,8,10]},"right_insert":{"bounds":[40,80,36,44,8,10],"notch":[76,80,42,44]},"pins":{"dia":4,"x_y":[[50,24],[70,40]],"stem_z":[8,28],"head_dia":8,"head_z":[28,32]},"stops":{"bounds_local":[0,8,0,24,0,8],"instances":[[5,20,8],[107,20,8]]},
+ "notes":"Авторские номинальные тела; подвижность как геометрическое задание, не испытана функционально. Посадки, крепление упоров, резьбы, смазка, материал, масса, нагрузки, ресурс и работоспособность не утверждены. Деталировки и чертёж вложенной единицы не выпущены."
+}

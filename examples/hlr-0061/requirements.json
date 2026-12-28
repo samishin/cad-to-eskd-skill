@@ -1,0 +1,117 @@
+{
+  "designation": "СПУРВ.0061",
+  "revision": "01",
+  "status": "author-defined educational benchmark; not production release",
+  "axis": "X",
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "length": 90,
+  "steps": [
+    {
+      "id": "A",
+      "x0": 0,
+      "x1": 45,
+      "diameter": 30,
+      "fit": "h6",
+      "dev": [
+        0,
+        -0.013
+      ],
+      "Ra": 0.8
+    },
+    {
+      "id": "B",
+      "x0": 45,
+      "x1": 90,
+      "diameter": 32,
+      "fit": "h6",
+      "dev": [
+        0,
+        -0.016
+      ],
+      "Ra": 1.6
+    }
+  ],
+  "keyways": [
+    {
+      "id": "A",
+      "start": 10,
+      "length": 28,
+      "width": 8,
+      "depth": 4,
+      "angle": 0,
+      "radius": 0.2,
+      "depth_mode": "t1",
+      "depth_dev": [
+        0.2,
+        0
+      ],
+      "width_fit": "N9",
+      "width_dev": [
+        0,
+        -0.036
+      ],
+      "length_fit": "H15",
+      "length_dev": [
+        0.84,
+        0
+      ],
+      "root_radius_dev": [
+        0.03,
+        -0.03
+      ],
+      "section_x": 24,
+      "Ra_floor": 3.2,
+      "Ra_flanks": 1.6
+    },
+    {
+      "id": "B",
+      "start": 57,
+      "length": 28,
+      "width": 10,
+      "depth": 5,
+      "angle": 67,
+      "radius": 0.3,
+      "depth_mode": "d-t1",
+      "depth_dev": [
+        0,
+        -0.2
+      ],
+      "width_fit": "N9",
+      "width_dev": [
+        0,
+        -0.036
+      ],
+      "length_fit": "H15",
+      "length_dev": [
+        0.84,
+        0
+      ],
+      "root_radius_dev": [
+        0.05,
+        -0.05
+      ],
+      "section_x": 71,
+      "Ra_floor": 3.2,
+      "Ra_flanks": 1.6
+    }
+  ],
+  "angular_tolerance_deg": 0.5,
+  "shaft_chamfers": {
+    "ends": 1,
+    "shoulder": 0.4,
+    "angle": 45
+  },
+  "other_Ra": 6.3,
+  "normal_connection": true,
+  "manufacturing_release_allowed": false,
+  "datum": "axis of diameter 30 seat",
+  "runout_B_to_A": 0.04,
+  "perpendicularity_shoulder_to_A": 0.05,
+  "overall_dev": 0.1,
+  "step_x_dev": 0.05,
+  "slot_start_dev": 0.1,
+  "chamfer_dev": 0.1,
+  "general_linear_dev": 0.2,
+  "general_angle_dev": 1,
+  "density_kg_m3": 7850
+}

@@ -1,0 +1,11 @@
+{
+ "designation":"СПУРВ.0077","revision":"01","source":"Авторское учебное задание: ступенчатая планка кондуктора станочного измерительного приспособления",
+ "manufacturing_release_allowed":false,"material":"Сталь 45 ГОСТ 1050-2013","density_kg_m3":7850,
+ "base":{"length":105,"width":62,"thickness":12},"step":{"end_x":46,"height_over_base":8},
+ "window":{"theoretical_vertices_xy":[[15,15],[67,15],[67,27],[32,27],[32,43],[15,43]],"corner_radius":2,"through":true},
+ "right_recess":{"open_side_x":105,"inner_wall_x":94,"y0":40,"y1":54,"inside_corner_radius":3},
+ "holes":[{"xy":[9,7],"through_diameter":6,"entry_z":20,"countersink_diameter":10,"included_angle":90},
+ {"xy":[88,7],"through_diameter":6.5,"entry_z":12,"counterbore_diameter":11,"counterbore_depth":2}],
+ "requirements":{"envelope_pm":0.1,"overall_height_pm":0.05,"base_thickness_pm":0.05,"window_size_pm":0.1,"window_location_pm":0.15,"window_radius_pm":0.1,"recess_location_pm":0.15,"recess_size_pm":0.1,"recess_radius_pm":0.2,"hole_position_pm":0.1,"hole_diameter_upper":0.1,"entry_diameter_upper":0.2,"countersink_angle_pm":1,"counterbore_depth_pm":0.1,"base_Ra":1.6,"window_walls_Ra":3.2,"general_Ra":6.3,"edge_break_max":0.2},
+ "notes":"Готовая деталь: независимо нормируются базовая толщина 12 и общая высота 20; уступ 8 производный номинал. Независимые авторские требования. Геометрия подтверждается STEP; технологичность и способ получения не назначены. Не для производства."
+}

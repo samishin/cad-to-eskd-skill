@@ -4,6 +4,7 @@ from pathlib import Path
 from assembly_sheet import Sheet, U
 from form1_layout import form1, verify_form1
 from z_bracket_sheet import dim, leader
+from early_roughness import draw_basic,general,S41
 
 SPEC={
     "designation":"СПУРВ.0041","name":"Корпус","revision":"01",
@@ -33,13 +34,7 @@ def draw(path,g,req,defect=""):
     s.c.setTitle("СПУРВ.0041 • Корпус с обратной цековкой")
     s.rect(20,5,589,415,.5)
     # Общее обозначение для остальных поверхностей — в правом верхнем углу.
-    s.line((539,24),(542,28),.25)
-    s.line((542,28),(548,18),.25)
-    s.line((548,18),(571,18),.25)
-    s.text(551,16.3,"Ra 6,3",3.3,False)
-    s.text(579,26,"(   )",4.4)
-    s.line((576.8,24),(578.2,26),.23)
-    s.line((578.2,26),(581,21),.23)
+    general(s,(533,26),S41,value="Ra 6,3",bracket_tip=(574,26),brackets=(567,582,25),bracket_size=4.4,general_text_size=3.3)
 
 
     def xz(ox, oy, scale):
@@ -72,9 +67,7 @@ def draw(path,g,req,defect=""):
 
     def rough(tip, elbow, value):
         x,y=elbow; s.line(tip,elbow,.2)
-        s.line((x-2,y-2.8),(x,y),.25); s.line((x,y),(x+3.4,y-5.8),.25)
-        s.line((x+3.4,y-5.8),(x+19,y-5.8),.25)
-        s.text(x+4,y-7,value,3.0,False)
+        draw_basic(s,(x,y),S41,value=value)
 
 
     p=xz(58,191,2)
@@ -100,7 +93,7 @@ def draw(path,g,req,defect=""):
     for yy in (40,198):
         s.line((x,yy-3),(x,yy+3),.60)
         s.line((x,yy),(x-7,yy),.26); s.arrow(x-7,yy,-1,0)
-        s.text(x+5,yy-1,"А",4)
+        s.text(x+8,46 if yy==40 else 199.3,"А",7.27)
     # Главный разрез: X по горизонтали, Z вверх; отверстие и полость не штриховать.
     r=xz(58,375,2)
     zones=[
@@ -114,12 +107,17 @@ def draw(path,g,req,defect=""):
         for k in range(0,850,6): s.line((k,0),(k-430,430),.19)
         s.c.restoreState(); s.poly(pts,.54)
     center(r(-6,39),r(43,39))
-    s.text(166,222,"А–А",4.8)
+    s.text(166,222,"А–А",7.27)
     ax,ay=r(16,54); bx,by=r(34,24)
     s.c.setLineWidth(.24*U)
     s.c.ellipse(*s.p(ax,by),*s.p(bx,ay))
-    leader(s,r(34,39),(147,251),"Б")
-    s.text(344,218,"Б (5:1)",4.3)
+    # Preserve ellipse target, relocate shelf into white cavity to clear the wall.
+    from math import hypot
+    tip=r(34,39);elbow=(147,260);dx,dy=tip[0]-147,tip[1]-260;h=hypot(dx,dy)
+    s.line(tip,elbow,.24);s.arrow(*tip,dx/h,dy/h)
+    s.line(elbow,(147+s.c.stringWidth("Б","Drawing",7.27*U)/U+3,260),.24)
+    s.text(148,258.4,"Б",7.27,False)
+    s.text(344,218,"Б (5:1)",7.27)
     # Выносной элемент: перенос цилиндров 0–22 и 22–30 с общими гранями.
     d=xz(314,302,5)
     detail=(((0,5.5),(5,5.5),(5,12),(13,12),(13,15)),
@@ -148,7 +146,7 @@ def draw(path,g,req,defect=""):
     rough(d(9,-12) if defect=="rough" else d(5,-9),(382,333),"Ra 1,6")
     # Вид сверху развернут в отдельном масштабе для группы крепёжных отверстий.
     a,b=453,260
-    s.text(a+55,238,"В (1:1)",4.3)
+    s.text(a+55,238,"В (1:1)",7.27)
     s.rect(a,b,a+110,b+74,.5)
     s.c.setDash([3*U,1.3*U])
     s.line((a+30,b+74),(a+30,b+16),.2)
@@ -161,13 +159,16 @@ def draw(path,g,req,defect=""):
         circle(px,py,4.5); center((px-7,py),(px+7,py)); center((px,py-7),(px,py+7))
     # Направление взгляда сверху на главном виде.
     s.line((292,52),(292,61),.28); s.arrow(292,61,0,1)
-    s.text(292,48,"В",4)
+    s.text(292,48,"В",7.27)
     # Положение обоих отверстий от левого и переднего торцов; таблица ниже.
     s.text(461,351,"2 отв. ⌀9 ±0,10 сквозные; X от левого торца 95 ±0,15",3.1,False)
     s.text(461,356,"Y от плоскости входа 18 ±0,15 и 56 ±0,15",3.1,False)
 
-    s.text(34,388,"1. Цековка со стороны полости. Ra уступа цековки 1,6 мкм.",3.35,False)
-    s.text(34,395,"2. Притупить острые кромки до 0,15. Учебный образец. Не для производства.",3.35,False)
+    s.text(500,55,"1. Цековка со стороны полости.",3.35,False)
+    s.text(500,62,"    Ra уступа цековки 1,6 мкм.",3.35,False)
+    s.text(500,69,"2. Притупить острые кромки до 0,15 мм.",3.35,False)
+    s.text(500,83,"Учебный образец.",3.35,False)
+    s.text(500,90,"Не для производства.",3.35,False)
     form1(s,designation=req["designation"],name=req["name"],material=req["material"],
           scale="2:1",page_format="А2",revision=req["revision"],auxiliary=False)
     s.finish()
@@ -211,7 +212,7 @@ def mounting_coverage(page,geometry,req):
 
 ANNOTATION_ZONES={
     "4 скругл. R4 ±0,15":[120,69,178,89],
-    "Б (5:1)":[320,209,370,224],
+    "Б (5:1)":[320,206,370,224],
     "⌀24 ±0,05":[380,234,414,246],
 }
 
@@ -224,6 +225,8 @@ def audit(path,g,req):
         if len(doc)!=1:
             raise ValueError("COUNTERBORE_PAGE_COUNT")
         p=doc[0]
+        from pdf_early_roughness import check_early
+        check_early(p,"0041")
         verify_form1(p,page_format="А2",designation=req["designation"],name=req["name"],
                      scale="2:1",material=req["material"],revision=req["revision"])
         text=" ".join(p.get_text().split())

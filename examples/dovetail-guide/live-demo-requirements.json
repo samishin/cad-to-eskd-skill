@@ -1,0 +1,92 @@
+{
+  "step_sha256": "6dddf963fac64b232f4693f3c8b1fb250345a4eb39e61d0b23f3fe078a6e53d0",
+  "designation": "LIVE.DOVE.DEMO",
+  "revision": "01",
+  "source": "Отдельное авторское учебное задание для live-demo: не ревизия СПУРВ.0024",
+  "title": "Планка направляющая",
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "functional_scope": "educational_numeric_only_no_fit_gdt_or_root_treatment",
+  "angle_mode": "dimension_chain_controls_angle_confirmed_limits",
+  "angle_limits_deg": [
+    "62",
+    "65"
+  ],
+  "size_deviations": {
+    "length": "±0,1",
+    "base": "±0,1",
+    "crown": "±0,1",
+    "neck": "±0,1",
+    "height": "±0,1",
+    "shelf": "±0,1"
+  },
+  "hole_deviations": {
+    "1": {
+      "station": "±0,1",
+      "across": "±0,1",
+      "diameter": "±0,1",
+      "depth": "±0,1",
+      "step_diameter": "±0,1"
+    },
+    "2": {
+      "station": "±0,1",
+      "across": "±0,1",
+      "diameter": "±0,1",
+      "depth": "±0,1"
+    },
+    "3": {
+      "station": "±0,1",
+      "across": "±0,1",
+      "diameter": "±0,1",
+      "depth": "±0,1"
+    },
+    "4": {
+      "station": "±0,1",
+      "across": "±0,1",
+      "diameter": "±0,1",
+      "depth": "±0,1",
+      "step_diameter": "±0,1"
+    }
+  },
+  "roughness": {
+    "flank_left": "1,6",
+    "flank_right": "1,6",
+    "sole": "3,2",
+    "H1": "3,2",
+    "H2": "3,2",
+    "H3": "3,2",
+    "H4": "3,2",
+    "general": "6,3"
+  },
+  "hole_nominals": {
+    "1": {
+      "kind": "top_step",
+      "station": 18.0,
+      "across": 0,
+      "diameter": 6.6,
+      "depth": 5.0,
+      "step_diameter": 11.0
+    },
+    "2": {
+      "kind": "bottom_blind",
+      "station": 42.0,
+      "across": 0,
+      "diameter": 5.0,
+      "depth": 6.0
+    },
+    "3": {
+      "kind": "bottom_blind",
+      "station": 68.0,
+      "across": 0,
+      "diameter": 5.0,
+      "depth": 6.0
+    },
+    "4": {
+      "kind": "top_step",
+      "station": 92.0,
+      "across": 0,
+      "diameter": 6.6,
+      "depth": 5.0,
+      "step_diameter": 11.0
+    }
+  }
+}

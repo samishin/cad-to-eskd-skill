@@ -1,4 +1,14 @@
 interface:
-  display_name: "СПУРВ: чертежи ЕСКД"
-  short_description: "Чертёж из STEP и проверка результата"
-  default_prompt: "Используй $spurv-cad-to-eskd: подготовь однолистовой чертёж детали из STEP и отдельно сообщи, что проверено и что мешает выпуску."
+  display_name: 'СПУРВ: чертежи ЕСКД'
+  short_description: Чертёж из STEP и проверка результата
+  default_prompt: 'Используй $spurv-cad-to-eskd: подготовь однолистовой чертёж детали
+    из STEP и отдельно сообщи, что проверено и что мешает выпуску.'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

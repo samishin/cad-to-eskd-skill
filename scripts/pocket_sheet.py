@@ -8,14 +8,16 @@ import tempfile
 
 from academic_audit import Gray,pdf_words,to_words,PT_PER_MM as U,sha
 from assembly_sheet import Sheet
+from form1_layout import form1,verify_form1
 from pdf_scale import verify_pocket_scales
 from pdf_sections import pocket_trace
+from pdf_early_label_height import check_labels
 
 K=.5522847498
 PX,PY,SY=61,59,207
 DX,DY,ZOOM=315,131,5
 
-def n(x):return f"{x:.5f}".rstrip("0").rstrip(".").replace(".",",")
+from drawing_numbers import number_text as n
 
 def layout(g):
     d=g["dimensions_mm"]
@@ -33,7 +35,7 @@ def layout(g):
         "wall_ra":((DX,DY-18),(331,98),(357,98)),
         "floor_ra":((DX+23,DY),(359,123),(389,123))}
 
-def draw(out,g,swap=None,*,detail_factor=ZOOM,section_shift=0,reverse_section=False):
+def draw(out,g,swap=None,*,detail_factor=ZOOM,section_shift=0,reverse_section=False,label_factor=1):
     s=Sheet(out,420,297)
     d,req=g["dimensions_mm"],g["requirements"]
     tol,r=req["tolerances_mm"],req["roughness_um"]
@@ -89,7 +91,7 @@ def draw(out,g,swap=None,*,detail_factor=ZOOM,section_shift=0,reverse_section=Fa
     for x in (PX-7,PX+L+7):
         s.line((x-2.5,cy),(x+2.5,cy),.65)
         s.line((x,cy-8*sign),(x,cy),.38);s.arrow(x,cy,0,sign)
-        s.text(x,cy+13.5,"А",4.0)
+        s.text(x,cy+15,"А",6.6*label_factor)
     leader("plan_radius")
 
     # Один контур с истинными сопряжениями в сечении и отсечённой штриховкой.
@@ -115,36 +117,27 @@ def draw(out,g,swap=None,*,detail_factor=ZOOM,section_shift=0,reverse_section=Fa
         s.c.restoreState()
         s.c.setLineWidth(.47*U); s.c.drawPath(p,stroke=1,fill=0)
     stroke_profile(False);stroke_profile(True)
-    text("section",136,195,"А–А",4.1)
+    text("section",136,195,"А–А",6.6*label_factor)
+    zones["section"]=("А–А",(121,187,151,197),False)
     ydim("thickness",SY,SY+T,PX+L,PX+L,226)
     ydim("depth",SY,fy,xr,xr-fr,xr-15)
     # Обозначение участка вынесенного элемента Б.
     s.c.setLineWidth(.22*U);s.c.circle(*s.p(xl+.75,fy-1.7),3.7*U,stroke=1,fill=0)
     s.line((xl+3,fy+.7),(xl+14,fy+17),.22);s.line((xl+14,fy+17),(xl+23,fy+17),.22)
-    s.text(xl+19,fy+15.3,"Б",4)
-    text("detail",330,84,"Б (5:1)",4.2)
+    s.text(xl+19,fy+15.3,"Б",6.6*label_factor)
+    text("detail",330,84,"Б (5:1)",6.6*label_factor)
+    zones["detail"]=("Б (5:1)",(309,75,351,86),False)
     for k in ("floor_radius","wall_ra","floor_ra"):leader(k)
     text("detail_note",341,178,"Донное скругление по периметру кармана",3.2)
-    # Линии формы 1: шаблон скилла A4 перенесён вправо на 210 мм.
-    for y,x0,x1 in ((237,20,205),(252,85,205),(272,85,205),(262,155,205),
-                    *((y,20,85) for y in (242,247,252,257,262,267,272,277,282,287))):
-        s.line((x0+210,y),(x1+210,y),.25)
-    for x,y0,y1 in ((20,237,292),(85,237,292),(155,252,292),(170,252,262),(187,252,262),
-                    (182,262,272),(37,237,292),(60,237,292),(75,237,292),
-                    (27,237,262),(160,257,262),(165,257,262)):
-        s.line((x+210,y0),(x+210,y1),.25)
-    for value,x,y in (("Изм.",23.5,261),("Лист",32,261),("№ докум.",48.5,261),("Подп.",67.5,261),
-                       ("Дата",80,261),("Лит.",162.5,255.7),("Масса",178.5,255.7),("Масштаб",196,255.7),
-                       ("Лист",161,266),("Листов",193.5,266),("Разраб.",28,266),("Пров.",28,271),
-                       ("Т. контр.",28,276),("Н. контр.",28,286),("Утв.",28,291)):
-        s.text(x+210,y,value,2.25)
-    text("designation",355,247,req["designation"],4.5)
-    text("title",330,264,"Плита с глухим карманом",4.0)
-    text("material",330,284,req["material"],3.4)
-    text("scale",406,260,"1:1",2.8)
-    text("sheet",28,287,"А3",2.9)
-    s.text(284,232,"Учебный лист. Не для производства.",3.1)
-    s.text(371,270.5,"1",2.8);s.text(403.5,270.5,"1",2.8)
+    # ГОСТ Р 2.104-2023, форма 1. Не подставлять массу, организацию,
+    # подписи и номер версии, если они не представлены в требованиях.
+    # Техническая запись размещается над основной надписью по ГОСТ Р 2.316-2023.
+    note="1. Учебный лист. Не для производства."
+    s.text(235,228,note,3.1,False)
+    zones["technical_note"]=(note,(232,223,413,232),False)
+    form1(s,designation=req["designation"],name="Плита с глухим карманом",
+          material=req["material"],scale="1:1",page_format="А3",
+          revision=None,blank_organization=True,auxiliary=False)
     s.finish()
     return zones
 
@@ -164,8 +157,16 @@ def audit(pdf,g,zones):
     def near(p,q):return hypot(p[0]-q[0],p[1]-q[1])<.08
     coords=lambda p:(p.x/U,p.y/U)
     with fitz.open(pdf) as doc:
+        stamp=verify_form1(doc[0],page_format="А3",designation=g["requirements"]["designation"],
+                           name="Плита с глухим карманом",scale="1:1",material=g["requirements"]["material"],
+                           revision=None,blank_organization=True)
         scales=verify_pocket_scales(doc[0],g["dimensions_mm"])
         trace=pocket_trace(doc[0],g["dimensions_mm"])
+        cy=(yt+yb)/2
+        label_height=check_labels(doc[0],(120,21,153,29),
+           [("А",(49,cy+7,59,cy+17)),("А",(PX+g["dimensions_mm"]["length"]+2,cy+7,PX+g["dimensions_mm"]["length"]+12,cy+17)),
+            ("А",(121,187,136,197)),("А",(136,187,151,197)),
+            ("Б",(xl+14,fy+7,xl+24,fy+17)),("Б",(309,75,330,86))])
         elems=[item for path in doc[0].get_drawings() for item in path["items"]]
     seg=[(coords(i[1]),coords(i[2])) for i in elems if i[0]=="l"]
     def bound(a,b):return any((near(p,a) and near(q,b)) or (near(q,a) and near(p,b)) for p,q in seg)
@@ -182,7 +183,7 @@ def audit(pdf,g,zones):
     if gr.ratio((xl+12,SY+3,xr-24,fy-3))>.012 or gr.ratio((xl+12,fy+1.3,xr-11,fy+5))<.028:
         raise ValueError("А–А: потеряно различие между металлом и полостью.")
     return {"pdf_sha256":sha(pdf),"labels_checked":len(zones),"leaders_checked":len(leaders),
-            "detail_scale":ZOOM,"drawing_scales":scales,"section_trace":trace,"solid_gaps_mm3":g["boolean_gap_mm3"],"release_allowed":False}
+            "detail_scale":ZOOM,"label_height":label_height,"drawing_scales":scales,"form1":stamp,"section_trace":trace,"solid_gaps_mm3":g["boolean_gap_mm3"],"release_allowed":False}
 
 def generate(step, requirements, out, lib, cad_python):
     if out.exists() or out.is_symlink() or not out.parent.is_dir():

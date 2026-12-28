@@ -20,10 +20,13 @@ def decimal(x):
     return f"{x:g}".replace(".",",")
 
 
-def limit_data(g,r):
-    if (r["step_sha256"]!=g["step_sha256"] or r["designation"]!="СПУРВ.0022"
-        or r["revision"]!="01" or r["source"]!="Авторское учебное задание"):
+def limit_data(g,r,*,live=False):
+    if not live and ( (r["step_sha256"]!=g["step_sha256"] or r["designation"]!="СПУРВ.0022"
+        or r["revision"]!="01" or r["source"]!="Авторское учебное задание")):
         raise ValueError("ECC_PAIR: STEP и учебное задание не связаны.")
+    if live:
+        from eccentric_bush_live_contract import validate
+        validate(g,r)
     actual=dict(zip(FIELDS,map(lambda x:F(str(x)),g["size"])))
     if set(r["deviations"])!=set(actual):
         raise ValueError("ECC_TOLERANCE: не все рабочие размеры имеют отклонения.")
@@ -38,6 +41,7 @@ def limit_data(g,r):
     lower=(limits["outer"][0]-limits["counter"][1])/2-limits["offset"][1]
     if lower<=0:
         raise ValueError(f"ECC_BREAKOUT: при предельных размерах стенка {float(lower):.3f} мм.")
+    if live and any(min(v)<=0 for v in limits.values()):raise ValueError("ECC_ORDER: неположительный предельный размер.")
     if (limits["length"][0]-limits["depth"][1]<=limits["shoulder"][1] or
         limits["counter"][0]<=limits["bore"][1] or limits["flange"][0]<=limits["outer"][1]):
         raise ValueError("ECC_ORDER: один из уступов исчезает при предельных размерах.")
@@ -85,8 +89,8 @@ def draw(path,g,r,*,wrong_section=False,wrong_ra=False):
     for x in (X-fl-9,X+fl+9):
         s.line((x-3,Y),(x+3,Y),.8)
         s.line((x,Y+8),(x,Y),.32);s.arrow(x,Y,0,-1)
-        s.text(x,Y+14,"А",4.1)
-    s.text(X,49,"А–А",5)
+        s.text(x,Y+16,"А",7.6)
+    s.text(X,49,"А–А",7.6)
     for loop in g["section"]:
         polygon=[(X+2*x+(2 if wrong_section and x==e+D/2 else 0),Z+2*(L-z)) for x,z in loop]
         s.hatch(polygon,1,3)
@@ -120,13 +124,12 @@ def draw(path,g,r,*,wrong_section=False,wrong_ra=False):
         (37,"Оси ступеней отверстия совпадают."),
         (48,"Смещение оси отверстия задано на виде сверху."),
         (59,"Глубина ступени от верхнего торца."),
-        (87,"1. Сквозная расточка отмечена местным Ra."),
-        (98,"2. Прочие поверхности: Ra "+r["general_ra"]+"."),
-        (109,"3. Заусенцы удалить."),
-        (144,"Учебный лист. Не для производства."),
+        (198,"1. Сквозная расточка отмечена местным Ra."),
+        (209,"2. Прочие поверхности: Ra "+r["general_ra"]+"."),
+        (220,"3. Заусенцы удалить."),
+        (231,"Учебный лист. Не для производства."),
     ]
-    s.text(217,74,"Технические требования",4.5,False)
-    for y,t in notes:s.text(217,y,t,3.8,False)
+    for y,t in notes:s.text(217 if y<100 else 233,y,t,3.8,False)
     form1(s,designation=r["designation"],name=NAME,material=r["material"],scale="2:1",
           page_format="А3",revision=r["revision"],auxiliary=False)
     s.finish()
@@ -181,11 +184,11 @@ def audit(path,g,r):
         cut={item for item in wide if all(X-fl-.01<=x<=X+fl+.01 and Z-.01<=y<=Z+2*L+.01 for x,y in item)}
         if cut!=contours:
             raise ValueError("ECC_SECTION: контур разреза не совпадает с пересечением STEP.")
-        inside(X-16,40,X+16,50,"А–А","ECC_TRACE")
+        inside(X-18,39,X+18,50,"А–А","ECC_TRACE")
         for x in (X-fl-9,X+fl+9):
             if edge((x-3,Y),(x+3,Y)) not in wide or (x,Y) not in tips:
                 raise ValueError("ECC_TRACE: потерян указатель разреза.")
-            inside(x-3,Y+9,x+3,Y+15,"А","ECC_TRACE")
+            inside(x-5,Y+7,x+5,Y+18,"А","ECC_TRACE")
         for k,(style,a,b,c,start) in layout(g).items():
             if style=="h":
                 left,right=(a+b)/2-30,(a+b)/2+30
@@ -205,11 +208,11 @@ def audit(path,g,r):
         for y,note in ((37,"Оси ступеней отверстия совпадают."),
                        (48,"Смещение оси отверстия задано на виде сверху."),
                        (59,"Глубина ступени от верхнего торца."),
-                       (87,"1. Сквозная расточка отмечена местным Ra."),
-                       (109,"3. Заусенцы удалить.")):
-            inside(216,y-6,412,y+2,note,"ECC_NOTE")
-        inside(216,91,412,101,"2. Прочие поверхности: Ra "+r["general_ra"]+".","ECC_RA")
-        inside(216,137,412,146,"Учебный лист. Не для производства.","ECC_STATUS")
+                       (198,"1. Сквозная расточка отмечена местным Ra."),
+                       (220,"3. Заусенцы удалить.")):
+            inside(216 if y<100 else 232,y-7,414,y+2,note,"ECC_NOTE")
+        inside(232,202,414,212,"2. Прочие поверхности: Ra "+r["general_ra"]+".","ECC_RA")
+        inside(232,224,414,233,"Учебный лист. Не для производства.","ECC_STATUS")
     return {"pdf_sha256":sha256(path.read_bytes()).hexdigest(),"form":form,"dimensions_checked":8,
             "minimum_wall_nominal_mm":nominal,"minimum_wall_limit_mm":min_wall,
             "section_edges":len(contours),"release_allowed":False}

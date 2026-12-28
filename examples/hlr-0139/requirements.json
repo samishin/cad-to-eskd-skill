@@ -1,0 +1,113 @@
+{
+  "designation": "СПУРВ.0139",
+  "revision": "01",
+  "title": "Фланец эллиптический",
+  "material": "Д16 ГОСТ 4784-2019",
+  "purpose": "Учебный гражданский соединительный фланец приборного корпуса, номинальная готовая геометрия без расчёта нагрузки или герметичности",
+  "manufacturing_release_allowed": false,
+  "density_kg_m3": 2770,
+  "nominal": {
+    "outer": [
+      0,
+      0,
+      50,
+      33,
+      0,
+      12
+    ],
+    "boss": [
+      2,
+      -1,
+      37,
+      23,
+      12,
+      20
+    ],
+    "windows": [
+      [
+        -14,
+        22,
+        -10,
+        14,
+        4,
+        6,
+        3,
+        5,
+        0,
+        20
+      ],
+      [
+        -17,
+        25,
+        -13,
+        17,
+        7,
+        9,
+        6,
+        8,
+        0,
+        4
+      ]
+    ],
+    "holes": [
+      [
+        -42,
+        0,
+        3,
+        5,
+        3,
+        "top"
+      ],
+      [
+        43,
+        -9,
+        2.5,
+        4.5,
+        4,
+        "top"
+      ],
+      [
+        0,
+        28,
+        2.5,
+        4,
+        2,
+        "bottom"
+      ],
+      [
+        -18,
+        -27,
+        2,
+        0,
+        0,
+        "none"
+      ],
+      [
+        20,
+        24,
+        2,
+        0,
+        0,
+        "none"
+      ]
+    ]
+  },
+  "requirements": {
+    "general_linear_abs_dev_mm": 0.2,
+    "general_angle_abs_dev_deg": 1,
+    "ellipse_axes_abs_dev_mm": 0.2,
+    "boss_center_abs_dev_mm": 0.1,
+    "window_coordinates_abs_dev_mm": 0.1,
+    "window_radius_abs_dev_mm": 0.1,
+    "hole_center_abs_dev_mm": 0.1,
+    "hole_diameter_abs_dev_mm": 0.05,
+    "counterbore_diameter_abs_dev_mm": 0.1,
+    "counterbore_depth_abs_dev_mm": 0.1,
+    "body_height_abs_dev_mm": 0.1,
+    "window_step_depth_abs_dev_mm": 0.1,
+    "window_wall_Ra_um": 1.6,
+    "step_floor_Ra_um": 3.2,
+    "general_Ra_um": 6.3
+  },
+  "limitations": "Авторское учебное задание. Без реальных посадок, герметичности, усилий, прочности и производственного выпуска. Марка материала учебная; состояние и полуфабрикат не подтверждены."
+}

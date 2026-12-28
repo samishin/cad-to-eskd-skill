@@ -155,22 +155,62 @@ def add_dims(doc, page, view, shape, profile, declared):
     for p in seg:
         ends.setdefault(p["from"], []).append(p["r_left"])
         ends.setdefault(p["to"], []).append(p["r_right"])
-    pts = [(i, view.getVertexByIndex(i).Point) for i in range(len(view.getVisibleVertexes()))]
-    def pick(x, r):
-        ix = [i for i,p in pts if near(p.x, x - n/2) and near(p.y, r)]
-        if len(ix) == 1:
-            return f"Vertex{ix[0]}"
-        raise RuntimeError(f"Вид не дал однозначной точки x={x}, радиус={r}; размер не поставлен.")
+    # TechDraw headless can publish visible edges before its vertex cache.
+    # Wait for the exact BRep-bound projected vertices; never infer coordinates.
+    import time
+    import FreeCADGui as Gui
+    required={(p["from"],q*p["diameter"]/2) for p in all_radial for q in (-1,1)}
+    required.update((x,max(ends[x])) for d in profile["axial_chain"] for x in (d["from"],d["to"]))
+    deadline=time.monotonic()+4
+    while True:
+        pts=[(i,view.getVertexByIndex(i).Point) for i in range(len(view.getVisibleVertexes()))]
+        missing=[(x,r) for x,r in required if sum(near(p.x,x-n/2) and near(p.y,r) for _,p in pts)!=1]
+        if not missing:break
+        if time.monotonic()>=deadline:
+            raise RuntimeError(f"Вид не дал однозначной точки {missing[:3]}; размер не поставлен (вершин {len(pts)}).")
+        Gui.updateGui();time.sleep(.025)
+    def pick(x,r):
+        ix=[i for i,p in pts if near(p.x,x-n/2) and near(p.y,r)]
+        if len(ix)!=1:raise RuntimeError(f"Вид не дал однозначной точки x={x}, радиус={r}; размер не поставлен.")
+        return f"Vertex{ix[0]}"
     radial_x = [((p["from"]+p["to"])/2 - n/2) * view.Scale for p in all_radial]
     # Осевую не проводим через цифры; размерные числа находятся слева от вертикальной стрелки.
     spans = [(-view_len / 2 - 5, radial_x[0] - 3.2)]
     spans.extend((a + 3.0,b - 3.2) for a,b in zip(radial_x,radial_x[1:]))
     spans.append((radial_x[-1] + 3.0,view_len / 2 + 5))
-    axis_path = " ".join(f"M {a:.6f} 0H{b:.6f}" for a,b in spans if b-a > .4)
+    # Explicit vector strokes eliminate Qt's reset/truncation of dash phase at
+    # every interrupted path. At a diameter label keep the existing measured
+    # clearance; short spans are centred around a full long stroke.
+    axis_strokes=[]
+    for i,(a,b) in enumerate(spans):
+        length=b-a
+        if length<5:
+            raise UnresolvedShaft("Нет места для полноценного штриха между размерными числами.")
+        gap_total=3.55
+        options=[]
+        for count in range(2,1+int(length/5)):
+            segment=(length-(count-1)*gap_total)/count
+            if 5<=segment<=12:
+                options.append((abs(segment-6.8),count,segment))
+        if options:
+            _,count,segment=min(options)
+            for k in range(count):
+                x=a+k*(segment+gap_total)
+                axis_strokes.append((x,x+segment))
+                if k<count-1:
+                    axis_strokes.append((x+segment+1.5,x+segment+2.05))
+        else:
+            segment=min(length,8.0)
+            x=a if i==0 else b-segment if i==len(spans)-1 else (a+b-segment)/2
+            axis_strokes.append((x,x+segment))
+    axis_path = " ".join(f"M {a:.6f} 0H{b:.6f}" for a,b in axis_strokes)
+    profile["axis_strokes"]={"center_mm":[view.X.Value,297-view.Y.Value],
+                             "segments_local_mm":axis_strokes,
+                             "pattern":"explicit_long_and_short_strokes"}
     axis = doc.addObject("TechDraw::DrawViewSymbol", "ShaftAxis")
     axis.Symbol = ('<svg xmlns="http://www.w3.org/2000/svg" width="160mm" height="40mm" viewBox="-80 -20 160 40">'
                    f'<path d="{axis_path}" fill="none" stroke="#181818" '
-                   'stroke-width=".68" stroke-dasharray="6.8 1.5 .55 1.5"/></svg>')
+                   'stroke-width=".68"/></svg>')
     page.addView(axis)
     # Коэффициент физической ширины SVG, проверенный по PDF FreeCAD 1.0 + Qt5.
     # Числа и контур этим коэффициентом не масштабируются.

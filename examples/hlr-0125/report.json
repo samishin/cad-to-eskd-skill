@@ -1,0 +1,384 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "occurrences": {
+      "P1_BASE": {
+        "bbox_mm": [
+          0.0,
+          90.0,
+          0.0,
+          64.0,
+          0.0,
+          6.0
+        ],
+        "volume_mm3": 33353.628421021494,
+        "cylinders": [
+          [
+            4.0,
+            10.0,
+            10.0,
+            0.0,
+            6.0
+          ],
+          [
+            4.0,
+            80.0,
+            10.0,
+            0.0,
+            6.0
+          ],
+          [
+            4.0,
+            10.0,
+            54.0,
+            0.0,
+            6.0
+          ],
+          [
+            4.0,
+            80.0,
+            54.0,
+            0.0,
+            6.0
+          ]
+        ],
+        "position": 1
+      },
+      "P2_UPRIGHT": {
+        "bbox_mm": [
+          15.0,
+          75.0,
+          20.0,
+          26.0,
+          6.0,
+          50.0
+        ],
+        "volume_mm3": 14897.522203923014,
+        "cylinders": [
+          [
+            5.0,
+            27.0,
+            32.0,
+            20.0,
+            26.0
+          ],
+          [
+            5.0,
+            63.0,
+            32.0,
+            20.0,
+            26.0
+          ]
+        ],
+        "position": 2
+      },
+      "P3_RIB": {
+        "bbox_mm": [
+          44.0,
+          50.0,
+          26.0,
+          52.0,
+          6.0,
+          36.0
+        ],
+        "volume_mm3": 2340.0000000000005,
+        "cylinders": [],
+        "position": 3
+      }
+    },
+    "quantities": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    },
+    "pairwise_overlap_mm3": {
+      "P1_BASE P2_UPRIGHT": 0.0,
+      "P1_BASE P3_RIB": 0.0,
+      "P2_UPRIGHT P3_RIB": 0.0
+    },
+    "actual_contact_area_mm2": {
+      "P1_BASE P2_UPRIGHT": 360.0,
+      "P1_BASE P3_RIB": 156.0,
+      "P2_UPRIGHT P3_RIB": 180.0
+    },
+    "weld_front_contact_mm": {
+      "x": [
+        15,
+        75
+      ],
+      "y": 20,
+      "z": 6,
+      "length": 60
+    },
+    "weld_bead_modeled": false
+  },
+  "pdf": {
+    "HLR_samples": [
+      1166,
+      1749,
+      839,
+      584
+    ],
+    "position_dots": 3,
+    "dimension_lines": 10,
+    "center_crosses": 6,
+    "longitudinal_rib_unhatched": true,
+    "transverse_rib_hatched": true,
+    "weld_single_sided_arrow": true,
+    "weld_address_and_triangle_checked": true,
+    "embedded_glyph_heights_mm": {
+      "Б-Б": [
+        6.977,
+        6.977
+      ],
+      "А-А": [
+        7.014,
+        7.014
+      ],
+      "90*": [
+        3.5,
+        3.5
+      ],
+      "50*": [
+        3.5,
+        3.5
+      ],
+      "64*": [
+        3.5,
+        3.505
+      ],
+      "70±0,1": [
+        3.5,
+        3.5,
+        3.5,
+        3.488
+      ],
+      "36±0,1": [
+        3.5,
+        3.5,
+        3.5,
+        3.488
+      ]
+    },
+    "separate_A4": true,
+    "three_positions": true,
+    "three_occurrences": true,
+    "form2": {
+      "form2_mm": [
+        185,
+        40
+      ],
+      "checked_graphs": [
+        "1",
+        "2",
+        "4",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "graph9": "unknown_blank_blocker",
+      "graph35": "not_inserted_without_authority",
+      "required_segments": 24,
+      "organization_verified": false,
+      "release_allowed": false
+    }
+  },
+  "mutations_rejected": [
+    [
+      "base_length",
+      "('bounds', 'P1_BASE', (0.0, 90.5, 0.0, 64.0, 0.0, 6.0), (0, 90, 0, 64, 0, 6))"
+    ],
+    [
+      "base_thickness",
+      "('bounds', 'P1_BASE', (0.0, 90.0, 0.0, 64.0, 0.0, 6.4), (0, 90, 0, 64, 0, 6))"
+    ],
+    [
+      "base_hole_missing",
+      "('volume', 'P1_BASE')"
+    ],
+    [
+      "base_hole_shift",
+      "('cylinder address', 'P1_BASE', [(4.0, 10.4, 10.0, 0.0, 6.0), (4.0, 80.0, 10.0, 0.0, 6.0), (4.0, 10.0, 54.0, 0.0, 6.0), (4.0, 80.0, 54.0, 0.0, 6.0)])"
+    ],
+    [
+      "base_hole_dia",
+      "('volume', 'P1_BASE')"
+    ],
+    [
+      "upright_width",
+      "('bounds', 'P2_UPRIGHT', (15.0, 75.4, 20.0, 26.0, 6.0, 50.0), (15, 75, 20, 26, 6, 50))"
+    ],
+    [
+      "upright_thickness",
+      "('bounds', 'P2_UPRIGHT', (15.0, 75.0, 20.0, 26.4, 6.0, 50.0), (15, 75, 20, 26, 6, 50))"
+    ],
+    [
+      "upright_height",
+      "('bounds', 'P2_UPRIGHT', (15.0, 75.0, 20.0, 26.0, 6.0, 50.4), (15, 75, 20, 26, 6, 50))"
+    ],
+    [
+      "upright_y",
+      "('bounds', 'P2_UPRIGHT', (15.0, 75.0, 20.4, 26.4, 6.0, 50.0), (15, 75, 20, 26, 6, 50))"
+    ],
+    [
+      "upright_gap",
+      "('bounds', 'P2_UPRIGHT', (15.0, 75.0, 20.0, 26.0, 6.4, 50.4), (15, 75, 20, 26, 6, 50))"
+    ],
+    [
+      "upright_hole_shift",
+      "('cylinder address', 'P2_UPRIGHT', [(5.0, 27.0, 32.0, 20.0, 26.0), (5.0, 63.0, 32.5, 20.0, 26.0)])"
+    ],
+    [
+      "upright_hole_missing",
+      "('volume', 'P2_UPRIGHT')"
+    ],
+    [
+      "upright_hole_dia",
+      "('volume', 'P2_UPRIGHT')"
+    ],
+    [
+      "rib_offset",
+      "('bounds', 'P3_RIB', (44.4, 50.4, 26.0, 52.0, 6.0, 36.0), (44, 50, 26, 52, 6, 36))"
+    ],
+    [
+      "rib_foot",
+      "('bounds', 'P3_RIB', (44.0, 50.0, 26.0, 52.4, 6.0, 36.00000000000476), (44, 50, 26, 52, 6, 36))"
+    ],
+    [
+      "rib_height",
+      "('bounds', 'P3_RIB', (44.0, 50.0, 26.0, 52.0, 6.0, 36.40000000000988), (44, 50, 26, 52, 6, 36))"
+    ],
+    [
+      "rib_thickness",
+      "('bounds', 'P3_RIB', (44.0, 50.4, 26.0, 52.0, 6.0, 36.0), (44, 50, 26, 52, 6, 36))"
+    ],
+    [
+      "rib_missing",
+      "XCAF occurrence names/count"
+    ],
+    [
+      "names_swap",
+      "('bounds', 'P2_UPRIGHT', (44.0, 50.0, 26.0, 52.0, 6.0, 36.0), (15, 75, 20, 26, 6, 50))"
+    ],
+    [
+      "wrong_longitudinal_rib_hatch",
+      "('longitudinal rib should not hatch', 431, 116)"
+    ],
+    [
+      "missing_rib_hatch",
+      "('material hatch missing', 461, 236)"
+    ],
+    [
+      "wrong_length",
+      "('text', '90*')"
+    ],
+    [
+      "bad_section_direction",
+      "('arrow', (159, 183), (-1, 0))"
+    ],
+    [
+      "wrong_position",
+      "('position', 'P2_UPRIGHT')"
+    ],
+    [
+      "wrong_note",
+      "('text', 'Шовнавсейпрямойлинииконтакта.')"
+    ],
+    [
+      "small_label",
+      "('actual glyph cap height', 'А-А', [4.007946448584294, 4.007946448584294])"
+    ],
+    [
+      "missing_weld",
+      "weld contact leader"
+    ],
+    [
+      "weld_wrong_address",
+      "weld contact leader"
+    ],
+    [
+      "weld_wrong_type",
+      "weld type/leg/face side"
+    ],
+    [
+      "weld_wrong_leg",
+      "weld type/leg/face side"
+    ],
+    [
+      "weld_wrong_side",
+      "weld type/leg/face side"
+    ],
+    [
+      "weld_double_arrow",
+      "bilateral weld arrow"
+    ],
+    [
+      "weld_bad_symbol",
+      "right-angle weld leg symbol"
+    ],
+    [
+      "wrong_name",
+      "spec designation/name"
+    ],
+    [
+      "wrong_quantity",
+      "spec count"
+    ],
+    [
+      "form2_old_height",
+      "FORM2_GRID_MISSING"
+    ],
+    [
+      "form2_litera_missing",
+      "FORM2_GRID_MISSING"
+    ],
+    [
+      "form2_org_split",
+      "FORM2_GRID_EXTRA"
+    ],
+    [
+      "form2_wrong_designation",
+      "FORM2_FIELD_2: 'СПУРВ.0125 СБ'"
+    ],
+    [
+      "form2_missing_count",
+      "FORM2_FIELD_8: ''"
+    ],
+    [
+      "form2_wrong_count",
+      "FORM2_FIELD_8: '2'"
+    ],
+    [
+      "form2_org_placeholder",
+      "FORM2_FIELD_9: 'Учебный образец'"
+    ],
+    [
+      "form2_fake_version",
+      "FORM2_GRID_EXTRA"
+    ],
+    [
+      "quantity masked",
+      "spec position or quantity masked"
+    ],
+    [
+      "dot masked",
+      "masked dot"
+    ],
+    [
+      "weld symbol masked",
+      "masked weld leader or triangle"
+    ]
+  ],
+  "sha256": {
+    "SPURV-0125.step": "90abb29675dfa4b1a497980edcb27e551f773653d7a473fc9e98264814ae6eac",
+    "SPURV-0125.pdf": "25d7a9c9968ab77b211ccf42b304b36916b2ce1543a740d4613cd8abb3aa374e",
+    "specification.pdf": "1f008e429694f8a2c7c8d9f1f4931131ea0e846e0a5f59fceb09a77f9eb74d5c",
+    "specification.csv": "29e915c03015686fe1a235af3f6ae6a85af8d624a761ad17c9eece1a5f9f6cb0",
+    "requirements.json": "76bbd49ae12c84d0c7370566fd2855d242e05271423ef54c116d6946c360d3b3"
+  }
+}

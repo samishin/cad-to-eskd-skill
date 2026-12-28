@@ -1,0 +1,14 @@
+{
+ "designation":"СПУРВ.0185","revision":"01","name":"Опора профильная",
+ "source":"Авторское учебное задание: корпусная опора гражданского измерительного приспособления",
+ "manufacturing_release_allowed":false,"material":"Сталь 45 ГОСТ 1050-2013",
+ "body":{"size":[112,76,36],"left_land":[6,28,12,64,36,40],"right_land":[84,106,12,64,36,43]},
+ "saddle":{"vertex_x":56,"vertex_z":18,"focal_mm":8,"y":[12,64],"mouth_z":36,"half_width":24,"equation_local":"z'=x'^2/32","profile_normal_mm":0.1},
+ "blind_holes":[{"x":17,"y":24,"z":40,"diameter":8,"depth":12,"tip_angle":118,"chamfer":0.5},
+ {"x":17,"y":52,"z":40,"diameter":8,"depth":12,"tip_angle":118,"chamfer":0.5},
+ {"x":95,"y":24,"z":43,"diameter":10,"depth":16,"tip_angle":118,"chamfer":0.5},
+ {"x":95,"y":52,"z":43,"diameter":10,"depth":16,"tip_angle":118,"chamfer":0.5}],
+ "tolerances":{"body":"±0,2","land":"±0,1","saddle_address":"±0,1","saddle_length":"±0,1","hole":"±0,1","chamfer":"±0,1","angle":"±1°"},
+ "roughness":{"general":"6,3","saddle":"0,8","left_land":"1,6","right_land":"3,2","blind_bores":"3,2"},
+ "scope":"Nominal geometry, dimensions, profile and roughness specified solely for an educational drawing. No actual mating part, fit, support/contact load, strength, process, mass, certification or manufacturing release."
+}

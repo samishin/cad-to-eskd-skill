@@ -1,0 +1,133 @@
+{
+  "designation": "СПУРВ.0125",
+  "drawing_designation": "СПУРВ.0125 СБ",
+  "revision": "01",
+  "name": "Кронштейн сварной",
+  "parts": [
+    {
+      "position": 1,
+      "section": "Детали",
+      "designation": "СПУРВ.0125.001",
+      "name": "Основание",
+      "quantity": 1
+    },
+    {
+      "position": 2,
+      "section": "Детали",
+      "designation": "СПУРВ.0125.002",
+      "name": "Стойка",
+      "quantity": 1
+    },
+    {
+      "position": 3,
+      "section": "Детали",
+      "designation": "СПУРВ.0125.003",
+      "name": "Ребро",
+      "quantity": 1
+    }
+  ],
+  "base": {
+    "size": [
+      90,
+      64,
+      6
+    ],
+    "holes": [
+      [
+        10,
+        10
+      ],
+      [
+        80,
+        10
+      ],
+      [
+        10,
+        54
+      ],
+      [
+        80,
+        54
+      ]
+    ],
+    "hole_diameter": 8
+  },
+  "upright": {
+    "origin": [
+      15,
+      20,
+      6
+    ],
+    "size": [
+      60,
+      6,
+      44
+    ],
+    "holes": [
+      [
+        27,
+        32
+      ],
+      [
+        63,
+        32
+      ]
+    ],
+    "hole_diameter": 10
+  },
+  "rib": {
+    "x": [
+      44,
+      50
+    ],
+    "profile_yz": [
+      [
+        26,
+        6
+      ],
+      [
+        52,
+        6
+      ],
+      [
+        26,
+        36
+      ]
+    ]
+  },
+  "weld": {
+    "status": "educational_designation_only",
+    "standard": "ГОСТ 5264-80",
+    "type": "Т1",
+    "leg_mm": 4,
+    "contact": {
+      "x": [
+        15,
+        75
+      ],
+      "y": 20,
+      "z": 6
+    },
+    "front_side": "negative Y",
+    "continuous_open_line": true,
+    "other_contacts": "unresolved",
+    "cad_bead": false
+  },
+  "manufacturing_release_allowed": false,
+  "author_training_mounting_dimensions": {
+    "base_pitch": [
+      70,
+      44
+    ],
+    "base_offsets": [
+      10,
+      10
+    ],
+    "base_diameter": 8,
+    "upright_pitch": 36,
+    "upright_offset_x": 27,
+    "upright_height": 32,
+    "upright_diameter": 10,
+    "symmetric_tolerance_mm": 0.1
+  }
+}

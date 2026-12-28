@@ -1,0 +1,21 @@
+{
+  "designation": "СПУРВ.0059",
+  "revision": "01",
+  "source": "Авторское учебное задание; не извлечение из произвольного STEP",
+  "manufacturing_release_allowed": false,
+  "nominal": {
+    "overall": 88, "flange_thickness": 22, "flange_diameter": 84,
+    "flat_planes_y": [-35, 35], "flat_spacing": 70,
+    "external_thread": {"nominal": 40, "pitch": 1.5, "class": "6g", "boundary_x": 20, "model": "major cylinder"},
+    "internal_thread": {"nominal": 30, "pitch": 2, "class": "6H", "boundary_x": 66, "model": "pilot cylinder d28"},
+    "seat": {"diameter": 48, "fit": "h6", "deviations_mm": [0,-0.016], "axial_interval": [24,66], "Ra": 0.8},
+    "bore": {"diameter":20, "fit":"H7", "deviations_mm":[0.021,0], "axial_interval":[1,58], "Ra":1.6},
+    "clearance": {"diameter":28, "step_x":58},
+    "groove": {"diameter":37,"start_x":20,"width":4,"Ra":3.2},
+    "slot": {"start_x":30,"end_x":60,"center_y":0,"width":8,"floor_z":21,"dim_from_opposite_generator":45,"end_radius_reference":4,"Ra":3.2},
+    "holes": {"diameter":8,"axial_interval":[66,88],"centers_yz":[[-20,-20],[-20,20],[20,-20],[20,20]]},
+    "chamfers": [{"x":[0,1],"size":1,"count":2},{"x":[66,68],"size":2,"count":1},{"x":[86,88],"size":2,"count":1},{"x":[86.5,88],"size":1.5,"count":1}]
+  },
+  "general_Ra":6.3, "material":"Сталь 45 ГОСТ 1050-2013",
+  "note": "The declared fits, thread pitch/class, roughness, datum and tolerance are author requirements; thread geometry is symbolic only."
+}

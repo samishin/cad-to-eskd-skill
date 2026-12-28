@@ -1,0 +1,12 @@
+{
+ "designation":"СПУРВ.0076","revision":"01","source":"Авторское учебное задание: корпус подшипниковой опоры гражданского транспортёра",
+ "manufacturing_release_allowed":false,"material":"СЧ20 ГОСТ 1412-85","density_kg_m3":7100,
+ "base":{"x":[0,100],"y":[-32,32],"z":[0,12]},
+ "tube":{"x":[22,78],"axis_yz":[0,42],"outer_diameter":40,"bore_diameter":20,"bore_deviations":[0.021,0],"bore_Ra":1.6,"outer_pm":0.2,"length_pm":0.1},
+ "counterbores":[{"side":"left","diameter":28,"depth":10,"diameter_limits":[0.1,0],"depth_pm":0.1,"Ra":3.2},{"side":"right","diameter":30,"depth":8,"diameter_limits":[0.1,0],"depth_pm":0.1,"Ra":3.2}],
+ "chamfers":[{"side":"left","outer_end":1.0,"pm":0.1,"angle":45},{"side":"right","outer_end":1.0,"pm":0.1,"angle":45}],
+ "ribs":[{"id":"Р1","xz":[[6,12],[45,12],[45,27],[22,27]],"thickness":8,"thickness_pm":0.1,"role":"longitudinal rib","section_x":35},{"id":"Р2","xz":[[55,12],[94,12],[78,27],[55,27]],"thickness":10,"thickness_pm":0.1,"role":"longitudinal rib","section_x":66}],
+ "mounts":{"centers":[[12,-22],[12,22],[88,-22],[88,22]],"diameter":8,"deviations":[0.2,0],"position_pm":0.1},
+ "requirements":{"linear_general_pm":0.2,"angle_general_pm_deg":1,"base_height_pm":0.1,"axis_height_pm":0.1,"tube_x_offset_pm":0.1,"rib_position_pm":0.1,"bottom_Ra":3.2,"general_Ra":12.5,"bottom_datum":"А","axis_parallelism":0.05},
+ "notes":"Геометрия учебная, номинальная готовая деталь; уклоны, литейные радиусы, припуски и допуски отливки не утверждались. Не для производства."
+}

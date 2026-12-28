@@ -1,0 +1,53 @@
+{
+  "designation": "СПУРВ.0073",
+  "revision": "02",
+  "source": "Авторское учебное задание: специальный болт установочной оснастки гражданского измерительного стенда",
+  "manufacturing_release_allowed": false,
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "density_kg_m3": 7850,
+  "head": {
+    "across_flats": 24,
+    "thickness": 10,
+    "top_chamfer": 1,
+    "chamfer_angle_deg": 45,
+    "top_across_flats": 22
+  },
+  "shoulder": {
+    "diameter": 18,
+    "length": 18,
+    "fit": "h6",
+    "lower_deviation": -0.011,
+    "Ra": 1.6
+  },
+  "groove": {
+    "diameter": 14,
+    "width": 3
+  },
+  "thread": {
+    "designation": "M16×1,5-6g",
+    "major_diameter": 16,
+    "pitch": 1.5,
+    "end_chamfer": 1,
+    "chamfer_angle_deg": 45,
+    "symbolic_only": true,
+    "hand": "right",
+    "cylindrical_envelope_length": 24,
+    "thread_dimension_from_tip": 25,
+    "thread_dimension_pm": 0.2,
+    "graphical_gap_mm": 1.2,
+    "semantic_revision": "Номинал цилиндрической оболочки 24 сохранён; рабочая длина обозначена по ГОСТ 2.311-68 рис.9а от торца x56 до границы x31, 25 мм. Авторское отклонение ±0,2 учитывает прежние ±0,1 отдельно у цилиндрического участка и фаски; это более широкое новое учебное требование, не эквивалент прежнего контроля физического цилиндра; отдельный допуск цилиндрического участка не назначается."
+  },
+  "requirements": {
+    "linear_general_pm": 0.2,
+    "angle_general_pm_deg": 1,
+    "head_af_pm": 0.1,
+    "length_pm": 0.1,
+    "groove_dia_pm": 0.1,
+    "chamfer_pm": 0.1,
+    "seating_face_Ra": 3.2,
+    "general_Ra": 6.3,
+    "datum_axis": "А",
+    "seat_perpendicularity": 0.05
+  },
+  "notes": "Гладкая STEP-оболочка номинального наружного диаметра без винтовых поверхностей. Номинальная длина цилиндра 24 мм не утверждает физическую длину полного витка; длина резьбы по рис.9а 25±0,2 мм. Тонкая линия — условный бумажный зазор, не размер впадин."
+}

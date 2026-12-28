@@ -23,6 +23,39 @@
       "pass": true
     },
     {
+      "check": "form1",
+      "pass": true,
+      "details": {
+        "format": "А3",
+        "page_mm": [
+          420.0,
+          297.0
+        ],
+        "frame_margins_mm": [
+          20,
+          5,
+          5,
+          5
+        ],
+        "form1_mm": [
+          185,
+          55
+        ],
+        "fields_checked": [
+          "1",
+          "2",
+          "3",
+          "5",
+          "6",
+          "8",
+          "9",
+          "10",
+          "35"
+        ],
+        "approval_checked": false
+      }
+    },
+    {
       "check": "long_rib_blank",
       "pass": true,
       "ink_ratio": 0.00223
@@ -59,5 +92,5 @@
     }
   ],
   "release_allowed": false,
-  "pdf_sha256": "3e259a2dc5f90678e7b7ee2d86951bab7138b82fe0be40b526f7d59db740d05c"
+  "pdf_sha256": "c79f861870e8889db53ee46ede7cc386abeb9b8c08234a79975c40ac87da5654"
 }

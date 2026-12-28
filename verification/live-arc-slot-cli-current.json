@@ -1,0 +1,293 @@
+{
+  "scope": "narrow arc slot plate: FreeCAD BRep and independent CADQuery HLR/section areas; educational numeric addresses only",
+  "positive": [
+    {
+      "case": "original",
+      "step_sha256": "43c8b5cd3e575d7d633a5cbc17e75b9a9958e5eec008bc5c79b18d3457395e76",
+      "pdf_sha256": "4f556e84ebf03c38e3026c5f4b4d53da9456d68b81c6ccf649868673cfc0b4f4",
+      "requirement_sha256": "10f0951f98cb2a67191a34d750f29b65bb7f0ba0b3638969aa1415f1a18caa9d",
+      "size": {
+        "outer_dia": 110.0,
+        "thickness": 12.0,
+        "flat_x": 48.0,
+        "center_dia": 20.0,
+        "chamfer": 1.0
+      },
+      "slots": [
+        {
+          "id": "S1",
+          "radius": 28.0,
+          "width": 6.0,
+          "start_deg": 20.0,
+          "span_deg": 80.0
+        },
+        {
+          "id": "S2",
+          "radius": 40.0,
+          "width": 8.0,
+          "start_deg": 195.0,
+          "span_deg": 60.0
+        }
+      ],
+      "ports": [
+        {
+          "id": "P3",
+          "x": -30.0,
+          "y": 20.0,
+          "bore": 7.0,
+          "counter": 12.0,
+          "depth": 4.0
+        },
+        {
+          "id": "P4",
+          "x": 24.0,
+          "y": -28.0,
+          "bore": 9.0,
+          "counter": 14.0,
+          "depth": 5.0
+        }
+      ],
+      "section_areas_compared": [
+        {
+          "loops": 3,
+          "area_mm2": 982.5917831817408,
+          "freecad_area_mm2": 982.5917831817536
+        },
+        {
+          "loops": 3,
+          "area_mm2": 867.3763343524669,
+          "freecad_area_mm2": 867.3763343524671
+        },
+        {
+          "loops": 4,
+          "area_mm2": 909.9999999999948,
+          "freecad_area_mm2": 910.0000000000216
+        }
+      ],
+      "BRep_delta": [
+        0.0,
+        0.0
+      ],
+      "analytic_volume_delta_mm3": 1.4115357771515846e-09,
+      "HLR_samples": [
+        1092,
+        3939,
+        812,
+        1025,
+        1176
+      ]
+    },
+    {
+      "case": "novel",
+      "step_sha256": "46c775c23a7bff659efccafcbe95dd8a99d52779feb8e7a064f51838485c7eeb",
+      "pdf_sha256": "1b2741dd6f36f9cf8506cf36e1cc99d00360e3820784c42045af5e114c32928f",
+      "requirement_sha256": "fc935e550260eaa2f6ee2211841be414aca01dbe892441df29c7d5dc62ba007e",
+      "size": {
+        "outer_dia": 112.0,
+        "thickness": 13.0,
+        "flat_x": 49.0,
+        "center_dia": 22.0,
+        "chamfer": 1.0
+      },
+      "slots": [
+        {
+          "id": "S1",
+          "radius": 27.5,
+          "width": 5.5,
+          "start_deg": 18.0,
+          "span_deg": 84.0
+        },
+        {
+          "id": "S2",
+          "radius": 41.0,
+          "width": 8.5,
+          "start_deg": 197.0,
+          "span_deg": 58.0
+        }
+      ],
+      "ports": [
+        {
+          "id": "P3",
+          "x": -31.0,
+          "y": 21.0,
+          "bore": 8.0,
+          "counter": 13.0,
+          "depth": 4.5
+        },
+        {
+          "id": "P4",
+          "x": 25.0,
+          "y": -29.0,
+          "bore": 9.5,
+          "counter": 14.5,
+          "depth": 5.5
+        }
+      ],
+      "section_areas_compared": [
+        {
+          "loops": 3,
+          "area_mm2": 1072.6017991848576,
+          "freecad_area_mm2": 1072.6017991848628
+        },
+        {
+          "loops": 3,
+          "area_mm2": 936.4525882416855,
+          "freecad_area_mm2": 936.4525882416855
+        },
+        {
+          "loops": 4,
+          "area_mm2": 985.9999999999936,
+          "freecad_area_mm2": 986.000000000021
+        }
+      ],
+      "BRep_delta": [
+        0.0,
+        0.0
+      ],
+      "analytic_volume_delta_mm3": -3.1723175197839737e-09,
+      "HLR_samples": [
+        1116,
+        4087,
+        844,
+        1058,
+        1233
+      ]
+    },
+    {
+      "case": "boundary",
+      "step_sha256": "36fb87b6abc1605127adad28a19cb4f1917d724b41bff97b2f8542110582c2bf",
+      "pdf_sha256": "d39234db1f00d682bf5db5dfa35ff1eb9f4c5c2f8a62566b5f0081810f7a40a6",
+      "requirement_sha256": "ad67985d028be61cd0e1144f1d2cb922fd2a4a0da1c0f408de8a64d0c613c9e9",
+      "size": {
+        "outer_dia": 108.0,
+        "thickness": 11.0,
+        "flat_x": 46.0,
+        "center_dia": 18.0,
+        "chamfer": 0.8
+      },
+      "slots": [
+        {
+          "id": "S1",
+          "radius": 29.0,
+          "width": 7.0,
+          "start_deg": 24.0,
+          "span_deg": 72.0
+        },
+        {
+          "id": "S2",
+          "radius": 39.0,
+          "width": 7.0,
+          "start_deg": 191.0,
+          "span_deg": 64.0
+        }
+      ],
+      "ports": [
+        {
+          "id": "P3",
+          "x": -29.0,
+          "y": 19.0,
+          "bore": 6.5,
+          "counter": 11.5,
+          "depth": 3.5
+        },
+        {
+          "id": "P4",
+          "x": 23.0,
+          "y": -26.0,
+          "bore": 8.5,
+          "counter": 13.5,
+          "depth": 4.5
+        }
+      ],
+      "section_areas_compared": [
+        {
+          "loops": 3,
+          "area_mm2": 870.0544197214795,
+          "freecad_area_mm2": 870.0544197214841
+        },
+        {
+          "loops": 3,
+          "area_mm2": 806.6878237204376,
+          "freecad_area_mm2": 806.6878237204423
+        },
+        {
+          "loops": 4,
+          "area_mm2": 834.7199999999959,
+          "freecad_area_mm2": 834.7200000000179
+        }
+      ],
+      "BRep_delta": [
+        0.0,
+        0.0
+      ],
+      "analytic_volume_delta_mm3": -4.6566128730773926e-09,
+      "HLR_samples": [
+        1056,
+        3786,
+        778,
+        881,
+        1163
+      ]
+    },
+    {
+      "case": "demo",
+      "pdf_sha256": "18b6313b07fa8d456c6f130fea202e86b9678db7c47586d2b0f4ce9437ddc45f"
+    }
+  ],
+  "negative": [
+    "stale_hash",
+    "unknown_gdt",
+    "unknown_fit",
+    "missing_scope",
+    "wrong_scope",
+    "wrong_orientation",
+    "missing_orientation",
+    "wrong_angle",
+    "wrong_radius",
+    "swap_slots",
+    "wrong_port",
+    "missing_dev",
+    "wrong_angle_dev",
+    "extra_dev",
+    "missing_ra",
+    "wrong_ra",
+    "missing_nominal",
+    "wrong_chamfer_angle",
+    "no_requirements",
+    "designation_overflow",
+    "material_overflow",
+    "geometry_missing_slot",
+    "geometry_outside_start",
+    "geometry_outside_span",
+    "geometry_wrong_width",
+    "geometry_shift_slot_center",
+    "geometry_wrong_cap",
+    "geometry_missing_chamfer",
+    "geometry_wrong_chamfer_angle",
+    "geometry_wrong_depth",
+    "geometry_missing_counter",
+    "geometry_extra_hole",
+    "geometry_extra_flat",
+    "geometry_rotate",
+    "geometry_translate",
+    "geometry_extra_root",
+    "same_volume_new_sha_other_station",
+    "same_volume_new_sha_other_port",
+    "pdf_false_section",
+    "pdf_small_section",
+    "pdf_missing_slot_axis",
+    "pdf_wrong_angle_curve",
+    "pdf_reverse_cut",
+    "pdf_swap_slots",
+    "pdf_wrong_radius",
+    "pdf_swap_port_rows",
+    "pdf_wrong_ra",
+    "pdf_masked_angle_cell",
+    "pdf_masked_trace",
+    "pdf_masked_general",
+    "tamper_pdf"
+  ],
+  "positive_count": 4,
+  "negative_count": 51,
+  "manufacturing_release_allowed": false
+}

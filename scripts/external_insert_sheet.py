@@ -12,6 +12,21 @@ def thread(s,a,b,mode):
  s.c.setLineWidth(.48*U);s.c.circle(*s.p(a,b),6.25*U)
  r=6.5 if mode=="merged_m3" else 7.5
  s.c.setLineWidth(.18*U);s.c.arc((a-r)*U,(420-b-r)*U,(a+r)*U,(420-b+r)*U,25,270)
+def note_rows(req):
+ from reportlab.pdfbase.pdfmetrics import stringWidth,registerFont
+ from reportlab.pdfbase.ttfonts import TTFont
+ registerFont(TTFont("Drawing","/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"))
+ y=298
+ for _,note in sorted(req["notes"].items(),key=lambda z:int(z[0])):
+  words=note.split();line=""
+  while words:
+   trial=(line+" "+words[0]).strip()
+   if stringWidth(trial,"Drawing",3.55*U)/U>181:
+    yield y,line
+    y+=6.2;line=""
+   else:line=trial;words.pop(0)
+  yield y,line
+  y+=6.2
 def draw(path,g,req,mode=""):
  s=Sheet(path,594,420);s.rect(20,5,589,415,.6)
  s.text(297,23,"Плита подкладная. Отверстия детали и вставки сборки",5)
@@ -36,13 +51,13 @@ def draw(path,g,req,mode=""):
   b=86.8
   s.line((a-2,b),(a+2,b),.73)
   s.line((a,b+8),(a,b+1),.29);s.arrow(a,b+1,0,-1)
-  s.text(a+(-4 if a<115 else 4),b+7,"А",3.7)
+  s.text(a+(-4 if a<115 else 4),b+7,"А",7.6)
  s.c.setLineWidth(.25*U);s.c.circle(*s.p(255,196.8),7*U)
  s.line((260,201.7),(270,204.8),.25);s.line((270,204.8),(280,204.8),.25)
- s.text(275,203.5,"I",3.6)
+ s.text(275,203.5,"Б",7.6)
  thread(s,411,177,mode)
  chain(s,(401,177),(421,177));chain(s,(411,167),(411,187))
- s.text(431,173,"I (5:1), группа 1",4.0,False)
+ s.text(431,173,"Б (5:1), группа 1",7.6,False)
  s.text(431,182,"M3–6H, условное изображение",3.8,False)
  s.rect(61,229,289,239,.55);s.line((61,230),(289,230),.25)
  height_dim(s,229,239,311,289,"10")
@@ -57,7 +72,7 @@ def draw(path,g,req,mode=""):
  # Geometry only, local section from a known cylindrical wall; cropped to 34 mm.
  cx=463
  for y,title,assembly in ((91,"А–А (5:1), фрагмент",False),(216,"Группа 2. Схема положения вставки",True)):
-  s.text(cx,y-10,title,4.2)
+  s.text(cx,y-10,title,7.6 if not assembly else 4.2)
   for a,b in ((cx-85,cx-20.75),(cx+20.75,cx+85)):
    poly=[(a,y),(b,y),(b,y+50),(a,y+50)]
    for k in range(5,115,5):
@@ -77,7 +92,7 @@ def draw(path,g,req,mode=""):
    s.text(cx,y+71,"Вставка в модели сборки: Y=282,5…290,5",3.6)
   else:
    s.text(cx,y+62,"⌀8,3 сквозное; вставка на детали не показана",3.85)
- for y,t in ((int(y),t) for y,t in req["notes"].items()):s.text(61,y,t,3.55,False)
+ for y,t in note_rows(req):s.text(405,y,t,3.55,False)
  form1(s,designation=req["designation"],name="Плита подкладная",material="EN AW-6082-T6",scale="1:1",page_format="А2",revision="D",auxiliary=False)
  s.finish()
 def audit(path,g,req):
@@ -87,8 +102,8 @@ def audit(path,g,req):
   verify_form1(p,page_format="А2",designation=req["designation"],name="Плита подкладная",material="EN AW-6082-T6",scale="1:1",revision="D")
   def box(rect):
    return " ".join(p.get_textbox(fitz.Rect(*(v*U for v in rect))).split())
-  for y,t in ((int(y),t) for y,t in req["notes"].items()):
-   if box((60,y-4.5,403,y+2))!=t:raise ValueError("MEC022_NOTE")
+  for y,t in note_rows(req):
+   if box((404,y-4.5,588,y+2))!=t:raise ValueError("MEC022_NOTE")
   paths=p.get_drawings()
   near=lambda a,b:max(abs(x-y) for x,y in zip(a,b))<.035
   for y,cells in table:

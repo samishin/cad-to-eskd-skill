@@ -1,6 +1,6 @@
 {
   "status": "draft_not_for_manufacturing",
-  "source": "shaft.step",
+  "source": "source.step",
   "source_sha256": "9503d3cccc1d259a0e4f8cc33eeb4507d03fa77c884770fc28d5adc68cf47ef4",
   "freecad": "1.0.0",
   "units": "mm",
@@ -228,6 +228,79 @@
         }
       }
     ],
+    "axis_strokes": {
+      "center_mm": [
+        112.5,
+        136.0
+      ],
+      "segments_local_mm": [
+        [
+          -68.0,
+          -62.625
+        ],
+        [
+          -61.125,
+          -60.575
+        ],
+        [
+          -59.075,
+          -53.7
+        ],
+        [
+          -44.85,
+          -36.85
+        ],
+        [
+          -28.0,
+          -21.2
+        ],
+        [
+          -12.85,
+          -4.85
+        ],
+        [
+          3.5,
+          11.733333333333333
+        ],
+        [
+          13.233333333333333,
+          13.783333333333331
+        ],
+        [
+          15.283333333333331,
+          23.516666666666666
+        ],
+        [
+          25.016666666666666,
+          25.566666666666666
+        ],
+        [
+          27.066666666666663,
+          35.3
+        ],
+        [
+          41.5,
+          47.96666666666667
+        ],
+        [
+          49.46666666666667,
+          50.016666666666666
+        ],
+        [
+          51.516666666666666,
+          57.983333333333334
+        ],
+        [
+          59.483333333333334,
+          60.03333333333333
+        ],
+        [
+          61.53333333333333,
+          68.0
+        ]
+      ],
+      "pattern": "explicit_long_and_short_strokes"
+    },
     "native_dimensions": [
       {
         "name": "D1",
@@ -356,6 +429,8 @@
       "нормоконтроль по полному комплекту КД"
     ],
     "coordinate_table_is_not_eskd_verification": false,
+    "organization_field_9": "blank_unconfirmed",
+    "release_blocker": "organization_not_confirmed",
     "pdf_checks": {
       "vector": true,
       "page_count": 1,
@@ -364,6 +439,28 @@
       "text_overlap": false,
       "text_outside_frame": false,
       "dimension_text_crossed_by_stroke": false,
+      "explicit_axis_strokes": 16,
+      "axis_physical_stroke_lengths_mm": [
+        5.377,
+        0.551,
+        5.376,
+        8.004,
+        6.803,
+        8.004,
+        8.237,
+        0.55,
+        8.237,
+        0.55,
+        8.237,
+        6.469,
+        0.55,
+        6.47,
+        0.55,
+        6.469
+      ],
+      "axis_raster_checked": true,
+      "organization_field_9": "blank_unconfirmed",
+      "release_blocker": "organization_not_confirmed",
       "general_tolerance_note": true
     }
   },
@@ -390,7 +487,7 @@
     "Утверждённая основная надпись и применимая редакция ЕСКД"
   ],
   "output_sha256": {
-    "drawing.FCStd": "c695e6b3e3608c5e711cbde6f203827382f5dbc3d564a4f01b7092a41da91133",
-    "drawing.pdf": "be33a570a481437ab931f1dd08b72d8fe78a42390ca33cef6414234ac94e5761"
+    "drawing.FCStd": "2626f9c79c69bbe22767cdb424adc16481c17cf57610b09b7f1db06de898383b",
+    "drawing.pdf": "8f8658a3fd05b11becf31db7edb72136c51611569d290244d3e908a5396b071d"
   }
 }

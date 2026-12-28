@@ -1,0 +1,116 @@
+{
+  "scope": "one real extruded STEP, selected addressed vector PDF chamfer modes only",
+  "positive": [
+    {
+      "id": "small_omitted",
+      "mode": "omitted_45",
+      "paper_leg_mm": [
+        0.6,
+        0.6000000000000014
+      ],
+      "pdf_sha256": "17ff2e4a1fd2bbb099d5b83f0bfae678f22f97ef7a420773ba675261a0746484",
+      "exact_repeat": true
+    },
+    {
+      "id": "small_shown_enlarged",
+      "mode": "shown_45",
+      "paper_leg_mm": [
+        1.2,
+        1.2000000000000028
+      ],
+      "pdf_sha256": "e073eb6d84204805a99243762765147b10022f17bd5852682231cf458b03cd05",
+      "exact_repeat": true
+    },
+    {
+      "id": "large_shown",
+      "mode": "shown_45",
+      "paper_leg_mm": [
+        1.7999999999999972,
+        1.8000000000000007
+      ],
+      "pdf_sha256": "266d22765408eb9a51ca4e27ab6b90ddf92ed91174187a18ce59417934d31e64",
+      "exact_repeat": true
+    },
+    {
+      "id": "non45_two_linear",
+      "mode": "shown_two_linear",
+      "paper_leg_mm": [
+        4,
+        2
+      ],
+      "pdf_sha256": "4c00b05c51a6e8fa22d659a4019ba63eb56fe82167cb65eb3e1f29e75e75fca0",
+      "exact_repeat": true
+    }
+  ],
+  "negative_rejected": [
+    {
+      "id": "still_drawn_omitted",
+      "reason": "CHAMFER_REVIEW: omitted mode still shows chamfer"
+    },
+    {
+      "id": "wrong_omitted_address",
+      "reason": "CHAMFER_REVIEW: missing or duplicate thin segment"
+    },
+    {
+      "id": "wrong_omitted_value",
+      "reason": "CHAMFER_REVIEW: wrong, missing or displaced chamfer size text: '0,7×45°' != '0,6×45°'"
+    },
+    {
+      "id": "erased_shown",
+      "reason": "CHAMFER_REVIEW: missing or duplicate contour segment"
+    },
+    {
+      "id": "masked_shown",
+      "reason": "CHAMFER_REVIEW: masked contour"
+    },
+    {
+      "id": "wrong_combined",
+      "reason": "CHAMFER_REVIEW: wrong, missing or displaced chamfer size text: '2×45°' != '1,8×45°'"
+    },
+    {
+      "id": "missing_exterior_extension",
+      "reason": "CHAMFER_REVIEW: missing or duplicate thin segment"
+    },
+    {
+      "id": "inward_arrow",
+      "reason": "CHAMFER_REVIEW: wrong arrow direction or endpoint"
+    },
+    {
+      "id": "thick_dimension",
+      "reason": "CHAMFER_REVIEW: missing or duplicate thin segment"
+    },
+    {
+      "id": "missing_label",
+      "reason": "CHAMFER_REVIEW: wrong, missing or displaced chamfer size text: '' != '1,8×45°'"
+    },
+    {
+      "id": "wrong_non45_leg",
+      "reason": "CHAMFER_REVIEW: wrong, missing or displaced chamfer size text: '6' != '4'"
+    },
+    {
+      "id": "omitted_after_enlargement",
+      "reason": "CHAMFER_REVIEW: omitted 45 chamfer exceeds 1 mm on paper"
+    },
+    {
+      "id": "omitted_big",
+      "reason": "CHAMFER_REVIEW: omitted 45 chamfer exceeds 1 mm on paper"
+    },
+    {
+      "id": "omitted_other_angle",
+      "reason": "CHAMFER_REVIEW: only 45-degree omitted chamfer supported by 5.44"
+    },
+    {
+      "id": "dishonest45",
+      "reason": "CHAMFER_REVIEW: combined 45 label on non-45 edge"
+    },
+    {
+      "id": "wrong_leg",
+      "reason": "CHAMFER_REVIEW: nominal leg dimensions do not match exact STEP"
+    },
+    {
+      "id": "wrong_edge",
+      "reason": "CHAMFER_REVIEW: source chamfer edge missing or ambiguous"
+    }
+  ],
+  "manufacturing_release_allowed": false
+}

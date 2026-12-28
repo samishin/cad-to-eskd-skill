@@ -1,0 +1,326 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 37,
+    "cylinders": [
+      [
+        7.5,
+        18.0,
+        11.0,
+        7.0,
+        12.0
+      ],
+      [
+        7.5,
+        82.0,
+        11.0,
+        7.0,
+        12.0
+      ],
+      [
+        7.5,
+        18.0,
+        89.0,
+        7.0,
+        12.0
+      ],
+      [
+        7.5,
+        82.0,
+        89.0,
+        7.0,
+        12.0
+      ],
+      [
+        4.25,
+        18.0,
+        11.0,
+        0.6,
+        7.0
+      ],
+      [
+        4.25,
+        82.0,
+        11.0,
+        0.6,
+        7.0
+      ],
+      [
+        4.25,
+        18.0,
+        89.0,
+        0.6,
+        7.0
+      ],
+      [
+        4.25,
+        82.0,
+        89.0,
+        0.6,
+        7.0
+      ]
+    ],
+    "cones": [
+      [
+        44.999999999974314,
+        18.0,
+        11.0,
+        4.850000000004349,
+        0.0,
+        0.6000000000000008
+      ],
+      [
+        44.999999999974314,
+        82.0,
+        11.0,
+        4.850000000004349,
+        0.0,
+        0.6
+      ],
+      [
+        44.999999999974314,
+        18.0,
+        89.0,
+        4.850000000004349,
+        0.0,
+        0.6000000000000008
+      ],
+      [
+        44.999999999974314,
+        82.0,
+        89.0,
+        4.850000000004349,
+        0.0,
+        0.6
+      ]
+    ],
+    "A_cut_section_z_mm": 26,
+    "A_full_view_z_mm": 38,
+    "B_cut_section_z_mm": 12,
+    "B_full_view_z_mm": 38,
+    "volume_mm3": 209752.71645443403,
+    "analytical_volume_mm3": 209752.71645443424
+  },
+  "pdf": {
+    "roughness": {
+      "result": "pass",
+      "main_scale": 1.5,
+      "bracket_scale": 1,
+      "parameter": "Ra 6,3"
+    },
+    "text_layout_normative_subset": {
+      "physical_label_heights": [
+        {
+          "label": "А-А",
+          "center_baseline_mm": [
+            435,
+            18
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        },
+        {
+          "label": "Б-Б",
+          "center_baseline_mm": [
+            435,
+            163
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        },
+        {
+          "label": "А",
+          "center_baseline_mm": [
+            41,
+            264
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        },
+        {
+          "label": "А",
+          "center_baseline_mm": [
+            258.5,
+            264
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        },
+        {
+          "label": "Б",
+          "center_baseline_mm": [
+            62,
+            137
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        },
+        {
+          "label": "Б",
+          "center_baseline_mm": [
+            62,
+            354
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        }
+      ],
+      "reference_dimension_ink_height_mm": 3.457,
+      "tt_header_omitted": true,
+      "tt_above_form1": true
+    },
+    "full_HLR_sample_counts": [
+      734,
+      3910,
+      824,
+      1465
+    ],
+    "rear_surfaces_visible_unhatched": true,
+    "table_cells": 15,
+    "checked_crosses": 4,
+    "checked_dim_lines": 15,
+    "checked_positional_leaders": 4,
+    "unilateral": [
+      {
+        "nominal": "⌀8,5",
+        "deviation": "+0,1",
+        "origin_mm": [
+          372.939,
+          275.3
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      },
+      {
+        "nominal": "⌀15",
+        "deviation": "+0,2",
+        "origin_mm": [
+          499.852,
+          225.3
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      }
+    ],
+    "chamfer_exterior_arrows": true,
+    "angle_arc": true
+  },
+  "mutations_rejected": [
+    [
+      "v_shift",
+      "('required plane address', (0, 100, 28, 50, 16, 38, 0, 0.7071067811865476, 0.7071067811865476))"
+    ],
+    [
+      "v_angle",
+      "('required plane address', (0, 100, 28, 50, 16, 38, 0, 0.7071067811865476, 0.7071067811865476))"
+    ],
+    [
+      "v_depth",
+      "('required plane address', (0, 100, 28, 50, 16, 38, 0, 0.7071067811865476, 0.7071067811865476))"
+    ],
+    [
+      "relief_shift",
+      "('required plane address', (46, 54, 22, 40, 26, 26, 0, 0, 1))"
+    ],
+    [
+      "relief_depth",
+      "('required plane address', (46, 54, 22, 40, 26, 26, 0, 0, 1))"
+    ],
+    [
+      "mount_shift",
+      "cylinder address or counterbore depth/entry"
+    ],
+    [
+      "counterbore_reverse",
+      "cylinder address or counterbore depth/entry"
+    ],
+    [
+      "counterbore_depth",
+      "cylinder address or counterbore depth/entry"
+    ],
+    [
+      "general_unscaled",
+      "roughness short leg"
+    ],
+    [
+      "bracket_oversized",
+      "roughness short leg"
+    ],
+    [
+      "small_image_labels",
+      "('physical label cap height', 'А-А', (435, 18), 5.009444444444444, 3.4572222222222218)"
+    ],
+    [
+      "old_tt_header",
+      "TT header without characteristic"
+    ],
+    [
+      "tt_left",
+      "('addressed normative text', '1. Общие допуски по ГОСТ 30893.1-2002 - m.', (405, 321), 0)"
+    ],
+    [
+      "A_section_only",
+      "('full HLR missing or shifted', 2)"
+    ],
+    [
+      "B_section_only",
+      "('full HLR missing or shifted', 3)"
+    ],
+    [
+      "wrong_A_label",
+      "('addressed normative text', 'А-А', (435, 18), 0)"
+    ],
+    [
+      "wrong_angle",
+      "['90°±0,5°']"
+    ],
+    [
+      "wrong_ra",
+      "two V flank labels"
+    ],
+    [
+      "wrong_relief_height",
+      "['26±0,1']"
+    ],
+    [
+      "wrong_table",
+      "('coordinate table', 4, 1, '18', '82')"
+    ],
+    [
+      "reverse_cut_arrow",
+      "('addressed normative text', 'А', (41, 264), 0)"
+    ],
+    [
+      "wrong_counterbore_fit",
+      "['⌀15+0,2']"
+    ],
+    [
+      "wrong_chamfer_count",
+      "['4фаски']"
+    ],
+    [
+      "rear top masked",
+      "rear upper line masked"
+    ],
+    [
+      "left Ra masked",
+      "addressed label raster invisible"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "v_shift": 3.2014213502407074e-10,
+    "v_angle": -798.1079086402315,
+    "v_depth": 2079.000000000291,
+    "relief_shift": 2.9103830456733704e-10,
+    "relief_depth": 142.00000000032014,
+    "mount_shift": 4.0745362639427185e-10,
+    "counterbore_reverse": 2.3283064365386963e-10,
+    "counterbore_depth": -191.9513111342094
+  },
+  "sha256": {
+    "SPURV-0067.step": "ad2d00483e2aee36d7727b0d6ab64c4e5c27e19ed62ee69e9809f1c8b48c7bf6",
+    "SPURV-0067.pdf": "9cdacc7db5f7f96c23b3cd2771c0eefbe84077c894074ab8335a09e64be69b79",
+    "requirements.json": "954079889036680c8f465442e1cfc0a6bb7ef5f5c7bcadd19800821a19c98689"
+  }
+}

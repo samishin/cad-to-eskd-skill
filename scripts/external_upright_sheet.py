@@ -21,12 +21,13 @@ def draw(path,g,req,mutation=""):
  width_dim(s,112,452,47,63,"340")
  height_dim(s,63,123,490,452,"60")
  for x,dx,label in ((109,1,"Б"),(455,-1,"А")):
-  s.text(x-dx*12,83,label,4.4)
+  s.text(x-dx*12,83,label,7.88)
   if mutation!="no_view_arrow" or label!="Б":
    s.line((x-dx*14,94),(x,94),.45);s.arrow(x,94,dx,0)
  for i,base in enumerate((81,271)):
   vv=chr(1040+i)
-  s.text(base+60,144,f"Торец {vv} (2:1)",4.5)
+  s.text(base+40,144,"Торец",4.5)
+  s.text(base+70,144,f"{vv} (2:1)",7.88)
   for e in g["ends"][i]:
    open_poly(s,[(base+2*x,152+2*y) for x,y in e])
   height_dim(s,152,272,base-13,base,"60")
@@ -54,7 +55,7 @@ def draw(path,g,req,mutation=""):
  s.text(x+53,281,"4 сквозные сердцевины",3.6)
  for y,t in req["notes"]:
   if mutation=="length" and y==327:t=t.replace("20 мм","340 мм")
-  s.text(61,y,t,3.55,False)
+  s.text(405,297+8*list(v[0] for v in req["notes"]).index(y),t,3.55,False)
  form1(s,designation=req["designation"],name=TITLE,material="MISUMI HFSB6-6060",scale="1:1",page_format="А2",revision="B",auxiliary=False)
  s.finish()
 def audit(path,g,req):
@@ -62,8 +63,9 @@ def audit(path,g,req):
  with fitz.open(path) as d:
   p,=d
   verify_form1(p,page_format="А2",designation=req["designation"],name=TITLE,material="MISUMI HFSB6-6060",scale="1:1",revision="B")
-  for y,t in req["notes"]:
-   actual=" ".join(p.get_textbox(fitz.Rect(60*U,(y-4.5)*U,401*U,(y+2)*U)).split())
+  for idx,(y,t) in enumerate(req["notes"]):
+   ny=297+8*idx
+   actual=" ".join(p.get_textbox(fitz.Rect(404*U,(ny-5)*U,589*U,(ny+2)*U)).split())
    if actual!=t:raise ValueError("MEC003_NOTE")
   paths=p.get_drawings()
   def near(p,q):return max(abs(a-b) for a,b in zip(p,q))<.035
@@ -84,7 +86,9 @@ def audit(path,g,req):
          and near(tuple(v/U for v in d["items"][0][1]),(a+8*cos(radians(25)),b-8*sin(radians(25))))
          and near(tuple(v/U for v in d["items"][-1][-1]),(a+8*cos(radians(295)),b-8*sin(radians(295))))]
    if len(arcs)!=1:raise ValueError("MEC003_END_THREAD_MARK")
-  if any(box(x,y,w)!=n for x,y,w,n in ((97,83,4,"Б"),(467,83,4,"А"),
+  def arrow_label(x,y):return " ".join(p.get_textbox(fitz.Rect((x-5)*U,(y-8)*U,(x+5)*U,(y+2)*U)).split())
+  if arrow_label(97,83)!="Б" or arrow_label(467,83)!="А":raise ValueError("MEC003_VIEW_LABEL")
+  if any(box(x,y,w)!=n for x,y,w,n in (
       (461,181,9,"Б: 20"),(547,181,9,"А: 20"))):
    raise ValueError("MEC003_VIEW_LABEL")
   for x,dx in ((109,1),(455,-1)):

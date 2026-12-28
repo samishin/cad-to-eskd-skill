@@ -1,0 +1,183 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 126,
+    "actual_helical_bspline_faces": 120,
+    "section_results": [
+      {
+        "z_mm": 0.2,
+        "tooth_tip_count": 30,
+        "root_count": 30,
+        "flank_count": 60,
+        "flank_samples": 1020,
+        "max_involute_tangential_residual_mm": 5.008737956304771e-07,
+        "max_root_tip_radius_residual_mm": 5.647431748911913e-07,
+        "measured_phase_deg_mod_pitch": 0.19098590901507628
+      },
+      {
+        "z_mm": 4,
+        "tooth_tip_count": 30,
+        "root_count": 30,
+        "flank_count": 60,
+        "flank_samples": 1020,
+        "max_involute_tangential_residual_mm": 1.6958758381517554e-05,
+        "max_root_tip_radius_residual_mm": 3.042680884135507e-05,
+        "measured_phase_deg_mod_pitch": 3.8197186342054485
+      },
+      {
+        "z_mm": 7.8,
+        "tooth_tip_count": 30,
+        "root_count": 30,
+        "flank_count": 60,
+        "flank_samples": 1020,
+        "max_involute_tangential_residual_mm": 5.008732019627071e-07,
+        "max_root_tip_radius_residual_mm": 5.647434448974309e-07,
+        "measured_phase_deg_mod_pitch": -4.551548640604322
+      }
+    ],
+    "measured_helix_beta_deg": 30.00000015516728,
+    "geometry_hand": "right",
+    "volume_mm3": 28187.225563350232,
+    "independent_ideal_analytic_volume_mm3": 28187.258271058476,
+    "volume_delta_mm3": -0.03270770824383362,
+    "root_transition_not_modeled": true,
+    "normal_rack_not_defined": true
+  },
+  "pdf": {
+    "stamp_graph9_blank": true,
+    "three_part_table_width_mm": 110,
+    "three_part_table_rows": 20,
+    "dimension_lines_checked": 5,
+    "unilateral_stacks": [
+      {
+        "nominal": "⌀16H7",
+        "deviation": "+0,018",
+        "origin_mm": [
+          316.1,
+          108.153
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      }
+    ],
+    "actual_letter_size_ratio": 2,
+    "actual_core_and_detail_samples": [
+      250,
+      178
+    ],
+    "axial_section_loops": 2,
+    "normative_unhatched_teeth": true,
+    "production_control_unassigned": true
+  },
+  "mutations_rejected": [
+    [
+      "pressure",
+      "actual involute or circle approximation residual"
+    ],
+    [
+      "teeth",
+      "faces"
+    ],
+    [
+      "beta",
+      "involute radial domain"
+    ],
+    [
+      "wrong_hand",
+      "actual involute or circle approximation residual"
+    ],
+    [
+      "thickness",
+      "actual involute or circle approximation residual"
+    ],
+    [
+      "width",
+      "width"
+    ],
+    [
+      "bore",
+      "bore diameter and length"
+    ],
+    [
+      "key_width",
+      "key width/floor/phase and end faces"
+    ],
+    [
+      "key_floor",
+      "key width/floor/phase and end faces"
+    ],
+    [
+      "key_direction",
+      "key width/floor/phase and end faces"
+    ],
+    [
+      "not_involute",
+      "actual involute or circle approximation residual"
+    ],
+    [
+      "straight",
+      "EXTRUSION"
+    ],
+    [
+      "pitch_continuous",
+      "('conventional gear circle', 69.28203230275508, [(129.99999184078638, 109.99998253716362, 69.28203025394015, 0.2199999834100405, '[] 0')])"
+    ],
+    [
+      "hatched_tooth",
+      "tooth must remain unhatched"
+    ],
+    [
+      "wrong_trace",
+      "('arrow', (130, 28), (1.0, 0.0))"
+    ],
+    [
+      "small_label",
+      "actual letter size ratio"
+    ],
+    [
+      "key_width",
+      "('text', '5±0,05')"
+    ],
+    [
+      "key_floor",
+      "('text', '18,3±0,05')"
+    ],
+    [
+      "width",
+      "('text', '8±0,05')"
+    ],
+    [
+      "fit",
+      "('text', '⌀16H7+0,018')"
+    ],
+    [
+      "teeth",
+      "('table cell', 1, '30')"
+    ],
+    [
+      "beta",
+      "('table cell', 2, '30°')"
+    ],
+    [
+      "hand",
+      "('table cell', 3, 'Правое')"
+    ],
+    [
+      "wrong_table_divider",
+      "three-part table divider"
+    ],
+    [
+      "tooth detail mask",
+      "raster actual geometry"
+    ]
+  ],
+  "unsupported_mutations_not_counted": [],
+  "deterministic_pdf": true,
+  "STEP_same_except_FILE_NAME_time": true,
+  "sha256": {
+    "SPURV-0133.step": "85ad7a7b8d28bb79e3cdea62cb5d36c646d045908bb798d96c1e0a0484e2c3bb",
+    "SPURV-0133.pdf": "e285d6d8d3a719686db2dedfc8f4e3857bfdf3228cd4a2a2a681a43092d4dddd",
+    "requirements.json": "48cd37fee67e20cdaf97d09a0f6eb7b42d7acf61192bcf94f5bbb9a5ac8d215c"
+  }
+}

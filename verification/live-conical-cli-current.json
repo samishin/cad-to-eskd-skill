@@ -1,0 +1,480 @@
+{
+  "scope": "constrained live conical_sleeve draft CLI, never manufacturing release",
+  "positive": [
+    {
+      "case": "original",
+      "step_sha256": "1fb8356d114d8a46b516187a1ff2b52f24562b02808b9e0fe7e57c5619f27f40",
+      "pdf_sha256": "6d8442678b6baae4a42b6db7fd4d83e42e5cdcdc6fa5e84d8e9da6d1307cf46f",
+      "nominal_addresses": {
+        "depth": 6.0,
+        "flange_length": 8.0,
+        "length": 48.0,
+        "flange": 58.0,
+        "bore": 16.0,
+        "counter": 24.0,
+        "control_diameter": 39.0
+      },
+      "control": {
+        "plane_from_flange_mm": 18.0,
+        "diameter_at_plane_mm": 39.0,
+        "part_section_circle_radii_mm": [
+          8.0,
+          19.5
+        ]
+      },
+      "ideal_limit_check": {
+        "minimum_ideal_cone_wall_limit_mm": 9.8949,
+        "minimum_ideal_flange_shoulder_mm": 8.8949,
+        "minimum_ideal_counterbore_wall_mm": 16.89,
+        "nominal_taper_ratio": "1/10",
+        "scope": "ideal geometry only, not loads or manufacturing"
+      },
+      "HLR_counts": [
+        1541,
+        1219
+      ],
+      "physical_labels_mm": [
+        7.013907403488539,
+        7.013907403488539,
+        7.013907403488539,
+        7.013907403488539
+      ],
+      "physical_dim_height_ranges_mm": [
+        [
+          3.4884106550727862,
+          3.5023179400763986
+        ],
+        [
+          3.4884106550727862,
+          3.5000000592424634
+        ],
+        [
+          3.4884106550727862,
+          3.5046358209103343
+        ],
+        [
+          3.4884106550727862,
+          3.5023179400763986
+        ],
+        [
+          3.4884106550727862,
+          3.5023179400763986
+        ],
+        [
+          2.491721931799677,
+          3.5046358209103343
+        ],
+        [
+          2.5000000777524995,
+          3.5000000592424634
+        ],
+        [
+          3.5000000592424634,
+          3.5000000592424634
+        ]
+      ]
+    },
+    {
+      "case": "novel",
+      "step_sha256": "62a5e2cafefa44325d4ab3ea293d9e592ac5537a08335027e56f2ba5e838f71e",
+      "pdf_sha256": "f0af942a84e4d3f160c109a3c4fbad4b38ca8738dbd5490262a83a37120366c6",
+      "nominal_addresses": {
+        "depth": 5.5,
+        "flange_length": 9.0,
+        "length": 45.0,
+        "flange": 56.0,
+        "bore": 14.0,
+        "counter": 22.0,
+        "control_diameter": 39.0
+      },
+      "control": {
+        "plane_from_flange_mm": 21.0,
+        "diameter_at_plane_mm": 39.0,
+        "part_section_circle_radii_mm": [
+          7.0,
+          19.5
+        ]
+      },
+      "ideal_limit_check": {
+        "minimum_ideal_cone_wall_limit_mm": 10.89465,
+        "minimum_ideal_flange_shoulder_mm": 7.63165,
+        "minimum_ideal_counterbore_wall_mm": 16.9,
+        "nominal_taper_ratio": "1/8",
+        "scope": "ideal geometry only, not loads or manufacturing"
+      },
+      "HLR_counts": [
+        1446,
+        1134
+      ],
+      "physical_labels_mm": [
+        7.013907403488539,
+        7.013907403488539,
+        7.013907403488539,
+        7.013907403488539
+      ],
+      "physical_dim_height_ranges_mm": [
+        [
+          3.4884106550727862,
+          3.5000000592424634
+        ],
+        [
+          3.4884106550727862,
+          3.5000000592424634
+        ],
+        [
+          3.4884106550727862,
+          3.5046358209103343
+        ],
+        [
+          3.4884106550727862,
+          3.5000000592424634
+        ],
+        [
+          3.4884106550727862,
+          3.5000000592424634
+        ],
+        [
+          2.491721931799677,
+          3.5000000592424634
+        ],
+        [
+          2.5000000777524995,
+          3.5046358209103343
+        ],
+        [
+          3.4884106550727862,
+          3.5000000592424634
+        ]
+      ]
+    },
+    {
+      "case": "boundary",
+      "step_sha256": "950da1909fdc3c63e8b6aa398aea38f7416abe5f857acf5205f4abb4b75a9907",
+      "pdf_sha256": "d83a5140058e7c6683110d90ac9234cd12a75de602b912fcff4f7b7baff4127d",
+      "nominal_addresses": {
+        "depth": 7.0,
+        "flange_length": 10.0,
+        "length": 50.0,
+        "flange": 60.0,
+        "bore": 18.0,
+        "counter": 26.0,
+        "control_diameter": 40.6
+      },
+      "control": {
+        "plane_from_flange_mm": 27.5,
+        "diameter_at_plane_mm": 40.6,
+        "part_section_circle_radii_mm": [
+          9.0,
+          20.3
+        ]
+      },
+      "ideal_limit_check": {
+        "minimum_ideal_cone_wall_limit_mm": 10.2984,
+        "minimum_ideal_flange_shoulder_mm": 8.8784,
+        "minimum_ideal_counterbore_wall_mm": 16.9,
+        "nominal_taper_ratio": "2/25",
+        "scope": "ideal geometry only, not loads or manufacturing"
+      },
+      "HLR_counts": [
+        1635,
+        1275
+      ],
+      "physical_labels_mm": [
+        7.013907403488539,
+        7.013907403488539,
+        7.013907403488539,
+        7.013907403488539
+      ],
+      "physical_dim_height_ranges_mm": [
+        [
+          3.4884106550727862,
+          3.5000000592424634
+        ],
+        [
+          3.4884106550727862,
+          3.5000000592424634
+        ],
+        [
+          3.4884106550727862,
+          3.5000000592424634
+        ],
+        [
+          3.5000000592424634,
+          3.5000000592424634
+        ],
+        [
+          3.4884106550727862,
+          3.5000000592424634
+        ],
+        [
+          2.491721931799677,
+          3.5000000592424634
+        ],
+        [
+          2.5000000777524995,
+          3.5023179400763986
+        ],
+        [
+          3.4884106550727862,
+          3.5046358209103343
+        ]
+      ]
+    },
+    {
+      "case": "demo",
+      "step_sha256": "1fb8356d114d8a46b516187a1ff2b52f24562b02808b9e0fe7e57c5619f27f40",
+      "pdf_sha256": "6d8442678b6baae4a42b6db7fd4d83e42e5cdcdc6fa5e84d8e9da6d1307cf46f"
+    }
+  ],
+  "negative": [
+    {
+      "case": "stale_hash",
+      "returncode": 3,
+      "reason": [
+        "SHA-256 требований не совпадает. Не перепривязывать автоматически."
+      ]
+    },
+    {
+      "case": "unknown_field",
+      "returncode": 3,
+      "reason": [
+        "Неизвестные/неподдерживаемые требования: GDT. Не удалять; ручная ветка."
+      ]
+    },
+    {
+      "case": "missing_dev",
+      "returncode": 3,
+      "reason": [
+        {
+          "field": "deviations.control_diameter",
+          "question": "Подтвердите индивидуальное отклонение для диаметр в подтверждённом контрольном сечении, номинал 39 мм. Строка ±… либо +… при нулевом нижнем; иные случаи ручные."
+        }
+      ]
+    },
+    {
+      "case": "extra_dev",
+      "returncode": 3,
+      "reason": [
+        "Лишние адреса отклонений: cone_start"
+      ]
+    },
+    {
+      "case": "bad_dev_type",
+      "returncode": 3,
+      "reason": [
+        "deviations.depth: поддерживается только подтвержденное ± или + с нижним отклонением 0"
+      ]
+    },
+    {
+      "case": "unsupported_one_sided_minus",
+      "returncode": 3,
+      "reason": [
+        "deviations.depth: поддерживается только подтвержденное ± или + с нижним отклонением 0"
+      ]
+    },
+    {
+      "case": "missing_ra",
+      "returncode": 3,
+      "reason": [
+        {
+          "field": "cone_ra",
+          "question": "Ra наружной конической поверхности, мкм?"
+        }
+      ]
+    },
+    {
+      "case": "bad_ra",
+      "returncode": 3,
+      "reason": [
+        "general_ra: число вне диапазона"
+      ]
+    },
+    {
+      "case": "missing_plane",
+      "returncode": 3,
+      "reason": [
+        {
+          "field": "plane_from_flange_mm",
+          "question": "Где контрольное сечение от нижнего торца z=0? Измеренный наружный конус расположен на z=9…45 мм; ограниченная компоновка допускает 15–30 мм и отступ не менее 5 мм от концов конуса."
+        }
+      ]
+    },
+    {
+      "case": "plane_outside",
+      "returncode": 3,
+      "reason": [
+        "plane_from_flange_mm: Контрольное сечение вне допустимой компоновки."
+      ]
+    },
+    {
+      "case": "wrong_control_dia",
+      "returncode": 3,
+      "reason": [
+        "diameter_at_plane_mm: не совпал с фактическим диаметром STEP."
+      ]
+    },
+    {
+      "case": "wrong_taper_limits",
+      "returncode": 3,
+      "reason": [
+        "taper_limits: Номинальное C из STEP не входит в интервал."
+      ]
+    },
+    {
+      "case": "missing_limit",
+      "returncode": 3,
+      "reason": [
+        {
+          "field": "taper_limits",
+          "question": "Укажите два утверждённых предельных значения конусности C, десятичными строками. Из STEP номинальное C=0.125 (диаметр/осевая длина), но пределы не измеряются из модели."
+        }
+      ]
+    },
+    {
+      "case": "wrong_mode",
+      "returncode": 3,
+      "reason": [
+        "Иная схема задания конуса поддерживается только вручную."
+      ]
+    },
+    {
+      "case": "wrong_title",
+      "returncode": 3,
+      "reason": [
+        "Иное наименование требует ручной компоновки."
+      ]
+    },
+    {
+      "case": "material_collision",
+      "returncode": 2,
+      "reason": "Cannot create cache home directory: '/home/agent/.cache/ezdxf', cache files will not be saved.\nSee also issue https://github.com/mozman/ezdxf/issues/923.\nPDF_FORM1_FIELD: графа 10: ожидалось «Н. контр.», прочитано «Н. контр. материала»."
+    },
+    {
+      "case": "same_control_diameter_wrong_angle",
+      "returncode": 3,
+      "reason": [
+        "taper_limits: Номинальное C из STEP не входит в интервал."
+      ]
+    },
+    {
+      "case": "step_limit_loss",
+      "returncode": 3,
+      "reason": [
+        "CONE_LIMIT: в предельном состоянии исчезают уступ или контрольное сечение."
+      ]
+    },
+    {
+      "case": "no_requirements",
+      "returncode": 3
+    },
+    {
+      "case": "duplicate_json_key",
+      "returncode": 2
+    },
+    {
+      "case": "external_section_y",
+      "returncode": 3
+    },
+    {
+      "case": "extra_hole",
+      "returncode": 2,
+      "reason": "CONE_LIVE_GEOMETRY: Ожидаются ровно три цилиндра, один конус и четыре кольцевых торца."
+    },
+    {
+      "case": "extra_cut",
+      "returncode": 2,
+      "reason": "CONE_LIVE_GEOMETRY: Ожидаются ровно три цилиндра, один конус и четыре кольцевых торца."
+    },
+    {
+      "case": "missing_cone",
+      "returncode": 2,
+      "reason": "CONE_LIVE_GEOMETRY: Неверные типы поверхностей."
+    },
+    {
+      "case": "missing_counter",
+      "returncode": 2,
+      "reason": "CONE_LIVE_GEOMETRY: Ожидаются ровно три цилиндра, один конус и четыре кольцевых торца."
+    },
+    {
+      "case": "off_axis",
+      "returncode": 2,
+      "reason": "CONE_LIVE_GEOMETRY: Лишняя поверхность или несоосность."
+    },
+    {
+      "case": "shift_z",
+      "returncode": 2,
+      "reason": "CONE_LIVE_GEOMETRY: Не подтверждены ступени и направление конуса."
+    },
+    {
+      "case": "tilt_axis",
+      "returncode": 2,
+      "reason": "CONE_LIVE_GEOMETRY: Лишняя поверхность или несоосность."
+    },
+    {
+      "case": "reverse_cone",
+      "returncode": 2,
+      "reason": "CONE_LIVE_GEOMETRY: Угол аналитического конуса не совпал с его торцами."
+    },
+    {
+      "case": "outside_layout",
+      "returncode": 2,
+      "reason": "CONE_LIVE_GEOMETRY: Номиналы вне ограниченного А2 или более 2 десятичных знаков."
+    },
+    {
+      "case": "pdf_wrong_hatch",
+      "reason": "CONE_HATCH: заштриховано пустое отверстие."
+    },
+    {
+      "case": "pdf_missing_control_line",
+      "reason": "центр (317.5, 150): нет непрерывного штриха по оси (0, 1)"
+    },
+    {
+      "case": "pdf_reverse_cut",
+      "reason": "CONE_ARROW: неверное направление/адрес."
+    },
+    {
+      "case": "pdf_small_label",
+      "reason": "CONE_FONT: физическая высота букв."
+    },
+    {
+      "case": "pdf_wrong_plane_origin",
+      "reason": "CONE_DIM: неверная размерная линия plane"
+    },
+    {
+      "case": "pdf_wrong_control_dia",
+      "reason": "CONE_TEXT: control_diameter: '⌀39,3±0,1' != '⌀39±0,1'"
+    },
+    {
+      "case": "pdf_missing_basic_box",
+      "reason": "CONE_BASIC: нет рамки теоретического размера."
+    },
+    {
+      "case": "pdf_reverse_taper_sign",
+      "reason": "CONE_SIGN: знак направлен не к меньшему диаметру."
+    },
+    {
+      "case": "pdf_wrong_taper",
+      "reason": "CONE_TEXT: 1:8"
+    },
+    {
+      "case": "pdf_wrong_ra",
+      "reason": "CONE_LEADER: неверная точка на образующей."
+    },
+    {
+      "case": "pdf_masked_control_diameter",
+      "reason": "CONE_TEXT: скрытая цифра."
+    },
+    {
+      "case": "extra_output_dir",
+      "returncode": 2
+    },
+    {
+      "case": "changed_pdf",
+      "returncode": 2
+    }
+  ],
+  "cad_python_argument_invoked_count": 84,
+  "positive_count": 4,
+  "negative_count": 43,
+  "manufacturing_release_allowed": false
+}

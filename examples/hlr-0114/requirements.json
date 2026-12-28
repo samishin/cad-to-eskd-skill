@@ -1,0 +1,77 @@
+{
+  "designation": "СПУРВ.0114",
+  "revision": "01",
+  "name": "Гайка установочная с пазами",
+  "source": "Авторское учебное задание: специальная гайка гражданского регулировочного измерительного приспособления",
+  "manufacturing_release_allowed": false,
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "density_kg_m3": 7850,
+  "body": {
+    "diameter": 52,
+    "diameter_deviation": 0.15,
+    "length": 28,
+    "length_deviation": 0.1,
+    "across_flats": 44,
+    "flats_deviation": 0.1,
+    "flats_planes_z_mm": [
+      -22,
+      22
+    ],
+    "flats_midplane_offset_max_mm": 0.05
+  },
+  "slots": [
+    {
+      "id": "left",
+      "face_x": 0,
+      "side_y": "+Y",
+      "width": 6,
+      "width_deviation": 0.1,
+      "axial_depth": 5,
+      "depth_deviation": 0.1,
+      "center_z": 0,
+      "radial_extent": "от наружной поверхности до отверстия",
+      "center_plane_offset_max_mm": 0.1
+    },
+    {
+      "id": "right",
+      "face_x": 28,
+      "side_y": "-Y",
+      "width": 9,
+      "width_deviation": 0.1,
+      "axial_depth": 7,
+      "depth_deviation": 0.1,
+      "center_z": 0,
+      "radial_extent": "от наружной поверхности до отверстия",
+      "center_plane_offset_max_mm": 0.1
+    }
+  ],
+  "thread": {
+    "designation": "M26×1,5-6H",
+    "major_diameter": 26,
+    "pitch": 1.5,
+    "pilot_diameter": 24.5,
+    "pilot_upper_deviation": 0.1,
+    "pilot_lower_deviation": 0,
+    "hand": "right",
+    "through": true,
+    "entry_chamfer": 1,
+    "entry_chamfer_deviation": 0.1,
+    "angle_deviation_deg": 1,
+    "model": "through pilot-cylinder; no helical flanks; nominal thread from authored requirements"
+  },
+  "roughness": {
+    "flats": "3,2",
+    "slot_floors": "3,2",
+    "end_faces": "1,6",
+    "general": "6,3"
+  },
+  "general_linear_deviation_mm": 0.2,
+  "general_angular_deviation_deg": 1,
+  "max_unmarked_edge_break_mm": 0.15,
+  "max_slot_root_radius_mm": 0.15,
+  "release_blockers": [
+    "Авторское учебное задание: сопряжение, силовой расчет, термообработка и технология не подтверждены.",
+    "Условная резьба; STEP содержит отверстие под резьбу, а не винтовой профиль; длина сбега и калибры не определены.",
+    "Нет подтвержденной организации, подлинных подписей, нормоконтроля и производственного выпуска."
+  ]
+}

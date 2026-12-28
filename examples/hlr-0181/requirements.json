@@ -1,0 +1,11 @@
+{
+ "designation":"СПУРВ.0181","revision":"01","material":"Сталь 45 ГОСТ 1050-2013","density_kg_m3":7850,
+ "body":{"x":100,"y":60,"height":38,"ramp_start_x":64,"ramp_angle_deg":15},
+ "front_pocket":{"x":10,"z":6,"width":40,"height":16,"radius":4,"depth":12,"floor_Ra":1.6},
+ "rear_pocket":{"x":20,"z":20,"width":36,"height":12,"radius":3,"depth":11,"floor_Ra":3.2},
+ "vertical_holes":[{"id":1,"xy":[12,40],"diameter":8},{"id":2,"xy":[83,20],"diameter":10}],
+ "side_holes":[{"id":3,"xz":[30,14],"diameter":8,"depth":7,"side":"front"},{"id":4,"xz":[38,26],"diameter":6,"depth":6,"side":"rear"}],
+ "requirements":{"body_pm":0.1,"ramp_angle_pm_deg":0.2,"pocket_origin_size_depth_radius_pm":0.1,"hole_position_depth_pm":0.1,"hole_diameter_upper":0.1,"hole_diameter_lower":0,"general_Ra":6.3,"edge_break_limit_mm":0.2},
+ "authority":"Авторское учебное задание: корпус гражданской измерительной оснастки с двумя разнесенными боковыми карманами и открытой наклонной площадкой. Номинальная готовая геометрия; способ получения, работоспособность и выпуск не подтверждены.",
+ "manufacturing_release_allowed":false
+}

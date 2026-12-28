@@ -5,6 +5,7 @@ from tempfile import TemporaryDirectory
 import fitz
 from assembly_sheet import Sheet,U
 from form1_layout import form1,verify_form1
+from shared_spec_form2 import draw_form2,check_form2
 from partial_datum_sheet import vertical
 from z_bracket_sheet import dim
 from selective_support_geometry import ID,NAME,SECTIONS,validate
@@ -35,8 +36,8 @@ def draw(path,g,r,defect=""):
     dashed(s);s.line((cx-76,Y),(cx+76,Y),.22);s.line((cx,Y-77),(cx,Y+77),.22);s.c.setDash()
     for y in (Y-82,Y+82):
         s.line((cx,y-3),(cx,y+3),.65)
-        s.line((cx-11,y),(cx,y),.4);s.arrow(cx,y,1,0);s.text(cx-11,y-2,"Б",4.1)
-    s.text(288,30,"Б–Б",4.5)
+        s.line((cx-11,y),(cx,y),.4);s.arrow(cx,y,1,0);s.text(cx-13,y-2,"Б",7.24)
+    s.text(288,30,"Б–Б",7.24)
     for pos,d in SECTIONS.items():
         if pos==2:continue
         for a,b,i,o in d:
@@ -57,8 +58,8 @@ def draw(path,g,r,defect=""):
     # Область увеличенного изображения с выноской.
     s.c.setLineWidth(.21*U);s.c.circle(*s.p(*xy(30.1,14.4)),6*U)
     s.line(xy(31.3,17),(335,73),.22);s.line((335,73),(351,73),.22)
-    s.text(343,71,"В",4.2)
-    s.text(491,46,"В (20:1)",4.55)
+    s.text(348,71,"В",7.24)
+    s.text(491,46,"В (20:1)",7.24)
     u=488;top,bot=81,155
     for a,b,d in ((437,u,-1),(u+4,544,1)):
         def wave(y):
@@ -80,7 +81,6 @@ def draw(path,g,r,defect=""):
     s.text(469,168,"Торец кольца",3.55)
     s.text(518,168,"Торец втулки",3.55)
 
-    s.text(32,242,"Технические требования",4.7,False)
     note=[
         "1. Зазор А 0,180–0,220 мм обеспечить установкой "
         +("двух деталей" if defect=="two" else "одной детали")+" из поз. 5, 6, 7.",
@@ -89,7 +89,7 @@ def draw(path,g,r,defect=""):
         "4. На чертеже показан вариант с кольцом поз. 6.",
         "5. Монтажные посадки и способы закрепления втулок не назначены в учебном задании.",
     ]
-    for j,t in enumerate(note):s.text(32,256+j*8,t,3.8,False)
+    for j,t in enumerate(note):s.text(408,300+j*8,t,3.8,False)
     s.text(32,365,"Учебный сборочный лист. Не для производства.",3.9,False)
     form1(s,designation=ID+" СБ",name=NAME,material="",scale="2:1",page_format="А2",
           revision=r["revision"],auxiliary=False)
@@ -118,22 +118,7 @@ def spec(path,r,defect=""):
         s.text(177,y,"2" if defect=="qty" and p==5 else str(row["qty"]),3.25)
         if row["note"] and not (defect=="unmark" and p==7):
             s.text(193.5,y,row["note"],3.0)
-    s.rect(20,252,205,292,.52)
-    s.line((85,252),(85,292),.47)
-    for x in (37,60,75):s.line((x,252),(x,292),.24)
-    s.line((27,252),(27,267),.24)
-    for y in range(257,292,5):s.line((20,y),(85,y),.25)
-    for x,t in ((23.5,"Изм."),(32,"Лист"),(48.5,"№ докум."),(67.5,"Подп."),(80,"Дата")):
-        s.text(x,265.8,t,2.35)
-    for i,t in enumerate(("Разраб.","Пров.","Т. контр.","Н. контр.","Утв.")):
-        s.text(28.5,270.7+i*5,t,2.4,False)
-    s.line((85,262),(205,262),.43);s.line((155,262),(155,292),.43)
-    s.line((155,277),(205,277),.43);s.line((155,267),(205,267),.23)
-    for x in (170,185):s.line((x,262),(x,277),.30)
-    for x,t in ((162.5,"Лит."),(177.5,"Лист"),(195,"Листов")):s.text(x,265.7,t,2.4)
-    for x in (177.5,195):s.text(x,273.5,"1",3.4)
-    s.text(145,259,ID,4.6);s.text(120,277,NAME,3.4)
-    s.text(180,286,"Учебный образец",3.0)
+    draw_form2(s,ID,NAME)
     s.finish()
 
 def audit(drawing,bom,g,r):
@@ -153,15 +138,16 @@ def audit(drawing,bom,g,r):
                          material="",revision=r["revision"])
             if max(abs(a/U-b) for a,b in zip((table.rect.width,table.rect.height),(210,297)))>.05:
                 raise ValueError("SELECTIVE_PDF_SPEC_FORMAT")
-            compare(page,rd[0],(430,48,549,174),"SELECTIVE_PDF_GAP")
+            compare(page,rd[0],(430,37,549,174),"SELECTIVE_PDF_GAP")
             compare(page,rd[0],(282,140,313,203),"SELECTIVE_PDF_CALLOUT")
-            compare(page,rd[0],(28,237,555,294),"SELECTIVE_PDF_REQUIREMENTS")
+            compare(page,rd[0],(407,290,588,337),"SELECTIVE_PDF_REQUIREMENTS")
             compare(page,rd[0],(34,24,392,222),"SELECTIVE_PDF_VIEWS")
             compare(table,rs[0],(20,5,205,60),"SELECTIVE_PDF_SPEC_LINK")
             for j in range(len(r["rows"])):
                 for a,b in zip(COLS[2:],COLS[3:]):
                     compare(table,rs[0],(a+.2,60+j*8,b-.2,68+j*8),"SELECTIVE_PDF_SPEC_ROW")
             compare(table,rs[0],(20,251,205,292),"SELECTIVE_PDF_SPEC_STAMP")
+            form2=check_form2(table,ID,NAME)
     return {"pdf_sha256":sha256(drawing.read_bytes()).hexdigest(),
             "specification_sha256":sha256(bom.read_bytes()).hexdigest(),
-            "sheet":"А2","specification":"А4","manufacturing_release_allowed":False}
+            "sheet":"А2","specification":"А4","form2":form2,"manufacturing_release_allowed":False}

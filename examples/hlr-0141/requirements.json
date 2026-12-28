@@ -1,0 +1,14 @@
+{
+ "designation":"СПУРВ.0141","revision":"01","name":"Фланец приборной крышки",
+ "source":"Авторский учебный образец гражданской приборной крышки",
+ "manufacturing_release_allowed":false,
+ "blank_mm":[100,100,20],
+ "central_bore":{"xy":[50,50],"diameter_mm":24,"counterbore_diameter_mm":40,"counterbore_depth_mm":8},
+ "groove":{"xy":[50,50],"outer_whr_mm":[70,56,9],"inner_whr_mm":[60,46,4],"depth_mm":3.5},
+ "holes":[{"id":"1","xy":[10,12],"diameter_mm":6,"depth_mm":20},
+          {"id":"2","xy":[90,12],"diameter_mm":8,"depth_mm":12},
+          {"id":"3","xy":[90,88],"diameter_mm":6,"depth_mm":20,"counterbore_diameter_mm":12,"counterbore_depth_mm":5},
+          {"id":"4","xy":[12,88],"diameter_mm":10,"depth_mm":7}],
+ "educational_tolerance":{"linear_mm":0.1,"angular_deg":0.5},
+ "release_blockers":["Материал, шероховатость, сопряжения и технологические переходы не утверждены.","Не подтверждены назначение и функциональные параметры паза; не выполнялись расчёты герметичности, давления, прочности."]
+}

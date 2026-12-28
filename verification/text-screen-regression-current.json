@@ -1,0 +1,67 @@
+{
+  "cases": [
+    {
+      "case": "valid",
+      "flags": []
+    },
+    {
+      "case": "roman",
+      "flags": [
+        "ROMAN_IMAGE_LABEL"
+      ]
+    },
+    {
+      "case": "wrong_header",
+      "flags": [
+        "TT_HEADER_NO_CHARACTERISTICS"
+      ]
+    },
+    {
+      "case": "valid_characteristics",
+      "flags": []
+    },
+    {
+      "case": "missing_mm",
+      "flags": [
+        "TT_LINEAR_UNIT_NOT_IN_LINE"
+      ]
+    },
+    {
+      "case": "left_no_header",
+      "flags": [
+        "TT_LEFT_LOWER_POSITION"
+      ]
+    },
+    {
+      "case": "small_label",
+      "flags": [
+        "IMAGE_LABEL_SIZE_RATIO"
+      ]
+    },
+    {
+      "case": "bad_scale",
+      "flags": [
+        "IMAGE_SCALE_OUTSIDE_GOST_SERIES"
+      ]
+    },
+    {
+      "case": "conditional_scale",
+      "flags": [
+        "IMAGE_SCALE_CONDITIONAL_ENLARGEMENT"
+      ]
+    },
+    {
+      "case": "decimal_scale",
+      "flags": []
+    },
+    {
+      "case": "slope_ratio",
+      "flags": []
+    },
+    {
+      "case": "actual 0065 corrected PDF",
+      "flags": []
+    }
+  ],
+  "scope": "selected text screening; not full review"
+}

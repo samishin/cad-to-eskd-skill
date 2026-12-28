@@ -66,11 +66,11 @@ def draw(path,g,r,defect=""):
         s.line((x-11,y),(x+11,y),.22);s.line((x,y-11),(x,y+11),.22);s.c.setDash()
     for y in (VY-7,VY+159):
         s.line((CX,y-3),(CX,y+3),.62)
-        s.line((CX-9,y),(CX,y),.42);s.arrow(CX,y,1,0);s.text(CX-14,y+1.4,"А",4.2)
+        s.line((CX-9,y),(CX,y),.42);s.arrow(CX,y,1,0);s.text(CX-16,y+1.4+(6 if y>VY else 0),"А",7.2)
     label(s,(113,VY),(99,231),"Z0")
     vertical(s,307,VY,VY+152,291,291,"76 ±0,15")
 
-    s.text(456,22,"А–А",4.2)
+    s.text(456,22,"А–А",7.2)
     for flip in (-1,1):
         ya,yb=CY+flip*40,CY+flip*50
         p=[(380,ya),(532,ya),(532,yb),(380,yb)]
@@ -80,7 +80,6 @@ def draw(path,g,r,defect=""):
         s.c.restoreState();s.poly(p,.6)
     s.c.setDash([6*U,1.3*U,1.1*U,1.3*U]);s.line((374,CY),(539,CY),.22);s.c.setDash()
     s.text(456,194,"Расточка сквозная по всей длине",3.75)
-    s.text(333,208,"Технические требования",4.6,False)
     lines=(
         "1. Расточку окончательно обработать в совместно закреплённой паре.",
         "2. Ось расточки: отклонение от плоскости стыка не более 0,02 мм.",
@@ -93,8 +92,8 @@ def draw(path,g,r,defect=""):
     )
     for i,t in enumerate(lines):
         if i==3 and defect=="no_pair":continue
-        s.text(333,222+i*8,t,3.60,False)
-    s.text(333,304,"Учебный образец. Не для производства.",3.8,False)
+        s.text(408,282+i*8,t,3.60,False)
+    s.text(408,349,"Учебный образец. Не для производства.",3.8,False)
     form1(s,designation=r["designation"],name=r["name"],material=r["material"],scale="2:1",
           page_format="А2",revision=r["revision"],auxiliary=False)
     s.finish()
@@ -118,9 +117,9 @@ def audit(path,g,r):
                                    ((145,194),TARGETS[1],"PDF_MARK_LOWER")):
                 if (elbow,tip) not in lines:raise ValueError(code)
             for x0,y0,x1,y1,code in ((139,82,281,157,"PDF_SHARED_BORE"),(96,54,138,101,"PDF_MARK_UPPER"),
-                     (120,155,171,197,"PDF_MARK_LOWER"),(329,243,582,259,"PDF_PAIR_RULE"),
-                     (36,11,312,219,"PDF_END"),(46,224,315,401,"PDF_PLAN"),
-                     (366,15,550,201,"PDF_SECTION"),(329,206,587,309,"PDF_REQUIREMENTS")):
+                     (120,155,171,197,"PDF_MARK_LOWER"),(407,299,588,309,"PDF_PAIR_RULE"),
+                     (36,11,312,219,"PDF_END"),(46,221,315,408,"PDF_PLAN"),
+                     (366,12,550,201,"PDF_SECTION"),(407,272,588,353,"PDF_REQUIREMENTS")):
                 args={"clip":fitz.Rect(*(v*U for v in (x0,y0,x1,y1))),"matrix":fitz.Matrix(3,3),
                       "colorspace":fitz.csGRAY}
                 if page.get_pixmap(**args).samples!=b[0].get_pixmap(**args).samples:raise ValueError(code)

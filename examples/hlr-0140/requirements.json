@@ -1,0 +1,87 @@
+{
+  "designation": "СПУРВ.0140",
+  "revision": "01",
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "density_kg_m3": 7850,
+  "body": {
+    "x": 80,
+    "y": 60,
+    "z": 30
+  },
+  "channel": {
+    "lower_width": 16,
+    "lower_height": 12,
+    "lower_r": 3,
+    "shift_x": 12,
+    "transition_z": 20,
+    "upper_width": 24,
+    "upper_height": 18,
+    "upper_r": 4
+  },
+  "mount": {
+    "x": -27,
+    "width": 16,
+    "length": 36,
+    "depth": 6,
+    "r": 2,
+    "holes_y": [
+      -10,
+      10
+    ],
+    "hole_d": 5,
+    "cb_d": 9,
+    "cb_depth": 4
+  },
+  "boss": {
+    "x": 30,
+    "y": 20,
+    "diameter": 12,
+    "height": 5
+  },
+  "authority": "Авторское учебное задание. Материал и допуски условные. Не для производства.",
+  "dimension_requirements": {
+    "body_x_y_z_mm": {
+      "symmetric": 0.1
+    },
+    "lower_and_upper_profile_width_height_mm": {
+      "symmetric": 0.05
+    },
+    "shift_x_transition_z_mm": {
+      "symmetric": 0.05
+    },
+    "lower_opening_x_y_centres_mm": {
+      "symmetric": 0.05
+    },
+    "mount_width_length_depth_origin_xy_mm": {
+      "symmetric": 0.05
+    },
+    "hole_d_mm": {
+      "upper": 0.1,
+      "lower": 0
+    },
+    "counterbore_d_depth_mm": {
+      "symmetric": 0.05
+    },
+    "hole_pitch_first_position_mm": {
+      "symmetric": 0.05
+    },
+    "boss_d_h_xy_mm": {
+      "symmetric": 0.1
+    },
+    "corner_radii": "nominal only; unassigned general tolerance blocks release"
+  },
+  "roughness": {
+    "base_plane_Ra_um": 1.6,
+    "other_surfaces_Ra_um": 6.3
+  },
+  "edge_break_max_mm": 0.2,
+  "release_blockers": [
+    "unconfirmed_organization_and_signatures",
+    "author_educational_geometry_and_tolerances_only",
+    "general_tolerances_for_corner_radii_not_assigned",
+    "material_supply_and_cast_blank_unvalidated",
+    "native_kompas_not_checked",
+    "no_manufacturing_approval"
+  ],
+  "manufacturing_release_allowed": false
+}

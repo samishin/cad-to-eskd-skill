@@ -79,16 +79,69 @@ def read(step,req,App,Part):
     if sha256(step.read_bytes()).hexdigest()!=dg:raise ValueError("STEP изменился при проверке.")
     return g
 
+def live_layout(g):
+    """Conservative layout subset; no arbitrary-dimensional layout promise."""
+    L,W,T=(g['dimensions_mm'][k] for k in STOCK)
+    rows=g['features'];slots=[r for r in rows if r['kind']=='slot']
+    def block(reason):raise ValueError("Ручная ветка slotted_plate: "+reason)
+    if not (120<=L<=148 and 80<=W<=92 and 18<=T<=24):
+        block("габариты вне подтвержденного диапазона А3 (120–148 × 80–92 × 18–24 мм).")
+    # Keep numeric coordinate cells and view labels within witnessed presentation limits.
+    if any(abs(v-round(v,2))>1e-6 for v in [L,W,T]+[r[k] for r in rows for k in ('x','y','depth')]+[r[k] for r in rows for k in (('length','width') if r['kind']=='slot' else ('diameter',))]):
+        block("номинал содержит более двух десятичных знаков.")
+    if not .35*W<=slots[0]['y']<=.65*W:block("пазы вне центрального диапазона линии разреза.")
+    boxes=[]
+    for r in rows:
+        a,b=(r['length'],r['width']) if r['kind']=='slot' else (r['diameter'],r['diameter'])
+        x,y=r['x'],r['y'];box=(x-a/2,y-b/2,x+a/2,y+b/2)
+        if r['kind']=='slot':
+            if not (28<=a<=66 and 12<=b<=20 and a-b>=16):block(r['id']+": паз вне подтверждённой области длины/ширины, метка может перекрыть контур.")
+            if not r['through_bottom'] and T-r['depth']<4:block(r['id']+": недостаточная толщина дна для подтверждённой графики разреза.")
+        elif not 6<=a<=10:block(r['id']+": диаметр отверстия вне испытанного диапазона.")
+        if min(box[0],box[1],L-box[2],W-box[3])<10:block(r['id']+": малый отступ от наружного контура.")
+        for pid,(x0,y0,x1,y1) in boxes:
+            if max(box[0]-x1,x0-box[2],box[1]-y1,y0-box[3])<6:block(r['id']+"/"+pid+": близкие контуры, метки могут конфликтовать.")
+        boxes.append((r['id'],box))
+    if len(slots)==2:
+        a,b=[r['x']-r['length']/2 for r in slots]
+        if b-a<46:block("расстояние между выносками Ra слишком мало.")
+    return {"scope":"conservative_A3_layout_subset","limits_mm":{"length_x":[120,148],"length_y":[80,92],"thickness_z":[18,24],"slot_length":[28,66],"slot_width":[12,20],"hole_diameter":[6,10],"min_edge_clearance":10,"min_pair_bbox_gap":6,"min_blind_floor":4,"min_Ra_leader_spacing":46},"nominal_precision_decimals":2}
+
+REQ_FIELDS={"step_sha256","source","designation","title","material","tolerances_mm","slot_roughness_ra_um"}
+def validate_live_requirements(g,req,digest):
+    if set(req)!=REQ_FIELDS:raise ValueError("Неполный или неизвестный набор полей требований slotted_plate; требуется ручная ветка.")
+    if req.get('step_sha256')!=digest:raise ValueError("Требования относятся к другой ревизии STEP.")
+    if any(not isinstance(req[k],str) or not req[k].strip() or any(ord(c)<32 for c in req[k]) for k in ('source','designation','title','material')):
+        raise ValueError("Требуются непустые однострочные источник, обозначение, наименование и материал.")
+    t,r=req['tolerances_mm'],req['slot_roughness_ra_um']
+    if not isinstance(t,dict) or not isinstance(r,dict) or set(t)!=required_tolerances(g) or set(r)!={s['id'] for s in g['features'] if s['kind']=='slot'}:
+        raise ValueError("Требуются только все точные группы допусков и Ra по P-ID.")
+    for src,limit in ((r,25),(t,1)):
+        if not all(type(v) in (float,int) and math.isfinite(v) and 0<v<=limit and abs(v-round(v,3))<1e-10 for v in src.values()):
+            raise ValueError("Числа допусков/Ra вне поддержанного диапазона или точности (до 3 знаков).")
+    # No automatic per-feature tolerance overrides; the entire group shares one value.
+    return live_layout(g)
+
 if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__);cli.add_argument("--freecad-lib",type=Path,required=True)
     cmd=cli.add_subparsers(dest="command",required=True)
     a=cmd.add_parser("make");a.add_argument("folder",type=Path);a.add_argument("--case",choices=CASES)
-    a=cmd.add_parser("read");a.add_argument("step",type=Path);a.add_argument("requirements",type=Path)
+    a=cmd.add_parser("read");a.add_argument("step",type=Path);a.add_argument("requirements",type=Path);a.add_argument("--live",action="store_true")
+    a=cmd.add_parser("inspect");a.add_argument("step",type=Path);a.add_argument("--live",action="store_true")
     p=cli.parse_args();sys.path.insert(0,str(p.freecad_lib))
     import FreeCAD as A
     import Part
     if p.command=="make":
         for key in ([p.case] if p.case else CASES):make(key,p.folder/key,A,Part)
     else:
-        try:print(json.dumps(read(p.step,json.loads(p.requirements.read_text()),A,Part),ensure_ascii=False,indent=2))
-        except (OSError,ValueError) as err:cli.exit(2,str(err)+"\n")
+        try:
+            before=sha256(p.step.read_bytes()).hexdigest()
+            req=json.loads(p.requirements.read_text()) if p.command=="read" else None
+            g=read(p.step,req,A,Part)
+            if p.live:
+                if req is None:g["live_layout"]=live_layout(g)
+                else:g["live_layout"]=validate_live_requirements(g,req,before)
+            if sha256(p.step.read_bytes()).hexdigest()!=before:raise ValueError("STEP изменился при проверке.")
+            if p.command=="inspect":g["step_sha256"]=before
+            print(json.dumps(g,ensure_ascii=False,indent=2))
+        except (OSError,ValueError,TypeError,KeyError) as err:cli.exit(2,str(err)+"\n")

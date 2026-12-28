@@ -45,7 +45,7 @@ def draw(path,g,req=None,*,project_x=False,straight_trace=False,false_seam=False
         x,y=probe(2*R+6,d)
         s.line((x-9*dx,y-9*dy),(x,y),.32)
         s.arrow(x,y,dx,dy)
-        s.text(x-14*dx,y-14*dy+1,"А",4.4)
+        s.text(x-16*dx,y-16*dy+1,"А",7.8)
 
     a,b=g["axes"]
     pos=a[0], b[0] if project_x else hypot(*b)
@@ -69,7 +69,7 @@ def draw(path,g,req=None,*,project_x=False,straight_trace=False,false_seam=False
         s.line((X,Z),(X,bottom_y),.6)
     for x in (xa,X,xb):
         axis((x,Z-5),(x,bottom_y+5))
-    s.text(X,38,"А–А",5)
+    s.text(X,38,"А–А",7.8)
     if req is not None:
         requirements(s,g,req,xb)
         s.finish()
@@ -160,9 +160,8 @@ def requirements(s,g,req,xb):
         "3. Заусенцы удалить.",
         "Учебный лист. Не для производства.",
     )
-    for y,label in zip((211,221,231,262,273,284,316),notes):
-        s.text(344,y,label,4.0,False)
-    s.text(344,248,"Технические требования",4.65,False)
+    for i,(y,label) in enumerate(zip((211,221,231,315,326,337,349),notes)):
+        s.text(344 if i<3 else 408,y,label,4.0,False)
     form1(s,designation=req["designation"],name="Диск переходный",material=req["material"],
           scale="2:1",page_format="А2",revision=req["revision"],auxiliary=False)
 

@@ -113,10 +113,10 @@ def text_center(k,args):
 
 def notes(r):
     a,b=(a.replace('.',',') for a in r['taper_limits'])
-    return [(252,f'1. Предельные значения конусности C: {a}…{b}.'),
-            (260,'2. Неуказанная шероховатость: Ra '+r['general_ra']+'.'),
-            (268,'3. Заусенцы удалить.'),
-            (281,'Учебный лист. Не для производства.')]
+    return [(17,f'1. Предельные значения конусности C: {a}…{b}.'),
+            (25,'2. Неуказанная шероховатость: Ra '+r['general_ra']+'.'),
+            (33,'3. Заусенцы удалить.'),
+            (42,'Учебный лист. Не для производства.')]
 
 
 def draw(path,g,r,mode=""):
@@ -134,8 +134,8 @@ def draw(path,g,r,mode=""):
     for xp in (V-R-8,V+R+8):
         s.line((xp-3,Y),(xp+3,Y),.8)
         s.line((xp,Y-9),(xp,Y),.28);s.arrow(xp,Y,0,1)
-        s.text(xp,Y-12,"А",4.2)
-    s.text(262,36,"А–А",5)
+        s.text(xp,Y-13,"А",7.3)
+    s.text(262,36,"А–А",7.3)
     for poly in section_xy(g):
         s.hatch(poly,1,3)
         s.poly(poly,.58)
@@ -183,7 +183,7 @@ def draw(path,g,r,mode=""):
     s.line((299,67),(301,70));s.line((301,70),(305,62))
     s.text(307,68,"Ra "+r['cone_ra'],3.6,False)
     for y,t in notes(r):
-        s.text(28,y,t,3.7,False)
+        s.text(294,y,t,3.7,False)
     form1(s,designation=r['designation'],name=NAME,material=r['material'],
           page_format='А3',scale='2:1',revision=r['revision'],auxiliary=False)
     s.finish()
@@ -247,12 +247,12 @@ def audit(path,g,r):
                 if not any(ink(x0+(x1-x0)*x/8,y0+(y1-y0)*y/8,1)
                            for x in range(1,8) for y in range(2,7)):
                     raise ValueError(code+": надпись не видна.")
-        txt(250,30,275,37,'А–А','CONE_TRACE')
+        txt(245,26,280,38,'А–А','CONE_TRACE')
         for xp in (V-R-8,V+R+8):
             lines_exist([((xp-3,Y),(xp+3,Y))],thick,'CONE_TRACE')
             if (xp,Y) not in tips:
                 raise ValueError('CONE_TRACE: нет стрелки разреза.')
-            txt(xp-4,Y-18,xp+4,Y-11,'А','CONE_TRACE')
+            txt(xp-5,Y-24,xp+5,Y-11,'А','CONE_TRACE')
         for k,a in dimensions(g,r).items():
             lines_exist(supports(a),thin,'CONE_DIM')
             tx,ty=text_center(k,a)
@@ -276,7 +276,7 @@ def audit(path,g,r):
             raise ValueError('CONE_RA: нет наконечника на конусе.')
         txt(306,63,324,70,'Ra '+r['cone_ra'],'CONE_RA')
         for y,t in notes(r):
-            txt(26,y-6,227,y+1,t,'CONE_NOTE')
+            txt(293,y-7,414,y+1,t,'CONE_NOTE')
     return {'pdf_sha256':sha256(path.read_bytes()).hexdigest(),'dimensions_checked':7,
             'basic_dimensions_checked':1,'cone_sign_checked':True,'section_edges':sum(map(len,pol)),
             'minimum_cone_wall_limit_mm':float(wall),'release_allowed':False}

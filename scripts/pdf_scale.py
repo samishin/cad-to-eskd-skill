@@ -4,6 +4,7 @@ from fractions import Fraction
 from math import isfinite
 
 import fitz
+from scale_series import classify as scale_class
 
 PT_PER_MM=72/25.4
 # Погрешность сравнения координат в этом профиле PDF, не допуск детали.
@@ -13,7 +14,7 @@ EPS_MM=.06
 def scale_at(page, bounds):
     clip=fitz.Rect(*(v*PT_PER_MM for v in bounds))
     text=page.get_text(clip=clip)
-    hits=list(re.finditer(r"(?<![\d:])([1-9][0-9]*)[ \t]*:[ \t]*([1-9][0-9]*)(?![\d:])",text))
+    hits=list(re.finditer(r"(?<![\d:.,])([1-9][0-9]*(?:[.,][0-9]+)?)[ \t]*:[ \t]*([1-9][0-9]*(?:[.,][0-9]+)?)(?![\d:.,])",text))
     if len(hits)!=1:
         raise ValueError(f"PDF_SCALE: в зоне {bounds} не найден единственный масштаб.")
     marks=page.search_for(hits[0][0],clip=clip)
@@ -22,8 +23,9 @@ def scale_at(page, bounds):
     raster=page.get_pixmap(matrix=fitz.Matrix(3,3),clip=marks[0],colorspace=fitz.csGRAY,alpha=False)
     if not any(value<145 for value in raster.samples_mv):
         raise ValueError(f"PDF_SCALE: в зоне {bounds} обозначение масштаба не видно.")
-    m,n=map(int,hits[0].groups())
-    return f"{m}:{n}",Fraction(m,n)
+    m,n=(v.replace(".",",") for v in hits[0].groups());label=f"{m}:{n}"
+    if scale_class(label)!="standard_series":raise ValueError(f"PDF_SCALE: {label}: неподтверждённый стандартный масштаб.")
+    return label,Fraction(m.replace(",","."))/Fraction(n.replace(",","."))
 
 
 def compare(view, marking, witnesses):
@@ -56,7 +58,7 @@ def bounds_mm(path):
 def verify_cup_scales(page,g):
     """Торец, разрез и увеличенная канавка одного зарегистрированного А2."""
     main=scale_at(page,(571,383,589,395))
-    detail=scale_at(page,(496,65,531,75))
+    detail=scale_at(page,(488,61,540,77))
     paths=[p for p in page.get_drawings() if p["type"]=="s" and (p["width"] or 0)>.45*PT_PER_MM]
     rings=[]
     for p in paths:
@@ -82,7 +84,7 @@ def verify_cup_scales(page,g):
               "нижний основной контур А–А")
     section=[("axial_upper",upper[2]-upper[0],g["end"]),("axial_lower",lower[2]-lower[0],g["end"]),
              ("bore_step_d36",lower[1]-upper[3],g["small"]*2)]
-    notch=one([p for p in lines if len(p["items"])==8 and within(p,(463,90,565,143))],"контур канавки I")
+    notch=one([p for p in lines if len(p["items"])==8 and within(p,(463,90,565,143))],"контур канавки Б")
     # Внутренний горизонтальный отрезок над открытой частью паза — дно;
     # высоту боковой стенки читаем из следующего отрезка полного контура.
     edges=[(a,b) for _,a,b in notch["items"]]
@@ -92,16 +94,16 @@ def verify_cup_scales(page,g):
         if abs(a.y-b.y)/PT_PER_MM<EPS_MM and y0+EPS_MM<a.y/PT_PER_MM<y1-EPS_MM:
             _,c=edges[i+1]
             widths.append((abs(a.x-b.x)/PT_PER_MM,abs(c.y-b.y)/PT_PER_MM))
-    w,h=one(widths,"дно выносного элемента I")
+    w,h=one(widths,"дно выносного элемента Б")
     return [compare("Торец",main,face),compare("А–А",main,section),
-            compare("I",detail,[("axial_groove_width",w,g["g1"]-g["g0"]),
+            compare("Б",detail,[("axial_groove_width",w,g["g1"]-g["g0"]),
                                 ("radial_groove_depth",h,g["groove"]-g["seat"])])]
 
 
 def verify_pocket_scales(page,d):
     """Основной контур и радиус выносного элемента зарегистрированной плиты."""
-    marking=scale_at(page,(398,256,413,263))
-    detail=scale_at(page,(314,79,347,87))
+    marking=scale_at(page,(398,263,413,272))
+    detail=scale_at(page,(307,75,354,89))
     paths=[p for p in page.get_drawings() if p["type"]=="s" and (p["width"] or 0)>.4*PT_PER_MM]
     plates=[]
     details=[]

@@ -1,0 +1,676 @@
+{
+  "scope": "addressed selected graphical corrections only",
+  "full_corpus": {
+    "passed": 183,
+    "snapshot": "b7164b8f90aa641124f173fa1922080c957365bd26df90210e3ff89946ae20c6",
+    "input_files": 3039
+  },
+  "cases": [
+    {
+      "id": "0059",
+      "pdf_sha256": "d1cce4e1c759c7b841af410d1fd25d7c354fb4f01e85402933544f0307630738",
+      "step_sha256": "62027c440a8e3812b6ed46a004d43a19d45c418b5282156f2ddeba7d4bd22eda",
+      "profile_report_sha256": "4b1ea62ff51755dd152cfc4fc883f05d47ffa977033bd097e4f6c84126fe82a8"
+    },
+    {
+      "id": "0190",
+      "pdf_sha256": "cf9544630624510240a13fa82c7c2c810c8745fecd8c9751073c4b1f2e3beaf7",
+      "step_sha256": "d8ca7c87edc3672f583d1e3b9cd1d5611534b4da83327081e34bd7f2036a167b",
+      "profile_report_sha256": "79c419718dec27280d34ccf304234668cb6d908b6d1be9f7a85147df39c14c97"
+    }
+  ],
+  "manufacturing_release_allowed": false,
+  "legacy_test_harness": "Original historic line-weights integration test stops at passport integrity check under synthetic PDF mutation; independently rebound isolated synthetic passport to exercise intended checks. Not yet integrated.",
+  "observed_0208_pdf_only": {
+    "scope": "selected declared external pairs only; not full conformity",
+    "accepted": false,
+    "pairs": [
+      {
+        "id": "0208 A-A Ø44",
+        "against": "contour",
+        "centerline_gap_mm": 9,
+        "minimum_mm": 10.0,
+        "both_visible": true,
+        "state": "below_minimum"
+      },
+      {
+        "id": "0208 A-A 8",
+        "against": "contour",
+        "centerline_gap_mm": 9.1065,
+        "minimum_mm": 10.0,
+        "both_visible": true,
+        "state": "below_minimum"
+      }
+    ],
+    "manufacturing_release_allowed": false
+  },
+  "isolated_line_weights_mutation_report": {
+    "positive": [
+      {
+        "standard": "ГОСТ 2.303-68 табл. 1 / п. 5",
+        "normative_scope": "selected_vector_widths_only",
+        "normative_findings": [],
+        "profile": "0063",
+        "pdf_sha256": "e1e8ed2e5733d45fb15050a5af7e1d833a4d41e153d93ff0df64d4594bbfa646",
+        "status": "passed_local_witnesses",
+        "roles": {
+          "contour": {
+            "target_mm": 0.6,
+            "witnesses": [
+              [
+                0.6
+              ],
+              [
+                0.6
+              ],
+              [
+                0.6
+              ],
+              [
+                0.6
+              ]
+            ]
+          },
+          "dimension": {
+            "target_mm": 0.22,
+            "witnesses": [
+              [
+                0.22
+              ],
+              [
+                0.22
+              ],
+              [
+                0.22
+              ],
+              [
+                0.22
+              ]
+            ]
+          },
+          "axis": {
+            "target_mm": 0.2,
+            "witnesses": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "hatch": {
+            "target_mm": 0.22,
+            "count": 58,
+            "widths_mm": [
+              0.22
+            ]
+          }
+        },
+        "findings": [],
+        "manufacturing_release_allowed": false,
+        "native_kompas_tested": false
+      },
+      {
+        "standard": "ГОСТ 2.303-68 табл. 1 / п. 5",
+        "normative_scope": "selected_vector_widths_only",
+        "normative_findings": [],
+        "profile": "0059",
+        "pdf_sha256": "d1cce4e1c759c7b841af410d1fd25d7c354fb4f01e85402933544f0307630738",
+        "status": "passed_local_witnesses",
+        "roles": {
+          "contour": {
+            "target_mm": 0.6,
+            "witnesses": [
+              [
+                0.6
+              ],
+              [
+                0.6
+              ],
+              [
+                0.6
+              ],
+              [
+                0.6
+              ]
+            ]
+          },
+          "dimension": {
+            "target_mm": 0.22,
+            "witnesses": [
+              [
+                0.22
+              ],
+              [
+                0.22
+              ],
+              [
+                0.22
+              ],
+              [
+                0.22
+              ]
+            ]
+          },
+          "axis": {
+            "target_mm": 0.2,
+            "witnesses": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "hatch": {
+            "target_mm": 0.22,
+            "count": 86,
+            "widths_mm": [
+              0.22
+            ]
+          }
+        },
+        "findings": [],
+        "manufacturing_release_allowed": false,
+        "native_kompas_tested": false
+      }
+    ],
+    "negative": [
+      {
+        "profile": "0063",
+        "case": "all_thin_018",
+        "changed_width_operators": 1925,
+        "same_page_words_coordinates_and_vector_geometry": true,
+        "refused_roles": [
+          "axis",
+          "contour",
+          "dimension",
+          "hatch"
+        ],
+        "normative_findings": [
+          {
+            "role": "contour",
+            "reason": "gost_2_303_68_main_width"
+          }
+        ],
+        "previous_checker": "rejected: AssertionError: roughness short leg",
+        "sha256": "bc5c2d64537e8ee9ba3f713e928d2a4ac14452a7cebc684efdc0c9d1efae2792"
+      },
+      {
+        "profile": "0063",
+        "case": "contour_thinned",
+        "changed_width_operators": 679,
+        "same_page_words_coordinates_and_vector_geometry": true,
+        "refused_roles": [
+          "contour"
+        ],
+        "normative_findings": [
+          {
+            "role": "contour",
+            "reason": "gost_2_303_68_main_width"
+          }
+        ],
+        "previous_checker": "rejected: AssertionError: native contour omitted/shifted 0",
+        "sha256": "3f45e27c49f1c888b2535bf8c3fab252f66a3af4d77e64bcd6b79fa995660767"
+      },
+      {
+        "profile": "0063",
+        "case": "dimension_thickened",
+        "changed_width_operators": 57,
+        "same_page_words_coordinates_and_vector_geometry": true,
+        "refused_roles": [
+          "dimension",
+          "hatch"
+        ],
+        "normative_findings": [
+          {
+            "role": "dimension",
+            "reason": "gost_2_303_68_thin_ratio",
+            "widths_mm": [
+              0.6
+            ]
+          },
+          {
+            "role": "hatch",
+            "reason": "same_type_width_fixed_profile"
+          }
+        ],
+        "previous_checker": "rejected: AssertionError: roughness short leg",
+        "sha256": "c443dfceecb951b2d7af4b38ca27a63746dd4e05660033d0529f7dbdc5f3ec67"
+      },
+      {
+        "profile": "0063",
+        "case": "axis_thickened",
+        "changed_width_operators": 73,
+        "same_page_words_coordinates_and_vector_geometry": true,
+        "refused_roles": [
+          "axis"
+        ],
+        "normative_findings": [
+          {
+            "role": "axis",
+            "reason": "gost_2_303_68_thin_ratio",
+            "widths_mm": [
+              0.6
+            ]
+          }
+        ],
+        "previous_checker": "rejected: AssertionError: центр (102, 156): нет непрерывного штриха по оси (1, 0)",
+        "sha256": "fc3d4a28668f3a2f5e0a8c25a40fbc0de4826c5d912388abcd14520ff340d33b"
+      },
+      {
+        "profile": "0063",
+        "case": "hatch_thickened",
+        "changed_width_operators": 1016,
+        "same_page_words_coordinates_and_vector_geometry": true,
+        "refused_roles": [
+          "hatch"
+        ],
+        "normative_findings": [
+          {
+            "role": "hatch",
+            "reason": "gost_2_303_68_thin_ratio",
+            "widths_mm": [
+              0.6
+            ]
+          },
+          {
+            "role": "hatch",
+            "reason": "same_type_width_fixed_profile"
+          }
+        ],
+        "previous_checker": "accepted",
+        "sha256": "bad5909831e2dc939306598a9feb8dccb44ea3616a0b6026e4089378d6a58f79"
+      },
+      {
+        "profile": "0063",
+        "case": "hatch_old_018",
+        "changed_width_operators": 1016,
+        "same_page_words_coordinates_and_vector_geometry": true,
+        "refused_roles": [
+          "hatch"
+        ],
+        "normative_findings": [
+          {
+            "role": "hatch",
+            "reason": "gost_2_303_68_thin_ratio",
+            "widths_mm": [
+              0.18
+            ]
+          },
+          {
+            "role": "hatch",
+            "reason": "same_type_width_fixed_profile"
+          }
+        ],
+        "previous_checker": "accepted",
+        "sha256": "6c1ed690b47df1831a2340cadcef772604176cee3ebc20a42b7c3a45e4a722b1"
+      },
+      {
+        "profile": "0063",
+        "case": "hatch_within_template_but_unequal",
+        "changed_width_operators": 1016,
+        "same_page_words_coordinates_and_vector_geometry": true,
+        "refused_roles": [
+          "hatch"
+        ],
+        "normative_findings": [
+          {
+            "role": "hatch",
+            "reason": "same_type_width_fixed_profile"
+          }
+        ],
+        "previous_checker": "accepted",
+        "sha256": "e87dc57577b968afa3cc9ee301930562664364bf6d27364edb1cdcc6267f1038"
+      },
+      {
+        "profile": "0063",
+        "case": "axis_below_ratio_within_template",
+        "changed_width_operators": 73,
+        "same_page_words_coordinates_and_vector_geometry": true,
+        "refused_roles": [
+          "axis"
+        ],
+        "normative_findings": [
+          {
+            "role": "axis",
+            "reason": "gost_2_303_68_thin_ratio",
+            "widths_mm": [
+              0.19
+            ]
+          }
+        ],
+        "previous_checker": "accepted",
+        "sha256": "7f9592db717ddcc443e2e72989089dd989ee5d5176fcf4eb8395902fe57e4051"
+      },
+      {
+        "profile": "0059",
+        "case": "all_thin_018",
+        "changed_width_operators": 4873,
+        "same_page_words_coordinates_and_vector_geometry": true,
+        "refused_roles": [
+          "axis",
+          "contour",
+          "dimension",
+          "hatch"
+        ],
+        "normative_findings": [
+          {
+            "role": "contour",
+            "reason": "gost_2_303_68_main_width"
+          }
+        ],
+        "previous_checker": "not_run",
+        "sha256": "ef11b9bd4233110399e0c0ca15d2c4ae0c7a5fc933f8f358cd0c3cef265b131c"
+      },
+      {
+        "profile": "0059",
+        "case": "contour_thinned",
+        "changed_width_operators": 3662,
+        "same_page_words_coordinates_and_vector_geometry": true,
+        "refused_roles": [
+          "contour"
+        ],
+        "normative_findings": [
+          {
+            "role": "contour",
+            "reason": "gost_2_303_68_main_width"
+          }
+        ],
+        "previous_checker": "not_run",
+        "sha256": "97c2d318b5bd195eb23d19a3f3d0faa457f4450243ec5d2d80201d6da6cb00fb"
+      },
+      {
+        "profile": "0059",
+        "case": "dimension_thickened",
+        "changed_width_operators": 116,
+        "same_page_words_coordinates_and_vector_geometry": true,
+        "refused_roles": [
+          "dimension",
+          "hatch"
+        ],
+        "normative_findings": [
+          {
+            "role": "dimension",
+            "reason": "gost_2_303_68_thin_ratio",
+            "widths_mm": [
+              0.6
+            ]
+          },
+          {
+            "role": "hatch",
+            "reason": "same_type_width_fixed_profile"
+          }
+        ],
+        "previous_checker": "not_run",
+        "sha256": "d941f4b329e372b2f0baaa517ae1d7de2c653bae56dd29f63225d38d5df70f25"
+      },
+      {
+        "profile": "0059",
+        "case": "axis_thickened",
+        "changed_width_operators": 207,
+        "same_page_words_coordinates_and_vector_geometry": true,
+        "refused_roles": [
+          "axis"
+        ],
+        "normative_findings": [
+          {
+            "role": "axis",
+            "reason": "gost_2_303_68_thin_ratio",
+            "widths_mm": [
+              0.6
+            ]
+          }
+        ],
+        "previous_checker": "not_run",
+        "sha256": "8f157035d3dc10269dab4c68aa60a9dad8c8f8c824e13ecae743c178c657db35"
+      },
+      {
+        "profile": "0059",
+        "case": "hatch_thickened",
+        "changed_width_operators": 762,
+        "same_page_words_coordinates_and_vector_geometry": true,
+        "refused_roles": [
+          "hatch"
+        ],
+        "normative_findings": [
+          {
+            "role": "hatch",
+            "reason": "gost_2_303_68_thin_ratio",
+            "widths_mm": [
+              0.6
+            ]
+          },
+          {
+            "role": "hatch",
+            "reason": "same_type_width_fixed_profile"
+          }
+        ],
+        "previous_checker": "not_run",
+        "sha256": "897e8640ab67c0046f147b9f35fcc7adb7371955f146cfbdbc61c0ad19f16ebb"
+      },
+      {
+        "profile": "0059",
+        "case": "hatch_old_018",
+        "changed_width_operators": 762,
+        "same_page_words_coordinates_and_vector_geometry": true,
+        "refused_roles": [
+          "hatch"
+        ],
+        "normative_findings": [
+          {
+            "role": "hatch",
+            "reason": "gost_2_303_68_thin_ratio",
+            "widths_mm": [
+              0.18
+            ]
+          },
+          {
+            "role": "hatch",
+            "reason": "same_type_width_fixed_profile"
+          }
+        ],
+        "previous_checker": "not_run",
+        "sha256": "db5fb01149cd1b9b46a17ba4668ea0209cf950070fcd49486d1af8e87cd2f545"
+      },
+      {
+        "profile": "0059",
+        "case": "hatch_within_template_but_unequal",
+        "changed_width_operators": 762,
+        "same_page_words_coordinates_and_vector_geometry": true,
+        "refused_roles": [
+          "hatch"
+        ],
+        "normative_findings": [
+          {
+            "role": "hatch",
+            "reason": "same_type_width_fixed_profile"
+          }
+        ],
+        "previous_checker": "not_run",
+        "sha256": "4ea799d4dfe588410f83653e81ea02c126fc86a423101fb45225f213dc9a2385"
+      },
+      {
+        "profile": "0059",
+        "case": "axis_below_ratio_within_template",
+        "changed_width_operators": 207,
+        "same_page_words_coordinates_and_vector_geometry": true,
+        "refused_roles": [
+          "axis"
+        ],
+        "normative_findings": [
+          {
+            "role": "axis",
+            "reason": "gost_2_303_68_thin_ratio",
+            "widths_mm": [
+              0.19
+            ]
+          }
+        ],
+        "previous_checker": "not_run",
+        "sha256": "e745e6538587a6850e0605ceeebfff6452411843676fac1e1be341bb21e7f009"
+      }
+    ],
+    "numeric_boundary_tests": 7,
+    "case_kind": "exact_profile_synthetic_pdf_weight_mutations",
+    "native_kompas_tested": false,
+    "manufacturing_release_allowed": false,
+    "integrated_rejections": [
+      {
+        "profile": "0063",
+        "case": "axis_thickened",
+        "reason": "centerline_role"
+      },
+      {
+        "profile": "0063",
+        "case": "hatch_thickened",
+        "reason": "line_weight_witness_before_hash_rebuild"
+      },
+      {
+        "profile": "0063",
+        "case": "hatch_old_018",
+        "reason": "line_weight_witness_before_hash_rebuild"
+      },
+      {
+        "profile": "0063",
+        "case": "hatch_within_template_but_unequal",
+        "reason": "line_weight_witness_before_hash_rebuild"
+      },
+      {
+        "profile": "0063",
+        "case": "axis_below_ratio_within_template",
+        "reason": "line_weight_witness_before_hash_rebuild"
+      }
+    ]
+  }
+}

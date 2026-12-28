@@ -6,6 +6,8 @@ import fitz
 from assembly_sheet import Sheet,U
 from cross_channel_sheet import chain,height_dim,label,number,width_dim
 from form1_layout import form1,verify_form1
+from early_roughness import EarlyStyle,draw_basic,general
+RA45=EarlyStyle(2.9,5.8,.28,20,3.35,.9)
 
 W,H,S=594,420,2
 NAME="Плита с отверстиями"
@@ -77,12 +79,13 @@ def hatching(s,poly):
 
 def rough(s,x,y,t,leader=False):
     if leader:
+        # Keep the original surface target and elbow; anchor new sign at elbow.
         s.line((x,y),(x+18,y-19),.25);s.arrow(x,y,-.68,.73)
-        x+=18;y-=19
-    s.line((x,y-2),(x+2,y+2),.28)
-    s.line((x+2,y+2),(x+6,y-5),.28)
-    s.line((x+6,y-5),(x+22,y-5),.28)
-    s.text(x+13,y-6,t,3.35)
+        tip=(x+18,y-19)
+    else:
+        # The left-hand leader ends at the right end of the shelf, preserved.
+        tip=(x+2,y-5+RA45.H)
+    draw_basic(s,tip,RA45,value=t)
 
 
 def plot(s,g,y,t,roughness):
@@ -93,7 +96,7 @@ def plot(s,g,y,t,roughness):
     dx=(b-x)/12
     chain(s,p(x-dx*2,-2),p(b+dx*2,14))
     chain(s,p(x,-8),p(x,-2))
-    s.text(SX+80,y-21,t,5)
+    s.text(SX+80,y-21,t,7.88)
     # Выноска заканчивается на цилиндрической стенке в данном разрезе.
     side=-1 if g["sign"]>0 else 1
     tx,ty=p((x+b)/2+side*a,6)
@@ -129,23 +132,20 @@ def draw(path,cad,r,mode=""):
             # Разомкнутая линия сечения и стрелка направления взгляда.
             s.line((m-4,y),(m+4,y),.8)
             s.line((m,y+9),(m,y+1),.26);s.arrow(m,y+1,0,-1)
-            s.text(m+e*7,y+6,t,4.4)
+            s.text(m+e*7,y+6,t,7.88)
     s.line((81,246),(103,246),.25);s.arrow(103,246,1,0);s.text(107,247,"X",3.5)
     s.line((81,246),(81,236),.25);s.arrow(81,236,0,-1);s.text(77,237,"Y",3.5)
     bores=cad["bores"][::-1] if mode=="swap_sections" else cad["bores"]
     for g,y,t in zip(bores,SY,("А–А","Б–Б")):
         plot(s,g,y,t,None if mode=="missing_rough" and t=="Б–Б" else "Ra "+number(r["roughness_bores_um"]))
-    rough(s,537,27,"Ra "+number(r["roughness_general_um"]))
-    s.text(563,24,"(",4.5)
-    s.line((567,25),(569,29),.28);s.line((569,29),(573,22),.28)
-    s.text(577,24,")",4.5)
+    general(s,(530,26),RA45,value="Ra "+number(r["roughness_general_um"]),bracket_tip=(574,26),brackets=(567,582,25),bracket_size=4.5)
     s.text(72,260,"Размеры и направления отверстий",4.3,False)
     for x in COLS:s.line((x,266),(x,299),.25)
     for y in (266,275,287,299):s.line((72,y),(389,y),.25)
     for a,b,t in zip(COLS,COLS[1:],HEAD):s.text((a+b)/2,272,t,3.5)
     for y,row in zip(ROWS,data(r,mode)):
         for a,b,t in zip(COLS,COLS[1:],row):s.text((a+b)/2,y,t,3.8)
-    for i,txt in enumerate(NOTES):s.text(72,314+i*8,txt,3.55,False)
+    for i,txt in enumerate(NOTES):s.text(405,314+i*8,txt,3.55,False)
     form1(s,designation=r["designation"],name=NAME,material=r["material"],scale="2:1",
           page_format="А2",revision=r["revision"],auxiliary=False)
     s.finish()
@@ -163,15 +163,12 @@ def audit(path,cad,r):
             for a,b,t in zip(COLS,COLS[1:],row):
                 if cell(page,a,y-6,b,y+2)!=t:
                     raise ValueError("INCLINED_PDF_TABLE: значение не привязано к разрезу.")
-        for txt,box in zip(NOTES,[(70,y-6,560,y+2) for y in range(314,339,8)]):
+        for txt,box in zip(NOTES,[(404,y-6,588,y+2) for y in range(314,339,8)]):
             if cell(page,*box)!=txt:raise ValueError("INCLINED_PDF_NOTES")
         for y,g,t in zip(SY,cad["bores"],("А–А","Б–Б")):
-            if cell(page,418,y-27,450,y-18)!=t:
+            if cell(page,417,y-31,451,y-18)!=t:
                 raise ValueError("INCLINED_PDF_SECTION_LABEL")
-            z=cell(page,345,y-23,516,y-10)
-            if "Ra 1,6" not in z:raise ValueError("INCLINED_PDF_ROUGH")
-        if "Ra 6,3" not in cell(page,536,15,562,28):
-            raise ValueError("INCLINED_PDF_ROUGH")
+
         lines=[]
         for p in page.get_drawings():
             if abs((p["width"] or 0)/U-.6)>.02:continue
@@ -195,5 +192,7 @@ def audit(path,cad,r):
         for dim in r["size_mm_tol"]:
             if label(dim) not in page.get_text():
                 raise ValueError("INCLINED_PDF_SIZE")
+        from pdf_roughness_0042_0045_0055 import check_rough
+        check_rough(page,"0045")
     return dict(pdf_sha256=sha256(path.read_bytes()).hexdigest(),manufacturing_release_allowed=False,
                 sheets=1,scale="2:1",audited_rows=2)

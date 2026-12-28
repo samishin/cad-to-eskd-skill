@@ -70,7 +70,7 @@ def verify(pdf):
                             for k,size in (("width",420),("height",297))):
         raise ValueError("Ожидается однолистовой эталон А3.")
     words=to_words(pages[0])
-    if local_words(words,(362,263,375,275))!="1:1":
+    if local_words(words,(397.1,257.1,414.9,271.9))!="1:1":
         raise ValueError("В штампе не подтверждён масштаб 1:1.")
     lines=vectors(pdf)
     gray=Gray(pdf)

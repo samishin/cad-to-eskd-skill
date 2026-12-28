@@ -7,6 +7,7 @@ import fitz
 
 from assembly_sheet import Sheet, U
 from form1_layout import form1, verify_form1
+from shared_spec_form2 import draw_form2, check_form2
 
 Y_AXIS = 106
 TOP0, TOP1 = 215, 375
@@ -96,7 +97,7 @@ def draw(path, r, defect=""):
     for i, (a, b) in enumerate(WALLS):
         s.line(a, b, THIN if defect=="new-thin" and i==2 else MAIN)
     dash(s,(69,Y_AXIS),(320,Y_AXIS))
-    s.text(195,35,"А–А",5)
+    s.text(195,35,"А–А",7.8)
     for y in (76,136):
         s.line((309,y),(333,y),.22)
     vertical(s,329,76,136,"2 отв. ⌀30 H7")
@@ -129,7 +130,7 @@ def draw(path, r, defect=""):
         s.line((xp-3,TOP_AXIS),(xp+3,TOP_AXIS),.78)
         s.line((xp,TOP_AXIS+9),(xp,TOP_AXIS),.35)
         s.arrow(xp,TOP_AXIS,0,-1)
-        s.text(xp,TOP_AXIS+16,"А",4.4)
+        s.text(xp,TOP_AXIS+18,"А",7.8)
     dash(s,(45,TOP_AXIS),(345,TOP_AXIS))
     for y in (TOP_AXIS,TOP1):
         s.line((345,y),(380,y),.22)
@@ -147,7 +148,6 @@ def draw(path, r, defect=""):
         "    30,000…30,021 мм.",
         "6. Имеющиеся пилотные отверстия повторно не сверлить.",
     ]
-    s.text(408,235,"Технические требования",4.5,False)
     for i,t in enumerate(lines):
         s.text(408,248+i*8,t,3.55,False)
     s.text(408,340,"Учебный образец. Не для производства.",3.5,False)
@@ -192,31 +192,7 @@ def spec(path, r, defect=""):
         s.text(42,65.6,a["blank_designation"],3.3,False)
         s.text(112,65.6,BNAME,3.3,False)
         s.text(178,65.6,"1",3.3)
-    # Основная надпись формы 2, 185×40. Служебные поля не выдумываем.
-    s.rect(20,252,205,292,.52)
-    s.line((85,252),(85,292),.47)
-    for x in (37,60,75):
-        s.line((x,252),(x,292),.24)
-    s.line((27,252),(27,267),.24)
-    for y in range(257,292,5):
-        s.line((20,y),(85,y),.25)
-    for x,t in ((23.5,"Изм."),(32,"Лист"),(48.5,"№ докум."),(67.5,"Подп."),(80,"Дата")):
-        s.text(x,265.8,t,2.35)
-    for i,t in enumerate(("Разраб.","Пров.","Т. контр.","Н. контр.","Утв.")):
-        s.text(28.5,270.7+i*5,t,2.4,False)
-    s.line((85,262),(205,262),.43)
-    s.line((155,262),(155,292),.43)
-    s.line((155,277),(205,277),.43)
-    s.line((155,267),(205,267),.23)
-    for x in (170,185):
-        s.line((x,262),(x,277),.30)
-    for x,t in ((162.5,"Лит."),(177.5,"Лист"),(195,"Листов")):
-        s.text(x,265.7,t,2.4)
-    s.text(177.5,273.5,"1",3.4)
-    s.text(195,273.5,"1",3.4)
-    s.text(145,259,r["designation"],4.6)
-    s.text(120,277,NAME,3.6)
-    s.text(180,286,"Учебный образец",3.0)
+    draw_form2(s,r["designation"],NAME)
     s.finish()
 
 
@@ -243,7 +219,13 @@ def audit(drawing, specification, r):
                 continue
             if path["color"] is None or max(path["color"]) > .1:
                 continue
-            for typ,q,z,*_ in (i for i in path["items"] if i[0]=="l"):
+            segments=[]
+            for i in path["items"]:
+                if i[0]=="l":segments.append((i[1],i[2]))
+                elif i[0]=="re":
+                    rect=i[1];corners=[rect.tl,rect.tr,rect.br,rect.bl,rect.tl]
+                    segments.extend(zip(corners,corners[1:]))
+            for q,z in segments:
                 if min(max(distance(q,a),distance(z,b)),max(distance(q,b),distance(z,a)))<.04:
                     for k in (.2,.5,.8):
                         x,y=(a[j]+k*(b[j]-a[j]) for j in (0,1))
@@ -271,7 +253,7 @@ def audit(drawing, specification, r):
             for a,b in rough_segments(x,136):
                 line(page,a,b,.29)
             box(page,(x+6,121,x+26,128.35),"Ra 1,6")
-        box(page,(181,28,209,38),"А–А")
+        box(page,(180,24,210,39),"А–А")
         box(page,(477,198,515,208),"Вид слева")
         circles=[d for d in page.get_drawings() if len(d["items"])==4
                  and all(i[0]=="c" for i in d["items"])
@@ -297,7 +279,7 @@ def audit(drawing, specification, r):
         box(p,(173.5,60,182.5,68),"1")
         if p.get_textbox(fitz.Rect(*(v*U for v in (21,70,204,251)))).strip():
             raise ValueError("В спецификации появились дополнительные записи.")
-        box(p,(86,252,203,262),r["designation"])
+        form2=check_form2(p,r["designation"],NAME)
     return {"pdf_sha256":sha256(drawing.read_bytes()).hexdigest(),
             "specification_sha256":sha256(specification.read_bytes()).hexdigest(),
-            "verified_bore_walls":4,"verified_roughness_targets":2}
+            "verified_bore_walls":4,"verified_roughness_targets":2,"form2":form2}

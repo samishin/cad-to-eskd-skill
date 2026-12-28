@@ -1,0 +1,11 @@
+{
+ "designation":"СПУРВ.0110","revision":"01","source":"Авторское учебное задание: полая переходная пробка демонстрационного узла смазочной системы промышленного стенда. Условная геометрия, не проект герметичного узла.","manufacturing_release_allowed":false,
+ "material":"Сталь 40Х ГОСТ 4543-2016","density_kg_m3":7850,
+ "body":{"head_diameter_mm":52,"head_length_mm":12,"overall_length_mm":52,"thread_envelope_diameter_mm":36,"thread_end_z_mm":38,"relief_diameter_mm":32,"relief_width_mm":3,"tip_diameter_mm":30,"edge_chamfer_mm":1,"diameter_pm":0.1,"length_pm":0.1},
+ "thread":{"symbol":"M36×1,5-6g","axial_length_mm":26,"length_pm":0.1,"start_z_mm":12,"end_z_mm":38,"representation":"symbolic_major_envelope_only","note":"Графическое условное изображение; винтовая поверхность, сбег и технология не заданы."},
+ "bore":{"diameter_mm":12,"fit":"H7","upper_mm":0.018,"Ra":1.6,"counterbore_diameter_mm":20,"counterbore_depth_mm":10,"counterbore_Ra":3.2,"entry_chamfer_mm":0.5,"diameter_pm":0.1,"depth_pm":0.1},
+ "radial_ports":[{"id":"P1","axis":"+X","diameter_mm":5,"z_mm":6},{"id":"P2","axis":"+Y","diameter_mm":6,"z_mm":46}],
+ "radial_ports_pm":0.1,"radial_angle_deg":90,"radial_angle_pm_deg":0.5,"radial_ports_Ra":3.2,
+ "requirements":{"general_Ra":6.3,"face_Ra":3.2,"runout_mm":0.1,"datum":"В","general_tolerances":"ГОСТ 30893.1-2002, m"},
+ "notes":"Не подтверждены назначение, давление, герметичность, расчёт стенок, рабочая среда, исполнение резьбы, технология и измерения. Не для производства."
+}

@@ -1,0 +1,17 @@
+{
+  "designation":"СПУРВ.0099","revision":"01","source":"Авторское учебное задание: фасонная крышка подшипникового узла гражданской лабораторной машины.",
+  "manufacturing_release_allowed":false,"material":"СЧ20 ГОСТ 1412-85","density_kg_m3":7100,
+  "ring":{"diameter":82,"diameter_pm":0.2,"base_height":12,"height_pm":0.1,"boss_diameter":60,"boss_diameter_pm":0.1,"total_height":22,"total_height_pm":0.1,"fillet":2,"fillet_pm":0.1},
+  "bore":{"through_diameter":34,"through_upper":0.05,"bottom_recess_diameter":48,"bottom_recess_upper":0.08,"bottom_recess_depth":5,"depth_pm":0.1,"entry_chamfer":1,"chamfer_pm":0.1,"chamfer_angle":45},
+  "ears":[
+    {"id":"1","center":[42,15],"diameter":18,"height":16,"hole_diameter":6,"hole_depth":7,"section":"Б"},
+    {"id":"2","center":[-20,39],"diameter":20,"height":18,"hole_diameter":8,"hole_depth":9,"section":"В"},
+    {"id":"3","center":[-40,-19],"diameter":22,"height":15,"hole_diameter":7,"hole_depth":6.5,"section":"Г"},
+    {"id":"4","center":[21,-39],"diameter":18,"height":17,"hole_diameter":5,"hole_depth":8,"section":"Д"}
+  ],
+  "ear_tolerances":{"center_pm":0.1,"diameter_pm":0.2,"height_pm":0.1,"hole_upper":0.1,"hole_depth_pm":0.1},
+  "slot":{"center":[8,35.5],"center_pm":0.1,"length":14,"width":5,"length_pm":0.1,"width_pm":0.1,"depth":4,"depth_pm":0.1,"direction":"X","end_shape":"semicircle"},
+  "requirements":{"datum_plane":"И","bore_axis_perpendicularity":0.03,"bottom_Ra":1.6,"through_Ra":1.6,"recess_Ra":3.2,"ear_hole_Ra":3.2,"slot_Ra":3.2,"general_Ra":6.3,"edge_break_max":0.2},
+  "form1_graph9":{"organization":null,"status":"blocked_unconfirmed"},
+  "notes":"Готовая номинальная деталь; материал авторский. Способ получения заготовки, припуски, литейные уклоны, технология, прочность, пригодность отверстий и сопряжения не подтверждены. Глухие отверстия имеют реальные плоские днища; способ получения не назначен."
+}

@@ -1,0 +1,18 @@
+{
+ "designation":"СПУРВ.0089","drawing_designation":"СПУРВ.0089 СБ","revision":"01",
+ "source":"Авторский учебный узел упора для измерительного приспособления",
+ "manufacturing_release_allowed":false,
+ "assembly_state":"nominal",
+ "parts":[
+ {"position":1,"designation":"СПУРВ.0089.001","name":"Направляющая","quantity":1,"section":"Детали"},
+ {"position":2,"designation":"СПУРВ.0089.002","name":"Ползунок","quantity":1,"section":"Детали"},
+ {"position":3,"designation":"СПУРВ.0089.003","name":"Ограничитель","quantity":1,"section":"Детали"},
+ {"position":4,"designation":"СПУРВ.0089.004","name":"Болт","quantity":2,"section":"Детали"}
+ ],
+ "guide":{"base_xyz":[100,60,8],"rail_y":[[0,10],[50,60]],"rail_z":[8,22],"mount_xy":[[10,30],[90,30]],"mount_dia":6.5,"envelope_hole_xy":[[20,5],[20,55]],"envelope_dia":6,"blind_z":[12,22]},
+ "slider":{"x":[28,72],"y":[11,49],"z":[8.5,18.5],"boss_xyz":[[40,60],[20,40],[18.5,32]]},
+ "stop":{"x":[15,25],"y":[0,60],"z":[22,28],"clearance_dia":6.6},
+ "bolt":{"center_xy":[[20,5],[20,55]],"shank_dia":6,"shank_z":[14,28],"hex_af":10,"hex_z":[28,32]},
+ "nominal_clearances_mm":{"side_each":1,"bottom":0.5,"stop_to_slider":3,"blind_bottom":2},
+ "notes":"Резьбовые огибающие без разработанной резьбы; болты условные, не стандартные изделия по каталогу. Положение учебное, материал/масса/ход/нагрузка не назначены. Не проверены фиксация ползунка, измерительная пригодность и работоспособность. Деталировки не выпущены."
+}

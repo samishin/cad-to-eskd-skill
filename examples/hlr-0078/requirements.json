@@ -1,0 +1,11 @@
+{
+ "designation":"СПУРВ.0078","revision":"01","source":"Авторское учебное задание: кулачок ручного механизма регулировки гражданского измерительного стенда",
+ "manufacturing_release_allowed":false,"material":"Сталь 45 ГОСТ 1050-2013","density_kg_m3":7850,
+ "thickness":16,
+ "contour":{"major_radius":34,"minor_radius":20,"center_distance":52,"common_external_tangents":true,"axis_y":0,"profile_Ra":1.6},
+ "pivot":{"center":[0,0],"diameter":24,"fit":"H7","limits_mm":[0.021,0],"counterbore":36,"counterbore_depth_top":3,"chamfer_bottom":0.8,"Ra":1.6},
+ "pin":{"center":[52,0],"diameter":8,"fit":"H7","limits_mm":[0.015,0],"depth_top":10,"flat_bottom":true},
+ "auxiliary":{"center":[20,15],"diameter":6.5,"upper_deviation":0.15,"counterbore":12,"counterbore_depth_bottom":4},
+ "requirements":{"linear_general_pm":0.2,"angle_general_pm_deg":1,"thickness_pm":0.1,"radius_pm":0.1,"center_distance_pm":0.05,"counterbore_upper":0.2,"depth_pm":0.1,"chamfer_pm":0.1,"aux_position_pm":0.1,"face_Ra":3.2,"general_Ra":6.3,"bottom_datum":"А","face_parallelism":0.05},
+ "notes":"Центры дуг наружного контура совпадают с номинальными осями гнёзд. Контур состоит из двух дуг окружностей и двух общих наружных касательных. Кулачок учебный, закон движения не задан и не рассчитывался. Не для производства."
+}

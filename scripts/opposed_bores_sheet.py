@@ -60,9 +60,9 @@ def draw(path,g,req,mode=''):
     chain(s,(23,YC),(157,YC));chain(s,(px,60),(px,194))
     for x in (24,156):
         for a,b,w in trace(x):s.line(a,b,w)
-        s.arrow(x,YC,0,-1);s.text(x,YC+16,'А',4)
+        s.arrow(x,YC,0,-1);s.text(x,YC+16,'А',7.6)
     s.text(px,205,'Вид с торца I',4)
-    s.text(213,31,'А–А',4.6)
+    s.text(213,31,'А–А',7.6)
     poly=[pt(*a) for a in g['section']]
     if mode!='no_hatch':
         for a,b in ray_hatch(poly):s.line(a,b,.21)
@@ -128,9 +128,9 @@ def audit(path,g,req):
                        and near(xy(j['rect'].br),(90+diameter,YC+diameter)) for j in records):
                 raise ValueError('BORE_PDF_VIEW')
         for x in (24,156):
-            if not (all(segment(a,b,w) for a,b,w in trace(x)) and arrow(x,YC,0,-1) and txt(x-3,x+3,YC+16)=='А'):
+            if not (all(segment(a,b,w) for a,b,w in trace(x)) and arrow(x,YC,0,-1) and 'А' in [t for t in p.get_textbox(fitz.Rect((x-4)*U,(YC+7)*U,(x+4)*U,(YC+18)*U)).split()]):
                 raise ValueError('BORE_PDF_TRACE')
-        if txt(205,221,31)!='А–А':raise ValueError('BORE_PDF_TRACE')
+        if p.get_textbox(fitz.Rect(202*U,22*U,224*U,33*U)).strip()!='А–А':raise ValueError('BORE_PDF_TRACE')
         poly=[pt(*a) for a in g['section']]
         if not all(segment(a,b,.55) for a,b in zip(poly,poly[1:]+poly[:1])):
             raise ValueError('BORE_PDF_SECTION')

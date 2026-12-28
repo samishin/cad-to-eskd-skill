@@ -1,0 +1,51 @@
+{
+  "designation": "СПУРВ.0177",
+  "revision": "01",
+  "title": "Полувкладыш",
+  "manufacturing_release_allowed": false,
+  "authority": "Авторское учебное задание: половина втулки измерительной оснастки. Не подтверждённая деталь реального механизма.",
+  "material": null,
+  "nominal": {
+    "length": 62,
+    "outer_radius": 32,
+    "inner_radius": 20,
+    "groove": {
+      "x0": 22,
+      "x1": 35,
+      "radius": 22,
+      "start_angle": 40,
+      "end_angle": 110
+    },
+    "left_hole": {
+      "y": 24,
+      "z": 10,
+      "diameter": 5,
+      "depth": 8
+    },
+    "right_hole": {
+      "y": -22,
+      "z": 13,
+      "diameter": 6,
+      "depth": 10
+    },
+    "sweep_deg": 180
+  },
+  "tolerances": {
+    "length": 0.2,
+    "radius": 0.1,
+    "groove_length": 0.1,
+    "groove_address": 0.1,
+    "hole_address": 0.1,
+    "hole_diameter": 0.1,
+    "hole_depth": 0.1,
+    "groove_angle_start": 0.5,
+    "groove_angle_sweep": 0.5,
+    "half_ring_angle": 0.5
+  },
+  "roughness": {
+    "general": "Ra 3,2"
+  },
+  "unknown": [
+    "Материал, посадки, сопряжённая деталь, нагрузка, смазка, режим работы, технология и контроль не назначены."
+  ]
+}

@@ -124,7 +124,7 @@ def marking(s,x,y,t,direction):
     s.line((x-3*dy,y-3*dx),(x+3*dy,y+3*dx),.85)
     s.line((x-9*dx,y-9*dy),(x,y))
     s.arrow(x,y,dx,dy)
-    s.text(x-12*dx,y-11*dy+1,t,4.2)
+    s.text(x-15*dx,y-14*dy+1+(6 if t=="Б" and y>T else 0),t,7.2)
 
 
 def dimension_labels(r):
@@ -169,8 +169,8 @@ def draw(path,g,r,mode=""):
             s.hatch(p,1,3)
             if not (mode=="missing_contour" and i==0 and j==1):
                 s.poly(p,.60)
-    s.text(X+length/2,179,"А–А",5)
-    s.text(B,164,"Б–Б",5)
+    s.text(X+length/2,179,"А–А",7.2)
+    s.text(B,164,"Б–Б",7.2)
     axis(s,(B,E-47),(B,E+8))
     # На Б–Б изображено только фактическое поперечное сечение.
     hdim(s,B-size["crown"],B+size["crown"],151,E-2*size["height"],dim["crown"])
@@ -214,10 +214,10 @@ def draw(path,g,r,mode=""):
     s.text(575,20,"(",4.4)
     s.line((578,17),(580,20)); s.line((580,20),(584,13))
     s.text(586,20,")",4.4)
-    s.text(40,367,"1. Продольные грани профиля симметричны относительно плоскости А–А.",3.45,False)
-    s.text(40,375,"2. Радиус сопряжения наклонной грани с уступом не более "+r["root_radius_max"]+" мм с каждой стороны.",3.45,False)
-    s.text(40,383,"3. Заусенцы удалить.",3.45,False)
-    s.text(40,398,"УЧЕБНЫЙ ЛИСТ. НЕ ДЛЯ ПРОИЗВОДСТВА.",3.55,False)
+    s.text(408,47,"1. Продольные грани профиля симметричны относительно плоскости А–А.",3.45,False)
+    s.text(408,55,"2. Радиус сопряжения наклонной грани с уступом не более "+r["root_radius_max"]+" мм с каждой стороны.",3.45,False)
+    s.text(408,63,"3. Заусенцы удалить.",3.45,False)
+    s.text(408,75,"УЧЕБНЫЙ ЛИСТ. НЕ ДЛЯ ПРОИЗВОДСТВА.",3.55,False)
     form1(s,designation=r["designation"],name=NAME,material=r["material"],
           page_format="А2",scale="2:1",revision=r["revision"],auxiliary=False)
     s.finish()

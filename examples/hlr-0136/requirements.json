@@ -1,0 +1,113 @@
+{
+  "designation": "СПУРВ.0136",
+  "revision": "01",
+  "title": "Крышка двухкамерная",
+  "material": "СЧ20 ГОСТ 1412-85",
+  "purpose": "Авторская учебная крышка подшипникового узла гражданской лабораторной машины; номинальная фрезерованная форма, без расчёта нагрузок",
+  "manufacturing_release_allowed": false,
+  "density_kg_m3": 7100,
+  "nominal": {
+    "length": 112,
+    "width": 72,
+    "step_x": 62,
+    "left_height": 26,
+    "right_height": 35,
+    "pocket1": [
+      10,
+      52,
+      18,
+      54,
+      14
+    ],
+    "pocket1_inner": [
+      16,
+      46,
+      23,
+      48,
+      19
+    ],
+    "pocket2": [
+      66,
+      102,
+      20,
+      55,
+      21
+    ],
+    "pocket2_inner": [
+      74,
+      94,
+      26,
+      46,
+      26
+    ],
+    "link": [
+      50,
+      68,
+      33,
+      39,
+      8
+    ],
+    "bosses": [
+      [
+        15,
+        8,
+        7.5,
+        26,
+        36,
+        3,
+        5,
+        3
+      ],
+      [
+        95,
+        64,
+        8,
+        35,
+        43,
+        4,
+        6,
+        4
+      ]
+    ],
+    "rib": [
+      39,
+      49,
+      34,
+      6,
+      25,
+      26,
+      35
+    ],
+    "link_visible": [
+      52,
+      66,
+      33,
+      39,
+      8
+    ]
+  },
+  "requirements": {
+    "general_linear_abs_dev_mm": 0.2,
+    "general_angle_abs_dev_deg": 1,
+    "pocket_coordinates_abs_dev_mm": 0.1,
+    "pocket_depth_abs_dev_mm": 0.1,
+    "pocket_floor_Ra_um": 3.2,
+    "base_Ra_um": 3.2,
+    "boss_bore_Ra_um": 1.6,
+    "general_Ra_um": 6.3,
+    "rib_angle_abs_dev_deg": 1,
+    "rib_width_abs_dev_mm": 0.1,
+    "rib_length_abs_dev_mm": 0.2,
+    "outer_length_abs_dev_mm": 0.2,
+    "outer_width_abs_dev_mm": 0.2,
+    "body_height_abs_dev_mm": 0.1,
+    "body_step_abs_dev_mm": 0.1,
+    "boss_outer_diameter_abs_dev_mm": 0.1,
+    "boss_height_abs_dev_mm": 0.1,
+    "boss_through_diameter_abs_dev_mm": 0.05,
+    "counterbore_diameter_abs_dev_mm": 0.1,
+    "counterbore_depth_abs_dev_mm": 0.1,
+    "rib_height_abs_dev_mm": 0.1
+  },
+  "limitations": "Учебная геометрия без назначения посадки подшипника, литейных уклонов, припусков, нагрузок и утверждённого производства."
+}

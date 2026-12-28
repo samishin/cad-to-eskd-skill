@@ -1,0 +1,295 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 20,
+    "cylinders": [
+      [
+        8.0,
+        1.0,
+        10.0
+      ],
+      [
+        6.0,
+        10.5,
+        13.5
+      ],
+      [
+        8.0,
+        13.9999999,
+        64.0000001
+      ],
+      [
+        14.0,
+        64.0,
+        68.0
+      ]
+    ],
+    "tori": [
+      [
+        6.5,
+        0.5,
+        0.0,
+        0.0,
+        10.5,
+        10.0,
+        10.5
+      ],
+      [
+        6.5,
+        0.5,
+        0.0,
+        0.0,
+        13.5,
+        13.5,
+        14.0
+      ]
+    ],
+    "cones": [
+      [
+        44.999999999974314,
+        0.0,
+        1.0000000000000002,
+        8.0
+      ]
+    ],
+    "hemisphere": [
+      [
+        14.0,
+        0.0,
+        0.0,
+        68.0,
+        68.0,
+        82.0
+      ]
+    ],
+    "window_corners": [
+      [
+        1.0,
+        -2.0,
+        41.0,
+        -7.745966792415,
+        7.745966792415,
+        39.9999999,
+        41.0000001
+      ],
+      [
+        1.0,
+        -2.0,
+        51.0,
+        -7.745966792415,
+        7.745966792415,
+        50.9999999,
+        52.0000001
+      ],
+      [
+        1.0,
+        2.0,
+        51.0,
+        -7.7459667924149995,
+        7.7459667924149995,
+        50.9999999,
+        52.0000001
+      ],
+      [
+        1.0,
+        2.0,
+        41.0,
+        -7.745966792415,
+        7.745966792415,
+        39.9999999,
+        41.0000001
+      ]
+    ],
+    "window_planar_faces": 4,
+    "analytical_window_volume_mm3": 1111.523547692776,
+    "volume_mm3": 19594.64528758345,
+    "analytical_volume_mm3": 19594.64528762153
+  },
+  "pdf": {
+    "stamp_graph9_blank": true,
+    "actual_HLR_and_section_samples": [
+      1828,
+      3312,
+      375
+    ],
+    "dimension_lines_checked": 10,
+    "unilateral_stacks": [
+      {
+        "nominal": "⌀16h6",
+        "deviation": "(-0,011)",
+        "origin_mm": [
+          31.85,
+          108.885
+        ],
+        "baseline_offset_mm": 0.65,
+        "size_ratio": 0.714
+      }
+    ],
+    "actual_letter_size_ratio": 2,
+    "window_wall_raster_checked": true,
+    "section_loops": [
+      2,
+      2
+    ]
+  },
+  "mutations_rejected": [
+    [
+      "shaft_diameter",
+      "coaxial stages"
+    ],
+    [
+      "shaft_length",
+      "envelope"
+    ],
+    [
+      "end_chamfer",
+      "coaxial stages"
+    ],
+    [
+      "groove_diameter",
+      "coaxial stages"
+    ],
+    [
+      "groove_position",
+      "coaxial stages"
+    ],
+    [
+      "groove_width",
+      "coaxial stages"
+    ],
+    [
+      "groove_radius",
+      "coaxial stages"
+    ],
+    [
+      "head_diameter",
+      "envelope"
+    ],
+    [
+      "collar_length",
+      "envelope"
+    ],
+    [
+      "window_width",
+      "window address/depth/four plane walls"
+    ],
+    [
+      "window_length",
+      "window address/depth/four plane walls"
+    ],
+    [
+      "window_position",
+      "window address/depth/four plane walls"
+    ],
+    [
+      "corner_radius",
+      "window address/depth/four plane walls"
+    ],
+    [
+      "window_offset",
+      "window address/depth/four plane walls"
+    ],
+    [
+      "window_axis",
+      "window axis"
+    ],
+    [
+      "blind_window",
+      "faces"
+    ],
+    [
+      "hatch_bore",
+      "both section lobes must be hatched"
+    ],
+    [
+      "overall",
+      "('addressed size', (208, 18, 216, 25), '83*', '82*')"
+    ],
+    [
+      "shaft_length",
+      "('addressed size', (169, 33, 183, 40), '65±0,1', '64±0,1')"
+    ],
+    [
+      "collar",
+      "('addressed size', (305, 33, 319, 39), '5±0,05', '4±0,05')"
+    ],
+    [
+      "fit",
+      "('addressed size', (27, 99, 34, 121), '⌀16h6(-0,013)', '⌀16h6(-0,011)')"
+    ],
+    [
+      "groove_position",
+      "('addressed size', (60, 156, 76, 163), '11±0,05', '10±0,05')"
+    ],
+    [
+      "groove_width",
+      "('addressed size', (89, 168, 103, 175), '5±0,05', '4±0,05')"
+    ],
+    [
+      "groove_diameter",
+      "('addressed size', (90, 101, 96, 119), '⌀13±0,05', '⌀12±0,05')"
+    ],
+    [
+      "groove_radius",
+      "('addressed size', (130, 57, 161, 64), '2скр.R0,8±0,05', '2скр.R0,5±0,05')"
+    ],
+    [
+      "sphere_radius",
+      "('addressed size', (395, 170, 426, 177), 'R15±0,05', 'СфераR14±0,05')"
+    ],
+    [
+      "window_position",
+      "('addressed size', (121, 198, 135, 205), '41±0,1', '40±0,1')"
+    ],
+    [
+      "window_length",
+      "('addressed size', (224, 181, 240, 188), '13±0,05', '12±0,05')"
+    ],
+    [
+      "window_radius",
+      "('addressed size', (270, 311, 299, 318), '4скр.R2±0,05', '4скр.R1±0,05')"
+    ],
+    [
+      "bad_cut_direction",
+      "('arrow', (232, 70), (-1.0, 0.0))"
+    ],
+    [
+      "small_label",
+      "actual letter size ratio"
+    ],
+    [
+      "window_width",
+      "('addressed size', (488, 159, 502, 166), '7±0,05', '6±0,05')"
+    ],
+    [
+      "window wall mask",
+      "raster HLR and section"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "shaft_diameter": 434.30300867485494,
+    "shaft_length": 80.42477192991282,
+    "end_chamfer": -10.296046325347561,
+    "groove_diameter": 23.003339175658766,
+    "groove_position": -1.979060471057892e-09,
+    "groove_width": -26.3893782921441,
+    "groove_radius": 1.8346814698561502,
+    "head_diameter": 320.71053323725937,
+    "collar_length": 246.3008640394546,
+    "window_width": -53.27228216029107,
+    "window_length": -37.47999122492911,
+    "window_position": -2.0336301531642675e-09,
+    "corner_radius": 5.703223840198916,
+    "window_offset": 1.533803280814027,
+    "window_axis": 9.64064383879304e-10,
+    "blind_window": 271.1954032521462
+  },
+  "deterministic_pdf": true,
+  "STEP_same_except_FILE_NAME_time": true,
+  "sha256": {
+    "SPURV-0118.step": "4711059c433e1f011c85b7d5810442269b0dbc8188445fd3a7d5326d2f75a63e",
+    "SPURV-0118.pdf": "c34f9fc3b7baa44371930a7393c0942142c1465bbbf18f53fb4e6b04c5433ba5",
+    "requirements.json": "73fd484717659cc734e8c8b816b3485048038a3f114c00e834d828270ae6c42e"
+  }
+}

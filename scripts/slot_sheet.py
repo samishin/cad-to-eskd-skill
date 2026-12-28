@@ -8,6 +8,8 @@ from math import atan2, hypot, pi
 
 from academic_audit import Gray,pdf_words,to_words,PT_PER_MM as U,sha
 from assembly_sheet import Sheet
+from pdf_early_label_height import check_labels
+from form1_layout import form1,verify_form1
 
 X,Y,SY=44,56,186
 COLS=(213,231,261,291,357,413)
@@ -43,7 +45,7 @@ def outline_error(items,x,y,length,width):
     half_spine=(length-width)/2
     return max(abs(hypot(max(0,abs(a)-half_spine),b)-width/2) for a,b in pts)
 
-def n(v):return f"{v:.5f}".rstrip("0").rstrip(".").replace(".",",")
+from drawing_numbers import number_text as n
 
 def table(g):
     tol=g["requirements"]["tolerances_mm"]
@@ -61,7 +63,7 @@ def midpoint_lines(x,y):
     # Центральная метка вокруг позиционного номера, не центр торцевой дуги.
     return (((x-7,y),(x-3,y)),((x+3,y),(x+7,y)),((x,y-4),(x,y-2.25)),((x,y+2.25),(x,y+4)))
 
-def draw(out,g,swap=False):
+def draw(out,g,swap=False,*,label_factor=1):
     s=Sheet(out,420,297)
     d,req=g["dimensions_mm"],g["requirements"]
     L,W,T=(d[k] for k in ("length_x","length_y","thickness_z"))
@@ -108,7 +110,7 @@ def draw(out,g,swap=False):
     sy=cy(slots[0]["y"])
     for x in (X-6,X+L+6):
         s.line((x-2.5,sy),(x+2.5,sy),.62);s.line((x,sy+8),(x,sy),.41)
-        s.arrow(x,sy,0,-1);s.text(x,sy+13,"А",4)
+        s.arrow(x,sy,0,-1);s.text(x,sy+15,"А",6.5*label_factor)
     s.text(X-1,Y+W+8,"0",2.9)
     s.line((X+6,Y+W+5),(X+22,Y+W+5));s.arrow(X+22,Y+W+5,1,0)
     s.line((X-6,Y+W-4),(X-6,Y+W-17));s.arrow(X-6,Y+W-17,0,-1)
@@ -129,7 +131,8 @@ def draw(out,g,swap=False):
     text("xy_meaning",313,TOP+ROW*len(rows)+15,"X, Y: середина паза или центр отверстия.",3.1)
     text("slot_dims",313,TOP+ROW*len(rows)+22,"Пазы: полная длина × ширина, торцы — полуокружности.",3.1)
 
-    text("section",X+L/2,167,"А–А",4.2)
+    text("section",X+L/2,167,"А–А",6.5*label_factor)
+    boxes["section"]=("А–А",(X+L/2-15,159,X+L/2+15,169),False)
     s.line((X,SY),(X,SY+T),.47);s.line((X+L,SY),(X+L,SY+T),.47)
     def hatch(x0,x1,y0,y1):
         p=[(x0,y0),(x1,y0),(x1,y1),(x0,y1)];s.hatch(p,1,4)
@@ -155,25 +158,13 @@ def draw(out,g,swap=False):
     hatch(prev,X+L,SY,SY+T)
     dim("thickness_z",SY,SY+T,X+L+10,X+L,"Y")
 
-    for y,x0,x1 in ((237,230,415),(252,295,415),(272,295,415),(262,365,415),
-                    *((y,230,295) for y in (242,247,252,257,262,267,272,277,282,287))):
-        s.line((x0,y),(x1,y),.25)
-    for x,y0,y1 in ((230,237,292),(295,237,292),(365,252,292),(380,252,262),(397,252,262),
-                    (392,262,272),(247,237,292),(270,237,292),(285,237,292),(237,237,262),
-                    (370,257,262),(375,257,262)):
-        s.line((x,y0),(x,y1),.25)
-    for value,x,y in (("Изм.",233.5,261),("Лист",242,261),("№ докум.",258.5,261),("Подп.",277.5,261),
-                       ("Дата",290,261),("Лит.",372.5,255.7),("Масса",388.5,255.7),("Масштаб",406,255.7),
-                       ("Лист",371,266),("Листов",403.5,266),("Разраб.",238,266),("Пров.",238,271),
-                       ("Т. контр.",238,276),("Н. контр.",238,286),("Утв.",238,291)):
-        s.text(x,y,value,2.25)
-    text("designation",355,247,req["designation"],4.5)
-    text("title",330,264,req["title"],3.8)
-    text("material",330,284,req["material"],3.4)
-    text("scale",406,260,"1:1",2.8)
-    text("format",28,287,"А3",2.9)
+    # Служебный статус над основной надписью, а не в графе 9.
+    # Размерные указания относятся к таблице и остаются при ней.
     s.text(284,232,"Учебный лист. Не для производства.",3.1)
-    s.text(371,270.5,"1",2.8);s.text(403.5,270.5,"1",2.8)
+    form1(s,designation=req["designation"],name=req["title"],
+          material=req["material"],scale="1:1",page_format="А3",
+          revision=None,blank_organization=True,auxiliary=False,
+          name_size=3.5 if req["designation"]=="СПУРВ.0017" else 4.7)
     s.finish()
     return boxes,tips
 
@@ -190,7 +181,25 @@ def audit(pdf,g,meta):
         if value!=target or any(gr.ratio((x+.08,y+.08,z-.08,k-.08))<.018 for (x,y,z,k),_ in local):
             raise ValueError(f"{key}: ожидалось видимое «{target}», найдено «{value}».")
     with fitz.open(pdf) as doc:
-        paths=doc[0].get_drawings()
+        page=doc[0]
+        stamp=verify_form1(page,page_format="А3",designation=g["requirements"]["designation"],
+                           name=g["requirements"]["title"],scale="1:1",
+                           material=g["requirements"]["material"],revision=None,blank_organization=True)
+        # Проверить весь bbox слов в графе 1, не только их центры.
+        # Длинное название 0017 иначе может пересечь границу графы.
+        graph1=(295,252,365,277)
+        words=page.get_text("words")
+        selected=[w for w in words if graph1[0]<(w[0]+w[2])/2/U<graph1[2] and
+                  graph1[1]<(w[1]+w[3])/2/U<graph1[3]]
+        if not selected or any(w[0]/U<graph1[0]+.5 or w[2]/U>graph1[2]-.5 or
+                               w[1]/U<graph1[1]+.5 or w[3]/U>graph1[3]-.5 for w in selected):
+            raise ValueError("TITLE_DISPLAY: надпись пересекает границу графы 1.")
+        d=g["dimensions_mm"];L,W=(d["length_x"],d["length_y"])
+        sy=Y+W-next(f["y"] for f in g["features"] if f["kind"]=="slot");cx=X+L/2
+        label_height=check_labels(page,(cx-20,31,cx+20,39),
+            [("А",(X-11,sy+7,X-1,sy+17)),("А",(X+L+1,sy+7,X+L+11,sy+17)),
+             ("А",(cx-15,159,cx,169)),("А",(cx,159,cx+15,169))])
+        paths=page.get_drawings()
     near=lambda p,q:hypot(p[0]-q[0],p[1]-q[1])<.08
     coords=lambda p:(p.x/U,p.y/U)
     seg=[(coords(i[1]),coords(i[2])) for r in paths for i in r["items"] if i[0]=="l"]
@@ -263,17 +272,40 @@ def audit(pdf,g,meta):
         elif not bound((xa,SY+f["depth"]),(xb,SY+f["depth"])) or gr.ratio((xa+4,SY+T-3,xb-4,SY+T-.4))<.02:
             raise ValueError("Нет подтверждения дна глухого паза.")
     return {"pdf_sha256":sha(pdf),"labels_checked":len(zones),"features_checked":len(g["features"]),
-            "finish_leaders_checked":len(tips),"release_allowed":False}
+            "finish_leaders_checked":len(tips),"label_height":label_height,"form1":stamp,"release_allowed":False}
 
-def generate(step,req,out,lib):
+def check_live_pdf_layout(pdf,g,meta):
+    """Strictly bound visible text in each generated table cell and stamp."""
+    import fitz
+    zones,_=meta
+    with fitz.open(str(pdf)) as doc:
+        page=doc[0];words=page.get_text("words"); sp=[(tuple(v/U for v in w[:4]),w[4]) for w in words]
+        for key,(target,(a,b,c,d),vertical) in zones.items():
+            if not key.startswith("cell_"):continue
+            local=[(box,t) for box,t in sp if a<(box[0]+box[2])/2<c and b<(box[1]+box[3])/2<d]
+            if not local or any(not(a<=x and y>=b and z<=c and k<=d) for (x,y,z,k),t in local):
+                raise ValueError(key+": текст выходит за ячейку; требуется ручная компоновка.")
+        # Full glyph box of each stamp field; existing verifier covers form and title.
+        for value,region in [(g["requirements"]["designation"],(295,237,405,252)),(g["requirements"]["material"],(295,277,365,292))]:
+            a,b,c,d=region
+            chosen=[(box,t) for box,t in sp if a<(box[0]+box[2])/2<c and b<(box[1]+box[3])/2<d]
+            if not chosen or any(not(a+.2<=x and y>=b+.2 and z<=c-.2 and k<=d-.2) for (x,y,z,k),t in chosen):
+                raise ValueError("Графа штампа переполнена: "+value)
+
+def generate(step,req,out,lib,cad_python="/usr/bin/python3",*,live=False):
     if out.exists() or out.is_symlink() or not out.parent.is_dir():raise ValueError("Укажите новую папку результата.")
-    cmd=["/usr/bin/python3",str(Path(__file__).with_name("slot_geometry.py")),"--freecad-lib",str(lib),"read",str(step),str(req)]
+    cmd=[str(cad_python),str(Path(__file__).with_name("slot_geometry.py")),"--freecad-lib",str(lib),"read",str(step),str(req)]
+    if live:cmd+=["--live"]
     p=subprocess.run(cmd,capture_output=True,text=True,timeout=60)
     if p.returncode:raise ValueError(p.stderr.strip() or "Тело не подтверждено.")
     g=json.loads(p.stdout)
     with tempfile.TemporaryDirectory(dir=out.parent) as temp:
         stage=Path(temp)/"checked";stage.mkdir()
-        pdf=stage/"drawing.pdf";result=audit(pdf,g,draw(pdf,g))
+        pdf=stage/"drawing.pdf";meta=draw(pdf,g);result=audit(pdf,g,meta)
+        if live:
+            check_live_pdf_layout(pdf,g,meta)
+            result["live_layout_scope"]=g["live_layout"]
+            result["live_layout_text_bounds_checked"]=True
         for filename,d in (("geometry.json",g),("acceptance.json",result)):
             (stage/filename).write_text(json.dumps(d,ensure_ascii=False,indent=2)+"\n")
         stage.rename(out)
@@ -283,7 +315,8 @@ if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)
     cli.add_argument("step",type=Path);cli.add_argument("requirements",type=Path);cli.add_argument("output",type=Path)
     cli.add_argument("--freecad-lib",type=Path,required=True)
+    cli.add_argument("--cad-python",default="/usr/bin/python3");cli.add_argument("--live",action="store_true")
     p=cli.parse_args()
-    try:out=generate(p.step,p.requirements,p.output,p.freecad_lib)
+    try:out=generate(p.step,p.requirements,p.output,p.freecad_lib,p.cad_python,live=p.live)
     except (OSError,ValueError,RuntimeError,subprocess.TimeoutExpired) as exc:cli.exit(2,f"Чертёж не выдан: {exc}\n")
     print(json.dumps(out,ensure_ascii=False,indent=2))

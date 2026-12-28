@@ -54,8 +54,8 @@ def draw(path,g,r,mode=""):
     c.setDash([7*U,1.4*U,1*U,1.4*U]);s.line((62,126),(257,126),.19);c.setDash()
     for x in (61,260):
         s.line((x-3,126),(x+3,126),.62);s.line((x,116),(x,126),.28)
-        s.arrow(x,126,0,1);s.text(x,112,"А",4.1)
-    s.text(160,228,"А–А",4.9)
+        s.arrow(x,126,0,1);s.text(x,112,"А",7.6)
+    s.text(160,228,"А–А",7.6)
     for poly in SECTIONS:
         p=[SEC(*xy) for xy in poly]
         if mode!="no_hatch":s.hatch(p,1,4)
@@ -97,8 +97,7 @@ def draw(path,g,r,mode=""):
     s.text(337,123,"Карман расположен симметрично наружному контуру.",3.7,False)
     s.text(337,133,"z=0 — нижняя плоскость детали на А–А.",3.7,False)
     s.text(337,144,"Границы полосы по Y: −10 ±0,2 и +10 ±0,2.",3.7,False)
-    s.text(337,173,"Технические требования",4.6,False)
-    for i,t in enumerate(NOTES):s.text(337,187+10*i,t,3.75,False)
+    for i,t in enumerate(NOTES):s.text(405,300+10*i,t,3.75,False)
     form1(s,designation=ID,name=NAME,material="Не задан",scale="2:1",page_format="А2",revision=r["revision"])
     s.finish()
 
@@ -136,7 +135,7 @@ def audit(path,g,r):
                ((39,64,49,188),"64 ±0,2"),((258,96,270,158),"40 ±0,2"),
                ((271,237,282,287),"25 ±0,1"),((255,257,266,287),"15 ±0,1"),
                ((334,136,575,147),"Границы полосы по Y: −10 ±0,2 и +10 ±0,2."),
-               ((334,198,580,209),NOTES[2]),((223,200,248,209),"Ra 3,2")]
+               ((404,312,588,322),NOTES[2]),((223,200,248,209),"Ra 3,2")]
         for (box,want) in boxes:
             if want not in txt(box):raise ValueError("COATING_PDF_DIMENSION:"+want)
         if not has((203,257),(219,220),.22):raise ValueError("COATING_RA_ADDRESS")

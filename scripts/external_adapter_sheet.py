@@ -44,8 +44,18 @@ def note_section(s,x,y,t,side):
             if len(pts)==2:s.line(*pts,.18)
         s.poly(poly,.55)
     chain(s,(x,y-6),(x,y+52))
-    s.text(x,y-11,t,4.0)
+    s.text(x,y-11,t,7.8)
 
+
+def wrapped_note(s,t):
+    result=[];line=""
+    for word in t.split():
+        trial=(line+" "+word).strip()
+        if line and s.c.stringWidth(trial,"Drawing",3.52*U)/U>72.5:
+            result.append(line);line=word
+        else:line=trial
+    if line:result.append(line)
+    return result
 
 def draw(pdf,g,req,mode=""):
     swap=mode=="swap_table"
@@ -79,7 +89,7 @@ def draw(pdf,g,req,mode=""):
                 a=cx+k
                 s.line((a-2,cy),(a+2,cy),.75)
                 s.line((a,cy+8),(a,cy+1),.25);s.arrow(a,cy+1,0,-1)
-                s.text(a+(-4 if k<0 else 4),cy+7,c,3.6)
+                s.text(a+(-6 if k<0 else 6),cy+12,c,7.8)
     s.text(489,100,"Вид с лицевой стороны",3.9)
     s.text(66,216,"Координаты центров от левой и нижней границ вида, мм",3.9,False)
     for x in COLS:s.line((x,223),(x,272),.23)
@@ -92,6 +102,7 @@ def draw(pdf,g,req,mode=""):
         row(239+10*i,cells)
     note_section(s,485,232,"А–А (5:1)","+" if not flip else "-")
     note_section(s,485,299,"Б–Б (5:1)","-" if not flip else "+")
+    ny=74
     for y,row in req["requirements"].items():
         t=row["text"]
         if mode in MUTATIONS:
@@ -99,7 +110,8 @@ def draw(pdf,g,req,mode=""):
             if row["id"]==req_id:
                 if old not in t: raise ValueError(f"Мутация не применена: {mode}")
                 t=t.replace(old,new,1)
-        s.text(66,int(y),t,3.52,False)
+        for line in wrapped_note(s,t):
+            s.text(515,ny,line,3.52,False);ny+=6.4
     form1(s,designation=req["designation"],name=TITLE,material="EN AW-6082-T6",scale="1:1",
           page_format="А2",revision="J",auxiliary=False)
     s.finish()
@@ -164,10 +176,21 @@ def audit(pdf,g,req,*,check_main_view=True):
             y=239+i*10
             for a,b,t in zip(COLS,COLS[1:],row):
                 if box((a,y-5,b,y+2))!=t:raise ValueError("MEC_TABLE")
-        for y,row in req["requirements"].items():
-            y=int(y)
-            if box((65,y-4.5,411,y+2)) != row["text"]:
-                raise ValueError("MEC_TT_"+row["id"])
+        note_lines=[l for l in page.get_text("dict")["blocks"] if l["type"]==0]
+        printed=[]
+        for block in note_lines:
+            for line in block["lines"]:
+                for span in line["spans"]:
+                    x,y=span["origin"]
+                    if abs(x/U-515)<.06 and 68<y/U<215:printed.append((y/U,span["text"]))
+        chunks=[]
+        for y,t in sorted(printed):
+            if len(t)>2 and t[0].isdigit() and t[1:3]==". ":chunks.append(t.strip())
+            elif chunks:chunks[-1]+=" "+t.strip()
+        rows=list(req["requirements"].values())
+        for i,row in enumerate(rows):
+            if i>=len(chunks) or chunks[i]!=row["text"]:raise ValueError("MEC_TT_"+row["id"])
+        if len(chunks)!=len(rows):raise ValueError("MEC_TT_EXTRA")
         lines=[]
         paths=page.get_drawings()
         if check_main_view: audit_main_view(paths,g)

@@ -27,9 +27,61 @@ def fmt(value):
 def digest(source):
     return hashlib.sha256(source.read_bytes()).hexdigest()
 
-def analyze(solid, manifest, sha):
-    if sha!=manifest.get("sha256") or not manifest.get("source"):
+def validate_requirements(manifest, sha):
+    required={"sha256","source","designation","title","material","cut_step_x",
+              "seats","notes","mount_requirements"}
+    if not isinstance(manifest,dict):
+        raise ValueError("Требования корпуса должны быть объектом JSON.")
+    unknown=set(manifest)-required-{"geometric_control"}
+    if unknown:
+        raise ValueError("Неизвестные поля требований корпуса: "+", ".join(sorted(map(str,unknown))))
+    missing=required-set(manifest)
+    if missing:
+        raise ValueError("Нужны явно заданные требования корпуса: "+", ".join(sorted(missing)))
+    if (not isinstance(manifest["sha256"],str)
+        or not re.fullmatch(r"[a-f0-9]{64}",manifest["sha256"])
+        or sha!=manifest["sha256"]):
         raise ValueError("Требования не привязаны к этому STEP.")
+    for key in ("source","designation","title","material"):
+        value=manifest[key]
+        if not isinstance(value,str) or not value.strip() or not value.isprintable():
+            raise ValueError(f"{key}: нужна непустая строка без управляющих символов.")
+
+    def number(value):
+        if type(value) not in (int,float):
+            return False
+        try:
+            return math.isfinite(value)
+        except OverflowError:
+            return False
+
+    if not number(manifest["cut_step_x"]):
+        raise ValueError("cut_step_x: нужна конечная координата излома разреза.")
+    seats=manifest["seats"]
+    seat_numbers={"x","z","seat_d","clear_d","front_y","rear_y","depth","ra"}
+    seat_keys=seat_numbers|{"id","fit"}
+    if (not isinstance(seats,list) or len(seats)!=2
+        or any(not isinstance(row,dict) or set(row)!=seat_keys for row in seats)):
+        raise ValueError("Посадки: нужны две записи с известными полями id, x, z, seat_d, clear_d, front_y, rear_y, depth, fit, ra.")
+    if any(not number(row[key]) for row in seats for key in seat_numbers):
+        raise ValueError("Посадки: координаты, размеры и шероховатость должны быть конечными числами.")
+    if [row["id"] for row in seats]!=["1","2"]:
+        raise ValueError("Нужны две согласованные пары соосных посадок.")
+    if any(row["fit"]!="H7" or row["ra"]!=1.6 for row in seats):
+        raise ValueError("Требования расточки вне проверенного профиля.")
+    notes=manifest["notes"]
+    if (not isinstance(notes,list) or len(notes)>4
+        or any(not isinstance(text,str) or not text.strip() or len(text)>80
+               or not text.isprintable() for text in notes)):
+        raise ValueError("Технические требования: нужен список не более четырёх непустых строк до 80 символов.")
+    if manifest["mount_requirements"] != {"9":{"kind":"blind_flat","depth_mm":13},
+                                          "16":{"kind":"through_local_wall","wall_mm":18}}:
+        raise ValueError("Нужны явно заданные требования к глубине и выходу крепёжных отверстий.")
+    if "geometric_control" in manifest and not isinstance(manifest["geometric_control"],dict):
+        raise ValueError("geometric_control: нужны явно заданные базы и геометрические допуски; null не поддерживается.")
+
+def analyze(solid, manifest, sha):
+    validate_requirements(manifest,sha)
     if not solid.isValid() or len(solid.Solids) != 1:
         raise ValueError("Нужна одна корректная отливка.")
     box=solid.BoundBox

@@ -1,0 +1,371 @@
+{
+  "pdf_sha256": "c930b1c2411d82ef45129c26efed165f79652b464f532c6d4a7b8034416f02cf",
+  "true_section_edges": 10,
+  "material_loops": 2,
+  "physical_labels_checked": 3,
+  "slot_addresses_verified": 2,
+  "thread_diameter": {
+    "diameter_endpoints_mm": [
+      [
+        438,
+        90.4833395016046
+      ],
+      [
+        412,
+        135.5166604983954
+      ]
+    ],
+    "shelf_mm": [
+      [
+        455,
+        61.03847577293369
+      ],
+      [
+        490,
+        61.03847577293369
+      ]
+    ],
+    "label": "M26×1,5-6H",
+    "opposed_arrows": 2,
+    "raster_samples_per_stroke": 19
+  },
+  "thread_representation": "two conventional 270-degree arcs and two truncated axial nominal-major lines; no inferred thread",
+  "manufacturing_release_allowed": false,
+  "step_sha256": "6072da98659c4ea4c30b43d407b084866544940589f2b9829443c5bca3a18775",
+  "requirements_sha256": "4ba4346d1c993a9082791dcf98a75c78ed3a352fa5f7949846bb2c915aa67d76",
+  "geometry": {
+    "faces": 15,
+    "cylinder_witnesses": [
+      [
+        26.0,
+        0.0,
+        28.0,
+        13.856406460551,
+        26.0,
+        -22.00000000000001,
+        22.000000000000007
+      ],
+      [
+        26.0,
+        0.0,
+        28.0,
+        -26.0,
+        -13.85640646055,
+        -22.000000000000455,
+        22.00000000000046
+      ],
+      [
+        12.25,
+        1.0,
+        27.0,
+        -12.25,
+        12.25,
+        -12.25,
+        12.25
+      ]
+    ],
+    "cones": [
+      [
+        0.0,
+        1.0,
+        44.999999999974314
+      ],
+      [
+        26.999999999997087,
+        28.0,
+        44.999999999974314
+      ]
+    ],
+    "planar_bounds": [
+      [
+        0.0,
+        0.0,
+        -26.0,
+        25.82634314029,
+        -22.000000000000455,
+        22.00000000000046
+      ],
+      [
+        0.0,
+        5.0,
+        11.876973520219856,
+        25.82634314029,
+        3.0,
+        3.0
+      ],
+      [
+        5.0,
+        5.0,
+        11.87697352021972,
+        26.0,
+        -3.0000000000000084,
+        3.0
+      ],
+      [
+        0.0,
+        5.0,
+        11.876973520219856,
+        25.82634314029,
+        -3.0,
+        -3.0
+      ],
+      [
+        0.0,
+        28.0,
+        -13.85640646055,
+        13.856406460551,
+        -22.0,
+        -22.0
+      ],
+      [
+        28.0,
+        28.0,
+        -25.607616054603643,
+        26.0,
+        -22.000000000000455,
+        22.00000000000046
+      ],
+      [
+        0.0,
+        28.0,
+        -13.85640646055,
+        13.856406460551,
+        22.0,
+        22.0
+      ],
+      [
+        21.0,
+        28.0,
+        -25.6076160546,
+        -11.3935288651,
+        -4.5,
+        -4.5
+      ],
+      [
+        21.0,
+        28.0,
+        -25.6076160546,
+        -11.3935288651,
+        4.5,
+        4.5
+      ],
+      [
+        21.0,
+        21.0,
+        -26.0,
+        -11.393528865100002,
+        -4.500000000001996,
+        4.500000000001997
+      ]
+    ],
+    "two_slot_width_mm": [
+      6,
+      9
+    ],
+    "two_slot_depth_mm": [
+      5,
+      7
+    ],
+    "axial_section_edges": 10,
+    "analytic_volume_mm3": 40695.59033096756,
+    "volume_mm3": 40695.590330965824
+  },
+  "negative_cases": [
+    {
+      "format": "STEP",
+      "mutation": "diameter",
+      "rejection": "bounds"
+    },
+    {
+      "format": "STEP",
+      "mutation": "length",
+      "rejection": "bounds"
+    },
+    {
+      "format": "STEP",
+      "mutation": "flats",
+      "rejection": "bounds"
+    },
+    {
+      "format": "STEP",
+      "mutation": "offset_flats",
+      "rejection": "bounds"
+    },
+    {
+      "format": "STEP",
+      "mutation": "bore",
+      "rejection": "entry chamfer geometry"
+    },
+    {
+      "format": "STEP",
+      "mutation": "chamfer",
+      "rejection": "entry chamfer geometry"
+    },
+    {
+      "format": "STEP",
+      "mutation": "left_width",
+      "rejection": "actual opposite-flat and unequal slot faces/addresses"
+    },
+    {
+      "format": "STEP",
+      "mutation": "right_width",
+      "rejection": "actual opposite-flat and unequal slot faces/addresses"
+    },
+    {
+      "format": "STEP",
+      "mutation": "left_depth",
+      "rejection": "actual opposite-flat and unequal slot faces/addresses"
+    },
+    {
+      "format": "STEP",
+      "mutation": "right_depth",
+      "rejection": "actual opposite-flat and unequal slot faces/addresses"
+    },
+    {
+      "format": "STEP",
+      "mutation": "swap_slots",
+      "rejection": "actual opposite-flat and unequal slot faces/addresses"
+    },
+    {
+      "format": "STEP",
+      "mutation": "wrong_slot_side",
+      "rejection": "actual opposite-flat and unequal slot faces/addresses"
+    },
+    {
+      "format": "STEP",
+      "mutation": "slot_offset",
+      "rejection": "actual opposite-flat and unequal slot faces/addresses"
+    },
+    {
+      "format": "STEP",
+      "mutation": "bore_offset",
+      "rejection": "coaxial circle witness"
+    },
+    {
+      "format": "STEP",
+      "mutation": "one_chamfer",
+      "rejection": "face inventory"
+    },
+    {
+      "format": "STEP",
+      "mutation": "one_slot",
+      "rejection": "face inventory"
+    },
+    {
+      "format": "PDF",
+      "mutation": "reverse_cut",
+      "rejection": "('addressed annotation', 'А', (360, 97, 365, 101), 0)"
+    },
+    {
+      "format": "PDF",
+      "mutation": "missing_arc",
+      "rejection": "internal thread 270° nominal arc"
+    },
+    {
+      "format": "PDF",
+      "mutation": "arc_minor",
+      "rejection": "internal thread 270° nominal arc"
+    },
+    {
+      "format": "PDF",
+      "mutation": "full_arc",
+      "rejection": "internal thread 270° nominal arc"
+    },
+    {
+      "format": "PDF",
+      "mutation": "bevel_ring",
+      "rejection": "suppressed entry chamfer arc"
+    },
+    {
+      "format": "PDF",
+      "mutation": "no_hatch",
+      "rejection": "two disjoint material areas hatched"
+    },
+    {
+      "format": "PDF",
+      "mutation": "wrong_section_label",
+      "rejection": "('addressed annotation', 'А–А', (260, 181, 265, 186), 0)"
+    },
+    {
+      "format": "PDF",
+      "mutation": "small_heading",
+      "rejection": "('addressed annotation', 'А–А', (260, 181, 265, 186), 0)"
+    },
+    {
+      "format": "PDF",
+      "mutation": "wrong_dia_label",
+      "rejection": "('addressed annotation', '⌀52±0,15', (267, 119, 270, 123), 0)"
+    },
+    {
+      "format": "PDF",
+      "mutation": "swap_width_labels",
+      "rejection": "('addressed annotation', '9±0,1', (30, 115, 33, 119), 0)"
+    },
+    {
+      "format": "PDF",
+      "mutation": "wrong_flats_label",
+      "rejection": "('addressed annotation', '44±0,1', (497, 116, 501, 121), 0)"
+    },
+    {
+      "format": "PDF",
+      "mutation": "wrong_ra",
+      "rejection": "('addressed annotation', 'Ra 3,2', (112, 64, 115, 69), 0)"
+    },
+    {
+      "format": "PDF",
+      "mutation": "wrong_thread_extent",
+      "rejection": "nominal thread line truncated by slots"
+    },
+    {
+      "format": "PDF",
+      "mutation": "wrong_pitch",
+      "rejection": "('addressed annotation', 'M26×1,5-6H', (462, 59, 463, 60), 0)"
+    },
+    {
+      "format": "PDF",
+      "mutation": "swap_depth_labels",
+      "rejection": "('addressed annotation', '5±0,1', (241, 186, 246, 190), 0)"
+    },
+    {
+      "format": "PDF",
+      "mutation": "wrong_pilot_deviation",
+      "rejection": "('addressed annotation', '+0,1', (240, 328, 244, 332), 0)"
+    },
+    {
+      "format": "PDF",
+      "mutation": "tt_left",
+      "rejection": "TT address"
+    },
+    {
+      "format": "PDF",
+      "mutation": "false_thread_model",
+      "rejection": "pilot representation/release guard"
+    },
+    {
+      "format": "PDF",
+      "mutation": "thread_old_leader",
+      "rejection": "('addressed annotation', 'M26×1,5-6H', (462, 59, 463, 60), 0)"
+    },
+    {
+      "format": "PDF",
+      "mutation": "thread_minor_target",
+      "rejection": "('THREAD_DIAMETER_LINE', (438, 90.4833395016046), (412, 135.5166604983954))"
+    },
+    {
+      "format": "PDF",
+      "mutation": "thread_missing_opposite_arrow",
+      "rejection": "('THREAD_DIAMETER_ARROW', (412, 135.5166604983954))"
+    },
+    {
+      "format": "PDF",
+      "mutation": "masked А–А",
+      "rejection": "('visible annotation', 'А–А')"
+    },
+    {
+      "format": "PDF",
+      "mutation": "masked M26×1,5-6H",
+      "rejection": "('visible annotation', 'M26×1,5-6H')"
+    }
+  ],
+  "repeat_pdf_exact": true
+}

@@ -1,0 +1,13 @@
+{
+ "designation":"СПУРВ.0165","revision":"01","name":"Шайба фигурная",
+ "source":"Авторский учебный образец гражданской фигурной стопорной планки станочной оснастки",
+ "manufacturing_release_allowed":false,
+ "body":{"outer_radius_mm":27,"thickness_mm":8},
+ "internal_profile":{"circle_radius_mm":12.5,"flat_x_mm":9,"center_xy":[0,0],"orientation":"+X"},
+ "ear1":{"direction_deg":0,"start_radial_mm":20,"end_center_radial_mm":34,"end_radius_mm":7,"width_mm":14,"step_x_mm":29,"step_thickness_mm":6,"hole_diameter_mm":6,"hole_center_radial_mm":34},
+ "ear2":{"direction_deg":130,"base_radial_mm":22,"end_radial_mm":36,"base_width_mm":10,"end_width_mm":6,"hole_radial_mm":32,"hole_diameter_mm":4},
+ "radial_notch":{"direction_deg":250,"center_radial_mm":22,"width_mm":6,"radius_mm":3,"open_outward":true},
+ "educational_roughness":{"internal_D_profile":"Ra 1,6","ear1_step_pad":"Ra 3,2","otherwise":"Ra 6,3","method":"unspecified"},
+ "educational_tolerance":{"linear_mm":0.1,"angular_deg":0.5},
+ "release_blockers":["Материал, термообработка, функциональные посадки, способ изготовления не утверждены.","Не рассчитывались стопорная функция, усилия, прочность, ресурс и технологичность; допуски и Ra учебные."]
+}

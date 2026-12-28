@@ -1,0 +1,11 @@
+{
+ "designation":"СПУРВ.0094","revision":"01","source":"Авторская учебная крышка кабельного канала промышленного измерительного стенда, два неравноугольных отгиба",
+ "manufacturing_release_allowed":false,"material":"Сталь 08кп ГОСТ 1050-2013","density_kg_m3":7850,
+ "sheet":{"thickness":2,"body_length_x":120,"flat_between_tangencies_y":60,"top_z":30},
+ "left_bend":{"center_yz":[0,24],"inner_radius":4,"sweep_deg":90,"included_angle_deg":90,"straight_length":16},
+ "right_bend":{"center_yz":[60,24],"inner_radius":4,"sweep_deg":60,"included_angle_deg":120,"straight_length":20},
+ "lug":{"x_start":120,"x_center":132,"x_tip":138,"y_center":30,"width":12,"tip_radius":6,"hole_dia":6},
+ "slots":[{"id":1,"plane":"base_top","center_x":44,"center_y":30,"length_x":22,"width":8},{"id":2,"plane":"left_flange","centers_x":[30,90],"center_below_top":14,"length_x":16,"width":6},{"id":3,"plane":"right_flange","center_x":75,"center_from_tangency":10,"length_x":18,"width":5}],
+ "requirements":{"thickness_pm":0.1,"overall_pm":0.2,"location_pm":0.1,"slot_pm":0.1,"bend_radius_pm":0.1,"angle_pm_deg":1,"hole_dia_pm":0.1,"slot_surface_Ra":3.2,"general_Ra":6.3},
+ "notes":"Номинальная геометрия после гибки. Развёртка, K-фактор, припуски, пружинение, станок/инструмент и технология не назначены. Не для изготовления."
+}
