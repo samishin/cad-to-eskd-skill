@@ -1,5 +1,6 @@
 """Один диагностический A3 с реальными проекциями STEP и сечением материала."""
 import argparse, json, math
+import os
 from pathlib import Path
 from reportlab.pdfgen import canvas
 from reportlab.lib import colors
@@ -133,7 +134,7 @@ def make(g,r,source,dst,fonts):
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("geometry",type=Path);p.add_argument("audit",type=Path);p.add_argument("output",type=Path)
-    p.add_argument("--fonts",type=Path,default=Path("/usr/share/fonts/truetype/dejavu"))
+    p.add_argument("--fonts",type=Path,default=Path(os.environ.get("ESKD_DEJAVU_DIR","/usr/share/fonts/truetype/dejavu")))
     a=p.parse_args()
     rd=lambda f:json.loads(f.read_bytes())
     make(rd(a.geometry),rd(a.audit),rd(Path(__file__).resolve().parents[1]/"references/argon-source.json"),a.output,a.fonts)

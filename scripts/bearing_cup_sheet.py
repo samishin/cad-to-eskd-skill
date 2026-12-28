@@ -3,6 +3,7 @@ import argparse
 from hashlib import sha256
 import json
 from math import hypot
+import os
 from pathlib import Path
 import tempfile
 
@@ -23,7 +24,7 @@ def drawing(path,g,shift=False,*,wrong_face=False,wrong_datum=False,front_factor
     s.rect(20,5,589,415,.70)
     from reportlab.pdfbase import pdfmetrics
     from reportlab.pdfbase.ttfonts import TTFont
-    pdfmetrics.registerFont(TTFont('CupOblique','/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Oblique.ttf'))
+    pdfmetrics.registerFont(TTFont('CupOblique',str(Path(os.environ.get("ESKD_DEJAVU_DIR","/usr/share/fonts/truetype/dejavu"))/"DejaVuSansCondensed-Oblique.ttf")))
     labels=[]
     def label(x,y,t,k=4):
         s.text(x,y,t,k)

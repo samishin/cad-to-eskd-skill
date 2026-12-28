@@ -34,7 +34,7 @@ def measure(step, req, lib):
             planes.add(round((box.ZMin+box.ZMax)/2,6))
         elif isinstance(a,Part.Cylinder) and abs(abs(a.Axis.z)-1)<EPS:
             k=tuple(round(x,6) for x in (a.Center.x,a.Center.y,a.Radius,box.ZMin,box.ZMax))
-            cyl[k]=k
+            cyl[k]=a.Center.x
         else:
             raise ValueError("Неподдерживаемые поверхности: этот профиль не для фасок, пазов или косых отверстий.")
     if len(planes)!=3:raise ValueError("Нужны три торца по Z: задний, уступ и передний.")
@@ -48,7 +48,10 @@ def measure(step, req, lib):
     holes=sorted(set(cyl)-{outer[0],hub[0],bore[0]},key=lambda p:atan2(p[1],p[0])%tau)
     n=len(holes)
     if n not in (4,6,8):raise ValueError("Поддерживается один массив из 4, 6 или 8 отверстий.")
-    rp=max(hypot(*p[:2]) for p in holes)
+    # Диаметр задаёт пара на X. Округление диагональных осей до расчёта радиуса
+    # сдвигает все отверстия при обратной проверке объёма.
+    xs=[cyl[p] for p in holes]
+    rp=(max(xs)-min(xs))/2
     rr=holes[0][2]
     targets=[(rp*cos(i*tau/n),rp*sin(i*tau/n)) for i in range(n)]
     if not all(abs(p[2]-rr)<EPS and p[3:]==(z0,z1) for p in holes) or any(

@@ -1,7 +1,7 @@
 """Фланец: векторный А3, два изображения и отдельная сверка конечного PDF."""
 import argparse
 import json
-from math import hypot,sqrt
+from math import hypot,sqrt,cos,sin,pi
 from pathlib import Path
 import tempfile
 
@@ -49,11 +49,18 @@ def drawing(out,g):
         text(key,SX,y-1.6)
     def hy(y0,y1,x0,x1,x,key):
         for xx,y in ((x0,y0),(x1,y1)):s.line((xx,y),(x+2,y),.23)
-        s.line((x,y0),(x,y1),.23);s.arrow(x,y0,0,-1);s.arrow(x,y1,0,1)
+        outside=y1-y0<6
+        s.line((x,y0-5*outside),(x,y1+5*outside),.23)
+        s.arrow(x,y0,0,1 if outside else -1);s.arrow(x,y1,0,-1 if outside else 1)
         cy=(y0+y1)/2
+        width=s.c.stringWidth(a[key],"Drawing",3.1*PT_PER_MM)/PT_PER_MM
+        if width+2>y1-y0:
+            # Короткая размерная линия. Число с отклонением целиком за выносной линией.
+            cy=y1+2+width/2+4*outside
+            s.line((x,y1+5*outside),(x,cy+width/2+1),.23)
         s.c.saveState();s.c.translate(*s.p(x-1.6,cy));s.c.rotate(90)
         s.c.setFont("Drawing",3.1*PT_PER_MM);s.c.drawCentredString(0,0,a[key]);s.c.restoreState()
-        w[key]={"text":a[key],"box":[x-5,cy-11,x-.3,cy+11],"vertical":True}
+        w[key]={"text":a[key],"box":[x-5,cy-width/2-1,x-.3,cy+width/2+1],"vertical":True}
     s.rect(20,5,415,292,.5)
     for r in (ro,rh,rb):circle(CX,CY,r)
     dash(True);circle(CX,CY,rp,.20)
@@ -67,6 +74,9 @@ def drawing(out,g):
         s.line((x,CY+8),(x,CY),.42);s.arrow(x,CY,0,-1)
         s.text(x,CY+14,"А",4.1)
     p=(CX+rp/sqrt(2),CY-rp/sqrt(2))
+    if len(g["hole_centers"])==8:
+        # На 45° находится центр отверстия. Указываем свободную дугу между отверстиями.
+        p=(CX+rp*cos(3*pi/8),CY-rp*sin(3*pi/8))
     leader(p,(160,42),(230,42))
     text("pcd",195,40)
     x,y=max(g["hole_centers"],key=lambda p:p[0]-2*p[1])
@@ -86,14 +96,19 @@ def drawing(out,g):
     hx(ro,BACK,163,"outer")
     hy(shoulder,BACK,SX+ro,SX+ro,363,"plate")
     hy(face,BACK,SX+rh,SX+ro,383,"total")
-    def rough(key,x,y,ex,ey):
-        leader((x,y),(ex,ey),(ex+20,ey))
+    def rough(key,x,y,ex,ey,margin=0):
+        leader((x,y),(ex,ey),(ex+margin+20,ey))
+        ex+=margin
         s.line((ex+1,ey-2.2),(ex+3,ey),.24)
         s.line((ex+3,ey),(ex+6,ey-6),.24)
         text(key,ex+13,ey-1.6,size=3.05)
         return x,y
-    rb_tip=rough("bore_ra",SX-rb,117,SX-rb+7,111)
-    end_tip=rough("back_ra",SX-13-rb,BACK,SX-51,148)
+    rb_tip=rough("bore_ra",SX-rb,max(117,face+2),SX-rb+7,111)
+    offset=rb+13
+    if abs(offset-rp)<=rr+1 or offset>=ro-1:
+        offset=(rb+rp-rr)/2
+    # Отводим знак от наклонной линии и оставляем полку внутри выносных линий Ø.
+    end_tip=rough("back_ra",SX-offset,BACK,SX-min(51,ro-2),148,margin=6)
     # Основная надпись учебного PDF; выпуск не разрешён.
     s.rect(230,242,415,292,.45)
     for y in (254,269,282):s.line((230,y),(415,y),.25)
@@ -147,14 +162,34 @@ def check(pdf,g,meta):
                    for a,b,rx,ry,dash in circles)!=1:
                 raise ValueError(f"Контур/ось окружности не соответствует STEP в точке {(x,y)}.")
         if len(circles)!=len(expected):raise ValueError("В PDF лишняя окружность.")
-        starts=[(item[1].x/PT_PER_MM,item[1].y/PT_PER_MM)
-                for path in paths for item in path["items"] if item[0]=="l"]
+        p,q,b,back=tips
+        rb,rr,rp,ro=(d[k]/2 for k in ("bore","holes","pcd","outer"))
+        def distance(t):
+            return min(hypot(t[0]-CX-x,t[1]-CY+y) for x,y in g["hole_centers"])
+        if abs(hypot(p[0]-CX,p[1]-CY)-rp)>.08 or distance(p)<=rr+.08 or abs(distance(q)-rr)>.08:
+            raise ValueError("Перепутаны окружность центров и кромка отверстия.")
+        if (abs(abs(b[0]-SX)-rb)>.08 or not BACK-g["total"]<b[1]<BACK or abs(back[1]-BACK)>.08
+                or not rb<abs(back[0]-SX)<ro or abs(abs(back[0]-SX)-rp)<=rr+.08):
+            raise ValueError("Выноска Ra не попадает на стенку отверстия или на материал заднего торца.")
+        def point(v):return (v.x/PT_PER_MM,v.y/PT_PER_MM)
+        starts=[point(path["items"][0][1]) for path in paths
+                if path["type"]=="s" and len(path["items"])==1 and path["items"][0][0]=="l"]
+        arrows=[]
+        for path in paths:
+            parts=path["items"]
+            if (path["type"]!="f" or not path["fill"] or max(path["fill"])>.1 or path["fill_opacity"]<.95
+                    or len(parts)!=3 or any(op[0]!="l" for op in parts)):continue
+            a,b,c=(op[1] for op in parts)
+            if all(abs(abs(a-v)/PT_PER_MM-hypot(2.7,.55))<.05 for v in (b,c)) and abs(abs(b-c)/PT_PER_MM-1.1)<.05:
+                arrows.append(point(a))
         for x,y in tips:
             if not any(hypot(x-a,y-b)<.08 for a,b in starts):raise ValueError("Выноска отсоединена от целевой поверхности.")
-    rr,rp=d["holes"]/2,d["pcd"]/2
+            if sum(hypot(x-a,y-b)<.08 for a,b in arrows)!=1:raise ValueError("У выноски нет однозначного наконечника.")
+    y0,y1=BACK-min(10,g["plate"]-1),BACK-min(3,g["plate"]/4)
+    stripe=(rb+rp-rr)/2
     for x,w in ((SX,3),(SX-rp,min(1.5,rr-.5)),(SX+rp,min(1.5,rr-.5))):
-        if raster.ratio((x-w,BACK-10,x+w,BACK-3))>.012:raise ValueError("Отверстие разреза заштриховано.")
-    if any(raster.ratio((x-2,BACK-10,x+2,BACK-3))<.025 for x in (SX-34,SX+34)):
+        if raster.ratio((x-w,y0,x+w,y1))>.012:raise ValueError("Отверстие разреза заштриховано.")
+    if any(raster.ratio((x-2,y0,x+2,y1))<.025 for x in (SX-stripe,SX+stripe)):
         raise ValueError("В разрезе не видна штриховка материала.")
     return {"annotations_checked":len(zones),"circles_checked":len(expected),"leader_tips_checked":len(tips),
             "section_checks":5,"derived_axial":{"hub_projection":hub_projection},"pdf_sha256":sha(pdf),"release_allowed":False}
