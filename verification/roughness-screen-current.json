@@ -3,10 +3,10 @@
   "scope": "preliminary vector-only shared-style general roughness screen; not normative acceptance; UNKNOWN is not a pass",
   "manufacturing_release_allowed": false,
   "counts": {
-    "UNKNOWN_NO_PRINTED_RA_CANDIDATE": 72,
+    "UNKNOWN_NO_PRINTED_RA_CANDIDATE": 73,
     "REVIEW_AMBIGUOUS_GENERAL_SYMBOL": 7,
     "REVIEW_LOCAL_WITNESS_NOT_IDENTIFIED": 14,
-    "WITNESS_SHARED_STYLE_RATIO": 57,
+    "WITNESS_SHARED_STYLE_RATIO": 58,
     "REVIEW_GENERAL_OR_BRACKET_RATIO": 36,
     "REVIEW_PROCESS_SPECIFIC_SYMBOL": 1
   },
@@ -9173,7 +9173,7 @@
     },
     {
       "id": "СПУРВ.0186",
-      "pdf_sha": "2301a1a94cae927db63c512cf5c55073b8fbf242af033c4c6bf00feb695827e1",
+      "pdf_sha": "957bab0d0f846fb091dc348fede095ef7e87c68330f9e612c2ba6a755dc3889a",
       "state": "REVIEW_AMBIGUOUS_GENERAL_SYMBOL",
       "upper_right": [
         {
@@ -9786,6 +9786,130 @@
     {
       "id": "СПУРВ.0217",
       "pdf_sha": "087d04227ac77561163a89cdf607aeaa5760c1b5397e21bb7e620676fbcc2325",
+      "state": "UNKNOWN_NO_PRINTED_RA_CANDIDATE",
+      "upper_right": [],
+      "local_shared_witnesses": []
+    },
+    {
+      "id": "СПУРВ.0218",
+      "pdf_sha": "dc00fd86a1e8ede8e08ffbfdc27c2f2b76697a4871c56231ffbf3b10ff82a867",
+      "state": "WITNESS_SHARED_STYLE_RATIO",
+      "upper_right": [
+        {
+          "value": "Ra 6,3",
+          "main": {
+            "tip": [
+              760.0,
+              30.0
+            ],
+            "short": [
+              756.25,
+              24.0
+            ],
+            "long": [
+              766.75,
+              18.3
+            ],
+            "h": 6.0,
+            "H": 11.7,
+            "width": 0.33,
+            "shelf": true,
+            "removal_connector": false,
+            "circle_candidates": [],
+            "physical_type_candidate": "basic_V_no_method_candidate"
+          },
+          "bracket_candidates": [
+            {
+              "tip": [
+                817.0,
+                26.0
+              ],
+              "short": [
+                814.5,
+                22.0
+              ],
+              "long": [
+                821.5,
+                18.2
+              ],
+              "h": 4.0,
+              "H": 7.800000000000001,
+              "width": 0.22,
+              "shelf": false,
+              "removal_connector": false,
+              "circle_candidates": [],
+              "physical_type_candidate": "basic_V_no_method_candidate"
+            }
+          ],
+          "state": "paired_candidate",
+          "main_to_bracket_ratios": [
+            1.5,
+            1.5,
+            1.5
+          ]
+        }
+      ],
+      "local_shared_witnesses": [
+        {
+          "tip": [
+            505.0,
+            71.0
+          ],
+          "rotation": 0,
+          "h": 4.0,
+          "H": 7.8,
+          "width": 0.22,
+          "actual_Ra": "Ra 1,6"
+        },
+        {
+          "tip": [
+            424.0,
+            86.0
+          ],
+          "rotation": 0,
+          "h": 4.0,
+          "H": 7.8,
+          "width": 0.22,
+          "actual_Ra": "Ra 1,6"
+        },
+        {
+          "tip": [
+            575.0,
+            126.0
+          ],
+          "rotation": 0,
+          "h": 4.0,
+          "H": 7.8,
+          "width": 0.22,
+          "actual_Ra": "Ra 3,2"
+        },
+        {
+          "tip": [
+            760.0,
+            118.0
+          ],
+          "rotation": 0,
+          "h": 4.0,
+          "H": 7.8,
+          "width": 0.22,
+          "actual_Ra": "Ra 3,2"
+        },
+        {
+          "tip": [
+            726.0,
+            203.0
+          ],
+          "rotation": 0,
+          "h": 4.0,
+          "H": 7.8,
+          "width": 0.22,
+          "actual_Ra": "Ra 3,2"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0219",
+      "pdf_sha": "4f0d0423321d836d596b0b16be1e8ae15e3349f08d917fda4ce7efcd7ddbcee2",
       "state": "UNKNOWN_NO_PRINTED_RA_CANDIDATE",
       "upper_right": [],
       "local_shared_witnesses": []

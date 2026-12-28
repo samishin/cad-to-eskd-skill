@@ -1,0 +1,135 @@
+{
+  "positive": [
+    {
+      "case": "collision",
+      "state": "selected_ink_overlap",
+      "overlap_pixels": 402,
+      "dpi": 600,
+      "zone_mm": [
+        20,
+        15,
+        85,
+        65
+      ],
+      "text_ink_pixels": 8160,
+      "stroke_ink_pixels": 4723,
+      "exact_text_runs": 1,
+      "exact_paths": 1,
+      "sha256": {
+        "full": "0bd520a743609f3b6882f415ae8b58d2e31634b97144287bb50bab05c6a7075c",
+        "text": "ba4bb2aa136d124846a051b24e9f6d144c98014ba029d5ee7a5911cff4186b42",
+        "stroke": "132b5c007cc9c0626006a16a8f7770fdf3ad4b329fc6caf4c26684eb311b533d"
+      },
+      "scope": "same-renderer exact simple black text and line layer fragment; pixel threshold diagnostic only",
+      "manufacturing_release_allowed": false
+    },
+    {
+      "case": "clear",
+      "state": "no_selected_ink_overlap",
+      "overlap_pixels": 0,
+      "dpi": 600,
+      "zone_mm": [
+        20,
+        15,
+        85,
+        65
+      ],
+      "text_ink_pixels": 8160,
+      "stroke_ink_pixels": 3780,
+      "exact_text_runs": 1,
+      "exact_paths": 1,
+      "sha256": {
+        "full": "f3c7d228bcea77a60dc7abe031cabc373b7c2ca80f2706c8ffb4db1f606a5ad9",
+        "text": "ba4bb2aa136d124846a051b24e9f6d144c98014ba029d5ee7a5911cff4186b42",
+        "stroke": "08afd7ad819cfe7a057c9535d3449fd6973574c80ea9935b0eded64e6457e463"
+      },
+      "scope": "same-renderer exact simple black text and line layer fragment; pixel threshold diagnostic only",
+      "manufacturing_release_allowed": false
+    },
+    {
+      "case": "rotated",
+      "state": "selected_ink_overlap",
+      "overlap_pixels": 444,
+      "dpi": 600,
+      "zone_mm": [
+        20,
+        15,
+        85,
+        65
+      ],
+      "text_ink_pixels": 8157,
+      "stroke_ink_pixels": 4018,
+      "exact_text_runs": 1,
+      "exact_paths": 1,
+      "sha256": {
+        "full": "87094336f647fa8e080b71138ef314df208848db8aa4ede0ca5a6aed91f33c87",
+        "text": "11234ad6abad7af8bc5dd4b7f7916ef55c45290650bfa534a83b492f9b824a2e",
+        "stroke": "11fd64b7036322d562879a7b2e20b197015b7d863b24c13cd47a5b0fe223e66e"
+      },
+      "scope": "same-renderer exact simple black text and line layer fragment; pixel threshold diagnostic only",
+      "manufacturing_release_allowed": false
+    },
+    {
+      "case": "bbox_only",
+      "state": "no_selected_ink_overlap",
+      "overlap_pixels": 0,
+      "dpi": 600,
+      "zone_mm": [
+        20,
+        15,
+        85,
+        65
+      ],
+      "text_ink_pixels": 8160,
+      "stroke_ink_pixels": 333,
+      "exact_text_runs": 1,
+      "exact_paths": 1,
+      "sha256": {
+        "full": "b665122d31028d928a74ef31ec5f1538e31bcd2b2ae91d9aeddfef9cf210d28f",
+        "text": "0d10caf2352c9bc1e755d50daec20057a756cc94babd7f4e541da526ee53c262",
+        "stroke": "bb9dfd044f2aa2f15f234e8b093ea6f565c1b180a3a798167b902e768389572e"
+      },
+      "scope": "same-renderer exact simple black text and line layer fragment; pixel threshold diagnostic only",
+      "manufacturing_release_allowed": false
+    }
+  ],
+  "negative": [
+    {
+      "case": "shift_text",
+      "reason": "isolated layer identities do not match exact full export"
+    },
+    {
+      "case": "wrong_width",
+      "reason": "isolated layer identities do not match exact full export"
+    },
+    {
+      "case": "shift_stroke",
+      "reason": "isolated layer identities do not match exact full export"
+    },
+    {
+      "case": "white_mask",
+      "reason": "unsupported page drawing operator"
+    },
+    {
+      "case": "extra_path",
+      "reason": "isolated layer identities do not match exact full export"
+    },
+    {
+      "case": "outside",
+      "reason": "page or crop mismatch"
+    },
+    {
+      "case": "empty_zone",
+      "reason": "no actual glyph or stroke ink in selected crop"
+    },
+    {
+      "case": "excess_resolution",
+      "reason": "unsupported raster density"
+    },
+    {
+      "case": "bad_box",
+      "reason": "bad paper crop"
+    }
+  ],
+  "manufacturing_release_allowed": false
+}
