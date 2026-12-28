@@ -1,0 +1,661 @@
+{
+  "schema": "selected_physical_addresses_edu_v1",
+  "designation": "СПУРВ.0347",
+  "revision": "01",
+  "source_revision": "SOURCE-PLAN-01",
+  "source_requirements_sha256": "f406a1925b1809f7eac031a61b03cac454e25039ffb3338cb9489f80d5f6a320",
+  "pdf_sha256": "7b6c3917cb21762d57cf2940436c087c7e76e811ca6e44b551a30af48765b318",
+  "step_sha256": "55f7d263f0d5b05db3b38ea32f7c0a5f62e67e6b818020970eb2cd018abe0fc3",
+  "requirements_sha256": "c48b96eaa3aab14463ebd653e896546dcc83723e0077d4dca3ad8fa796739efc",
+  "coordinates": "paper_mm_top_left",
+  "selected_dimension_addresses": [
+    {
+      "id": "length",
+      "nominal_mm": 150.0,
+      "individual_tolerance": null,
+      "reference_only": false,
+      "arrow_tips_mm": [
+        [
+          90,
+          35
+        ],
+        [
+          390,
+          35
+        ]
+      ],
+      "authority_json_address": "/geometry/base_midsurface/x",
+      "text": "150",
+      "bbox_mm": [
+        237.13395,
+        30.12516,
+        242.86179,
+        34.87218
+      ],
+      "glyph_origins_mm": [
+        [
+          237.13395,
+          33.40029
+        ],
+        [
+          238.62928,
+          33.40029
+        ],
+        [
+          240.80815,
+          33.40029
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "base_tangent_width",
+      "nominal_mm": 90.0,
+      "individual_tolerance": null,
+      "reference_only": false,
+      "arrow_tips_mm": [
+        [
+          425,
+          65
+        ],
+        [
+          785,
+          65
+        ]
+      ],
+      "authority_json_address": "/geometry/base_midsurface/y",
+      "text": "90",
+      "bbox_mm": [
+        602.87001,
+        60.12506,
+        607.13099,
+        64.87207
+      ],
+      "glyph_origins_mm": [
+        [
+          602.87001,
+          63.40018
+        ],
+        [
+          605.07736,
+          63.40018
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "left_straight",
+      "nominal_mm": 12.0,
+      "individual_tolerance": null,
+      "reference_only": false,
+      "arrow_tips_mm": [
+        [
+          398,
+          121
+        ],
+        [
+          398,
+          169
+        ]
+      ],
+      "authority_json_address": "/geometry/open_edge_flanges/0/straight_from_tangent",
+      "text": "12",
+      "bbox_mm": [
+        392.92503,
+        143.22898,
+        397.67202,
+        146.77334
+      ],
+      "glyph_origins_mm": [
+        [
+          396.20015,
+          146.77333
+        ],
+        [
+          396.20015,
+          145.27802
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "right_straight",
+      "nominal_mm": 20.0,
+      "individual_tolerance": null,
+      "reference_only": false,
+      "arrow_tips_mm": [
+        [
+          826,
+          129
+        ],
+        [
+          826,
+          209
+        ]
+      ],
+      "authority_json_address": "/geometry/open_edge_flanges/1/straight_from_tangent",
+      "text": "20",
+      "bbox_mm": [
+        820.92483,
+        166.94735,
+        825.67191,
+        171.05166
+      ],
+      "glyph_origins_mm": [
+        [
+          824.19999,
+          171.05165
+        ],
+        [
+          824.19999,
+          169.00094
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "normal_thickness",
+      "nominal_mm": 2.0,
+      "individual_tolerance": null,
+      "reference_only": false,
+      "arrow_tips_mm": [
+        [
+          826,
+          101
+        ],
+        [
+          826,
+          109
+        ]
+      ],
+      "authority_json_address": "/geometry/normal_thickness_nominal",
+      "text": "2",
+      "bbox_mm": [
+        820.92483,
+        103.97565,
+        825.67191,
+        106.02462
+      ],
+      "glyph_origins_mm": [
+        [
+          824.19999,
+          106.0246
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "rib_station_X",
+      "nominal_mm": 40.0,
+      "individual_tolerance": null,
+      "reference_only": false,
+      "arrow_tips_mm": [
+        [
+          90,
+          405
+        ],
+        [
+          170,
+          405
+        ]
+      ],
+      "authority_json_address": "/geometry/longitudinal_raised_closed_end_rib/center_segment_xy/0/0",
+      "text": "40",
+      "bbox_mm": [
+        127.84436,
+        400.12506,
+        132.15759,
+        404.87206
+      ],
+      "glyph_origins_mm": [
+        [
+          127.84436,
+          403.40018
+        ],
+        [
+          130.10394,
+          403.40018
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "rib_center_spacing",
+      "nominal_mm": 70.0,
+      "individual_tolerance": null,
+      "reference_only": false,
+      "arrow_tips_mm": [
+        [
+          170,
+          405
+        ],
+        [
+          310,
+          405
+        ]
+      ],
+      "authority_json_address": "/geometry/longitudinal_raised_closed_end_rib/center_segment_length",
+      "text": "70",
+      "bbox_mm": [
+        237.92434,
+        400.12506,
+        242.07618,
+        404.87206
+      ],
+      "glyph_origins_mm": [
+        [
+          237.92434,
+          403.40018
+        ],
+        [
+          240.02254,
+          403.40018
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "rib_center_Y",
+      "nominal_mm": 45.0,
+      "individual_tolerance": null,
+      "reference_only": false,
+      "arrow_tips_mm": [
+        [
+          110,
+          280
+        ],
+        [
+          110,
+          370
+        ]
+      ],
+      "authority_json_address": "/geometry/longitudinal_raised_closed_end_rib/center_segment_xy/0/1",
+      "text": "45",
+      "bbox_mm": [
+        104.92488,
+        322.77886,
+        109.67192,
+        327.21952
+      ],
+      "glyph_origins_mm": [
+        [
+          108.20002,
+          327.21954
+        ],
+        [
+          108.20002,
+          324.95997
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "crown_height",
+      "nominal_mm": 6.0,
+      "individual_tolerance": null,
+      "reference_only": false,
+      "arrow_tips_mm": [
+        [
+          710,
+          230
+        ],
+        [
+          710,
+          254
+        ]
+      ],
+      "authority_json_address": "/geometry/longitudinal_raised_closed_end_rib/crown_height_above_base_mid",
+      "text": "6",
+      "bbox_mm": [
+        704.92484,
+        240.9154,
+        709.67184,
+        243.08495
+      ],
+      "glyph_origins_mm": [
+        [
+          708.19997,
+          243.08495
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "left_inner_radius",
+      "nominal_mm": 3,
+      "individual_tolerance": null,
+      "reference_only": false,
+      "authority_json_address": "/geometry/open_edge_flanges/0/inner_radius",
+      "arrow_tips_mm": [
+        [
+          416.5147186257614,
+          112.51471862576143
+        ]
+      ],
+      "leader_mm": [
+        [
+          416.5147186257614,
+          112.51471862576143
+        ],
+        [
+          433.4852813742386,
+          129.48528137423858
+        ],
+        [
+          455.4852813742386,
+          129.48528137423858
+        ]
+      ],
+      "text": "R3",
+      "bbox_mm": [
+        442.19179,
+        124.71017,
+        446.77897,
+        129.45719
+      ],
+      "glyph_origins_mm": [
+        [
+          442.19179,
+          127.9853
+        ],
+        [
+          444.66971,
+          127.9853
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "right_inner_radius",
+      "nominal_mm": 5,
+      "individual_tolerance": null,
+      "reference_only": false,
+      "authority_json_address": "/geometry/open_edge_flanges/1/inner_radius",
+      "arrow_tips_mm": [
+        [
+          799.142135623731,
+          114.85786437626905
+        ]
+      ],
+      "leader_mm": [
+        [
+          799.142135623731,
+          114.85786437626905
+        ],
+        [
+          782.1715728752538,
+          131.82842712474618
+        ],
+        [
+          760.1715728752538,
+          131.82842712474618
+        ]
+      ],
+      "text": "R5",
+      "bbox_mm": [
+        768.84213,
+        127.05336,
+        773.50119,
+        131.80037
+      ],
+      "glyph_origins_mm": [
+        [
+          768.84213,
+          130.32848
+        ],
+        [
+          771.3201,
+          130.32848
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "crown_endcap_radius",
+      "nominal_mm": 5,
+      "individual_tolerance": null,
+      "reference_only": false,
+      "authority_json_address": "/geometry/longitudinal_raised_closed_end_rib/crown_radius",
+      "arrow_tips_mm": [
+        [
+          317.0710678118655,
+          272.9289321881345
+        ]
+      ],
+      "leader_mm": [
+        [
+          317.0710678118655,
+          272.9289321881345
+        ],
+        [
+          339.698484809835,
+          250.301515190165
+        ],
+        [
+          374.698484809835,
+          250.301515190165
+        ]
+      ],
+      "text": "R5 (2 места)",
+      "bbox_mm": [
+        345.99615,
+        245.52657,
+        368.3944,
+        250.27359
+      ],
+      "glyph_origins_mm": [
+        [
+          345.99615,
+          248.8017
+        ],
+        [
+          348.4741,
+          248.8017
+        ],
+        [
+          350.65297,
+          248.8017
+        ],
+        [
+          352.52805,
+          248.8017
+        ],
+        [
+          353.63886,
+          248.8017
+        ],
+        [
+          355.68957,
+          248.8017
+        ],
+        [
+          357.56465,
+          248.8017
+        ],
+        [
+          360.06633,
+          248.8017
+        ],
+        [
+          361.9224,
+          248.8017
+        ],
+        [
+          363.32278,
+          248.8017
+        ],
+        [
+          365.27857,
+          248.8017
+        ],
+        [
+          367.2818,
+          248.8017
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "convex_upper_radius",
+      "nominal_mm": 4,
+      "individual_tolerance": null,
+      "reference_only": false,
+      "authority_json_address": "/geometry/longitudinal_raised_closed_end_rib/physical_cross_section_pair_radii/1",
+      "arrow_tips_mm": [
+        [
+          581.6862915010153,
+          234.68629150101523
+        ]
+      ],
+      "leader_mm": [
+        [
+          581.6862915010153,
+          234.68629150101523
+        ],
+        [
+          563.301515190165,
+          216.301515190165
+        ],
+        [
+          539.301515190165,
+          216.301515190165
+        ]
+      ],
+      "text": "R4",
+      "bbox_mm": [
+        548.93385,
+        211.52671,
+        553.66939,
+        216.27373
+      ],
+      "glyph_origins_mm": [
+        [
+          548.93385,
+          214.80183
+        ],
+        [
+          551.41178,
+          214.80183
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "concave_upper_radius",
+      "nominal_mm": 2,
+      "individual_tolerance": null,
+      "reference_only": false,
+      "authority_json_address": "/geometry/longitudinal_raised_closed_end_rib/physical_cross_section_pair_radii/0",
+      "arrow_tips_mm": [
+        [
+          651.3431457505076,
+          251.65685424949237
+        ]
+      ],
+      "leader_mm": [
+        [
+          651.3431457505076,
+          251.65685424949237
+        ],
+        [
+          658.4142135623731,
+          244.5857864376269
+        ],
+        [
+          682.4142135623731,
+          244.5857864376269
+        ]
+      ],
+      "text": "R2",
+      "bbox_mm": [
+        668.15086,
+        239.81081,
+        672.6778,
+        244.55783
+      ],
+      "glyph_origins_mm": [
+        [
+          668.15086,
+          243.08594
+        ],
+        [
+          670.62879,
+          243.08594
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    }
+  ],
+  "selected_section_addresses": [
+    {
+      "id": "A",
+      "axis": "X",
+      "coordinate_mm": 20,
+      "observer": 1,
+      "kind": "removed_section",
+      "rear_only_raster_points": 0
+    },
+    {
+      "id": "B",
+      "axis": "X",
+      "coordinate_mm": 75,
+      "observer": -1,
+      "kind": "full_cut",
+      "rear_only_raster_points": 288
+    },
+    {
+      "id": "V",
+      "axis": "Y",
+      "coordinate_mm": 45,
+      "observer": -1,
+      "kind": "full_cut",
+      "rear_only_raster_points": 486
+    }
+  ],
+  "actual_normal_station_count": 504,
+  "scope_limit": "selected real nominal dimensions, analytic normal offsets and true finite formed state; no flat pattern/K/material/process/tolerance/production inference",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false
+}

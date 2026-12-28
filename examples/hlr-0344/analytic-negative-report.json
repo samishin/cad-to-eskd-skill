@@ -1,0 +1,25 @@
+{
+  "scope": "pure analytic mutation evidence, not actual STEP/PDF",
+  "cases": [
+    {
+      "id": "reverse_end_equal_area_equal_web_wrong_address",
+      "original_area": 124.4609318695555,
+      "mutated_area": 124.46093186955534,
+      "original_min_x": 70,
+      "mutated_min_x": 35,
+      "area_equal": true
+    },
+    {
+      "id": "shift_equal_area_web_changed",
+      "original_area": 124.4609318695555,
+      "mutated_area": 124.46093186955555,
+      "mutated_web": 2.3
+    },
+    {
+      "id": "merge_equal_separate_input_area_but_intersection",
+      "overlap_at_x70": 0.20000000000000284,
+      "nominal_closed_independence_false": true
+    }
+  ],
+  "manufacturing_release_allowed": false
+}

@@ -1,0 +1,2 @@
+# civil_stacked_orthogonal_rectangular_passages_with_two_differently_addressed_vertical_blind_branches
+geometry.read(step); check_model.check_model(step)->solid,report; drawing.actual(str(step.resolve()),sha(step))->dict; drawing.render(step,pdf); check.verify_pdf(pdf,gs,heavy=True,contours=True). Фиксированный учебный профиль, без технологической или функциональной выдачи. Авторские допуски и Ra только по exact requirements.json DB09852…; source analytic report — самостоятельный предварительный арифметический этап.

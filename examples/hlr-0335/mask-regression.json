@@ -1,0 +1,22 @@
+{
+  "scope": "selected actual embedded glyph ink; positive immutable PDF unchanged",
+  "initial_false_pass": "partial mask of length text 64 at paper_mm [27,101,33,119] escaped >3px per-glyph witness",
+  "correction": "extract candidate exact text paint from PDF content stream, preserve font/text trace identity; compare dark isolated text pixels to actual full raster within selected glyph boxes; known flat content only",
+  "new_actual_negative_rejections": [
+    [
+      "mask_outer_contour",
+      "actual dense contour raster"
+    ],
+    [
+      "mask_body_length_label_partial",
+      "('actual embedded glyph ink missing', '64', '6')"
+    ],
+    [
+      "mask_body_length_label_full",
+      "('actual embedded glyph ink missing', '64', '6')"
+    ]
+  ],
+  "positive_pdf_sha256": "71d8b3e8411802b76e6efd5a74fe3e72e74591599902fc578084a3f83a6f0497",
+  "selected_scope_only": true,
+  "manufacturing_release_allowed": false
+}

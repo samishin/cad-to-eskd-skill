@@ -1,0 +1,21 @@
+{
+  "designation": "СПУРВ.0342",
+  "revision": "01",
+  "name": "Крышка фланцевая",
+  "profile": "civil_open_measurement_enclosure_flange_independent_round_rectangular_through_windows_two_longitudinal_variable_width_ribs",
+  "source": "Авторское учебное задание: номинальная геометрия открытой непредназначенной для давления крышки измерительного кожуха. Не эксплуатационная КД.",
+  "manufacturing_release_allowed": false,
+  "units": "mm",
+  "base": {"x_min":0,"x_max":130,"y_min":0,"y_max":80,"z_min":0,"z_max":8},
+  "windows": {"round":{"id":"W1","center_xy":[37,40],"diameter":24,"z_range":[0,8]},"rectangle":{"id":"W2","x_min":76,"x_max":112,"y_min":27,"y_max":53,"z_range":[0,8]}},
+  "ribs": [
+    {"id":"R1","axis":"x","x_min":12,"x_max":118,"center_y":12,"width_at_min":3,"width_at_max":5,"z_min":8,"z_max":17},
+    {"id":"R2","axis":"x","x_min":20,"x_max":112,"center_y":68,"width_at_min":8,"width_at_max":6,"z_min":8,"z_max":19}
+  ],
+  "mounting_holes": {"diameter":6,"centers_xy":[[8,7],[122,7],[8,73],[122,73]],"z_range":[0,8]},
+  "section_plan": [{"id":"А–А","plane":"x=37","role":"full_cut_round_window_transverse_ribs"},{"id":"Б–Б","plane":"x=94","role":"full_cut_rectangular_window_transverse_ribs"},{"id":"В–В","plane":"y=12","role":"full_cut_longitudinal_rib_R1_unhatched"},{"id":"Г–Г","plane":"y=68","role":"full_cut_longitudinal_rib_R2_unhatched"}],
+  "surface_requirements": null,
+  "general_tolerance": null,
+  "material": null,
+  "unresolved": ["Материал, марка и состояние","Способ изготовления","Функциональные допуски и посадки, общие предельные отклонения","Шероховатость и база измерений","Нагрузка, герметичность и эксплуатационные свойства не установлены","Подписи, согласование, организация, статус КД"]
+}

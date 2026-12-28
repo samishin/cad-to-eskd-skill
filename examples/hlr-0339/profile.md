@@ -1,0 +1,2 @@
+# civil_study_conical_pin_eccentric_end_blind_bore_partial_transverse_flat_off_cone
+geometry.read(step); check_model.check_model(step)->solid,report; drawing.actual(str(step.resolve()),sha(step))->dict; drawing.render(step,pdf); check.verify_pdf(pdf,gs,heavy=True,contours=True). Фиксированный учебный профиль, без технологической или функциональной выдачи. Авторские допуски и Ra только по exact requirements.json 58e757d2….

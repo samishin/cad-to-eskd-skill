@@ -1,0 +1,109 @@
+{
+  "pdf_sha256": "062df1938b1ca42dcf52904aaed1b6282ce0b2711c323186395c535fa5f6dea9",
+  "step_sha256": "23633dad2c3ee9c18c339755411b04421b454c8099fddd64416f8796adf921b8",
+  "actual_center_crosses": [
+    {
+      "id": "S1L_main",
+      "center_mm": [
+        126,
+        260
+      ],
+      "actual_vector_and_1200dpi_ink": true
+    },
+    {
+      "id": "S1R_main",
+      "center_mm": [
+        246,
+        260
+      ],
+      "actual_vector_and_1200dpi_ink": true
+    },
+    {
+      "id": "S2L_main",
+      "center_mm": [
+        160,
+        250.2
+      ],
+      "actual_vector_and_1200dpi_ink": true
+    },
+    {
+      "id": "S2R_main",
+      "center_mm": [
+        230,
+        250.2
+      ],
+      "actual_vector_and_1200dpi_ink": true
+    },
+    {
+      "id": "S3_main",
+      "center_mm": [
+        298,
+        198
+      ],
+      "actual_vector_and_1200dpi_ink": true
+    },
+    {
+      "id": "S1L_detail",
+      "center_mm": [
+        137.5,
+        442.5
+      ],
+      "actual_vector_and_1200dpi_ink": true
+    },
+    {
+      "id": "S2L_detail",
+      "center_mm": [
+        222.5,
+        418
+      ],
+      "actual_vector_and_1200dpi_ink": true
+    },
+    {
+      "id": "S2R_detail",
+      "center_mm": [
+        410,
+        418
+      ],
+      "actual_vector_and_1200dpi_ink": true
+    },
+    {
+      "id": "S1R_detail",
+      "center_mm": [
+        450,
+        442.5
+      ],
+      "actual_vector_and_1200dpi_ink": true
+    },
+    {
+      "id": "S3_detail",
+      "center_mm": [
+        600,
+        430
+      ],
+      "actual_vector_and_1200dpi_ink": true
+    }
+  ],
+  "tiny_glyph_mask_witness": {
+    "symbol": "R1,3 comma",
+    "white_mask_mm": [
+      189.55924999999996,
+      392.3570833333333,
+      189.59924999999998,
+      392.3970833333333
+    ],
+    "actual_coarse_missing_dark_pixels": 0,
+    "actual_1200dpi_missing_dark_pixels": 1
+  },
+  "actual_negative_rejections": [
+    [
+      "actual_detail_center_mask",
+      "('actual 1200dpi center cross ink gap', 'S2R_detail')"
+    ],
+    [
+      "actual_1200dpi_only_glyph_mask",
+      "('actual 1200dpi embedded glyph ink missing', 'R1,3')"
+    ]
+  ],
+  "manufacturing_release_allowed": false,
+  "scope": "selected actual physical cross and tiny comma high-resolution mask; no deviations present, no universal PDF claim"
+}

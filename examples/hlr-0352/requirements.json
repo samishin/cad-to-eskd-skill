@@ -1,0 +1,26 @@
+{
+ "designation":"СПУРВ.0352","revision":"01","name":"Плита с раздельными карманами",
+ "profile":"civil_prismatic_plate_disjoint_annular_sector_flat_pocket_D_planar_sloped_pocket_and_edge_open_notch",
+ "authority":"Новое самостоятельное авторское гражданское учебное задание для демонстрации различной геометрии карманов на измерительной оснастке. Только учебные номинальные размеры и явно заданные графические требования, не выпуск КД.",
+ "manufacturing_release_allowed":false,"units":"mm",
+ "coordinate_system":{"origin":"front-left-bottom outer corner","X":"right along length","Y":"away from front","Z":"up"},
+ "geometry":{
+  "outer_box_xyz":[[0,146],[0,96],[0,42]],
+  "P1":{"footprint":"annular_sector","center_xy":[31,35],"inner_R":12,"outer_R":25,"start_deg_from_positive_X":0,"sweep_deg_CCW":120,"top_z":42,"flat_floor_z":29},
+  "P2":{"footprint":"D_right_semicircle_tangent_to_rectangle","flat_left_x":79,"semicircle_center_xy":[109,68],"radius":13,"top_z":42,
+   "floor":{"kind":"single_plane","slope_axis":"+Y","inclination_deg":15,"z_at_y_center":20,"y_center":68}},
+  "P3":{"footprint":"rectangle_open_to_front_edge","x_interval":[92,108],"y_interval":[0,17],"top_z":42,"flat_floor_z":31},
+  "relations":{"internal_void_groups":[["P1"],["P2"],["P3"]],"edge_open_only":["P3"],"all_open_to_top":true,"all_blind_to_bottom":true}
+ },
+ "training_requirements":{"status":"Explicit authorial educational values only; not production requirements.",
+  "unlisted_linear_pm_mm":0.2,"pocket_R_and_coordinates_pm_mm":0.1,"floor_reference_height_pm_mm":0.1,"angle_pm_deg":0.5,
+  "roughness":[{"surface":"P1 planar floor z29","parameter":"Ra","um":3.2,"process":null},{"surface":"P2 single inclined planar floor","parameter":"Ra","um":1.6,"process":null}],
+  "remaining_surfaces":"Not normalized within educational authority; production requirements unknown.",
+  "material":null,"density":null,"mass":null,"fit":null,"GD_and_T":null,"technology":null,"inspection":null,"hardness":null,"coating":null,"loads":null},
+ "section_plan":[
+  {"mark":"А-А","normal_axis":"X","coordinate":31,"observer":1,"addresses":["P1"],"witness":"radial normal cut through sector center along +Y; P1 floor at z29, R12..R25"},
+  {"mark":"Б-Б","normal_axis":"X","coordinate":97,"observer":-1,"addresses":["P2","P3"],"witness":"true slope along Y and independent notch; retained bridge y17..55"},
+  {"mark":"В-В","normal_axis":"Y","coordinate":68,"observer":-1,"addresses":["P2"],"witness":"true single floor at z20 in mid-plane, D span x79..122; not a second slope"}
+ ],
+ "release_blockers":["Не заданы материал, плотность/масса, производственные допуски, функциональные и контрольные требования.","Не подтверждены технологичность и способ получения криволинейных сопряжений и наклонного дна.","Обязательны реальная CAD/PDF проверка, промышленный нормоконтроль, КОМПАС и утверждение."]
+}

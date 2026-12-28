@@ -1,0 +1,24 @@
+{
+  "designation": "СПУРВ.0340",
+  "name": "Ролик направляющей",
+  "revision": "01",
+  "profile": "civil_single_cylinder_guide_roller_unequal_shoulders_equal_diam_opposed_seats_distinct_depth_left_internal_relief",
+  "manufacturing_release_allowed": false,
+  "authority": {
+    "type": "authorial_educational_geometry_and_explicit_sample_dimensional_deviations_only",
+    "units": "mm",
+    "origin": "axis Z, z=0 left end, z=64 right end",
+    "features": [
+      {"id":"D0","overall_length_mm":64,"smooth_cylinder_nominal_d_mm":58,"smooth_cylinder_z_mm":[8,52]},
+      {"id":"E1","outer_d_mm":72,"nominal_z_mm":[0,8],"outer_chamfer_mm":1,"outer_chamfer_angle_deg":45,"true_cylinder_z_mm":[1,8]},
+      {"id":"E2","outer_d_mm":66,"nominal_z_mm":[52,64],"outer_chamfer_mm":1.5,"outer_chamfer_angle_deg":45,"true_cylinder_z_mm":[52,62.5]},
+      {"id":"P1","face_z_mm":0,"nominal_d_mm":36,"depth_mm":12,"z_mm":[0,12],"dimensional_deviations_mm":{"upper":0.025,"lower":0.005,"source":"authorial educational direct numerical deviations, not inferred fit class"}},
+      {"id":"P2","face_z_mm":64,"nominal_d_mm":36,"depth_mm":8,"z_mm":[56,64],"dimensional_deviations_mm":{"upper":0.060,"lower":0.030,"source":"authorial educational direct numerical deviations, not inferred fit class"}},
+      {"id":"S1","nominal_d_mm":28,"z_mm":[12,22],"depth_from_left_mm":22},
+      {"id":"S2","nominal_d_mm":28,"z_mm":[44,56],"depth_from_right_mm":20},
+      {"id":"G1","nominal_d_mm":32,"width_mm":3,"z_mm":[18,21],"starts_from_left_mm":18,"location":"left intermediate bore only, cylindrical internal relief"},
+      {"id":"B0","nominal_d_mm":20,"through":true,"true_cylinder_z_mm":[22,44]}
+    ],
+    "material":null,"roughness":null,"other_tolerances":null,"functional_fit":null,"thread":null,"loads":null,"motion_approval":null,"technology":null
+  }
+}

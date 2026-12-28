@@ -1,0 +1,584 @@
+{
+  "schema": "selected_physical_addresses_edu_v1",
+  "designation": "СПУРВ.0337",
+  "pdf_sha256": "7e87d0094e6edc38ed3ae1f106e19f49fec85880dc66e59d0f3aaab795ca0ac2",
+  "step_sha256": "c7803d3a2ff889cd5a84699039426e2af4273f28eee865881f6c6104347391ec",
+  "requirements_sha256": "9ae135d62166c46551db5aeef1baf0ee71bf526e1cd5034a7db8f181f1622cce",
+  "coordinates": "paper_mm_top_left",
+  "selected_dimension_addresses": [
+    {
+      "id": "body_length",
+      "nominal_mm": 76.0,
+      "tolerance": null,
+      "arrow_tips_mm": [
+        [
+          45,
+          66
+        ],
+        [
+          45,
+          218
+        ]
+      ],
+      "authority_json_address": "/body/length_mm",
+      "text": "76",
+      "bbox_mm": [
+        39.92488,
+        139.86601,
+        44.6719,
+        144.13374
+      ],
+      "glyph_origins_mm": [
+        [
+          43.2,
+          144.13373
+        ],
+        [
+          43.2,
+          142.03555
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "outer_diameter",
+      "nominal_mm": 48.0,
+      "tolerance": null,
+      "arrow_tips_mm": [
+        [
+          102,
+          236
+        ],
+        [
+          198,
+          236
+        ]
+      ],
+      "authority_json_address": "/body/outer_diameter_mm",
+      "text": "⌀48",
+      "bbox_mm": [
+        146.27055,
+        231.12491,
+        153.73079,
+        235.87193
+      ],
+      "glyph_origins_mm": [
+        [
+          146.27055,
+          234.40003
+        ],
+        [
+          149.20895,
+          234.40003
+        ],
+        [
+          151.46853,
+          234.40003
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "smooth_waist_diameter",
+      "nominal_mm": 46.0,
+      "tolerance": null,
+      "arrow_tips_mm": [
+        [
+          104,
+          140
+        ],
+        [
+          196,
+          140
+        ]
+      ],
+      "authority_json_address": "/body/smooth_waist_diameter_mm",
+      "text": "⌀46",
+      "bbox_mm": [
+        146.31691,
+        135.12491,
+        153.68443,
+        139.87193
+      ],
+      "glyph_origins_mm": [
+        [
+          146.31691,
+          138.40004
+        ],
+        [
+          149.25531,
+          138.40004
+        ],
+        [
+          151.51489,
+          138.40004
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "end_slot_width",
+      "nominal_mm": 6.0,
+      "tolerance": null,
+      "arrow_tips_mm": [
+        [
+          144,
+          50
+        ],
+        [
+          156,
+          50
+        ]
+      ],
+      "authority_json_address": "/end_slot/width_mm",
+      "text": "6",
+      "bbox_mm": [
+        148.91525,
+        45.12493,
+        151.08479,
+        49.87196
+      ],
+      "glyph_origins_mm": [
+        [
+          148.91525,
+          48.40006
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "end_slot_depth",
+      "nominal_mm": 6.0,
+      "tolerance": null,
+      "arrow_tips_mm": [
+        [
+          263,
+          66
+        ],
+        [
+          263,
+          78
+        ]
+      ],
+      "authority_json_address": "/end_slot/z_mm/1 - /end_slot/z_mm/0",
+      "text": "6",
+      "bbox_mm": [
+        257.92487,
+        70.91542,
+        262.67189,
+        73.08494
+      ],
+      "glyph_origins_mm": [
+        [
+          261.19999,
+          73.08494
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "axial_extent_1",
+      "nominal_mm": 8.0,
+      "tolerance": null,
+      "arrow_tips_mm": [
+        [
+          238,
+          202
+        ],
+        [
+          238,
+          218
+        ]
+      ],
+      "authority_json_address": "/round_band/z_mm/0",
+      "text": "8",
+      "bbox_mm": [
+        232.92487,
+        208.86903,
+        237.67188,
+        211.13128
+      ],
+      "glyph_origins_mm": [
+        [
+          236.19999,
+          211.13128
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "axial_extent_2",
+      "nominal_mm": 19.0,
+      "tolerance": null,
+      "arrow_tips_mm": [
+        [
+          238,
+          164
+        ],
+        [
+          238,
+          202
+        ]
+      ],
+      "authority_json_address": "/round_band/z_mm/1 - /round_band/z_mm/0",
+      "text": "19",
+      "bbox_mm": [
+        232.92487,
+        181.15038,
+        237.67188,
+        184.85235
+      ],
+      "glyph_origins_mm": [
+        [
+          236.19999,
+          184.85233
+        ],
+        [
+          236.19999,
+          183.357
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "axial_extent_3",
+      "nominal_mm": 16.0,
+      "tolerance": null,
+      "arrow_tips_mm": [
+        [
+          238,
+          132
+        ],
+        [
+          238,
+          164
+        ]
+      ],
+      "authority_json_address": "/body/smooth_waist_z_mm/1 - /body/smooth_waist_z_mm/0",
+      "text": "16",
+      "bbox_mm": [
+        232.92487,
+        146.16877,
+        237.67188,
+        149.83364
+      ],
+      "glyph_origins_mm": [
+        [
+          236.19999,
+          149.83363
+        ],
+        [
+          236.19999,
+          148.33832
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "axial_extent_4",
+      "nominal_mm": 18.0,
+      "tolerance": null,
+      "arrow_tips_mm": [
+        [
+          238,
+          96
+        ],
+        [
+          238,
+          132
+        ]
+      ],
+      "authority_json_address": "/flat_band/z_mm/1 - /flat_band/z_mm/0",
+      "text": "18",
+      "bbox_mm": [
+        232.92487,
+        112.1224,
+        237.67188,
+        115.87994
+      ],
+      "glyph_origins_mm": [
+        [
+          236.19999,
+          115.87995
+        ],
+        [
+          236.19999,
+          114.38464
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "round_band_radius",
+      "nominal_mm": 2,
+      "count": 12,
+      "tolerance": null,
+      "authority_json_address": "/round_band/groove_cylinder_radius_mm",
+      "arrow_tips_mm": [
+        [
+          385.65685424949237,
+          410.34314575050763
+        ]
+      ],
+      "leader_mm": [
+        [
+          385.65685424949237,
+          410.34314575050763
+        ],
+        [
+          368.6862915010152,
+          427.3137084989848
+        ],
+        [
+          328.6862915010152,
+          427.3137084989848
+        ]
+      ],
+      "text": "R2 (12 мест)",
+      "bbox_mm": [
+        337.80384,
+        422.53877,
+        359.56599,
+        427.28576
+      ],
+      "glyph_origins_mm": [
+        [
+          337.80384,
+          425.81389
+        ],
+        [
+          340.28179,
+          425.81389
+        ],
+        [
+          342.33251,
+          425.81389
+        ],
+        [
+          344.20759,
+          425.81389
+        ],
+        [
+          345.31839,
+          425.81389
+        ],
+        [
+          346.81371,
+          425.81389
+        ],
+        [
+          348.86443,
+          425.81389
+        ],
+        [
+          350.73951,
+          425.81389
+        ],
+        [
+          353.24119,
+          425.81389
+        ],
+        [
+          355.09727,
+          425.81389
+        ],
+        [
+          356.49764,
+          425.81389
+        ],
+        [
+          358.45342,
+          425.81389
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "flat_band_width",
+      "nominal_mm": 3.0,
+      "tolerance": null,
+      "authority_json_address": "/flat_band/groove_width_mm",
+      "arrow_tips_mm": [
+        [
+          672.6745400035429,
+          427.8047551624126
+        ],
+        [
+          684.2656499190117,
+          424.6989266211824
+        ]
+      ],
+      "text": "3",
+      "bbox_mm": [
+        676.18943,
+        421.27011,
+        679.45547,
+        426.40128
+      ],
+      "glyph_origins_mm": [
+        [
+          677.0371,
+          424.97953
+        ]
+      ],
+      "orientation": [
+        0.9659258723258972,
+        -0.25881898403167725
+      ]
+    },
+    {
+      "id": "flat_band_floor_distance",
+      "nominal_mm": 21.5,
+      "tolerance": null,
+      "authority_json_address": "/flat_band/groove_floor_radius_mm",
+      "arrow_tips_mm": [
+        [
+          754.3199892392194,
+          292.04754312892777
+        ],
+        [
+          776.5784271180362,
+          375.1171641897876
+        ]
+      ],
+      "text": "21,5",
+      "bbox_mm": [
+        764.70027,
+        329.06428,
+        771.0308,
+        336.8061
+      ],
+      "glyph_origins_mm": [
+        [
+          766.12206,
+          329.91195
+        ],
+        [
+          766.65277,
+          331.89277
+        ],
+        [
+          767.03983,
+          333.33715
+        ],
+        [
+          767.30278,
+          334.3184
+        ]
+      ],
+      "orientation": [
+        0.25881898403167725,
+        0.9659258723258972
+      ]
+    }
+  ],
+  "selected_relief_zone_addresses": [
+    {
+      "id": "round_band",
+      "authority_json_address": "/round_band",
+      "educational_nominal_geometry": {
+        "z_mm": [
+          8,
+          27
+        ],
+        "count": 12,
+        "pitch_deg": 30,
+        "phase_deg": 0,
+        "groove_cylinder_radius_mm": 2,
+        "groove_center_radius_mm": 24,
+        "axis": "Z",
+        "description": "Истинные круглые продольные углубления, не условная накатка"
+      },
+      "text": "1. Нижний пояс: 12 круглых углублений;",
+      "bbox_mm": [
+        652.0,
+        440.72504,
+        725.85845,
+        445.47203
+      ],
+      "surface_treatment_authority": null,
+      "roughness": null,
+      "normative_knurl_or_process_inferred": false
+    },
+    {
+      "id": "flat_band",
+      "authority_json_address": "/flat_band",
+      "educational_nominal_geometry": {
+        "z_mm": [
+          43,
+          61
+        ],
+        "count": 8,
+        "pitch_deg": 45,
+        "phase_deg": 15,
+        "groove_width_mm": 3,
+        "groove_floor_radius_mm": 21.5,
+        "description": "Истинные прямоугольные радиальные продольные углубления с плоским дном"
+      },
+      "text": "2. Верхний пояс: 8 углублений с плоским",
+      "bbox_mm": [
+        652.0,
+        456.72505,
+        728.38371,
+        461.47205
+      ],
+      "surface_treatment_authority": null,
+      "roughness": null,
+      "normative_knurl_or_process_inferred": false
+    },
+    {
+      "id": "smooth_waist",
+      "authority_json_address": "/body",
+      "educational_nominal_geometry": {
+        "z_mm": [
+          27,
+          43
+        ],
+        "diameter_mm": 46
+      },
+      "text": "   Гладкий пояс ⌀46 без рельефа.",
+      "bbox_mm": [
+        652.0,
+        472.72506,
+        716.19926,
+        477.47206
+      ],
+      "surface_treatment_authority": null,
+      "roughness": null,
+      "normative_knurl_or_process_inferred": false
+    }
+  ],
+  "scope_limit": "selected physical size spans and educational geometric relief zones; not OCR training-ready; no roughness, treatment, standard knurling or tolerance inference",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false
+}

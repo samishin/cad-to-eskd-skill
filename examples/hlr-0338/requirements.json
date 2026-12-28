@@ -1,0 +1,10 @@
+{
+ "designation":"СПУРВ.0338","revision":"01","name":"Гайка защитная",
+ "profile":"civil_protective_instrument_stepped_hex_nut_two_asymmetric_blind_face_tool_holes_one_counterbore",
+ "source":"Собственная гражданская учебная гайка измерительного прибора. Номинальная геометрия, две инструментальные глухие полости и условная резьба назначены автором. Назначение, прочность, рабочая посадка и технология не подтверждены.",
+ "outside":{"flange_diameter_mm":72,"flange_z_mm":[0,12],"collar_diameter_mm":58,"collar_z_mm":[12,19],"hex_across_flats_mm":44,"hex_z_mm":[19,36],"hex_flat_normal_angles_deg":[0,60,120,180,240,300]},
+ "thread":{"designation":"M24×2-6H","direction":"right","through":true,"representation":"authorial symbolic specification; STEP does not contain helical flanks","nominal_major_mm":24,"pitch_mm":2,"cylindrical_proxy_mm":22,"proxy_is_not_manufacturing_diameter":true,"chamfers":[{"z_mm":[0,1],"size_mm":1,"angle_deg":45},{"z_mm":[35,36],"size_mm":1,"angle_deg":45}]},
+ "tool_holes":[{"id":"О1","center_xy_mm":[24,0],"opening_z_mm":0,"diameter_mm":6,"blind_depth_mm":7,"flat_bottom":true,"counterbore":null},{"id":"О2","center_xy_mm":[-15,20],"opening_z_mm":0,"diameter_mm":8,"blind_depth_mm":9,"flat_bottom":true,"counterbore":{"diameter_mm":12,"depth_mm":3}}],
+ "sections":[{"designation":"А","radial_direction_xy":[1,0],"observer":"negative_tangential","hole":"О1"},{"designation":"Б","radial_direction_xy":[-0.6,0.8],"observer":"negative_tangential","hole":"О2"}],
+ "material":null,"fits":null,"other_tolerances":null,"roughness":null,"technology":null,"manufacturing_release_allowed":false
+}

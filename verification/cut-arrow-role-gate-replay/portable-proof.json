@@ -1,0 +1,34 @@
+{
+  "scope": "optional standalone selected cut arrow research, no production or corpus count",
+  "checker_sha256": "b2fa743cfe336d98cf3ad821eab0949016ea6c65db72cd9732995c22d0b61298",
+  "source_manifest_sha256": "6281a6c94d08b20f2568cd1dbf6bf2aaef117e8adade3466e94e562d43d8694b",
+  "independent_scratch_before_after_sha256": "e134122bcfc15518539d4e9f390d9e653f98b166a345e8602348ae4bf95a0150",
+  "independent_source_files": 23,
+  "changed_source_files": 0,
+  "reported_pdf_records": {
+    "current_0070_0071_positive": 2,
+    "historical_0338_0345_style_review": 10,
+    "corrected_current_0338_0345_positive": 10
+  },
+  "synthetic": {
+    "positive": 3,
+    "negative": 45
+  },
+  "actual_regression_pdf_reject": 3,
+  "extra_portable_fail_closed": {
+    "opt": "RuntimeError: Assertions must not be disabled: omit -O/PYTHONOPTIMIZE",
+    "forbidden": "check_corrected.py: error: output must be outside source/repository",
+    "existing": "check_corrected.py: error: report output already exists; choose a fresh path",
+    "tampered": "ValueError: Source inventory hash mismatch: historical/asym-head.json",
+    "wrong-current": "ValueError: wrong role convention or PDF identity"
+  },
+  "default_output_check": "PASS wrote fresh directory /tmp; no source mutation",
+  "arbitrary_cwd": "/tmp; default repo discovery and explicit --repo-root tested",
+  "pymupdf_version": "1.26.6",
+  "replay_report_sha256": "cbe54dd1afd4ebd11739969295be191c6b0ee37c1a45ddac8bdeb7008bc5e7c5",
+  "corrected_report_sha256": "8d64894052aa3d6c5e3dfd651135144cb9a4d1e57f501c0dbb2fd122f87f613c",
+  "historical_files_role": "own authored superseded educational PDFs and synthetic diagnostic counterexamples only; no external data, no training or register; exact previous V6 for regression",
+  "current_source_pdf_files_added_to_overlay": 0,
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

@@ -1,149 +1,298 @@
 {
-  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
-  "verified": {
-    "pdf_sha256": "a97f16ad679bf7508a09e5eebe48ccce557e0ee305026b9cf138b22c501b83ad",
-    "audit": "occt_hlr_and_raster_fixed_fixture",
-    "shape_signature": "eccentric_counterbore_instrument_flange_fixed_nominal_01",
-    "evidence": {
-      "true_HLR_samples": [
-        1582,
-        4684,
-        1403,
-        1100,
-        355
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 14,
+    "planes": 7,
+    "cylinders": [
+      [
+        0.0,
+        0.0,
+        48.0,
+        1.0,
+        0.0,
+        16.0
       ],
-      "dimensions": 7,
-      "leader_addresses": 9,
-      "table_cells": 12,
-      "section_letter_caps": [
-        7.000000118484927,
-        7.000000118484927,
-        7.000000118484927,
-        7.000000118484927,
-        7.000000118484927,
-        7.000000118484927,
-        7.000000118484927,
-        7.000000118484927
+      [
+        0.0,
+        0.0,
+        40.0,
+        1.0,
+        16.0,
+        21.0
       ],
-      "dimension_cap": 3.5000000592424634,
-      "stamp": {
-        "format": "А2",
-        "page_mm": [
-          594.0,
-          420.0
-        ],
-        "frame_margins_mm": [
-          20,
-          5,
-          5,
-          5
-        ],
-        "form1_mm": [
-          185,
-          55
-        ],
-        "fields_checked": [
-          "1",
-          "2",
-          "3",
-          "5",
-          "6",
-          "8",
-          "10",
-          "35"
-        ],
-        "approval_checked": false,
-        "mass": {
-          "source": "calculated",
-          "display": "0,969",
-          "mass_kg": "0.969460832013850",
-          "approval_checked": false
-        }
-      },
-      "geometry": {
-        "faces": 14,
-        "planes": 7,
-        "cylinders": [
-          [
-            0.0,
-            0.0,
-            48.0,
-            1.0,
-            0.0,
-            16.0
-          ],
-          [
-            0.0,
-            0.0,
-            40.0,
-            1.0,
-            16.0,
-            21.0
-          ],
-          [
-            -13.0,
-            0.0,
-            6.0,
-            1.0,
-            0.0,
-            22.0
-          ],
-          [
-            20.0,
-            8.0,
-            5.0,
-            1.0,
-            0.0,
-            16.0
-          ],
-          [
-            0.0,
-            0.0,
-            32.0,
-            1.0,
-            16.0,
-            21.0
-          ],
-          [
-            -13.0,
-            0.0,
-            9.0,
-            1.0,
-            22.0,
-            30.0
-          ],
-          [
-            -13.0,
-            0.0,
-            13.0,
-            1.0,
-            16.0,
-            30.0
-          ]
-        ],
-        "volume_mm3": 123498.19516085158,
-        "formula_mm3": 123498.19516085411,
-        "section_loops": [
-          2,
-          2
-        ],
-        "full_visible_edges": [
-          33,
-          30
-        ]
+      [
+        -13.0,
+        0.0,
+        6.0,
+        1.0,
+        0.0,
+        22.0
+      ],
+      [
+        20.0,
+        8.0,
+        5.0,
+        1.0,
+        0.0,
+        16.0
+      ],
+      [
+        0.0,
+        0.0,
+        32.0,
+        1.0,
+        16.0,
+        21.0
+      ],
+      [
+        -13.0,
+        0.0,
+        9.0,
+        1.0,
+        22.0,
+        30.0
+      ],
+      [
+        -13.0,
+        0.0,
+        13.0,
+        1.0,
+        16.0,
+        30.0
+      ]
+    ],
+    "volume_mm3": 123498.19516085158,
+    "formula_mm3": 123498.19516085411,
+    "section_loops": [
+      2,
+      2
+    ],
+    "full_visible_edges": [
+      33,
+      30
+    ]
+  },
+  "pdf": {
+    "true_HLR_samples": [
+      1582,
+      4684,
+      1403,
+      1100,
+      355
+    ],
+    "dimensions": 7,
+    "leader_addresses": 9,
+    "table_cells": 12,
+    "section_letter_caps": [
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927
+    ],
+    "dimension_cap": 3.5000000592424634,
+    "stamp": {
+      "format": "А2",
+      "page_mm": [
+        594.0,
+        420.0
+      ],
+      "frame_margins_mm": [
+        20,
+        5,
+        5,
+        5
+      ],
+      "form1_mm": [
+        185,
+        55
+      ],
+      "fields_checked": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "6",
+        "8",
+        "10",
+        "35"
+      ],
+      "approval_checked": false,
+      "mass": {
+        "source": "calculated",
+        "display": "0,969",
+        "mass_kg": "0.969460832013850",
+        "approval_checked": false
       }
     }
   },
-  "manufacturing_release_allowed": false,
-  "exact_pdf_repeat": true,
-  "historical_profile_report": {
-    "sha256": "56ab6e2ab4cc3133b5d67295cb53d2c5d23a02045cbde965191a6fae0ee648d1",
-    "pdf_sha256": "dbd14e192e57e4fb6c79b1b23a77703034acfad6821f5b704356b0075897a493",
-    "negative_cases_not_relabelled_current": true
+  "mutations_rejected": [
+    [
+      "STEP:base_radius",
+      "cylinder radius, address or depth"
+    ],
+    [
+      "STEP:base_height",
+      "cylinder radius, address or depth"
+    ],
+    [
+      "STEP:ring_outer",
+      "cylinder radius, address or depth"
+    ],
+    [
+      "STEP:ring_inner",
+      "cylinder radius, address or depth"
+    ],
+    [
+      "STEP:ring_height",
+      "cylinder radius, address or depth"
+    ],
+    [
+      "STEP:flat",
+      "flat, shoulder, plane extent"
+    ],
+    [
+      "STEP:boss_x",
+      "cylinder radius, address or depth"
+    ],
+    [
+      "STEP:boss_y",
+      "cylinder radius, address or depth"
+    ],
+    [
+      "STEP:boss_radius",
+      "cylinder radius, address or depth"
+    ],
+    [
+      "STEP:boss_height",
+      "cylinder radius, address or depth"
+    ],
+    [
+      "STEP:bore1_radius",
+      "cylinder radius, address or depth"
+    ],
+    [
+      "STEP:counterbore_radius",
+      "cylinder radius, address or depth"
+    ],
+    [
+      "STEP:counterbore_floor",
+      "cylinder radius, address or depth"
+    ],
+    [
+      "STEP:bore2_x",
+      "cylinder radius, address or depth"
+    ],
+    [
+      "STEP:bore2_y",
+      "cylinder radius, address or depth"
+    ],
+    [
+      "STEP:bore2_radius",
+      "cylinder radius, address or depth"
+    ],
+    [
+      "PDF:false_section",
+      "('true HLR contour', 3)"
+    ],
+    [
+      "PDF:small_section",
+      "designation cap-height"
+    ],
+    [
+      "PDF:height",
+      "('text address', (248, 88, 256, 102), '31±0,1', '30±0,1')"
+    ],
+    [
+      "PDF:boss_dia",
+      "('text address', (183, 43, 200, 50), '⌀27±0,1', '⌀26±0,1')"
+    ],
+    [
+      "PDF:swapped",
+      "('text address', (78, 191, 83, 198), '2', '1')"
+    ],
+    [
+      "PDF:reverse",
+      "('arrow', (33, 240), (0, -1))"
+    ],
+    [
+      "PDF:flat_position",
+      "('text address', (180, 345, 194, 352), '43±0,1', '42±0,1')"
+    ],
+    [
+      "PDF:wrong_tolerance",
+      "stacked deviation exact signs"
+    ],
+    [
+      "PDF:ring_ra",
+      "('text address', (540, 62, 561, 69), 'Ra3,2', 'Ra1,6')"
+    ],
+    [
+      "PDF:bore2_dia",
+      "('text address', (532, 236, 548, 243), '⌀11±0,1', '⌀10±0,1')"
+    ],
+    [
+      "PDF:overscale",
+      "('true HLR contour', 4)"
+    ],
+    [
+      "PDF:bore1_counter",
+      "('text address', (515, 260, 530, 267), '⌀19±0,1', '⌀18±0,1')"
+    ],
+    [
+      "PDF:bore1_fit",
+      "('text address', (515, 318, 530, 325), '⌀12H8', '⌀12H7')"
+    ],
+    [
+      "PDF:counter_depth",
+      "('text address', (444, 275, 452, 287), '9±0,1', '8±0,1')"
+    ],
+    [
+      "PDF:boss_address",
+      "('text address', (65.3, 374.3, 115.7, 383.7), '-12', '-13')"
+    ],
+    [
+      "PDF:second_address",
+      "('text address', (116.3, 384.3, 165.7, 393.7), '9', '8')"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "base_radius": 4063.1266081936483,
+    "base_height": 6716.861840142476,
+    "ring_outer": 1272.3450247063593,
+    "ring_inner": 989.6016858832882,
+    "ring_height": 1809.557368470254,
+    "flat": 713.6529351308855,
+    "boss_x": 2.5029294192790985e-09,
+    "boss_y": 2.5029294192790985e-09,
+    "boss_radius": 1187.5220230594423,
+    "boss_height": 276.46015351841925,
+    "bore1_radius": -431.9689898660872,
+    "counterbore_radius": -232.47785636314075,
+    "counterbore_floor": 141.3716694140603,
+    "bore2_x": 2.5029294192790985e-09,
+    "bore2_y": 2.5029294192790985e-09,
+    "bore2_radius": -263.8937828990165
   },
+  "pdf_byte_identical": true,
+  "step_semantically_rechecked": true,
   "sha256": {
     "SPURV-0102.step": "37a89dc60ea249d4ba00adb7620cbd2615cd142e4cff7b6ff34ea034cd69a750",
-    "SPURV-0102.pdf": "a97f16ad679bf7508a09e5eebe48ccce557e0ee305026b9cf138b22c501b83ad",
+    "SPURV-0102.pdf": "30b87310c6bfaaf07a5e94fbdb746d617d7e48c83f4134b2db6427e9532335d2",
     "requirements.json": "a0cd62dffb65303aa341e4a7c1219baef7b3a9e525cc1ae621d8b364566a65be"
-  }
+  },
+  "historical_tight_baseline_negative": {
+    "old_pdf_sha256": "a97f16ad679bf7508a09e5eebe48ccce557e0ee305026b9cf138b22c501b83ad",
+    "rejected_by_current_profile": "stacked deviation baselines",
+    "independent_old_baseline_mm": 2.7500017166137694,
+    "independent_new_baseline_mm": 3.95000114440918
+  },
+  "profile_negative_count": 32,
+  "total_negative_count_including_historical_pdf": 33,
+  "revision": "01",
+  "correction_physical_evidence_sha256": "38c6e42e59b6f872bd45b658f0ff48dd2a350f44b2d25bb369e3d531253c31d8"
 }

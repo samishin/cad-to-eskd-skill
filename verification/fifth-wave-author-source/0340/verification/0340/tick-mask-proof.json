@@ -1,0 +1,32 @@
+{
+  "pdf_sha256": "d442aa33280ffc578abd192cf80d138a0341fd57811881e7a3ecfc57bef8e118",
+  "negative_cases": [
+    {
+      "case": "partial_left_tick_near",
+      "roi_mm": [
+        45.8,
+        391.6,
+        46.6,
+        392.4
+      ],
+      "local_dark_before": 1482,
+      "local_dark_after": 37,
+      "retained_actual_vectors": 13804,
+      "rejected_by": "tick exact 1200dpi interior ink"
+    },
+    {
+      "case": "partial_right_tick_far",
+      "roi_mm": [
+        207.2,
+        391.6,
+        208,
+        392.4
+      ],
+      "local_dark_before": 1482,
+      "local_dark_after": 38,
+      "retained_actual_vectors": 13804,
+      "rejected_by": "tick exact 1200dpi interior ink"
+    }
+  ],
+  "manufacturing_release_allowed": false
+}

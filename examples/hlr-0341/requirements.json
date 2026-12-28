@@ -1,0 +1,24 @@
+{
+ "schema":1,"designation":"СПУРВ.0341","revision":"01","name":"Кольцо со смещённым отверстием и торцевыми площадками",
+ "profile":"civil_eccentric_ring_opposed_radial_sector_and_rounded_rectangle_end_lands_with_unequal_axial_flat_reliefs",
+ "authority":"Самостоятельное гражданское учебное задание: кольцо измерительного приспособления. Номинальная форма и специально назначенные адресные требования, не выпуск КД, не подтверждение функции.",
+ "manufacturing_release_allowed":false,"units":"mm","model_stage":"finished_educational",
+ "axes":{"outer_axis_xy":[0,0],"bore_axis_xy":[8,-5],"positive_axial":"Z","angular_origin":"+X viewed from +Z","angle_direction":"CCW"},
+ "geometry":{
+  "body":{"outer_radius":46,"z":[0,18]},
+  "bore":{"radius":18,"center_xy":[8,-5],"through_z":[0,18]},
+  "front_land_A":{"center_xy":[8,-5],"radii":[24,32],"angles_deg":[-30,90],"z":[18,20]},
+  "rear_land_B":{"xy":[[-27,-8],[15,31]],"rounded_corner_R":3,"z":[-2,0]},
+  "flat_F1":{"plane_axis":"X","coordinate":-39,"retains":"X>=-39","z":[0,18]},
+  "flat_F2":{"plane_axis":"Y","coordinate":40,"retains":"Y<=40","z":[0,9]}
+ },
+ "surface_authority":{
+  "A.top":{"feature":"front_land_A","plane_z":20,"Ra_max_um":0.8,"method":"Шлифовать","method_required_by_author":true,"method_sole_permitted_in_educational_spec":true,"material_removal":true,"stage":"finished_educational","others":false},
+  "B.bottom":{"feature":"rear_land_B","plane_z":-2,"Ra_max_um":3.2,"method":null,"method_required_by_author":false,"material_removal":null,"stage":"finished_educational","others":false},
+  "bore.wall":{"feature":"bore","Ra_max_um":1.6,"method":null,"material_removal":null,"stage":"finished_educational","others":false}
+ },
+ "dimension_authority":{"linear_nominals":{"outer_d":92,"bore_d":36,"bore_center_x":8,"bore_center_y":-5,"body_height":18,"A_r_inner":24,"A_r_outer":32,"A_height":2,"B_left_x":-27,"B_width_x":19,"B_front_y":15,"B_width_y":16,"B_corner_R":3,"B_height":2,"F1_x":-39,"F2_y":40,"F2_axial_length":9},"angular_nominals":{"A_start_deg":-30,"A_sweep_deg":120},"individual_tolerances":{"outer_d_pm":0.2,"bore_d_pm":0.1,"bore_center_pm":0.1,"A_height_pm":0.1,"B_height_pm":0.1},"other_tolerances":null},
+ "section_plan":[{"mark":"А-А","normal_axis":"Y","coordinate":-5,"observer":"+Y","addresses":["bore","A","F1"],"kind":"full_cut"},{"mark":"Б-Б","normal_axis":"X","coordinate":-17.5,"observer":"-X","addresses":["B","F2"],"kind":"full_cut"}],
+ "other_requirements":{"material":null,"mass":null,"density":null,"fits":null,"GD_and_T":null,"functional_load":null,"other_roughness":null,"grinding_parameters":null,"grinding_stock":null,"grinding_wheel":null,"technology_route":null,"inspection":null},
+ "release_blockers":["Не заданы материал, плотность/масса, полные допуски, функциональная и контрольная документация.","Учебное требование шлифования только A.top, не технологический маршрут/режим, не функциональное назначение всех торцов.","Требуется actual CAD/PDF, проверка полного нормоконтроля, КОМПАС и утверждение."]
+}

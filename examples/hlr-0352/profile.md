@@ -1,0 +1,2 @@
+# СПУРВ.0352: фактическая учебная ревизия
+См. README.md, source-plan.md, requirements.json (неизменён), report.json, supplemental-report.json. Выбранные нормы, границы проверок и ограничения документированы.

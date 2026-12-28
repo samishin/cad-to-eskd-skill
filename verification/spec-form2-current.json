@@ -1,6 +1,6 @@
 {
   "scope": "current exact linked specification PDF, actual common Form2 grid and visible field recheck from explicit source names; no production release",
-  "passed": 41,
+  "passed": 43,
   "sheets": [
     {
       "id": "СПУРВ.0027",
@@ -1313,6 +1313,68 @@
       },
       "release_allowed": false,
       "name_authority": "examples/hlr-0324/requirements.json"
+    },
+    {
+      "id": "СПУРВ.0346",
+      "spec_path": "examples/hlr-0346/specification.pdf",
+      "spec_sha256": "9fb8286b6224aba301e388c37a97787e62f2f48fabeb48db171b4539504e7ca7",
+      "document_designation": "СПУРВ.0346",
+      "status": "passed",
+      "release_allowed": false,
+      "evidence": {
+        "format": "А4",
+        "frame_mm": [
+          185,
+          40
+        ],
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
+        ],
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
+      }
+    },
+    {
+      "id": "СПУРВ.0348",
+      "spec_path": "examples/hlr-0348/specification.pdf",
+      "spec_sha256": "a1a6bd5bcb3eaa16c4bed5edd16f5f909cc23986a00ca01fa640093b3a8783ee",
+      "document_designation": "СПУРВ.0348",
+      "status": "passed",
+      "release_allowed": false,
+      "evidence": {
+        "format": "А4",
+        "frame_mm": [
+          185,
+          40
+        ],
+        "designation_height_mm": 15,
+        "right_row_heights_mm": [
+          5,
+          5,
+          15
+        ],
+        "liter_cell_widths_mm": [
+          5,
+          5,
+          5
+        ],
+        "graph9_blank": true,
+        "graph35_not_assigned": true,
+        "grid_line_count": 24,
+        "graph10_roles_checked": 5,
+        "manufacturing_release_allowed": false
+      }
     }
   ]
 }

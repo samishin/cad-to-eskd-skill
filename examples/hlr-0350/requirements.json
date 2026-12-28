@@ -1,0 +1,14 @@
+{
+ "designation":"СПУРВ.0350","name":"Переходник сферический","revision":"01","profile":"civil_spherical_cap_toroidal_shoulder_adapter_orthogonal_open_notch_capsule_window_phase_flat",
+ "source":"Авторское гражданское учебное задание: переходный элемент измерительного приспособления. Только номинальная геометрия; без назначенного рабочего сопряжения, уплотнения, прочности и технологии.",
+ "axis":"X","overall_length_mm":64,
+ "flange":{"diameter_mm":56,"x_mm":[0,16]},
+ "stem":{"diameter_mm":32,"x_mm":[20,56]},
+ "concave_torus":{"center_x_mm":20,"major_radius_mm":20,"minor_radius_mm":4,"x_mm":[16,20],"meridian_endpoints_xr_mm":[[16,20],[20,16]]},
+ "convex_sphere":{"center_xyz_mm":[44,0,0],"radius_mm":20,"x_mm":[56,64],"cap_height_mm":8,"junction_radius_mm":16,"tangent_to_stem":false},
+ "phase_flat":{"x_mm":[0,2],"plane":"Y=25","retained_side":"Y<=25","purpose":"Geometric orientation only, not functional datum"},
+ "rectangular_open_notch":{"x_mm":[3,11],"width_Z_mm":10,"floor_Y_mm":19,"open_direction":"+Y","center_Z_mm":0},
+ "capsule_through_window":{"x_extent_mm":[29,43],"arc_centers_x_mm":[33,39],"radius_mm":4,"width_Y_mm":8,"center_Y_mm":0,"through_axis":"Z","shape":"two true semicircular ends and parallel straight sides"},
+ "section":{"A":{"x_mm":7,"observer":"+X","kind":"removed_section"},"B":{"x_mm":36,"observer":"-X","kind":"full_cut"}},
+ "material":null,"size_tolerances":null,"roughness":null,"geometric_tolerances":null,"functional_performance":null,"technology":null,"manufacturing_release_allowed":false
+}

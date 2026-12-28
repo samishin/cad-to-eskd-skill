@@ -43,7 +43,7 @@ def render(step,pdf,mutation=None):
  # stroke phase; trim only the six measured vertical dimension label zones.
  # Explicit physical sheet coordinates include both journal deviations.
  from centerlines import center_segments
- gaps=[(150.5,157.15),(174.65,179.95),(188.65,193.95),
+ gaps=[(149.31,157.15),(174.65,179.95),(188.65,193.95),
        (234.65,239.95),(342.65,347.95),(399.65,404.95)]
  if mutation and mutation.startswith('axis_restore_'):
   gaps.pop(int(mutation.rsplit('_',1)[1]))

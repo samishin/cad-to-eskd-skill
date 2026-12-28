@@ -1,0 +1,35 @@
+{
+  "scope": "candidate integration registry/known profiles/spec screen hooks; no CAD",
+  "active": 20,
+  "known_profiles_verified": 20,
+  "specification_screen": {
+    "status": "CURRENT_SCREEN_ONLY",
+    "passed": 2,
+    "report_sha256": "219d3dc2bac38762732001706638717fc3d246b8083079f054d072d9d88a0d7a",
+    "scope": "linked separate specification grid/fields evidence, not manufacturing release",
+    "manufacturing_release_allowed": false
+  },
+  "negative_checks": [
+    {
+      "name": "unregistered_profile",
+      "reason": "В корпус принимаются только зарегистрированные учебные профили."
+    },
+    {
+      "name": "wrong_fixed_passport_hash",
+      "reason": "СПУРВ.0348: current requirements sha256 mismatch"
+    },
+    {
+      "name": "wrong_spec_document_identity",
+      "reason": "СПУРВ.0348: exact nested document designation mismatch: specification.pdf"
+    },
+    {
+      "name": "missing_spec_row",
+      "reason": "incomplete specification screen"
+    },
+    {
+      "name": "extra_alt_STEP_as_spec",
+      "reason": "extra/duplicate specification screen row"
+    }
+  ],
+  "pending": {}
+}

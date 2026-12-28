@@ -1,0 +1,86 @@
+{
+  "scope": "independent source-rendered candidate physical locality and exact display correction; full regression in separate report",
+  "before_sha256": "1d57e3f380a9d9752baf4131302117e5abf1a522ee8973f8788701301cc4513a",
+  "candidate_sha256": "2ddfbc9bfb1fdb51624de77030ecbe662f80a4c0e903a7eeb6a35f6994e35006",
+  "step_sha256": "55ac28bd376bd30558cca614894ef43f36185b0cfd1f9ec26fd4d9f4b272fece",
+  "raw_sha256": "58e757d285a6a2c7361a76ca4cf43e0b5623b88d46ca685082962d0b50f44d73",
+  "before": {
+    "upper_origin_mm": [
+      313.2805977715386,
+      15.899806033240422
+    ],
+    "lower_origin_mm": [
+      313.2805977715386,
+      18.649806404113768
+    ],
+    "gap_mm": 0.0,
+    "gap_rows": 0,
+    "dpi": 1200,
+    "white_threshold": 250,
+    "clip_pt": [
+      887.8894897460938,
+      38.13901824951172,
+      907.3691162109375,
+      55.99580612182617
+    ],
+    "threshold_is_internal_not_normative": true
+  },
+  "after": {
+    "upper_origin_mm": [
+      313.2805977715386,
+      14.699805259704588
+    ],
+    "lower_origin_mm": [
+      313.2805977715386,
+      18.649806404113768
+    ],
+    "gap_mm": 0.8466666666666667,
+    "gap_rows": 40,
+    "dpi": 1200,
+    "white_threshold": 250,
+    "clip_pt": [
+      887.8894897460938,
+      34.73744125366211,
+      907.3691162109375,
+      55.99580612182617
+    ],
+    "threshold_is_internal_not_normative": true
+  },
+  "old_negative": "('addressed deviation text', '+0,10')",
+  "exact_unchanged_graphic_paths": 3326,
+  "unchanged_text_runs": 59,
+  "changed_only": {
+    "old": "+0,1",
+    "new": "+0,10",
+    "upper_baseline_raised_mm": 1.2,
+    "x_origin_unchanged": true
+  },
+  "local_roi_pt": [
+    887.0394897460938,
+    34.03744125366211,
+    906.5768432617188,
+    49.05052947998047
+  ],
+  "pixel_locality": {
+    "300": {
+      "tiles": 204,
+      "changed_pixels": 1173,
+      "outside_roi": 0
+    },
+    "600": {
+      "tiles": 204,
+      "changed_pixels": 4030,
+      "outside_roi": 0
+    }
+  },
+  "glyph_check": {
+    "dpi": 600,
+    "glyph_source_identity": true,
+    "exact_painting_paths_and_clips_identity": true,
+    "all_text_runs": 60,
+    "overlap_cases": [],
+    "new_only_cases": [],
+    "total_added_pixels": 0,
+    "manufacturing_release_allowed": false
+  }
+}

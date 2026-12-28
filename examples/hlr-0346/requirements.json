@@ -1,0 +1,323 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0346",
+  "drawing_designation": "СПУРВ.0346 СБ",
+  "name": "Основание измерительного стенда",
+  "revision": "01",
+  "authority": {
+    "type": "authorial_synthetic_nominal_and_contact_schedule",
+    "status": "authorial_educational_source_requires_actual_verification",
+    "scope": "Гражданская учебная сборка оснастки, номинальное положение трех компонентов и адресная схема двух прерывистых групп соединения. Не функциональный расчет, не определение реального способа сварки."
+  },
+  "manufacturing_release_allowed": false,
+  "units": "mm",
+  "parts": [
+    {
+      "position": 1,
+      "designation": "СПУРВ.0346.001",
+      "name": "Плита основания",
+      "quantity": 1,
+      "occurrences": [
+        "P1_BASE"
+      ]
+    },
+    {
+      "position": 2,
+      "designation": "СПУРВ.0346.002",
+      "name": "Профиль угловой",
+      "quantity": 1,
+      "occurrences": [
+        "P2_ANGLE"
+      ]
+    },
+    {
+      "position": 3,
+      "designation": "СПУРВ.0346.003",
+      "name": "Профиль П-образный",
+      "quantity": 1,
+      "occurrences": [
+        "P3_CHANNEL"
+      ]
+    }
+  ],
+  "nominal_solids_axis_aligned_box_union": {
+    "P1_BASE": [
+      {
+        "min": [
+          0,
+          0,
+          0
+        ],
+        "max": [
+          140,
+          90,
+          8
+        ]
+      }
+    ],
+    "P2_ANGLE": [
+      {
+        "min": [
+          20,
+          15,
+          8
+        ],
+        "max": [
+          120,
+          31,
+          13
+        ]
+      },
+      {
+        "min": [
+          20,
+          26,
+          13
+        ],
+        "max": [
+          120,
+          31,
+          34
+        ]
+      }
+    ],
+    "P3_CHANNEL": [
+      {
+        "min": [
+          60,
+          31,
+          8
+        ],
+        "max": [
+          88,
+          75,
+          12
+        ]
+      },
+      {
+        "min": [
+          60,
+          31,
+          12
+        ],
+        "max": [
+          64,
+          75,
+          28
+        ]
+      },
+      {
+        "min": [
+          84,
+          31,
+          12
+        ],
+        "max": [
+          88,
+          75,
+          28
+        ]
+      }
+    ]
+  },
+  "expected_analytic_observations": {
+    "occurrences": 3,
+    "definitions": 3,
+    "volume_mm3": {
+      "P1_BASE": 100800,
+      "P2_ANGLE": 18500,
+      "P3_CHANNEL": 10560
+    },
+    "component_intersection_volume_mm3": 0,
+    "contact_faces": [
+      {
+        "id": "C12",
+        "parts": [
+          "P1_BASE",
+          "P2_ANGLE"
+        ],
+        "normal_axis": "Z",
+        "coordinate": 8,
+        "contact_area_mm2": 1600,
+        "regions_xy": [
+          [
+            20,
+            15,
+            120,
+            31
+          ]
+        ]
+      },
+      {
+        "id": "C13",
+        "parts": [
+          "P1_BASE",
+          "P3_CHANNEL"
+        ],
+        "normal_axis": "Z",
+        "coordinate": 8,
+        "contact_area_mm2": 1232,
+        "regions_xy": [
+          [
+            60,
+            31,
+            88,
+            75
+          ]
+        ]
+      },
+      {
+        "id": "C23",
+        "parts": [
+          "P2_ANGLE",
+          "P3_CHANNEL"
+        ],
+        "normal_axis": "Y",
+        "coordinate": 31,
+        "contact_area_mm2": 240,
+        "regions_xz": [
+          [
+            60,
+            8,
+            88,
+            12
+          ],
+          [
+            60,
+            12,
+            64,
+            28
+          ],
+          [
+            84,
+            12,
+            88,
+            28
+          ]
+        ],
+        "connection_disposition": "NO_WELD_EXPLICIT"
+      }
+    ]
+  },
+  "author_training_weld_location_schedule": {
+    "status": "SYNTHETIC_LOCATION_ONLY_NOT_APPROVED_WELD_DEFINITION",
+    "normative_edition": "ГОСТ 2.312-72 (28.12.2026), no early adoption of ГОСТ Р 2.312-2026",
+    "no_bead_in_STEP": true,
+    "groups": [
+      {
+        "id": "W1",
+        "contact": "C12",
+        "parts": [
+          "P1_BASE",
+          "P2_ANGLE"
+        ],
+        "line_type": "open_interrupted",
+        "axis": "X",
+        "fixed_yz": [
+          15,
+          8
+        ],
+        "segments": [
+          [
+            25,
+            40
+          ],
+          [
+            55,
+            70
+          ],
+          [
+            85,
+            100
+          ]
+        ],
+        "segment_length_mm": 15,
+        "pitch_mm": 30,
+        "total_length_mm": 45,
+        "address_side": "y<15 side of angle foot contact",
+        "face_side_authority": "not_confirmed_for_normative_weld"
+      },
+      {
+        "id": "W2",
+        "contact": "C13",
+        "parts": [
+          "P1_BASE",
+          "P3_CHANNEL"
+        ],
+        "line_type": "open_interrupted",
+        "axis": "Y",
+        "fixed_xz": [
+          88,
+          8
+        ],
+        "segments": [
+          [
+            37,
+            45
+          ],
+          [
+            57,
+            65
+          ]
+        ],
+        "segment_length_mm": 8,
+        "pitch_mm": 20,
+        "total_length_mm": 16,
+        "address_side": "x>88 side of channel foot contact",
+        "face_side_authority": "not_confirmed_for_normative_weld"
+      }
+    ],
+    "explicit_nonweld_contact": "C23",
+    "all_other_contact_edges": "not_scheduled_for_welding_in_this_educational_plan",
+    "weld_type": null,
+    "weld_construction_standard": null,
+    "leg_or_throat_size": null,
+    "method": null,
+    "material_basis": null,
+    "strength_and_inspection_requirements": null,
+    "normative_weld_callout_release_allowed": false
+  },
+  "assembly_nominals_mm": {
+    "gabarits_reference": [
+      140,
+      90,
+      34
+    ],
+    "source_locations": {
+      "angle_origin": [
+        20,
+        15,
+        8
+      ],
+      "channel_origin": [
+        60,
+        31,
+        8
+      ]
+    }
+  },
+  "separate_specification": {
+    "document": "СПУРВ.0346",
+    "status": "required_separate_Form2_educational_no_detail_release",
+    "documentation": [
+      "СПУРВ.0346 СБ"
+    ],
+    "detail_positions": [
+      1,
+      2,
+      3
+    ],
+    "detail_drawings_included": false
+  },
+  "release_blockers": [
+    "Марки и состояние материала, сортамент, допуски, шероховатость, масса, технология, тип и катет шва, сторона сварки, контроль, нагрузка и реальное назначение не утверждены.",
+    "Деталировочные чертежи отсутствуют; нельзя выдавать состав за производственный комплект.",
+    "КОМПАС/CDW, физическая печать, производственный выпуск и инженерное утверждение не подтверждены."
+  ],
+  "source_plan_provenance": {
+    "sha256": "cd518642e2637c724e25dca449151c437d70367999b4866efc1c1c1c7645d5d8",
+    "revision": "SOURCE-PLAN-01",
+    "library_id": "libfile_63c78ce6f34c8191bd1f8b65a17c5125"
+  },
+  "profile": "civil_stand_angle_channel_two_addressed_interrupted_location_groups_explicit_nonweld_contact"
+}

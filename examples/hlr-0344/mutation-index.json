@@ -1,0 +1,78 @@
+[
+  {
+    "id": "S2_equal_volume_reverse_ends_same_web",
+    "expected": "same volume and minimum nominal value, but actual x-address shifts 70→35 and radii swapped"
+  },
+  {
+    "id": "S1_equal_volume_shift",
+    "expected": "actual arc centers and tangent end positions"
+  },
+  {
+    "id": "S2_equal_volume_y_shift",
+    "expected": "true minimum web becomes 2.3"
+  },
+  {
+    "id": "both_equal_volume_same_web_shift",
+    "expected": "same web value, different x-address"
+  },
+  {
+    "id": "S2_merge_with_S1",
+    "expected": "loss of two independent closed voids"
+  },
+  {
+    "id": "S1_wrong_R",
+    "expected": "actual radius"
+  },
+  {
+    "id": "S2_wrong_small_R",
+    "expected": "actual small-radius arc"
+  },
+  {
+    "id": "S2_wrong_large_R",
+    "expected": "actual large-radius arc and web"
+  },
+  {
+    "id": "S1_blind",
+    "expected": "bottom topology and material/void"
+  },
+  {
+    "id": "S2_blind",
+    "expected": "top topology"
+  },
+  {
+    "id": "S3_closed_bridge",
+    "expected": "outer wire no notch, top bridge falsely closes opening"
+  },
+  {
+    "id": "S3_shift_equal_volume",
+    "expected": "edge mouth/terminal address"
+  },
+  {
+    "id": "S3_wrong_radius",
+    "expected": "actual terminal arc and tangent corridor"
+  },
+  {
+    "id": "S3_blind",
+    "expected": "open notch must extend through both faces"
+  },
+  {
+    "id": "wrong_nominal_web_address",
+    "expected": "actual independent closest point x70"
+  },
+  {
+    "id": "invented_min_requirement",
+    "expected": "nominal derived dimension not functional minimum without explicit authority"
+  },
+  {
+    "id": "invented_edm_process",
+    "expected": "no process authority"
+  },
+  {
+    "id": "invented_wire_diameter",
+    "expected": "geometry cannot assign technology"
+  },
+  {
+    "id": "invented_material",
+    "expected": "material authority missing"
+  }
+]

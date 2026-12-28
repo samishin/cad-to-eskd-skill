@@ -1,0 +1,35 @@
+{
+ "schema":1,"designation":"СПУРВ.0343","revision":"01","name":"Вставка с перекрёстными ступенчатыми пазами",
+ "profile":"civil_prismatic_insert_intersecting_orthogonal_open_rectangular_grooves_single_sided_width_step_deeper_cross_floor_underside_offset_reference_planes",
+ "authority":"Собственное независимое гражданское учебное задание: вставка ручного измерительного приспособления. Номинальная геометрия, локальные учебные допуски и требования к отдельным поверхностям; без подтверждения работы, сопряжения, производства.",
+ "manufacturing_release_allowed":false,"units":"mm","model_stage":"finished_educational",
+ "coordinate_system":{"origin":"front-left-lowest body corner","x":"length right","y":"rear","z":"up"},
+ "geometry":{
+ "outer_box_xyz":[[0,132],[0,84],[0,40]],
+ "underside_relief":{"box_xyz":[[0,132],[58,84],[0,6]],"open_faces":["X0","X132","Y84","Z0"],"roof_z":6},
+ "groove_A":{"direction":"X","narrow_xyz":[[0,54],[22,34],[24,40]],"wide_xyz":[[54,132],[22,46],[24,40]],"step_x":54,"unchanged_side_y":22,"width_change_side":"+Y","through_open_faces":["X0","X132","Z40"],"floor_z":24},
+ "groove_B":{"direction":"Y","box_xyz":[[76,92],[0,84],[14,40]],"through_open_faces":["Y0","Y84","Z40"],"floor_z":14},
+ "void_relation":{"interior_groove_union":"connected","intersection_xyz":[[76,92],[22,46],[24,40]],"underside_relief_disjoint_from_top_grooves":true,"minimum_web_between_B_and_underside_mm":8}
+ },
+ "surface_authority":{
+ "A.narrow_floor":{"plane_z":24,"scope":"x0..54 y22..34","Ra_max_um":1.6,"process":null},
+ "A.wide_floor_left":{"plane_z":24,"scope":"x54..76 y22..46","Ra_max_um":1.6,"process":null},
+ "A.wide_floor_right":{"plane_z":24,"scope":"x92..132 y22..46","Ra_max_um":1.6,"process":null},
+ "B.floor":{"plane_z":14,"scope":"x76..92 y0..84","Ra_max_um":3.2,"process":null},
+ "REF_LOW":{"plane_z":0,"scope":"x0..132 y0..58","Ra_max_um":0.8,"role":"authorial educational geometric positioning reference face, no datum symbol or technological route specified","process":null},
+ "REF_HIGH":{"plane_z":6,"scope":"x0..132 y58..84","Ra_max_um":3.2,"role":"distinct authorial educational positioning reference face, not implied geometrical datum","process":null}
+ },
+ "dimension_authority":{
+ "nominals":{"L":132,"W":84,"H":40,"underside_step_y":58,"underside_height":6,"A_near_wall_y":22,"A_narrow_width":12,"A_wide_width":24,"A_step_x":54,"A_depth":16,"B_left_wall_x":76,"B_width":16,"B_depth":26},
+ "deviations_pm_mm":{"L":0.2,"W":0.2,"H":0.1,"underside_step_y":0.1,"underside_height":0.05,"A_near_wall_y":0.1,"A_narrow_width":0.05,"A_wide_width":0.1,"A_step_x":0.1,"A_depth":0.1,"B_left_wall_x":0.1,"B_width":0.05,"B_depth":0.1},
+ "other_tolerances":null
+ },
+ "section_plan":[
+ {"mark":"А-А","normal_axis":"X","coordinate":28,"observer":"+X","addresses":["A.narrow","REF_LOW","REF_HIGH"],"kind":"removed_section"},
+ {"mark":"Б-Б","normal_axis":"X","coordinate":108,"observer":"-X","addresses":["A.wide","REF_LOW","REF_HIGH"],"kind":"removed_section"},
+ {"mark":"В-В","normal_axis":"Y","coordinate":28,"observer":"+Y","addresses":["A","B","intersection","B.floor"],"kind":"full_cut"},
+ {"mark":"Г-Г","normal_axis":"X","coordinate":84,"observer":"-X","addresses":["B","B.floor","REF_LOW","REF_HIGH","minimum_web"],"kind":"full_cut"}
+ ],
+ "other_requirements":{"material":null,"mass":null,"density":null,"fits":null,"GD_and_T":null,"machining_process":null,"inspection":null,"loads":null,"remaining_Ra":null,"function_approval":null},
+ "release_blockers":["Не заданы материал, масса и плотность, назначение допусков формы, контроль и утверждение.","Радиусы инструмента/внутренних углов, фактическое сопряжение и технологичность учебных острых ступеней неизвестны.","Нужны actual CAD/PDF, промышленный нормоконтроль, проверка КОМПАС и утверждение КД."]
+}

@@ -43,7 +43,7 @@ def pdfcheck(path,s):
   for j,row in enumerate(rows):
    for i,v in enumerate(row):checktext((cols[i]+.3,ys[j]+.3,cols[i+1]-.3,ys[j+1]-.3),v)
   for box,v in [((404,340,585,347.8),'1.Осиивыступаиотверстия1совпадают.'.replace('Осии','Оси')),((404,348,585,354.5),'2.Неуказанные±0,2мм.Заусенцыудалить.'),((404,354,585,359.5),'3.Учебнаягеометрия.Недляпроизводства.')]:checktext(box,v)
-  traces={''.join(chr(c[0]) for c in tr['chars']):tr for tr in p.get_texttrace()};assert all(k in traces for k in ('⌀80','+0,01','-0,03')),'stacked deviation exact signs';up,lo=(traces[k] for k in ('+0,01','-0,03'));ux,uy=[v/U for v in up['chars'][0][2]];lx,ly=[v/U for v in lo['chars'][0][2]];assert abs(ux-lx)<.02 and abs(ly-uy-2.75)<.02 and 435<ux<436 and abs(up['size']*CAP/U-2.5)<.02 and abs(lo['size']*CAP/U-2.5)<.02,'stacked deviation baselines'
+  traces={''.join(chr(c[0]) for c in tr['chars']):tr for tr in p.get_texttrace()};assert all(k in traces for k in ('⌀80','+0,01','-0,03')),'stacked deviation exact signs';up,lo=(traces[k] for k in ('+0,01','-0,03'));ux,uy=[v/U for v in up['chars'][0][2]];lx,ly=[v/U for v in lo['chars'][0][2]];assert abs(ux-lx)<.02 and abs(ly-uy-3.95)<.02 and 435<ux<436 and abs(up['size']*CAP/U-2.5)<.02 and abs(lo['size']*CAP/U-2.5)<.02,'stacked deviation baselines'
   texts=[(''.join(chr(c[0]) for c in tr['chars']),tr['size']*CAP/U) for tr in p.get_texttrace()];dcap=next(v for t,v in texts if t=='16±0,1');scaps=[v for t,v in texts if t in ('А-А','Б-Б','А','Б','В') and v>4.5];assert len(scaps)==8 and all(abs(v/dcap-2)<.01 for v in scaps),'designation cap-height'
   thick=[];thin=[];arrows=[]
   for r in p.get_drawings():

@@ -1,0 +1,2 @@
+# civil_gauge_template_plate_three_equal_bores_flat_conical_spherical_bottoms_one_side_open_pocket
+Одна гражданская учебная плита с тремя Ø16, настоящие разные донья и одна верхняя боковая связь, остальные изолированы. geometry.read(path); check_model.check_model(path) -> solid,report; drawing.actual(str(step.resolve()),sha(step)) -> tuple f,t,a,b,c; drawing.render(step,pdf); check.verify_pdf(pdf,gs,heavy=True,contours=True). Не технология и не производство.

@@ -1,0 +1,39 @@
+{
+  "scope": "exact physical segment endpoint sets of this planar model; A/B roles given by source because their actual full cut would be geometrically identical; V/G actual full cut has rear-only geometry",
+  "step_sha256": "4b780bc948cd2796cee170cbffe76d614e76bd72b28480cf32cbacd49fd13917",
+  "rows": [
+    {
+      "id": "A",
+      "actual_section_segments": 10,
+      "actual_full_cut_segments": 10,
+      "actual_rear_only_segments": 0,
+      "section_segments_missing_in_full": 0,
+      "appearance_can_distinguish": false
+    },
+    {
+      "id": "B",
+      "actual_section_segments": 10,
+      "actual_full_cut_segments": 10,
+      "actual_rear_only_segments": 0,
+      "section_segments_missing_in_full": 0,
+      "appearance_can_distinguish": false
+    },
+    {
+      "id": "V",
+      "actual_section_segments": 8,
+      "actual_full_cut_segments": 14,
+      "actual_rear_only_segments": 6,
+      "section_segments_missing_in_full": 0,
+      "appearance_can_distinguish": true
+    },
+    {
+      "id": "G",
+      "actual_section_segments": 6,
+      "actual_full_cut_segments": 13,
+      "actual_rear_only_segments": 7,
+      "section_segments_missing_in_full": 0,
+      "appearance_can_distinguish": true
+    }
+  ],
+  "manufacturing_release_allowed": false
+}

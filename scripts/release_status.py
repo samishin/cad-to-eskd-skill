@@ -20,7 +20,9 @@ from third_wave_routes import PROFILES as THIRD_WAVE_PROFILES
 KNOWN_PROFILES.update(THIRD_WAVE_PROFILES)
 from fourth_wave_routes import PROFILES as FOURTH_WAVE_PROFILES
 KNOWN_PROFILES.update(FOURTH_WAVE_PROFILES)
-FIXED_WAVE_PROFILES={**NEW_WAVE_PROFILES,**THIRD_WAVE_PROFILES,**FOURTH_WAVE_PROFILES}
+from fifth_wave_routes import ACTIVE_PROFILES as FIFTH_WAVE_PROFILES
+KNOWN_PROFILES.update(FIFTH_WAVE_PROFILES)
+FIXED_WAVE_PROFILES={**NEW_WAVE_PROFILES,**THIRD_WAVE_PROFILES,**FOURTH_WAVE_PROFILES,**FIFTH_WAVE_PROFILES}
 COUNT_KEYS={'objects','ocr_spans','ocr_eligible','ocr_overlapping','structured_ocr_groups','arrows','yolo_rows'}
 EXTRA_COUNTS={'raw_arrow_emissions','coincident_arrow_overprints'}
 ROW_KEYS={'id','profile','step','pdf','requirements','cad_sha256','pdf_sha256','requirements_sha256','status'}
@@ -121,6 +123,9 @@ def registry_snapshot(root,registry):
             require(rq['step_sha256']==r['cad_sha256'] and rq['pdf_sha256']==r['pdf_sha256'],f'{sid}: exact fixed CAD/PDF pair differs')
             for name,h in fixed['files'].items():
                 require(digest(inside(root,name))==h,f'{sid}: exact fixed leaf asset differs: {name}')
+            if r['profile'] in FIFTH_WAVE_PROFILES:
+                for name,h in fixed.get('external_verification_files',{}).items():
+                    require(name.startswith('verification/fifth-wave-author-source/'+fixed['sid']+'/') and digest(inside(root,name))==h,f'{sid}: exact external author verification differs: {name}')
         allowed_links=linked_profiles.get(r['profile'],set())
         if 'linked_sha256' in rq or allowed_links:
             links=rq.get('linked_sha256')
@@ -396,6 +401,17 @@ def spec_screen_status(path,s):
             nom['specification-A.pdf']=links['specification-A.pdf']
             exact_document_designations[(i,'specification.pdf')]=i
             exact_document_designations[(i,'specification-A.pdf')]=sub['designation']
+        if s['rows'][i]['profile'] in FIFTH_WAVE_PROFILES:
+            fixed=FIFTH_WAVE_PROFILES[s['rows'][i]['profile']]
+            require(i=='СПУРВ.'+fixed['sid'],f'{i}: exact fifth-wave identity mismatch')
+            if fixed['linked_sha256']:
+                # Only reviewed simple separate Form2 root document. Future nested assembly
+                # needs its own explicit authority branch; never infer from filename.
+                expected_links={'specification.pdf','specification.csv','occurrences.csv'}
+                if fixed['sid']=='0348':expected_links.add('alternate-B.step')
+                require(set(fixed['linked_sha256'])==expected_links and set(links)==expected_links,f'{i}: unsupported fifth-wave specification topology')
+                require(detail['profile_requirements'].get('designation')==i,f'{i}: fifth-wave source document authority mismatch')
+                exact_document_designations[(i,'specification.pdf')]=i
         for name,h in nom.items():expected[(i,name)]=(str(Path(s['rows'][i]['pdf']).with_name(name)),h)
     seen=set()
     for q in report['sheets']:

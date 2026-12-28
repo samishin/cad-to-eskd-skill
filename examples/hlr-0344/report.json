@@ -1,0 +1,1986 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "geometry": {
+    "actual_volume_mm3": 80875.76236880249,
+    "analytic_volume_mm3": 80875.76236880259,
+    "actual_plane_faces": 13,
+    "actual_cylinders": 5,
+    "actual_arc_addresses": [
+      {
+        "slot": "S1",
+        "center_xy": [
+          18,
+          20
+        ],
+        "radius_mm": 1,
+        "sweep_deg": 180.00000000001185,
+        "analytic_sweep_deg": 180.0
+      },
+      {
+        "slot": "S1",
+        "center_xy": [
+          78,
+          20
+        ],
+        "radius_mm": 1,
+        "sweep_deg": 180.00000000001185,
+        "analytic_sweep_deg": 180.0
+      },
+      {
+        "slot": "S2",
+        "center_xy": [
+          35,
+          24.9
+        ],
+        "radius_mm": 1.3,
+        "sweep_deg": 177.70801600322213,
+        "analytic_sweep_deg": 177.70801600322278
+      },
+      {
+        "slot": "S2",
+        "center_xy": [
+          70,
+          24.9
+        ],
+        "radius_mm": 2,
+        "sweep_deg": 182.2919839968016,
+        "analytic_sweep_deg": 182.2919839967772
+      },
+      {
+        "slot": "S3",
+        "center_xy": [
+          104,
+          51
+        ],
+        "radius_mm": 1.6,
+        "sweep_deg": 180.0000000000119
+      }
+    ],
+    "actual_tangent_addresses": [
+      {
+        "slot": "S1",
+        "tangent_endpoints": [
+          [
+            18.0,
+            19.0
+          ],
+          [
+            78.0,
+            19.0
+          ]
+        ],
+        "normal": [
+          -0.0,
+          1.0,
+          0
+        ],
+        "actual_area_mm2": 600.0
+      },
+      {
+        "slot": "S1",
+        "tangent_endpoints": [
+          [
+            18.0,
+            21.0
+          ],
+          [
+            78.0,
+            21.0
+          ]
+        ],
+        "normal": [
+          -0.0,
+          -1.0,
+          0
+        ],
+        "actual_area_mm2": 600.0
+      },
+      {
+        "slot": "S2",
+        "tangent_endpoints": [
+          [
+            34.974,
+            23.6002600260052
+          ],
+          [
+            69.96,
+            22.900400040008
+          ]
+        ],
+        "normal": [
+          0.02,
+          0.999799979995999,
+          0
+        ],
+        "actual_area_mm2": 349.9299929985997
+      },
+      {
+        "slot": "S2",
+        "tangent_endpoints": [
+          [
+            34.974,
+            26.1997399739948
+          ],
+          [
+            69.96,
+            26.899599959991995
+          ]
+        ],
+        "normal": [
+          0.02,
+          -0.999799979995999,
+          0
+        ],
+        "actual_area_mm2": 349.9299929985996
+      }
+    ],
+    "actual_top_bottom_topology": [
+      {
+        "z_mm": 0,
+        "inner_wires": 2,
+        "outer_wire_edges": 8,
+        "outer_circular_edges": 1,
+        "area_mm2": 8087.57623688026
+      },
+      {
+        "z_mm": 10,
+        "inner_wires": 2,
+        "outer_wire_edges": 8,
+        "outer_circular_edges": 1,
+        "area_mm2": 8087.57623688026
+      }
+    ],
+    "actual_void_components": 3,
+    "actual_void_volumes_mm3": [
+      1231.4159265359012,
+      1244.609318695586,
+      648.2123859659512
+    ],
+    "actual_minimum_web_mm": 1.8999999999999986,
+    "actual_web_witness_pairs": [
+      [
+        [
+          70.00000000000001,
+          21.0,
+          10.0
+        ],
+        [
+          70.0,
+          22.9,
+          10.0
+        ]
+      ],
+      [
+        [
+          70.00000000000001,
+          21.0,
+          0.0
+        ],
+        [
+          70.0,
+          22.9,
+          0.0
+        ]
+      ],
+      [
+        [
+          70.00000000097306,
+          21.0,
+          9.9975
+        ],
+        [
+          70.00000000144196,
+          22.9,
+          9.9975
+        ]
+      ],
+      [
+        [
+          70.0,
+          21.0,
+          4.999999999999999
+        ],
+        [
+          70.0,
+          22.9,
+          4.999999999999999
+        ]
+      ]
+    ],
+    "actual_boundary_probes": 852,
+    "sections": [
+      {
+        "material_components": 3,
+        "actual_mm2": 640.0,
+        "analytic_mm2": 640
+      },
+      {
+        "material_components": 1,
+        "actual_mm2": 494.0,
+        "analytic_mm2": 494
+      }
+    ]
+  },
+  "pdf": {
+    "actual_HLR_contour_segments": [
+      4,
+      171,
+      272,
+      71,
+      68,
+      68,
+      34
+    ],
+    "dense_raster_witnesses": 6826,
+    "full_cut_rear_only_raster_points": [
+      332,
+      165
+    ],
+    "hatch": [
+      {
+        "counts": [
+          99,
+          1354
+        ],
+        "ratios": [
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "counts": [
+          430,
+          1053
+        ],
+        "ratios": [
+          0.0,
+          1.0
+        ]
+      }
+    ],
+    "scope": "selected dimensions/extensions, exact full cuts, three true clipped enlarged details, cut-arrow role and selected 1200dpi glyph ink",
+    "selected_auxiliary": {
+      "cells": 7,
+      "upper_mm": [
+        302.00017700195303,
+        422.00017700195303
+      ],
+      "lower_mm": [
+        444.00017700195303,
+        589.000177001953
+      ],
+      "gap_mm": 22,
+      "field26_designation": "СПУРВ.0344",
+      "rotation_deg": 180,
+      "glyph_dark_pixels": [
+        1003,
+        1350,
+        1290,
+        1381,
+        2172,
+        281,
+        1268,
+        1326,
+        1450,
+        1220
+      ]
+    },
+    "physical_view_scale_measurements": [
+      {
+        "view": "main",
+        "actual_paper_width_mm": 240.00001475016273,
+        "actual_paper_height_mm": 20.00002814398872,
+        "model_width_mm": 120.0,
+        "model_height_mm": 10.0,
+        "ratio_width": 2.000000122918023,
+        "ratio_height": 2.000002814398872
+      },
+      {
+        "view": "top",
+        "actual_paper_width_mm": 240.00001475016273,
+        "actual_paper_height_mm": 139.99991709391276,
+        "model_width_mm": 120.0,
+        "model_height_mm": 70.0,
+        "ratio_width": 2.000000122918023,
+        "ratio_height": 1.9999988156273252
+      },
+      {
+        "view": "A",
+        "actual_paper_width_mm": 139.99989556206594,
+        "actual_paper_height_mm": 20.000071207682282,
+        "model_width_mm": 70.0,
+        "model_height_mm": 10.0,
+        "ratio_width": 1.9999985080295135,
+        "ratio_height": 2.0000071207682284
+      },
+      {
+        "view": "B",
+        "actual_paper_width_mm": 139.99985249837232,
+        "actual_paper_height_mm": 20.000071207682282,
+        "model_width_mm": 70.0,
+        "model_height_mm": 10.0,
+        "ratio_width": 1.9999978928338902,
+        "ratio_height": 2.0000071207682284
+      },
+      {
+        "view": "V",
+        "actual_paper_width_mm": 127.35877439710825,
+        "actual_paper_height_mm": 36.70465020073783,
+        "model_width_mm": 25.47175562011327,
+        "model_height_mm": 7.340930935543426,
+        "ratio_width": 4.999999854605306,
+        "ratio_height": 4.999999390134666
+      },
+      {
+        "view": "G",
+        "actual_paper_width_mm": 84.93478122287326,
+        "actual_paper_height_mm": 39.49797668457029,
+        "model_width_mm": 16.986955582690214,
+        "model_height_mm": 7.8995999599922015,
+        "ratio_width": 5.000000194821383,
+        "ratio_height": 4.999997073853001
+      },
+      {
+        "view": "D",
+        "actual_paper_width_mm": 16.00022922092012,
+        "actual_paper_height_mm": 31.685447523328946,
+        "model_width_mm": 3.1999999999999886,
+        "model_height_mm": 6.33708771293081,
+        "ratio_width": 5.000071631537555,
+        "ratio_height": 5.000001413689585
+      }
+    ],
+    "cut_arrow_roles": [
+      {
+        "id": "0",
+        "role": "cut",
+        "tip_mm": [
+          230,
+          45.5
+        ],
+        "issues": [],
+        "head_mm": 5.500009494357613,
+        "angle_deg": 17.498963348474486,
+        "head_ink": {
+          "total": 3146,
+          "dark": 3146,
+          "fraction": 1.0,
+          "bands": {
+            "5:True": [
+              490,
+              490
+            ],
+            "4:True": [
+              430,
+              430
+            ],
+            "3:True": [
+              326,
+              326
+            ],
+            "2:True": [
+              222,
+              222
+            ],
+            "1:True": [
+              118,
+              118
+            ],
+            "0:True": [
+              20,
+              20
+            ],
+            "0:False": [
+              14,
+              14
+            ],
+            "1:False": [
+              106,
+              106
+            ],
+            "2:False": [
+              210,
+              210
+            ],
+            "3:False": [
+              314,
+              314
+            ],
+            "4:False": [
+              418,
+              418
+            ],
+            "5:False": [
+              478,
+              478
+            ]
+          },
+          "visible": true
+        },
+        "free_shaft_mm": 6.500012376573352,
+        "shaft_width_mm": 0.30000010927518206,
+        "shaft_ink": {
+          "total": 905,
+          "dark": 905,
+          "fraction": 1.0,
+          "bands": {
+            "18": [
+              20,
+              20
+            ],
+            "17": [
+              50,
+              50
+            ],
+            "16": [
+              50,
+              50
+            ],
+            "15": [
+              50,
+              50
+            ],
+            "14": [
+              50,
+              50
+            ],
+            "13": [
+              50,
+              50
+            ],
+            "12": [
+              50,
+              50
+            ],
+            "11": [
+              50,
+              50
+            ],
+            "10": [
+              50,
+              50
+            ],
+            "9": [
+              50,
+              50
+            ],
+            "8": [
+              45,
+              45
+            ],
+            "7": [
+              50,
+              50
+            ],
+            "6": [
+              50,
+              50
+            ],
+            "5": [
+              50,
+              50
+            ],
+            "4": [
+              50,
+              50
+            ],
+            "3": [
+              50,
+              50
+            ],
+            "2": [
+              50,
+              50
+            ],
+            "1": [
+              50,
+              50
+            ],
+            "0": [
+              40,
+              40
+            ]
+          },
+          "visible": true
+        },
+        "tick_length_mm": 10.999931504991316,
+        "tick_tip_offset_mm": 2.49999864366319,
+        "tick_ink": {
+          "total": 5852,
+          "dark": 5852,
+          "fraction": 1.0,
+          "bands": {
+            "31": [
+              38,
+              38
+            ],
+            "30": [
+              190,
+              190
+            ],
+            "29": [
+              190,
+              190
+            ],
+            "28": [
+              190,
+              190
+            ],
+            "27": [
+              190,
+              190
+            ],
+            "26": [
+              190,
+              190
+            ],
+            "25": [
+              190,
+              190
+            ],
+            "24": [
+              190,
+              190
+            ],
+            "23": [
+              171,
+              171
+            ],
+            "22": [
+              190,
+              190
+            ],
+            "21": [
+              190,
+              190
+            ],
+            "20": [
+              190,
+              190
+            ],
+            "19": [
+              190,
+              190
+            ],
+            "18": [
+              190,
+              190
+            ],
+            "17": [
+              190,
+              190
+            ],
+            "16": [
+              190,
+              190
+            ],
+            "15": [
+              190,
+              190
+            ],
+            "14": [
+              190,
+              190
+            ],
+            "13": [
+              190,
+              190
+            ],
+            "12": [
+              190,
+              190
+            ],
+            "11": [
+              171,
+              171
+            ],
+            "10": [
+              190,
+              190
+            ],
+            "9": [
+              190,
+              190
+            ],
+            "8": [
+              190,
+              190
+            ],
+            "7": [
+              190,
+              190
+            ],
+            "6": [
+              190,
+              190
+            ],
+            "5": [
+              190,
+              190
+            ],
+            "4": [
+              190,
+              190
+            ],
+            "3": [
+              190,
+              190
+            ],
+            "2": [
+              190,
+              190
+            ],
+            "1": [
+              190,
+              190
+            ],
+            "0": [
+              152,
+              152
+            ]
+          },
+          "visible": true
+        }
+      },
+      {
+        "id": "1",
+        "role": "cut",
+        "tip_mm": [
+          230,
+          85.5
+        ],
+        "issues": [],
+        "head_mm": 5.500009494357613,
+        "angle_deg": 17.499401572308507,
+        "head_ink": {
+          "total": 3149,
+          "dark": 3149,
+          "fraction": 1.0,
+          "bands": {
+            "5:True": [
+              493,
+              493
+            ],
+            "4:True": [
+              434,
+              434
+            ],
+            "3:True": [
+              330,
+              330
+            ],
+            "2:True": [
+              226,
+              226
+            ],
+            "1:True": [
+              122,
+              122
+            ],
+            "0:True": [
+              23,
+              23
+            ],
+            "0:False": [
+              12,
+              12
+            ],
+            "1:False": [
+              102,
+              102
+            ],
+            "2:False": [
+              206,
+              206
+            ],
+            "3:False": [
+              310,
+              310
+            ],
+            "4:False": [
+              415,
+              415
+            ],
+            "5:False": [
+              476,
+              476
+            ]
+          },
+          "visible": true
+        },
+        "free_shaft_mm": 6.500012376573352,
+        "shaft_width_mm": 0.30000010927518206,
+        "shaft_ink": {
+          "total": 905,
+          "dark": 905,
+          "fraction": 1.0,
+          "bands": {
+            "18": [
+              20,
+              20
+            ],
+            "17": [
+              50,
+              50
+            ],
+            "16": [
+              50,
+              50
+            ],
+            "15": [
+              50,
+              50
+            ],
+            "14": [
+              50,
+              50
+            ],
+            "13": [
+              50,
+              50
+            ],
+            "12": [
+              50,
+              50
+            ],
+            "11": [
+              50,
+              50
+            ],
+            "10": [
+              50,
+              50
+            ],
+            "9": [
+              50,
+              50
+            ],
+            "8": [
+              45,
+              45
+            ],
+            "7": [
+              50,
+              50
+            ],
+            "6": [
+              50,
+              50
+            ],
+            "5": [
+              50,
+              50
+            ],
+            "4": [
+              50,
+              50
+            ],
+            "3": [
+              50,
+              50
+            ],
+            "2": [
+              50,
+              50
+            ],
+            "1": [
+              50,
+              50
+            ],
+            "0": [
+              40,
+              40
+            ]
+          },
+          "visible": true
+        },
+        "tick_length_mm": 10.999974568684891,
+        "tick_tip_offset_mm": 2.499855211046011,
+        "tick_ink": {
+          "total": 5871,
+          "dark": 5871,
+          "fraction": 1.0,
+          "bands": {
+            "0": [
+              171,
+              171
+            ],
+            "1": [
+              190,
+              190
+            ],
+            "2": [
+              190,
+              190
+            ],
+            "3": [
+              171,
+              171
+            ],
+            "4": [
+              190,
+              190
+            ],
+            "5": [
+              190,
+              190
+            ],
+            "6": [
+              190,
+              190
+            ],
+            "7": [
+              190,
+              190
+            ],
+            "8": [
+              190,
+              190
+            ],
+            "9": [
+              190,
+              190
+            ],
+            "10": [
+              190,
+              190
+            ],
+            "11": [
+              190,
+              190
+            ],
+            "12": [
+              190,
+              190
+            ],
+            "13": [
+              190,
+              190
+            ],
+            "14": [
+              190,
+              190
+            ],
+            "15": [
+              190,
+              190
+            ],
+            "16": [
+              171,
+              171
+            ],
+            "17": [
+              190,
+              190
+            ],
+            "18": [
+              190,
+              190
+            ],
+            "19": [
+              190,
+              190
+            ],
+            "20": [
+              190,
+              190
+            ],
+            "21": [
+              190,
+              190
+            ],
+            "22": [
+              190,
+              190
+            ],
+            "23": [
+              190,
+              190
+            ],
+            "24": [
+              190,
+              190
+            ],
+            "25": [
+              190,
+              190
+            ],
+            "26": [
+              190,
+              190
+            ],
+            "27": [
+              190,
+              190
+            ],
+            "28": [
+              171,
+              171
+            ],
+            "29": [
+              190,
+              190
+            ],
+            "30": [
+              190,
+              190
+            ],
+            "31": [
+              57,
+              57
+            ]
+          },
+          "visible": true
+        }
+      },
+      {
+        "id": "2",
+        "role": "cut",
+        "tip_mm": [
+          298,
+          45.5
+        ],
+        "issues": [],
+        "head_mm": 5.499981350368955,
+        "angle_deg": 17.499051506913784,
+        "head_ink": {
+          "total": 3146,
+          "dark": 3146,
+          "fraction": 1.0,
+          "bands": {
+            "5:False": [
+              490,
+              490
+            ],
+            "4:False": [
+              430,
+              430
+            ],
+            "3:False": [
+              326,
+              326
+            ],
+            "2:False": [
+              222,
+              222
+            ],
+            "1:False": [
+              118,
+              118
+            ],
+            "0:False": [
+              20,
+              20
+            ],
+            "5:True": [
+              478,
+              478
+            ],
+            "4:True": [
+              418,
+              418
+            ],
+            "3:True": [
+              314,
+              314
+            ],
+            "2:True": [
+              210,
+              210
+            ],
+            "1:True": [
+              106,
+              106
+            ],
+            "0:True": [
+              14,
+              14
+            ]
+          },
+          "visible": true
+        },
+        "free_shaft_mm": 6.500012376573352,
+        "shaft_width_mm": 0.30000010927518206,
+        "shaft_ink": {
+          "total": 905,
+          "dark": 905,
+          "fraction": 1.0,
+          "bands": {
+            "0": [
+              40,
+              40
+            ],
+            "1": [
+              50,
+              50
+            ],
+            "2": [
+              50,
+              50
+            ],
+            "3": [
+              50,
+              50
+            ],
+            "4": [
+              50,
+              50
+            ],
+            "5": [
+              50,
+              50
+            ],
+            "6": [
+              50,
+              50
+            ],
+            "7": [
+              45,
+              45
+            ],
+            "8": [
+              50,
+              50
+            ],
+            "9": [
+              50,
+              50
+            ],
+            "10": [
+              50,
+              50
+            ],
+            "11": [
+              50,
+              50
+            ],
+            "12": [
+              50,
+              50
+            ],
+            "13": [
+              50,
+              50
+            ],
+            "14": [
+              50,
+              50
+            ],
+            "15": [
+              50,
+              50
+            ],
+            "16": [
+              50,
+              50
+            ],
+            "17": [
+              50,
+              50
+            ],
+            "18": [
+              20,
+              20
+            ]
+          },
+          "visible": true
+        },
+        "tick_length_mm": 10.999931504991316,
+        "tick_tip_offset_mm": 2.49999864366319,
+        "tick_ink": {
+          "total": 5852,
+          "dark": 5852,
+          "fraction": 1.0,
+          "bands": {
+            "31": [
+              38,
+              38
+            ],
+            "30": [
+              190,
+              190
+            ],
+            "29": [
+              190,
+              190
+            ],
+            "28": [
+              190,
+              190
+            ],
+            "27": [
+              190,
+              190
+            ],
+            "26": [
+              190,
+              190
+            ],
+            "25": [
+              190,
+              190
+            ],
+            "24": [
+              190,
+              190
+            ],
+            "23": [
+              171,
+              171
+            ],
+            "22": [
+              190,
+              190
+            ],
+            "21": [
+              190,
+              190
+            ],
+            "20": [
+              190,
+              190
+            ],
+            "19": [
+              190,
+              190
+            ],
+            "18": [
+              190,
+              190
+            ],
+            "17": [
+              190,
+              190
+            ],
+            "16": [
+              190,
+              190
+            ],
+            "15": [
+              190,
+              190
+            ],
+            "14": [
+              190,
+              190
+            ],
+            "13": [
+              190,
+              190
+            ],
+            "12": [
+              190,
+              190
+            ],
+            "11": [
+              171,
+              171
+            ],
+            "10": [
+              190,
+              190
+            ],
+            "9": [
+              190,
+              190
+            ],
+            "8": [
+              190,
+              190
+            ],
+            "7": [
+              190,
+              190
+            ],
+            "6": [
+              190,
+              190
+            ],
+            "5": [
+              190,
+              190
+            ],
+            "4": [
+              190,
+              190
+            ],
+            "3": [
+              190,
+              190
+            ],
+            "2": [
+              190,
+              190
+            ],
+            "1": [
+              190,
+              190
+            ],
+            "0": [
+              152,
+              152
+            ]
+          },
+          "visible": true
+        }
+      },
+      {
+        "id": "3",
+        "role": "cut",
+        "tip_mm": [
+          298,
+          85.5
+        ],
+        "issues": [],
+        "head_mm": 5.499981350368955,
+        "angle_deg": 17.499489732886396,
+        "head_ink": {
+          "total": 3146,
+          "dark": 3146,
+          "fraction": 1.0,
+          "bands": {
+            "5:False": [
+              493,
+              493
+            ],
+            "4:False": [
+              434,
+              434
+            ],
+            "3:False": [
+              330,
+              330
+            ],
+            "2:False": [
+              226,
+              226
+            ],
+            "1:False": [
+              122,
+              122
+            ],
+            "0:False": [
+              23,
+              23
+            ],
+            "5:True": [
+              474,
+              474
+            ],
+            "4:True": [
+              414,
+              414
+            ],
+            "3:True": [
+              310,
+              310
+            ],
+            "2:True": [
+              206,
+              206
+            ],
+            "1:True": [
+              102,
+              102
+            ],
+            "0:True": [
+              12,
+              12
+            ]
+          },
+          "visible": true
+        },
+        "free_shaft_mm": 6.500012376573352,
+        "shaft_width_mm": 0.30000010927518206,
+        "shaft_ink": {
+          "total": 905,
+          "dark": 905,
+          "fraction": 1.0,
+          "bands": {
+            "0": [
+              40,
+              40
+            ],
+            "1": [
+              50,
+              50
+            ],
+            "2": [
+              50,
+              50
+            ],
+            "3": [
+              50,
+              50
+            ],
+            "4": [
+              50,
+              50
+            ],
+            "5": [
+              50,
+              50
+            ],
+            "6": [
+              50,
+              50
+            ],
+            "7": [
+              45,
+              45
+            ],
+            "8": [
+              50,
+              50
+            ],
+            "9": [
+              50,
+              50
+            ],
+            "10": [
+              50,
+              50
+            ],
+            "11": [
+              50,
+              50
+            ],
+            "12": [
+              50,
+              50
+            ],
+            "13": [
+              50,
+              50
+            ],
+            "14": [
+              50,
+              50
+            ],
+            "15": [
+              50,
+              50
+            ],
+            "16": [
+              50,
+              50
+            ],
+            "17": [
+              50,
+              50
+            ],
+            "18": [
+              20,
+              20
+            ]
+          },
+          "visible": true
+        },
+        "tick_length_mm": 10.999974568684891,
+        "tick_tip_offset_mm": 2.499855211046011,
+        "tick_ink": {
+          "total": 5871,
+          "dark": 5871,
+          "fraction": 1.0,
+          "bands": {
+            "0": [
+              171,
+              171
+            ],
+            "1": [
+              190,
+              190
+            ],
+            "2": [
+              190,
+              190
+            ],
+            "3": [
+              171,
+              171
+            ],
+            "4": [
+              190,
+              190
+            ],
+            "5": [
+              190,
+              190
+            ],
+            "6": [
+              190,
+              190
+            ],
+            "7": [
+              190,
+              190
+            ],
+            "8": [
+              190,
+              190
+            ],
+            "9": [
+              190,
+              190
+            ],
+            "10": [
+              190,
+              190
+            ],
+            "11": [
+              190,
+              190
+            ],
+            "12": [
+              190,
+              190
+            ],
+            "13": [
+              190,
+              190
+            ],
+            "14": [
+              190,
+              190
+            ],
+            "15": [
+              190,
+              190
+            ],
+            "16": [
+              171,
+              171
+            ],
+            "17": [
+              190,
+              190
+            ],
+            "18": [
+              190,
+              190
+            ],
+            "19": [
+              190,
+              190
+            ],
+            "20": [
+              190,
+              190
+            ],
+            "21": [
+              190,
+              190
+            ],
+            "22": [
+              190,
+              190
+            ],
+            "23": [
+              190,
+              190
+            ],
+            "24": [
+              190,
+              190
+            ],
+            "25": [
+              190,
+              190
+            ],
+            "26": [
+              190,
+              190
+            ],
+            "27": [
+              190,
+              190
+            ],
+            "28": [
+              171,
+              171
+            ],
+            "29": [
+              190,
+              190
+            ],
+            "30": [
+              190,
+              190
+            ],
+            "31": [
+              57,
+              57
+            ]
+          },
+          "visible": true
+        }
+      }
+    ],
+    "actual_detail_sources": [
+      {
+        "label": "В",
+        "actual_center_mm": [
+          143.0,
+          255.0
+        ],
+        "radius_paper_mm": 32,
+        "model_selection_radius_mm": 16
+      },
+      {
+        "label": "Г",
+        "actual_center_mm": [
+          238,
+          255.0
+        ],
+        "radius_paper_mm": 24,
+        "model_selection_radius_mm": 12
+      },
+      {
+        "label": "Д",
+        "actual_center_mm": [
+          298,
+          198
+        ],
+        "radius_paper_mm": 10,
+        "model_selection_radius_mm": 5
+      }
+    ],
+    "actual_1200dpi_glyph_ink": [
+      {
+        "text": "120",
+        "dark_pixels": 11250,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "10",
+        "dark_pixels": 6942,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "70",
+        "dark_pixels": 6912,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "18",
+        "dark_pixels": 8328,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "60",
+        "dark_pixels": 9109,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "35",
+        "dark_pixels": 7982,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "35",
+        "dark_pixels": 7982,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "20",
+        "dark_pixels": 8275,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "24,9",
+        "dark_pixels": 12895,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "104",
+        "dark_pixels": 12057,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "51",
+        "dark_pixels": 6494,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "1,9*",
+        "dark_pixels": 11267,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "R1 (2 места)",
+        "dark_pixels": 34631,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "R1,3",
+        "dark_pixels": 12848,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "R2",
+        "dark_pixels": 9177,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "R1,6",
+        "dark_pixels": 14436,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "А",
+        "dark_pixels": 21513,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "А",
+        "dark_pixels": 21524,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "Б",
+        "dark_pixels": 22074,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "Б",
+        "dark_pixels": 21824,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "А-А",
+        "dark_pixels": 47873,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "Б-Б",
+        "dark_pixels": 49784,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "В",
+        "dark_pixels": 12620,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "Г",
+        "dark_pixels": 5093,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "Д",
+        "dark_pixels": 14236,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "В",
+        "dark_pixels": 24687,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "(5:1)",
+        "dark_pixels": 11959,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "Г",
+        "dark_pixels": 9945,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "(5:1)",
+        "dark_pixels": 11951,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "Д",
+        "dark_pixels": 27962,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "(5:1)",
+        "dark_pixels": 11926,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "1. Прямые участки окон — общие внешние",
+        "dark_pixels": 129702,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "   касательные к торцевым дугам.",
+        "dark_pixels": 103561,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "2. * Размер для справок.",
+        "dark_pixels": 76232,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "3. Материал, допуски, шероховатость,",
+        "dark_pixels": 122275,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "   контроль и технология не заданы.",
+        "dark_pixels": 107788,
+        "actual_missing_pixels": 0
+      },
+      {
+        "text": "4. Учебная геометрия; не для производства.",
+        "dark_pixels": 142203,
+        "actual_missing_pixels": 0
+      }
+    ],
+    "deviation_stack_status": "not_applicable_no_source_deviations",
+    "glyph_screen": {
+      "pdf_sha256": "062df1938b1ca42dcf52904aaed1b6282ce0b2711c323186395c535fa5f6dea9",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 66,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    }
+  },
+  "equal_volume_address_negatives": [
+    {
+      "mutation": "S2_equal_volume_reverse_ends_same_web",
+      "volume_delta_mm3": -4.3655745685100555e-11
+    },
+    {
+      "mutation": "S1_equal_volume_shift",
+      "volume_delta_mm3": -1.4551915228366852e-11
+    },
+    {
+      "mutation": "S2_equal_volume_y_shift",
+      "volume_delta_mm3": 0.0
+    },
+    {
+      "mutation": "both_equal_volume_same_web_shift",
+      "volume_delta_mm3": 0.0
+    },
+    {
+      "mutation": "S3_shift_equal_volume",
+      "volume_delta_mm3": 0.0
+    }
+  ],
+  "negative_rejections": [
+    [
+      "mask_outer_contour",
+      "actual dense contour raster"
+    ],
+    [
+      "mask_web_glyph",
+      "('actual embedded glyph ink missing', '1,9*')"
+    ],
+    [
+      "mask_S2_R2_glyph",
+      "('actual embedded glyph ink missing', 'R2')"
+    ],
+    [
+      "mask_cut_head",
+      "('actual addressed role cut arrow', ['HEAD_INK_OCCLUDED'])"
+    ],
+    [
+      "mask_detail_S1_contour",
+      "actual dense contour raster"
+    ],
+    [
+      "S2_equal_volume_reverse_ends_same_web",
+      "actual arc radius/center/sweep/height"
+    ],
+    [
+      "S1_equal_volume_shift",
+      "actual arc radius/center/sweep/height"
+    ],
+    [
+      "S2_equal_volume_y_shift",
+      "actual arc radius/center/sweep/height"
+    ],
+    [
+      "both_equal_volume_same_web_shift",
+      "actual arc radius/center/sweep/height"
+    ],
+    [
+      "S2_merge_with_S1",
+      "independent exact material volume"
+    ],
+    [
+      "S1_wrong_R",
+      "independent exact material volume"
+    ],
+    [
+      "S2_wrong_small_R",
+      "independent exact material volume"
+    ],
+    [
+      "S2_wrong_large_R",
+      "independent exact material volume"
+    ],
+    [
+      "S1_blind",
+      "independent exact material volume"
+    ],
+    [
+      "S2_blind",
+      "independent exact material volume"
+    ],
+    [
+      "S3_closed_bridge",
+      "independent exact material volume"
+    ],
+    [
+      "S3_shift_equal_volume",
+      "actual open cut terminal cylinder"
+    ],
+    [
+      "S3_wrong_radius",
+      "independent exact material volume"
+    ],
+    [
+      "S3_blind",
+      "independent exact material volume"
+    ],
+    [
+      "swap_cut",
+      "actual addressed HLR/full-cut/detail contour"
+    ],
+    [
+      "removed_A",
+      "actual addressed HLR/full-cut/detail contour"
+    ],
+    [
+      "removed_B",
+      "actual addressed HLR/full-cut/detail contour"
+    ],
+    [
+      "missing_hatch",
+      "('physical hatch material/void', 0, [99, 1354], [np.float64(0.0), np.float64(0.0)])"
+    ],
+    [
+      "wrong_detail_scale_geometry",
+      "actual addressed HLR/full-cut/detail contour"
+    ],
+    [
+      "wrong_detail_scale_label",
+      "actual detail caption and 5:1 scale"
+    ],
+    [
+      "wrong_caption",
+      "('addressed text', 'Б-Б', 750, 67)"
+    ],
+    [
+      "reverse_cut",
+      "('actual addressed role cut arrow', ['HEAD_DIRECTION_OR_SYMMETRY'])"
+    ],
+    [
+      "old_cut_arrow",
+      "('actual addressed role cut arrow', ['REVIEW_CUT_ARROW_STYLE'])"
+    ],
+    [
+      "wrong_L",
+      "('addressed text', '120', 210, 23.4)"
+    ],
+    [
+      "wrong_H",
+      "('addressed text', '10', 65.2, 65)"
+    ],
+    [
+      "wrong_W",
+      "('addressed text', '70', 34.2, 230)"
+    ],
+    [
+      "wrong_S1_X",
+      "('addressed text', '18', 108, 318.4)"
+    ],
+    [
+      "wrong_S1_spacing",
+      "('addressed text', '60', 186, 318.4)"
+    ],
+    [
+      "wrong_S2_X",
+      "('addressed text', '35', 125, 340.4)"
+    ],
+    [
+      "wrong_S2_spacing",
+      "('addressed text', '35', 195, 340.4)"
+    ],
+    [
+      "wrong_S1_Y",
+      "('addressed text', '20', 54.2, 280)"
+    ],
+    [
+      "wrong_S2_Y",
+      "('addressed text', '24,9', 44.2, 275.1)"
+    ],
+    [
+      "wrong_S3_X",
+      "('addressed text', '104', 194, 138.4)"
+    ],
+    [
+      "wrong_S3_Y",
+      "('addressed text', '51', 348.2, 249)"
+    ],
+    [
+      "missing_source_circle",
+      "actual addressed source detail circle"
+    ],
+    [
+      "missing_detail",
+      "actual addressed HLR/full-cut/detail contour"
+    ],
+    [
+      "wrong_detail_label",
+      "actual detail caption and 5:1 scale"
+    ],
+    [
+      "wrong_S1_R",
+      "('addressed text', 'R1 (2 места)', 93.5, 441.0)"
+    ],
+    [
+      "swap_S2_radii",
+      "('addressed text', 'R1,3', 189.14034995499685, 395.64034995499685)"
+    ],
+    [
+      "wrong_S3_R",
+      "('addressed text', 'R1,6', 634.6274169979696, 451.12741699796953)"
+    ],
+    [
+      "wrong_web",
+      "('addressed text', '1,9*', 401.2, 432.75)"
+    ],
+    [
+      "invent_process",
+      "('precise nominal/reference/unknown status', '   контроль и технология не заданы.')"
+    ],
+    [
+      "wrong_nominal_web_address",
+      "immutable source authority; no process/material/functional minimum inference"
+    ],
+    [
+      "invented_min_requirement",
+      "immutable source authority; no process/material/functional minimum inference"
+    ],
+    [
+      "invented_edm_process",
+      "immutable source authority; no process/material/functional minimum inference"
+    ],
+    [
+      "invented_wire_diameter",
+      "immutable source authority; no process/material/functional minimum inference"
+    ],
+    [
+      "invented_material",
+      "immutable source authority; no process/material/functional minimum inference"
+    ]
+  ],
+  "pdf_byte_exact_repeat": true,
+  "sha256": {
+    "SPURV-0344.step": "23633dad2c3ee9c18c339755411b04421b454c8099fddd64416f8796adf921b8",
+    "SPURV-0344.pdf": "062df1938b1ca42dcf52904aaed1b6282ce0b2711c323186395c535fa5f6dea9",
+    "requirements.json": "7dabbae5cb9ab7cad5f42c8a792cf4f18a418acd6c2c0f5130ddaba29ad3ab4a"
+  }
+}

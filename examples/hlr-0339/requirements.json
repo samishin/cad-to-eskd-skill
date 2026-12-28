@@ -1,0 +1,12 @@
+{
+ "designation":"СПУРВ.0339","revision":"01","name":"Палец конический",
+ "profile":"civil_study_conical_pin_eccentric_end_blind_bore_partial_transverse_flat_off_cone",
+ "source":"Собственная гражданская учебная номинальная геометрия пальца, не стандартизованный конус и не назначение сопряжения. Все отклонения и Ra ниже только собственные учебные требования для проверки чертежа; не производственная КД.",
+ "coordinate_system":{"origin":"center of lower head end","Z":"axial up","X":"right on principal/end view","Y":"away from observer of principal view"},
+ "outside":{"head_diameter_mm":36,"head_z_mm":[0,12],"true_cone_diameters_mm":[28,18],"true_cone_z_mm":[12,52],"upper_cylinder_diameter_mm":18,"upper_cylinder_z_mm":[52,76],"cone_classification":null,"cone_taper_derived_only":"(28-18)/40 = 1:4"},
+ "flat":{"address":"П","plane_y_mm":-14,"axial_interval_z_mm":[2,10],"only_on_head":true,"single_flat":true},
+ "hole":{"address":"О","opening_z_mm":76,"center_xy_mm":[2,0],"diameter_mm":7,"blind_depth_mm":16,"flat_normal_floor_z_mm":60,"through":false},
+ "sections":[{"designation":"А","axis":"Y","coordinate_mm":0,"observer":-1},{"designation":"Б","axis":"X","coordinate_mm":0,"observer":1}],
+ "authorial_training_requirements":{"overall_deviation_mm":0.2,"cone_diameter_deviation_mm":0.1,"head_diameter_deviation_mm":0.1,"axial_specific_deviation_mm":0.1,"flat_offset_deviation_mm":0.1,"flat_axial_deviation_mm":0.1,"hole_center_offset_deviation_mm":0.1,"hole_diameter_upper_mm":0.1,"hole_diameter_lower_mm":-0.05,"hole_depth_deviation_mm":0.1,"roughness":[{"surface":"true cone only","Ra_um":1.6,"process":null},{"surface":"hole O cylindrical wall only","Ra_um":3.2,"process":null}],"remaining_surfaces":"not normalized in educational scenario","general_tolerance":null,"material":null,"fits":null,"hardness":null,"coating":null,"technology":null,"loads":null,"function":null},
+ "manufacturing_release_allowed":false
+}

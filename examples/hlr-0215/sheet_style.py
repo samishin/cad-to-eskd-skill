@@ -51,7 +51,7 @@ class S(Base):
             start=-(tw+dw+1*U)/2
             self.c.drawString(start,0,t)
             self.c.setFont("Drawing",small)
-            self.c.drawString(start+tw+0.6*U,2.1*U,dev[0])
+            self.c.drawString(start+tw+0.6*U,3.3*U,dev[0])
             self.c.drawString(start+tw+0.6*U,-0.65*U,dev[1])
         else:self.c.drawCentredString(0,0,t)
         if box:

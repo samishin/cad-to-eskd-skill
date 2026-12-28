@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0347",
+  "name": "Крышка декоративная с продольным ребром",
+  "revision": "01",
+  "authority": {
+    "type": "authorial_synthetic_formed_geometry_only",
+    "status": "proposed_source_only_not_model_verified",
+    "scope": "Гражданская учебная геометрия открытой крышки условной интерьерной оснастки. Не авиационная или автомобильная сертифицированная деталь и не расчет формования."
+  },
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "normal_thickness_nominal": 2,
+    "geometry_definition": "Exact regular parallel offsets of an authorial midsurface by ±1mm along its unit normal, with only true normal boundary closure. CAD implementation must prove no self-intersections and valid single solid.",
+    "base_midsurface": {"x":[0,150],"y":[0,90],"z":0},
+    "open_edge_flanges": [
+      {"id":"F_LEFT","edge":"y=0","x":[0,150],"outward_direction":"-Y","bend_axis":"X","mid_radius":4,"bend_angle_deg":90,"mid_arc_center_yz":[0,-4],"mid_start_yz":[0,0],"mid_tangent_end_yz":[-4,-4],"straight_from_tangent":12,"mid_free_edge_yz":[-4,-16],"inner_radius":3,"outer_radius":5},
+      {"id":"F_RIGHT","edge":"y=90","x":[0,150],"outward_direction":"+Y","bend_axis":"X","mid_radius":6,"bend_angle_deg":90,"mid_arc_center_yz":[90,-6],"mid_start_yz":[90,0],"mid_tangent_end_yz":[96,-6],"straight_from_tangent":20,"mid_free_edge_yz":[96,-26],"inner_radius":5,"outer_radius":7}
+    ],
+    "longitudinal_raised_closed_end_rib": {
+      "id":"R1",
+      "center_segment_xy":[[40,45],[110,45]],
+      "center_segment_length":70,
+      "radial_coordinate":"d = Euclidean distance in XY to nearest point on center segment",
+      "crown_radius":5,
+      "blend_mid_radius":3,
+      "crown_height_above_base_mid":6,
+      "outer_footprint_radius":11,
+      "mid_footprint_xy":[29,121,34,56],
+      "mid_surface_pieces":[
+        {"domain":"d<=5","type":"plane","z":6},
+        {"domain":"5<d<=8","type":"circular_arc_revolved_at_ends_and_extruded_along_center_segment","z":"3+sqrt(9-(d-5)^2)"},
+        {"domain":"8<d<11","type":"opposite_circular_arc_revolved_at_ends_and_extruded_along_center_segment","z":"3-sqrt(9-(d-11)^2)"},
+        {"domain":"d>=11 within base","type":"plane","z":0}
+      ],
+      "tangent_constraints":"Horizontal at d=5 and d=11, matching vertical tangents at d=8; planar, cylindrical and toroidal analytic patches. Endcaps are real 180-degree revolutions about endpoint vertical axes, not sweep truncation or cutthrough.",
+      "physical_cross_section_pair_radii": [2,4],
+      "feature_is_opening": false,
+      "feature_is_added_boss": false
+    },
+    "section_loci":[
+      {"id":"A-A","plane":"x=20","expectation":"base and both asymmetric open flanges, no rib in section"},
+      {"id":"Б-Б","plane":"x=75","expectation":"base, both flanges, raised crown and two opposed tangent transition pairs"},
+      {"id":"В-В","plane":"y=45","expectation":"actual longitudinal central cut revealing both smoothly closed rib ends and finite length"},
+      {"id":"optional_G-G","plane":"x=115","expectation":"endcap region, optional if detail needed after physical layout review"}
+    ]
+  },
+  "analytic_expected": {
+    "footprint_area_mm2":1920.132711084365,
+    "crown_area_mm2":778.5398163397448,
+    "rib_patch_midsurface_area_mm2":2571.7497420997474,
+    "flanges_midsurface_area_mm2":7156.194490192345,
+    "total_midsurface_area_mm2":21307.81152120773,
+    "ideal_normal_offset_solid_volume_mm3":42615.62304241546,
+    "volume_condition":"Candidate under exact regular ±1 offsets with normal side closure; zero integrated Gaussian curvature of the smooth compact rib bump with planar outer boundary, cylindrical flanges K=0. Not measured on CAD. Independently validate model and the area/normal-thickness integrals after actual build; volume alone is insufficient.",
+    "expected_valid_solid_count":1,
+    "expected_open_through_holes":0
+  },
+  "unverified_material_process_fields": {
+    "material":null,"stock_form":null,"tolerances":null,"surface_texture":null,"mass":null,"bend_allowance":null,"K_factor":null,"springback":null,"flat_pattern":null,"forming_method":null,"strain_distribution":null
+  },
+  "release_blockers":[
+    "STEP, PDF and tests absent; proposed analytical geometry only; normal-offset constructability not verified.",
+    "No assumed neutral layer, blank size, bend allowance, K-factor, forming/embossing tooling, strain, thinning, process sequence or manufacturing approval.",
+    "Actual material, tolerances, roughness, mass, loads and end-use design not established; no aviation/vehicle/cabin/furniture functional certification.",
+    "Drawing edition, actual view/section assessment, physical glyph/line checks, native KOMPAS/CDW and engineering approval require independent verification."
+  ]
+}

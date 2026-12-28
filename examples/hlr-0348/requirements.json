@@ -1,0 +1,376 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0348",
+  "drawing_designation": "СПУРВ.0348 СБ",
+  "name": "Упор переставной учебный",
+  "revision": "01",
+  "authority": {
+    "type": "authorial_synthetic_nominal_discrete_assembly_states",
+    "status": "authorial_educational_geometry_and_requirements",
+    "scope": "Гражданская учебная статическая сборка измерительной оснастки. Два явно заданных конечных состояния перестановки одного и того же съемного упора; не доказательство траектории движения, кинематики, фиксации, нагрузки или работоспособности."
+  },
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "definitions": [
+    {
+      "position": 1,
+      "id": "D1_BASE",
+      "designation": "СПУРВ.0348.001",
+      "name": "Плита с двумя установочными местами",
+      "quantity": 1,
+      "occurrences": [
+        "O1_BASE"
+      ],
+      "geometry": {
+        "box_min": [
+          0,
+          0,
+          0
+        ],
+        "box_max": [
+          160,
+          70,
+          10
+        ],
+        "station_features": [
+          {
+            "station": "A",
+            "key_pocket_min": [
+              32,
+              26,
+              6
+            ],
+            "key_pocket_max": [
+              40,
+              32,
+              10
+            ],
+            "round_through_bore_center_xy": [
+              50,
+              43
+            ],
+            "bore_radius": 4,
+            "bore_z": [
+              0,
+              10
+            ]
+          },
+          {
+            "station": "B",
+            "key_pocket_min": [
+              102,
+              26,
+              6
+            ],
+            "key_pocket_max": [
+              110,
+              32,
+              10
+            ],
+            "round_through_bore_center_xy": [
+              120,
+              43
+            ],
+            "bore_radius": 4,
+            "bore_z": [
+              0,
+              10
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "position": 2,
+      "id": "D2_STOP",
+      "designation": "СПУРВ.0348.002",
+      "name": "Упор с интегральным установочным выступом",
+      "quantity": 1,
+      "occurrences": [
+        "O2_STOP"
+      ],
+      "geometry": {
+        "local_box_union": [
+          {
+            "min": [
+              0,
+              0,
+              0
+            ],
+            "max": [
+              42,
+              34,
+              12
+            ]
+          },
+          {
+            "min": [
+              35,
+              0,
+              12
+            ],
+            "max": [
+              42,
+              34,
+              32
+            ]
+          },
+          {
+            "min": [
+              8,
+              8,
+              -4
+            ],
+            "max": [
+              16,
+              14,
+              0
+            ]
+          }
+        ],
+        "local_round_through_bore_center_xy": [
+          26,
+          25
+        ],
+        "radius": 4,
+        "z": [
+          0,
+          12
+        ]
+      }
+    },
+    {
+      "position": 3,
+      "id": "D3_PIN",
+      "designation": "СПУРВ.0348.003",
+      "name": "Палец со ступенью",
+      "quantity": 1,
+      "occurrences": [
+        "O3_PIN"
+      ],
+      "geometry": {
+        "local_axis": [
+          0,
+          0,
+          1
+        ],
+        "shank_radius": 4,
+        "shank_z": [
+          0,
+          22
+        ],
+        "head_radius": 7,
+        "head_z": [
+          22,
+          25
+        ]
+      }
+    }
+  ],
+  "state_contract": {
+    "actual_export_state": "A",
+    "alternate_state": "B",
+    "rotation_matrix_identity": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "transforms_world_mm": {
+      "A": {
+        "O1_BASE": [
+          0,
+          0,
+          0
+        ],
+        "O2_STOP": [
+          24,
+          18,
+          10
+        ],
+        "O3_PIN": [
+          50,
+          43,
+          0
+        ]
+      },
+      "B": {
+        "O1_BASE": [
+          0,
+          0,
+          0
+        ],
+        "O2_STOP": [
+          94,
+          18,
+          10
+        ],
+        "O3_PIN": [
+          120,
+          43,
+          0
+        ]
+      }
+    },
+    "state_delta": {
+      "O1_BASE": [
+        0,
+        0,
+        0
+      ],
+      "O2_STOP": [
+        70,
+        0,
+        0
+      ],
+      "O3_PIN": [
+        70,
+        0,
+        0
+      ]
+    },
+    "unchanged_occurrence_ids": true,
+    "alternate_adds_definitions_or_instances": false,
+    "actual_registry_step_contains_only_state_A": true,
+    "alternate_independent_transform_validation_required": true,
+    "trajectory_or_move_under_load_authority": null
+  },
+  "expected_analytic_observations": {
+    "volume_mm3": {
+      "D1_BASE": 110610.69035085126,
+      "D2_STOP": 21484.814210510758,
+      "D3_PIN": 1567.6547341413068
+    },
+    "part_definition_count": 3,
+    "occurrence_count_per_state": 3,
+    "volume_overlap_mm3_for_each_pair": 0,
+    "contact_schedule_each_state": [
+      {
+        "parts": [
+          "O1_BASE",
+          "O2_STOP"
+        ],
+        "contact_regions": [
+          {
+            "role": "planar_seating",
+            "z": 10,
+            "area_mm2": 1329.7345175425633
+          },
+          {
+            "role": "key_bottom",
+            "z": 6,
+            "area_mm2": 48
+          },
+          {
+            "role": "key_side_faces",
+            "total_area_mm2": 112
+          }
+        ]
+      },
+      {
+        "parts": [
+          "O1_BASE",
+          "O3_PIN"
+        ],
+        "contact_regions": [
+          {
+            "role": "ideal_coaxial_cylindrical",
+            "z": [
+              0,
+              10
+            ],
+            "area_mm2": 251.32741228718345
+          }
+        ]
+      },
+      {
+        "parts": [
+          "O2_STOP",
+          "O3_PIN"
+        ],
+        "contact_regions": [
+          {
+            "role": "ideal_coaxial_cylindrical",
+            "z": [
+              10,
+              22
+            ],
+            "area_mm2": 301.59289474462014
+          },
+          {
+            "role": "annular_head_seat",
+            "z": 22,
+            "area_mm2": 103.67255756846318
+          }
+        ]
+      }
+    ],
+    "precision_and_fit": "Ideal synthetic zero nominal gap, not an actual fit, interference, assembly sequence or proof of removability. Require explicit real engineering clearance and tolerances before production.",
+    "vacant_station": "Key pocket and circular bore of alternate station entirely unoccupied by actual A state; actual occupied station A features are addressed separately."
+  },
+  "source_assembly_nominals_mm": {
+    "reference_gabarits_at_either_state": [
+      160,
+      70,
+      42
+    ],
+    "station_origins_x": [
+      24,
+      94
+    ],
+    "station_separation": 70,
+    "station_y": 18,
+    "stop_face_x_world": {
+      "A": 66,
+      "B": 136
+    },
+    "pin_head_top_z": 25
+  },
+  "separate_specification": {
+    "document": "СПУРВ.0348",
+    "documentation": [
+      "СПУРВ.0348 СБ"
+    ],
+    "part_positions": [
+      1,
+      2,
+      3
+    ],
+    "counts": [
+      1,
+      1,
+      1
+    ],
+    "status": "separate_Form2_for_actual_A_only",
+    "alternate_state_is_not_separate_BOM": true,
+    "detail_drawings_included": false
+  },
+  "unverified_requirements": {
+    "material": null,
+    "fits_clearance": null,
+    "tolerances": null,
+    "roughness": null,
+    "load": null,
+    "mass": null,
+    "fixing_force": null,
+    "actual_kinematics": null,
+    "assembly_sequence": null
+  },
+  "release_blockers": [
+    "Учебное авторское номинальное задание, не выпуск КД",
+    "Exact identities, transforms, contacts and material geometry must be independently measured for both states; actual primary STEP must contain only A.",
+    "No physical fit/clearance, validated removability, retention/load, mass/material, tolerances, inspection or technology. Ideal equal-radius contact does not prove a real assembly.",
+    "No complete detail documentation, verified native KOMPAS/CDW, print, full normative review or manufacturing release."
+  ]
+}
