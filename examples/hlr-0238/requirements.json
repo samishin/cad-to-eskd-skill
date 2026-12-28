@@ -1,0 +1,171 @@
+{
+  "designation": "СПУРВ.0238",
+  "status": "author_civilian_educational_geometry_not_manufacturing",
+  "profile": "face_cam_axially_varied_true_surface_different_heights",
+  "body": {
+    "outer_radius": 50,
+    "base_height": 8,
+    "through_bore_radius": 12,
+    "phase_flat_x": 48,
+    "track_inner_radius": 22,
+    "track_outer_radius": 44,
+    "station_radius_reference": 34
+  },
+  "profile_height_mm": [
+    {
+      "interval": [
+        -44,
+        -30
+      ],
+      "formula": "18"
+    },
+    {
+      "interval": [
+        -30,
+        -24
+      ],
+      "formula": "28-sqrt(100-(x+30)^2)"
+    },
+    {
+      "interval": [
+        -24,
+        -18
+      ],
+      "formula": "12+sqrt(100-(x+18)^2)"
+    },
+    {
+      "interval": [
+        -18,
+        14
+      ],
+      "formula": "22"
+    },
+    {
+      "interval": [
+        14,
+        20
+      ],
+      "formula": "29.5-sqrt(56.25-(x-14)^2)"
+    },
+    {
+      "interval": [
+        20,
+        26
+      ],
+      "formula": "20.5+sqrt(56.25-(x-26)^2)"
+    },
+    {
+      "interval": [
+        26,
+        44
+      ],
+      "formula": "28"
+    }
+  ],
+  "station_table_reference": [
+    {
+      "phi_deg": 0,
+      "x_mm": 34.0,
+      "y_mm": 0.0,
+      "z_height_mm": 28.0
+    },
+    {
+      "phi_deg": 30,
+      "x_mm": 29.44486373,
+      "y_mm": 17.0,
+      "z_height_mm": 28.0
+    },
+    {
+      "phi_deg": 45,
+      "x_mm": 24.04163056,
+      "y_mm": 24.04163056,
+      "z_height_mm": 27.7398
+    },
+    {
+      "phi_deg": 60,
+      "x_mm": 17.0,
+      "y_mm": 29.44486373,
+      "z_height_mm": 22.6261
+    },
+    {
+      "phi_deg": 90,
+      "x_mm": 0.0,
+      "y_mm": 34.0,
+      "z_height_mm": 22.0
+    },
+    {
+      "phi_deg": 120,
+      "x_mm": -17.0,
+      "y_mm": 29.44486373,
+      "z_height_mm": 22.0
+    },
+    {
+      "phi_deg": 135,
+      "x_mm": -24.04163056,
+      "y_mm": 24.04163056,
+      "z_height_mm": 19.9689
+    },
+    {
+      "phi_deg": 150,
+      "x_mm": -29.44486373,
+      "y_mm": 17.0,
+      "z_height_mm": 18.0154
+    },
+    {
+      "phi_deg": 180,
+      "x_mm": -34.0,
+      "y_mm": 0.0,
+      "z_height_mm": 18.0
+    },
+    {
+      "phi_deg": 210,
+      "x_mm": -29.44486373,
+      "y_mm": -17.0,
+      "z_height_mm": 18.0154
+    },
+    {
+      "phi_deg": 225,
+      "x_mm": -24.04163056,
+      "y_mm": -24.04163056,
+      "z_height_mm": 19.9689
+    },
+    {
+      "phi_deg": 240,
+      "x_mm": -17.0,
+      "y_mm": -29.44486373,
+      "z_height_mm": 22.0
+    },
+    {
+      "phi_deg": 270,
+      "x_mm": -0.0,
+      "y_mm": -34.0,
+      "z_height_mm": 22.0
+    },
+    {
+      "phi_deg": 300,
+      "x_mm": 17.0,
+      "y_mm": -29.44486373,
+      "z_height_mm": 22.6261
+    },
+    {
+      "phi_deg": 315,
+      "x_mm": 24.04163056,
+      "y_mm": -24.04163056,
+      "z_height_mm": 27.7398
+    },
+    {
+      "phi_deg": 330,
+      "x_mm": 29.44486373,
+      "y_mm": -17.0,
+      "z_height_mm": 28.0
+    }
+  ],
+  "release_allowed": false,
+  "revision": "01",
+  "name": "Кулачок торцевой (учебный)",
+  "material": null,
+  "manufacturing_release_allowed": false,
+  "linear_deviation_mm": 0.1,
+  "local_ra": "3,2",
+  "notes": "Радиусы и табличные высоты справочные; номинальный профиль определён координатами, высотами, касанием парных дуг. Допуски учебные, не утверждённые для функционального механизма."
+}

@@ -1,0 +1,18 @@
+{
+  "schema":1,"designation":"СПУРВ.0240","name":"Фланец измерительный","revision":"01","material":"",
+  "authority":"Авторское гражданское учебное задание. Номиналы определяют аналитический STEP; допуски, базы и Ra отдельно установлены для учебного примера; не утверждённая КД.",
+  "manufacturing_release_allowed":false,
+  "base":{"outside_d":120,"through_bore_d":40,"thickness":12,"outside_deviation_mm":0.2,"bore_deviation_mm":0.1,"thickness_deviation_mm":0.1},
+  "sector_lands":[
+    {"id":"П1","inner_r":26,"outer_r":49,"angle_start_deg":-25,"angle_end_deg":30,"height":8},
+    {"id":"П2","inner_r":30,"outer_r":55,"angle_start_deg":65,"angle_end_deg":118,"height":14},
+    {"id":"П3","inner_r":24,"outer_r":46,"angle_start_deg":192,"angle_end_deg":246,"height":20}
+  ],
+  "land_radius_deviation_mm":0.1,"land_angular_deviation_deg":0.5,"land_height_deviation_mm":0.1,
+  "blind_holes":[{"id":"О1","land":"П1","r":37,"phi_deg":0,"diameter":6,"depth":9,"floor":"plane"},{"id":"О2","land":"П2","r":43,"phi_deg":90,"diameter":8,"depth":11,"floor":"plane"}],
+  "hole_linear_deviation_mm":0.1,"hole_angular_deviation_deg":0.5,
+  "angular_origin":"Ray from central through-bore axis to О1 axis, CCW seen from upper face; negative clockwise.",
+  "datums":{"A":"bottom face","Б":"through bore axis"},
+  "local_Ra":{"land_top_faces":1.6,"through_and_blind_cylindrical_walls":3.2},"general_Ra":6.3,
+  "organization_confirmed":false,"mass_confirmed":false,"no_load_or_process_claim":true
+}

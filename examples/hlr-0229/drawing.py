@@ -50,7 +50,7 @@ def render(step,pdf,mut=None):
     # True bend leg lengths, thickness, radius callouts on actual cuts.
     s.vd(558,185,233,544,544,'24±0,2' if mut!='wrong_up_run' else '25±0,2')
     s.leader(A((96+4/math.sqrt(2),6-4/math.sqrt(2))),(555,256),(576,256),'R4±0,2' if mut!='wrong_up_R' else 'R5±0,2')
-    s.line((340,241),(325,241),.22);s.line((340,245),(325,245),.22);s.line((327,234),(327,252),.22);s.arrow(327,241,0,1);s.arrow(327,245,0,-1);s.dtext(325,243,'2±0,1',True)
+    s.line((340,241),(325,241),.22);s.line((340,245),(325,245),.22);s.line((327,234),(327,252),.22);s.arrow(327,241,0,1);s.arrow(327,245,0,-1);s.dtext(325 if mut=='old_thickness_text_overlap' else 322.5,243,'2±0,1',True)
     # 90° uses arc with tangency directions, outside solid; extension references geometric tangent.
     s.line(A((96,2)),A((89,2)),.22)
     s.line(A((100,6)),A((100,1)),.22)
@@ -72,7 +72,14 @@ def render(step,pdf,mut=None):
     s.leader((x+10+3*math.sqrt(2),y+3*math.sqrt(2)),(x+26,y+16),(x+48,y+16),'2 R3*')
     # View direction is normal to inclined face; real circles in auxiliary projection.
     # B–B vector toward face: arrow from upper right along (-sin,-cos) model vector.
-    bx,by=B((85,-15));s.line((bx+23,by-13),(bx+6,by-3.5),.22);s.arrow(bx+6,by-3.5,-math.sqrt(3)/2,.5);s.text(bx+27,by-14,'В',7)
+    bx,by=B((85,-15));tip=(bx+6,by-3.5);ux,uy=-math.sqrt(3)/2,.5
+    # Figure 14: dedicated viewing direction, not a dimension arrow.
+    n=2.7 if mut=='old_view_arrow' else 5.5
+    half=.55 if mut=='old_view_arrow' else n*math.tan(math.radians(17.5/2))
+    tail=(tip[0]-19.5*ux,tip[1]-19.5*uy);base=(tip[0]-n*ux,tip[1]-n*uy)
+    s.line(tail,tip,.22)
+    s.poly([tip,(base[0]-half*uy,base[1]+half*ux),(base[0]+half*uy,base[1]-half*ux)],fill=1)
+    s.text(bx+27,by-14,'В',7)
     proj=35+5*math.sqrt(3)/2
     for i,(X,ss,r) in enumerate(((32,16,3),(68,22,4.5))):
         cc=D((X,proj+ss));cross(s,cc,2*r)

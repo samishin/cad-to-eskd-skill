@@ -7,6 +7,7 @@ from OCP.BRepTools import BRepTools
 from geometry import ROOT,R,model,views,closed_loops
 from drawing import render,F,T,A,G,U
 from form1_layout import verify_form1
+from pdf_view_arrows import view_arrow_at
 from sheet_style import CAP,f as font
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 def eq(a,b,t=5e-5):return len(a)==len(b) and all(abs(x-y)<t for x,y in zip(a,b))
@@ -60,6 +61,7 @@ def check_pdf(path,s,geo):
  with fitz.open(str(path)) as d:
   assert len(d)==1;p=d[0]
   stamp=verify_form1(p,page_format='А2',designation='СПУРВ.0172',name='Пластина отогнутая',scale='2,5:1',material=None,revision='01')
+  aview=arm(24,0,1);view_arrow=view_arrow_at(p,(51+2.5*aview.x,110-2.5*aview.z),(.5,Q))
   traces=[(''.join(chr(c[0]) for c in tr['chars']),tuple(k/U for k in tr['bbox']),tr['size']*CAP/U) for tr in p.get_texttrace()]
   def mark(t,x=None,y=None,h=None):
    v=[(b,z) for q,b,z in traces if q==t and (x is None or b[0]-.25<=x<=b[2]+.25) and (y is None or b[1]-.25<=y<=b[3]+.25)]
@@ -120,7 +122,7 @@ def check_pdf(path,s,geo):
   h=(540,26);a=(540-5.25/math.sqrt(3),26-5.25);b=(540+10.5/math.sqrt(3),15.5);c=(582,15.5)
   assert exact(a,h,.45) and exact(h,b,.45) and exact(b,c,.45),'general Ra physical symbol'
   assert not any(t in ('(',')') and box[0]>520 and box[1]<40 for t,box,z in traces),'no exception bracket'
-  return {'form1':stamp,'view_segments':counts,'hatch_pixels':hatchink,'section_and_aux_label_height_mm':7,'general_ra':'3,2','addressed_table_cells':16,'technical_requirements_physical_boxes_mm':tt_boxes}
+  return {'form1':stamp,'view_segments':counts,'hatch_pixels':hatchink,'section_and_aux_label_height_mm':7,'general_ra':'3,2','addressed_table_cells':16,'technical_requirements_physical_boxes_mm':tt_boxes,'view_arrow_geometry':[view_arrow]}
 def main(heavy=False):
  s,a,v=check_model(ROOT/'SPURV-0172.step');b=check_pdf(ROOT/'SPURV-0172.pdf',s,v)
  report={'status':'pass','step':sha(ROOT/'SPURV-0172.step'),'pdf':sha(ROOT/'SPURV-0172.pdf'),'requirements':sha(ROOT/'requirements.json'),'cad':a,'pdf_proof':b,'manufacturing_release_allowed':False,'complete_normative_review':False}
@@ -128,7 +130,7 @@ def main(heavy=False):
   neg={}
   with tempfile.TemporaryDirectory() as td:
    td=Path(td);repeat=td/'repeat.pdf';render(ROOT/'SPURV-0172.step',repeat);assert sha(repeat)==report['pdf'];report['repeat_pdf_exact']=True
-   for k in ('base','radius','arm','angle','thickness','width','taper','tip_width','tip_offset','hole1','hole2','hole3','hole_s','hole_y','swap_base','arm_tag','small_A','wrong_B','omit_hatch','rough_value','rough_scale','tt_old'):
+   for k in ('base','radius','arm','angle','thickness','width','taper','tip_width','tip_offset','hole1','hole2','hole3','hole_s','hole_y','swap_base','arm_tag','small_A','wrong_B','omit_hatch','rough_value','rough_scale','tt_old','old_aux_arrow','wrong_aux_direction'):
     q=td/(k+'.pdf');render(ROOT/'SPURV-0172.step',q,k)
     try:check_pdf(q,s,v)
     except AssertionError as e:neg['PDF:'+k]=str(e)
@@ -138,6 +140,6 @@ def main(heavy=False):
     try:check_model(q)
     except AssertionError as e:neg['STEP:'+k]=str(e)
     else:raise AssertionError(('accepted wrong STEP',k))
-  report['negative_cases']=neg;assert len(neg)==40
+  report['negative_cases']=neg;assert len(neg)==42
  print(json.dumps(report,ensure_ascii=False,indent=2,default=str))
 if __name__=='__main__':main('--heavy' in sys.argv)

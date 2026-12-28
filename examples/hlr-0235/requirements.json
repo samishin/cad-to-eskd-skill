@@ -1,0 +1,13 @@
+{
+ "schema":1,"designation":"СПУРВ.0235","name":"Шпиндель конусный","material":"Сталь 45 ГОСТ 1050-2013","revision":"01",
+ "authority":"Авторское гражданское учебное задание: номиналы CAD; отклонения и Ra назначены отдельно только для примера; не утверждённая КД.",
+ "manufacturing_release_allowed":false,
+ "length":160,"outer_stages":[{"x":[0,28],"diameter":44},{"x":[28,52],"diameter":38},{"x":[52,88],"diameter":48},{"x":[88,132],"diameter":38},{"x":[132,160],"diameter":42}],
+ "outer_deviation_mm":0.1,"station_deviation_mm":0.1,"overall_deviation_mm":0.2,
+ "grooves":[{"x_start":34,"width":5,"diameter":32,"position":"outer"},{"x_start":101,"width":6,"diameter":30,"position":"outer"},{"x_start":70,"width":6,"diameter":18,"position":"inner"}],
+ "bore":{"diameter":12,"left":{"end_diameter":32,"length":40,"reference_taper":"1:2"},"right":{"end_diameter":28,"length":48,"reference_taper":"1:3"}},
+ "flat":{"x_start":58,"length":26,"z_from_axis":20,"side":"+Z"},
+ "local_Ra":{"left_internal_cone":1.6,"right_internal_cone":3.2},"general_Ra":6.3,"general_scope":"Все прочие поверхности",
+ "section_planes":{"A":{"axis":"Y","coordinate":0,"observer":-1,"type":"full"},"B":{"axis":"X","coordinate":73,"observer":1,"type":"removed_section"}},
+ "organization_confirmed":false,"mass_confirmed":false,"no_load_or_process_claim":true
+}
