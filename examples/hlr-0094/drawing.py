@@ -80,7 +80,15 @@ def render(step,pdf,mutation=None):
  # B-B goes through the slot on the sloped flange and actual cylindrical bend.
  p=radial((60,24),6,60);q=tstep(p,60,20);aligned(s,B(p),B(q),13,'20±0,2' if mutation!='right_dim' else '21±0,2')
  # Arrow G looks along external flange normal toward its own face. Exact auxiliary projection below.
- sin,cos=trig(60);tx,ty=533,196;dx,dy=(-sin,cos) if mutation!='wrong_aux_direction' else (sin,-cos);s.line((tx-10*dx,ty-10*dy),(tx,ty),.25);s.arrow(tx,ty,dx,dy);s.text(tx+15,ty-6,'Г',7)
+ sin,cos=trig(60);tx,ty=533,196;dx,dy=(-sin,cos) if mutation!='wrong_aux_direction' else (sin,-cos)
+ if mutation=='old_aux_arrow':
+  s.line((tx-10*dx,ty-10*dy),(tx,ty),.25);s.arrow(tx,ty,dx,dy)
+ else:
+  # ГОСТ 2.305-2008 §5.8, fig.14. Head and free shaft at least 5 mm.
+  head=5.5;half=head*math.tan(math.radians(17.5/2));bx,by=tx-head*dx,ty-head*dy
+  s.line((tx-10.75*dx,ty-10.75*dy),(tx,ty),.25)
+  s.poly([(tx,ty),(bx-half*dy,by+half*dx),(bx+half*dy,by-half*dx)],fill=1)
+ s.text(tx+15,ty-6,'Г',7)
  # G view normal to the right flange: slot 3 true size and shape, actual occlusion.
  n=(0,sin,cos);inner=radial((60,24),4,60);y,z=tstep(inner,60,10);proj=cos*y-sin*z;cx,cy=G((75,proj));s.center((cx-13,cy),(cx+13,cy),anchors=[(cx,cy)]);s.center((cx,cy-7),(cx,cy+7),anchors=[(cx,cy)])
  s.leader(G((75,proj+2.5)),(462,278),(483,278),'3')

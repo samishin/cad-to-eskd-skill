@@ -7,6 +7,7 @@ from drawing import render,F,T,C,A,B,D
 from sheet_style import U
 from form1_layout import verify_form1
 from pdf_dimension_spacing import inspect as spacing_inspect
+from pdf_view_arrows import view_arrow_at
 from collections import Counter
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 def approx(a,b,t=.0004):return abs(a-b)<t
@@ -135,6 +136,11 @@ def check_pdf(path,s,g=None,*,physical_spacing=True):
         assert exact((464,74),(537,74),thin),'slot coordinate extension missing'
         assert (x2<464-.3 or x1>537+.3 or y2<74-.3 or y1>74+.3),'slot width text envelope intersects coordinate extension'
         assert 410<x1<x2<421 and exact((420,68),(420,80),thin),'slot width placement'
+        # The thickness label shall not intersect either perpendicular extension.
+        # Selected texttrace envelope plus physical extension address, not inferred OCR.
+        thickness=[tr for tr in p.get_texttrace() if ''.join(chr(c[0]) for c in tr['chars'])=='2±0,1']
+        assert len(thickness)==1 and thickness[0]['bbox'][2]/U < 324.7, 'thickness dimension number crosses extension'
+        assert exact((340,241),(325,241),thin) and exact((340,245),(325,245),thin),'thickness extension address'
         assert txt((438,30,458,40))=='16±0,1'
         assert txt((477,83,494,92))=='2R3*'
         alltext=p.get_text()
@@ -145,7 +151,8 @@ def check_pdf(path,s,g=None,*,physical_spacing=True):
         assert txt((445,346,467,356))=='О1' and txt((520,336,536,345))=='О2','hole labels address'
         notes=[sp for bl in p.get_text('dict')['blocks'] for ln in bl.get('lines',[]) for sp in ln['spans'] if 458<=sp['origin'][1]/U<=524 and 650<sp['origin'][0]/U<654]
         assert len(notes)==9 and all(sp['bbox'][2]/U<835 for sp in notes),'TT placement'
-        result={'form1_checked':True,'arrow_addresses':11,'radial_leader_proofs':3,'vector_raster_samples':counts,'section_hatch_samples':6,'addressed_text_regions':len(regions),'hole_table_cells':12,'tt_lines':len(notes),'manufacturing_release_allowed':False}
+        bx,by=B((85,-15));view_proof=view_arrow_at(p,(bx+6,by-3.5),(-math.sqrt(3)/2,.5))
+        result={'view_arrow_fig14':view_proof,'form1_checked':True,'arrow_addresses':11,'radial_leader_proofs':3,'vector_raster_samples':counts,'section_hatch_samples':6,'addressed_text_regions':len(regions),'hole_table_cells':12,'tt_lines':len(notes),'manufacturing_release_allowed':False}
         # ГОСТ 2.307-2011 §5.10: addressed extension lines project 1…5 mm
         # beyond their dimension crossing. In this renderer the nominal projection is 2 mm.
         extension_rows=[
@@ -202,7 +209,7 @@ def main():
             try:make(out,label)
             except Exception as e:neg.append({'case':'STEP:'+label,'reason':'geometry mutation cannot create valid body: '+str(e)[:300]});continue
             neg.append(reject(lambda:check_model(out),'STEP:'+label))
-        for label in ('no_A_hatch','no_B_hatch','wrong_A_label','wrong_view_label','wrong_L','wrong_relief','wrong_up_run','wrong_up_R','wrong_up_angle','wrong_down_run','wrong_down_angle','swap_O','wrong_ra','missing_ra','old_slot_width_cross'):
+        for label in ('no_A_hatch','no_B_hatch','wrong_A_label','wrong_view_label','wrong_L','wrong_relief','wrong_up_run','wrong_up_R','wrong_up_angle','wrong_down_run','wrong_down_angle','swap_O','wrong_ra','missing_ra','old_slot_width_cross','old_view_arrow','old_thickness_text_overlap'):
             out=qq/(label+'.pdf');render(step,out,label);neg.append(reject(lambda:check_pdf(out,s,g,physical_spacing=False),'PDF:'+label))
         for label,id,gap in [('old_base_spacing','base_hole_Y_contour',9),('old_slot_spacing','slot_long_dimension_contour',4)]:
             out=qq/(label+'.pdf');render(step,out,label)

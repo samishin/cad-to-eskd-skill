@@ -8,7 +8,7 @@
 | Проверка подмен в том же пакете | `python3 scripts/check_bundle.py --negative` | Набор отрицаний ограничен; понадобятся зависимости проверки PDF |
 | Полный корпус | `python scripts/verify_corpus.py --freecad-lib /usr/lib/freecad/lib` | Полноту ЕСКД для произвольной детали, промышленный выпуск, нативный КОМПАС или физический прогон |
 
-Быстрый маршрут рассчитан на Python 3.11+ и Poppler (`pdftotext`, `pdftoppm`, `pdftocairo` в PATH). Для полного запуска на проверенном Linux нужны доступный системному Python FreeCAD, Poppler, ReportLab, PyMuPDF и ezdxf; для воспроизводимого рендеринга ряда профилей нужны системные шрифты DejaVu. `--cad-python` и `--freecad-lib` задают отдельный Python для CAD и путь к библиотеке. Проверка не является обещанием установки на macOS Intel или Windows. См. [подробности запуска](../references/corpus-verify.md), [переносимость](../references/handoff.md).
+Быстрый маршрут рассчитан на Python 3.11+ и Poppler (`pdftotext`, `pdftoppm`, `pdftocairo` в PATH). Для полного запуска на проверенном Linux нужны доступный системному Python FreeCAD, Poppler, ReportLab, PyMuPDF, pypdf, NumPy и ezdxf; для воспроизводимого рендеринга ряда профилей нужны системные шрифты DejaVu. `--cad-python` и `--freecad-lib` задают отдельный Python для CAD и путь к библиотеке. Проверка не является обещанием установки на macOS Intel или Windows. См. [подробности запуска](../references/corpus-verify.md), [переносимость](../references/handoff.md).
 
 Записать отчёт и отдельно прогнать один сложный профиль:
 

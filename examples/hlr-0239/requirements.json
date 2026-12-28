@@ -1,0 +1,79 @@
+{
+  "designation": "СПУРВ.0239",
+  "revision": "01",
+  "name": "Вал полый фасонный",
+  "source": "Авторский гражданский учебный образец измерительной оснастки",
+  "shaft_axis": "X",
+  "length_mm": 100,
+  "steps": [
+    [
+      0,
+      22,
+      40
+    ],
+    [
+      22,
+      72,
+      54
+    ],
+    [
+      72,
+      100,
+      44
+    ]
+  ],
+  "ellipse": {
+    "semi_y": 8,
+    "semi_z": 5,
+    "center_y": 3,
+    "center_z": -2,
+    "x": [
+      12,
+      100
+    ]
+  },
+  "left_round_counterbore": {
+    "diameter": 24,
+    "x": [
+      0,
+      12
+    ],
+    "center_y": 0,
+    "center_z": 0
+  },
+  "slot": {
+    "x": [
+      37,
+      61
+    ],
+    "y": [
+      -4,
+      4
+    ],
+    "floor_z": 23
+  },
+  "authorial_training_tolerances": {
+    "outer_diameter_mm": 0.1,
+    "length_mm": 0.2,
+    "ellipse_axis_mm": 0.05,
+    "ellipse_offset_mm": 0.1,
+    "slot_width_mm": 0.1,
+    "slot_floor_mm": 0.1,
+    "step_position_mm": 0.1,
+    "round_diameter_mm": 0.1,
+    "round_depth_mm": 0.1,
+    "slot_x_mm": 0.1,
+    "slot_length_mm": 0.1
+  },
+  "manufacturing_release_allowed": false,
+  "release_blockers": [
+    "Материал, масса, посадки, нагрузки и технология не утверждены.",
+    "Острые углы паза учебные; технологичность и назначение полости не подтверждены.",
+    "Независимый нормоконтроль и КОМПАС/CDW не подтверждены."
+  ],
+  "authorial_training_Ra_micrometre": {
+    "ellipse_wall_E1": 1.6,
+    "slot_floor_P1": 3.2,
+    "all_other_surfaces": null
+  }
+}

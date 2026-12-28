@@ -1,0 +1,192 @@
+{
+  "status": "pass",
+  "geometry": {
+    "faces": 17,
+    "volume_mm3": 126474.20205936248,
+    "volume_default_mm3": 126474.18114458014,
+    "volume_analytic_mm3": 126474.20206119839,
+    "surface_witnesses": 106
+  },
+  "pdf": {
+    "native_HLR_segment_counts": [
+      3298,
+      3988,
+      1317,
+      146
+    ],
+    "addressed_texts": 59,
+    "hatch_sample_results": {
+      "A": {
+        "samples_void_material": [
+          579,
+          449
+        ],
+        "black_ratios": [
+          0.024179620034542316,
+          1.0
+        ]
+      },
+      "B": {
+        "samples_void_material": [
+          371,
+          668
+        ],
+        "black_ratios": [
+          0.018867924528301886,
+          1.0
+        ]
+      }
+    },
+    "dimension_arrow_pairs": 10,
+    "excluded_back_segments": 504,
+    "release_allowed": false
+  },
+  "negatives": [
+    {
+      "case": "STEP bore",
+      "rejected": true,
+      "reason": "('independent volume', 125845.88352864183, 126474.20206119839)"
+    },
+    {
+      "case": "STEP no_flat",
+      "rejected": true,
+      "reason": "one solid 17 faces"
+    },
+    {
+      "case": "STEP flat_shift",
+      "rejected": true,
+      "reason": "body envelope, phase flat"
+    },
+    {
+      "case": "STEP flat_rotate",
+      "rejected": true,
+      "reason": "body envelope, phase flat"
+    },
+    {
+      "case": "STEP constant",
+      "rejected": true,
+      "reason": "one solid 17 faces"
+    },
+    {
+      "case": "STEP mirror",
+      "rejected": true,
+      "reason": "actual circular transitions and addresses"
+    },
+    {
+      "case": "STEP shift_profile",
+      "rejected": true,
+      "reason": "('independent volume', 126144.83268241519, 126474.20206119839)"
+    },
+    {
+      "case": "STEP raise_profile",
+      "rejected": true,
+      "reason": "body envelope, phase flat"
+    },
+    {
+      "case": "STEP chord",
+      "rejected": true,
+      "reason": "one solid 17 faces"
+    },
+    {
+      "case": "STEP wrong_curve",
+      "rejected": true,
+      "reason": "('independent volume', 126530.76539779468, 126474.20206119839)"
+    },
+    {
+      "case": "STEP outer_ring",
+      "rejected": true,
+      "reason": "('independent volume', 130622.11999574827, 126474.20206119839)"
+    },
+    {
+      "case": "STEP inner_ring",
+      "rejected": true,
+      "reason": "('independent volume', 124394.32353699367, 126474.20206119839)"
+    },
+    {
+      "case": "PDF wrong_station",
+      "rejected": true,
+      "reason": "('addressed text', '27,740', (110, 502.9))"
+    },
+    {
+      "case": "PDF wrong_angle",
+      "rejected": true,
+      "reason": "('addressed text', '180', (168, 486.9))"
+    },
+    {
+      "case": "PDF wrong_station_circle",
+      "rejected": true,
+      "reason": "physical reference circle radius 34"
+    },
+    {
+      "case": "PDF missing_table_grid",
+      "rejected": true,
+      "reason": "table columns"
+    },
+    {
+      "case": "PDF wrong_section_label",
+      "rejected": true,
+      "reason": "('addressed text', 'А–А', (535, 35.2))"
+    },
+    {
+      "case": "PDF only_A",
+      "rejected": true,
+      "reason": "('native contour', 'A', (48.0, 8.0), (47.875, 8.0))"
+    },
+    {
+      "case": "PDF full_B",
+      "rejected": true,
+      "reason": "back projection included in removed section"
+    },
+    {
+      "case": "PDF no_hatch_A",
+      "rejected": true,
+      "reason": "('actual hatch', 'A', [579, 449], [0.024179620034542316, 0.0])"
+    },
+    {
+      "case": "PDF no_hatch_B",
+      "rejected": true,
+      "reason": "('actual hatch', 'B', [371, 668], [0.018867924528301886, 0.0])"
+    },
+    {
+      "case": "PDF reverse_A",
+      "rejected": true,
+      "reason": "('arrow direction', (32, 330), (0, -1))"
+    },
+    {
+      "case": "PDF reverse_B",
+      "rejected": true,
+      "reason": "('arrow direction', (32, 378), (0, -1))"
+    },
+    {
+      "case": "PDF wrong_dia",
+      "rejected": true,
+      "reason": "('addressed text', '⌀88±0,1', (219.86, 245.68))"
+    },
+    {
+      "case": "PDF wrong_transition",
+      "rejected": true,
+      "reason": "('addressed text', '30±0,1', (545, 402.5))"
+    },
+    {
+      "case": "PDF wrong_height",
+      "rejected": true,
+      "reason": "('addressed text', '22±0,1', (32.3, 138))"
+    },
+    {
+      "case": "PDF wrong_radius",
+      "rejected": true,
+      "reason": "('addressed text', 'R7,5*', (637.2, 234.44))"
+    },
+    {
+      "case": "PDF wrong_ra",
+      "rejected": true,
+      "reason": "('addressed text', 'Ra 3,2', (743.76, 259.4))"
+    }
+  ],
+  "negative_count": 28,
+  "exact_pdf_repeat": true,
+  "step_sha256": "9fcb38a9577b1c3496759151b180c560010579660d0c10b245ca1b7c4c2d7fc1",
+  "pdf_sha256": "49911dcdd62fbb1705fd3e88d44ed472eb01131260fc34078432c60ca22993e7",
+  "requirements_sha256": "2ec70d30c4d82e2fa25b6043622c257500f39b26f3a1233be3dd93f462891cff",
+  "manufacturing_release_allowed": false
+}

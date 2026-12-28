@@ -5,6 +5,7 @@ import cadquery as cq,fitz
 from geometry import ROOT,R,views,make_model,closed_loops,trig,radial,tstep
 from drawing import render,front,top,A,B,G,mass_contract,U
 from form1_layout import verify_form1
+from pdf_view_arrows import view_arrow_at
 from sheet_style import CAP
 from centerlines import check_cross,check_raster_cross
 
@@ -91,7 +92,8 @@ def check_pdf(path,s,geo):
    dx,dy=d;m=math.hypot(dx,dy);dx/=m;dy/=m;a,b=t[0]-dx*2.7,t[1]-dy*2.7
    expected=[t,(a-.55*dy,b+.55*dx),(a+.55*dy,b-.55*dx)]
    assert any(all(any(math.dist(q,v)<.065 for v in vv) for q in expected) for vv in arrows),('arrow',t,d)
-  for tip,direction in [((60,142),(-1,0)),((60,327),(-1,0)),((190,142),(-1,0)),((190,327),(-1,0)),((533,196),(-math.sin(math.pi/3),math.cos(math.pi/3)))]:arrow_at(tip,direction)
+  for tip,direction in [((60,142),(-1,0)),((60,327),(-1,0)),((190,142),(-1,0)),((190,327),(-1,0))]:arrow_at(tip,direction)
+  view_arrow=view_arrow_at(p,(533,196),(-math.sin(math.pi/3),math.cos(math.pi/3)))
   sn,co=trig(60);yc,zc=tstep(radial((60,24),4,60),60,10);proj=co*yc-sn*zc;rt=math.sqrt(2)
   leads=[(front((30,19)),(111,58)),(front((90,19)),(231,58)),(top((44,34)),(141,218)),(top((44,26)),(165,264)),(top((132+3/rt,30+3/rt)),(324,225)),(A(radial((0,24),4,-45)),(348,53)),(G((75,proj+2.5)),(462,278))]
   for t,b in leads:assert exact(t,b,thin),('leader',t,b);arrow_at(t,(t[0]-b[0],t[1]-b[1]))
@@ -146,7 +148,7 @@ def check_pdf(path,s,geo):
   for x,y in [(410,66),(410,171),(360,95)]:assert frac(x,y,3,1.5)>.02,('sheet hatch missing',x,y)
   for x,y in [(420,85),(420,190),(120,240)]:assert frac(x,y,3,2)<.06,('empty cavity or slot hatched',x,y)
   crosses=[check_cross(p,top((44,30))),check_cross(p,top((132,30))),check_cross(p,front((30,16))),check_cross(p,front((90,16))),check_cross(p,G((75,proj)))];assert all(check_raster_cross(p,v['center_mm']) for v in crosses)
-  return {'true_HLR_samples':[len(q) for q in allpts],'smooth_HLR_samples':[len(q) for q in smooth],'linear_dims':len(dims)+2,'true_angle_dimensions':2,'leader_addresses':len(leads),'centre_crosses':5,'table_cells':25,'section_and_aux_cap_height_mm':scaps+tracecaps,'dim_cap_height_mm':dcap,'stamp':stamp}
+  return {'true_HLR_samples':[len(q) for q in allpts],'smooth_HLR_samples':[len(q) for q in smooth],'linear_dims':len(dims)+2,'true_angle_dimensions':2,'leader_addresses':len(leads),'centre_crosses':5,'table_cells':25,'section_and_aux_cap_height_mm':scaps+tracecaps,'dim_cap_height_mm':dcap,'stamp':stamp,'view_arrow_geometry':[view_arrow]}
 def reject(fn,label):
  try:fn()
  except (AssertionError,ValueError) as e:return (label,str(e)[:200])
@@ -157,7 +159,7 @@ def main():
   tmp=Path(td)
   for label in ('thickness','right_angle','radius','left_length','right_length','base_slot_x','base_slot_y','left_slot_shift','left_slot_width','right_slot_s','right_slot_length','lug_shift','lug_hole_shift','lug_hole_dia'):
    p=tmp/(label+'.step');m=make_model(p,label);volumes[label]=m.Volume()-s.Volume();neg.append(reject(lambda:check_model(p),'STEP:'+label))
-  for label in ('removed_B','caption','small_section','wrong_slot_address','wrong_ra','reverse_cut','wrong_thickness','wrong_angle','right_dim','slot_s','slot_width','wrong_lug_size','wrong_radius','wrong_aux_direction','wrong_aux_scale'):
+  for label in ('removed_B','caption','small_section','wrong_slot_address','wrong_ra','reverse_cut','wrong_thickness','wrong_angle','right_dim','slot_s','slot_width','wrong_lug_size','wrong_radius','wrong_aux_direction','wrong_aux_scale','old_aux_arrow'):
    p=tmp/(label+'.pdf');render(step,p,label);neg.append(reject(lambda:check_pdf(p,s,g),'PDF:'+label))
   for name,box in [('masked_table_address',(150,371,180,378)),('masked_hatch',(408,64.9,414,68.5)),('fake_org',None),('fake_divider',None)]:
    p=tmp/(name+'.pdf')

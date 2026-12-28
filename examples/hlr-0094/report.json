@@ -285,7 +285,18 @@
         "mass_kg": "0.201582058437050",
         "approval_checked": false
       }
-    }
+    },
+    "view_arrow_geometry": [
+      {
+        "tip_mm": [
+          533,
+          196
+        ],
+        "head_mm": 5.500032606145796,
+        "free_shaft_mm": 5.2499826517296135,
+        "angle_deg": 17.500424725521107
+      }
+    ]
   },
   "mutations_rejected": [
     [
@@ -398,11 +409,15 @@
     ],
     [
       "PDF:wrong_aux_direction",
-      "('arrow', (533, 196), (-0.8660254037844386, 0.5000000000000001))"
+      "('aux view arrow ГОСТ 2.305-2008 fig14', (533, 196), -5.499915893271804, 5.499915893271804, 342.5008021917644)"
     ],
     [
       "PDF:wrong_aux_scale",
       "('true projected edge missing', 4)"
+    ],
+    [
+      "PDF:old_aux_arrow",
+      "('aux view arrow ГОСТ 2.305-2008 fig14', (533, 196), 2.700086137776877, 7.299995174535809, 23.027142069901068)"
     ],
     [
       "PDF:masked_table_address",
@@ -441,11 +456,11 @@
     "pdf_byte_identical": true,
     "step_byte_identical": false,
     "step_semantically_rechecked": true,
-    "regenerated_step_sha256": "d9ee0f743255668eb2155da1d08a2e6fae2457a16d5dc4a6361cb166ce1a3232"
+    "regenerated_step_sha256": "02af0a276844ece8ebc5b07dabc8e5dc90fb2317f8e8d97621d05bf9fe56f0cd"
   },
   "sha256": {
     "SPURV-0094.step": "bddd5a4de19eb1841b0e30f0b5349231aa42e5f4fbd45be18e51cf6b39fedc6b",
-    "SPURV-0094.pdf": "d677df083a95f20eaab4197e02fda17225ddce92f113d41edeb2dbdab6a159a0",
+    "SPURV-0094.pdf": "82ce07656bfcb630549920d6be47df4409a0f17054b66597073de467321dc342",
     "requirements.json": "ab557ff507c77cb900f7af486bf5c91214121f38dbdb1692c9a078a783e39b1b"
   }
 }

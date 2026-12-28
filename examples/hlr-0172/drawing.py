@@ -68,7 +68,15 @@ def render(step,pdf,mutation=None):
   p=T((xx,yy));center(s,p,11,11)
   tip=T((xx+r,yy));bend=(p[0]+15,p[1]+(7 if num=='1' else -24));end=(bend[0]+22,bend[1]);s.leader(tip,bend,end,w('swap_base',num,'2' if num=='1' else '1'))
  # Auxiliary view normal to the oblique arm. True taper starts and end points.
- tip=F(arm(24,1));u=(-N[0],N[1]);start=(tip[0]-18*u[0],tip[1]-18*u[1]);s.line(start,tip,.22);s.arrow(*tip,*u);s.text(start[0]-6,start[1]-2,'Б',7)
+ tip=F(arm(24,1));u=(-N[0],N[1]);label_anchor=(tip[0]-18*u[0],tip[1]-18*u[1])
+ if mutation=='wrong_aux_direction':u=(-u[0],-u[1])
+ start=(tip[0]-18*u[0],tip[1]-18*u[1]);s.line(start,tip,.22)
+ if mutation=='old_aux_arrow':s.arrow(*tip,*u)
+ else:
+  # View arrow, not a dimension arrow: ГОСТ 2.305-2008 §5.8, fig.14.
+  head=5.5;half=head*math.tan(math.radians(17.5/2));bx,by=tip[0]-head*u[0],tip[1]-head*u[1]
+  s.poly([tip,(bx-half*u[1],by+half*u[0]),(bx+half*u[1],by-half*u[0])],fill=1)
+ s.text(label_anchor[0]-6,label_anchor[1]-2,'Б',7)
  left=G((Q,12));taper=G((Q+12,12));top=G((Q+48,4));bot=G((Q+48,-8))
  s.hd(left[0],taper[0],177,left[1],taper[1],w('taper','12±0,2','14±0,2'))
  # Width endpoint coordinates from the lower untapered edge, via extensions.
