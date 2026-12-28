@@ -39,7 +39,22 @@ def render(step,pdf,mutation=None):
  # end view enlargement, profile arcs; projection from right.
  for r in (9.25,6.75):s.arc(110,280,4*r,15,w('end_arc',270,360),.22)
  s.center((48,280),(172,280),anchors=[(110,280)]);s.center((110,218),(110,342),anchors=[(110,280)])
- s.center((100,128),(420,128));s.center((449,128),(517,128),anchors=[(483,128)]);s.center((483,94),(483,162),anchors=[(483,128)])
+ # Longitudinal centreline: ГОСТ 2.307-2011 §5.31. Keep original
+ # stroke phase; trim only the six measured vertical dimension label zones.
+ # Explicit physical sheet coordinates include both journal deviations.
+ from centerlines import center_segments
+ gaps=[(150.5,157.15),(174.65,179.95),(188.65,193.95),
+       (234.65,239.95),(342.65,347.95),(399.65,404.95)]
+ if mutation and mutation.startswith('axis_restore_'):
+  gaps.pop(int(mutation.rsplit('_',1)[1]))
+ if mutation=='axis_excess':gaps.append((250,258))
+ for a0,b0 in center_segments((100,128),(420,128)):
+  pieces=[(a0[0],b0[0])]
+  for lo,hi in gaps:
+   pieces=[part for a,b in pieces for part in
+           ((a,min(b,lo)),(max(a,hi),b)) if part[1]-part[0]>1e-6]
+  for a,b in pieces:s.line((a,128),(b,128),.2)
+ s.center((449,128),(517,128),anchors=[(483,128)]);s.center((483,94),(483,162),anchors=[(483,128)])
  s.center((248,280),(312,280),anchors=[(280,280)]);s.center((280,248),(280,312),anchors=[(280,280)])
  # Main lengths, no closed chain: last tip length derived; total controls.
  s.hd(110,410,193,140,140,w('overall','150±0,2','151±0,2'))

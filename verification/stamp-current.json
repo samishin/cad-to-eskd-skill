@@ -1,12 +1,12 @@
 {
-  "total": 185,
+  "total": 187,
   "errors": {
-    "EMPTY_9": 184
+    "EMPTY_9": 186
   },
   "review": {
-    "MATERIAL_AUTHORITY_UNKNOWN": 36,
-    "RELEASE_REQUISITES_UNVERIFIED": 185,
-    "MASS_CONTEXT_UNKNOWN": 92,
+    "MATERIAL_AUTHORITY_UNKNOWN": 37,
+    "RELEASE_REQUISITES_UNVERIFIED": 187,
+    "MASS_CONTEXT_UNKNOWN": 94,
     "GRID_MISSING": 1,
     "LEGACY_MATERIAL_PRESENT": 1,
     "EMPTY_8": 1,
@@ -13372,7 +13372,7 @@
       },
       "id": "СПУРВ.0132",
       "pdf": "examples/hlr-0132/SPURV-0132.pdf",
-      "sha256": "efc921144dff59600cb021964dd11e005f9dc6554e9738a16856d71fca116a13",
+      "sha256": "88b5a461e14c36e3c5a062a6663c2fe3acfd087ced6120097dca14f866d82d73",
       "registry_pdf_match": true
     },
     {
@@ -20161,6 +20161,230 @@
       "id": "СПУРВ.0215",
       "pdf": "examples/hlr-0215/SPURV-0215.pdf",
       "sha256": "f49fde9079e4707a138b0c36c867c394277c16a75f783bf88f5c145cb3122322",
+      "registry_pdf_match": true
+    },
+    {
+      "page_mm": [
+        594.0,
+        420.0
+      ],
+      "grid": {
+        "top": 1.0,
+        "bottom": 1.0,
+        "left": 1.0,
+        "right": 1.0,
+        "left_main": 1.0,
+        "designation_base": 1.0,
+        "name_base": 1.0,
+        "name_right": 1.0,
+        "labels_base": 1.0,
+        "scale_base": 1.0,
+        "sheet_divider": 1.0,
+        "mass_left": 1.0,
+        "mass_right": 1.0,
+        "litera1": 1.0,
+        "litera2": 1.0,
+        "left_row_5": 1.0,
+        "left_row_10": 1.0,
+        "left_row_15": 1.0,
+        "left_row_20": 1.0,
+        "left_row_25": 1.0,
+        "left_row_30": 1.0,
+        "left_row_35": 1.0,
+        "left_row_40": 1.0,
+        "left_row_45": 1.0,
+        "left_row_50": 1.0,
+        "left_col_17": 1.0,
+        "left_col_40": 1.0,
+        "left_col_55": 1.0,
+        "change_divider": 1.0
+      },
+      "legacy_text": null,
+      "org_divider_vector_coverage": 0.0,
+      "org_divider_render_coverage": 0,
+      "cells": {
+        "1": "Опора измерительная",
+        "2": "СПУРВ.0216",
+        "3": "Сталь 45 ГОСТ 1050-2013",
+        "4": "",
+        "5": "",
+        "6": "2:1",
+        "7": "Лист 1",
+        "8": "Листов 1",
+        "9": "",
+        "35": "01",
+        "10dev": "Разраб.",
+        "10norm": "Н. контр.",
+        "11dev": "",
+        "11norm": "",
+        "12dev": "",
+        "12norm": "",
+        "13dev": "",
+        "13norm": ""
+      },
+      "scale_glyph_witness": {
+        "state": "selected_visible_glyphs",
+        "samples": [
+          {
+            "char": "2",
+            "dark_pixels": 233
+          },
+          {
+            "char": ":",
+            "dark_pixels": 99
+          },
+          {
+            "char": "1",
+            "dark_pixels": 165
+          }
+        ],
+        "scope": "selected local raster presence, not semantic or physical scale conformity"
+      },
+      "errors": [
+        {
+          "code": "EMPTY_9",
+          "detail": "Required graph empty in expected cell"
+        }
+      ],
+      "review": [
+        {
+          "code": "RELEASE_REQUISITES_UNVERIFIED",
+          "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+        },
+        {
+          "code": "MASS_CONTEXT_UNKNOWN",
+          "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+        }
+      ],
+      "release_checked": false,
+      "authority": {
+        "designation": "СПУРВ.0216",
+        "material": "Сталь 45 ГОСТ 1050-2013",
+        "assembly": false,
+        "scale": null,
+        "name": "Опора измерительная",
+        "sources": [
+          "examples/hlr-0216/corpus-passport.json",
+          "examples/hlr-0216/requirements.json"
+        ]
+      },
+      "id": "СПУРВ.0216",
+      "pdf": "examples/hlr-0216/SPURV-0216.pdf",
+      "sha256": "07d6287cc24ad6873ac749a5b8e917d942f46bf959ee7340f746ea007b8b7707",
+      "registry_pdf_match": true
+    },
+    {
+      "page_mm": [
+        594.0,
+        420.0
+      ],
+      "grid": {
+        "top": 1.0,
+        "bottom": 1.0,
+        "left": 1.0,
+        "right": 1.0,
+        "left_main": 1.0,
+        "designation_base": 1.0,
+        "name_base": 1.0,
+        "name_right": 1.0,
+        "labels_base": 1.0,
+        "scale_base": 1.0,
+        "sheet_divider": 1.0,
+        "mass_left": 1.0,
+        "mass_right": 1.0,
+        "litera1": 1.0,
+        "litera2": 1.0,
+        "left_row_5": 1.0,
+        "left_row_10": 1.0,
+        "left_row_15": 1.0,
+        "left_row_20": 1.0,
+        "left_row_25": 1.0,
+        "left_row_30": 1.0,
+        "left_row_35": 1.0,
+        "left_row_40": 1.0,
+        "left_row_45": 1.0,
+        "left_row_50": 1.0,
+        "left_col_17": 1.0,
+        "left_col_40": 1.0,
+        "left_col_55": 1.0,
+        "change_divider": 1.0
+      },
+      "legacy_text": null,
+      "org_divider_vector_coverage": 0.0,
+      "org_divider_render_coverage": 0,
+      "cells": {
+        "1": "Планка прижимная",
+        "2": "СПУРВ.0217",
+        "3": "",
+        "4": "",
+        "5": "",
+        "6": "2:1",
+        "7": "Лист 1",
+        "8": "Листов 1",
+        "9": "",
+        "35": "01",
+        "10dev": "Разраб.",
+        "10norm": "Н. контр.",
+        "11dev": "",
+        "11norm": "",
+        "12dev": "",
+        "12norm": "",
+        "13dev": "",
+        "13norm": ""
+      },
+      "scale_glyph_witness": {
+        "state": "selected_visible_glyphs",
+        "samples": [
+          {
+            "char": "2",
+            "dark_pixels": 126
+          },
+          {
+            "char": ":",
+            "dark_pixels": 56
+          },
+          {
+            "char": "1",
+            "dark_pixels": 102
+          }
+        ],
+        "scope": "selected local raster presence, not semantic or physical scale conformity"
+      },
+      "errors": [
+        {
+          "code": "EMPTY_9",
+          "detail": "Required graph empty in expected cell"
+        }
+      ],
+      "review": [
+        {
+          "code": "MATERIAL_AUTHORITY_UNKNOWN",
+          "detail": "No verified textual requirement; do not infer from model"
+        },
+        {
+          "code": "RELEASE_REQUISITES_UNVERIFIED",
+          "detail": "No visible complete names/dates; electronic metadata/signatures not examined"
+        },
+        {
+          "code": "MASS_CONTEXT_UNKNOWN",
+          "detail": "Empty mass: stage/exception/context must be verified, do not impute"
+        }
+      ],
+      "release_checked": false,
+      "authority": {
+        "designation": "СПУРВ.0217",
+        "material": null,
+        "assembly": false,
+        "scale": null,
+        "name": "Планка прижимная",
+        "sources": [
+          "examples/hlr-0217/corpus-passport.json",
+          "examples/hlr-0217/requirements.json"
+        ]
+      },
+      "id": "СПУРВ.0217",
+      "pdf": "examples/hlr-0217/SPURV-0217.pdf",
+      "sha256": "087d04227ac77561163a89cdf607aeaa5760c1b5397e21bb7e620676fbcc2325",
       "registry_pdf_match": true
     }
   ]

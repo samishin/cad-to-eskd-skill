@@ -1,0 +1,126 @@
+{
+  "step_sha256": "84600bc839df1f731ebac725fa351e3d0efcf738a782562047daccd5185e0266",
+  "pdf_sha256": "07d6287cc24ad6873ac749a5b8e917d942f46bf959ee7340f746ea007b8b7707",
+  "sheet_mm": [
+    594,
+    420
+  ],
+  "main": "MAIN",
+  "candidates": [
+    {
+      "id": "MAIN",
+      "kind": "combined_half_view_cut",
+      "bbox_mm": [
+        40,
+        25,
+        335,
+        208
+      ],
+      "combination_evidence": {
+        "step_sha256": "84600bc839df1f731ebac725fa351e3d0efcf738a782562047daccd5185e0266",
+        "pdf_sha256": "07d6287cc24ad6873ac749a5b8e917d942f46bf959ee7340f746ea007b8b7707",
+        "status": "pass",
+        "view_symmetric": true,
+        "cut_symmetric": true,
+        "boundary": "symmetry_axis",
+        "contour_coincides_with_axis": false,
+        "address": "report.json:geometry.symmetry;pdf.actual_half_axis"
+      }
+    },
+    {
+      "id": "TOP",
+      "kind": "view",
+      "bbox_mm": [
+        63,
+        214,
+        257,
+        407
+      ]
+    },
+    {
+      "id": "А",
+      "kind": "local_view",
+      "bbox_mm": [
+        390,
+        40,
+        490,
+        250
+      ],
+      "requires": [
+        "MAIN"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "outer_steps",
+      "accepted_witnesses": [
+        "visible"
+      ]
+    },
+    {
+      "id": "counterbore_and_bore",
+      "accepted_witnesses": [
+        "cut"
+      ]
+    },
+    {
+      "id": "concentric_top_circles",
+      "accepted_witnesses": [
+        "visible"
+      ]
+    },
+    {
+      "id": "bottom_pocket_outline",
+      "accepted_witnesses": [
+        "visible"
+      ]
+    }
+  ],
+  "witnesses": [
+    {
+      "step_sha256": "84600bc839df1f731ebac725fa351e3d0efcf738a782562047daccd5185e0266",
+      "pdf_sha256": "07d6287cc24ad6873ac749a5b8e917d942f46bf959ee7340f746ea007b8b7707",
+      "status": "pass",
+      "candidate": "MAIN",
+      "target": "outer_steps",
+      "address": "report.json:pdf.vector_raster_samples[0]",
+      "witness_type": "visible"
+    },
+    {
+      "step_sha256": "84600bc839df1f731ebac725fa351e3d0efcf738a782562047daccd5185e0266",
+      "pdf_sha256": "07d6287cc24ad6873ac749a5b8e917d942f46bf959ee7340f746ea007b8b7707",
+      "status": "pass",
+      "candidate": "MAIN",
+      "target": "counterbore_and_bore",
+      "address": "report.json:pdf.vector_raster_samples[1];geometry.material_void_probes",
+      "witness_type": "cut"
+    },
+    {
+      "step_sha256": "84600bc839df1f731ebac725fa351e3d0efcf738a782562047daccd5185e0266",
+      "pdf_sha256": "07d6287cc24ad6873ac749a5b8e917d942f46bf959ee7340f746ea007b8b7707",
+      "status": "pass",
+      "candidate": "TOP",
+      "target": "concentric_top_circles",
+      "address": "report.json:pdf.vector_raster_samples[2]",
+      "witness_type": "visible"
+    },
+    {
+      "step_sha256": "84600bc839df1f731ebac725fa351e3d0efcf738a782562047daccd5185e0266",
+      "pdf_sha256": "07d6287cc24ad6873ac749a5b8e917d942f46bf959ee7340f746ea007b8b7707",
+      "status": "pass",
+      "candidate": "А",
+      "target": "bottom_pocket_outline",
+      "address": "report.json:pdf.vector_raster_samples[3];pdf.local_boundary",
+      "witness_type": "visible"
+    }
+  ],
+  "reserved": [
+    [
+      404,
+      300,
+      589,
+      415
+    ]
+  ]
+}

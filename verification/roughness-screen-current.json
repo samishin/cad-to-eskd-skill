@@ -3,10 +3,10 @@
   "scope": "preliminary vector-only shared-style general roughness screen; not normative acceptance; UNKNOWN is not a pass",
   "manufacturing_release_allowed": false,
   "counts": {
-    "UNKNOWN_NO_PRINTED_RA_CANDIDATE": 71,
+    "UNKNOWN_NO_PRINTED_RA_CANDIDATE": 72,
     "REVIEW_AMBIGUOUS_GENERAL_SYMBOL": 7,
     "REVIEW_LOCAL_WITNESS_NOT_IDENTIFIED": 14,
-    "WITNESS_SHARED_STYLE_RATIO": 56,
+    "WITNESS_SHARED_STYLE_RATIO": 57,
     "REVIEW_GENERAL_OR_BRACKET_RATIO": 36,
     "REVIEW_PROCESS_SPECIFIC_SYMBOL": 1
   },
@@ -6022,7 +6022,7 @@
     },
     {
       "id": "СПУРВ.0132",
-      "pdf_sha": "efc921144dff59600cb021964dd11e005f9dc6554e9738a16856d71fca116a13",
+      "pdf_sha": "88b5a461e14c36e3c5a062a6663c2fe3acfd087ced6120097dca14f866d82d73",
       "state": "UNKNOWN_NO_PRINTED_RA_CANDIDATE",
       "upper_right": [],
       "local_shared_witnesses": [
@@ -9687,6 +9687,108 @@
           "actual_Ra": "Ra 3,2"
         }
       ]
+    },
+    {
+      "id": "СПУРВ.0216",
+      "pdf_sha": "07d6287cc24ad6873ac749a5b8e917d942f46bf959ee7340f746ea007b8b7707",
+      "state": "WITNESS_SHARED_STYLE_RATIO",
+      "upper_right": [
+        {
+          "value": "Ra 6,3",
+          "main": {
+            "tip": [
+              513.0,
+              30.0
+            ],
+            "short": [
+              509.25,
+              24.0
+            ],
+            "long": [
+              519.75,
+              18.3
+            ],
+            "h": 6.0,
+            "H": 11.7,
+            "width": 0.33,
+            "shelf": true,
+            "removal_connector": false,
+            "circle_candidates": [],
+            "physical_type_candidate": "basic_V_no_method_candidate"
+          },
+          "bracket_candidates": [
+            {
+              "tip": [
+                570.0,
+                26.0
+              ],
+              "short": [
+                567.5,
+                22.0
+              ],
+              "long": [
+                574.5,
+                18.2
+              ],
+              "h": 4.0,
+              "H": 7.800000000000001,
+              "width": 0.22,
+              "shelf": false,
+              "removal_connector": false,
+              "circle_candidates": [],
+              "physical_type_candidate": "basic_V_no_method_candidate"
+            }
+          ],
+          "state": "paired_candidate",
+          "main_to_bracket_ratios": [
+            1.5,
+            1.5,
+            1.5
+          ]
+        }
+      ],
+      "local_shared_witnesses": [
+        {
+          "tip": [
+            257.0,
+            47.0
+          ],
+          "rotation": 0,
+          "h": 4.0,
+          "H": 7.8,
+          "width": 0.22,
+          "actual_Ra": "Ra 3,2"
+        },
+        {
+          "tip": [
+            247.0,
+            99.0
+          ],
+          "rotation": 0,
+          "h": 4.0,
+          "H": 7.8,
+          "width": 0.22,
+          "actual_Ra": "Ra 1,6"
+        },
+        {
+          "tip": [
+            292.0,
+            143.0
+          ],
+          "rotation": 0,
+          "h": 4.0,
+          "H": 7.8,
+          "width": 0.22,
+          "actual_Ra": "Ra 3,2"
+        }
+      ]
+    },
+    {
+      "id": "СПУРВ.0217",
+      "pdf_sha": "087d04227ac77561163a89cdf607aeaa5760c1b5397e21bb7e620676fbcc2325",
+      "state": "UNKNOWN_NO_PRINTED_RA_CANDIDATE",
+      "upper_right": [],
+      "local_shared_witnesses": []
     }
   ]
 }
