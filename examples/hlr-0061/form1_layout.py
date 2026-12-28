@@ -53,7 +53,7 @@ def form1(s, *, designation, name, material, scale, page_format, revision="02", 
     text(167,58.4,"Формат "+page_format,2.4)
     if auxiliary:
         # Дополнительные графы располагаются слева от рамки.
-        for start,rows in ((78,[(60,"Перв. примен."),(60,"Справ. №")]),
+        for start,rows in ((s.h-292,[(60,"Перв. примен."),(60,"Справ. №")]),
                            (s.h-150,[(35,"Подп. и дата"),(25,"Инв. № дубл."),(25,"Взам. инв. №"),
                                       (35,"Подп. и дата"),(25,"Инв. № подл.")])):
             top=start
@@ -63,7 +63,18 @@ def form1(s, *, designation, name, material, scale, page_format, revision="02", 
                 s.c.saveState();s.c.translate(*s.p(11.9,top+height/2));s.c.rotate(90)
                 s.c.setFont("Drawing",2.45*U);s.c.drawCentredString(0,0,title);s.c.restoreState()
                 top+=height
-        s.rect(20,5,90,19,.48)
+        # ГОСТ Р 2.104-2023, табл. 1 гр.26 и прил. Б, В.1–В.3.
+        # Только графическая КД; тот же авторизованный реквизит, что в графе 2.
+        if page_format!="А4" and s.w<s.h:
+            s.rect(s.w-19,5,s.w-5,75,.48)
+            fx,fy,angle=s.w-10.0,40,90
+        else:
+            s.rect(20,5,90,19,.48)
+            fx,fy,angle=55,10.0,180
+        if not designation or s.c.stringWidth(designation,"Drawing",5.2*U)>68*U:
+            raise ValueError("FORM1_FIELD26: обозначение не помещается в графу 26.")
+        s.c.saveState();s.c.translate(*s.p(fx,fy));s.c.rotate(angle)
+        s.c.setFont("Drawing",5.2*U);s.c.drawCentredString(0,0,designation);s.c.restoreState()
 
 
 def verify_form1(page, *, page_format, designation, name, scale, material=None, revision=None, mass_contract=None):

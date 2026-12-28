@@ -1,0 +1,383 @@
+{
+  "status": "pass",
+  "step_sha256": "ac5d663d976491789b7de9e7324d6cede721ca3b3116886261169a6224776fcb",
+  "pdf_sha256": "9d55a47ae8678555e643061884be0f01d1bf2eb9100ba8f7fbb76f2d698c8a3a",
+  "geometry": {
+    "faces": 20,
+    "cylinder_addresses": [
+      [
+        27.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        333.993456859032
+      ],
+      [
+        3.0,
+        -7.524443153165,
+        -20.67323765729,
+        0.0,
+        8.0,
+        75.39822368616004
+      ],
+      [
+        27.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        393.5026756448641
+      ],
+      [
+        27.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        398.6043322682881
+      ],
+      [
+        12.5,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        474.9197291456001
+      ],
+      [
+        3.0,
+        34.0,
+        0.0,
+        0.0,
+        6.0,
+        113.09733552923998
+      ],
+      [
+        7.0,
+        34.0,
+        0.0,
+        0.0,
+        6.0,
+        131.946891450738
+      ],
+      [
+        2.0,
+        -20.56920350996,
+        24.513422179807,
+        0.0,
+        8.0,
+        100.53096491488
+      ]
+    ],
+    "planar_face_count": 12,
+    "independent_ear2_circle_intersection_radial_mm": 26.64959819362116,
+    "independent_ear2_circle_intersection_halfwidth_mm": 4.335771686625549,
+    "independent_planar_areas_mm2": {
+      "ear1_added": 179.2473418467763,
+      "ear2_added": 66.56408624858045,
+      "notch": 43.80321358570918,
+      "D": 449.10312047302716,
+      "base": 2002.2854340069123,
+      "pad": 118.69468613064178
+    },
+    "analytic_volume_mm3": 15780.894099794015,
+    "adaptive_BRep_volume_mm3": 15780.89409979591
+  },
+  "pdf": {
+    "actual_HLR_segments": [
+      623,
+      1329,
+      294,
+      328
+    ],
+    "full_sections": 2,
+    "hatch_solid_ink": [
+      0.08333333333333333,
+      0.13194444444444445,
+      0.09722222222222222,
+      0.0625
+    ],
+    "hatch_void_ink": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "table_rows": 5,
+    "dimension_lines": 3,
+    "diameter_leader": true,
+    "cap_heights_mm": {
+      "А-А (2:1)": [
+        [
+          7.013907403488539,
+          7.013907403488539
+        ]
+      ],
+      "Б-Б (2:1)": [
+        [
+          6.9768213101455725,
+          6.9768213101455725
+        ]
+      ],
+      "68*": [
+        [
+          3.5000000592424634,
+          3.5023179400763986
+        ]
+      ],
+      "8±0,1": [
+        [
+          3.5023179400763986,
+          3.5000000592424634,
+          3.4884106550727862
+        ]
+      ],
+      "6±0,1": [
+        [
+          3.5000000592424634,
+          3.5000000592424634,
+          3.4884106550727862
+        ]
+      ],
+      "⌀54±0,1": [
+        [
+          3.5000000592424634,
+          3.5046358209103343,
+          3.5000000592424634,
+          3.4884106550727862
+        ]
+      ],
+      "R12,5±0,1": [
+        [
+          3.4884106550727862,
+          3.5000000592424634,
+          3.5000000592424634,
+          3.5000000592424634,
+          3.4884106550727862
+        ]
+      ]
+    },
+    "general_roughness": {
+      "result": "pass",
+      "main_scale": 1.5,
+      "bracket_scale": 1,
+      "parameter": "Ra 6,3"
+    },
+    "release_allowed": false
+  },
+  "negatives": [
+    {
+      "case": "STEP outer_radius",
+      "rejected": true,
+      "reason": "actual body bounds"
+    },
+    {
+      "case": "STEP thickness",
+      "rejected": true,
+      "reason": "actual body bounds"
+    },
+    {
+      "case": "STEP D_radius",
+      "rejected": true,
+      "reason": "('independent volume', 15589.200306278655, 15780.894099794015)"
+    },
+    {
+      "case": "STEP D_flat",
+      "rejected": true,
+      "reason": "('independent volume', 15726.746584705901, 15780.894099794015)"
+    },
+    {
+      "case": "STEP D_rotation",
+      "rejected": true,
+      "reason": "('planar address/area', (9, 9, -8.674675786448736, 8.674675786448736, 0, 8), (-1, 0, 0), 138.79481258317978)"
+    },
+    {
+      "case": "STEP ear1_radius",
+      "rejected": true,
+      "reason": "actual body bounds"
+    },
+    {
+      "case": "STEP ear1_x",
+      "rejected": true,
+      "reason": "actual body bounds"
+    },
+    {
+      "case": "STEP ear1_step",
+      "rejected": true,
+      "reason": "('independent volume', 15794.894099795916, 15780.894099794015)"
+    },
+    {
+      "case": "STEP ear1_thickness",
+      "rejected": true,
+      "reason": "('independent volume', 15840.241442861232, 15780.894099794015)"
+    },
+    {
+      "case": "STEP ear1_hole",
+      "rejected": true,
+      "reason": "('independent volume', 15757.520650453205, 15780.894099794015)"
+    },
+    {
+      "case": "STEP ear2_angle",
+      "rejected": true,
+      "reason": "actual body bounds"
+    },
+    {
+      "case": "STEP ear2_width",
+      "rejected": true,
+      "reason": "actual body bounds"
+    },
+    {
+      "case": "STEP ear2_hole_shift",
+      "rejected": true,
+      "reason": "actual circle arc addresses and areas"
+    },
+    {
+      "case": "STEP notch_angle",
+      "rejected": true,
+      "reason": "actual circle arc addresses and areas"
+    },
+    {
+      "case": "STEP notch_depth",
+      "rejected": true,
+      "reason": "('independent volume', 15804.894099796149, 15780.894099794015)"
+    },
+    {
+      "case": "STEP notch_radius",
+      "rejected": true,
+      "reason": "('independent volume', 15734.029361701427, 15780.894099794015)"
+    },
+    {
+      "case": "PDF no_hatch",
+      "rejected": true,
+      "reason": "('actual material hatch', [0.0, 0.0, 0.0, 0.0625])"
+    },
+    {
+      "case": "PDF swap_cut",
+      "rejected": true,
+      "reason": "('native HLR contour', 'B', (35.999999999993676, 0.0), (33.99999999999382, 0.0))"
+    },
+    {
+      "case": "PDF small_label",
+      "rejected": true,
+      "reason": "('physical cap', 'А-А (2:1)', [3.5069537017442696, 3.5069537017442696])"
+    },
+    {
+      "case": "PDF wrong_label",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'Б-Б(2:1)', 'А-А(2:1)')"
+    },
+    {
+      "case": "PDF wrong_length",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '68*', '67*')"
+    },
+    {
+      "case": "PDF wrong_outer_dia",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '⌀54±0,1', '⌀53±0,1')"
+    },
+    {
+      "case": "PDF wrong_step_thickness",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '6±0,1', '7±0,1')"
+    },
+    {
+      "case": "PDF missing_axis",
+      "rejected": true,
+      "reason": "центр (72.72318596012296, 126.94631128077081): нет непрерывного штриха по оси (1, 0)"
+    },
+    {
+      "case": "PDF wrong_cut_angle",
+      "rejected": true,
+      "reason": "actual radial cutting plane"
+    },
+    {
+      "case": "PDF wrong_D_radius",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'R12,5±0,1', 'R12±0,1')"
+    },
+    {
+      "case": "PDF wrong_hole_address",
+      "rejected": true,
+      "reason": "leader address"
+    },
+    {
+      "case": "PDF wrong_D_ra",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'Ra1,6', 'Ra3,2')"
+    },
+    {
+      "case": "PDF wrong_pad_ra",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'Ra3,2', 'Ra1,6')"
+    },
+    {
+      "case": "PDF wrong_general_ra",
+      "rejected": true,
+      "reason": "roughness parameter text"
+    },
+    {
+      "case": "PDF rough_general_unscaled",
+      "rejected": true,
+      "reason": "roughness short leg"
+    },
+    {
+      "case": "PDF rough_bracket_oversized",
+      "rejected": true,
+      "reason": "roughness short leg"
+    },
+    {
+      "case": "PDF bad_local_scale",
+      "rejected": true,
+      "reason": "physical local roughness geometry and stroke"
+    },
+    {
+      "case": "PDF bad_local_stroke",
+      "rejected": true,
+      "reason": "physical local roughness geometry and stroke"
+    },
+    {
+      "case": "PDF wrong_ear_phi",
+      "rejected": true,
+      "reason": "('table cell', 2, 1, '130')"
+    },
+    {
+      "case": "PDF wrong_ear_width",
+      "rejected": true,
+      "reason": "('table cell', 2, 5, '6')"
+    },
+    {
+      "case": "PDF wrong_notch_phi",
+      "rejected": true,
+      "reason": "('table cell', 3, 1, '250')"
+    },
+    {
+      "case": "PDF wrong_hole_station",
+      "rejected": true,
+      "reason": "('table cell', 2, 2, '32')"
+    },
+    {
+      "case": "PDF wrong_hole_dia",
+      "rejected": true,
+      "reason": "('table cell', 1, 3, '6')"
+    },
+    {
+      "case": "PDF wrong_D_flat",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '2.Д:плоскостьX=9мм;центрO.', '2.Д:плоскостьX=10мм;центрO.')"
+    },
+    {
+      "case": "PDF wrong_step_x",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '3.УступУ1:X=29мм;отверстиясквозные.', '3.УступУ1:X=30мм;отверстиясквозные.')"
+    },
+    {
+      "case": "PDF wrong_tt",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '5.Учебныеотклонения±0,1мм,углов±0,5°.', '5.Учебныеотклонения±0,2мм,углов±0,5°.')"
+    }
+  ],
+  "negative_count": 42,
+  "exact_repeat": true,
+  "manufacturing_release_allowed": false
+}

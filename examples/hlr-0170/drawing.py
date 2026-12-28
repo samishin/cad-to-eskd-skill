@@ -81,7 +81,13 @@ def render(step,pdf,mutation=None):
         s.center((cx-r,cy),(cx+r,cy),anchors=[fn((0,0))]);s.center((cx,cy-r),(cx,cy+r),anchors=[fn((0,0))])
         s.arc(cx,cy,30,42,360 if mutation=='thread_circle' and fn==Right else 270,.22)
     # Source cutting direction marks.
-    for y in (16,168):mark(s,98,y,'А',1 if mutation!='reverse_A' else -1,False,label)
+    # Keep cutting-plane line and arrow exactly at the original geometrical address.
+    # Upper section letter moved beside the arrow, outside auxiliary field 26.
+    if mutation=='old_A_label' or mutation=='reverse_A':mark(s,98,16,'А',1 if mutation!='reverse_A' else -1,False,label)
+    else:
+        s.line((98,13.5),(98,18.5),.65);s.line((89 if mutation=='old_A_shaft' else 92,16),(98,16),.22);s.arrow(98,16,1,0)
+        s.text(94,13.5,'А',label)
+    mark(s,98,168,'А',1 if mutation!='reverse_A' else -1,False,label)
     s.line((20.5,90),(25.5,90),.65);s.line((23,81),(23,90),.22);s.arrow(23,90,0,1);s.text(26,73,'Б',label)
     mark(s,173,90,'Б',1,True,label)
     for y in (27,153):mark(s,245,y,'В',-1,False,label)
@@ -120,6 +126,19 @@ def render(step,pdf,mutation=None):
     if mutation=='old_tt_header':s.text(405,304,'Технические требования',3.3,False)
     for y,txt in [(334,'1. Неуказанные предельные отклонения:'),(340,'   линейных ±0,2 мм, углов ±1°.'),(346,'2. Резьба сквозная. Поле допуска не назначено.'),(352,'3. Не для производства.')]:s.text(405,y,txt,3.3,False)
     old=s.text;s.text=lambda x,y,w,k=3.45,center=True:old(x,y,w,k*CAP,center)
+    # Real source mutations used only by the profile's negative tests.
+    if mutation=='wrong_field26_angle':
+        rotate=s.c.rotate;s.c.rotate=lambda deg:rotate(0 if deg==180 else deg)
+    if mutation in ('wrong_field26_identity','field26_empty'):
+        draw=s.c.drawCentredString;count=[0]
+        def adverse(x,y,t,*args,**kwargs):
+            if t==R['designation']:
+                count[0]+=1
+                if count[0]==2:
+                    if mutation=='field26_empty':return
+                    t='СПУРВ.0171'
+            return draw(x,y,t,*args,**kwargs)
+        s.c.drawCentredString=adverse
     form1(s,designation=R['designation'],name='Гайка фланцевая кольцевая',material=R['material'],scale='2:1',page_format='А2',revision='01',mass_display=check_mass(mass_contract(solid),designation=R['designation'],revision=R['revision'])['display'])
     s.finish()
 if __name__=='__main__':render(ROOT/'SPURV-0170.step',ROOT/'SPURV-0170.pdf')

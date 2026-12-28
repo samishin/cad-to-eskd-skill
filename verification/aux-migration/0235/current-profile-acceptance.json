@@ -1,0 +1,87 @@
+{
+  "id": "СПУРВ.0235",
+  "pdf_sha256": "6e33ab3048307f14843f88161852ed98ba72fc413680be5aeb9855a76f900c87",
+  "profile": "civilian_measuring_spindle_opposed_internal_cones_separate_annular_grooves_flat",
+  "evidence": {
+    "pdf_sha256": "6e33ab3048307f14843f88161852ed98ba72fc413680be5aeb9855a76f900c87",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "civilian_measuring_spindle_opposed_internal_cones_separate_annular_grooves_flat_fixed_nominal_01",
+    "evidence": {
+      "form1_checked": true,
+      "vector_raster_samples": [
+        2974,
+        3308,
+        2942,
+        964
+      ],
+      "addressed_dimensions": 24,
+      "hatch_required_probes": 23,
+      "hatch_forbidden_probes": 10,
+      "addressed_roughness": 2,
+      "cut_trace_addresses": 4,
+      "paper_spacing": [
+        {
+          "id": "overall-to-132",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "132-to-88",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "88-to-52",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "52-to-28",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "outer-groove-starts",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        }
+      ],
+      "manufacturing_release_allowed": false,
+      "geometry": {
+        "faces": 29,
+        "analytic_cylinders": 12,
+        "analytic_cones": 2,
+        "cone_tapers": [
+          0.5,
+          0.3333333333333333
+        ],
+        "material_witnesses": 1152,
+        "section_loops": [
+          2,
+          2
+        ],
+        "volume_mm3": 176417.9719441466,
+        "manufacturing_release_allowed": false
+      }
+    }
+  },
+  "proof_sha256": "aa5c3b4cc2791fe9e54fab94961e9a156c64474cc88b1965d40e828ea5a85352",
+  "render_log_sha256": "557f6c05f69cb7c9b1b1673cd197cf63dd02f31f4a75f2cfe0fc175b9c725fd5",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

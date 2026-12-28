@@ -1,0 +1,90 @@
+{
+  "id": "СПУРВ.0039",
+  "pdf_sha256": "bc43f6051a8e17fb845cd903752531a4d55bc2a2127ad91d95abcd2e44935cac",
+  "evidence": {
+    "pdf_sha256": "bc43f6051a8e17fb845cd903752531a4d55bc2a2127ad91d95abcd2e44935cac",
+    "format": "А3",
+    "zone_um": [
+      11100,
+      12900
+    ],
+    "actual_lead_known": false,
+    "audit": "reopened_seal_journal_and_separate_synthetic_lead_map",
+    "shape_signature": "seal_journal_fixed_nominal_v1",
+    "cad": {
+      "cylinders": [
+        [
+          1.0,
+          30.0,
+          40.0
+        ],
+        [
+          30.0,
+          34.0,
+          36.0
+        ],
+        [
+          34.0,
+          57.0,
+          40.0
+        ],
+        [
+          57.0,
+          69.0,
+          52.0
+        ],
+        [
+          70.0,
+          94.0,
+          28.0
+        ],
+        [
+          77.0,
+          95.0,
+          10.0
+        ]
+      ],
+      "volume_mm3": 112076.31791682,
+      "actual_lead_known": false
+    },
+    "protocol": {
+      "rings": {
+        "status": "within",
+        "release_allowed": false,
+        "lead_mm": 0.0,
+        "angle_deg": 0.0,
+        "ra_range_um": [
+          0.25464711,
+          0.25464711
+        ]
+      },
+      "positive": {
+        "status": "outside",
+        "release_allowed": false,
+        "lead_mm": 0.132,
+        "angle_deg": 0.060184761,
+        "ra_range_um": [
+          0.25464711,
+          0.254648294
+        ]
+      },
+      "negative": {
+        "status": "outside",
+        "release_allowed": false,
+        "lead_mm": -0.132,
+        "angle_deg": -0.060184761,
+        "ra_range_um": [
+          0.25464711,
+          0.254648294
+        ]
+      },
+      "partial": {
+        "status": "not_established",
+        "release_allowed": false,
+        "reason": "zone_coverage"
+      }
+    }
+  },
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

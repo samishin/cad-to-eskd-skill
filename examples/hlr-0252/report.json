@@ -1,0 +1,240 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "one_valid_solid": true,
+    "analytical_volume_mm3": 70409.3748328275,
+    "actual_volume_mm3": 70409.37483282732,
+    "planes": 4,
+    "cylinders": 3,
+    "cones": 1,
+    "zone_A_area_mm2": 1869.2476288859268,
+    "zone_B_area_mm2": 307.72566611769184,
+    "substrate_address_probe_pairs": [
+      15,
+      25
+    ],
+    "coating_geometry_representation": "before coating; virtual requirements only"
+  },
+  "pdf": {
+    "actual_CAD_contour_segments": [
+      1489,
+      1630,
+      1489,
+      1630,
+      390
+    ],
+    "coverage_boundary_arc_marks": 62,
+    "coverage_boundary_straight_marks": 30,
+    "coverage_raster_ink": 92,
+    "coverage_raster_gap_black_ratio": 0.0,
+    "section_hatch_samples": [
+      112,
+      367
+    ],
+    "section_hatch_black_ratios": [
+      0.017857142857142856,
+      1.0
+    ],
+    "auxiliary": {
+      "checked_cells": 7,
+      "upper_mm": [
+        302.00017700195303,
+        422.00017700195303
+      ],
+      "lower_mm": [
+        444.00017700195303,
+        589.000177001953
+      ],
+      "gap_mm": 22,
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          841.0000013563367,
+          594.000177001953
+        ],
+        "bbox_mm": [
+          43.67361005147298,
+          8.38785876168145,
+          66.32294353908962,
+          13.587858973609075
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0252",
+        "glyphs": 10
+      },
+      "graphics_collision": false
+    },
+    "manufacturing_release_allowed": false,
+    "glyph_ink_audit": {
+      "pdf_sha256": "7bb016e730b12f868a7bb8213f99a0e92bd9cee0fde514736aa36a6b75a2dd89",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 70,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    }
+  },
+  "mutations_rejected": [
+    [
+      "od",
+      "bounds actual flat/torus faces"
+    ],
+    [
+      "thickness",
+      "bounds actual flat/torus faces"
+    ],
+    [
+      "flat_shift",
+      "bounds actual flat/torus faces"
+    ],
+    [
+      "flat_mirror",
+      "bounds actual flat/torus faces"
+    ],
+    [
+      "bore",
+      "analytic volume"
+    ],
+    [
+      "counterbore_dia",
+      "analytic volume"
+    ],
+    [
+      "counterbore_depth",
+      "analytic volume"
+    ],
+    [
+      "reverse_counterbore",
+      "actual face addresses/areas"
+    ],
+    [
+      "chamfer",
+      "analytic volume"
+    ],
+    [
+      "false_mask_hole",
+      "one solid eight analytic faces, no physical mask"
+    ],
+    [
+      "no_hatch",
+      "('actual section hatch material/void', [112, 367], [0.017857142857142856, 0.0])"
+    ],
+    [
+      "wrong_cut",
+      "('physical arrow address/direction', (59, 140), (0, -1))"
+    ],
+    [
+      "wrong_rear_scheme",
+      "('native HLR actual contour/address', 'B', (13.0, 0.0), (12.998466026220568, -0.19970219124911956))"
+    ],
+    [
+      "rotate_A",
+      "('actual virtual curved mark', (610, 140), 28, 40.0, 61.14803625377644)"
+    ],
+    [
+      "missing_A_arc",
+      "('actual virtual curved mark', (610, 140), 62, 40.0, 49.311606252078484)"
+    ],
+    [
+      "thin_zone",
+      "('actual virtual curved mark', (610, 140), 28, 40.0, 61.14803625377644)"
+    ],
+    [
+      "solid_zone",
+      "('actual virtual curved mark', (610, 140), 28, 40.0, 61.14803625377644)"
+    ],
+    [
+      "A_tip_mask",
+      "physical coating address dot"
+    ],
+    [
+      "B_shift",
+      "('actual virtual straight mark', (556.0, 341.0), (565.4861660079051, 341.0))"
+    ],
+    [
+      "B_mirror",
+      "('actual virtual straight mark', (556.0, 341.0), (565.4861660079051, 341.0))"
+    ],
+    [
+      "mask_shift",
+      "('actual virtual curved mark', (568, 369), 6, 0.0, 71.14624505928853)"
+    ],
+    [
+      "missing_mask",
+      "('actual virtual curved mark', (568, 369), 6, 0.0, 71.14624505928853)"
+    ],
+    [
+      "missing_B_edge",
+      "('actual virtual straight mark', (580.0, 341.0), (580.0, 351.0178890876565))"
+    ],
+    [
+      "B_tip_mask",
+      "physical coating address dot"
+    ],
+    [
+      "swap_letters",
+      "('addressed text', 'А', (542, 87.212))"
+    ],
+    [
+      "wrong_mask_dims",
+      "('addressed text', '6±0,2', (562.001, 408.099))"
+    ],
+    [
+      "swap_codes",
+      "('coating authority/stage TT', '1. Покрытие поверхности А — Нб15,')"
+    ],
+    [
+      "wrong_stage",
+      "('coating authority/stage TT', '3. Размеры и шероховатость — до покрытия.')"
+    ],
+    [
+      "old_text_overlap",
+      "('addressed text', '3±0,1', (386.5, 243.599))"
+    ],
+    [
+      "old_chamfer_leader",
+      "('actual dimension line', (367, 208), (367, 175))"
+    ],
+    [
+      "masked_dot_A",
+      "actual coating address dot visible"
+    ],
+    [
+      "masked_mask_dot",
+      "actual coating address dot visible"
+    ],
+    [
+      "masked_TT",
+      "unsupported content operator"
+    ]
+  ],
+  "same_text_multiset_rejected": [
+    "no_hatch",
+    "wrong_cut",
+    "wrong_rear_scheme",
+    "rotate_A",
+    "missing_A_arc",
+    "thin_zone",
+    "solid_zone",
+    "A_tip_mask",
+    "B_shift",
+    "B_mirror",
+    "mask_shift",
+    "missing_mask",
+    "missing_B_edge",
+    "B_tip_mask",
+    "swap_letters",
+    "old_text_overlap",
+    "old_chamfer_leader"
+  ],
+  "sha256": {
+    "SPURV-0252.step": "3a52c06877d8bb3bfbe2148bd895379f55f7c318e6d9705a74c1aa2f34e0de7d",
+    "SPURV-0252.pdf": "7bb016e730b12f868a7bb8213f99a0e92bd9cee0fde514736aa36a6b75a2dd89",
+    "requirements.json": "3971eeb3583a87f3d3b32d76364fbdf56bbc196f45da4c05a09f14adce96bed7"
+  }
+}

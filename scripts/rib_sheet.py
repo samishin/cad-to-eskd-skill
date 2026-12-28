@@ -120,7 +120,7 @@ def render(report,pdf):
     sheet=Sheet.__new__(Sheet)
     sheet.c,sheet.w,sheet.h=c,W,H
     form1(sheet,designation="СПУРВ.0006",name="Кронштейн с ребром",material="",
-          scale="1:1",page_format="А3",revision=None,auxiliary=False,
+          scale="1:1",page_format="А3",revision=None,auxiliary=True,
           blank_organization=True)
     c.showPage();c.save()
 

@@ -206,6 +206,6 @@ def render(step,pdf,mutation=None):
   if mutation=='missing_axis_radius' and 'Центролинии лежат' in line:continue
   if mutation=='missing_cap_rule' and 'Концы канавок' in line:continue
   s.text(321 if mutation=='tt_old_position' else 718,(460+i*9) if mutation=='tt_old_position' else (449+i*6.5),line,3.5,False)
- form1(s,designation=R['designation'],name=R['name'],material='',scale='2:1',page_format='А1',revision='01',mass_display='')
+ form1(s,designation=R['designation'],name=R['name'],material='',scale='2:1',page_format='А1',revision='01',mass_display='',audit_mutation=mutation)
  s.finish()
 if __name__=='__main__':render(ROOT/'SPURV-0248.step',ROOT/'SPURV-0248.pdf')

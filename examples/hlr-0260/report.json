@@ -1,0 +1,256 @@
+{
+  "cad": {
+    "solid_volume_mm3": 64679.02694624575,
+    "analytic_volume_mm3": 64679.02694624645,
+    "cylinders": 5,
+    "cones": 3,
+    "flat_faces": 2,
+    "blind_flat_floor": true,
+    "material_void_probes": 532,
+    "no_helical_surface_claim": true,
+    "section_loops": [
+      1,
+      1
+    ]
+  },
+  "pdf": {
+    "cad_contour_segments": 4194,
+    "suppressed_ordinary_chamfer_ring_segments": 543,
+    "hatch_lines": 726,
+    "working_dimensions": 15,
+    "chamfer_dimensions": 3,
+    "symbolic_arcs": [
+      {
+        "center_mm": [
+          430,
+          115
+        ],
+        "radius_mm": 22.6,
+        "extent_deg": 270,
+        "raster_probes": 10
+      },
+      {
+        "center_mm": [
+          70,
+          115
+        ],
+        "radius_mm": 12,
+        "extent_deg": 270,
+        "raster_probes": 10
+      }
+    ],
+    "external_thread_root_gap_paper_mm": 1.4,
+    "internal_thread_major_gap_paper_mm": 1.5,
+    "external_full_length_mm": 20,
+    "internal_full_length_mm": 22,
+    "blind_depth_mm": 28,
+    "form1_aux_cells": 7,
+    "graph26": "same validated designation;180deg",
+    "aux_glyph_raster_witnesses": 79,
+    "aux_grid_raster_witnesses": 351,
+    "release_allowed": false
+  },
+  "negatives": [
+    {
+      "mutation": "length",
+      "kind": "STEP",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "left_shoulder",
+      "kind": "STEP",
+      "reason": "analytic volume"
+    },
+    {
+      "mutation": "right_shoulder",
+      "kind": "STEP",
+      "reason": "analytic volume"
+    },
+    {
+      "mutation": "left_d",
+      "kind": "STEP",
+      "reason": "analytic volume"
+    },
+    {
+      "mutation": "mid_d",
+      "kind": "STEP",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "right_d",
+      "kind": "STEP",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "left_chamfer",
+      "kind": "STEP",
+      "reason": "analytic volume"
+    },
+    {
+      "mutation": "right_chamfer",
+      "kind": "STEP",
+      "reason": "analytic volume"
+    },
+    {
+      "mutation": "mouth_chamfer",
+      "kind": "STEP",
+      "reason": "analytic volume"
+    },
+    {
+      "mutation": "flat_gap",
+      "kind": "STEP",
+      "reason": "analytic volume"
+    },
+    {
+      "mutation": "flat_offset",
+      "kind": "STEP",
+      "reason": "analytic volume"
+    },
+    {
+      "mutation": "one_flat",
+      "kind": "STEP",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "socket_depth",
+      "kind": "STEP",
+      "reason": "analytic volume"
+    },
+    {
+      "mutation": "socket_d",
+      "kind": "STEP",
+      "reason": "analytic volume"
+    },
+    {
+      "mutation": "socket_offset",
+      "kind": "STEP",
+      "reason": "('true cylinder', (5.25, 0, 0, 1, 72, 99, 890.6415172927063))"
+    },
+    {
+      "mutation": "through",
+      "kind": "STEP",
+      "reason": "analytic volume"
+    },
+    {
+      "mutation": "conical_floor",
+      "kind": "STEP",
+      "reason": "analytic volume"
+    },
+    {
+      "mutation": "wrong_length",
+      "kind": "PDF",
+      "reason": "('text address', '100±0,2', ['101±0,2'])"
+    },
+    {
+      "mutation": "wrong_ext_note",
+      "kind": "PDF",
+      "reason": "('text address', 'M24×2–6g', ['M24×3–6g'])"
+    },
+    {
+      "mutation": "wrong_int_note",
+      "kind": "PDF",
+      "reason": "('text address', 'M12×1,5–6H', ['M12×1,75–6H'])"
+    },
+    {
+      "mutation": "wrong_ext_bound",
+      "kind": "PDF",
+      "reason": "external root line or bound"
+    },
+    {
+      "mutation": "wrong_int_bound",
+      "kind": "PDF",
+      "reason": "internal major line or bound"
+    },
+    {
+      "mutation": "wrong_gap",
+      "kind": "PDF",
+      "reason": "external root line or bound"
+    },
+    {
+      "mutation": "omit_arc",
+      "kind": "PDF",
+      "reason": "actual three-quarter thread arc"
+    },
+    {
+      "mutation": "whole_arc",
+      "kind": "PDF",
+      "reason": "actual three-quarter thread arc"
+    },
+    {
+      "mutation": "show_chamfer_ring",
+      "kind": "PDF",
+      "reason": "ordinary chamfer ring incorrectly in thread end view"
+    },
+    {
+      "mutation": "wrong_chamfer",
+      "kind": "PDF",
+      "reason": "('text address', '1±0,1×45°', ['2±0,1×45°'])"
+    },
+    {
+      "mutation": "wrong_A",
+      "kind": "PDF",
+      "reason": "('text address', 'А–А', ['Б–Б'])"
+    },
+    {
+      "mutation": "wrong_flat",
+      "kind": "PDF",
+      "reason": "('text address', '26±0,1', ['27±0,1'])"
+    },
+    {
+      "mutation": "wrong_int_length",
+      "kind": "PDF",
+      "reason": "('text address', '22±0,1', ['23±0,1'])"
+    },
+    {
+      "mutation": "wrong_depth",
+      "kind": "PDF",
+      "reason": "('text address', '28±0,1', ['29±0,1'])"
+    },
+    {
+      "mutation": "wrong_scope",
+      "kind": "PDF",
+      "reason": "('text address', 'Условное изображение, не винтовая модель.', ['    Винтовая геометрия подтверждена.'])"
+    },
+    {
+      "mutation": "missing_ra",
+      "kind": "PDF",
+      "reason": "('text address', 'Ra 6,3', [])"
+    },
+    {
+      "mutation": "omit_hatch",
+      "kind": "PDF",
+      "reason": "two actual clipped hatch regions"
+    },
+    {
+      "mutation": "aux_old_y",
+      "kind": "PDF",
+      "reason": ""
+    },
+    {
+      "mutation": "aux_wrong_designation",
+      "kind": "PDF",
+      "reason": "('text address', 'СПУРВ.0260', ['СПУРВ.9999'])"
+    },
+    {
+      "mutation": "aux_empty",
+      "kind": "PDF",
+      "reason": "('text address', 'СПУРВ.0260', [])"
+    },
+    {
+      "mutation": "aux_wrong_rotation",
+      "kind": "PDF",
+      "reason": "('text address', 'СПУРВ.0260', ['СПУРВ.0260'])"
+    },
+    {
+      "mutation": "mask_graph26",
+      "kind": "PDF",
+      "reason": "masked auxiliary glyph"
+    }
+  ],
+  "negative_count": 39,
+  "repeat_pdf_byte_exact": true,
+  "step_sha256": "6df317483d439eefaffd895ecd24a2ec45b3136b5885c3c4d25ea160b947e2a5",
+  "pdf_sha256": "8a5e0422653e714b6573917650f3a7bac88aa3d531c1df47f30f9c19ffd052d2",
+  "requirements_sha256": "93ab1d838b43ebd6acb4b263a83615297725226a36d4facf39e339e03e0e2303",
+  "manufacturing_release_allowed": false
+}

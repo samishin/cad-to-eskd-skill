@@ -1,0 +1,141 @@
+{
+  "id": "СПУРВ.0098",
+  "pdf_sha256": "3ab78b6e4ebdcc832878df82164325e55550dde02afd0428a4ab005a841eb185",
+  "profile": "asymmetric_educational_straight_rack",
+  "evidence": {
+    "pdf_sha256": "3ab78b6e4ebdcc832878df82164325e55550dde02afd0428a4ab005a841eb185",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "asymmetric_educational_straight_rack_fixed_nominal_01",
+    "evidence": {
+      "HLR_sample_counts": [
+        772,
+        2644,
+        926,
+        915,
+        246
+      ],
+      "mount_table_cells": 21,
+      "raster_dark_fractions": {
+        "A_material": 0.08046882694770019,
+        "A_void": 0.0,
+        "B_material": 0.07916871860533832,
+        "B_void": 0.0
+      },
+      "dimension_lines": 8,
+      "crosses": 2,
+      "actual_text_layout": {
+        "physical_label_heights": [
+          {
+            "label": "А-А",
+            "center_baseline_mm": [
+              450,
+              73
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "Б-Б",
+            "center_baseline_mm": [
+              450,
+              190
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "А",
+            "center_baseline_mm": [
+              35,
+              220
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "А",
+            "center_baseline_mm": [
+              295,
+              220
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "Б",
+            "center_baseline_mm": [
+              35,
+              161
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "Б",
+            "center_baseline_mm": [
+              295,
+              161
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "В",
+            "center_baseline_mm": [
+              142.5,
+              52.5
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          }
+        ],
+        "reference_dimension_ink_height_mm": 3.457,
+        "tt_header_omitted": true,
+        "tt_above_form1": true
+      },
+      "detail_letter_ink_height_mm": 6.985,
+      "geometry": {
+        "faces": 40,
+        "cylinders": [
+          [
+            5.0,
+            111.0,
+            15.0,
+            0.0,
+            3.0
+          ],
+          [
+            3.5,
+            8.0,
+            8.0,
+            0.0,
+            8.0
+          ],
+          [
+            6.0,
+            8.0,
+            8.0,
+            8.0,
+            12.0
+          ],
+          [
+            3.0,
+            111.0,
+            15.0,
+            3.0,
+            12.0
+          ]
+        ],
+        "tooth_faces_checked": 21,
+        "tooth_material_witnesses": 35,
+        "analytic_volume_mm3": 35049.646123871265,
+        "volume_mm3": 35049.64612387195,
+        "standard_gear_engagement_confirmed": false
+      }
+    }
+  },
+  "proof_sha256": "3d287366c8a752701126a4917f1371226aa16168bdf440be1674f2cd13bd62e4",
+  "render_log_sha256": "70b5497eeecf5675fc9c44508d68f7538d74d73980cf9d052016ad9bbdc400bf",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

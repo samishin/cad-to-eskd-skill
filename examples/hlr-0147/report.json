@@ -209,10 +209,11 @@
     "actual_HLR_and_section_samples": [
       1848,
       1187,
-      672,
-      518
+      2028,
+      518,
+      1342
     ],
-    "dimension_lines_checked": 9,
+    "dimension_lines_checked": 8,
     "actual_letter_size_ratio": 2,
     "section_loops": [
       2,
@@ -229,7 +230,9 @@
     },
     "local_roughness_h_mm": 4,
     "local_roughness_H_mm": 7.8,
-    "local_roughness_stroke_mm": 0.22
+    "local_roughness_stroke_mm": 0.22,
+    "section_710_rear_samples": 1342,
+    "B_B_full_cut": true
   },
   "mutations_rejected": [
     [
@@ -322,7 +325,7 @@
     ],
     [
       "slot_depth",
-      "('addressed size', (196, 211, 203, 225), '7±0,05', '6±0,05')"
+      "('addressed size', (207, 222, 227, 231), '7±0,05', '6±0,05')"
     ],
     [
       "step_z",
@@ -358,7 +361,7 @@
     ],
     [
       "angle",
-      "('addressed size', (513, 71, 527, 88), '61°±0,5°', '60°±0,5°')"
+      "('addressed size', (528, 62, 542, 79), '61°±0,5°', '60°±0,5°')"
     ],
     [
       "angle_direction",
@@ -389,8 +392,20 @@
       "roughness short leg"
     ],
     [
+      "b_section_only",
+      "('physical HLR vector', 2)"
+    ],
+    [
+      "old_short_depth_overlap",
+      "('addressed size', (207, 222, 227, 231), '', '6±0,05')"
+    ],
+    [
       "physical crown slot wall mask",
       "local physical slot wall raster"
+    ],
+    [
+      "B_B rear-only mask",
+      "§7.10 actual rear-only hex outline raster"
     ]
   ],
   "volume_deltas_mm3": {
@@ -415,7 +430,7 @@
   "STEP_same_except_FILE_NAME_time": true,
   "sha256": {
     "SPURV-0147.step": "31c3f332f9c9e884c54197b7e3a6f9d3355373f1f8b40ded5419c04ad6ad0050",
-    "SPURV-0147.pdf": "32971550a5e3965471557310b2f054d2656d9111efb5e147df4731385b1f623f",
+    "SPURV-0147.pdf": "18ec938e4a45ad9ae1f15e5c700f2adca9e1159953eb8b0f587c79cfce7770b0",
     "requirements.json": "7a181f27c9752f2524c9e6a7130a94ed28e2025477424fa8b50dac9c5b1c1e5d"
   }
 }

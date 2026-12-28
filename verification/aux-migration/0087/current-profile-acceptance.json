@@ -1,0 +1,125 @@
+{
+  "id": "СПУРВ.0087",
+  "pdf_sha256": "8b1847a8fa920c1f5469eb6c70887e102f4f0d52d28dfa3ba6a0fbcf14565316",
+  "profile": "spherical_alignment_washer",
+  "evidence": {
+    "pdf_sha256": "8b1847a8fa920c1f5469eb6c70887e102f4f0d52d28dfa3ba6a0fbcf14565316",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "spherical_alignment_washer_fixed_nominal_01",
+    "evidence": {
+      "HLR_sample_counts": [
+        1072,
+        2106,
+        174
+      ],
+      "dimension_lines": 6,
+      "sphere_radial_leader": true,
+      "detail_scale": 10,
+      "unilateral_fit": {
+        "nominal": "⌀22H7",
+        "deviation": "(+0,021)",
+        "origin_mm": [
+          161.344,
+          152.3
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      },
+      "actual_surface_leaders": 7,
+      "form1_organization_blank": true,
+      "TT_above_stamp_without_heading": true,
+      "geometry": {
+        "faces": 10,
+        "cylinders": [
+          [
+            30.0,
+            0.0,
+            0.0,
+            0.8,
+            6.0
+          ],
+          [
+            15.0,
+            0.0,
+            0.0,
+            0.5,
+            4.0
+          ],
+          [
+            11.0,
+            0.0,
+            0.0,
+            4.0,
+            13.0
+          ]
+        ],
+        "cones": [
+          [
+            44.999999999974314,
+            0.0,
+            0.0,
+            -29.200000000026183,
+            0.0,
+            0.8000000000000005
+          ],
+          [
+            44.999999999974314,
+            0.0,
+            0.0,
+            15.5000000000139,
+            0.0,
+            0.5000000000000001
+          ],
+          [
+            44.999999999974314,
+            0.0,
+            0.0,
+            1.999999999990136,
+            13.0,
+            14.0
+          ]
+        ],
+        "planes": [
+          [
+            0.0,
+            0.0,
+            -1.0,
+            1923.8799251318528
+          ],
+          [
+            4.0,
+            4.0,
+            -1.0,
+            326.72563597333857
+          ],
+          [
+            14.0,
+            14.0,
+            1.0,
+            163.3628179866692
+          ]
+        ],
+        "sphere": [
+          [
+            50.0,
+            -1.705302565824e-13,
+            0.0,
+            -34.0,
+            6.0,
+            14.0,
+            2513.274122869706
+          ]
+        ],
+        "analytical_volume_mm3": 24269.36559406615,
+        "volume_mm3": 24269.365594049978,
+        "sphere_true_radius_mm": 50,
+        "sphere_axis_center_offset_mm": 0,
+        "closed_section_loops": 2
+      }
+    }
+  },
+  "proof_sha256": "2af90a2d68f451e6655fd90430a42481dbaf6dd0f59a5e7fc83e70221298cdb0",
+  "render_log_sha256": "796481c74eee5bd1480f26657bf5649d23e5e2acbc1c2873976cf73dc8b9a9c1",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

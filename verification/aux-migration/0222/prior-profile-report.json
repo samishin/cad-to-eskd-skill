@@ -1,0 +1,335 @@
+{
+  "status": "pass",
+  "geometry": {
+    "faces": 23,
+    "volume_mm3": 115946.05086506438,
+    "analytic_volume_mm3": 115946.0508650667,
+    "material_void_probes": 445,
+    "planes": 11,
+    "cylinders": 8,
+    "cones": 3,
+    "torus_quarter": true,
+    "torus_major_minor_mm": [
+      34,
+      6
+    ],
+    "torus_tangent_cylinder_x": 18,
+    "torus_tangent_shoulder_x": 24,
+    "flat_normal_offsets_mm": [
+      17,
+      15,
+      21
+    ],
+    "flat_normal_angles_deg": [
+      0,
+      180,
+      45
+    ]
+  },
+  "pdf": {
+    "form1_checked": true,
+    "vector_raster_samples": [
+      2739,
+      2720,
+      3644,
+      3579,
+      1529
+    ],
+    "axial_baseline_stations": 6,
+    "dimension_lines": 18,
+    "radius_leaders": 1,
+    "flat_addresses": 3,
+    "flat_table_cells": 20,
+    "roughness_addresses": 4,
+    "cut_trace_addresses": 2,
+    "diameter_text_axis_bbox_mm": {
+      "⌀44±0,1": [
+        583.6258748372395,
+        182.96600680881073,
+        588.8063079833984,
+        197.03140580919052
+      ],
+      "⌀26±0,1": [
+        610.6256910536024,
+        183.11668667263453,
+        615.8061241997613,
+        196.88307291666663
+      ],
+      "⌀20±0,05": [
+        628.6258412679035,
+        181.80238274468314,
+        633.8062744140624,
+        198.193824089898
+      ],
+      "⌀56±0,1": [
+        638.6257046169704,
+        183.05458882649737,
+        643.8061377631293,
+        196.94913262261284
+      ],
+      "⌀72±0,1": [
+        658.6257327609592,
+        183.15199890136716,
+        663.806165907118,
+        196.84713626437716
+      ],
+      "⌀60±0,1": [
+        680.625983344184,
+        183.11427510579426,
+        685.8064164903428,
+        196.88537682427298
+      ],
+      "⌀28±0,1": [
+        715.6257849799262,
+        183.06811082628036,
+        720.806218126085,
+        196.92940945095484
+      ],
+      "⌀48±0,1": [
+        747.6258558485242,
+        182.9635521782769,
+        752.8063320583767,
+        197.03373124864365
+      ]
+    },
+    "manufacturing_release_allowed": false,
+    "paper_spacing": [
+      {
+        "id": "overall-L",
+        "against": "contour",
+        "centerline_gap_mm": 23,
+        "minimum_mm": 10.0,
+        "both_visible": true,
+        "state": "selected_pair_ok"
+      },
+      {
+        "id": "OD-L",
+        "against": "contour",
+        "centerline_gap_mm": 21,
+        "minimum_mm": 10.0,
+        "both_visible": true,
+        "state": "selected_pair_ok"
+      },
+      {
+        "id": "OD-R",
+        "against": "contour",
+        "centerline_gap_mm": 23,
+        "minimum_mm": 10.0,
+        "both_visible": true,
+        "state": "selected_pair_ok"
+      },
+      {
+        "id": "baseline-near",
+        "against": "contour",
+        "centerline_gap_mm": 43,
+        "minimum_mm": 10.0,
+        "both_visible": true,
+        "state": "selected_pair_ok"
+      }
+    ]
+  },
+  "negatives": [
+    {
+      "case": "STEP:length",
+      "reason": "envelope"
+    },
+    {
+      "case": "STEP:left_cone_start",
+      "reason": "true cylindrical addresses and trimmed area"
+    },
+    {
+      "case": "STEP:left_cone_end",
+      "reason": "true cylindrical addresses and trimmed area"
+    },
+    {
+      "case": "STEP:torus_start",
+      "reason": "plane bounds, flat normals and segment areas"
+    },
+    {
+      "case": "STEP:flange_end",
+      "reason": "plane bounds, flat normals and segment areas"
+    },
+    {
+      "case": "STEP:right_cone_start",
+      "reason": "true cylindrical addresses and trimmed area"
+    },
+    {
+      "case": "STEP:right_cone_end",
+      "reason": "true cylindrical addresses and trimmed area"
+    },
+    {
+      "case": "STEP:left_collar_d",
+      "reason": "plane bounds, flat normals and segment areas"
+    },
+    {
+      "case": "STEP:land_d",
+      "reason": "plane bounds, flat normals and segment areas"
+    },
+    {
+      "case": "STEP:flange_d",
+      "reason": "envelope"
+    },
+    {
+      "case": "STEP:rolling_d",
+      "reason": "plane bounds, flat normals and segment areas"
+    },
+    {
+      "case": "STEP:right_collar_d",
+      "reason": "plane bounds, flat normals and segment areas"
+    },
+    {
+      "case": "STEP:torus_r",
+      "reason": "plane bounds, flat normals and segment areas"
+    },
+    {
+      "case": "STEP:straight_torus",
+      "reason": "true three cone angles/axial addresses"
+    },
+    {
+      "case": "STEP:left_cb_d",
+      "reason": "plane bounds, flat normals and segment areas"
+    },
+    {
+      "case": "STEP:left_cb_depth",
+      "reason": "plane bounds, flat normals and segment areas"
+    },
+    {
+      "case": "STEP:bore_d",
+      "reason": "plane bounds, flat normals and segment areas"
+    },
+    {
+      "case": "STEP:right_bore_d",
+      "reason": "plane bounds, flat normals and segment areas"
+    },
+    {
+      "case": "STEP:inner_cone_start",
+      "reason": "true cylindrical addresses and trimmed area"
+    },
+    {
+      "case": "STEP:inner_cone_end",
+      "reason": "true cylindrical addresses and trimmed area"
+    },
+    {
+      "case": "STEP:flat1_offset",
+      "reason": "plane bounds, flat normals and segment areas"
+    },
+    {
+      "case": "STEP:flat2_offset",
+      "reason": "plane bounds, flat normals and segment areas"
+    },
+    {
+      "case": "STEP:flat1_length",
+      "reason": "plane bounds, flat normals and segment areas"
+    },
+    {
+      "case": "STEP:flat2_length",
+      "reason": "plane bounds, flat normals and segment areas"
+    },
+    {
+      "case": "STEP:flat3_offset",
+      "reason": "plane bounds, flat normals and segment areas"
+    },
+    {
+      "case": "STEP:flat3_length",
+      "reason": "plane bounds, flat normals and segment areas"
+    },
+    {
+      "case": "STEP:flat3_angle",
+      "reason": "plane bounds, flat normals and segment areas"
+    },
+    {
+      "case": "PDF:no_hatch",
+      "reason": "('missing hatch', (623, 153))"
+    },
+    {
+      "case": "PDF:wrong_section_label",
+      "reason": ""
+    },
+    {
+      "case": "PDF:reverse_section",
+      "reason": ""
+    },
+    {
+      "case": "PDF:wrong_torus_station",
+      "reason": "('axial station', '18±0,1')"
+    },
+    {
+      "case": "PDF:wrong_length",
+      "reason": "('dimension text', '60±0,2', '61±0,2')"
+    },
+    {
+      "case": "PDF:wrong_torus_r",
+      "reason": ""
+    },
+    {
+      "case": "PDF:wrong_torus_ra",
+      "reason": "('Ra address', (264.4852813742386, 234.51471862576142))"
+    },
+    {
+      "case": "PDF:wrong_rolling_ra",
+      "reason": "('Ra address', (300, 235))"
+    },
+    {
+      "case": "PDF:wrong_bore",
+      "reason": "('dimension text', '⌀20±0,05', '⌀20±0,1')"
+    },
+    {
+      "case": "PDF:wrong_flange",
+      "reason": "('dimension text', '⌀72±0,1', '⌀73±0,1')"
+    },
+    {
+      "case": "PDF:wrong_right_bore",
+      "reason": "('dimension text', '⌀28±0,1', '⌀29±0,1')"
+    },
+    {
+      "case": "PDF:wrong_cb_depth",
+      "reason": ""
+    },
+    {
+      "case": "PDF:wrong_inner_start",
+      "reason": "('dimension text', '34±0,1', '35±0,1')"
+    },
+    {
+      "case": "PDF:wrong_inner_end",
+      "reason": "('dimension text', '20±0,1', '21±0,1')"
+    },
+    {
+      "case": "PDF:wrong_bore_ra",
+      "reason": "('Ra address', (474.14213562373095, 189.14213562373095))"
+    },
+    {
+      "case": "PDF:swap_flat",
+      "reason": "('flat label', 'Л1', 'Л2')"
+    },
+    {
+      "case": "PDF:wrong_flat_offset",
+      "reason": "('flat table cell', 2, 3, '15±0,1')"
+    },
+    {
+      "case": "PDF:wrong_flat_angle",
+      "reason": "('flat table cell', 3, 4, '45°±1°')"
+    },
+    {
+      "case": "PDF:wrong_cone_ref",
+      "reason": "exact TT clauses"
+    },
+    {
+      "case": "PDF:missing_general",
+      "reason": ""
+    },
+    {
+      "case": "PDF:masked_section",
+      "reason": "('missing hatch', (623, 153))"
+    },
+    {
+      "case": "PDF:axis_over_diameter_text",
+      "reason": "('axis intersects exact diameter glyph bbox', '⌀20±0,05', (627.0000145806206, 190.0000305175781), (634.9999999999999, 190.0000305175781))"
+    }
+  ],
+  "negative_count": 49,
+  "exact_pdf_repeat": true,
+  "step_sha256": "907bba2d4edc986b63182824272038bcc8009f82e64f7b3f4643ef3b983d4e77",
+  "pdf_sha256": "6c2f3b64f902ee3ace16262e6924e07309fbb9523d7821a8d1d180635b49465c",
+  "requirements_sha256": "ba101de4581c1eccdfb88536344b218aa4f6a516d1b024831589df800d5e9f1d",
+  "manufacturing_release_allowed": false
+}

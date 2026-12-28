@@ -1,411 +1,318 @@
 {
-  "status": "educational_verified_only",
-  "manufacturing_release_allowed": false,
-  "geometry": {
-    "occurrences": {
-      "P1_BASE": {
-        "bbox_mm": [
-          0.0,
-          12.0,
-          0.0,
-          72.0,
-          0.0,
-          60.0
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "c595babda3cbb65422c2718bf63e7b4c29dea32627687264bbe7cd40655824be",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "cantilever_bearing_roller_assembly_fixed_nominal_01",
+    "evidence": {
+      "full_HLR_sample_counts": [
+        1136,
+        2973,
+        1661
+      ],
+      "six_addressed_position_dots": true,
+      "checked_dim_lines": 9,
+      "checked_crosses": 5,
+      "bearing_half_crosses": 4,
+      "full_cut_with_component_hatching": true,
+      "mass_estimate": "0,726",
+      "form2": {
+        "form2_mm": [
+          185,
+          40
         ],
-        "volume_mm3": 49128.805539951965,
-        "cylinders": [
-          [
-            3.5,
-            62.0,
-            10.0,
-            0.0,
-            12.0
-          ],
-          [
-            3.5,
-            62.0,
-            50.0,
-            0.0,
-            12.0
-          ],
-          [
-            3.5,
-            10.0,
-            10.0,
-            0.0,
-            12.0
-          ],
-          [
-            3.5,
-            10.0,
-            50.0,
-            0.0,
-            12.0
-          ],
-          [
-            5.0,
-            36.0,
-            30.0,
-            1.0,
-            12.0
-          ]
+        "checked_graphs": [
+          "1",
+          "2",
+          "4",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
         ],
-        "position": 1
+        "graph9": "unknown_blank_blocker",
+        "graph35": "not_inserted_without_authority",
+        "required_segments": 24,
+        "organization_verified": false,
+        "release_allowed": false
       },
-      "P2_ROLLER": {
-        "bbox_mm": [
-          16.0,
-          44.0,
-          13.0,
-          59.0,
-          7.0,
-          53.0
-        ],
-        "volume_mm3": 26829.201261657334,
-        "cylinders": [
-          [
-            23.0,
-            36.0,
-            30.0,
-            16.0,
-            44.0
-          ],
-          [
-            16.0,
-            36.0,
-            30.0,
-            34.0,
-            44.0
-          ],
-          [
-            16.0,
-            36.0,
-            30.0,
-            16.0,
-            26.0
-          ],
-          [
-            12.0,
-            36.0,
-            30.0,
-            26.0,
-            34.0
-          ]
-        ],
-        "position": 2
+      "specification_sha256": "8be12f9279bab2f1f32216600355a9910c51183c2cf79da6ff01ad266c069ac2",
+      "csv_sha256": "14b530d2003acd9d893b039a6d9da2ee13a3180bde21b12adb810563db8b3425",
+      "five_unique_positions": true,
+      "six_occurrences": true,
+      "separate_specification_A4": true,
+      "geometry": {
+        "occurrences": {
+          "P1_BASE": {
+            "bbox_mm": [
+              0.0,
+              12.0,
+              0.0,
+              72.0,
+              0.0,
+              60.0
+            ],
+            "volume_mm3": 49128.805539951965,
+            "cylinders": [
+              [
+                3.5,
+                62.0,
+                10.0,
+                0.0,
+                12.0
+              ],
+              [
+                3.5,
+                62.0,
+                50.0,
+                0.0,
+                12.0
+              ],
+              [
+                3.5,
+                10.0,
+                10.0,
+                0.0,
+                12.0
+              ],
+              [
+                3.5,
+                10.0,
+                50.0,
+                0.0,
+                12.0
+              ],
+              [
+                5.0,
+                36.0,
+                30.0,
+                1.0,
+                12.0
+              ]
+            ],
+            "position": 1
+          },
+          "P2_ROLLER": {
+            "bbox_mm": [
+              16.0,
+              44.0,
+              13.0,
+              59.0,
+              7.0,
+              53.0
+            ],
+            "volume_mm3": 26829.201261657334,
+            "cylinders": [
+              [
+                23.0,
+                36.0,
+                30.0,
+                16.0,
+                44.0
+              ],
+              [
+                16.0,
+                36.0,
+                30.0,
+                34.0,
+                44.0
+              ],
+              [
+                16.0,
+                36.0,
+                30.0,
+                16.0,
+                26.0
+              ],
+              [
+                12.0,
+                36.0,
+                30.0,
+                26.0,
+                34.0
+              ]
+            ],
+            "position": 2
+          },
+          "P3_AXLE": {
+            "bbox_mm": [
+              2.0,
+              51.0,
+              27.5,
+              44.5,
+              20.185045423774273,
+              39.81495457622573
+            ],
+            "volume_mm3": 6409.901845663077,
+            "cylinders": [
+              [
+                8.0,
+                36.0,
+                30.0,
+                44.0,
+                46.0
+              ],
+              [
+                6.0,
+                36.0,
+                30.0,
+                16.0,
+                44.0
+              ],
+              [
+                8.0,
+                36.0,
+                30.0,
+                12.0,
+                16.0
+              ],
+              [
+                5.0,
+                36.0,
+                30.0,
+                2.0,
+                12.0
+              ]
+            ],
+            "position": 3
+          },
+          "P4_SPACER": {
+            "bbox_mm": [
+              26.0,
+              34.0,
+              28.0,
+              44.0,
+              22.0,
+              38.0
+            ],
+            "volume_mm3": 703.7167544041291,
+            "cylinders": [
+              [
+                8.0,
+                36.0,
+                30.0,
+                26.0,
+                34.0
+              ],
+              [
+                6.0,
+                36.0,
+                30.0,
+                26.0,
+                34.0
+              ]
+            ],
+            "position": 4
+          },
+          "P5_BEARING_L": {
+            "bbox_mm": [
+              16.0,
+              26.0,
+              20.0,
+              52.0,
+              14.0,
+              46.0
+            ],
+            "volume_mm3": 6911.503837897697,
+            "cylinders": [
+              [
+                16.0,
+                36.0,
+                30.0,
+                16.0,
+                26.0
+              ],
+              [
+                6.0,
+                36.0,
+                30.0,
+                16.0,
+                26.0
+              ]
+            ],
+            "position": 5
+          },
+          "P5_BEARING_R": {
+            "bbox_mm": [
+              34.0,
+              44.0,
+              20.0,
+              52.0,
+              14.0,
+              46.0
+            ],
+            "volume_mm3": 6911.503837897697,
+            "cylinders": [
+              [
+                16.0,
+                36.0,
+                30.0,
+                34.0,
+                44.0
+              ],
+              [
+                6.0,
+                36.0,
+                30.0,
+                34.0,
+                44.0
+              ]
+            ],
+            "position": 5
+          }
+        },
+        "quantities": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 2
+        },
+        "pairwise_overlap_mm3": {
+          "P1_BASE P2_ROLLER": 0.0,
+          "P1_BASE P3_AXLE": 0.0,
+          "P1_BASE P4_SPACER": 0.0,
+          "P1_BASE P5_BEARING_L": 0.0,
+          "P1_BASE P5_BEARING_R": 0.0,
+          "P2_ROLLER P3_AXLE": 0.0,
+          "P2_ROLLER P4_SPACER": 0.0,
+          "P2_ROLLER P5_BEARING_L": 0.0,
+          "P2_ROLLER P5_BEARING_R": 0.0,
+          "P3_AXLE P4_SPACER": 0.0,
+          "P3_AXLE P5_BEARING_L": 0.0,
+          "P3_AXLE P5_BEARING_R": 0.0,
+          "P4_SPACER P5_BEARING_L": 0.0,
+          "P4_SPACER P5_BEARING_R": 0.0,
+          "P5_BEARING_L P5_BEARING_R": 0.0
+        },
+        "nominal_rotation_overlap_mm3": {
+          "0": 0.0,
+          "45": 0.0,
+          "90": 0.0,
+          "135": 0.0,
+          "180": 0.0
+        },
+        "mass_estimate_kg": 0.7261122594031557
       },
-      "P3_AXLE": {
-        "bbox_mm": [
-          2.0,
-          51.0,
-          27.5,
-          44.5,
-          20.185045423774273,
-          39.81495457622573
-        ],
-        "volume_mm3": 6409.901845663077,
-        "cylinders": [
-          [
-            8.0,
-            36.0,
-            30.0,
-            44.0,
-            46.0
-          ],
-          [
-            6.0,
-            36.0,
-            30.0,
-            16.0,
-            44.0
-          ],
-          [
-            8.0,
-            36.0,
-            30.0,
-            12.0,
-            16.0
-          ],
-          [
-            5.0,
-            36.0,
-            30.0,
-            2.0,
-            12.0
-          ]
-        ],
-        "position": 3
-      },
-      "P4_SPACER": {
-        "bbox_mm": [
-          26.0,
-          34.0,
-          28.0,
-          44.0,
-          22.0,
-          38.0
-        ],
-        "volume_mm3": 703.7167544041291,
-        "cylinders": [
-          [
-            8.0,
-            36.0,
-            30.0,
-            26.0,
-            34.0
-          ],
-          [
-            6.0,
-            36.0,
-            30.0,
-            26.0,
-            34.0
-          ]
-        ],
-        "position": 4
-      },
-      "P5_BEARING_L": {
-        "bbox_mm": [
-          16.0,
-          26.0,
-          20.0,
-          52.0,
-          14.0,
-          46.0
-        ],
-        "volume_mm3": 6911.503837897697,
-        "cylinders": [
-          [
-            16.0,
-            36.0,
-            30.0,
-            16.0,
-            26.0
-          ],
-          [
-            6.0,
-            36.0,
-            30.0,
-            16.0,
-            26.0
-          ]
-        ],
-        "position": 5
-      },
-      "P5_BEARING_R": {
-        "bbox_mm": [
-          34.0,
-          44.0,
-          20.0,
-          52.0,
-          14.0,
-          46.0
-        ],
-        "volume_mm3": 6911.503837897697,
-        "cylinders": [
-          [
-            16.0,
-            36.0,
-            30.0,
-            34.0,
-            44.0
-          ],
-          [
-            6.0,
-            36.0,
-            30.0,
-            34.0,
-            44.0
-          ]
-        ],
-        "position": 5
+      "linked_sha256": {
+        "specification.pdf": "8be12f9279bab2f1f32216600355a9910c51183c2cf79da6ff01ad266c069ac2",
+        "specification.csv": "14b530d2003acd9d893b039a6d9da2ee13a3180bde21b12adb810563db8b3425"
       }
-    },
-    "quantities": {
-      "1": 1,
-      "2": 1,
-      "3": 1,
-      "4": 1,
-      "5": 2
-    },
-    "pairwise_overlap_mm3": {
-      "P1_BASE P2_ROLLER": 0.0,
-      "P1_BASE P3_AXLE": 0.0,
-      "P1_BASE P4_SPACER": 0.0,
-      "P1_BASE P5_BEARING_L": 0.0,
-      "P1_BASE P5_BEARING_R": 0.0,
-      "P2_ROLLER P3_AXLE": 0.0,
-      "P2_ROLLER P4_SPACER": 0.0,
-      "P2_ROLLER P5_BEARING_L": 0.0,
-      "P2_ROLLER P5_BEARING_R": 0.0,
-      "P3_AXLE P4_SPACER": 0.0,
-      "P3_AXLE P5_BEARING_L": 0.0,
-      "P3_AXLE P5_BEARING_R": 0.0,
-      "P4_SPACER P5_BEARING_L": 0.0,
-      "P4_SPACER P5_BEARING_R": 0.0,
-      "P5_BEARING_L P5_BEARING_R": 0.0
-    },
-    "nominal_rotation_overlap_mm3": {
-      "0": 0.0,
-      "45": 0.0,
-      "90": 0.0,
-      "135": 0.0,
-      "180": 0.0
-    },
-    "mass_estimate_kg": 0.7261122594031557
+    }
   },
-  "pdf": {
-    "full_HLR_sample_counts": [
-      1136,
-      2973,
-      1661
-    ],
-    "six_addressed_position_dots": true,
-    "checked_dim_lines": 9,
-    "checked_crosses": 5,
-    "bearing_half_crosses": 4,
-    "full_cut_with_component_hatching": true,
-    "mass_estimate": "0,726",
-    "form2": {
-      "form2_mm": [
-        185,
-        40
-      ],
-      "checked_graphs": [
-        "1",
-        "2",
-        "4",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13"
-      ],
-      "graph9": "unknown_blank_blocker",
-      "graph35": "not_inserted_without_authority",
-      "required_segments": 24,
-      "organization_verified": false,
-      "release_allowed": false
-    },
-    "specification_sha256": "8be12f9279bab2f1f32216600355a9910c51183c2cf79da6ff01ad266c069ac2",
-    "csv_sha256": "14b530d2003acd9d893b039a6d9da2ee13a3180bde21b12adb810563db8b3425",
-    "five_unique_positions": true,
-    "six_occurrences": true,
-    "separate_specification_A4": true
+  "manufacturing_release_allowed": false,
+  "exact_pdf_repeat": true,
+  "historical_profile_report": {
+    "sha256": "4d1a6571b876ad5b89d097a5334fa826512c53753e696b6c57e35ace9dc5e14b",
+    "pdf_sha256": "5c00d446686e0263facd73745c8052eccd4730f02c9b82fab48286f4da340c17",
+    "negative_cases_not_relabelled_current": true
   },
-  "mutations_rejected": [
-    [
-      "bottom_touch",
-      "('occurrence nominal volume', 'P1_BASE')"
-    ],
-    [
-      "roller_shift",
-      "('occurrence address or placement', 'P2_ROLLER', (17.0, 45.0, 13.0, 59.0, 7.0, 53.0))"
-    ],
-    [
-      "swap_bearings",
-      "('occurrence address or placement', 'P5_BEARING_R', (16.0, 26.0, 20.0, 52.0, 14.0, 46.0))"
-    ],
-    [
-      "spacer_missing",
-      "XCAF occurrence tree or count"
-    ],
-    [
-      "spacer_shift",
-      "('occurrence address or placement', 'P4_SPACER', (27.0, 35.0, 28.0, 44.0, 22.0, 38.0))"
-    ],
-    [
-      "bearing_missing",
-      "XCAF occurrence tree or count"
-    ],
-    [
-      "bearing_shift",
-      "('occurrence address or placement', 'P5_BEARING_R', (35.0, 45.0, 20.0, 52.0, 14.0, 46.0))"
-    ],
-    [
-      "hatched_bearing",
-      "('bearing or axle section hatched', 394, 263)"
-    ],
-    [
-      "hatched_axle",
-      "('bearing or axle section hatched', 405, 277)"
-    ],
-    [
-      "missing_cross",
-      "('bearing cross', 438, 304)"
-    ],
-    [
-      "wrong_cross",
-      "('bearing cross', 402, 260)"
-    ],
-    [
-      "reverse_cut",
-      "('arrow', (122, 48), (1, 0))"
-    ],
-    [
-      "wrong_position",
-      "('occurrence position', 'P5_BEARING_R')"
-    ],
-    [
-      "wrong_axis_x",
-      "('missing text', '30±0,1ммотустановочнойплоскостиплиты.')"
-    ],
-    [
-      "wrong_quantity",
-      "('spec quantity', 5)"
-    ],
-    [
-      "wrong_bearing",
-      "spec designation/name"
-    ],
-    [
-      "form2_old_height",
-      "FORM2_GRID_MISSING"
-    ],
-    [
-      "form2_litera_missing",
-      "FORM2_GRID_MISSING"
-    ],
-    [
-      "form2_org_split",
-      "FORM2_GRID_EXTRA"
-    ],
-    [
-      "form2_wrong_designation",
-      "FORM2_FIELD_2: 'СПУРВ.0080 СБ'"
-    ],
-    [
-      "form2_missing_count",
-      "FORM2_FIELD_8: ''"
-    ],
-    [
-      "form2_wrong_count",
-      "FORM2_FIELD_8: '2'"
-    ],
-    [
-      "form2_org_placeholder",
-      "FORM2_FIELD_9: 'Учебный образец'"
-    ],
-    [
-      "form2_fake_version",
-      "FORM2_GRID_EXTRA"
-    ],
-    [
-      "quantity masked",
-      "spec position or quantity masked"
-    ],
-    [
-      "bearing cross masked",
-      "bearing cross masked"
-    ]
-  ],
   "sha256": {
     "SPURV-0080.step": "ee2d45e3e7dc7c6aff65bfff80f28d0bc5b025fb9f61a5aed808edcfb298ff93",
-    "SPURV-0080.pdf": "5c00d446686e0263facd73745c8052eccd4730f02c9b82fab48286f4da340c17",
-    "specification.pdf": "8be12f9279bab2f1f32216600355a9910c51183c2cf79da6ff01ad266c069ac2",
-    "specification.csv": "14b530d2003acd9d893b039a6d9da2ee13a3180bde21b12adb810563db8b3425",
+    "SPURV-0080.pdf": "c595babda3cbb65422c2718bf63e7b4c29dea32627687264bbe7cd40655824be",
     "requirements.json": "977ac4d0c29405c2a504b998ac423de816d7d75e581a68e8068c12705481dc92"
   }
 }

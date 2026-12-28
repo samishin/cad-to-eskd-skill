@@ -1,0 +1,152 @@
+{
+  "id": "СПУРВ.0070",
+  "pdf_sha256": "0aa23377a5c11b7c1f465dc8b717cc4ffa60a1cd9acc3bb82c8f1d5a82b2cf9c",
+  "profile": "asymmetric_channel_bracket",
+  "evidence": {
+    "pdf_sha256": "0aa23377a5c11b7c1f465dc8b717cc4ffa60a1cd9acc3bb82c8f1d5a82b2cf9c",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "asymmetric_channel_bracket_fixed_nominal_01",
+    "evidence": {
+      "HLR_and_section_sample_counts": [
+        1426,
+        731,
+        1046,
+        780,
+        732,
+        636,
+        668
+      ],
+      "table_cells": 16,
+      "checked_crosses": 4,
+      "checked_dim_lines": 5,
+      "checked_feature_leaders": 3,
+      "distinct_material_and_void_hatching": true,
+      "view_arrow_geometry": [
+        {
+          "tip_mm": [
+            63,
+            76
+          ],
+          "head_mm": 5.500010596381301,
+          "free_shaft_mm": 5.250002543131508,
+          "angle_deg": 17.49983635730381,
+          "raster_stations": 17
+        },
+        {
+          "tip_mm": [
+            491,
+            72.22649730810375
+          ],
+          "head_mm": 5.500023966510168,
+          "free_shaft_mm": 6.046806669846066,
+          "angle_deg": 17.500422433075585,
+          "raster_stations": 19
+        }
+      ],
+      "rotated_view": {
+        "circle_diameter_mm": 6.000064425998232,
+        "center_mm": [
+          511,
+          188
+        ]
+      },
+      "inclined_dimension_text_clearance_mm": 0.3938629071619868,
+      "geometry": {
+        "faces": 24,
+        "bends": [
+          [
+            4.0,
+            1.33226762955e-15,
+            4.0,
+            -25.0,
+            25.0,
+            1.5707963267949991
+          ],
+          [
+            6.0,
+            60.0,
+            6.0,
+            -25.0,
+            25.0,
+            1.0471975511969998
+          ],
+          [
+            8.0,
+            60.0,
+            6.0,
+            -25.0,
+            25.0,
+            1.0471975511970002
+          ],
+          [
+            6.0,
+            -6.661338147751e-16,
+            4.0,
+            -25.0,
+            25.0,
+            1.5707963267949998
+          ]
+        ],
+        "left_holes": [
+          [
+            3.0,
+            -12.0,
+            15.0,
+            -6.0,
+            -4.0,
+            6.283185307179999
+          ],
+          [
+            3.0,
+            12.0,
+            15.0,
+            -6.0,
+            -4.0,
+            6.283185307179999
+          ]
+        ],
+        "base_slot_caps": [
+          [
+            4.0,
+            30.0,
+            -4.0,
+            -2.0,
+            0.0,
+            3.14159265359
+          ],
+          [
+            4.0,
+            30.0,
+            4.0,
+            -2.0,
+            0.0,
+            3.14159265359
+          ]
+        ],
+        "inclined_slot_caps": [
+          [
+            3.0,
+            48.19615242270679,
+            4.0,
+            3.141592653590161
+          ],
+          [
+            3.0,
+            48.19615242270679,
+            -4.0,
+            3.141592653590161
+          ]
+        ],
+        "section_loop_counts": [
+          3,
+          2
+        ],
+        "volume_mm3": 11524.25948102323
+      }
+    }
+  },
+  "proof_sha256": "0a2abfa0aa1522def408feba36a3f74dc7ad662aefea1a423ba44ca0273ad8e3",
+  "render_log_sha256": "238e86b5be7bd3caff3e62e87b4f44e10d9b247cb42087948c5e4c5c20b77886",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

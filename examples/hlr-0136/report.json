@@ -1,503 +1,177 @@
 {
-  "status": "educational_verified_only",
-  "manufacturing_release_allowed": false,
-  "geometry": {
-    "faces": 46,
-    "cylinder_addresses": [
-      [
-        7.5,
-        15.0,
-        8.0,
-        26.0,
-        36.0
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "2636abc113d846f8a7bb39abec6ee46aa29a5b06a3b480d0e7b2039496082b4d",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "communicating_stepped_pockets_offset_bosses_oblique_rib_civilian_cover_fixed_nominal_01",
+    "evidence": {
+      "true_HLR_samples": [
+        2428,
+        2355,
+        1581,
+        942,
+        916,
+        626,
+        460,
+        468
       ],
-      [
-        3.0,
-        15.0,
-        8.0,
-        0.0,
-        33.0
-      ],
-      [
-        4.0,
-        95.0,
-        64.0,
-        0.0,
-        39.0
-      ],
-      [
-        8.0,
-        95.0,
-        64.0,
-        35.0,
-        43.0
-      ],
-      [
-        5.0,
-        15.0,
-        8.0,
-        33.0,
-        36.0
-      ],
-      [
-        6.0,
-        95.0,
-        64.0,
-        39.0,
-        43.0
-      ]
-    ],
-    "pocket_plane_addresses_verified": 28,
-    "rib_local_side_extents": [
-      [
-        -17.00000000000011,
-        16.999999999999897,
-        -3.000000000000121,
-        -2.9999999999998828,
-        26.0,
-        35.0
-      ],
-      [
-        16.999999999999897,
-        17.000000000000107,
-        -2.9999999999998828,
-        3.0000000000001226,
-        26.0,
-        35.0
-      ],
-      [
-        -16.999999999999893,
-        17.000000000000107,
-        2.999999999999881,
-        3.0000000000001226,
-        26.0,
-        35.0
-      ],
-      [
-        -17.00000000000011,
-        -16.999999999999893,
-        -3.000000000000121,
-        2.999999999999881,
-        26.0,
-        35.0
-      ]
-    ],
-    "link_visible_mm": [
-      52,
-      66,
-      33,
-      39,
-      8
-    ],
-    "volume_mm3": 189644.2256811895,
-    "formula_mm3": 189644.22568118986,
-    "occt_error": 4.240739575284692e-16,
-    "section_loops": [
-      1,
-      1,
-      2,
-      2
-    ],
-    "full_HLR_edges": [
-      36,
-      22,
-      28,
-      28
-    ]
-  },
-  "pdf": {
-    "true_HLR_samples": [
-      2428,
-      2355,
-      1581,
-      942,
-      916,
-      626,
-      460,
-      468
-    ],
-    "linear_dims": 15,
-    "leader_addresses": 16,
-    "true_rib_angle": 25,
-    "table_cells": 63,
-    "section_cap_mm": 7,
-    "dimension_cap_mm": 3.5,
-    "centre_crosses": 4,
-    "stamp": {
-      "format": "А2",
-      "page_mm": [
-        594.0,
-        420.0
-      ],
-      "frame_margins_mm": [
-        20,
-        5,
-        5,
-        5
-      ],
-      "form1_mm": [
-        185,
-        55
-      ],
-      "fields_checked": [
-        "1",
-        "2",
-        "3",
-        "5",
-        "6",
-        "8",
-        "10",
-        "35"
-      ],
-      "approval_checked": false,
-      "mass": {
-        "source": "calculated",
-        "display": "1,346",
-        "mass_kg": "1.346474002335100",
-        "approval_checked": false
+      "linear_dims": 15,
+      "leader_addresses": 16,
+      "true_rib_angle": 25,
+      "table_cells": 63,
+      "section_cap_mm": 7,
+      "dimension_cap_mm": 3.5,
+      "centre_crosses": 4,
+      "stamp": {
+        "format": "А2",
+        "page_mm": [
+          594.0,
+          420.0
+        ],
+        "frame_margins_mm": [
+          20,
+          5,
+          5,
+          5
+        ],
+        "form1_mm": [
+          185,
+          55
+        ],
+        "fields_checked": [
+          "1",
+          "2",
+          "3",
+          "5",
+          "6",
+          "8",
+          "10",
+          "35"
+        ],
+        "approval_checked": false,
+        "mass": {
+          "source": "calculated",
+          "display": "1,346",
+          "mass_kg": "1.346474002335100",
+          "approval_checked": false
+        }
+      },
+      "geometry": {
+        "faces": 46,
+        "cylinder_addresses": [
+          [
+            7.5,
+            15.0,
+            8.0,
+            26.0,
+            36.0
+          ],
+          [
+            3.0,
+            15.0,
+            8.0,
+            0.0,
+            33.0
+          ],
+          [
+            4.0,
+            95.0,
+            64.0,
+            0.0,
+            39.0
+          ],
+          [
+            8.0,
+            95.0,
+            64.0,
+            35.0,
+            43.0
+          ],
+          [
+            5.0,
+            15.0,
+            8.0,
+            33.0,
+            36.0
+          ],
+          [
+            6.0,
+            95.0,
+            64.0,
+            39.0,
+            43.0
+          ]
+        ],
+        "pocket_plane_addresses_verified": 28,
+        "rib_local_side_extents": [
+          [
+            -17.00000000000011,
+            16.999999999999897,
+            -3.000000000000121,
+            -2.9999999999998828,
+            26.0,
+            35.0
+          ],
+          [
+            16.999999999999897,
+            17.000000000000107,
+            -2.9999999999998828,
+            3.0000000000001226,
+            26.0,
+            35.0
+          ],
+          [
+            -16.999999999999893,
+            17.000000000000107,
+            2.999999999999881,
+            3.0000000000001226,
+            26.0,
+            35.0
+          ],
+          [
+            -17.00000000000011,
+            -16.999999999999893,
+            -3.000000000000121,
+            2.999999999999881,
+            26.0,
+            35.0
+          ]
+        ],
+        "link_visible_mm": [
+          52,
+          66,
+          33,
+          39,
+          8
+        ],
+        "volume_mm3": 189644.2256811895,
+        "formula_mm3": 189644.22568118986,
+        "occt_error": 4.240739575284692e-16,
+        "section_loops": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "full_HLR_edges": [
+          36,
+          22,
+          28,
+          28
+        ]
       }
     }
   },
-  "mutations_rejected": [
-    [
-      "STEP:length",
-      "('missing physical addressed plane', (112, 112, 0, 72, 0, 35, 2520))"
-    ],
-    [
-      "STEP:width",
-      "('missing physical addressed plane', (0, 0, 0, 72, 0, 26, 1872))"
-    ],
-    [
-      "STEP:step_x",
-      "('missing physical addressed plane', (62, 62, 0, 72, 26, 35, 648))"
-    ],
-    [
-      "STEP:left_height",
-      "boss/hole address, diameter, z range"
-    ],
-    [
-      "STEP:right_height",
-      "boss/hole address, diameter, z range"
-    ],
-    [
-      "STEP:pocket1_x",
-      "('missing physical addressed plane', (10, 52, 18, 54, 14, 14, 762))"
-    ],
-    [
-      "STEP:pocket1_y",
-      "('missing physical addressed plane', (10, 52, 18, 54, 14, 14, 762))"
-    ],
-    [
-      "STEP:pocket1_depth",
-      "('missing physical addressed plane', (10, 52, 18, 54, 14, 14, 762))"
-    ],
-    [
-      "STEP:inner1_x",
-      "('missing physical addressed plane', (16, 46, 23, 48, 19, 19, 750))"
-    ],
-    [
-      "STEP:inner1_y",
-      "('missing physical addressed plane', (16, 46, 23, 48, 19, 19, 750))"
-    ],
-    [
-      "STEP:inner1_depth",
-      "('missing physical addressed plane', (16, 46, 23, 48, 19, 19, 750))"
-    ],
-    [
-      "STEP:pocket2_x",
-      "('missing physical addressed plane', (66, 102, 20, 55, 21, 21, 860))"
-    ],
-    [
-      "STEP:pocket2_y",
-      "('missing physical addressed plane', (66, 102, 20, 55, 21, 21, 860))"
-    ],
-    [
-      "STEP:pocket2_depth",
-      "('missing physical addressed plane', (66, 102, 20, 55, 21, 21, 860))"
-    ],
-    [
-      "STEP:inner2_x",
-      "('missing physical addressed plane', (74, 94, 26, 46, 26, 26, 400))"
-    ],
-    [
-      "STEP:inner2_y",
-      "('missing physical addressed plane', (74, 94, 26, 46, 26, 26, 400))"
-    ],
-    [
-      "STEP:inner2_depth",
-      "('missing physical addressed plane', (74, 94, 26, 46, 26, 26, 400))"
-    ],
-    [
-      "STEP:link_y",
-      "('missing physical addressed plane', (52, 66, 33, 39, 8, 8, 84))"
-    ],
-    [
-      "STEP:link_width",
-      "('missing physical addressed plane', (52, 66, 33, 39, 8, 8, 84))"
-    ],
-    [
-      "STEP:link_depth",
-      "('missing physical addressed plane', (52, 66, 33, 39, 8, 8, 84))"
-    ],
-    [
-      "STEP:missing_link",
-      "('missing physical addressed plane', (52, 66, 33, 39, 8, 8, 84))"
-    ],
-    [
-      "STEP:rib_angle",
-      "rib center/length/width/angle/height"
-    ],
-    [
-      "STEP:rib_width",
-      "rib center/length/width/angle/height"
-    ],
-    [
-      "STEP:rib_length",
-      "rib center/length/width/angle/height"
-    ],
-    [
-      "STEP:rib_center",
-      "rib center/length/width/angle/height"
-    ],
-    [
-      "STEP:boss1_x",
-      "boss/hole address, diameter, z range"
-    ],
-    [
-      "STEP:boss1_y",
-      "boss/hole address, diameter, z range"
-    ],
-    [
-      "STEP:boss1_r",
-      "boss/hole address, diameter, z range"
-    ],
-    [
-      "STEP:boss1_h",
-      "boss/hole address, diameter, z range"
-    ],
-    [
-      "STEP:boss1_hole",
-      "boss/hole address, diameter, z range"
-    ],
-    [
-      "STEP:boss1_cb",
-      "boss/hole address, diameter, z range"
-    ],
-    [
-      "STEP:boss1_cb_depth",
-      "boss/hole address, diameter, z range"
-    ],
-    [
-      "STEP:boss2_x",
-      "boss/hole address, diameter, z range"
-    ],
-    [
-      "STEP:boss2_y",
-      "boss/hole address, diameter, z range"
-    ],
-    [
-      "STEP:boss2_r",
-      "boss/hole address, diameter, z range"
-    ],
-    [
-      "STEP:boss2_h",
-      "boss/hole address, diameter, z range"
-    ],
-    [
-      "STEP:boss2_hole",
-      "boss/hole address, diameter, z range"
-    ],
-    [
-      "STEP:boss2_cb",
-      "boss/hole address, diameter, z range"
-    ],
-    [
-      "STEP:boss2_cb_depth",
-      "boss/hole address, diameter, z range"
-    ],
-    [
-      "PDF:length",
-      "('text address', '112±0,2', 160, 18, [])"
-    ],
-    [
-      "PDF:width",
-      "('text address', '72±0,2', 25, 108, [])"
-    ],
-    [
-      "PDF:swap_labels",
-      "('text address', '1', 82, 74, [])"
-    ],
-    [
-      "PDF:boss1",
-      "('text address', '⌀15±0,1', 336, 129, [])"
-    ],
-    [
-      "PDF:hole1",
-      "('text address', '⌀6±0,05', 397, 149, [])"
-    ],
-    [
-      "PDF:cb1",
-      "('text address', '⌀10±0,1', 397, 134, [])"
-    ],
-    [
-      "PDF:boss2",
-      "('text address', '⌀16±0,1', 553, 80, [])"
-    ],
-    [
-      "PDF:hole2",
-      "('text address', '⌀8±0,05', 563, 58, [])"
-    ],
-    [
-      "PDF:cb2",
-      "('text address', '⌀12±0,1', 562, 70, [])"
-    ],
-    [
-      "PDF:rib_length",
-      "('text address', '34±0,2', 403, 65, [])"
-    ],
-    [
-      "PDF:rib_width",
-      "('text address', '6±0,1', 449, 60, [])"
-    ],
-    [
-      "PDF:rib_angle",
-      "('text address', '25°±1°', 439, 94, [])"
-    ],
-    [
-      "PDF:small_label",
-      "('physical size', 'А-А', 3.9999994298494936, 7)"
-    ],
-    [
-      "PDF:step",
-      "('text address', '62±0,1', 393, 187, [])"
-    ],
-    [
-      "PDF:left_h",
-      "('text address', '26±0,1', 36, 254, [])"
-    ],
-    [
-      "PDF:right_h",
-      "('text address', '35±0,1', 280, 245, [])"
-    ],
-    [
-      "PDF:depth1",
-      "('text address', '14±0,1', 71, 266, [])"
-    ],
-    [
-      "PDF:inner1",
-      "('text address', '19±0,1', 107, 261, [])"
-    ],
-    [
-      "PDF:link_depth",
-      "('text address', '8±0,1', 161, 272, [])"
-    ],
-    [
-      "PDF:depth2",
-      "('text address', '21±0,1', 189, 259, [])"
-    ],
-    [
-      "PDF:inner2",
-      "('text address', '26±0,1', 211, 254, [])"
-    ],
-    [
-      "PDF:rib_h",
-      "('text address', '9±0,1', 464, 219, [])"
-    ],
-    [
-      "PDF:base_ra",
-      "('text address', 'Ra 3,2', 498, 286, [])"
-    ],
-    [
-      "PDF:rough_scale",
-      "roughness short leg"
-    ],
-    [
-      "PDF:table_address",
-      "('text address', '16', 68, 309.5, [])"
-    ],
-    [
-      "PDF:boss1_h",
-      "('text address', '10±0,1', 32, 379, [])"
-    ],
-    [
-      "PDF:cb1_depth",
-      "('text address', 'Гл. 3±0,1', 101, 365, [])"
-    ],
-    [
-      "PDF:boss2_h",
-      "('text address', '8±0,1', 182, 371, [])"
-    ],
-    [
-      "PDF:cb2_depth",
-      "('text address', 'Гл. 4±0,1', 246, 363, [])"
-    ],
-    [
-      "PDF:omit_hatch",
-      "('material hatch missing', 340, 238)"
-    ],
-    [
-      "PDF:masked_table",
-      "missing visible label"
-    ],
-    [
-      "PDF:fake_org",
-      "graph9 empty"
-    ],
-    [
-      "PDF:fake_divider",
-      "graph9 extra divider"
-    ],
-    [
-      "PDF:masked_link",
-      "missing visible label"
-    ]
-  ],
-  "volume_deltas_mm3": {
-    "length": 2520.0000000003492,
-    "width": 3362.0000000003492,
-    "step_x": -647.9999999996217,
-    "left_height": 4083.285413235979,
-    "right_height": 3398.9380701706687,
-    "pocket1_x": 48.00000000037835,
-    "pocket1_y": 4.0745362639427185e-10,
-    "pocket1_depth": -761.999999999709,
-    "inner1_x": 3.7834979593753815e-10,
-    "inner1_y": 4.0745362639427185e-10,
-    "inner1_depth": -749.9999999995925,
-    "pocket2_x": -47.99999999962165,
-    "pocket2_y": 4.0745362639427185e-10,
-    "pocket2_depth": -859.999999999709,
-    "inner2_x": 3.7834979593753815e-10,
-    "inner2_y": 3.7834979593753815e-10,
-    "inner2_depth": -399.99999999959255,
-    "link_y": 4.0745362639427185e-10,
-    "link_width": -111.99999999965075,
-    "link_depth": -83.99999999959255,
-    "missing_link": 672.0000000003492,
-    "rib_angle": 3.4924596548080444e-10,
-    "rib_width": 306.00000000037835,
-    "rib_length": 54.00000000037835,
-    "rib_center": 3.7834979593753815e-10,
-    "boss1_x": 3.4924596548080444e-10,
-    "boss1_y": 3.4924596548080444e-10,
-    "boss1_r": 243.47343065356836,
-    "boss1_h": 148.44025288254488,
-    "boss1_hole": -336.935812097101,
-    "boss1_cb": -49.480084293638356,
-    "boss1_cb_depth": -50.26548245703452,
-    "boss2_x": 4.0745362639427185e-10,
-    "boss2_y": 2.9103830456733704e-10,
-    "boss2_r": 207.34511513728648,
-    "boss2_h": 150.79644737270428,
-    "boss2_hole": -520.7189823321532,
-    "boss2_cb": -78.53981633935473,
-    "boss2_cb_depth": -62.83185307140229
+  "manufacturing_release_allowed": false,
+  "exact_pdf_repeat": true,
+  "historical_profile_report": {
+    "sha256": "e6ade140cc3d4b44a265d9a6b77bd0a2f084cffa4a5d521f3bd1f3dab0f134cc",
+    "pdf_sha256": "987b4fc868fba7f8e7e517e869551b69ee4bd798df6f8d80408fb9b1d38db901",
+    "negative_cases_not_relabelled_current": true
   },
-  "pdf_byte_identical": true,
-  "step_semantically_rechecked": true,
   "sha256": {
     "SPURV-0136.step": "705eeb8f65e3d5d6206d16d33b4f2d5911b8ef5846376df1efc51326d1bc621a",
-    "SPURV-0136.pdf": "987b4fc868fba7f8e7e517e869551b69ee4bd798df6f8d80408fb9b1d38db901",
+    "SPURV-0136.pdf": "2636abc113d846f8a7bb39abec6ee46aa29a5b06a3b480d0e7b2039496082b4d",
     "requirements.json": "ee9476ad152dbdfee9f3a01ec4de2d193e372b41add7a26b0402f9564018c8aa"
   }
 }

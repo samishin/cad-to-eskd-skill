@@ -1,292 +1,101 @@
 {
-  "status": "pass",
-  "geometry": {
-    "faces": 19,
-    "analytic_volume_mm3": 24071.587082743285,
-    "actual_volume_mm3": 24071.587082751124,
-    "tori": 6,
-    "cones": 2,
-    "cylinders": 2,
-    "planes": 9,
-    "normal_station_counts": {
-      "plateau": 16,
-      "convex torus": 32,
-      "cone": 40,
-      "concave torus": 32,
-      "collar torus": 32,
-      "collar cylinder": 24,
-      "flat": 8
-    },
-    "normal_station_count": 184,
-    "maximum_boundary_deviation_mm": 6.731383009387105e-12
-  },
-  "pdf": {
-    "native_HLR_segment_counts": [
-      448,
-      681,
-      588,
-      502
-    ],
-    "detail_actual_visible_segments": [
-      130,
-      73
-    ],
-    "addressed_texts": 21,
-    "hatch_sample_results": {
-      "A": {
-        "samples_void_material": [
-          1335,
-          93
-        ],
-        "black_ratios": [
-          0.018726591760299626,
-          1.0
-        ]
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "48e60413fa1c268f3cb9ab84b7e73bdc69e4e3aed4604fe9907b31ef1a441415",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "civil_measurement_panel_two_separate_axisymmetric_closed_conical_form_and_through_collar_ideal_normal_gauge_fixed_nominal_01",
+    "evidence": {
+      "native_HLR_segment_counts": [
+        448,
+        681,
+        588,
+        502
+      ],
+      "detail_actual_visible_segments": [
+        130,
+        73
+      ],
+      "addressed_texts": 21,
+      "hatch_sample_results": {
+        "A": {
+          "samples_void_material": [
+            1335,
+            93
+          ],
+          "black_ratios": [
+            0.018726591760299626,
+            1.0
+          ]
+        },
+        "B": {
+          "samples_void_material": [
+            1061,
+            89
+          ],
+          "black_ratios": [
+            0.029217719132893498,
+            1.0
+          ]
+        },
+        "C": {
+          "samples_void_material": [
+            978,
+            54
+          ],
+          "black_ratios": [
+            0.0081799591002045,
+            1.0
+          ]
+        },
+        "D": {
+          "samples_void_material": [
+            173,
+            20
+          ],
+          "black_ratios": [
+            0.005780346820809248,
+            1.0
+          ]
+        }
       },
-      "B": {
-        "samples_void_material": [
-          1061,
-          89
-        ],
-        "black_ratios": [
-          0.029217719132893498,
-          1.0
-        ]
-      },
-      "C": {
-        "samples_void_material": [
-          978,
-          54
-        ],
-        "black_ratios": [
-          0.0081799591002045,
-          1.0
-        ]
-      },
-      "D": {
-        "samples_void_material": [
-          173,
-          20
-        ],
-        "black_ratios": [
-          0.005780346820809248,
-          1.0
-        ]
+      "angular_glyph_clearance_mm": 1.3870880100345169,
+      "local_detail_scales": [
+        "5:1",
+        "5:1"
+      ],
+      "release_allowed": false,
+      "geometry": {
+        "faces": 19,
+        "analytic_volume_mm3": 24071.587082743285,
+        "actual_volume_mm3": 24071.587082751124,
+        "tori": 6,
+        "cones": 2,
+        "cylinders": 2,
+        "planes": 9,
+        "normal_station_counts": {
+          "plateau": 16,
+          "convex torus": 32,
+          "cone": 40,
+          "concave torus": 32,
+          "collar torus": 32,
+          "collar cylinder": 24,
+          "flat": 8
+        },
+        "normal_station_count": 184,
+        "maximum_boundary_deviation_mm": 6.731383009387105e-12
       }
-    },
-    "angular_glyph_clearance_mm": 1.3870880100345169,
-    "local_detail_scales": [
-      "5:1",
-      "5:1"
-    ],
-    "release_allowed": false
-  },
-  "negatives": [
-    {
-      "case": "STEP length",
-      "rejected": true,
-      "reason": "('independent exact meridian integral', 24146.587082751124, 24071.587082743285)"
-    },
-    {
-      "case": "STEP width",
-      "rejected": true,
-      "reason": "('independent exact meridian integral', 24188.587082751124, 24071.587082743285)"
-    },
-    {
-      "case": "STEP thickness",
-      "rejected": true,
-      "reason": "('independent exact meridian integral', 27264.415454495087, 24071.587082743285)"
-    },
-    {
-      "case": "STEP form_x",
-      "rejected": true,
-      "reason": "6 exact toroidal offsets, locations and areas"
-    },
-    {
-      "case": "STEP form_y",
-      "rejected": true,
-      "reason": "6 exact toroidal offsets, locations and areas"
-    },
-    {
-      "case": "STEP form_height",
-      "rejected": true,
-      "reason": "('independent exact meridian integral', 24094.250551094967, 24071.587082743285)"
-    },
-    {
-      "case": "STEP form_angle",
-      "rejected": true,
-      "reason": "('independent exact meridian integral', 24087.70822615086, 24071.587082743285)"
-    },
-    {
-      "case": "STEP form_plateau",
-      "rejected": true,
-      "reason": "('independent exact meridian integral', 24079.53823658974, 24071.587082743285)"
-    },
-    {
-      "case": "STEP form_R1",
-      "rejected": true,
-      "reason": "('independent exact meridian integral', 24073.2897610153, 24071.587082743285)"
-    },
-    {
-      "case": "STEP form_R2",
-      "rejected": true,
-      "reason": "('independent exact meridian integral', 24070.596205146292, 24071.587082743285)"
-    },
-    {
-      "case": "STEP bad_form_normal",
-      "rejected": true,
-      "reason": "('independent exact meridian integral', 24165.58476792591, 24071.587082743285)"
-    },
-    {
-      "case": "STEP collar_x",
-      "rejected": true,
-      "reason": "6 exact toroidal offsets, locations and areas"
-    },
-    {
-      "case": "STEP collar_y",
-      "rejected": true,
-      "reason": "6 exact toroidal offsets, locations and areas"
-    },
-    {
-      "case": "STEP collar_dia",
-      "rejected": true,
-      "reason": "('independent exact meridian integral', 24059.240205088397, 24071.587082743285)"
-    },
-    {
-      "case": "STEP collar_height",
-      "rejected": true,
-      "reason": "('independent exact meridian integral', 24112.11362798247, 24071.587082743285)"
-    },
-    {
-      "case": "STEP collar_R",
-      "rejected": true,
-      "reason": "('independent exact meridian integral', 24060.20290294889, 24071.587082743285)"
-    },
-    {
-      "case": "STEP bad_collar_normal",
-      "rejected": true,
-      "reason": "('independent exact meridian integral', 24202.85172304356, 24071.587082743285)"
-    },
-    {
-      "case": "direct normal STEP bad_form_normal",
-      "rejected": true,
-      "reason": "true normal offset boundary"
-    },
-    {
-      "case": "direct normal STEP bad_collar_normal",
-      "rejected": true,
-      "reason": "true normal offset boundary"
-    },
-    {
-      "case": "PDF no_hatch_A",
-      "rejected": true,
-      "reason": "('actual material/void hatch', 'A', [1335, 93], [0.018726591760299626, 0.0])"
-    },
-    {
-      "case": "PDF no_hatch_B",
-      "rejected": true,
-      "reason": "('actual material/void hatch', 'B', [1061, 89], [0.029217719132893498, 0.011235955056179775])"
-    },
-    {
-      "case": "PDF no_hatch_C",
-      "rejected": true,
-      "reason": "('actual material/void hatch', 'C', [978, 54], [0.0081799591002045, 0.0])"
-    },
-    {
-      "case": "PDF no_hatch_D",
-      "rejected": true,
-      "reason": "('actual material/void hatch', 'D', [173, 20], [0.005780346820809248, 0.0])"
-    },
-    {
-      "case": "PDF wrong_detail_scale",
-      "rejected": true,
-      "reason": "('enlarged actual section segment at 5:1', 'C', (509.9999999999898, 445.9807621135273), (510.4270981885001, 446.2227102487974))"
-    },
-    {
-      "case": "PDF missing_cut_mark",
-      "rejected": true,
-      "reason": "section mark"
-    },
-    {
-      "case": "PDF wrong_cut_dir",
-      "rejected": true,
-      "reason": "('arrow direction', (139, 215), (-1, 0))"
-    },
-    {
-      "case": "PDF missing_conditional",
-      "rejected": true,
-      "reason": "conditional smooth intersection circle, thin not false sharp edge"
-    },
-    {
-      "case": "PDF thick_conditional",
-      "rejected": true,
-      "reason": "conditional smooth intersection circle, thin not false sharp edge"
-    },
-    {
-      "case": "PDF wrong_form_height",
-      "rejected": true,
-      "reason": "('addressed text', '11', (672.3, 151))"
-    },
-    {
-      "case": "PDF wrong_t",
-      "rejected": true,
-      "reason": "('addressed text', '1,5±0,1', (423.3, 178))"
-    },
-    {
-      "case": "PDF wrong_collar_dia",
-      "rejected": true,
-      "reason": "('addressed text', '⌀20', (574, 243.5))"
-    },
-    {
-      "case": "PDF wrong_ra",
-      "rejected": true,
-      "reason": "Ra address text"
-    },
-    {
-      "case": "PDF missing_detail_shelf",
-      "rejected": true,
-      "reason": "detail source shelf"
-    },
-    {
-      "case": "PDF wrong_R1",
-      "rejected": true,
-      "reason": "('addressed text', 'R5', (413.15, 374.03))"
-    },
-    {
-      "case": "PDF wrong_R2",
-      "rejected": true,
-      "reason": "('addressed text', 'R6', (543.62, 403.98))"
-    },
-    {
-      "case": "PDF wrong_angle",
-      "rejected": true,
-      "reason": "slope angle label"
-    },
-    {
-      "case": "PDF old_angle_overlap",
-      "rejected": true,
-      "reason": "angular glyphs overlap or are outside concave side"
-    },
-    {
-      "case": "PDF wrong_collar_R",
-      "rejected": true,
-      "reason": "('addressed text', 'R3,25', (708.65, 412.6))"
-    },
-    {
-      "case": "PDF wrong_tt",
-      "rejected": true,
-      "reason": "('TT', '2. Толщина на всех участках задана по нормали.')"
-    },
-    {
-      "case": "PDF old_tt",
-      "rejected": true,
-      "reason": "TT within stamp width"
     }
-  ],
-  "negative_count": 40,
+  },
+  "manufacturing_release_allowed": false,
   "exact_pdf_repeat": true,
-  "step_sha256": "357aa019b4996ce1578bd9eb5e7804c5de4dad290d2d2174a7dd657127b9e7c6",
-  "pdf_sha256": "1c476fb9da569eb1433199dcf03fc0c8ed652b7835395a3d7ac6d48a74cd5f75",
-  "requirements_sha256": "724c1857697045d64ae7e1ee540ea7076c5659d341529afc8ac44be51e2f4d38",
-  "manufacturing_release_allowed": false
+  "historical_profile_report": {
+    "sha256": "16274767471e657f568e154e4a65585b0d7b444c1bf5150286f1a134b07c3239",
+    "pdf_sha256": "1c476fb9da569eb1433199dcf03fc0c8ed652b7835395a3d7ac6d48a74cd5f75",
+    "negative_cases_not_relabelled_current": true
+  },
+  "sha256": {
+    "SPURV-0237.step": "357aa019b4996ce1578bd9eb5e7804c5de4dad290d2d2174a7dd657127b9e7c6",
+    "SPURV-0237.pdf": "48e60413fa1c268f3cb9ab84b7e73bdc69e4e3aed4604fe9907b31ef1a441415",
+    "requirements.json": "724c1857697045d64ae7e1ee540ea7076c5659d341529afc8ac44be51e2f4d38"
+  }
 }

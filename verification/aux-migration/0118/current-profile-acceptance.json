@@ -1,0 +1,146 @@
+{
+  "id": "СПУРВ.0118",
+  "pdf_sha256": "1d67011451e9edbaa9a355b695b932b1d988cd8a16e21c2a5257e8430a3921b8",
+  "profile": "rounded_window_hemisphere_pin",
+  "evidence": {
+    "pdf_sha256": "1d67011451e9edbaa9a355b695b932b1d988cd8a16e21c2a5257e8430a3921b8",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "rounded_window_hemisphere_pin_fixed_nominal_01",
+    "evidence": {
+      "stamp_graph9_blank": true,
+      "actual_HLR_and_section_samples": [
+        1828,
+        3312,
+        375
+      ],
+      "dimension_lines_checked": 10,
+      "unilateral_stacks": [
+        {
+          "nominal": "⌀16h6",
+          "deviation": "(-0,011)",
+          "origin_mm": [
+            31.85,
+            108.885
+          ],
+          "baseline_offset_mm": 0.65,
+          "size_ratio": 0.714
+        }
+      ],
+      "actual_letter_size_ratio": 2,
+      "window_wall_raster_checked": true,
+      "section_loops": [
+        2,
+        2
+      ],
+      "geometry": {
+        "faces": 20,
+        "cylinders": [
+          [
+            8.0,
+            1.0,
+            10.0
+          ],
+          [
+            6.0,
+            10.5,
+            13.5
+          ],
+          [
+            8.0,
+            13.9999999,
+            64.0000001
+          ],
+          [
+            14.0,
+            64.0,
+            68.0
+          ]
+        ],
+        "tori": [
+          [
+            6.5,
+            0.5,
+            0.0,
+            0.0,
+            10.5,
+            10.0,
+            10.5
+          ],
+          [
+            6.5,
+            0.5,
+            0.0,
+            0.0,
+            13.5,
+            13.5,
+            14.0
+          ]
+        ],
+        "cones": [
+          [
+            44.999999999974314,
+            0.0,
+            1.0000000000000002,
+            8.0
+          ]
+        ],
+        "hemisphere": [
+          [
+            14.0,
+            0.0,
+            0.0,
+            68.0,
+            68.0,
+            82.0
+          ]
+        ],
+        "window_corners": [
+          [
+            1.0,
+            -2.0,
+            41.0,
+            -7.745966792415,
+            7.745966792415,
+            39.9999999,
+            41.0000001
+          ],
+          [
+            1.0,
+            -2.0,
+            51.0,
+            -7.745966792415,
+            7.745966792415,
+            50.9999999,
+            52.0000001
+          ],
+          [
+            1.0,
+            2.0,
+            51.0,
+            -7.7459667924149995,
+            7.7459667924149995,
+            50.9999999,
+            52.0000001
+          ],
+          [
+            1.0,
+            2.0,
+            41.0,
+            -7.745966792415,
+            7.745966792415,
+            39.9999999,
+            41.0000001
+          ]
+        ],
+        "window_planar_faces": 4,
+        "analytical_window_volume_mm3": 1111.523547692776,
+        "volume_mm3": 19594.64528758345,
+        "analytical_volume_mm3": 19594.64528762153
+      }
+    }
+  },
+  "proof_sha256": "e38a943ad7a8f38145b8cb47db316531feccfe36d202df2650b6ed10bc5ee84e",
+  "render_log_sha256": "e85b03e6d56ad3d7cdfd509c6b676bec4c072cb31e3667e49112b6b8599703b1",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

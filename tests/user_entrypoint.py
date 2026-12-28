@@ -25,7 +25,7 @@ def main():
         deps=['--freecad-lib',LIB,'--cad-python',CAD]
         assert call('doctor',*deps)['status']=='ready';success('doctor')
         assert call('doctor','--freecad-lib',temp/'nonexistent','--cad-python',temp/'not-python',code=2)['status']=='missing_dependencies';success('doctor missing CAD')
-        assert len(call('profiles'))==16 and {'slotted_plate','eccentric_bush','conical_sleeve','polar_flange','bearing_cup','dovetail_guide','stepped_section','bent_section','arc_slot_plate','spherical_plate','dual_cone_shaft'}<=set(call('profiles'));success('profiles')
+        assert len(call('profiles'))==17 and {'slotted_plate','eccentric_bush','conical_sleeve','polar_flange','bearing_cup','dovetail_guide','stepped_section','bent_section','arc_slot_plate','spherical_plate','dual_cone_shaft','opposed_inner_cone_spindle'}<=set(call('profiles'));success('profiles')
         listed=call('examples');registered=read(package/'examples/corpus-v1.json')['sheets']
         assert listed['registered_examples']==len(registered) and {r['id'] for r in listed['sheets']}=={r['id'] for r in registered} and len(registered)>=63
         success(f'{len(registered)} registered examples')
@@ -46,7 +46,7 @@ def main():
             if p in ['shaft','bushing','manifold']:assert (out/'drawing.FCStd').is_file()
             return p
         with ThreadPoolExecutor(max_workers=2) as ex:
-            for p in ex.map(demo,['flange','pocket','slotted_plate','eccentric_bush','conical_sleeve','polar_flange','bearing_cup','dovetail_guide','stepped_section','bent_section','arc_slot_plate','spherical_plate','dual_cone_shaft']):success('generate and verify '+p)
+            for p in ex.map(demo,['flange','pocket','slotted_plate','eccentric_bush','conical_sleeve','polar_flange','bearing_cup','dovetail_guide','stepped_section','bent_section','arc_slot_plate','spherical_plate','dual_cone_shaft','opposed_inner_cone_spindle']):success('generate and verify '+p)
         # Native FreeCAD/Qt headless export is validated serially. Parallel
         # execution is not an established capability: an overloaded 86-sheet
         # run observed a bounded bushing timeout; isolated repeat succeeded.

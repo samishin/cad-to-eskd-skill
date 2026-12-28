@@ -1,0 +1,16 @@
+{
+ "schema":1,"designation":"СПУРВ.0253","name":"Корпус с перегородкой","revision":"02",
+ "profile":"civil_twosided_housing_internal_partition_side_window_one_blind_chamber",
+ "authority":"Новое самостоятельное авторское гражданское учебное задание: корпус осмотровой оснастки с двумя раздельными полостями, одна сообщается только с боковым окном. Номиналы ниже — явно заданные учебные числа, не распознанные производственные требования.",
+ "manufacturing_release_allowed":false,
+ "outer_bbox_mm":[112,72,48],
+ "chambers":[{"address":"К1","x":[12,49],"y":[13,59],"floor_z":16,"corner_R":4},{"address":"К2","x":[61,100],"y":[17,55],"floor_z":23,"corner_R":6}],
+ "window":{"address":"П1","x":[18,42],"z":[24,38],"corner_R":3,"through_front_wall_to":"К1","does_not_communicate_with":"К2"},
+ "plane_axes":{"origin":"front-left-bottom corner, X to right, Y away from front, Z up","A-A":{"axis":"Y","coordinate_mm":36,"observer":-1},"Б-Б":{"axis":"X","coordinate_mm":30,"observer":1}},
+ "author_training_linear_deviation_mm":0.1,
+ "roughness":[{"surface":"К1 floor z16","Ra_um":3.2,"method":"unspecified"},{"surface":"К2 floor z23","Ra_um":1.6,"method":"unspecified"}],
+ "other_surfaces_roughness":"explicitly_not_normalized",
+ "flatness":{"surface":"external bottom z0","value_mm":0.1,"datum":null},
+ "material":null,"manufacturing_technology":null,"functional_load_authority":null,
+ "release_blockers":["Материал, назначение, нагрузки, производственные требования и технология не утверждены.","Допуски и Ra учебные; не утверждены герметичность, прочность или рабочая пригодность.","Промышленный нормоконтроль, КОМПАС/CDW и печать не подтверждены."]
+}

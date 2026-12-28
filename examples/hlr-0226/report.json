@@ -1,163 +1,67 @@
 {
-  "status": "pass",
-  "geometry": {
-    "faces": 25,
-    "analytic_volume_mm3": 145701.04476957838,
-    "imported_volume_mm3": 145701.04476957806,
-    "cylinders": 6,
-    "planes": 19,
-    "connectivity_witnesses": 22
-  },
-  "pdf": {
-    "native_HLR_segment_counts": [
-      5,
-      521,
-      205,
-      251
-    ],
-    "addressed_texts": 28,
-    "outer_dimension_offsets_mm": {
-      "chamfer_to_contour": 10,
-      "counterbore_to_contour": 11,
-      "chamfer_to_length": 8,
-      "chamfer_degree_actual_right": 82.35263698699158,
-      "shared_extension_x": 88
-    },
-    "hatch_sample_results": {
-      "A": {
-        "samples_void_material": [
-          574,
-          541
-        ],
-        "black_ratios": [
-          0.05574912891986063,
-          1.0
-        ]
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "d87f3bfdc77878ed9ea368008a79d52e01d1fafb9fbaeccbff3b2988d650fbe4",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "civil_measurement_fixture_housing_nested_rectangular_pockets_communicating_opposed_unequal_ports_two_counterbored_holes_fixed_nominal_01",
+    "evidence": {
+      "native_HLR_segment_counts": [
+        5,
+        521,
+        205,
+        251
+      ],
+      "addressed_texts": 28,
+      "outer_dimension_offsets_mm": {
+        "chamfer_to_contour": 10,
+        "counterbore_to_contour": 11,
+        "chamfer_to_length": 8,
+        "chamfer_degree_actual_right": 82.35263698699158,
+        "shared_extension_x": 88
       },
-      "B": {
-        "samples_void_material": [
-          140,
-          1020
-        ],
-        "black_ratios": [
-          0.014285714285714285,
-          1.0
-        ]
+      "hatch_sample_results": {
+        "A": {
+          "samples_void_material": [
+            574,
+            541
+          ],
+          "black_ratios": [
+            0.05574912891986063,
+            1.0
+          ]
+        },
+        "B": {
+          "samples_void_material": [
+            140,
+            1020
+          ],
+          "black_ratios": [
+            0.014285714285714285,
+            1.0
+          ]
+        }
+      },
+      "release_allowed": false,
+      "geometry": {
+        "faces": 25,
+        "analytic_volume_mm3": 145701.04476957838,
+        "imported_volume_mm3": 145701.04476957806,
+        "cylinders": 6,
+        "planes": 19,
+        "connectivity_witnesses": 22
       }
-    },
-    "release_allowed": false
-  },
-  "negatives": [
-    {
-      "case": "STEP length",
-      "rejected": true,
-      "reason": "independent analytic volume"
-    },
-    {
-      "case": "STEP chamfer",
-      "rejected": true,
-      "reason": "independent analytic volume"
-    },
-    {
-      "case": "STEP floor1",
-      "rejected": true,
-      "reason": "independent analytic volume"
-    },
-    {
-      "case": "STEP floor2",
-      "rejected": true,
-      "reason": "independent analytic volume"
-    },
-    {
-      "case": "STEP pocket_x",
-      "rejected": true,
-      "reason": "independent analytic volume"
-    },
-    {
-      "case": "STEP port_y",
-      "rejected": true,
-      "reason": "6 cylinder addresses, radii, length and wall area"
-    },
-    {
-      "case": "STEP port_dia",
-      "rejected": true,
-      "reason": "independent analytic volume"
-    },
-    {
-      "case": "STEP hole_x",
-      "rejected": true,
-      "reason": "6 cylinder addresses, radii, length and wall area"
-    },
-    {
-      "case": "STEP counter_depth",
-      "rejected": true,
-      "reason": "independent analytic volume"
-    },
-    {
-      "case": "PDF no_hatch_A",
-      "rejected": true,
-      "reason": "('actual hatch material/void', 'A', [574, 541], [0.05574912891986063, 0.009242144177449169])"
-    },
-    {
-      "case": "PDF no_hatch_B",
-      "rejected": true,
-      "reason": "('actual hatch material/void', 'B', [140, 1020], [0.014285714285714285, 0.00196078431372549])"
-    },
-    {
-      "case": "PDF wrong_chamfer",
-      "rejected": true,
-      "reason": "('addressed text', '1×45°', (77, 27.5))"
-    },
-    {
-      "case": "PDF missing_cut_mark",
-      "rejected": true,
-      "reason": "section mark"
-    },
-    {
-      "case": "PDF wrong_cut_dir",
-      "rejected": true,
-      "reason": "('arrow direction', (78, 224), (0, -1))"
-    },
-    {
-      "case": "PDF wrong_depth_tol",
-      "rejected": true,
-      "reason": "('addressed text', '12±0,1', (339.3, 55))"
-    },
-    {
-      "case": "PDF wrong_fit",
-      "rejected": true,
-      "reason": "('addressed text', '⌀10H7', (349.3, 54.2))"
-    },
-    {
-      "case": "PDF swap_ra",
-      "rejected": true,
-      "reason": "Ra address text"
-    },
-    {
-      "case": "PDF wrong_tt",
-      "rejected": true,
-      "reason": "('TT', '2. Координаты осей общие для двух торцов.')"
-    },
-    {
-      "case": "PDF old_tt",
-      "rejected": true,
-      "reason": "TT within stamp width"
-    },
-    {
-      "case": "PDF old_chamfer_offset",
-      "rejected": true,
-      "reason": "chamfer dimension offset 10 mm"
-    },
-    {
-      "case": "PDF old_counter_offset",
-      "rejected": true,
-      "reason": "two hole diameter continuations"
     }
-  ],
-  "negative_count": 21,
+  },
+  "manufacturing_release_allowed": false,
   "exact_pdf_repeat": true,
-  "step_sha256": "f09bec7b538af93cd06e71d9ae186f30b9867024429365aedeceefecee8e6ec1",
-  "pdf_sha256": "3ad251709a6524757ba691d85fc793d42e6fbeeab1a1cb48edb4a5eed4f4151c",
-  "requirements_sha256": "c376f7ee4e6b0d14c90072b5e92ea0521c09ed9d32d4ee177ae1070549600c2f",
-  "manufacturing_release_allowed": false
+  "historical_profile_report": {
+    "sha256": "31749ce25c1efd768fd55763ebc1b936876b580838bce0e798cbd3fc103ca81e",
+    "pdf_sha256": "3ad251709a6524757ba691d85fc793d42e6fbeeab1a1cb48edb4a5eed4f4151c",
+    "negative_cases_not_relabelled_current": true
+  },
+  "sha256": {
+    "SPURV-0226.step": "f09bec7b538af93cd06e71d9ae186f30b9867024429365aedeceefecee8e6ec1",
+    "SPURV-0226.pdf": "d87f3bfdc77878ed9ea368008a79d52e01d1fafb9fbaeccbff3b2988d650fbe4",
+    "requirements.json": "c376f7ee4e6b0d14c90072b5e92ea0521c09ed9d32d4ee177ae1070549600c2f"
+  }
 }

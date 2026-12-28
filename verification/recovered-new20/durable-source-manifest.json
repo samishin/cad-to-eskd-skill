@@ -1,0 +1,3029 @@
+{
+  "scope": "20 actual recovered durable overlays; not yet integrated or counted, no lost old SHA substitutions",
+  "base_required_registered": 218,
+  "new_count": 20,
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false,
+  "profiles": [
+    {
+      "sid": "0249",
+      "library_file_id": "libfile_78205494efb481919b9d4f30423062f9",
+      "overlay_path": "audit/0249-revision02/0249-rev02-overlay.zip",
+      "overlay_sha256": "377fb409375e9413d0557d441891e3e9993e534bb29d132d3065197513d73027",
+      "overlay_bytes": 103814,
+      "embedded_manifest_sha256": "23444ea5672576c48d47d14b2caa7009109c73bd8dfc0e49a65fe4ddd32074db",
+      "profile": "civil_inspection_roll_two_disjoint_axial_hardening_zones_interrupted_by_relief",
+      "category": "shafts",
+      "revision": "02",
+      "passport": {
+        "designation": "СПУРВ.0249",
+        "revision": "02",
+        "profile": "civil_inspection_roll_two_disjoint_axial_hardening_zones_interrupted_by_relief",
+        "step_sha256": "4dcbaf215efcf29d6184dca702dee7a67eb5f649d046424add209e1dc6e5d2b8",
+        "pdf_sha256": "53f4e4b33d0bdb01ee49d47de833f68ca4a1645ce60d2f57af07785096cc519c",
+        "profile_requirements_sha256": "a808b076a004b8a83dff9496b1e77671c088c785ed15c371d2226402bb9145fd",
+        "report_sha256": "686d657de3de2d761ee1467d59752bfedb8503d957aa8ade177d9c8aea14c388",
+        "glyph_audit_sha256": "26b5c6bdef584ab0b2a0bb647e0832bdb508a3a3fd8ba0abe99987c4a04b04a2",
+        "release_blockers": [
+          "Материал, методы контроля глубины и твердости, технология и эксплуатационные требования не утверждены.",
+          "Значения h и HRC учебные, физически не измерялись.",
+          "Промышленный выпуск, КОМПАС/CDW и печать не подтверждены.",
+          "Предельные отклонения размеров и шероховатость не заданы."
+        ],
+        "manufacturing_release_allowed": false
+      },
+      "passport_sha256": "bda006e1745a603dff048dda5614ac2d8b91d74975385c637ebd26dd0c9f08c9",
+      "negative_count_from_report": 62,
+      "report_sha256": "686d657de3de2d761ee1467d59752bfedb8503d957aa8ade177d9c8aea14c388",
+      "actual_linked_sha256": {},
+      "passport_requires_linked_provenance_enrichment": false,
+      "files": {
+        "examples/hlr-0249/README.md": {
+          "archive_member": "examples/hlr-0249/README.md",
+          "sha256": "62d1b28b06738e80e789ca173fd4e4ee5169bd9d836910d5925d42f6b7388876",
+          "bytes": 9565
+        },
+        "examples/hlr-0249/SPURV-0249.pdf": {
+          "archive_member": "examples/hlr-0249/SPURV-0249.pdf",
+          "sha256": "53f4e4b33d0bdb01ee49d47de833f68ca4a1645ce60d2f57af07785096cc519c",
+          "bytes": 70326
+        },
+        "examples/hlr-0249/SPURV-0249.step": {
+          "archive_member": "examples/hlr-0249/SPURV-0249.step",
+          "sha256": "4dcbaf215efcf29d6184dca702dee7a67eb5f649d046424add209e1dc6e5d2b8",
+          "bytes": 25047
+        },
+        "examples/hlr-0249/assembly_sheet.py": {
+          "archive_member": "examples/hlr-0249/assembly_sheet.py",
+          "sha256": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+          "bytes": 11856
+        },
+        "examples/hlr-0249/auxiliary_contract.py": {
+          "archive_member": "examples/hlr-0249/auxiliary_contract.py",
+          "sha256": "c5b75b0f36748b085b78c1cb3eaf5d053a450f118c18c13406256fb00f5bd2a5",
+          "bytes": 4887
+        },
+        "examples/hlr-0249/check.py": {
+          "archive_member": "examples/hlr-0249/check.py",
+          "sha256": "9f8579cbea8015149fecb2d43bb66fb54f8034bb0343d65dbc2a5475b8bcf6b4",
+          "bytes": 13217
+        },
+        "examples/hlr-0249/check_model.py": {
+          "archive_member": "examples/hlr-0249/check_model.py",
+          "sha256": "360eae73a8cb7e34959ee42031048c311ee47df8bc5f7e3d4633b5156aeebd7c",
+          "bytes": 3051
+        },
+        "examples/hlr-0249/corpus-passport.json": {
+          "archive_member": "examples/hlr-0249/corpus-passport.json",
+          "sha256": "bda006e1745a603dff048dda5614ac2d8b91d74975385c637ebd26dd0c9f08c9",
+          "bytes": 1191
+        },
+        "examples/hlr-0249/drawing.py": {
+          "archive_member": "examples/hlr-0249/drawing.py",
+          "sha256": "80f44a8189e92a65b741adfa37464baaa2a5f1620cf9623eb1b2be215529c213",
+          "bytes": 8347
+        },
+        "examples/hlr-0249/form1_layout.py": {
+          "archive_member": "examples/hlr-0249/form1_layout.py",
+          "sha256": "99061030a8a5b2f9deb3068913fb50265ee50390bb548ac356107967aa87e201",
+          "bytes": 12588
+        },
+        "examples/hlr-0249/form1_mass.py": {
+          "archive_member": "examples/hlr-0249/form1_mass.py",
+          "sha256": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+          "bytes": 6088
+        },
+        "examples/hlr-0249/geometry.py": {
+          "archive_member": "examples/hlr-0249/geometry.py",
+          "sha256": "290f8ace4f372ce846c39455171c1ced6b2dcae50febeb8124be45884e7ac7e9",
+          "bytes": 1576
+        },
+        "examples/hlr-0249/glyph-audit.json": {
+          "archive_member": "examples/hlr-0249/glyph-audit.json",
+          "sha256": "26b5c6bdef584ab0b2a0bb647e0832bdb508a3a3fd8ba0abe99987c4a04b04a2",
+          "bytes": 240
+        },
+        "examples/hlr-0249/glyph_audit.py": {
+          "archive_member": "examples/hlr-0249/glyph_audit.py",
+          "sha256": "9cc8e31762c0baa423881648734458ed29a1bcb46c946408fa6a519b599c326a",
+          "bytes": 4506
+        },
+        "examples/hlr-0249/profile.md": {
+          "archive_member": "examples/hlr-0249/profile.md",
+          "sha256": "62d1b28b06738e80e789ca173fd4e4ee5169bd9d836910d5925d42f6b7388876",
+          "bytes": 9565
+        },
+        "examples/hlr-0249/report.json": {
+          "archive_member": "examples/hlr-0249/report.json",
+          "sha256": "686d657de3de2d761ee1467d59752bfedb8503d957aa8ade177d9c8aea14c388",
+          "bytes": 14253
+        },
+        "examples/hlr-0249/requirements.json": {
+          "archive_member": "examples/hlr-0249/requirements.json",
+          "sha256": "a808b076a004b8a83dff9496b1e77671c088c785ed15c371d2226402bb9145fd",
+          "bytes": 2453
+        },
+        "examples/hlr-0249/sheet_style.py": {
+          "archive_member": "examples/hlr-0249/sheet_style.py",
+          "sha256": "a421b570b0f1cdf630696982919e1f627780ca7c8079d4d5c37c62aa257ffc7e",
+          "bytes": 5218
+        },
+        "verification/recovered-new20/0249/original-overlay-manifest.json": {
+          "archive_member": "0249-rev02-manifest.json",
+          "sha256": "23444ea5672576c48d47d14b2caa7009109c73bd8dfc0e49a65fe4ddd32074db",
+          "bytes": 1908
+        }
+      }
+    },
+    {
+      "sid": "0250",
+      "library_file_id": "libfile_284f7a8a11f4819196c8165396ac06b7",
+      "overlay_path": "audit/profile-0250-recovered-v02.zip",
+      "overlay_sha256": "54e62387b973793933171e0935b0883de1c6595c7d14f50699f842c49adb02c2",
+      "overlay_bytes": 78522,
+      "embedded_manifest_sha256": "29fc32e81afc26b625c1c83562e5dae5e33e5a637ebf0503238f1e11eca49585",
+      "profile": "civil_asymmetric_inclined_pad_local_coverage_excluded_neighbor",
+      "category": "fixtures",
+      "revision": "02",
+      "passport": {
+        "designation": "СПУРВ.0250",
+        "revision": "02",
+        "profile": "civil_asymmetric_inclined_pad_local_coverage_excluded_neighbor",
+        "step_sha256": "460aa8560bad6c67e31cf0cd3fa0cfc43b846e0a6f64926008387b819c354dc4",
+        "pdf_sha256": "06e87be35b2e5f0d23952d386fb88719e66b6e1b4ff5fc8c2be669b5fb94f4e7",
+        "profile_requirements_sha256": "f57ae41920da6d1ecb960a4be309859e233b6acd47dd6d4cd54f863615172a2c",
+        "manufacturing_release_allowed": false,
+        "release_blockers": [
+          "Материал основы, масса, технология, контроль и адгезия не подтверждены.",
+          "Значения допусков/шероховатости и покрытия учебные.",
+          "Организация, подписи и нативный КОМПАС/CDW не подтверждены."
+        ]
+      },
+      "passport_sha256": "2629fd79276d204ed83b363758b78dcec69e7873770a4eec5731aad9a72ec508",
+      "negative_count_from_report": 22,
+      "report_sha256": "f6f92191e14d22f6c5eed747ce717171e1623b0a057fa514f84886bc38168e13",
+      "actual_linked_sha256": {},
+      "passport_requires_linked_provenance_enrichment": false,
+      "files": {
+        "examples/hlr-0250/README.md": {
+          "archive_member": "README.md",
+          "sha256": "83ae407017b2565e575a66f6813c7039683462965fdc40eb8519182970834383",
+          "bytes": 3120
+        },
+        "examples/hlr-0250/SPURV-0250.pdf": {
+          "archive_member": "SPURV-0250.pdf",
+          "sha256": "06e87be35b2e5f0d23952d386fb88719e66b6e1b4ff5fc8c2be669b5fb94f4e7",
+          "bytes": 29763
+        },
+        "examples/hlr-0250/SPURV-0250.step": {
+          "archive_member": "SPURV-0250.step",
+          "sha256": "460aa8560bad6c67e31cf0cd3fa0cfc43b846e0a6f64926008387b819c354dc4",
+          "bytes": 43544
+        },
+        "examples/hlr-0250/assembly_sheet.py": {
+          "archive_member": "assembly_sheet.py",
+          "sha256": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+          "bytes": 11856
+        },
+        "examples/hlr-0250/auxiliary_contract.py": {
+          "archive_member": "auxiliary_contract.py",
+          "sha256": "d2b7d2518e31ffc99c2a80cfdb7b1ce412e04018e86e04a45fdd5e149ca079a6",
+          "bytes": 3629
+        },
+        "examples/hlr-0250/centerlines.py": {
+          "archive_member": "centerlines.py",
+          "sha256": "c02f891ef1f183af5cac05f0ed59a77c552c004a690e4dee9b8c9357fdbd4c0b",
+          "bytes": 6984
+        },
+        "examples/hlr-0250/check.py": {
+          "archive_member": "check.py",
+          "sha256": "8f5d2a0e8a5b8b2df4b2eba8d009cf9ab25f67639e52d2f5a582f8651f34ac20",
+          "bytes": 12778
+        },
+        "examples/hlr-0250/corpus-passport.json": {
+          "archive_member": "corpus-passport.json",
+          "sha256": "2629fd79276d204ed83b363758b78dcec69e7873770a4eec5731aad9a72ec508",
+          "bytes": 834
+        },
+        "examples/hlr-0250/drawing.py": {
+          "archive_member": "drawing.py",
+          "sha256": "a2803915077f5fff9ea800c55f72304be0647a3a4f138d9fa343d332954a09f1",
+          "bytes": 5334
+        },
+        "examples/hlr-0250/field26_contract.py": {
+          "archive_member": "field26_contract.py",
+          "sha256": "cc26868f076d6e11705fa13d8f0788eeef2bb2887ee44ca7aba3c555645dd093",
+          "bytes": 1836
+        },
+        "examples/hlr-0250/form1_layout.py": {
+          "archive_member": "form1_layout.py",
+          "sha256": "4c6ef0923e32d064605f519c70999d2423e16928eada746f05ee658560c32461",
+          "bytes": 11431
+        },
+        "examples/hlr-0250/form1_mass.py": {
+          "archive_member": "form1_mass.py",
+          "sha256": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+          "bytes": 6088
+        },
+        "examples/hlr-0250/geometry.py": {
+          "archive_member": "geometry.py",
+          "sha256": "cb7ee5a59a3cb99fedca85aa2af64d1ca88bb2274d6b7130237c89b28ca822f9",
+          "bytes": 1199
+        },
+        "verification/recovered-new20/0250/original-overlay-manifest.json": {
+          "archive_member": "manifest.json",
+          "sha256": "29fc32e81afc26b625c1c83562e5dae5e33e5a637ebf0503238f1e11eca49585",
+          "bytes": 1788
+        },
+        "examples/hlr-0250/pdf_glyph_collision_screen.py": {
+          "archive_member": "pdf_glyph_collision_screen.py",
+          "sha256": "fbedb84c3060b3558da1b186e8242230c23c521e739b80c47e02e9e844576c3d",
+          "bytes": 5588
+        },
+        "examples/hlr-0250/profile.md": {
+          "archive_member": "profile.md",
+          "sha256": "e7e2fc9a2076946d1fd2a9e3ad17c1890aa765954af6dba2c424f878be97174a",
+          "bytes": 812
+        },
+        "examples/hlr-0250/report.json": {
+          "archive_member": "report.json",
+          "sha256": "f6f92191e14d22f6c5eed747ce717171e1623b0a057fa514f84886bc38168e13",
+          "bytes": 3737
+        },
+        "examples/hlr-0250/requirements.json": {
+          "archive_member": "requirements.json",
+          "sha256": "f57ae41920da6d1ecb960a4be309859e233b6acd47dd6d4cd54f863615172a2c",
+          "bytes": 917
+        },
+        "examples/hlr-0250/roughness_symbol.py": {
+          "archive_member": "roughness_symbol.py",
+          "sha256": "96b4dda746b03648ddc13ad4463865bcaea30c1cceb6295f9472e57287747d61",
+          "bytes": 2655
+        },
+        "examples/hlr-0250/section_geometry.py": {
+          "archive_member": "section_geometry.py",
+          "sha256": "652b2a7a093be9d7f3356844827979f33e12c378dd17d65915a928a7699c15d6",
+          "bytes": 5695
+        },
+        "examples/hlr-0250/sheet_style.py": {
+          "archive_member": "sheet_style.py",
+          "sha256": "6273c8ee0a0c64566c2c8b5dfa3c39bb5a240277931eab998880e2a8ffeba8be",
+          "bytes": 5263
+        }
+      }
+    },
+    {
+      "sid": "0251",
+      "library_file_id": "libfile_738929eae5908191aa6d28e9ee10f820",
+      "overlay_path": "new-wave-profile/hlr-0251-rev02/hlr-0251-rev02-overlay.zip",
+      "overlay_sha256": "dd8fa1705222b39c45b57f661ed0030572dfb203732ff49322ef990da0de6616",
+      "overlay_bytes": 89293,
+      "embedded_manifest_sha256": "909bc10282211cb00b64a75504636c6ede541f08a2ae9cd1424adf496dada3d0",
+      "profile": "civil_asymmetric_measurement_stop_rectangular_tang_selective_four_face_hardness_exception_rev02",
+      "category": "fixtures",
+      "revision": "02",
+      "passport": {
+        "designation": "СПУРВ.0251",
+        "step_sha256": "1098bc3fed1aea971310bf94f8ced63cb592b9dce7f028d819d582fbf6db759f",
+        "profile_requirements_sha256": "b07d3566108b48242f5eed7480048a0193a849b2a793d6a35801002ba725ed89",
+        "manufacturing_release_allowed": false,
+        "profile": "civil_asymmetric_measurement_stop_rectangular_tang_selective_four_face_hardness_exception_rev02",
+        "revision": "02",
+        "pdf_sha256": "ec18e233ea3f7eb9fb21a8ecc57d4f11141bb30ed5edee245c60ff8919da3c24",
+        "release_blockers": [
+          "unconfirmed_material_organization_signatures",
+          "author_educational_geometry_and_requirements",
+          "no_process_or_functional_validation",
+          "native_kompas_and_physical_plotter_not_checked",
+          "no_manufacturing_approval"
+        ]
+      },
+      "passport_sha256": "7cb9316c65a92f9a665acd2c70146dd9fa3edb38e07f319515eb188244ebd58f",
+      "negative_count_from_report": 36,
+      "report_sha256": "ca00cc1728e9d2bfa96b57f4a1f23774d90fbe143cba514713f269f08518eebc",
+      "actual_linked_sha256": {},
+      "passport_requires_linked_provenance_enrichment": false,
+      "files": {
+        "examples/hlr-0251/README.md": {
+          "archive_member": "examples/hlr-0251/README.md",
+          "sha256": "d096e4538a540d9252642fb27bc00cb5430016c23854400060a8a3614764e00a",
+          "bytes": 668
+        },
+        "examples/hlr-0251/profile.md": {
+          "archive_member": "examples/hlr-0251/profile.md",
+          "sha256": "f379090dd35a68cd516fe6b004d7a6242f3d795b2f79a4a05a4cb655ef9996ca",
+          "bytes": 3777
+        },
+        "examples/hlr-0251/requirements.json": {
+          "archive_member": "examples/hlr-0251/requirements.json",
+          "sha256": "b07d3566108b48242f5eed7480048a0193a849b2a793d6a35801002ba725ed89",
+          "bytes": 1571
+        },
+        "examples/hlr-0251/corpus-passport.json": {
+          "archive_member": "examples/hlr-0251/corpus-passport.json",
+          "sha256": "7cb9316c65a92f9a665acd2c70146dd9fa3edb38e07f319515eb188244ebd58f",
+          "bytes": 745
+        },
+        "examples/hlr-0251/SPURV-0251.step": {
+          "archive_member": "examples/hlr-0251/SPURV-0251.step",
+          "sha256": "1098bc3fed1aea971310bf94f8ced63cb592b9dce7f028d819d582fbf6db759f",
+          "bytes": 40145
+        },
+        "examples/hlr-0251/SPURV-0251.pdf": {
+          "archive_member": "examples/hlr-0251/SPURV-0251.pdf",
+          "sha256": "ec18e233ea3f7eb9fb21a8ecc57d4f11141bb30ed5edee245c60ff8919da3c24",
+          "bytes": 43381
+        },
+        "examples/hlr-0251/report.json": {
+          "archive_member": "examples/hlr-0251/report.json",
+          "sha256": "ca00cc1728e9d2bfa96b57f4a1f23774d90fbe143cba514713f269f08518eebc",
+          "bytes": 7181
+        },
+        "examples/hlr-0251/glyph-audit.json": {
+          "archive_member": "examples/hlr-0251/glyph-audit.json",
+          "sha256": "4c8fc312b58900a37876a4b104e821c7fcf2d2295fe78fce8351c3246b9da102",
+          "bytes": 324
+        },
+        "examples/hlr-0251/spacing-audit.json": {
+          "archive_member": "examples/hlr-0251/spacing-audit.json",
+          "sha256": "718af36ba93305cd674c9c1e48ee198ff2c29661974ed012fe6e6058bf1e1a67",
+          "bytes": 3897
+        },
+        "examples/hlr-0251/geometry.py": {
+          "archive_member": "examples/hlr-0251/geometry.py",
+          "sha256": "4eb927a22940b0e97c3501623cc46be0b8c9bb71c8cf0737bc8e16288afd837d",
+          "bytes": 1509
+        },
+        "examples/hlr-0251/drawing.py": {
+          "archive_member": "examples/hlr-0251/drawing.py",
+          "sha256": "53fb336879c4d2d630d59c87cff7a869278be1df1b46907d40fb2e8be1269ae6",
+          "bytes": 6202
+        },
+        "examples/hlr-0251/check.py": {
+          "archive_member": "examples/hlr-0251/check.py",
+          "sha256": "8e773eb26c34a067aeba6720db61268d8511536758da9128d255d2c7dc857bbc",
+          "bytes": 14897
+        },
+        "examples/hlr-0251/sheet_style.py": {
+          "archive_member": "examples/hlr-0251/sheet_style.py",
+          "sha256": "db77be004a8fce738a10f44bc40703cd400087c0afbefe4cd421087d88a446fa",
+          "bytes": 5343
+        },
+        "examples/hlr-0251/paper_form1_layout.py": {
+          "archive_member": "examples/hlr-0251/paper_form1_layout.py",
+          "sha256": "31c710c1c9153be19901f1cffb16c42c5e5693e11acbb88923d32ee3da3e845d",
+          "bytes": 12376
+        },
+        "examples/hlr-0251/form1_layout.py": {
+          "archive_member": "examples/hlr-0251/form1_layout.py",
+          "sha256": "fe56e704a33717bacd8ba05646cc8bfe40c4a6bd9e7994358058bad0e0ab95c5",
+          "bytes": 18077
+        },
+        "examples/hlr-0251/form1_mass.py": {
+          "archive_member": "examples/hlr-0251/form1_mass.py",
+          "sha256": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+          "bytes": 6088
+        },
+        "examples/hlr-0251/roughness_symbol.py": {
+          "archive_member": "examples/hlr-0251/roughness_symbol.py",
+          "sha256": "96b4dda746b03648ddc13ad4463865bcaea30c1cceb6295f9472e57287747d61",
+          "bytes": 2655
+        },
+        "examples/hlr-0251/assembly_sheet.py": {
+          "archive_member": "examples/hlr-0251/assembly_sheet.py",
+          "sha256": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+          "bytes": 11856
+        },
+        "examples/hlr-0251/glyph_audit.py": {
+          "archive_member": "examples/hlr-0251/glyph_audit.py",
+          "sha256": "7b0dd8c1303c05a648b784bdd37827634abe0009d1c506605b7cf04a20923449",
+          "bytes": 4500
+        },
+        "examples/hlr-0251/spacing_audit.py": {
+          "archive_member": "examples/hlr-0251/spacing_audit.py",
+          "sha256": "38f8de82c4cea90756629d0d1f820b8e243d133d7f8411c3223ad8a65401325f",
+          "bytes": 1150
+        },
+        "verification/recovered-new20/0251/original-overlay-manifest.json": {
+          "archive_member": "overlay-manifest.json",
+          "sha256": "909bc10282211cb00b64a75504636c6ede541f08a2ae9cd1424adf496dada3d0",
+          "bytes": 3154
+        }
+      }
+    },
+    {
+      "sid": "0252",
+      "library_file_id": "libfile_88539425c9408191bb581a98e2947eb2",
+      "overlay_path": "audit/profile-0252-recovered-v02.zip",
+      "overlay_sha256": "5e6325d5ab09a43abd5d90963ff4735639c1f7d6047cb131dfe98b91063e1178",
+      "overlay_bytes": 150706,
+      "embedded_manifest_sha256": "c0767d21904f7c675b74fd2218876fbf313799bfbbe2d4a12bc2ea28cb6cecc6",
+      "profile": "civil_opposed_torface_lands_sector_flat_distinct_coating_mask_zones",
+      "category": "fixtures",
+      "revision": "02",
+      "passport": {
+        "designation": "СПУРВ.0252",
+        "revision": "02",
+        "profile": "civil_opposed_torface_lands_sector_flat_distinct_coating_mask_zones",
+        "step_sha256": "3a52c06877d8bb3bfbe2148bd895379f55f7c318e6d9705a74c1aa2f34e0de7d",
+        "pdf_sha256": "7bb016e730b12f868a7bb8213f99a0e92bd9cee0fde514736aa36a6b75a2dd89",
+        "profile_requirements_sha256": "3971eeb3583a87f3d3b32d76364fbdf56bbc196f45da4c05a09f14adce96bed7",
+        "manufacturing_release_allowed": false,
+        "release_blockers": [
+          "Материал основы, масса, технология, контроль и конечная толщина не подтверждены.",
+          "Значения допусков/шероховатости и покрытий учебные.",
+          "Организация, подписи и нативный КОМПАС/CDW не подтверждены."
+        ]
+      },
+      "passport_sha256": "ec9ee63d59f7d8e44727c373a483efc679575d44d58815d63e27d352e7c70533",
+      "negative_count_from_report": 33,
+      "report_sha256": "6f9b2426227e4f58151696161c477bb7a5678f4861bfd63dd9ff6281d6bfcc98",
+      "actual_linked_sha256": {},
+      "passport_requires_linked_provenance_enrichment": false,
+      "files": {
+        "examples/hlr-0252/README.md": {
+          "archive_member": "README.md",
+          "sha256": "367fed5dbe7c109255eb378a369ac60dbb5363ba22131fe267fa176fe931a0d3",
+          "bytes": 4357
+        },
+        "examples/hlr-0252/SPURV-0252.pdf": {
+          "archive_member": "SPURV-0252.pdf",
+          "sha256": "7bb016e730b12f868a7bb8213f99a0e92bd9cee0fde514736aa36a6b75a2dd89",
+          "bytes": 121312
+        },
+        "examples/hlr-0252/SPURV-0252.step": {
+          "archive_member": "SPURV-0252.step",
+          "sha256": "3a52c06877d8bb3bfbe2148bd895379f55f7c318e6d9705a74c1aa2f34e0de7d",
+          "bytes": 19769
+        },
+        "examples/hlr-0252/assembly_sheet.py": {
+          "archive_member": "assembly_sheet.py",
+          "sha256": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+          "bytes": 11856
+        },
+        "examples/hlr-0252/auxiliary_contract.py": {
+          "archive_member": "auxiliary_contract.py",
+          "sha256": "d2b7d2518e31ffc99c2a80cfdb7b1ce412e04018e86e04a45fdd5e149ca079a6",
+          "bytes": 3629
+        },
+        "examples/hlr-0252/centerlines.py": {
+          "archive_member": "centerlines.py",
+          "sha256": "c02f891ef1f183af5cac05f0ed59a77c552c004a690e4dee9b8c9357fdbd4c0b",
+          "bytes": 6984
+        },
+        "examples/hlr-0252/check.py": {
+          "archive_member": "check.py",
+          "sha256": "35917a6b90ddcc8431632b1feb53a589249345e21c652bd900908ec302bb1701",
+          "bytes": 18585
+        },
+        "examples/hlr-0252/corpus-passport.json": {
+          "archive_member": "corpus-passport.json",
+          "sha256": "ec9ee63d59f7d8e44727c373a483efc679575d44d58815d63e27d352e7c70533",
+          "bytes": 856
+        },
+        "examples/hlr-0252/drawing.py": {
+          "archive_member": "drawing.py",
+          "sha256": "a63604d0775688adc7a672e4a8aa094436f794f3b6663c8bf7bea893c548236a",
+          "bytes": 8639
+        },
+        "examples/hlr-0252/field26_contract.py": {
+          "archive_member": "field26_contract.py",
+          "sha256": "cc26868f076d6e11705fa13d8f0788eeef2bb2887ee44ca7aba3c555645dd093",
+          "bytes": 1836
+        },
+        "examples/hlr-0252/form1_layout.py": {
+          "archive_member": "form1_layout.py",
+          "sha256": "4c6ef0923e32d064605f519c70999d2423e16928eada746f05ee658560c32461",
+          "bytes": 11431
+        },
+        "examples/hlr-0252/form1_mass.py": {
+          "archive_member": "form1_mass.py",
+          "sha256": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+          "bytes": 6088
+        },
+        "examples/hlr-0252/geometry.py": {
+          "archive_member": "geometry.py",
+          "sha256": "5c5060cd0dd93639c87ba1310bf08f780410346ce0fae86b667567303b18d23d",
+          "bytes": 1356
+        },
+        "examples/hlr-0252/pdf_glyph_collision_screen.py": {
+          "archive_member": "pdf_glyph_collision_screen.py",
+          "sha256": "fbedb84c3060b3558da1b186e8242230c23c521e739b80c47e02e9e844576c3d",
+          "bytes": 5588
+        },
+        "examples/hlr-0252/profile.md": {
+          "archive_member": "profile.md",
+          "sha256": "9cb61fd7f882fd8232cb7180d7d7ffa84eb201e6f4896f9ebe34d7538fb2b3a5",
+          "bytes": 436
+        },
+        "examples/hlr-0252/report.json": {
+          "archive_member": "report.json",
+          "sha256": "6f9b2426227e4f58151696161c477bb7a5678f4861bfd63dd9ff6281d6bfcc98",
+          "bytes": 5818
+        },
+        "examples/hlr-0252/requirements.json": {
+          "archive_member": "requirements.json",
+          "sha256": "3971eeb3583a87f3d3b32d76364fbdf56bbc196f45da4c05a09f14adce96bed7",
+          "bytes": 1663
+        },
+        "examples/hlr-0252/roughness_symbol.py": {
+          "archive_member": "roughness_symbol.py",
+          "sha256": "96b4dda746b03648ddc13ad4463865bcaea30c1cceb6295f9472e57287747d61",
+          "bytes": 2655
+        },
+        "examples/hlr-0252/section_geometry.py": {
+          "archive_member": "section_geometry.py",
+          "sha256": "652b2a7a093be9d7f3356844827979f33e12c378dd17d65915a928a7699c15d6",
+          "bytes": 5695
+        },
+        "examples/hlr-0252/sheet_style.py": {
+          "archive_member": "sheet_style.py",
+          "sha256": "6273c8ee0a0c64566c2c8b5dfa3c39bb5a240277931eab998880e2a8ffeba8be",
+          "bytes": 5263
+        },
+        "verification/recovered-new20/0252/original-overlay-manifest.json": {
+          "archive_member": "manifest.json",
+          "sha256": "c0767d21904f7c675b74fd2218876fbf313799bfbbe2d4a12bc2ea28cb6cecc6",
+          "bytes": 1788
+        }
+      }
+    },
+    {
+      "sid": "0253",
+      "library_file_id": "libfile_bc955954750881919d660c0c89a59643",
+      "overlay_path": "audit/0253-revision02/0253-rev02-overlay.zip",
+      "overlay_sha256": "77dd7f1b4211708c078d07f4a44541a64a7e912b6b6ce301c648239390cde638",
+      "overlay_bytes": 96912,
+      "embedded_manifest_sha256": "43dcc898f103261f8f5d0d68855f32f601a9353d3e82566d1d25207325ebdd44",
+      "profile": "civil_twosided_housing_internal_partition_side_window_one_blind_chamber",
+      "category": "housings",
+      "revision": "02",
+      "passport": {
+        "designation": "СПУРВ.0253",
+        "revision": "02",
+        "profile": "civil_twosided_housing_internal_partition_side_window_one_blind_chamber",
+        "step_sha256": "c4b3627123a186e85b12afe01be17fc210e7ee5f6f712544787b1e9d1c99f0f0",
+        "pdf_sha256": "7b7c38f571a96dfb80955b0bee602901ac7554b3a096cee065e3161d7408fe03",
+        "profile_requirements_sha256": "f1d5b745dca9bd576b1e0bea725aa409d45cb397a45b9025a33462ac04539fe8",
+        "report_sha256": "1714a3104638a7db3194363bc2788ca8baf3cc4cef5eb71688dc968dcc575b79",
+        "glyph_audit_sha256": "96f47cd85639cfca98183ef1e933125f5d308a1aeae1fe5dd16d524848abd57d",
+        "release_blockers": [
+          "Материал, назначение, нагрузки, производственные требования и технология не утверждены.",
+          "Допуски и Ra учебные; не утверждены герметичность, прочность или рабочая пригодность.",
+          "Промышленный нормоконтроль, КОМПАС/CDW и печать не подтверждены."
+        ],
+        "manufacturing_release_allowed": false
+      },
+      "passport_sha256": "6b03609f3421f9eaebc2451079474b0270ee709dc8d4f9ddc0835fe96c9e6024",
+      "negative_count_from_report": 61,
+      "report_sha256": "1714a3104638a7db3194363bc2788ca8baf3cc4cef5eb71688dc968dcc575b79",
+      "actual_linked_sha256": {},
+      "passport_requires_linked_provenance_enrichment": false,
+      "files": {
+        "examples/hlr-0253/README.md": {
+          "archive_member": "examples/hlr-0253/README.md",
+          "sha256": "174d9a0d145a661e5450c9573d857fd5bd3ea2e16f5112b1b8520e3a2a4aea13",
+          "bytes": 10188
+        },
+        "examples/hlr-0253/SPURV-0253.pdf": {
+          "archive_member": "examples/hlr-0253/SPURV-0253.pdf",
+          "sha256": "7b7c38f571a96dfb80955b0bee602901ac7554b3a096cee065e3161d7408fe03",
+          "bytes": 35604
+        },
+        "examples/hlr-0253/SPURV-0253.step": {
+          "archive_member": "examples/hlr-0253/SPURV-0253.step",
+          "sha256": "c4b3627123a186e85b12afe01be17fc210e7ee5f6f712544787b1e9d1c99f0f0",
+          "bytes": 112574
+        },
+        "examples/hlr-0253/assembly_sheet.py": {
+          "archive_member": "examples/hlr-0253/assembly_sheet.py",
+          "sha256": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+          "bytes": 11856
+        },
+        "examples/hlr-0253/auxiliary_contract.py": {
+          "archive_member": "examples/hlr-0253/auxiliary_contract.py",
+          "sha256": "c5b75b0f36748b085b78c1cb3eaf5d053a450f118c18c13406256fb00f5bd2a5",
+          "bytes": 4887
+        },
+        "examples/hlr-0253/check.py": {
+          "archive_member": "examples/hlr-0253/check.py",
+          "sha256": "318d00768e3a4763933111f9d5ff1908a00e3c94e9ecae8c5459dd7352ac088d",
+          "bytes": 14007
+        },
+        "examples/hlr-0253/check_model.py": {
+          "archive_member": "examples/hlr-0253/check_model.py",
+          "sha256": "f25489ecedc30fe7e9c71062bdabe1da0b66b71a76cef9101f657cba5d009db4",
+          "bytes": 4776
+        },
+        "examples/hlr-0253/corpus-passport.json": {
+          "archive_member": "examples/hlr-0253/corpus-passport.json",
+          "sha256": "6b03609f3421f9eaebc2451079474b0270ee709dc8d4f9ddc0835fe96c9e6024",
+          "bytes": 1123
+        },
+        "examples/hlr-0253/drawing.py": {
+          "archive_member": "examples/hlr-0253/drawing.py",
+          "sha256": "36dd355ac60d4f9b235090c1854d9a786b718ba21ab803894d8ec8232695f16e",
+          "bytes": 6551
+        },
+        "examples/hlr-0253/form1_layout.py": {
+          "archive_member": "examples/hlr-0253/form1_layout.py",
+          "sha256": "99061030a8a5b2f9deb3068913fb50265ee50390bb548ac356107967aa87e201",
+          "bytes": 12588
+        },
+        "examples/hlr-0253/form1_mass.py": {
+          "archive_member": "examples/hlr-0253/form1_mass.py",
+          "sha256": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+          "bytes": 6088
+        },
+        "examples/hlr-0253/geometry.py": {
+          "archive_member": "examples/hlr-0253/geometry.py",
+          "sha256": "cfe3ecd848005725f3d4a497bd54b7a7b04ff0d386d3b93c360616e946d44a68",
+          "bytes": 2149
+        },
+        "examples/hlr-0253/glyph-audit.json": {
+          "archive_member": "examples/hlr-0253/glyph-audit.json",
+          "sha256": "96f47cd85639cfca98183ef1e933125f5d308a1aeae1fe5dd16d524848abd57d",
+          "bytes": 324
+        },
+        "examples/hlr-0253/glyph_audit.py": {
+          "archive_member": "examples/hlr-0253/glyph_audit.py",
+          "sha256": "9cc8e31762c0baa423881648734458ed29a1bcb46c946408fa6a519b599c326a",
+          "bytes": 4506
+        },
+        "examples/hlr-0253/profile.md": {
+          "archive_member": "examples/hlr-0253/profile.md",
+          "sha256": "174d9a0d145a661e5450c9573d857fd5bd3ea2e16f5112b1b8520e3a2a4aea13",
+          "bytes": 10188
+        },
+        "examples/hlr-0253/report.json": {
+          "archive_member": "examples/hlr-0253/report.json",
+          "sha256": "1714a3104638a7db3194363bc2788ca8baf3cc4cef5eb71688dc968dcc575b79",
+          "bytes": 9458
+        },
+        "examples/hlr-0253/requirements.json": {
+          "archive_member": "examples/hlr-0253/requirements.json",
+          "sha256": "f1d5b745dca9bd576b1e0bea725aa409d45cb397a45b9025a33462ac04539fe8",
+          "bytes": 2092
+        },
+        "examples/hlr-0253/sheet_style.py": {
+          "archive_member": "examples/hlr-0253/sheet_style.py",
+          "sha256": "a421b570b0f1cdf630696982919e1f627780ca7c8079d4d5c37c62aa257ffc7e",
+          "bytes": 5218
+        },
+        "verification/recovered-new20/0253/original-overlay-manifest.json": {
+          "archive_member": "0253-rev02-manifest.json",
+          "sha256": "43dcc898f103261f8f5d0d68855f32f601a9353d3e82566d1d25207325ebdd44",
+          "bytes": 1908
+        }
+      }
+    },
+    {
+      "sid": "0254",
+      "library_file_id": "libfile_0bcd785753b881918e15326528c3e5f1",
+      "overlay_path": "recovery/wave0254-rebuild/SPURV-0254-rebuilt-overlay.zip",
+      "overlay_sha256": "f11601e229ed5f6e4183f1ab7a18f71c49e00e5cdd3862c6a472b451bd2efa7c",
+      "overlay_bytes": 103203,
+      "embedded_manifest_sha256": "c2c433d2f946a4a7c903ccfc1bf274a460e96e24f15186c3a22c6a0e722da03d",
+      "profile": "civil_L_housing_disjoint_elliptic_horizontal_triangular_vertical_cavities",
+      "category": "housings",
+      "revision": "01",
+      "passport": {
+        "designation": "СПУРВ.0254",
+        "revision": "01",
+        "profile": "civil_L_housing_disjoint_elliptic_horizontal_triangular_vertical_cavities",
+        "step_sha256": "8a55011c17241fa27a10d3f3bc675288c7c305fc6bebb97022afb1718348953f",
+        "pdf_sha256": "afb5735e789a20ec80c975b70aa7c2f4da6961f25e52260a10a02cf635b53059",
+        "profile_requirements_sha256": "39c800c7a81f98e24528500c1546bb80ab361eb639d2d047c90adbff72f8fe05",
+        "manufacturing_release_allowed": false,
+        "release_blockers": [
+          "Материал, масса, шероховатость, допуски, технология и назначение сопряжений не установлены.",
+          "Полный подписанный нормоконтроль, организация-разработчик, КОМПАС/CDW не подтверждены."
+        ]
+      },
+      "passport_sha256": "ae57e5b6f17095a7bb010cf9a7d808e43593f5d29d358e2a368395e75caf3170",
+      "negative_count_from_report": 24,
+      "report_sha256": "24f7bd001c236a7ed4fb1d0808ca6b92b58590ce10e0d1bd5b977894c73d2801",
+      "actual_linked_sha256": {},
+      "passport_requires_linked_provenance_enrichment": false,
+      "files": {
+        "verification/recovered-new20/0254/original-overlay-manifest.json": {
+          "archive_member": "0254-overlay-manifest.json",
+          "sha256": "c2c433d2f946a4a7c903ccfc1bf274a460e96e24f15186c3a22c6a0e722da03d",
+          "bytes": 2657
+        },
+        "examples/hlr-0254/README.md": {
+          "archive_member": "examples/hlr-0254/README.md",
+          "sha256": "57726643137a8e5925797c80af98924b10d5cc0958a21d588b7aed531953f72f",
+          "bytes": 3884
+        },
+        "examples/hlr-0254/SPURV-0254.pdf": {
+          "archive_member": "examples/hlr-0254/SPURV-0254.pdf",
+          "sha256": "afb5735e789a20ec80c975b70aa7c2f4da6961f25e52260a10a02cf635b53059",
+          "bytes": 44783
+        },
+        "examples/hlr-0254/SPURV-0254.step": {
+          "archive_member": "examples/hlr-0254/SPURV-0254.step",
+          "sha256": "8a55011c17241fa27a10d3f3bc675288c7c305fc6bebb97022afb1718348953f",
+          "bytes": 73107
+        },
+        "examples/hlr-0254/assembly_sheet.py": {
+          "archive_member": "examples/hlr-0254/assembly_sheet.py",
+          "sha256": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+          "bytes": 11856
+        },
+        "examples/hlr-0254/centerlines.py": {
+          "archive_member": "examples/hlr-0254/centerlines.py",
+          "sha256": "c02f891ef1f183af5cac05f0ed59a77c552c004a690e4dee9b8c9357fdbd4c0b",
+          "bytes": 6984
+        },
+        "examples/hlr-0254/check.py": {
+          "archive_member": "examples/hlr-0254/check.py",
+          "sha256": "64c5f327d068a6650ab4f2c1c7c5ae73bcf0e02baf1a586ce86c29e1aed7e8e6",
+          "bytes": 10142
+        },
+        "examples/hlr-0254/corpus-passport.json": {
+          "archive_member": "examples/hlr-0254/corpus-passport.json",
+          "sha256": "ae57e5b6f17095a7bb010cf9a7d808e43593f5d29d358e2a368395e75caf3170",
+          "bytes": 831
+        },
+        "examples/hlr-0254/drawing.py": {
+          "archive_member": "examples/hlr-0254/drawing.py",
+          "sha256": "b06b2d795a9a9bc5d5f7c194bd14c3c4a459f460c373ec38e609c497ee1c333a",
+          "bytes": 4737
+        },
+        "examples/hlr-0254/field26.py": {
+          "archive_member": "examples/hlr-0254/field26.py",
+          "sha256": "8449479a5e42e3a29bc7198ddaff308820d5bc66bf7c114cf1e88af031cfe240",
+          "bytes": 1994
+        },
+        "examples/hlr-0254/form1_layout.py": {
+          "archive_member": "examples/hlr-0254/form1_layout.py",
+          "sha256": "95475c0c630038c140dd63393247d59216dd33655dcc21ae8468ad7c65e72ac0",
+          "bytes": 12304
+        },
+        "examples/hlr-0254/form1_mass.py": {
+          "archive_member": "examples/hlr-0254/form1_mass.py",
+          "sha256": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+          "bytes": 6088
+        },
+        "examples/hlr-0254/geometry.py": {
+          "archive_member": "examples/hlr-0254/geometry.py",
+          "sha256": "094845a3d339571f34c37e2aaddcf038f07595e3d4694c5c900c810ed2cd83ef",
+          "bytes": 1650
+        },
+        "examples/hlr-0254/glyph_audit.py": {
+          "archive_member": "examples/hlr-0254/glyph_audit.py",
+          "sha256": "6d94114d99e9fe1f9f4ab2e319a278ddee36641e190bbb18c5ffe2144d432b02",
+          "bytes": 4500
+        },
+        "examples/hlr-0254/locality.py": {
+          "archive_member": "examples/hlr-0254/locality.py",
+          "sha256": "f9de46b5257fbfa2c76163ee69fd457e874c7d8fea5d4e57f5c7164a69007bb4",
+          "bytes": 2684
+        },
+        "examples/hlr-0254/paper_form1_layout.py": {
+          "archive_member": "examples/hlr-0254/paper_form1_layout.py",
+          "sha256": "31c710c1c9153be19901f1cffb16c42c5e5693e11acbb88923d32ee3da3e845d",
+          "bytes": 12376
+        },
+        "examples/hlr-0254/pdf_page_geometry.py": {
+          "archive_member": "examples/hlr-0254/pdf_page_geometry.py",
+          "sha256": "6390e431b03097b482d853881c474b0be5e36464cc911d3d5439d0ca8ba8a0d0",
+          "bytes": 4237
+        },
+        "examples/hlr-0254/profile.md": {
+          "archive_member": "examples/hlr-0254/profile.md",
+          "sha256": "142af5f3112f8f421b6773c55e41aedfbf2e6599cc39ef705f7f1c7e667f29a2",
+          "bytes": 1071
+        },
+        "examples/hlr-0254/report.json": {
+          "archive_member": "examples/hlr-0254/report.json",
+          "sha256": "24f7bd001c236a7ed4fb1d0808ca6b92b58590ce10e0d1bd5b977894c73d2801",
+          "bytes": 2709
+        },
+        "examples/hlr-0254/requirements.json": {
+          "archive_member": "examples/hlr-0254/requirements.json",
+          "sha256": "39c800c7a81f98e24528500c1546bb80ab361eb639d2d047c90adbff72f8fe05",
+          "bytes": 890
+        },
+        "examples/hlr-0254/roughness_symbol.py": {
+          "archive_member": "examples/hlr-0254/roughness_symbol.py",
+          "sha256": "96b4dda746b03648ddc13ad4463865bcaea30c1cceb6295f9472e57287747d61",
+          "bytes": 2655
+        },
+        "examples/hlr-0254/section_geometry.py": {
+          "archive_member": "examples/hlr-0254/section_geometry.py",
+          "sha256": "652b2a7a093be9d7f3356844827979f33e12c378dd17d65915a928a7699c15d6",
+          "bytes": 5695
+        },
+        "examples/hlr-0254/sheet_style.py": {
+          "archive_member": "examples/hlr-0254/sheet_style.py",
+          "sha256": "db77be004a8fce738a10f44bc40703cd400087c0afbefe4cd421087d88a446fa",
+          "bytes": 5343
+        },
+        "verification/recovered-new20/0254/0254-rebuilt-physical.json": {
+          "archive_member": "verification/0254-rebuilt-physical.json",
+          "sha256": "7267cd1f8bd984048ad7657f4cf5d9f304ddb8fca838037814b6d1fca6f82668",
+          "bytes": 1135
+        }
+      }
+    },
+    {
+      "sid": "0255",
+      "library_file_id": "libfile_75165761aacc8191a209a1e2fb72b12e",
+      "overlay_path": "spurv-recovery-new-sheet-0067/SPURV-0255-rev02-overlay.zip",
+      "overlay_sha256": "426d903fb8f04fe206cccf769e0058983a9b228bfe9b74d10d59822387cfb5c0",
+      "overlay_bytes": 250993,
+      "embedded_manifest_sha256": null,
+      "profile": "civil_housing_three_parallel_offset_bores_two_open_communicating_window_third_isolated",
+      "category": "housings",
+      "revision": "02",
+      "passport": {
+        "designation": "СПУРВ.0255",
+        "revision": "02",
+        "profile": "civil_housing_three_parallel_offset_bores_two_open_communicating_window_third_isolated",
+        "step_sha256": "6576e09c58606138bad7fba45b28ad127867cce38e4df11d79bdb23db1c51e54",
+        "pdf_sha256": "dec8e07ef05ed6de28391ac53b27f5344866855809f12fed38c4a81d8c91c53a",
+        "profile_requirements_sha256": "240cc1a0dba2d8400dd87be395ed0d1916f8b87b74f6584c96f85ebd14fcc81a",
+        "manufacturing_release_allowed": false,
+        "release_blockers": [
+          "Новая учебная редакция по сохранившейся карте, не прежнее КД. Геометрическая связность не доказывает гидравлику, герметичность или эксплуатационные условия.",
+          "Учебные допуски и локальные Ra, материал, масса, технология, расчет прочности и функциональное сопряжение не заданы.",
+          "Подписи, организация-разработчик, независимый полный нормоконтроль, нативный КОМПАС/CDW не подтверждены."
+        ]
+      },
+      "passport_sha256": "5731cb7dd60521a14264ed81688c14cccf1a02a804e1f0cf88d949e203cb468f",
+      "negative_count_from_report": 57,
+      "report_sha256": "5b2977d11c654c0d2c8215956acc0acc40d80604522d125ee4f3c13924303b87",
+      "actual_linked_sha256": {},
+      "passport_requires_linked_provenance_enrichment": false,
+      "files": {
+        "examples/hlr-0255/assembly_sheet.py": {
+          "archive_member": "hlr-0255/assembly_sheet.py",
+          "sha256": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+          "bytes": 11856
+        },
+        "examples/hlr-0255/auxiliary_check.py": {
+          "archive_member": "hlr-0255/auxiliary_check.py",
+          "sha256": "7cd9c846f95d643c40a5b78e5f07cfda32a83cb37f46738ea99386935d4e601f",
+          "bytes": 3185
+        },
+        "examples/hlr-0255/centerlines.py": {
+          "archive_member": "hlr-0255/centerlines.py",
+          "sha256": "c02f891ef1f183af5cac05f0ed59a77c552c004a690e4dee9b8c9357fdbd4c0b",
+          "bytes": 6984
+        },
+        "examples/hlr-0255/check.py": {
+          "archive_member": "hlr-0255/check.py",
+          "sha256": "6c7c70e5898a040572b9bb6caa45c0deca7222969b4bcad8a661b49134d720e8",
+          "bytes": 14656
+        },
+        "examples/hlr-0255/drawing.py": {
+          "archive_member": "hlr-0255/drawing.py",
+          "sha256": "a03b7f2246c1ff469b9a723d22a5aec013848e04e367f6fbc50426cc69794ea8",
+          "bytes": 5355
+        },
+        "examples/hlr-0255/form1_layout.py": {
+          "archive_member": "hlr-0255/form1_layout.py",
+          "sha256": "477e9c6c440f80390e20382860f23c63aa9449f279c791e907b3b3ab73a7139d",
+          "bytes": 11548
+        },
+        "examples/hlr-0255/form1_mass.py": {
+          "archive_member": "hlr-0255/form1_mass.py",
+          "sha256": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+          "bytes": 6088
+        },
+        "examples/hlr-0255/geometry.py": {
+          "archive_member": "hlr-0255/geometry.py",
+          "sha256": "84aa0ba4c8f5e0afdbc12ea9e8074ca93cde3fc4ea88c01540b4a226782dcd4e",
+          "bytes": 1737
+        },
+        "examples/hlr-0255/glyph_audit.py": {
+          "archive_member": "hlr-0255/glyph_audit.py",
+          "sha256": "6d94114d99e9fe1f9f4ab2e319a278ddee36641e190bbb18c5ffe2144d432b02",
+          "bytes": 4500
+        },
+        "examples/hlr-0255/paper_form1_layout.py": {
+          "archive_member": "hlr-0255/paper_form1_layout.py",
+          "sha256": "18d9d42a1a29e0e3933c5e109d64442f913d8d5388d0abc918686a893532ae39",
+          "bytes": 12170
+        },
+        "examples/hlr-0255/pdf_page_geometry.py": {
+          "archive_member": "hlr-0255/pdf_page_geometry.py",
+          "sha256": "6390e431b03097b482d853881c474b0be5e36464cc911d3d5439d0ca8ba8a0d0",
+          "bytes": 4237
+        },
+        "examples/hlr-0255/roughness_symbol.py": {
+          "archive_member": "hlr-0255/roughness_symbol.py",
+          "sha256": "96b4dda746b03648ddc13ad4463865bcaea30c1cceb6295f9472e57287747d61",
+          "bytes": 2655
+        },
+        "examples/hlr-0255/section_geometry.py": {
+          "archive_member": "hlr-0255/section_geometry.py",
+          "sha256": "652b2a7a093be9d7f3356844827979f33e12c378dd17d65915a928a7699c15d6",
+          "bytes": 5695
+        },
+        "examples/hlr-0255/sheet_style.py": {
+          "archive_member": "hlr-0255/sheet_style.py",
+          "sha256": "db77be004a8fce738a10f44bc40703cd400087c0afbefe4cd421087d88a446fa",
+          "bytes": 5343
+        },
+        "examples/hlr-0255/README.md": {
+          "archive_member": "hlr-0255/README.md",
+          "sha256": "07f94a647e23f779887deb23c9d4aabc4d3616a8aa3655f0c347b5c6d18a446c",
+          "bytes": 559
+        },
+        "examples/hlr-0255/profile.md": {
+          "archive_member": "hlr-0255/profile.md",
+          "sha256": "4e8800723b413741fef8a78f6c1692fd07213ef5c91a4714c9587143190a31e0",
+          "bytes": 1577
+        },
+        "examples/hlr-0255/corpus-passport.json": {
+          "archive_member": "hlr-0255/corpus-passport.json",
+          "sha256": "5731cb7dd60521a14264ed81688c14cccf1a02a804e1f0cf88d949e203cb468f",
+          "bytes": 1219
+        },
+        "examples/hlr-0255/normcheck.json": {
+          "archive_member": "hlr-0255/normcheck.json",
+          "sha256": "afe2aa9475f8c47cd6c041d1aeea4a8eb3b1b6e165cdb7468015d047ea4e65ca",
+          "bytes": 2622
+        },
+        "examples/hlr-0255/registry-row.json": {
+          "archive_member": "hlr-0255/registry-row.json",
+          "sha256": "522fef043b97012fed36d62fbd33527b33482dfb9e41163472cd00aeb7da6943",
+          "bytes": 570
+        },
+        "examples/hlr-0255/report.json": {
+          "archive_member": "hlr-0255/report.json",
+          "sha256": "5b2977d11c654c0d2c8215956acc0acc40d80604522d125ee4f3c13924303b87",
+          "bytes": 4944
+        },
+        "examples/hlr-0255/requirements.json": {
+          "archive_member": "hlr-0255/requirements.json",
+          "sha256": "240cc1a0dba2d8400dd87be395ed0d1916f8b87b74f6584c96f85ebd14fcc81a",
+          "bytes": 1297
+        },
+        "examples/hlr-0255/SPURV-0255.step": {
+          "archive_member": "hlr-0255/SPURV-0255.step",
+          "sha256": "6576e09c58606138bad7fba45b28ad127867cce38e4df11d79bdb23db1c51e54",
+          "bytes": 61989
+        },
+        "examples/hlr-0255/SPURV-0255.pdf": {
+          "archive_member": "hlr-0255/SPURV-0255.pdf",
+          "sha256": "dec8e07ef05ed6de28391ac53b27f5344866855809f12fed38c4a81d8c91c53a",
+          "bytes": 64289
+        },
+        "examples/hlr-0255/preview.png": {
+          "archive_member": "hlr-0255/preview.png",
+          "sha256": "5c421a47e8015136e81f7d54bf699d7ef016c21d32483164ed76c636f2eb15aa",
+          "bytes": 173421
+        },
+        "examples/hlr-0255/SHA256SUMS": {
+          "archive_member": "hlr-0255/SHA256SUMS",
+          "sha256": "ba42cd221417256c03641ad87513518d5644219914526dc1b3b2cd0736fa248d",
+          "bytes": 1959
+        }
+      }
+    },
+    {
+      "sid": "0256",
+      "library_file_id": "libfile_2fbaa3238a408191bcea7b5a61ac1d21",
+      "overlay_path": "new-wave-profile/hlr-0256-rev02/hlr-0256-rev02-overlay.zip",
+      "overlay_sha256": "e559c8907b096b7840686ecb83b1ef4643f1950fa2f40199a7a969815e5a4d78",
+      "overlay_bytes": 109963,
+      "embedded_manifest_sha256": "27da5387bca234c5d316d5f7ed1dbbeeb776b66e8b51597b2d440014d65950eb",
+      "profile": "civil_opposed_round_rectangular_blind_chambers_single_oblique_connection_rev02",
+      "category": "housings",
+      "revision": "02",
+      "passport": {
+        "designation": "СПУРВ.0256",
+        "step_sha256": "b611661c5a62b540c371aa9a8a57054b440cd2c8e189fd7326e906461a37c3e8",
+        "profile_requirements_sha256": "0803a3fe1c544a091371da7dc974e3c9b51e9fefeb4c980b4dfb7b33f655921e",
+        "manufacturing_release_allowed": false,
+        "profile": "civil_opposed_round_rectangular_blind_chambers_single_oblique_connection_rev02",
+        "revision": "02",
+        "pdf_sha256": "cfa7eea519151524e5e87b624331139ff8ec357305c65ae88ecbe1f67adab4e8",
+        "release_blockers": [
+          "unconfirmed_material_organization_signatures",
+          "author_educational_geometry_and_requirements",
+          "no_process_pressure_seal_or_functional_validation",
+          "native_kompas_and_physical_plotter_not_checked",
+          "no_manufacturing_approval"
+        ]
+      },
+      "passport_sha256": "988d096c041082fafb35e4721692df9b80f00a19202eb461d6fbd72c18bb0c0f",
+      "negative_count_from_report": 33,
+      "report_sha256": "6078e5f3573c7f7d38cbc0b392b02baeea978b43b0d2acb4192964b44bdfe19f",
+      "actual_linked_sha256": {},
+      "passport_requires_linked_provenance_enrichment": false,
+      "files": {
+        "examples/hlr-0256/README.md": {
+          "archive_member": "examples/hlr-0256/README.md",
+          "sha256": "e76fa66134d292e12a72906b0d0d0c51062ec9109b20ac7a4d10980a33ab5c8e",
+          "bytes": 592
+        },
+        "examples/hlr-0256/profile.md": {
+          "archive_member": "examples/hlr-0256/profile.md",
+          "sha256": "64ad4e62c0f8926f59a2e25a2f9dd184887e9c7e3f30492689ab235cc8633a5f",
+          "bytes": 4065
+        },
+        "examples/hlr-0256/requirements.json": {
+          "archive_member": "examples/hlr-0256/requirements.json",
+          "sha256": "0803a3fe1c544a091371da7dc974e3c9b51e9fefeb4c980b4dfb7b33f655921e",
+          "bytes": 1367
+        },
+        "examples/hlr-0256/corpus-passport.json": {
+          "archive_member": "examples/hlr-0256/corpus-passport.json",
+          "sha256": "988d096c041082fafb35e4721692df9b80f00a19202eb461d6fbd72c18bb0c0f",
+          "bytes": 742
+        },
+        "examples/hlr-0256/SPURV-0256.step": {
+          "archive_member": "examples/hlr-0256/SPURV-0256.step",
+          "sha256": "b611661c5a62b540c371aa9a8a57054b440cd2c8e189fd7326e906461a37c3e8",
+          "bytes": 71502
+        },
+        "examples/hlr-0256/SPURV-0256.pdf": {
+          "archive_member": "examples/hlr-0256/SPURV-0256.pdf",
+          "sha256": "cfa7eea519151524e5e87b624331139ff8ec357305c65ae88ecbe1f67adab4e8",
+          "bytes": 56435
+        },
+        "examples/hlr-0256/report.json": {
+          "archive_member": "examples/hlr-0256/report.json",
+          "sha256": "6078e5f3573c7f7d38cbc0b392b02baeea978b43b0d2acb4192964b44bdfe19f",
+          "bytes": 6346
+        },
+        "examples/hlr-0256/glyph-audit.json": {
+          "archive_member": "examples/hlr-0256/glyph-audit.json",
+          "sha256": "506572b6bf601fb8053844910e1f7e7db4e5c3a92b205195e3e1364f5b62560e",
+          "bytes": 324
+        },
+        "examples/hlr-0256/spacing-audit.json": {
+          "archive_member": "examples/hlr-0256/spacing-audit.json",
+          "sha256": "690c146ce6f1ef42c781080c7672cfe92a3697b79f8b15908ac236f2a739c641",
+          "bytes": 2691
+        },
+        "examples/hlr-0256/geometry.py": {
+          "archive_member": "examples/hlr-0256/geometry.py",
+          "sha256": "e2729f2800769b3db5e7b69dd4c6aafe1f276acd4721bec1073e61e30dba85a9",
+          "bytes": 1784
+        },
+        "examples/hlr-0256/drawing.py": {
+          "archive_member": "examples/hlr-0256/drawing.py",
+          "sha256": "7c205a9c24016a5361bb13989054e436961adfa51e152cb19a30f5b9f4eef705",
+          "bytes": 6548
+        },
+        "examples/hlr-0256/check.py": {
+          "archive_member": "examples/hlr-0256/check.py",
+          "sha256": "19abcbe32d1652a9fc4e1b4ff74a63ee5bbf7dab9ccc170d448a29cfc8c1b061",
+          "bytes": 16203
+        },
+        "examples/hlr-0256/sheet_style.py": {
+          "archive_member": "examples/hlr-0256/sheet_style.py",
+          "sha256": "db77be004a8fce738a10f44bc40703cd400087c0afbefe4cd421087d88a446fa",
+          "bytes": 5343
+        },
+        "examples/hlr-0256/paper_form1_layout.py": {
+          "archive_member": "examples/hlr-0256/paper_form1_layout.py",
+          "sha256": "31c710c1c9153be19901f1cffb16c42c5e5693e11acbb88923d32ee3da3e845d",
+          "bytes": 12376
+        },
+        "examples/hlr-0256/form1_layout.py": {
+          "archive_member": "examples/hlr-0256/form1_layout.py",
+          "sha256": "fe56e704a33717bacd8ba05646cc8bfe40c4a6bd9e7994358058bad0e0ab95c5",
+          "bytes": 18077
+        },
+        "examples/hlr-0256/form1_mass.py": {
+          "archive_member": "examples/hlr-0256/form1_mass.py",
+          "sha256": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+          "bytes": 6088
+        },
+        "examples/hlr-0256/roughness_symbol.py": {
+          "archive_member": "examples/hlr-0256/roughness_symbol.py",
+          "sha256": "96b4dda746b03648ddc13ad4463865bcaea30c1cceb6295f9472e57287747d61",
+          "bytes": 2655
+        },
+        "examples/hlr-0256/assembly_sheet.py": {
+          "archive_member": "examples/hlr-0256/assembly_sheet.py",
+          "sha256": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+          "bytes": 11856
+        },
+        "examples/hlr-0256/glyph_audit.py": {
+          "archive_member": "examples/hlr-0256/glyph_audit.py",
+          "sha256": "47b5c7878ed3ae7b924e7f2398368be5e42146ce52ad8c12d3a094f10496edf7",
+          "bytes": 4500
+        },
+        "examples/hlr-0256/spacing_audit.py": {
+          "archive_member": "examples/hlr-0256/spacing_audit.py",
+          "sha256": "319c6ac95936971b203a04308c2212ee66d6f2452458ca0c84594e7bf06b6b01",
+          "bytes": 931
+        },
+        "verification/recovered-new20/0256/original-overlay-manifest.json": {
+          "archive_member": "overlay-manifest.json",
+          "sha256": "27da5387bca234c5d316d5f7ed1dbbeeb776b66e8b51597b2d440014d65950eb",
+          "bytes": 3153
+        }
+      }
+    },
+    {
+      "sid": "0257",
+      "library_file_id": "libfile_cf40674ccd2c81919d1db39153286e72",
+      "overlay_path": "recovery/wave0257-rebuild/SPURV-0257-rebuilt-overlay.zip",
+      "overlay_sha256": "3fc46ac926dee6365a4ac34af43bd5610323783d44ce7d734fabda5a9de93eeb",
+      "overlay_bytes": 162467,
+      "embedded_manifest_sha256": "8b4a04915b8d448b2fe412d86186822b6f5112638ef9b8a2f30791ea5b971aae",
+      "profile": "civil_thin_bell_housing_midplane_flange_conical_outer_cylindrical_inner_two_lands",
+      "category": "housings",
+      "revision": "01",
+      "passport": {
+        "designation": "СПУРВ.0257",
+        "revision": "01",
+        "profile": "civil_thin_bell_housing_midplane_flange_conical_outer_cylindrical_inner_two_lands",
+        "step_sha256": "5f8e3e6e8fa2d43e0978591d044d617b50c9b5b9820f623f18a103b93085e661",
+        "pdf_sha256": "dd19d67545a8fbdb0dc87a5ac7ae01a3f2b1f8a5af2d57401285feb85cde8dda",
+        "profile_requirements_sha256": "7075df7b2daad5bc84742a0661e6a59405d4410b3b19df330e29ee9cf74d393f",
+        "manufacturing_release_allowed": false,
+        "release_blockers": [
+          "Материал, масса, шероховатость, допуски, технология и назначение сопряжений не установлены.",
+          "Полный подписанный нормоконтроль, организация-разработчик, КОМПАС/CDW не подтверждены."
+        ]
+      },
+      "passport_sha256": "5d2cfca3c9ba44bf60334d4b847c8022b44901d6ad05e8d62e54814042b8bce4",
+      "negative_count_from_report": 23,
+      "report_sha256": "6b4517904d3d78d50c2acb73494998e0557f0682e81a1b247e75f9fc4ef481d6",
+      "actual_linked_sha256": {},
+      "passport_requires_linked_provenance_enrichment": false,
+      "files": {
+        "verification/recovered-new20/0257/original-overlay-manifest.json": {
+          "archive_member": "0257-overlay-manifest.json",
+          "sha256": "8b4a04915b8d448b2fe412d86186822b6f5112638ef9b8a2f30791ea5b971aae",
+          "bytes": 2657
+        },
+        "examples/hlr-0257/README.md": {
+          "archive_member": "examples/hlr-0257/README.md",
+          "sha256": "36f08ceb71265da9c4fc52f644b7cb3a694139a4dd100ae5c465177122ddf371",
+          "bytes": 3569
+        },
+        "examples/hlr-0257/SPURV-0257.pdf": {
+          "archive_member": "examples/hlr-0257/SPURV-0257.pdf",
+          "sha256": "dd19d67545a8fbdb0dc87a5ac7ae01a3f2b1f8a5af2d57401285feb85cde8dda",
+          "bytes": 133910
+        },
+        "examples/hlr-0257/SPURV-0257.step": {
+          "archive_member": "examples/hlr-0257/SPURV-0257.step",
+          "sha256": "5f8e3e6e8fa2d43e0978591d044d617b50c9b5b9820f623f18a103b93085e661",
+          "bytes": 41810
+        },
+        "examples/hlr-0257/assembly_sheet.py": {
+          "archive_member": "examples/hlr-0257/assembly_sheet.py",
+          "sha256": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+          "bytes": 11856
+        },
+        "examples/hlr-0257/centerlines.py": {
+          "archive_member": "examples/hlr-0257/centerlines.py",
+          "sha256": "c02f891ef1f183af5cac05f0ed59a77c552c004a690e4dee9b8c9357fdbd4c0b",
+          "bytes": 6984
+        },
+        "examples/hlr-0257/check.py": {
+          "archive_member": "examples/hlr-0257/check.py",
+          "sha256": "670698bca1319064c2b88675c1ac2377db4e00023b328900227d336560182668",
+          "bytes": 10719
+        },
+        "examples/hlr-0257/corpus-passport.json": {
+          "archive_member": "examples/hlr-0257/corpus-passport.json",
+          "sha256": "5d2cfca3c9ba44bf60334d4b847c8022b44901d6ad05e8d62e54814042b8bce4",
+          "bytes": 839
+        },
+        "examples/hlr-0257/drawing.py": {
+          "archive_member": "examples/hlr-0257/drawing.py",
+          "sha256": "71659eae826dd482b71f1379b31802e9d3422e3300b5ada8b2c29e447104af87",
+          "bytes": 5146
+        },
+        "examples/hlr-0257/field26.py": {
+          "archive_member": "examples/hlr-0257/field26.py",
+          "sha256": "8449479a5e42e3a29bc7198ddaff308820d5bc66bf7c114cf1e88af031cfe240",
+          "bytes": 1994
+        },
+        "examples/hlr-0257/form1_layout.py": {
+          "archive_member": "examples/hlr-0257/form1_layout.py",
+          "sha256": "95475c0c630038c140dd63393247d59216dd33655dcc21ae8468ad7c65e72ac0",
+          "bytes": 12304
+        },
+        "examples/hlr-0257/form1_mass.py": {
+          "archive_member": "examples/hlr-0257/form1_mass.py",
+          "sha256": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+          "bytes": 6088
+        },
+        "examples/hlr-0257/geometry.py": {
+          "archive_member": "examples/hlr-0257/geometry.py",
+          "sha256": "ebfd402c9af107d3dda016d3f91cb44f2dae77129b7b2f310c232a5e50bcd1d5",
+          "bytes": 1911
+        },
+        "examples/hlr-0257/glyph_audit.py": {
+          "archive_member": "examples/hlr-0257/glyph_audit.py",
+          "sha256": "6d94114d99e9fe1f9f4ab2e319a278ddee36641e190bbb18c5ffe2144d432b02",
+          "bytes": 4500
+        },
+        "examples/hlr-0257/locality.py": {
+          "archive_member": "examples/hlr-0257/locality.py",
+          "sha256": "f9de46b5257fbfa2c76163ee69fd457e874c7d8fea5d4e57f5c7164a69007bb4",
+          "bytes": 2684
+        },
+        "examples/hlr-0257/paper_form1_layout.py": {
+          "archive_member": "examples/hlr-0257/paper_form1_layout.py",
+          "sha256": "31c710c1c9153be19901f1cffb16c42c5e5693e11acbb88923d32ee3da3e845d",
+          "bytes": 12376
+        },
+        "examples/hlr-0257/pdf_page_geometry.py": {
+          "archive_member": "examples/hlr-0257/pdf_page_geometry.py",
+          "sha256": "6390e431b03097b482d853881c474b0be5e36464cc911d3d5439d0ca8ba8a0d0",
+          "bytes": 4237
+        },
+        "examples/hlr-0257/profile.md": {
+          "archive_member": "examples/hlr-0257/profile.md",
+          "sha256": "c102f9034320278c8fa0ebbcae29cd80bc2c71d20199974317fa834ac9497173",
+          "bytes": 710
+        },
+        "examples/hlr-0257/report.json": {
+          "archive_member": "examples/hlr-0257/report.json",
+          "sha256": "6b4517904d3d78d50c2acb73494998e0557f0682e81a1b247e75f9fc4ef481d6",
+          "bytes": 2725
+        },
+        "examples/hlr-0257/requirements.json": {
+          "archive_member": "examples/hlr-0257/requirements.json",
+          "sha256": "7075df7b2daad5bc84742a0661e6a59405d4410b3b19df330e29ee9cf74d393f",
+          "bytes": 626
+        },
+        "examples/hlr-0257/roughness_symbol.py": {
+          "archive_member": "examples/hlr-0257/roughness_symbol.py",
+          "sha256": "96b4dda746b03648ddc13ad4463865bcaea30c1cceb6295f9472e57287747d61",
+          "bytes": 2655
+        },
+        "examples/hlr-0257/section_geometry.py": {
+          "archive_member": "examples/hlr-0257/section_geometry.py",
+          "sha256": "652b2a7a093be9d7f3356844827979f33e12c378dd17d65915a928a7699c15d6",
+          "bytes": 5695
+        },
+        "examples/hlr-0257/sheet_style.py": {
+          "archive_member": "examples/hlr-0257/sheet_style.py",
+          "sha256": "db77be004a8fce738a10f44bc40703cd400087c0afbefe4cd421087d88a446fa",
+          "bytes": 5343
+        },
+        "verification/recovered-new20/0257/0257-rebuilt-physical.json": {
+          "archive_member": "verification/0257-rebuilt-physical.json",
+          "sha256": "b9f6470276f221a57d2eb89f6de9bb880a466fa3c367c2aff2f7582a0c03a478",
+          "bytes": 1136
+        }
+      }
+    },
+    {
+      "sid": "0258",
+      "library_file_id": "libfile_62944b943d9c81919b8b11f6e9ab882d",
+      "overlay_path": "spurv-recovery-new-sheet-0067/SPURV-0258-rev02-overlay.zip",
+      "overlay_sha256": "f16073e4fa82939465b5ad7377723fede36dc9686f8d1121f39b514a77c34c67",
+      "overlay_bytes": 251543,
+      "embedded_manifest_sha256": null,
+      "profile": "civil_asymmetric_key_head_retaining_screw_blind_axial_socket_cross_pin_external_thread",
+      "category": "fasteners",
+      "revision": "02",
+      "passport": {
+        "designation": "СПУРВ.0258",
+        "revision": "02",
+        "profile": "civil_asymmetric_key_head_retaining_screw_blind_axial_socket_cross_pin_external_thread",
+        "step_sha256": "e376fb145de5bf354f16f3389aed2b52131c3667b173fc9ddeb2f6d4a5e07f04",
+        "pdf_sha256": "8cecfa3a233ef31e79e13cbe923ebfba1ac3b8042486fc270767bfa54d60f3d6",
+        "profile_requirements_sha256": "d455f61e8502cb70456f0c8570f0791f982aaa7158f6ede70b9971059c86d2fb",
+        "manufacturing_release_allowed": false,
+        "release_blockers": [
+          "Новая учебная редакция не утверждена",
+          "Материал неизвестен",
+          "Витки отсутствуют в STEP; резьба условная, не проверены функциональная посадка и прочность",
+          "Не подтверждены технологичность и назначение функциональных требований"
+        ]
+      },
+      "passport_sha256": "8b75dd88fa808a5d2cd0a19ee8dc5b6fe809ee3b7b20c041fca09aa1a910f88e",
+      "negative_count_from_report": 53,
+      "report_sha256": "6f33fbf2a7565ad71607843454248acc4b12f989ecf4ae575110ee6fbe7752af",
+      "actual_linked_sha256": {},
+      "passport_requires_linked_provenance_enrichment": false,
+      "files": {
+        "examples/hlr-0258/assembly_sheet.py": {
+          "archive_member": "hlr-0258/assembly_sheet.py",
+          "sha256": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+          "bytes": 11856
+        },
+        "examples/hlr-0258/auxiliary_check.py": {
+          "archive_member": "hlr-0258/auxiliary_check.py",
+          "sha256": "7cd9c846f95d643c40a5b78e5f07cfda32a83cb37f46738ea99386935d4e601f",
+          "bytes": 3185
+        },
+        "examples/hlr-0258/centerlines.py": {
+          "archive_member": "hlr-0258/centerlines.py",
+          "sha256": "c02f891ef1f183af5cac05f0ed59a77c552c004a690e4dee9b8c9357fdbd4c0b",
+          "bytes": 6984
+        },
+        "examples/hlr-0258/check.py": {
+          "archive_member": "hlr-0258/check.py",
+          "sha256": "ffee6d5f040d2edca1c51226cb23a2de16428dba403140b6dedc596efefdb8d4",
+          "bytes": 13227
+        },
+        "examples/hlr-0258/drawing.py": {
+          "archive_member": "hlr-0258/drawing.py",
+          "sha256": "8c889eb0f5cf42984bc7f6ca089fdfedbf4582c442802209f78e5074acc8e090",
+          "bytes": 5967
+        },
+        "examples/hlr-0258/form1_layout.py": {
+          "archive_member": "hlr-0258/form1_layout.py",
+          "sha256": "477e9c6c440f80390e20382860f23c63aa9449f279c791e907b3b3ab73a7139d",
+          "bytes": 11548
+        },
+        "examples/hlr-0258/form1_mass.py": {
+          "archive_member": "hlr-0258/form1_mass.py",
+          "sha256": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+          "bytes": 6088
+        },
+        "examples/hlr-0258/geometry.py": {
+          "archive_member": "hlr-0258/geometry.py",
+          "sha256": "916173dd0323c3df9f8d303f87add148c1c46d3e3a2acf24f0b5eb64f5ea20f9",
+          "bytes": 2050
+        },
+        "examples/hlr-0258/glyph_audit.py": {
+          "archive_member": "hlr-0258/glyph_audit.py",
+          "sha256": "6d94114d99e9fe1f9f4ab2e319a278ddee36641e190bbb18c5ffe2144d432b02",
+          "bytes": 4500
+        },
+        "examples/hlr-0258/paper_form1_layout.py": {
+          "archive_member": "hlr-0258/paper_form1_layout.py",
+          "sha256": "18d9d42a1a29e0e3933c5e109d64442f913d8d5388d0abc918686a893532ae39",
+          "bytes": 12170
+        },
+        "examples/hlr-0258/pdf_page_geometry.py": {
+          "archive_member": "hlr-0258/pdf_page_geometry.py",
+          "sha256": "6390e431b03097b482d853881c474b0be5e36464cc911d3d5439d0ca8ba8a0d0",
+          "bytes": 4237
+        },
+        "examples/hlr-0258/roughness_symbol.py": {
+          "archive_member": "hlr-0258/roughness_symbol.py",
+          "sha256": "96b4dda746b03648ddc13ad4463865bcaea30c1cceb6295f9472e57287747d61",
+          "bytes": 2655
+        },
+        "examples/hlr-0258/section_geometry.py": {
+          "archive_member": "hlr-0258/section_geometry.py",
+          "sha256": "652b2a7a093be9d7f3356844827979f33e12c378dd17d65915a928a7699c15d6",
+          "bytes": 5695
+        },
+        "examples/hlr-0258/sheet_style.py": {
+          "archive_member": "hlr-0258/sheet_style.py",
+          "sha256": "db77be004a8fce738a10f44bc40703cd400087c0afbefe4cd421087d88a446fa",
+          "bytes": 5343
+        },
+        "examples/hlr-0258/README.md": {
+          "archive_member": "hlr-0258/README.md",
+          "sha256": "42c4353814eb7ab6b15f9f6bf077c2fc1d7681882f405dd9c9b87c02ac1b66b8",
+          "bytes": 854
+        },
+        "examples/hlr-0258/profile.md": {
+          "archive_member": "hlr-0258/profile.md",
+          "sha256": "b56c294b6b6e12710465d44aa6ade83bb3af6b92abc7d9dfae89a608306066eb",
+          "bytes": 1732
+        },
+        "examples/hlr-0258/corpus-passport.json": {
+          "archive_member": "hlr-0258/corpus-passport.json",
+          "sha256": "8b75dd88fa808a5d2cd0a19ee8dc5b6fe809ee3b7b20c041fca09aa1a910f88e",
+          "bytes": 936
+        },
+        "examples/hlr-0258/normcheck.json": {
+          "archive_member": "hlr-0258/normcheck.json",
+          "sha256": "726ef4a7752986185704c7d805770afd20c6c4a5ddb01fccf7e9d6be42267392",
+          "bytes": 1126
+        },
+        "examples/hlr-0258/registry-row.json": {
+          "archive_member": "hlr-0258/registry-row.json",
+          "sha256": "f5cb5534ab6f9fa4abcccdaa90ced836f47e0a04b7e52c6d13ab105031a81cad",
+          "bytes": 570
+        },
+        "examples/hlr-0258/report.json": {
+          "archive_member": "hlr-0258/report.json",
+          "sha256": "6f33fbf2a7565ad71607843454248acc4b12f989ecf4ae575110ee6fbe7752af",
+          "bytes": 4994
+        },
+        "examples/hlr-0258/requirements.json": {
+          "archive_member": "hlr-0258/requirements.json",
+          "sha256": "d455f61e8502cb70456f0c8570f0791f982aaa7158f6ede70b9971059c86d2fb",
+          "bytes": 1183
+        },
+        "examples/hlr-0258/SPURV-0258.step": {
+          "archive_member": "hlr-0258/SPURV-0258.step",
+          "sha256": "e376fb145de5bf354f16f3389aed2b52131c3667b173fc9ddeb2f6d4a5e07f04",
+          "bytes": 92832
+        },
+        "examples/hlr-0258/SPURV-0258.pdf": {
+          "archive_member": "hlr-0258/SPURV-0258.pdf",
+          "sha256": "8cecfa3a233ef31e79e13cbe923ebfba1ac3b8042486fc270767bfa54d60f3d6",
+          "bytes": 69558
+        },
+        "examples/hlr-0258/preview.png": {
+          "archive_member": "hlr-0258/preview.png",
+          "sha256": "41a4e8e18fb4ce5cdc61aa52834a136ca7a42c370faa5686b62921029de40f4f",
+          "bytes": 147044
+        },
+        "examples/hlr-0258/SHA256SUMS": {
+          "archive_member": "hlr-0258/SHA256SUMS",
+          "sha256": "e0d3a9d77781073699ca5f20a61e769f4edc8837dec062d94c3c7e506867e3b5",
+          "bytes": 1959
+        }
+      }
+    },
+    {
+      "sid": "0259",
+      "library_file_id": "libfile_0cfc1a031dd88191b636cf76f55ea50c",
+      "overlay_path": "audit/profile-0259-recovered-v02.zip",
+      "overlay_sha256": "516bf93a2cc54d60dc8cd7d27f1bbd5c51b9cb9af095405a0d0dd08e2794e8af",
+      "overlay_bytes": 107710,
+      "embedded_manifest_sha256": "47b58028b56427c6890b33de0c409ac772cba86ffaaea8d64c990c3381c85b26",
+      "profile": "civil_split_adjustment_nut_open_longitudinal_slot_two_offset_mounting_ears_internal_thread",
+      "category": "fasteners",
+      "revision": "02",
+      "passport": {
+        "designation": "СПУРВ.0259",
+        "revision": "02",
+        "profile": "civil_split_adjustment_nut_open_longitudinal_slot_two_offset_mounting_ears_internal_thread",
+        "step_sha256": "7f3baef8f8bab73bf2c2f2344978ec3dac8993fbdb8eafb642ae04170dec22ce",
+        "pdf_sha256": "cddd401371eae146bcd948d3897861d8d17f226f70b1173442429d2c55ebdf2f",
+        "profile_requirements_sha256": "696615c482534692837100e75ec4d1ebb89a5b82ac00e70617a2f2361f65cf02",
+        "manufacturing_release_allowed": false,
+        "release_blockers": [
+          "STEP отражает D1, не винтовую поверхность, допуск или фактический размер под метчик.",
+          "Не подтверждены материал, технология, фаски, нагрузка/функция и метод контроля.",
+          "Организация, подписи и нативный КОМПАС/CDW не подтверждены."
+        ]
+      },
+      "passport_sha256": "7a3b0b8f21d58d05c48eea30d3f71f4c16c0abf2ea7afd7621c5fac2c29ae879",
+      "negative_count_from_report": 29,
+      "report_sha256": "b9608b35475b54754be646eedb49036f3ff5f6999934b17c3938bc367b8bbe1f",
+      "actual_linked_sha256": {},
+      "passport_requires_linked_provenance_enrichment": false,
+      "files": {
+        "examples/hlr-0259/README.md": {
+          "archive_member": "README.md",
+          "sha256": "9b4e3fe91bb4793c7d95519725dd3fe8d5f1ddff3cffc2dbda8ba0d25243e48e",
+          "bytes": 3807
+        },
+        "examples/hlr-0259/SPURV-0259.pdf": {
+          "archive_member": "SPURV-0259.pdf",
+          "sha256": "cddd401371eae146bcd948d3897861d8d17f226f70b1173442429d2c55ebdf2f",
+          "bytes": 69176
+        },
+        "examples/hlr-0259/SPURV-0259.step": {
+          "archive_member": "SPURV-0259.step",
+          "sha256": "7f3baef8f8bab73bf2c2f2344978ec3dac8993fbdb8eafb642ae04170dec22ce",
+          "bytes": 37339
+        },
+        "examples/hlr-0259/assembly_sheet.py": {
+          "archive_member": "assembly_sheet.py",
+          "sha256": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+          "bytes": 11856
+        },
+        "examples/hlr-0259/auxiliary_contract.py": {
+          "archive_member": "auxiliary_contract.py",
+          "sha256": "d2b7d2518e31ffc99c2a80cfdb7b1ce412e04018e86e04a45fdd5e149ca079a6",
+          "bytes": 3629
+        },
+        "examples/hlr-0259/centerlines.py": {
+          "archive_member": "centerlines.py",
+          "sha256": "c02f891ef1f183af5cac05f0ed59a77c552c004a690e4dee9b8c9357fdbd4c0b",
+          "bytes": 6984
+        },
+        "examples/hlr-0259/check.py": {
+          "archive_member": "check.py",
+          "sha256": "a9cab5bbfa4ecae1240e741c9a1dc3acd9b877e6c7051c6c0c8a612b23545448",
+          "bytes": 11499
+        },
+        "examples/hlr-0259/corpus-passport.json": {
+          "archive_member": "corpus-passport.json",
+          "sha256": "7a3b0b8f21d58d05c48eea30d3f71f4c16c0abf2ea7afd7621c5fac2c29ae879",
+          "bytes": 929
+        },
+        "examples/hlr-0259/drawing.py": {
+          "archive_member": "drawing.py",
+          "sha256": "c2100478aa2ad6790d02d1b801658cd55225bb531e683b7fed1cfa9f4afbf601",
+          "bytes": 5611
+        },
+        "examples/hlr-0259/field26_contract.py": {
+          "archive_member": "field26_contract.py",
+          "sha256": "cc26868f076d6e11705fa13d8f0788eeef2bb2887ee44ca7aba3c555645dd093",
+          "bytes": 1836
+        },
+        "examples/hlr-0259/form1_layout.py": {
+          "archive_member": "form1_layout.py",
+          "sha256": "4c6ef0923e32d064605f519c70999d2423e16928eada746f05ee658560c32461",
+          "bytes": 11431
+        },
+        "examples/hlr-0259/form1_mass.py": {
+          "archive_member": "form1_mass.py",
+          "sha256": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+          "bytes": 6088
+        },
+        "examples/hlr-0259/geometry.py": {
+          "archive_member": "geometry.py",
+          "sha256": "22353f06c00a31d6b1ba094a8974e1f5ae21261e8d2ba97fa6722333596cba0c",
+          "bytes": 1509
+        },
+        "examples/hlr-0259/pdf_glyph_collision_screen.py": {
+          "archive_member": "pdf_glyph_collision_screen.py",
+          "sha256": "fbedb84c3060b3558da1b186e8242230c23c521e739b80c47e02e9e844576c3d",
+          "bytes": 5588
+        },
+        "examples/hlr-0259/profile.md": {
+          "archive_member": "profile.md",
+          "sha256": "98f9bf74adb7ac16f0835fa8d745ce0c8ea53e9e60cedb0fd33931d51912e6c5",
+          "bytes": 366
+        },
+        "examples/hlr-0259/report.json": {
+          "archive_member": "report.json",
+          "sha256": "b9608b35475b54754be646eedb49036f3ff5f6999934b17c3938bc367b8bbe1f",
+          "bytes": 5121
+        },
+        "examples/hlr-0259/requirements.json": {
+          "archive_member": "requirements.json",
+          "sha256": "696615c482534692837100e75ec4d1ebb89a5b82ac00e70617a2f2361f65cf02",
+          "bytes": 1272
+        },
+        "examples/hlr-0259/roughness_symbol.py": {
+          "archive_member": "roughness_symbol.py",
+          "sha256": "96b4dda746b03648ddc13ad4463865bcaea30c1cceb6295f9472e57287747d61",
+          "bytes": 2655
+        },
+        "examples/hlr-0259/section_geometry.py": {
+          "archive_member": "section_geometry.py",
+          "sha256": "652b2a7a093be9d7f3356844827979f33e12c378dd17d65915a928a7699c15d6",
+          "bytes": 5695
+        },
+        "examples/hlr-0259/sheet_style.py": {
+          "archive_member": "sheet_style.py",
+          "sha256": "6273c8ee0a0c64566c2c8b5dfa3c39bb5a240277931eab998880e2a8ffeba8be",
+          "bytes": 5263
+        },
+        "verification/recovered-new20/0259/original-overlay-manifest.json": {
+          "archive_member": "manifest.json",
+          "sha256": "47b58028b56427c6890b33de0c409ac772cba86ffaaea8d64c990c3381c85b26",
+          "bytes": 1788
+        }
+      }
+    },
+    {
+      "sid": "0260",
+      "library_file_id": "libfile_bf7d3f971518819183440deaebd50167",
+      "overlay_path": "new-wave-profile/hlr-0260-rev02/hlr-0260-rev02-overlay.zip",
+      "overlay_sha256": "3110592005106d97246dd7ffb4cd9358811adad768b40703eb62dab992402ce1",
+      "overlay_bytes": 119685,
+      "embedded_manifest_sha256": "ba5bd095ce22fee5db0ff5e510939a0353ae4bb85764659a08e24784f0d7ca78",
+      "profile": "civil_adjustment_pin_lateral_twoflat_socket_separate_blind_internal_external_threads_rev02",
+      "category": "fasteners",
+      "revision": "02",
+      "passport": {
+        "designation": "СПУРВ.0260",
+        "step_sha256": "6df317483d439eefaffd895ecd24a2ec45b3136b5885c3c4d25ea160b947e2a5",
+        "profile_requirements_sha256": "93ab1d838b43ebd6acb4b263a83615297725226a36d4facf39e339e03e0e2303",
+        "manufacturing_release_allowed": false,
+        "profile": "civil_adjustment_pin_lateral_twoflat_socket_separate_blind_internal_external_threads_rev02",
+        "revision": "02",
+        "pdf_sha256": "8a5e0422653e714b6573917650f3a7bac88aa3d531c1df47f30f9c19ffd052d2",
+        "release_blockers": [
+          "unconfirmed_material_organization_signatures",
+          "author_educational_geometry_and_requirements",
+          "no_process_fit_or_real_helix_validation",
+          "native_kompas_and_physical_plotter_not_checked",
+          "no_manufacturing_approval"
+        ]
+      },
+      "passport_sha256": "3102dc57b488b66630dc54aeb366e4d6ad159bc86f499e7b099cde93d6a54c11",
+      "negative_count_from_report": 39,
+      "report_sha256": "16dfe985a06873245f16ac2dc4eea2c86509695c63611a83ea90e06709c89cf3",
+      "actual_linked_sha256": {},
+      "passport_requires_linked_provenance_enrichment": false,
+      "files": {
+        "examples/hlr-0260/README.md": {
+          "archive_member": "examples/hlr-0260/README.md",
+          "sha256": "741d2e9eecea7a5ecf38c19af2b213b564efc617bb8b1614d8f122637276fbe0",
+          "bytes": 681
+        },
+        "examples/hlr-0260/profile.md": {
+          "archive_member": "examples/hlr-0260/profile.md",
+          "sha256": "3eba9140e6d5323a9efec3b67909b6804ea2acd9b0c1eddce3f48a1ce8172039",
+          "bytes": 4979
+        },
+        "examples/hlr-0260/requirements.json": {
+          "archive_member": "examples/hlr-0260/requirements.json",
+          "sha256": "93ab1d838b43ebd6acb4b263a83615297725226a36d4facf39e339e03e0e2303",
+          "bytes": 2375
+        },
+        "examples/hlr-0260/corpus-passport.json": {
+          "archive_member": "examples/hlr-0260/corpus-passport.json",
+          "sha256": "3102dc57b488b66630dc54aeb366e4d6ad159bc86f499e7b099cde93d6a54c11",
+          "bytes": 744
+        },
+        "examples/hlr-0260/SPURV-0260.step": {
+          "archive_member": "examples/hlr-0260/SPURV-0260.step",
+          "sha256": "6df317483d439eefaffd895ecd24a2ec45b3136b5885c3c4d25ea160b947e2a5",
+          "bytes": 45493
+        },
+        "examples/hlr-0260/SPURV-0260.pdf": {
+          "archive_member": "examples/hlr-0260/SPURV-0260.pdf",
+          "sha256": "8a5e0422653e714b6573917650f3a7bac88aa3d531c1df47f30f9c19ffd052d2",
+          "bytes": 76912
+        },
+        "examples/hlr-0260/report.json": {
+          "archive_member": "examples/hlr-0260/report.json",
+          "sha256": "16dfe985a06873245f16ac2dc4eea2c86509695c63611a83ea90e06709c89cf3",
+          "bytes": 6200
+        },
+        "examples/hlr-0260/glyph-audit.json": {
+          "archive_member": "examples/hlr-0260/glyph-audit.json",
+          "sha256": "85fd88648a926d451e91adc86f905f9c72bcd1d818382373e450f7d0e16ca4d7",
+          "bytes": 324
+        },
+        "examples/hlr-0260/spacing-audit.json": {
+          "archive_member": "examples/hlr-0260/spacing-audit.json",
+          "sha256": "03b474f60c19d115d9d8a278a535df0e814bd119da92fb44dd8c52832a91f8d5",
+          "bytes": 6560
+        },
+        "examples/hlr-0260/hatch-audit.json": {
+          "archive_member": "examples/hlr-0260/hatch-audit.json",
+          "sha256": "ff3bffa12fcda25dafe6fa8e1cf90bcfc2380f3eeaf70a4e1b661362fcc0e454",
+          "bytes": 1369
+        },
+        "examples/hlr-0260/geometry.py": {
+          "archive_member": "examples/hlr-0260/geometry.py",
+          "sha256": "56828b3c39c73960a971d72847df1d1dbdd55af47aab5e91957abfa2d81ef7fc",
+          "bytes": 2009
+        },
+        "examples/hlr-0260/drawing.py": {
+          "archive_member": "examples/hlr-0260/drawing.py",
+          "sha256": "cdd965782b76abdcc2d9b54b97ae048bdb463f2c15b24d7ea46e5ce6600d74a8",
+          "bytes": 7244
+        },
+        "examples/hlr-0260/check.py": {
+          "archive_member": "examples/hlr-0260/check.py",
+          "sha256": "ecb5c83aee347ec0cf91767f685271f15a8dc39d258d62722832f9fcc9c4c73a",
+          "bytes": 17278
+        },
+        "examples/hlr-0260/sheet_style.py": {
+          "archive_member": "examples/hlr-0260/sheet_style.py",
+          "sha256": "db77be004a8fce738a10f44bc40703cd400087c0afbefe4cd421087d88a446fa",
+          "bytes": 5343
+        },
+        "examples/hlr-0260/paper_form1_layout.py": {
+          "archive_member": "examples/hlr-0260/paper_form1_layout.py",
+          "sha256": "31c710c1c9153be19901f1cffb16c42c5e5693e11acbb88923d32ee3da3e845d",
+          "bytes": 12376
+        },
+        "examples/hlr-0260/form1_layout.py": {
+          "archive_member": "examples/hlr-0260/form1_layout.py",
+          "sha256": "fe56e704a33717bacd8ba05646cc8bfe40c4a6bd9e7994358058bad0e0ab95c5",
+          "bytes": 18077
+        },
+        "examples/hlr-0260/form1_mass.py": {
+          "archive_member": "examples/hlr-0260/form1_mass.py",
+          "sha256": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+          "bytes": 6088
+        },
+        "examples/hlr-0260/roughness_symbol.py": {
+          "archive_member": "examples/hlr-0260/roughness_symbol.py",
+          "sha256": "96b4dda746b03648ddc13ad4463865bcaea30c1cceb6295f9472e57287747d61",
+          "bytes": 2655
+        },
+        "examples/hlr-0260/assembly_sheet.py": {
+          "archive_member": "examples/hlr-0260/assembly_sheet.py",
+          "sha256": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+          "bytes": 11856
+        },
+        "examples/hlr-0260/glyph_audit.py": {
+          "archive_member": "examples/hlr-0260/glyph_audit.py",
+          "sha256": "f11a20b1948f0170708b0c7f672839c87f64ebe1f0416d0cb11602426397076c",
+          "bytes": 4500
+        },
+        "examples/hlr-0260/spacing_audit.py": {
+          "archive_member": "examples/hlr-0260/spacing_audit.py",
+          "sha256": "2f3dcd16f400f4a71024edd1ba03e6e26db5e2b27d3f2d805037e175da655fc6",
+          "bytes": 1618
+        },
+        "examples/hlr-0260/hatch_audit.py": {
+          "archive_member": "examples/hlr-0260/hatch_audit.py",
+          "sha256": "d9127510da4abb55fadc041300b01b4461b73d413bb065723e5bc51e5977fb96",
+          "bytes": 1667
+        },
+        "verification/recovered-new20/0260/original-overlay-manifest.json": {
+          "archive_member": "overlay-manifest.json",
+          "sha256": "ba5bd095ce22fee5db0ff5e510939a0353ae4bb85764659a08e24784f0d7ca78",
+          "bytes": 3470
+        }
+      }
+    },
+    {
+      "sid": "0261",
+      "library_file_id": "libfile_87e6009d241881918293370aa1b2fb55",
+      "overlay_path": "recovery/wave0261-rebuild/SPURV-0261-rebuilt-overlay.zip",
+      "overlay_sha256": "384de696cd05e24f620fde26e36fed92c8e2960f6184a98211101ad7b658abc7",
+      "overlay_bytes": 168282,
+      "embedded_manifest_sha256": "51327a3a037b9587c137fd9b96d76ec64d18ca2447faed54df84d3e282b6db67",
+      "profile": "civil_educational_bevel_tooth_ring_true_conical_flanks_two_end_parameters",
+      "category": "kinematic",
+      "revision": "01",
+      "passport": {
+        "designation": "СПУРВ.0261",
+        "revision": "01",
+        "profile": "civil_educational_bevel_tooth_ring_true_conical_flanks_two_end_parameters",
+        "step_sha256": "0d77f3d9e7c0275af2cdc21c58a8f2dab9112418382bdd690080fad08248571f",
+        "pdf_sha256": "b5cb431393a390d3b66e7327b10ea4ef8bc76a436a03ee8e6cd31781dbcc2ed4",
+        "profile_requirements_sha256": "f99fe18949025894bb88a492986e7fb210e590a6f01b3d495e89a39d8f18c760",
+        "manufacturing_release_allowed": false,
+        "release_blockers": [
+          "Материал, масса, шероховатость, допуски, технология и назначение сопряжений не установлены.",
+          "Нормативное зубчатое зацепление, модуль, точность и исходный контур не утверждены.",
+          "Полный подписанный нормоконтроль, организация-разработчик, КОМПАС/CDW не подтверждены."
+        ]
+      },
+      "passport_sha256": "668530239ea07f84b06acb226c5f09a878d3d0baa1445adcc55bcf18c19096fa",
+      "negative_count_from_report": 22,
+      "report_sha256": "53aa03771c64602f6069cbbc986305d51c1e6f6e569f93f7465f88b4c0f8c973",
+      "actual_linked_sha256": {},
+      "passport_requires_linked_provenance_enrichment": false,
+      "files": {
+        "verification/recovered-new20/0261/original-overlay-manifest.json": {
+          "archive_member": "0261-overlay-manifest.json",
+          "sha256": "51327a3a037b9587c137fd9b96d76ec64d18ca2447faed54df84d3e282b6db67",
+          "bytes": 2657
+        },
+        "examples/hlr-0261/README.md": {
+          "archive_member": "examples/hlr-0261/README.md",
+          "sha256": "7250822303dbf439678d0d0c8885c06c052388aa066180f7a2cdf17bfc1a72f7",
+          "bytes": 3830
+        },
+        "examples/hlr-0261/SPURV-0261.pdf": {
+          "archive_member": "examples/hlr-0261/SPURV-0261.pdf",
+          "sha256": "b5cb431393a390d3b66e7327b10ea4ef8bc76a436a03ee8e6cd31781dbcc2ed4",
+          "bytes": 101974
+        },
+        "examples/hlr-0261/SPURV-0261.step": {
+          "archive_member": "examples/hlr-0261/SPURV-0261.step",
+          "sha256": "0d77f3d9e7c0275af2cdc21c58a8f2dab9112418382bdd690080fad08248571f",
+          "bytes": 201914
+        },
+        "examples/hlr-0261/assembly_sheet.py": {
+          "archive_member": "examples/hlr-0261/assembly_sheet.py",
+          "sha256": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+          "bytes": 11856
+        },
+        "examples/hlr-0261/centerlines.py": {
+          "archive_member": "examples/hlr-0261/centerlines.py",
+          "sha256": "c02f891ef1f183af5cac05f0ed59a77c552c004a690e4dee9b8c9357fdbd4c0b",
+          "bytes": 6984
+        },
+        "examples/hlr-0261/check.py": {
+          "archive_member": "examples/hlr-0261/check.py",
+          "sha256": "4c7eab12cce3138c1a7ca90f5d8791444189cb1ad9e5ec63b0cf4f4b0b518f86",
+          "bytes": 10773
+        },
+        "examples/hlr-0261/corpus-passport.json": {
+          "archive_member": "examples/hlr-0261/corpus-passport.json",
+          "sha256": "668530239ea07f84b06acb226c5f09a878d3d0baa1445adcc55bcf18c19096fa",
+          "bytes": 991
+        },
+        "examples/hlr-0261/drawing.py": {
+          "archive_member": "examples/hlr-0261/drawing.py",
+          "sha256": "1082219dca1e0c6bb8904e71467fc7828f6bb56229d3223c5a54e61514f937ba",
+          "bytes": 5478
+        },
+        "examples/hlr-0261/field26.py": {
+          "archive_member": "examples/hlr-0261/field26.py",
+          "sha256": "8449479a5e42e3a29bc7198ddaff308820d5bc66bf7c114cf1e88af031cfe240",
+          "bytes": 1994
+        },
+        "examples/hlr-0261/form1_layout.py": {
+          "archive_member": "examples/hlr-0261/form1_layout.py",
+          "sha256": "95475c0c630038c140dd63393247d59216dd33655dcc21ae8468ad7c65e72ac0",
+          "bytes": 12304
+        },
+        "examples/hlr-0261/form1_mass.py": {
+          "archive_member": "examples/hlr-0261/form1_mass.py",
+          "sha256": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+          "bytes": 6088
+        },
+        "examples/hlr-0261/geometry.py": {
+          "archive_member": "examples/hlr-0261/geometry.py",
+          "sha256": "b1fee375da944d8fc0712faa1eb7c8761ff6348c02ed99d8fb8e2754f55c6e55",
+          "bytes": 1669
+        },
+        "examples/hlr-0261/glyph_audit.py": {
+          "archive_member": "examples/hlr-0261/glyph_audit.py",
+          "sha256": "6d94114d99e9fe1f9f4ab2e319a278ddee36641e190bbb18c5ffe2144d432b02",
+          "bytes": 4500
+        },
+        "examples/hlr-0261/locality.py": {
+          "archive_member": "examples/hlr-0261/locality.py",
+          "sha256": "f9de46b5257fbfa2c76163ee69fd457e874c7d8fea5d4e57f5c7164a69007bb4",
+          "bytes": 2684
+        },
+        "examples/hlr-0261/paper_form1_layout.py": {
+          "archive_member": "examples/hlr-0261/paper_form1_layout.py",
+          "sha256": "31c710c1c9153be19901f1cffb16c42c5e5693e11acbb88923d32ee3da3e845d",
+          "bytes": 12376
+        },
+        "examples/hlr-0261/pdf_page_geometry.py": {
+          "archive_member": "examples/hlr-0261/pdf_page_geometry.py",
+          "sha256": "6390e431b03097b482d853881c474b0be5e36464cc911d3d5439d0ca8ba8a0d0",
+          "bytes": 4237
+        },
+        "examples/hlr-0261/profile.md": {
+          "archive_member": "examples/hlr-0261/profile.md",
+          "sha256": "032ac89a9907ba45e3f7c55ec4373f3e9db050b5bd114daca8a92d7f0c0e2094",
+          "bytes": 765
+        },
+        "examples/hlr-0261/report.json": {
+          "archive_member": "examples/hlr-0261/report.json",
+          "sha256": "53aa03771c64602f6069cbbc986305d51c1e6f6e569f93f7465f88b4c0f8c973",
+          "bytes": 2597
+        },
+        "examples/hlr-0261/requirements.json": {
+          "archive_member": "examples/hlr-0261/requirements.json",
+          "sha256": "f99fe18949025894bb88a492986e7fb210e590a6f01b3d495e89a39d8f18c760",
+          "bytes": 736
+        },
+        "examples/hlr-0261/roughness_symbol.py": {
+          "archive_member": "examples/hlr-0261/roughness_symbol.py",
+          "sha256": "96b4dda746b03648ddc13ad4463865bcaea30c1cceb6295f9472e57287747d61",
+          "bytes": 2655
+        },
+        "examples/hlr-0261/section_geometry.py": {
+          "archive_member": "examples/hlr-0261/section_geometry.py",
+          "sha256": "652b2a7a093be9d7f3356844827979f33e12c378dd17d65915a928a7699c15d6",
+          "bytes": 5695
+        },
+        "examples/hlr-0261/sheet_style.py": {
+          "archive_member": "examples/hlr-0261/sheet_style.py",
+          "sha256": "db77be004a8fce738a10f44bc40703cd400087c0afbefe4cd421087d88a446fa",
+          "bytes": 5343
+        },
+        "verification/recovered-new20/0261/0261-rebuilt-physical.json": {
+          "archive_member": "verification/0261-rebuilt-physical.json",
+          "sha256": "7a6228e553732b7b067c2f3450bbee0e91480cf891bb5b201959559a4686158a",
+          "bytes": 1136
+        }
+      }
+    },
+    {
+      "sid": "0262",
+      "library_file_id": "libfile_c78373d4f0e081919da14357b508393b",
+      "overlay_path": "spurv-recovery-new-sheet-0067/SPURV-0262-restored-overlay.zip",
+      "overlay_sha256": "833040c74ceeb94cf10e5329066d9ef0382408ab0f12b4bf24d2202dcdccd948",
+      "overlay_bytes": 405096,
+      "embedded_manifest_sha256": null,
+      "profile": "civil_internal_noninvolute_arc_ring_discrete_indexed_interruption",
+      "category": "kinematic",
+      "revision": "01",
+      "passport": {
+        "designation": "СПУРВ.0262",
+        "revision": "01",
+        "profile": "civil_internal_noninvolute_arc_ring_discrete_indexed_interruption",
+        "step_sha256": "924c7d0752c7ac834b75d8fbba043d1fc2fab894b76ce9670108883964e5e20a",
+        "pdf_sha256": "66e7240c5afb59cc59f68d5a777b064251cf7d0423af832a341165a0ae610b54",
+        "profile_requirements_sha256": "ece35e245a1a149128f714d9de2e751e1eb3d77e369a9fa8733ebe45d42703ad",
+        "manufacturing_release_allowed": false,
+        "release_blockers": [
+          "Авторский прямолинейный многозубый профиль не является доказанным эвольвентным колесом; 12 только справочный полный круг, физически 8 зубьев.",
+          "Учебные допуски и локальные Ra, материал, масса, технология, расчет прочности и функциональное сопряжение не заданы.",
+          "Подписи, организация-разработчик, независимый полный нормоконтроль, нативный КОМПАС/CDW не подтверждены."
+        ]
+      },
+      "passport_sha256": "9d2249c2b357da79bfaf28b75bfff77a9aded53a2561c9a73ef601f6eeca7ecc",
+      "negative_count_from_report": 46,
+      "report_sha256": "e0af75eb4cb999848dd1a5d0899f9b6f522e8e6dadd38e2ee038362eaa29b3e3",
+      "actual_linked_sha256": {},
+      "passport_requires_linked_provenance_enrichment": false,
+      "files": {
+        "examples/hlr-0262/assembly_sheet.py": {
+          "archive_member": "hlr-0262/assembly_sheet.py",
+          "sha256": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+          "bytes": 11856
+        },
+        "examples/hlr-0262/auxiliary_check.py": {
+          "archive_member": "hlr-0262/auxiliary_check.py",
+          "sha256": "7cd9c846f95d643c40a5b78e5f07cfda32a83cb37f46738ea99386935d4e601f",
+          "bytes": 3185
+        },
+        "examples/hlr-0262/centerlines.py": {
+          "archive_member": "hlr-0262/centerlines.py",
+          "sha256": "c02f891ef1f183af5cac05f0ed59a77c552c004a690e4dee9b8c9357fdbd4c0b",
+          "bytes": 6984
+        },
+        "examples/hlr-0262/check.py": {
+          "archive_member": "hlr-0262/check.py",
+          "sha256": "672f8c66864f61ac06bb9078063c4b17c0ac3424281185a22d3f80cd6096dc99",
+          "bytes": 14075
+        },
+        "examples/hlr-0262/drawing.py": {
+          "archive_member": "hlr-0262/drawing.py",
+          "sha256": "a8ec1bd262c97a185e7eb272db86aa10e4a3c4ae458a8b81f34b04cdef5f2500",
+          "bytes": 7018
+        },
+        "examples/hlr-0262/form1_layout.py": {
+          "archive_member": "hlr-0262/form1_layout.py",
+          "sha256": "477e9c6c440f80390e20382860f23c63aa9449f279c791e907b3b3ab73a7139d",
+          "bytes": 11548
+        },
+        "examples/hlr-0262/form1_mass.py": {
+          "archive_member": "hlr-0262/form1_mass.py",
+          "sha256": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+          "bytes": 6088
+        },
+        "examples/hlr-0262/geometry.py": {
+          "archive_member": "hlr-0262/geometry.py",
+          "sha256": "8e681e9382237b6ad1c3ed0295d9f91eae151b9d00d1fd8a6880eed085c981cb",
+          "bytes": 2882
+        },
+        "examples/hlr-0262/glyph_audit.py": {
+          "archive_member": "hlr-0262/glyph_audit.py",
+          "sha256": "6d94114d99e9fe1f9f4ab2e319a278ddee36641e190bbb18c5ffe2144d432b02",
+          "bytes": 4500
+        },
+        "examples/hlr-0262/paper_form1_layout.py": {
+          "archive_member": "hlr-0262/paper_form1_layout.py",
+          "sha256": "18d9d42a1a29e0e3933c5e109d64442f913d8d5388d0abc918686a893532ae39",
+          "bytes": 12170
+        },
+        "examples/hlr-0262/pdf_page_geometry.py": {
+          "archive_member": "hlr-0262/pdf_page_geometry.py",
+          "sha256": "6390e431b03097b482d853881c474b0be5e36464cc911d3d5439d0ca8ba8a0d0",
+          "bytes": 4237
+        },
+        "examples/hlr-0262/roughness_symbol.py": {
+          "archive_member": "hlr-0262/roughness_symbol.py",
+          "sha256": "96b4dda746b03648ddc13ad4463865bcaea30c1cceb6295f9472e57287747d61",
+          "bytes": 2655
+        },
+        "examples/hlr-0262/section_geometry.py": {
+          "archive_member": "hlr-0262/section_geometry.py",
+          "sha256": "652b2a7a093be9d7f3356844827979f33e12c378dd17d65915a928a7699c15d6",
+          "bytes": 5695
+        },
+        "examples/hlr-0262/sheet_style.py": {
+          "archive_member": "hlr-0262/sheet_style.py",
+          "sha256": "db77be004a8fce738a10f44bc40703cd400087c0afbefe4cd421087d88a446fa",
+          "bytes": 5343
+        },
+        "examples/hlr-0262/README.md": {
+          "archive_member": "hlr-0262/README.md",
+          "sha256": "37f7688c63b77ec91678c5830c9ac12ac29f8e3baee55230ef2dec699016ed9a",
+          "bytes": 787
+        },
+        "examples/hlr-0262/profile.md": {
+          "archive_member": "hlr-0262/profile.md",
+          "sha256": "34b3318e9972db2f764d20c48ebdcf8bf52a9bb3fc20d77f7b2c4af42caee658",
+          "bytes": 1234
+        },
+        "examples/hlr-0262/corpus-passport.json": {
+          "archive_member": "hlr-0262/corpus-passport.json",
+          "sha256": "9d2249c2b357da79bfaf28b75bfff77a9aded53a2561c9a73ef601f6eeca7ecc",
+          "bytes": 1167
+        },
+        "examples/hlr-0262/normcheck.json": {
+          "archive_member": "hlr-0262/normcheck.json",
+          "sha256": "2d5ec4ec943d3e48aec07843a73d2d414e3bb79c01c95e938e1237064a9bd612",
+          "bytes": 1872
+        },
+        "examples/hlr-0262/registry-row.json": {
+          "archive_member": "hlr-0262/registry-row.json",
+          "sha256": "a2b1b9a5c614412facf587b9043309a7eebd087402348e57417af1e67bb8b58b",
+          "bytes": 549
+        },
+        "examples/hlr-0262/report.json": {
+          "archive_member": "hlr-0262/report.json",
+          "sha256": "e0af75eb4cb999848dd1a5d0899f9b6f522e8e6dadd38e2ee038362eaa29b3e3",
+          "bytes": 4690
+        },
+        "examples/hlr-0262/requirements.json": {
+          "archive_member": "hlr-0262/requirements.json",
+          "sha256": "ece35e245a1a149128f714d9de2e751e1eb3d77e369a9fa8733ebe45d42703ad",
+          "bytes": 1459
+        },
+        "examples/hlr-0262/SPURV-0262.step": {
+          "archive_member": "hlr-0262/SPURV-0262.step",
+          "sha256": "924c7d0752c7ac834b75d8fbba043d1fc2fab894b76ce9670108883964e5e20a",
+          "bytes": 187878
+        },
+        "examples/hlr-0262/SPURV-0262.pdf": {
+          "archive_member": "hlr-0262/SPURV-0262.pdf",
+          "sha256": "66e7240c5afb59cc59f68d5a777b064251cf7d0423af832a341165a0ae610b54",
+          "bytes": 128186
+        },
+        "examples/hlr-0262/preview.png": {
+          "archive_member": "hlr-0262/preview.png",
+          "sha256": "a562976d216a7b949c41bc518af52559804b8d468230a7d484a0feac2bc53c5e",
+          "bytes": 248476
+        },
+        "examples/hlr-0262/SHA256SUMS": {
+          "archive_member": "hlr-0262/SHA256SUMS",
+          "sha256": "8d76d2f624a3e85fc37b8dda4209be80ba79e4ee7ac795165c46427c87e27078",
+          "bytes": 1959
+        }
+      }
+    },
+    {
+      "sid": "0263",
+      "library_file_id": "libfile_5d1fcbdfdc048191a3cd01348d1addec",
+      "overlay_path": "audit/profile-0263-recovered-v02.zip",
+      "overlay_sha256": "1ae9c49431c3ad265e9dd8345a6e575d32d5fb770acfa392d08c3ba8a21aac17",
+      "overlay_bytes": 157353,
+      "embedded_manifest_sha256": "17ad453ea4d1016da92d428a39191cdc2c51efd85979d370c9c4162053a494d0",
+      "profile": "civil_radial_face_serration_ring_true_slopes_independent_central_bore",
+      "category": "kinematic",
+      "revision": "02",
+      "passport": {
+        "designation": "СПУРВ.0263",
+        "revision": "02",
+        "profile": "civil_radial_face_serration_ring_true_slopes_independent_central_bore",
+        "step_sha256": "2c9190266a15e322f7a83e5c525bf72910168496c25459bc9f1429f5c6d96df2",
+        "pdf_sha256": "858704ffaec102fe84f2973984273323f37b929b9935eba4c005fa42ad569d25",
+        "profile_requirements_sha256": "f344dae0477dde05117adc9c6984fe11b0d05874ad676aa41c972b58c4f0a571",
+        "manufacturing_release_allowed": false,
+        "release_blockers": [
+          "Материал основы, масса, технология и класс точности не подтверждены.",
+          "Значения допусков/шероховатости учебные, сопряжение и нагрузки неизвестны.",
+          "Организация, подписи и нативный КОМПАС/CDW не подтверждены."
+        ]
+      },
+      "passport_sha256": "1735d1b2657cdc0be62058772818bd255797c772f370749390701f907128fbce",
+      "negative_count_from_report": 16,
+      "report_sha256": "a3799a91c5c67b203d79f57cf24fffd8a34add09d5bfb4559dbd2268763b8b9c",
+      "actual_linked_sha256": {},
+      "passport_requires_linked_provenance_enrichment": false,
+      "files": {
+        "examples/hlr-0263/README.md": {
+          "archive_member": "README.md",
+          "sha256": "f90cf6c7d7f83c38e0fe7dead14b9852c3965a8355f86ea67a16cf77476bd671",
+          "bytes": 2555
+        },
+        "examples/hlr-0263/SPURV-0263.pdf": {
+          "archive_member": "SPURV-0263.pdf",
+          "sha256": "858704ffaec102fe84f2973984273323f37b929b9935eba4c005fa42ad569d25",
+          "bytes": 70974
+        },
+        "examples/hlr-0263/SPURV-0263.step": {
+          "archive_member": "SPURV-0263.step",
+          "sha256": "2c9190266a15e322f7a83e5c525bf72910168496c25459bc9f1429f5c6d96df2",
+          "bytes": 328374
+        },
+        "examples/hlr-0263/assembly_sheet.py": {
+          "archive_member": "assembly_sheet.py",
+          "sha256": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+          "bytes": 11856
+        },
+        "examples/hlr-0263/auxiliary_contract.py": {
+          "archive_member": "auxiliary_contract.py",
+          "sha256": "d2b7d2518e31ffc99c2a80cfdb7b1ce412e04018e86e04a45fdd5e149ca079a6",
+          "bytes": 3629
+        },
+        "examples/hlr-0263/centerlines.py": {
+          "archive_member": "centerlines.py",
+          "sha256": "c02f891ef1f183af5cac05f0ed59a77c552c004a690e4dee9b8c9357fdbd4c0b",
+          "bytes": 6984
+        },
+        "examples/hlr-0263/check.py": {
+          "archive_member": "check.py",
+          "sha256": "0777b386e87c009329e873eb4ed525448076df19030cfd00d2069909728d6c52",
+          "bytes": 13564
+        },
+        "examples/hlr-0263/corpus-passport.json": {
+          "archive_member": "corpus-passport.json",
+          "sha256": "1735d1b2657cdc0be62058772818bd255797c772f370749390701f907128fbce",
+          "bytes": 879
+        },
+        "examples/hlr-0263/drawing.py": {
+          "archive_member": "drawing.py",
+          "sha256": "bdbc223c6a987893364f26c73e1ac77cd84147808678f897ddbb89adc417e7d7",
+          "bytes": 5911
+        },
+        "examples/hlr-0263/field26_contract.py": {
+          "archive_member": "field26_contract.py",
+          "sha256": "cc26868f076d6e11705fa13d8f0788eeef2bb2887ee44ca7aba3c555645dd093",
+          "bytes": 1836
+        },
+        "examples/hlr-0263/form1_layout.py": {
+          "archive_member": "form1_layout.py",
+          "sha256": "4c6ef0923e32d064605f519c70999d2423e16928eada746f05ee658560c32461",
+          "bytes": 11431
+        },
+        "examples/hlr-0263/form1_mass.py": {
+          "archive_member": "form1_mass.py",
+          "sha256": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+          "bytes": 6088
+        },
+        "examples/hlr-0263/geometry.py": {
+          "archive_member": "geometry.py",
+          "sha256": "9c7879587eb61effe9221f09d1ae85c33f41e5aea0e0b5cf53625a719e488d41",
+          "bytes": 1468
+        },
+        "verification/recovered-new20/0263/original-overlay-manifest.json": {
+          "archive_member": "manifest.json",
+          "sha256": "17ad453ea4d1016da92d428a39191cdc2c51efd85979d370c9c4162053a494d0",
+          "bytes": 1788
+        },
+        "examples/hlr-0263/pdf_glyph_collision_screen.py": {
+          "archive_member": "pdf_glyph_collision_screen.py",
+          "sha256": "fbedb84c3060b3558da1b186e8242230c23c521e739b80c47e02e9e844576c3d",
+          "bytes": 5588
+        },
+        "examples/hlr-0263/profile.md": {
+          "archive_member": "profile.md",
+          "sha256": "42609b323370111e7cab583bb3bd9452bc43b8ed333006a18faf675bcb7e33e2",
+          "bytes": 751
+        },
+        "examples/hlr-0263/report.json": {
+          "archive_member": "report.json",
+          "sha256": "a3799a91c5c67b203d79f57cf24fffd8a34add09d5bfb4559dbd2268763b8b9c",
+          "bytes": 3702
+        },
+        "examples/hlr-0263/requirements.json": {
+          "archive_member": "requirements.json",
+          "sha256": "f344dae0477dde05117adc9c6984fe11b0d05874ad676aa41c972b58c4f0a571",
+          "bytes": 927
+        },
+        "examples/hlr-0263/roughness_symbol.py": {
+          "archive_member": "roughness_symbol.py",
+          "sha256": "96b4dda746b03648ddc13ad4463865bcaea30c1cceb6295f9472e57287747d61",
+          "bytes": 2655
+        },
+        "examples/hlr-0263/section_geometry.py": {
+          "archive_member": "section_geometry.py",
+          "sha256": "652b2a7a093be9d7f3356844827979f33e12c378dd17d65915a928a7699c15d6",
+          "bytes": 5695
+        },
+        "examples/hlr-0263/sheet_style.py": {
+          "archive_member": "sheet_style.py",
+          "sha256": "6273c8ee0a0c64566c2c8b5dfa3c39bb5a240277931eab998880e2a8ffeba8be",
+          "bytes": 5263
+        }
+      }
+    },
+    {
+      "sid": "0264",
+      "library_file_id": "libfile_3a254c1aa76c819188e79d05d35d1991",
+      "overlay_path": "spurv-recovery-new-sheet-0067/SPURV-0264-restored-overlay.zip",
+      "overlay_sha256": "3c0df13ccdfda4fd476840cb78d40bbd021557be0ef47806e4db9a9caa3ecf14",
+      "overlay_bytes": 400322,
+      "embedded_manifest_sha256": null,
+      "profile": "civil_tapered_longitudinal_multitooth_profile_two_station_same_phase",
+      "category": "kinematic",
+      "revision": "01",
+      "passport": {
+        "designation": "СПУРВ.0264",
+        "revision": "01",
+        "profile": "civil_tapered_longitudinal_multitooth_profile_two_station_same_phase",
+        "step_sha256": "698eed316261d9ab3116df7b2f60c42e0249a1f8ecc5261705ed8c4a08f90804",
+        "pdf_sha256": "cc46ad184a36e83d765ab60e7e2a6c82d6a16bd85cadfe6a63131af6ff0ebb67",
+        "profile_requirements_sha256": "0d48f14703e9144c5d784e68661b72ba1493d13e223a0d8ba1001e15af195eb1",
+        "manufacturing_release_allowed": false,
+        "release_blockers": [
+          "Авторский внутренний полигональный конический профиль из 30 наклонных плоскостей; не доказаны стандартизованное шлицевое сопряжение, исходный контур, нагрузки, функциональная работоспособность.",
+          "Учебные допуски и локальные Ra, материал, масса, технология, расчет прочности и функциональное сопряжение не заданы.",
+          "Подписи, организация-разработчик, независимый полный нормоконтроль, нативный КОМПАС/CDW не подтверждены."
+        ]
+      },
+      "passport_sha256": "ea826fe0c0c8e20024456a5dc7475fb142b7757e59edcca9e4e0e2c7631903cc",
+      "negative_count_from_report": 53,
+      "report_sha256": "9f6312d55af029810c3a9a9071bd76fff718561063be8d297fbd678c2d93a356",
+      "actual_linked_sha256": {},
+      "passport_requires_linked_provenance_enrichment": false,
+      "files": {
+        "examples/hlr-0264/assembly_sheet.py": {
+          "archive_member": "hlr-0264/assembly_sheet.py",
+          "sha256": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+          "bytes": 11856
+        },
+        "examples/hlr-0264/auxiliary_check.py": {
+          "archive_member": "hlr-0264/auxiliary_check.py",
+          "sha256": "7cd9c846f95d643c40a5b78e5f07cfda32a83cb37f46738ea99386935d4e601f",
+          "bytes": 3185
+        },
+        "examples/hlr-0264/centerlines.py": {
+          "archive_member": "hlr-0264/centerlines.py",
+          "sha256": "c02f891ef1f183af5cac05f0ed59a77c552c004a690e4dee9b8c9357fdbd4c0b",
+          "bytes": 6984
+        },
+        "examples/hlr-0264/check.py": {
+          "archive_member": "hlr-0264/check.py",
+          "sha256": "80b45498bb7537ff498eff41c88dd91f4449997c63a7c7314090986fb12d2e53",
+          "bytes": 14990
+        },
+        "examples/hlr-0264/drawing.py": {
+          "archive_member": "hlr-0264/drawing.py",
+          "sha256": "ac9d6fda106a614e2ef22ee2998a047c8221e6515fec994844984ef1d34c846e",
+          "bytes": 6945
+        },
+        "examples/hlr-0264/form1_layout.py": {
+          "archive_member": "hlr-0264/form1_layout.py",
+          "sha256": "477e9c6c440f80390e20382860f23c63aa9449f279c791e907b3b3ab73a7139d",
+          "bytes": 11548
+        },
+        "examples/hlr-0264/form1_mass.py": {
+          "archive_member": "hlr-0264/form1_mass.py",
+          "sha256": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+          "bytes": 6088
+        },
+        "examples/hlr-0264/geometry.py": {
+          "archive_member": "hlr-0264/geometry.py",
+          "sha256": "00f35012002c6faed98cd970ae1377299dfe65db563d07d1fe167ef9e41f8117",
+          "bytes": 2508
+        },
+        "examples/hlr-0264/glyph_audit.py": {
+          "archive_member": "hlr-0264/glyph_audit.py",
+          "sha256": "6d94114d99e9fe1f9f4ab2e319a278ddee36641e190bbb18c5ffe2144d432b02",
+          "bytes": 4500
+        },
+        "examples/hlr-0264/paper_form1_layout.py": {
+          "archive_member": "hlr-0264/paper_form1_layout.py",
+          "sha256": "18d9d42a1a29e0e3933c5e109d64442f913d8d5388d0abc918686a893532ae39",
+          "bytes": 12170
+        },
+        "examples/hlr-0264/pdf_page_geometry.py": {
+          "archive_member": "hlr-0264/pdf_page_geometry.py",
+          "sha256": "6390e431b03097b482d853881c474b0be5e36464cc911d3d5439d0ca8ba8a0d0",
+          "bytes": 4237
+        },
+        "examples/hlr-0264/roughness_symbol.py": {
+          "archive_member": "hlr-0264/roughness_symbol.py",
+          "sha256": "96b4dda746b03648ddc13ad4463865bcaea30c1cceb6295f9472e57287747d61",
+          "bytes": 2655
+        },
+        "examples/hlr-0264/section_geometry.py": {
+          "archive_member": "hlr-0264/section_geometry.py",
+          "sha256": "652b2a7a093be9d7f3356844827979f33e12c378dd17d65915a928a7699c15d6",
+          "bytes": 5695
+        },
+        "examples/hlr-0264/sheet_style.py": {
+          "archive_member": "hlr-0264/sheet_style.py",
+          "sha256": "db77be004a8fce738a10f44bc40703cd400087c0afbefe4cd421087d88a446fa",
+          "bytes": 5343
+        },
+        "examples/hlr-0264/README.md": {
+          "archive_member": "hlr-0264/README.md",
+          "sha256": "0478bf8f8d6942fa7522b787f8927b5bc13420bc371f0032fead37ed073d4867",
+          "bytes": 573
+        },
+        "examples/hlr-0264/profile.md": {
+          "archive_member": "hlr-0264/profile.md",
+          "sha256": "df1f9acc21963523ccc14bb3764d75ef4c4b220c76c2132ab10f02cf45c94089",
+          "bytes": 1396
+        },
+        "examples/hlr-0264/corpus-passport.json": {
+          "archive_member": "hlr-0264/corpus-passport.json",
+          "sha256": "ea826fe0c0c8e20024456a5dc7475fb142b7757e59edcca9e4e0e2c7631903cc",
+          "bytes": 1271
+        },
+        "examples/hlr-0264/normcheck.json": {
+          "archive_member": "hlr-0264/normcheck.json",
+          "sha256": "1c3d4a8ade8636119334c2ce3fb3dbb584679058eabed669d6c2774b48d4c87f",
+          "bytes": 2575
+        },
+        "examples/hlr-0264/registry-row.json": {
+          "archive_member": "hlr-0264/registry-row.json",
+          "sha256": "b7aca59e7b5ce397762e871fa0e0d23652f482a5a94b1efd9e84f8c3a7928d71",
+          "bytes": 552
+        },
+        "examples/hlr-0264/report.json": {
+          "archive_member": "hlr-0264/report.json",
+          "sha256": "9f6312d55af029810c3a9a9071bd76fff718561063be8d297fbd678c2d93a356",
+          "bytes": 5512
+        },
+        "examples/hlr-0264/requirements.json": {
+          "archive_member": "hlr-0264/requirements.json",
+          "sha256": "0d48f14703e9144c5d784e68661b72ba1493d13e223a0d8ba1001e15af195eb1",
+          "bytes": 1189
+        },
+        "examples/hlr-0264/SPURV-0264.step": {
+          "archive_member": "hlr-0264/SPURV-0264.step",
+          "sha256": "698eed316261d9ab3116df7b2f60c42e0249a1f8ecc5261705ed8c4a08f90804",
+          "bytes": 141840
+        },
+        "examples/hlr-0264/SPURV-0264.pdf": {
+          "archive_member": "hlr-0264/SPURV-0264.pdf",
+          "sha256": "cc46ad184a36e83d765ab60e7e2a6c82d6a16bd85cadfe6a63131af6ff0ebb67",
+          "bytes": 122883
+        },
+        "examples/hlr-0264/preview.png": {
+          "archive_member": "hlr-0264/preview.png",
+          "sha256": "ffe2f5fc9ecc64570776cda813bdc9486a681136007dca0ebec6bc87ec14591e",
+          "bytes": 253109
+        },
+        "examples/hlr-0264/SHA256SUMS": {
+          "archive_member": "hlr-0264/SHA256SUMS",
+          "sha256": "e802ea700ba696ef14c315157241d8bab75677c1004b0ad5e97930cf697f5c70",
+          "bytes": 1959
+        }
+      }
+    },
+    {
+      "sid": "0265",
+      "library_file_id": "libfile_2b03ec8ef2c0819186c9c496fcbc01aa",
+      "overlay_path": "audit/profile-0265-recovered-v02.zip",
+      "overlay_sha256": "707280568726be96cfa5f89cb90881854f04ecd76fe81f237a8fac359214cb6f",
+      "overlay_bytes": 128507,
+      "embedded_manifest_sha256": "a5a04c50a33d4ac6cb13acb5055db7b42cd4cfda98310d417c9087c372653713",
+      "profile": "civil_welded_round_post_plate_closed_annular_seam_separate_open_gusset",
+      "category": "assemblies",
+      "revision": "02",
+      "passport": {
+        "designation": "СПУРВ.0265",
+        "revision": "02",
+        "profile": "civil_welded_round_post_plate_closed_annular_seam_separate_open_gusset",
+        "step_sha256": "433de0eeb69090566f1ce2135e476ebbe44b8d8ee074662e2436650e826d1d28",
+        "pdf_sha256": "cb29b62ed633e8aff97a6fd9c6b5bcc1c17cc652b82ff99e28658ede769f0953",
+        "profile_requirements_sha256": "8d104587671d67c7bb82a7bc66964faebaa373ff5415bd0f9cb3af29167962fb",
+        "specification_sha256": "de34c7aea944a7b81c9714d7cc27453f1783c19b60a8ea3ae129e092825597c3",
+        "manufacturing_release_allowed": false,
+        "release_blockers": [
+          "Учебная сборка; CAD не моделирует сварные валики, прочность не подтверждена.",
+          "Материал, технологическая и сварочная пригодность, контроль и чертежи деталей не утверждены.",
+          "Организация, подписи и нативный КОМПАС/CDW не подтверждены."
+        ]
+      },
+      "passport_sha256": "49e8bf5b16e373affbd16a916c8dc84925118cc716140733d75d9bb04f6c4f53",
+      "negative_count_from_report": 37,
+      "report_sha256": "af8d6d0d245118797950df7a1ee8c22cf0569a66a0aae575dbc71e61194077bf",
+      "actual_linked_sha256": {
+        "specification.pdf": "de34c7aea944a7b81c9714d7cc27453f1783c19b60a8ea3ae129e092825597c3",
+        "specification.csv": "2643977af547ea8ad2ebcf256c9f7f556cd61eaaa15d99d18c602b76409ce677",
+        "occurrences.csv": "6431f03467d3234b6d523f43a67416191175fa16b9c90a21310fbc1873e7b0a5"
+      },
+      "passport_requires_linked_provenance_enrichment": true,
+      "files": {
+        "examples/hlr-0265/README.md": {
+          "archive_member": "README.md",
+          "sha256": "898e81892e74ff36b60094c65b0bcc2c62ff0276c4d3b762e7013dc56bea5f10",
+          "bytes": 5053
+        },
+        "examples/hlr-0265/SPURV-0265.pdf": {
+          "archive_member": "SPURV-0265.pdf",
+          "sha256": "cb29b62ed633e8aff97a6fd9c6b5bcc1c17cc652b82ff99e28658ede769f0953",
+          "bytes": 59003
+        },
+        "examples/hlr-0265/SPURV-0265.step": {
+          "archive_member": "SPURV-0265.step",
+          "sha256": "433de0eeb69090566f1ce2135e476ebbe44b8d8ee074662e2436650e826d1d28",
+          "bytes": 66340
+        },
+        "examples/hlr-0265/assembly_sheet.py": {
+          "archive_member": "assembly_sheet.py",
+          "sha256": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+          "bytes": 11856
+        },
+        "examples/hlr-0265/auxiliary_contract.py": {
+          "archive_member": "auxiliary_contract.py",
+          "sha256": "d2b7d2518e31ffc99c2a80cfdb7b1ce412e04018e86e04a45fdd5e149ca079a6",
+          "bytes": 3629
+        },
+        "examples/hlr-0265/centerlines.py": {
+          "archive_member": "centerlines.py",
+          "sha256": "c02f891ef1f183af5cac05f0ed59a77c552c004a690e4dee9b8c9357fdbd4c0b",
+          "bytes": 6984
+        },
+        "examples/hlr-0265/check.py": {
+          "archive_member": "check.py",
+          "sha256": "8794dbf1c1536f46b5ee59babccb0b4c32647203bfe8629274bd7d27c9ad550c",
+          "bytes": 14521
+        },
+        "examples/hlr-0265/corpus-passport.json": {
+          "archive_member": "corpus-passport.json",
+          "sha256": "49e8bf5b16e373affbd16a916c8dc84925118cc716140733d75d9bb04f6c4f53",
+          "bytes": 1018
+        },
+        "examples/hlr-0265/drawing.py": {
+          "archive_member": "drawing.py",
+          "sha256": "e498e6339cb33622bfa9b141fa1dea6c97ff45a334e72af5fcb5e7cefad1d907",
+          "bytes": 7554
+        },
+        "examples/hlr-0265/field26_contract.py": {
+          "archive_member": "field26_contract.py",
+          "sha256": "cc26868f076d6e11705fa13d8f0788eeef2bb2887ee44ca7aba3c555645dd093",
+          "bytes": 1836
+        },
+        "examples/hlr-0265/form1_layout.py": {
+          "archive_member": "form1_layout.py",
+          "sha256": "4c6ef0923e32d064605f519c70999d2423e16928eada746f05ee658560c32461",
+          "bytes": 11431
+        },
+        "examples/hlr-0265/form1_mass.py": {
+          "archive_member": "form1_mass.py",
+          "sha256": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+          "bytes": 6088
+        },
+        "examples/hlr-0265/form2_layout.py": {
+          "archive_member": "form2_layout.py",
+          "sha256": "0b45222af95b7a717a9793a1f36d00c0ef72ba761aae90f3e60b0d9d44c3980c",
+          "bytes": 6478
+        },
+        "examples/hlr-0265/geometry.py": {
+          "archive_member": "geometry.py",
+          "sha256": "38be5ddead992a3be029b2c68158e1880c0e742a8f4c252bbd047ecec58747c7",
+          "bytes": 2586
+        },
+        "examples/hlr-0265/occurrences.csv": {
+          "archive_member": "occurrences.csv",
+          "sha256": "6431f03467d3234b6d523f43a67416191175fa16b9c90a21310fbc1873e7b0a5",
+          "bytes": 154
+        },
+        "examples/hlr-0265/pdf_glyph_collision_screen.py": {
+          "archive_member": "pdf_glyph_collision_screen.py",
+          "sha256": "fbedb84c3060b3558da1b186e8242230c23c521e739b80c47e02e9e844576c3d",
+          "bytes": 5588
+        },
+        "examples/hlr-0265/profile.md": {
+          "archive_member": "profile.md",
+          "sha256": "e4ac843b4f9644d9b1120ebf352fe0428eb5e4644f1b54ef1db787713e4ac557",
+          "bytes": 365
+        },
+        "examples/hlr-0265/report.json": {
+          "archive_member": "report.json",
+          "sha256": "af8d6d0d245118797950df7a1ee8c22cf0569a66a0aae575dbc71e61194077bf",
+          "bytes": 7024
+        },
+        "examples/hlr-0265/requirements.json": {
+          "archive_member": "requirements.json",
+          "sha256": "8d104587671d67c7bb82a7bc66964faebaa373ff5415bd0f9cb3af29167962fb",
+          "bytes": 2101
+        },
+        "examples/hlr-0265/section_geometry.py": {
+          "archive_member": "section_geometry.py",
+          "sha256": "652b2a7a093be9d7f3356844827979f33e12c378dd17d65915a928a7699c15d6",
+          "bytes": 5695
+        },
+        "examples/hlr-0265/sheet_style.py": {
+          "archive_member": "sheet_style.py",
+          "sha256": "6273c8ee0a0c64566c2c8b5dfa3c39bb5a240277931eab998880e2a8ffeba8be",
+          "bytes": 5263
+        },
+        "examples/hlr-0265/specification.csv": {
+          "archive_member": "specification.csv",
+          "sha256": "2643977af547ea8ad2ebcf256c9f7f556cd61eaaa15d99d18c602b76409ce677",
+          "bytes": 234
+        },
+        "examples/hlr-0265/specification.pdf": {
+          "archive_member": "specification.pdf",
+          "sha256": "de34c7aea944a7b81c9714d7cc27453f1783c19b60a8ea3ae129e092825597c3",
+          "bytes": 19154
+        },
+        "verification/recovered-new20/0265/original-overlay-manifest.json": {
+          "archive_member": "manifest.json",
+          "sha256": "a5a04c50a33d4ac6cb13acb5055db7b42cd4cfda98310d417c9087c372653713",
+          "bytes": 2055
+        }
+      }
+    },
+    {
+      "sid": "0266",
+      "library_file_id": "libfile_1263c7e51f348191b90dcade3c314655",
+      "overlay_path": "audit/0266-staging/0266-recovered-overlay.zip",
+      "overlay_sha256": "bac92f6371d7411b4ad1c25303ba71d9816f7016ea005e147fff4d87ea51b5a2",
+      "overlay_bytes": 128255,
+      "embedded_manifest_sha256": "2c70fa0df9f832903ab30361eacef36ff215b992ad76342af6de0f595d7f8e6c",
+      "profile": "civil_welded_rectangular_open_shell_insert_bottom_closed_perimeter_separate_ear_welds",
+      "category": "assemblies",
+      "revision": "01",
+      "passport": {
+        "designation": "СПУРВ.0266",
+        "revision": "01",
+        "profile": "civil_welded_rectangular_open_shell_insert_bottom_closed_perimeter_separate_ear_welds",
+        "step_sha256": "962b11a2a1e052c9087536ed59a936ffacb6392d20673c3b043014753c17479e",
+        "pdf_sha256": "54646df3b5ceecef3a5147cf8349cbeb63d039e49c281f2af5960e4e0712dd15",
+        "profile_requirements_sha256": "4d2adc7942518ebfb501e42c3ef4e73600bdfa7cb3953d1599275d52d64b6f4d",
+        "linked_sha256": {
+          "specification.pdf": "c5a1a0e38250fc0edfda90df3cf3cff553486ce8f466847df5e2938bd882f58b",
+          "specification.csv": "b7fe6346b3266595ac3c6e442e535b604dcc0c2dbf02e232a6b97b3a59f1ab9f",
+          "occurrences.csv": "08acd88b0d6f67f239cc2504f12470905a6bbf4abdbc11bdb1ef004fe4cce2ee"
+        },
+        "report_sha256": "6dd5bd74c7fe9ca5b6dac1d92560513c38b5546e16147603312378e9f0c44b98",
+        "glyph_audit_sha256": "761059612421138fde29f796cf73c5aedc1f6979efdcc137c177ff75e67894ce",
+        "release_blockers": [
+          "Материал, свойства, режим, контроль шва, технология, подписи и деталировка не утверждены.",
+          "CAD не содержит физические валики и не доказывает провар или герметичность.",
+          "Учебная сборка, не производство."
+        ],
+        "manufacturing_release_allowed": false
+      },
+      "passport_sha256": "ba96f9bdf05343daa8e23cf8165f0ed4d760bb0009267dd0c16d76b1c820a795",
+      "negative_count_from_report": 49,
+      "report_sha256": "6dd5bd74c7fe9ca5b6dac1d92560513c38b5546e16147603312378e9f0c44b98",
+      "actual_linked_sha256": {
+        "specification.pdf": "c5a1a0e38250fc0edfda90df3cf3cff553486ce8f466847df5e2938bd882f58b",
+        "specification.csv": "b7fe6346b3266595ac3c6e442e535b604dcc0c2dbf02e232a6b97b3a59f1ab9f",
+        "occurrences.csv": "08acd88b0d6f67f239cc2504f12470905a6bbf4abdbc11bdb1ef004fe4cce2ee"
+      },
+      "passport_requires_linked_provenance_enrichment": false,
+      "files": {
+        "examples/hlr-0266/README.md": {
+          "archive_member": "examples/hlr-0266/README.md",
+          "sha256": "c804ea4c7bb4c3a66d436c08c5e54d9e2596436f69d93e8ebada1f2f6e9d0586",
+          "bytes": 11557
+        },
+        "examples/hlr-0266/SPURV-0266.pdf": {
+          "archive_member": "examples/hlr-0266/SPURV-0266.pdf",
+          "sha256": "54646df3b5ceecef3a5147cf8349cbeb63d039e49c281f2af5960e4e0712dd15",
+          "bytes": 53345
+        },
+        "examples/hlr-0266/SPURV-0266.step": {
+          "archive_member": "examples/hlr-0266/SPURV-0266.step",
+          "sha256": "962b11a2a1e052c9087536ed59a936ffacb6392d20673c3b043014753c17479e",
+          "bytes": 67706
+        },
+        "examples/hlr-0266/assembly_sheet.py": {
+          "archive_member": "examples/hlr-0266/assembly_sheet.py",
+          "sha256": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+          "bytes": 11856
+        },
+        "examples/hlr-0266/auxiliary_contract.py": {
+          "archive_member": "examples/hlr-0266/auxiliary_contract.py",
+          "sha256": "c5b75b0f36748b085b78c1cb3eaf5d053a450f118c18c13406256fb00f5bd2a5",
+          "bytes": 4887
+        },
+        "examples/hlr-0266/check.py": {
+          "archive_member": "examples/hlr-0266/check.py",
+          "sha256": "0423c58c10b003284c00411cbf2511081c9564512f650cc80cd01e519a932b66",
+          "bytes": 19685
+        },
+        "examples/hlr-0266/corpus-passport.json": {
+          "archive_member": "examples/hlr-0266/corpus-passport.json",
+          "sha256": "ba96f9bdf05343daa8e23cf8165f0ed4d760bb0009267dd0c16d76b1c820a795",
+          "bytes": 1363
+        },
+        "examples/hlr-0266/drawing.py": {
+          "archive_member": "examples/hlr-0266/drawing.py",
+          "sha256": "dbb6d99166eb0cc0ad29b6b461ee9bb9c78a610d63dce7b501358afcf5ebc92d",
+          "bytes": 10790
+        },
+        "examples/hlr-0266/form1_mass.py": {
+          "archive_member": "examples/hlr-0266/form1_mass.py",
+          "sha256": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+          "bytes": 6088
+        },
+        "examples/hlr-0266/form2_layout.py": {
+          "archive_member": "examples/hlr-0266/form2_layout.py",
+          "sha256": "0b45222af95b7a717a9793a1f36d00c0ef72ba761aae90f3e60b0d9d44c3980c",
+          "bytes": 6478
+        },
+        "examples/hlr-0266/geometry.py": {
+          "archive_member": "examples/hlr-0266/geometry.py",
+          "sha256": "2730aee5ae1da01f8036af53fa7c77006a05b9a0c6b109eb2183993ac0144b4e",
+          "bytes": 2524
+        },
+        "examples/hlr-0266/glyph-audit.json": {
+          "archive_member": "examples/hlr-0266/glyph-audit.json",
+          "sha256": "761059612421138fde29f796cf73c5aedc1f6979efdcc137c177ff75e67894ce",
+          "bytes": 736
+        },
+        "examples/hlr-0266/glyph_audit.py": {
+          "archive_member": "examples/hlr-0266/glyph_audit.py",
+          "sha256": "9cc8e31762c0baa423881648734458ed29a1bcb46c946408fa6a519b599c326a",
+          "bytes": 4506
+        },
+        "examples/hlr-0266/occurrences.csv": {
+          "archive_member": "examples/hlr-0266/occurrences.csv",
+          "sha256": "08acd88b0d6f67f239cc2504f12470905a6bbf4abdbc11bdb1ef004fe4cce2ee",
+          "bytes": 195
+        },
+        "examples/hlr-0266/paper_form1_layout.py": {
+          "archive_member": "examples/hlr-0266/paper_form1_layout.py",
+          "sha256": "3664a03acd06d8a99271637b52e5ae88dbba9df35c457548ec521bbbf7f3169b",
+          "bytes": 12781
+        },
+        "examples/hlr-0266/profile.md": {
+          "archive_member": "examples/hlr-0266/profile.md",
+          "sha256": "c804ea4c7bb4c3a66d436c08c5e54d9e2596436f69d93e8ebada1f2f6e9d0586",
+          "bytes": 11557
+        },
+        "examples/hlr-0266/report.json": {
+          "archive_member": "examples/hlr-0266/report.json",
+          "sha256": "6dd5bd74c7fe9ca5b6dac1d92560513c38b5546e16147603312378e9f0c44b98",
+          "bytes": 10829
+        },
+        "examples/hlr-0266/requirements.json": {
+          "archive_member": "examples/hlr-0266/requirements.json",
+          "sha256": "4d2adc7942518ebfb501e42c3ef4e73600bdfa7cb3953d1599275d52d64b6f4d",
+          "bytes": 2577
+        },
+        "examples/hlr-0266/sheet_style.py": {
+          "archive_member": "examples/hlr-0266/sheet_style.py",
+          "sha256": "a421b570b0f1cdf630696982919e1f627780ca7c8079d4d5c37c62aa257ffc7e",
+          "bytes": 5218
+        },
+        "examples/hlr-0266/specification.csv": {
+          "archive_member": "examples/hlr-0266/specification.csv",
+          "sha256": "b7fe6346b3266595ac3c6e442e535b604dcc0c2dbf02e232a6b97b3a59f1ab9f",
+          "bytes": 272
+        },
+        "examples/hlr-0266/specification.pdf": {
+          "archive_member": "examples/hlr-0266/specification.pdf",
+          "sha256": "c5a1a0e38250fc0edfda90df3cf3cff553486ce8f466847df5e2938bd882f58b",
+          "bytes": 19422
+        },
+        "verification/recovered-new20/0266/original-overlay-manifest.json": {
+          "archive_member": "0266-manifest.json",
+          "sha256": "2c70fa0df9f832903ab30361eacef36ff215b992ad76342af6de0f595d7f8e6c",
+          "bytes": 2240
+        }
+      }
+    },
+    {
+      "sid": "0267",
+      "library_file_id": "libfile_1bc80363c29c8191a54ab23040ff6ec3",
+      "overlay_path": "recovery/wave0267-rebuild/SPURV-0267-rebuilt-overlay.zip",
+      "overlay_sha256": "f81ca803cffb9cd5d40e9a6379cba3671fbf2eaa9f4ba359d6e09d5fb200ea6f",
+      "overlay_bytes": 177415,
+      "embedded_manifest_sha256": "653ce0d19556562a0e028f29cfc488fd7cee85eade8467ad4ac1453811debec7",
+      "profile": "civil_dual_orthogonal_pivot_measurement_holder_distinct_forks_pins_spacers",
+      "category": "assemblies",
+      "revision": "01",
+      "passport": {
+        "designation": "СПУРВ.0267",
+        "revision": "01",
+        "profile": "civil_dual_orthogonal_pivot_measurement_holder_distinct_forks_pins_spacers",
+        "step_sha256": "d695525103b7a0ca196e52ebb5c30b6cf0dde4eba5917630bb4a716d97ea2b3d",
+        "pdf_sha256": "9fce395ed4f23282e83d202a56a2d572169d170fa3090c38d0538c50980d8034",
+        "profile_requirements_sha256": "fd0c5eb03a7d43a1ecfc38046a2d3cb9939557740d81ec953057ae4b797836c9",
+        "manufacturing_release_allowed": false,
+        "release_blockers": [
+          "Деталировки отсутствуют; материалы, масса, посадки и технология не утверждены.",
+          "Номинальные контакты не означают рабочую работоспособность, фиксацию, нагрузку или зазор.",
+          "Полный подписанный нормоконтроль, организация-разработчик, КОМПАС/CDW/SPW не подтверждены."
+        ],
+        "linked_sha256": {
+          "specification.pdf": "0fdb9dd2053151d40be49913ea307c82b2bf1692f5bba0acdc0144220ae7071e",
+          "specification.csv": "f15babf027f1a41e162c537c47fbe0d1b9b0c70b2b66e6c5f1b8713983f24d45",
+          "occurrences.csv": "e9182ee9d64528de3bfdc03cc6c3be4ace3bbb1e712231e03e89edf25f3503a7"
+        }
+      },
+      "passport_sha256": "b6edf0a6c354bf2f21802d25e627cc1e36ab3ea3be70d1906b5165f76e69452f",
+      "negative_count_from_report": 32,
+      "report_sha256": "479d1857b58aad975074ffab46858d61619895487d3e4a86fa250e1db2b7daaa",
+      "actual_linked_sha256": {
+        "specification.pdf": "0fdb9dd2053151d40be49913ea307c82b2bf1692f5bba0acdc0144220ae7071e",
+        "specification.csv": "f15babf027f1a41e162c537c47fbe0d1b9b0c70b2b66e6c5f1b8713983f24d45",
+        "occurrences.csv": "e9182ee9d64528de3bfdc03cc6c3be4ace3bbb1e712231e03e89edf25f3503a7"
+      },
+      "passport_requires_linked_provenance_enrichment": false,
+      "files": {
+        "verification/recovered-new20/0267/original-overlay-manifest.json": {
+          "archive_member": "0267-overlay-manifest.json",
+          "sha256": "653ce0d19556562a0e028f29cfc488fd7cee85eade8467ad4ac1453811debec7",
+          "bytes": 3352
+        },
+        "examples/hlr-0267/README.md": {
+          "archive_member": "examples/hlr-0267/README.md",
+          "sha256": "2c6e77e48c81b9a258c6a0bb513987f395c1a10f327e5a834e2b1e4620b64f29",
+          "bytes": 4580
+        },
+        "examples/hlr-0267/SPURV-0267.pdf": {
+          "archive_member": "examples/hlr-0267/SPURV-0267.pdf",
+          "sha256": "9fce395ed4f23282e83d202a56a2d572169d170fa3090c38d0538c50980d8034",
+          "bytes": 71388
+        },
+        "examples/hlr-0267/SPURV-0267.step": {
+          "archive_member": "examples/hlr-0267/SPURV-0267.step",
+          "sha256": "d695525103b7a0ca196e52ebb5c30b6cf0dde4eba5917630bb4a716d97ea2b3d",
+          "bytes": 175747
+        },
+        "examples/hlr-0267/assembly_intake.py": {
+          "archive_member": "examples/hlr-0267/assembly_intake.py",
+          "sha256": "b60a74b1c0cfca1887e4aa3f4906aae7922ea9d509cac622d50817e2b617e47b",
+          "bytes": 15527
+        },
+        "examples/hlr-0267/assembly_sheet.py": {
+          "archive_member": "examples/hlr-0267/assembly_sheet.py",
+          "sha256": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+          "bytes": 11856
+        },
+        "examples/hlr-0267/centerlines.py": {
+          "archive_member": "examples/hlr-0267/centerlines.py",
+          "sha256": "205a2e032dfc554440c58c0e72c198395c62a3d47f985867a40c0d5c2ad1230e",
+          "bytes": 6987
+        },
+        "examples/hlr-0267/check.py": {
+          "archive_member": "examples/hlr-0267/check.py",
+          "sha256": "27399b51c836b7282f360fc538225ba31765cac805bdfefb58cf0740fef26a04",
+          "bytes": 17341
+        },
+        "examples/hlr-0267/corpus-passport.json": {
+          "archive_member": "examples/hlr-0267/corpus-passport.json",
+          "sha256": "b6edf0a6c354bf2f21802d25e627cc1e36ab3ea3be70d1906b5165f76e69452f",
+          "bytes": 1288
+        },
+        "examples/hlr-0267/drawing.py": {
+          "archive_member": "examples/hlr-0267/drawing.py",
+          "sha256": "0279066a24940625e6c641434671588e7a7d1c25ea36bbc2c7232b9dc1d58c5d",
+          "bytes": 7831
+        },
+        "examples/hlr-0267/field26.py": {
+          "archive_member": "examples/hlr-0267/field26.py",
+          "sha256": "8449479a5e42e3a29bc7198ddaff308820d5bc66bf7c114cf1e88af031cfe240",
+          "bytes": 1994
+        },
+        "examples/hlr-0267/form1_layout.py": {
+          "archive_member": "examples/hlr-0267/form1_layout.py",
+          "sha256": "aaad8967c551e22fc5c6d0ee5fc4da197255ca43470e4f1289d8cfe74a4dd9d8",
+          "bytes": 12207
+        },
+        "examples/hlr-0267/form1_mass.py": {
+          "archive_member": "examples/hlr-0267/form1_mass.py",
+          "sha256": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+          "bytes": 6088
+        },
+        "examples/hlr-0267/form2_layout.py": {
+          "archive_member": "examples/hlr-0267/form2_layout.py",
+          "sha256": "0b45222af95b7a717a9793a1f36d00c0ef72ba761aae90f3e60b0d9d44c3980c",
+          "bytes": 6478
+        },
+        "examples/hlr-0267/geometry.py": {
+          "archive_member": "examples/hlr-0267/geometry.py",
+          "sha256": "771fd06c1a6bd718060aaaa74eb77a9bfbace085c0388c5e967090d761f9f2f7",
+          "bytes": 3455
+        },
+        "examples/hlr-0267/locality.py": {
+          "archive_member": "examples/hlr-0267/locality.py",
+          "sha256": "f9de46b5257fbfa2c76163ee69fd457e874c7d8fea5d4e57f5c7164a69007bb4",
+          "bytes": 2684
+        },
+        "examples/hlr-0267/occurrences.csv": {
+          "archive_member": "examples/hlr-0267/occurrences.csv",
+          "sha256": "e9182ee9d64528de3bfdc03cc6c3be4ace3bbb1e712231e03e89edf25f3503a7",
+          "bytes": 364
+        },
+        "examples/hlr-0267/paper_form1_layout.py": {
+          "archive_member": "examples/hlr-0267/paper_form1_layout.py",
+          "sha256": "31c710c1c9153be19901f1cffb16c42c5e5693e11acbb88923d32ee3da3e845d",
+          "bytes": 12376
+        },
+        "examples/hlr-0267/pdf_glyph_collision_screen.py": {
+          "archive_member": "examples/hlr-0267/pdf_glyph_collision_screen.py",
+          "sha256": "89d0713162c7a5e0d567bc30206242da7234bb33b050533a45dcbf41f1c392c2",
+          "bytes": 5582
+        },
+        "examples/hlr-0267/pdf_page_geometry.py": {
+          "archive_member": "examples/hlr-0267/pdf_page_geometry.py",
+          "sha256": "6390e431b03097b482d853881c474b0be5e36464cc911d3d5439d0ca8ba8a0d0",
+          "bytes": 4237
+        },
+        "examples/hlr-0267/pdf_paper_line_width_screen.py": {
+          "archive_member": "examples/hlr-0267/pdf_paper_line_width_screen.py",
+          "sha256": "e9f76e6826dfdd31403113f8a449f9f0f79033c63c4594e6268c2395ccf5225a",
+          "bytes": 2298
+        },
+        "examples/hlr-0267/profile.md": {
+          "archive_member": "examples/hlr-0267/profile.md",
+          "sha256": "99bdddd9345276e67162a5690a6af7e8e86d1db446fe640e8ff552d99740590b",
+          "bytes": 919
+        },
+        "examples/hlr-0267/report.json": {
+          "archive_member": "examples/hlr-0267/report.json",
+          "sha256": "479d1857b58aad975074ffab46858d61619895487d3e4a86fa250e1db2b7daaa",
+          "bytes": 32319
+        },
+        "examples/hlr-0267/requirements.json": {
+          "archive_member": "examples/hlr-0267/requirements.json",
+          "sha256": "fd0c5eb03a7d43a1ecfc38046a2d3cb9939557740d81ec953057ae4b797836c9",
+          "bytes": 1547
+        },
+        "examples/hlr-0267/roughness_symbol.py": {
+          "archive_member": "examples/hlr-0267/roughness_symbol.py",
+          "sha256": "96b4dda746b03648ddc13ad4463865bcaea30c1cceb6295f9472e57287747d61",
+          "bytes": 2655
+        },
+        "examples/hlr-0267/section_geometry.py": {
+          "archive_member": "examples/hlr-0267/section_geometry.py",
+          "sha256": "652b2a7a093be9d7f3356844827979f33e12c378dd17d65915a928a7699c15d6",
+          "bytes": 5695
+        },
+        "examples/hlr-0267/sheet_style.py": {
+          "archive_member": "examples/hlr-0267/sheet_style.py",
+          "sha256": "6273c8ee0a0c64566c2c8b5dfa3c39bb5a240277931eab998880e2a8ffeba8be",
+          "bytes": 5263
+        },
+        "examples/hlr-0267/specification.csv": {
+          "archive_member": "examples/hlr-0267/specification.csv",
+          "sha256": "f15babf027f1a41e162c537c47fbe0d1b9b0c70b2b66e6c5f1b8713983f24d45",
+          "bytes": 448
+        },
+        "examples/hlr-0267/specification.pdf": {
+          "archive_member": "examples/hlr-0267/specification.pdf",
+          "sha256": "0fdb9dd2053151d40be49913ea307c82b2bf1692f5bba0acdc0144220ae7071e",
+          "bytes": 19482
+        },
+        "verification/recovered-new20/0267/0267-rebuilt-physical.json": {
+          "archive_member": "verification/0267-rebuilt-physical.json",
+          "sha256": "d9ceeee48e123445cab8838d1df2fa65c9b7a72f249f1e159be9c3f646f3fca5",
+          "bytes": 2517
+        }
+      }
+    },
+    {
+      "sid": "0268",
+      "library_file_id": "libfile_5f3430a544e08191b63d795037216608",
+      "overlay_path": "spurv-recovery-new-sheet-0067/SPURV-0268-restored-overlay.zip",
+      "overlay_sha256": "59e7f9206e9cb4fe620e2f57a68be6d6bd7ea9ab6fa8f6e626e90be8a748e4e3",
+      "overlay_bytes": 393711,
+      "embedded_manifest_sha256": null,
+      "profile": "civil_two_parallel_guide_rails_separate_sliding_saddles_asymmetric_removable_stop",
+      "category": "assemblies",
+      "revision": "01",
+      "passport": {
+        "designation": "СПУРВ.0268",
+        "revision": "01",
+        "profile": "civil_two_parallel_guide_rails_separate_sliding_saddles_asymmetric_removable_stop",
+        "step_sha256": "bb20497d02337eb9a50552182c72457738d075cea854aa156c26f80acde2d434",
+        "pdf_sha256": "4710e060bbdc752d0aa4bdd7b875288db22c26a57d4c02c57e6e6e889fb7c15f",
+        "profile_requirements_sha256": "59ce2c95ca94ed7ec855cf52667a7ecfc8209936eaf9cff709e471db4daef275",
+        "manufacturing_release_allowed": false,
+        "release_blockers": [
+          "Материал, масса, посадки и функциональная точность не утверждены.",
+          "Деталировочные чертежи отсутствуют. Условные гладкие пальцы не стандартный крепеж.",
+          "Не подтверждены нагрузка, движение, способ закрепления направляющих/упора, технология и порядок сборки.",
+          "Нативный КОМПАС/CDW и независимый нормоконтроль не подтверждены."
+        ],
+        "linked_sha256": {
+          "specification.pdf": "602cf5639aabd2c940ef23f61d139988d9fa77b3d43b6a1c96f306339b861d71",
+          "specification.csv": "7c0f92a53145914684fe95f37b507b9958b3337ce9bc18dd4954f3a3ab26b1c5",
+          "occurrences.csv": "c406bf27b92b69ed19791248d022141cbabc55e1e95926d5369e805592f44fbb"
+        }
+      },
+      "passport_sha256": "637605c49e50b1cb945c91bd381d26f5bf69ad511ef12509f8264fcb52207db6",
+      "negative_count_from_report": 66,
+      "report_sha256": "54fccde8f706cbfc0b26bfe46469cdefa62614dc057522087d0f4c60e89077c1",
+      "actual_linked_sha256": {
+        "specification.pdf": "602cf5639aabd2c940ef23f61d139988d9fa77b3d43b6a1c96f306339b861d71",
+        "specification.csv": "7c0f92a53145914684fe95f37b507b9958b3337ce9bc18dd4954f3a3ab26b1c5",
+        "occurrences.csv": "c406bf27b92b69ed19791248d022141cbabc55e1e95926d5369e805592f44fbb"
+      },
+      "passport_requires_linked_provenance_enrichment": false,
+      "files": {
+        "examples/hlr-0268/assembly_intake.py": {
+          "archive_member": "hlr-0268/assembly_intake.py",
+          "sha256": "b60a74b1c0cfca1887e4aa3f4906aae7922ea9d509cac622d50817e2b617e47b",
+          "bytes": 15527
+        },
+        "examples/hlr-0268/assembly_sheet.py": {
+          "archive_member": "hlr-0268/assembly_sheet.py",
+          "sha256": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+          "bytes": 11856
+        },
+        "examples/hlr-0268/auxiliary_check.py": {
+          "archive_member": "hlr-0268/auxiliary_check.py",
+          "sha256": "7cd9c846f95d643c40a5b78e5f07cfda32a83cb37f46738ea99386935d4e601f",
+          "bytes": 3185
+        },
+        "examples/hlr-0268/centerline_audit.py": {
+          "archive_member": "hlr-0268/centerline_audit.py",
+          "sha256": "ae9a6e428095a1e1863f7e4a559ee7ab6bf0dcc7765ed5172087756e7431c30a",
+          "bytes": 1890
+        },
+        "examples/hlr-0268/centerlines.py": {
+          "archive_member": "hlr-0268/centerlines.py",
+          "sha256": "c02f891ef1f183af5cac05f0ed59a77c552c004a690e4dee9b8c9357fdbd4c0b",
+          "bytes": 6984
+        },
+        "examples/hlr-0268/check.py": {
+          "archive_member": "hlr-0268/check.py",
+          "sha256": "8ca154401eb3950ca20cfa09901049fc0a847958d2d9f6b4887b698b70902669",
+          "bytes": 20526
+        },
+        "examples/hlr-0268/drawing.py": {
+          "archive_member": "hlr-0268/drawing.py",
+          "sha256": "758666afa0e1d09e1f185b95cd5f64a87cbc3e7a2e41ed5afcc688298073133f",
+          "bytes": 8791
+        },
+        "examples/hlr-0268/form1_layout.py": {
+          "archive_member": "hlr-0268/form1_layout.py",
+          "sha256": "477e9c6c440f80390e20382860f23c63aa9449f279c791e907b3b3ab73a7139d",
+          "bytes": 11548
+        },
+        "examples/hlr-0268/form1_mass.py": {
+          "archive_member": "hlr-0268/form1_mass.py",
+          "sha256": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+          "bytes": 6088
+        },
+        "examples/hlr-0268/form2_layout.py": {
+          "archive_member": "hlr-0268/form2_layout.py",
+          "sha256": "0b45222af95b7a717a9793a1f36d00c0ef72ba761aae90f3e60b0d9d44c3980c",
+          "bytes": 6478
+        },
+        "examples/hlr-0268/geometry.py": {
+          "archive_member": "hlr-0268/geometry.py",
+          "sha256": "67cada6db213cfba4b1ea33846d7b0353a52b0b0b941e14f5b58c6561b722a75",
+          "bytes": 3818
+        },
+        "examples/hlr-0268/glyph_audit.py": {
+          "archive_member": "hlr-0268/glyph_audit.py",
+          "sha256": "6d94114d99e9fe1f9f4ab2e319a278ddee36641e190bbb18c5ffe2144d432b02",
+          "bytes": 4500
+        },
+        "examples/hlr-0268/paper_form1_layout.py": {
+          "archive_member": "hlr-0268/paper_form1_layout.py",
+          "sha256": "18d9d42a1a29e0e3933c5e109d64442f913d8d5388d0abc918686a893532ae39",
+          "bytes": 12170
+        },
+        "examples/hlr-0268/pdf_page_geometry.py": {
+          "archive_member": "hlr-0268/pdf_page_geometry.py",
+          "sha256": "6390e431b03097b482d853881c474b0be5e36464cc911d3d5439d0ca8ba8a0d0",
+          "bytes": 4237
+        },
+        "examples/hlr-0268/section_geometry.py": {
+          "archive_member": "hlr-0268/section_geometry.py",
+          "sha256": "652b2a7a093be9d7f3356844827979f33e12c378dd17d65915a928a7699c15d6",
+          "bytes": 5695
+        },
+        "examples/hlr-0268/sheet_style.py": {
+          "archive_member": "hlr-0268/sheet_style.py",
+          "sha256": "db77be004a8fce738a10f44bc40703cd400087c0afbefe4cd421087d88a446fa",
+          "bytes": 5343
+        },
+        "examples/hlr-0268/README.md": {
+          "archive_member": "hlr-0268/README.md",
+          "sha256": "22bdeb792c1539ab4f32de3f6e2b37ec61a0b3cd5222a6ee4ea560186f97e755",
+          "bytes": 915
+        },
+        "examples/hlr-0268/profile.md": {
+          "archive_member": "hlr-0268/profile.md",
+          "sha256": "ac39f721676b60bfca96e043d75915df680fbd4a68fa64ec4a8b61a33c92477b",
+          "bytes": 1927
+        },
+        "examples/hlr-0268/centerline-independent.json": {
+          "archive_member": "hlr-0268/centerline-independent.json",
+          "sha256": "108e8336d8308ef32c03313216c63b26128b0191f1818a87ed246ee28fce5518",
+          "bytes": 2368
+        },
+        "examples/hlr-0268/corpus-passport.json": {
+          "archive_member": "hlr-0268/corpus-passport.json",
+          "sha256": "637605c49e50b1cb945c91bd381d26f5bf69ad511ef12509f8264fcb52207db6",
+          "bytes": 1413
+        },
+        "examples/hlr-0268/normcheck.json": {
+          "archive_member": "hlr-0268/normcheck.json",
+          "sha256": "5980f11e8ee196ff95ac1dc2966450acdcfce3c1394a61484d7b5c6e45901597",
+          "bytes": 2575
+        },
+        "examples/hlr-0268/registry-row.json": {
+          "archive_member": "hlr-0268/registry-row.json",
+          "sha256": "200295cb32f2ac7bdf3b209a8d7228256b2778c61c413bc4d3ab07d8deb20cb7",
+          "bytes": 565
+        },
+        "examples/hlr-0268/report.json": {
+          "archive_member": "hlr-0268/report.json",
+          "sha256": "54fccde8f706cbfc0b26bfe46469cdefa62614dc057522087d0f4c60e89077c1",
+          "bytes": 32182
+        },
+        "examples/hlr-0268/requirements.json": {
+          "archive_member": "hlr-0268/requirements.json",
+          "sha256": "59ce2c95ca94ed7ec855cf52667a7ecfc8209936eaf9cff709e471db4daef275",
+          "bytes": 2932
+        },
+        "examples/hlr-0268/SPURV-0268.step": {
+          "archive_member": "hlr-0268/SPURV-0268.step",
+          "sha256": "bb20497d02337eb9a50552182c72457738d075cea854aa156c26f80acde2d434",
+          "bytes": 194750
+        },
+        "examples/hlr-0268/SPURV-0268.pdf": {
+          "archive_member": "hlr-0268/SPURV-0268.pdf",
+          "sha256": "4710e060bbdc752d0aa4bdd7b875288db22c26a57d4c02c57e6e6e889fb7c15f",
+          "bytes": 62955
+        },
+        "examples/hlr-0268/specification.pdf": {
+          "archive_member": "hlr-0268/specification.pdf",
+          "sha256": "602cf5639aabd2c940ef23f61d139988d9fa77b3d43b6a1c96f306339b861d71",
+          "bytes": 19583
+        },
+        "examples/hlr-0268/occurrences.csv": {
+          "archive_member": "hlr-0268/occurrences.csv",
+          "sha256": "c406bf27b92b69ed19791248d022141cbabc55e1e95926d5369e805592f44fbb",
+          "bytes": 329
+        },
+        "examples/hlr-0268/specification.csv": {
+          "archive_member": "hlr-0268/specification.csv",
+          "sha256": "7c0f92a53145914684fe95f37b507b9958b3337ce9bc18dd4954f3a3ab26b1c5",
+          "bytes": 501
+        },
+        "examples/hlr-0268/preview.png": {
+          "archive_member": "hlr-0268/preview.png",
+          "sha256": "c358f5f3b0c315db991a0fc83ece859bf230c7a0be591dcdf4aaa87b6cc02e42",
+          "bytes": 164544
+        },
+        "examples/hlr-0268/spec-preview.png": {
+          "archive_member": "hlr-0268/spec-preview.png",
+          "sha256": "17de601b28183f1399b2ba6d40d97b1606fdf1a852f0e1b050443dbe9556ae36",
+          "bytes": 98807
+        },
+        "examples/hlr-0268/SHA256SUMS": {
+          "archive_member": "hlr-0268/SHA256SUMS",
+          "sha256": "a82e6be207ce66226f435c997908c238693687b80efd1401bc89a64b25392ac9",
+          "bytes": 2553
+        }
+      }
+    }
+  ]
+}

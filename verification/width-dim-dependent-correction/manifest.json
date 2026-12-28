@@ -1,0 +1,53 @@
+{
+  "scope": "Four existing instructional sheets corrected after shared width_dim dependency change; no counts added or production release. Source unchanged in corrected218.",
+  "source_before_sha256": "6c4aed826fe43f5cf0759e19c1fd2d7e95bdc4b997f965246f7b7e70b939a8ca",
+  "source_after_sha256": "815a6fc61c69575f94803f65c0ee56761167dfad3a5bb01434b7d3d7450368df",
+  "pdf_changes": [
+    {
+      "path": "examples/leaf-spring/drawing.pdf",
+      "old_sha256": "fb6784edc069cf2cf1213ef6fea651462765df96e38b445979c5a57bfb94733c",
+      "new_sha256": "e5c69faff375378f2425908df4950a96e0385643b4361574123afd457b99dea3"
+    },
+    {
+      "path": "examples/external-upright/drawing.pdf",
+      "old_sha256": "ceb1c5cc97f294b00195b4edd3ec2fb2b08526557ecdcf3b92f5ffc6011e7759",
+      "new_sha256": "d92d54d520cffd5fd97d0ba0584f69b976042334aebbdf808917c1c150214525"
+    },
+    {
+      "path": "examples/keyed-sensor-ring/drawing.pdf",
+      "old_sha256": "f3033ba62921c8f2f9abaf672e60992383199d6a3c8b62c4d116dc8bd6309303",
+      "new_sha256": "3f1a9ad076bcab112352ca9e0a2a665c2b2dc19e8d08333b6d77fa59b7282e1c"
+    },
+    {
+      "path": "examples/split-instrument-holder/drawing.pdf",
+      "old_sha256": "ca5480cfcff2c9109583597cbb3756c1909ac3e6251f26f6887f6d3cf743bbd5",
+      "new_sha256": "4f8241d24463d3ee6c90d9f9f7e0e8ae7c90f6254781656560bc327bd17ba432"
+    }
+  ],
+  "files": {
+    "examples/external-upright/drawing.pdf": "d92d54d520cffd5fd97d0ba0584f69b976042334aebbdf808917c1c150214525",
+    "examples/keyed-sensor-ring/drawing.pdf": "3f1a9ad076bcab112352ca9e0a2a665c2b2dc19e8d08333b6d77fa59b7282e1c",
+    "examples/leaf-spring/drawing.pdf": "e5c69faff375378f2425908df4950a96e0385643b4361574123afd457b99dea3",
+    "examples/split-instrument-holder/drawing.pdf": "4f8241d24463d3ee6c90d9f9f7e0e8ae7c90f6254781656560bc327bd17ba432",
+    "verification/width-dim-dependent-correction/0046/independent-profile.json": "def65eb331455ef28b619219d185fe90c64585610522474784e20b100e63b862",
+    "verification/width-dim-dependent-correction/0046/old-render.json": "daa29e2ad3ee1fde74a23fe21567379c3314cee9b2d8b70a11a7a08f072ac8e3",
+    "verification/width-dim-dependent-correction/0046/physical.json": "a6bd770c16fc658b2acf2c96d85b7318b02e90f18e1ecb724d98fcbfa382a53c",
+    "verification/width-dim-dependent-correction/0046/stage-render.json": "9bb446af16c5cfa808a84650c9e4394354cf3bf3f126034e12f99bb2985e129c",
+    "verification/width-dim-dependent-correction/0048/independent-profile.json": "43b3fe59ad6115efb81c7de90f51d3eb907241c3aa47253e1867c122ab7174ab",
+    "verification/width-dim-dependent-correction/0048/old-render.json": "db5755af3103d66e33134672af1b18d648c195460db6e6292ee868e199329ad9",
+    "verification/width-dim-dependent-correction/0048/physical.json": "3e85f63fcf4a8ebf3a486e968de9f854138f11a97e4e326dbba950a93e5a681e",
+    "verification/width-dim-dependent-correction/0048/stage-render.json": "4cadc7a2a75e5b455ded1946f724d075c908fb0d1db8f04ff253896153fc54d0",
+    "verification/width-dim-dependent-correction/0050/independent-profile.json": "b499e86923307a23a48d3574ac3c6762e013dd33a38f39aec70ed45a08783d16",
+    "verification/width-dim-dependent-correction/0050/old-render.json": "b9a282ff87ec7166714a43499467b3ed3970d4dec271ed813bcf86328e78df76",
+    "verification/width-dim-dependent-correction/0050/physical.json": "fb5ff79f46ab0d62450a7cfac2cc03ba30781d6cd10a887aeb80ad115f0dd283",
+    "verification/width-dim-dependent-correction/0050/stage-render.json": "b7840bd075c3337abf64ccd4365a6698551c824f466696f52ecf92da91a63c9c",
+    "verification/width-dim-dependent-correction/0051/independent-profile.json": "a59077ae1adf11758138fb13234081250b838a4faf88209dc7760e93fd052d3c",
+    "verification/width-dim-dependent-correction/0051/old-render.json": "d7fa77c6266de76fb1366f67fae654c40f10cf3e077aa29e284eb938e61c42cd",
+    "verification/width-dim-dependent-correction/0051/physical.json": "6d824d2af0001ec9147b7fee8735573f63b1bfd278f8a3ec383179a42ac5f78a",
+    "verification/width-dim-dependent-correction/0051/stage-render.json": "a9f04dc8035d22cd18d510853a372227db03b6bd4b5e02d7bc6f60c8ccc1399f",
+    "verification/width-dim-dependent-correction/accept.py": "c3ad24b7cf210c38a1fbc9e739f94cbfa8be28e170510f96f845201f15585e47",
+    "verification/width-dim-dependent-correction/physical.py": "4efb59da7f1d60082b20f72385861b66b2b49d349a6b0ce2e7c6b443935ec234",
+    "verification/width-dim-dependent-correction/registry-fragments.json": "96d1794c9bb4982820de97872b191cff76187e7ad643cc9fe8b9b2ca320d8170",
+    "verification/width-dim-dependent-correction/render_one.py": "ed957db904654e4762e15cd635d2f8b312d95d8ef25ce38d83a0c02424c055d1"
+  }
+}

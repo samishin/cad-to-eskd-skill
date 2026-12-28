@@ -66,10 +66,11 @@
       1676,
       4741,
       1448,
-      424,
+      943,
       171,
       357,
       167,
+      503,
       197,
       313
     ],
@@ -139,7 +140,9 @@
     "ear_table_cells": 35,
     "blind_floor_vectors": 4,
     "actual_letter_size_ratio": 2,
-    "casting_blank_not_inferred": true
+    "casting_blank_not_inferred": true,
+    "section_710_rear_samples": 503,
+    "B_B_full_cut": true
   },
   "mutations_rejected": [
     [
@@ -283,8 +286,20 @@
       "explicit requirement text"
     ],
     [
+      "b_section_only",
+      "('physical HLR vector', 3)"
+    ],
+    [
+      "old_cut_label_overlap",
+      "cut label clear of own arrow shaft"
+    ],
+    [
       "blind floor mask",
       "('blind floor raster masked', 0)"
+    ],
+    [
+      "B_B rear-only mask",
+      "raster HLR and section"
     ]
   ],
   "volume_deltas_mm3": {
@@ -314,7 +329,7 @@
   "STEP_same_except_FILE_NAME_time": true,
   "sha256": {
     "SPURV-0099.step": "cd15a9575fa59fdff883da43644cefdfa4f4153229d113656560e59b4371e2dc",
-    "SPURV-0099.pdf": "fe360ecb33b757482dc4e1af3df30e773aca8f179f27378b2880a5e0691a27ae",
+    "SPURV-0099.pdf": "bc565941f03284e3e7629722933f39d4356dd3ed042ba69a989cf6a432f433e2",
     "requirements.json": "9a715733a8a8b92b353890522a3b944f3a0a809b1712ae675b09e3504d463255"
   }
 }

@@ -1,0 +1,675 @@
+{
+  "id": "СПУРВ.0167",
+  "pdf_sha256": "0839ef2e45ce415a742db8cfca269a3d98f8d7dff387d1efa2e5c61a2f53668e",
+  "profile": "inclined_link_dual_nominal_vertical_rollers_assembly",
+  "evidence": {
+    "pdf_sha256": "0839ef2e45ce415a742db8cfca269a3d98f8d7dff387d1efa2e5c61a2f53668e",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "inclined_link_dual_nominal_vertical_rollers_assembly_fixed_nominal_01",
+    "evidence": {
+      "HLR_samples": [
+        1687,
+        2383,
+        1169,
+        1352
+      ],
+      "position_dots": 7,
+      "dimension_lines": 5,
+      "center_crosses": 3,
+      "section_hatching": true,
+      "physical_hatch_direction": [
+        {
+          "rect_mm": [
+            468,
+            58,
+            8,
+            12
+          ],
+          "pdf_slope": -1,
+          "aligned_ink_ratio": 0.8117206982543641,
+          "opposite_ratio": 0.051745635910224436
+        },
+        {
+          "rect_mm": [
+            479,
+            83,
+            3,
+            6
+          ],
+          "pdf_slope": 1,
+          "aligned_ink_ratio": 0.6915584415584416,
+          "opposite_ratio": 0.10714285714285714
+        },
+        {
+          "rect_mm": [
+            440,
+            99,
+            10,
+            8
+          ],
+          "pdf_slope": -1,
+          "aligned_ink_ratio": 1.0,
+          "opposite_ratio": 0.0
+        },
+        {
+          "rect_mm": [
+            485,
+            188,
+            9,
+            10
+          ],
+          "pdf_slope": -1,
+          "aligned_ink_ratio": 0.780547112462006,
+          "opposite_ratio": 0.10030395136778116
+        },
+        {
+          "rect_mm": [
+            478,
+            220,
+            4,
+            8
+          ],
+          "pdf_slope": 1,
+          "aligned_ink_ratio": 0.7408695652173913,
+          "opposite_ratio": 0.16869565217391305
+        },
+        {
+          "rect_mm": [
+            410,
+            238,
+            10,
+            8
+          ],
+          "pdf_slope": -1,
+          "aligned_ink_ratio": 1.0,
+          "opposite_ratio": 0.0
+        }
+      ],
+      "position_digit_heights_mm": [
+        4.983,
+        5.0,
+        5.0,
+        5.007,
+        5.0,
+        5.0,
+        5.0
+      ],
+      "trace_letter_heights_mm": [
+        7.014,
+        7.014,
+        6.977,
+        6.977,
+        7.014,
+        7.014,
+        6.977,
+        6.977
+      ],
+      "dimension_digit_heights_mm": {
+        "101*": [
+          3.488,
+          3.5,
+          3.488
+        ],
+        "41*": [
+          3.505,
+          3.488
+        ],
+        "86*": [
+          3.502,
+          3.5
+        ],
+        "⌀30*": [
+          3.5,
+          3.5
+        ],
+        "⌀38*": [
+          3.5,
+          3.502
+        ],
+        "⌀9*": [
+          3.5
+        ]
+      },
+      "separate_A4": true,
+      "seven_positions": true,
+      "seven_occurrences": true,
+      "form2": {
+        "form2_mm": [
+          185,
+          40
+        ],
+        "checked_graphs": [
+          "1",
+          "2",
+          "4",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "graph9": "unknown_blank_blocker",
+        "graph35": "not_inserted_without_authority",
+        "required_segments": 24,
+        "organization_verified": false,
+        "release_allowed": false
+      },
+      "geometry": {
+        "occurrences": {
+          "P1_LINK": {
+            "bbox_mm": [
+              -1.4210854715202004e-14,
+              100.00000000000001,
+              0.0,
+              86.0,
+              0.0,
+              10.0
+            ],
+            "volume_mm3": 33377.71261204849,
+            "analytic_volume_mm3": 33377.7126120486,
+            "cylinders": [
+              [
+                5.1,
+                18.0,
+                27.0,
+                0.0,
+                10.0,
+                320.44245066618004
+              ],
+              [
+                4.5,
+                50.0,
+                43.0,
+                0.0,
+                10.0,
+                282.7433388231001
+              ],
+              [
+                6.1,
+                82.0,
+                59.0,
+                0.0,
+                10.0,
+                383.27430373798
+              ]
+            ],
+            "position": 1,
+            "xcaf_address": [
+              "0:1:1:1",
+              "0:1:1:1:1"
+            ],
+            "definition_xcaf": "0:1:1:2"
+          },
+          "P2_ROLLER_S": {
+            "bbox_mm": [
+              3.0,
+              33.0,
+              12.0,
+              42.0,
+              16.0,
+              30.0
+            ],
+            "volume_mm3": 8660.554131857318,
+            "analytic_volume_mm3": 8660.554131857127,
+            "cylinders": [
+              [
+                15.0,
+                18.0,
+                27.0,
+                16.0,
+                30.0,
+                1319.4689145078
+              ],
+              [
+                5.3,
+                18.0,
+                27.0,
+                16.0,
+                30.0,
+                466.21234979275596
+              ]
+            ],
+            "position": 2,
+            "xcaf_address": [
+              "0:1:1:1",
+              "0:1:1:1:2"
+            ],
+            "definition_xcaf": "0:1:1:3"
+          },
+          "P3_ROLLER_L": {
+            "bbox_mm": [
+              63.0,
+              101.0,
+              40.0,
+              78.0,
+              19.0,
+              37.0
+            ],
+            "volume_mm3": 18169.652439449255,
+            "analytic_volume_mm3": 18169.652439448855,
+            "cylinders": [
+              [
+                19.0,
+                82.0,
+                59.0,
+                19.0,
+                37.0,
+                2148.8493750555594
+              ],
+              [
+                6.3,
+                82.0,
+                59.0,
+                19.0,
+                37.0,
+                712.5132138342119
+              ]
+            ],
+            "position": 3,
+            "xcaf_address": [
+              "0:1:1:1",
+              "0:1:1:1:3"
+            ],
+            "definition_xcaf": "0:1:1:4"
+          },
+          "P4_SPACER_S": {
+            "bbox_mm": [
+              10.0,
+              26.0,
+              19.0,
+              35.0,
+              10.0,
+              16.0
+            ],
+            "volume_mm3": 696.6795868600877,
+            "analytic_volume_mm3": 696.6795868600724,
+            "cylinders": [
+              [
+                8.0,
+                18.0,
+                27.0,
+                10.0,
+                16.0,
+                301.59289474464003
+              ],
+              [
+                5.2,
+                18.0,
+                27.0,
+                10.0,
+                16.0,
+                196.03538158401597
+              ]
+            ],
+            "position": 4,
+            "xcaf_address": [
+              "0:1:1:1",
+              "0:1:1:1:4"
+            ],
+            "definition_xcaf": "0:1:1:5"
+          },
+          "P5_SPACER_L": {
+            "bbox_mm": [
+              72.0,
+              92.0,
+              49.0,
+              69.0,
+              10.0,
+              19.0
+            ],
+            "volume_mm3": 1740.567993794927,
+            "analytic_volume_mm3": 1740.5679937948887,
+            "cylinders": [
+              [
+                10.0,
+                82.0,
+                59.0,
+                10.0,
+                19.0,
+                565.4866776462001
+              ],
+              [
+                6.2,
+                82.0,
+                59.0,
+                10.0,
+                19.0,
+                350.601740140644
+              ]
+            ],
+            "position": 5,
+            "xcaf_address": [
+              "0:1:1:1",
+              "0:1:1:1:5"
+            ],
+            "definition_xcaf": "0:1:1:6"
+          },
+          "P6_PIN_S": {
+            "bbox_mm": [
+              10.0,
+              26.0,
+              19.0,
+              35.0,
+              0.0,
+              34.0
+            ],
+            "volume_mm3": 3160.4422095113077,
+            "analytic_volume_mm3": 3160.442209511332,
+            "cylinders": [
+              [
+                8.0,
+                18.0,
+                27.0,
+                30.0,
+                34.0,
+                201.06192982976
+              ],
+              [
+                5.0,
+                18.0,
+                27.0,
+                0.0,
+                30.0,
+                942.4777960770001
+              ]
+            ],
+            "position": 6,
+            "xcaf_address": [
+              "0:1:1:1",
+              "0:1:1:1:6"
+            ],
+            "definition_xcaf": "0:1:1:7"
+          },
+          "P7_PIN_L": {
+            "bbox_mm": [
+              72.0,
+              92.0,
+              49.0,
+              69.0,
+              0.0,
+              41.0
+            ],
+            "volume_mm3": 5441.238476017472,
+            "analytic_volume_mm3": 5441.238476017522,
+            "cylinders": [
+              [
+                10.0,
+                82.0,
+                59.0,
+                37.0,
+                41.0,
+                251.32741228720002
+              ],
+              [
+                6.0,
+                82.0,
+                59.0,
+                0.0,
+                37.0,
+                1394.8671381939598
+              ]
+            ],
+            "position": 7,
+            "xcaf_address": [
+              "0:1:1:1",
+              "0:1:1:1:7"
+            ],
+            "definition_xcaf": "0:1:1:8"
+          }
+        },
+        "quantities": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 1
+        },
+        "pairwise_overlap_mm3": {
+          "P1_LINK P2_ROLLER_S": 0.0,
+          "P1_LINK P3_ROLLER_L": 0.0,
+          "P1_LINK P4_SPACER_S": 0.0,
+          "P1_LINK P5_SPACER_L": 0.0,
+          "P1_LINK P6_PIN_S": 0.0,
+          "P1_LINK P7_PIN_L": 0.0,
+          "P2_ROLLER_S P3_ROLLER_L": 0.0,
+          "P2_ROLLER_S P4_SPACER_S": 0.0,
+          "P2_ROLLER_S P5_SPACER_L": 0.0,
+          "P2_ROLLER_S P6_PIN_S": 0.0,
+          "P2_ROLLER_S P7_PIN_L": 0.0,
+          "P3_ROLLER_L P4_SPACER_S": 0.0,
+          "P3_ROLLER_L P5_SPACER_L": 0.0,
+          "P3_ROLLER_L P6_PIN_S": 0.0,
+          "P3_ROLLER_L P7_PIN_L": 0.0,
+          "P4_SPACER_S P5_SPACER_L": 0.0,
+          "P4_SPACER_S P6_PIN_S": 0.0,
+          "P4_SPACER_S P7_PIN_L": 0.0,
+          "P5_SPACER_L P6_PIN_S": 0.0,
+          "P5_SPACER_L P7_PIN_L": 0.0,
+          "P6_PIN_S P7_PIN_L": 0.0
+        },
+        "xcaf_addresses": {
+          "P1_LINK": {
+            "address": [
+              "0:1:1:1",
+              "0:1:1:1:1"
+            ],
+            "definition": "0:1:1:2",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "P2_ROLLER_S": {
+            "address": [
+              "0:1:1:1",
+              "0:1:1:1:2"
+            ],
+            "definition": "0:1:1:3",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                18.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                27.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                16.0
+              ]
+            ]
+          },
+          "P3_ROLLER_L": {
+            "address": [
+              "0:1:1:1",
+              "0:1:1:1:3"
+            ],
+            "definition": "0:1:1:4",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                82.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                59.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                19.0
+              ]
+            ]
+          },
+          "P4_SPACER_S": {
+            "address": [
+              "0:1:1:1",
+              "0:1:1:1:4"
+            ],
+            "definition": "0:1:1:5",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                18.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                27.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                10.0
+              ]
+            ]
+          },
+          "P5_SPACER_L": {
+            "address": [
+              "0:1:1:1",
+              "0:1:1:1:5"
+            ],
+            "definition": "0:1:1:6",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                82.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                59.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                10.0
+              ]
+            ]
+          },
+          "P6_PIN_S": {
+            "address": [
+              "0:1:1:1",
+              "0:1:1:1:6"
+            ],
+            "definition": "0:1:1:7",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                18.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                27.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "P7_PIN_L": {
+            "address": [
+              "0:1:1:1",
+              "0:1:1:1:7"
+            ],
+            "definition": "0:1:1:8",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                82.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                59.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          }
+        },
+        "inclined_outline_vertices": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            36.0
+          ],
+          [
+            100.0,
+            50.0
+          ],
+          [
+            100.0,
+            86.0
+          ]
+        ],
+        "actual_fits_unassigned": true
+      },
+      "linked_sha256": {
+        "specification.pdf": "8b1a089d9c312ae2ecc80bb764d598fc90aeacd8e28e0106315e0238538e9131",
+        "specification.csv": "1afaf2bc622699dce9510a1c0f78daf73d9d31e116a96971367f7832b49a2fb9"
+      }
+    }
+  },
+  "proof_sha256": "c3e0ec6d763135846f6401fa2f863bcd398807b3dfcb3ebbd1412f3e6470f356",
+  "render_log_sha256": "e3018ae748e8f4b5c474c14017aadd8457feb54c147d037fb84fc353d8df5188",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

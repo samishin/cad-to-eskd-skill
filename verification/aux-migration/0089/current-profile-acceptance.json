@@ -1,0 +1,211 @@
+{
+  "id": "СПУРВ.0089",
+  "pdf_sha256": "57706738a334f3838fcdff8275c859240a72e11d96ab963eec00154c24019636",
+  "profile": "adjustable_measurement_stop_assembly",
+  "evidence": {
+    "pdf_sha256": "57706738a334f3838fcdff8275c859240a72e11d96ab963eec00154c24019636",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "adjustable_measurement_stop_assembly_fixed_nominal_01",
+    "evidence": {
+      "HLR_samples": [
+        844,
+        2456,
+        1604,
+        1396
+      ],
+      "position_dots": 5,
+      "dimension_lines": 5,
+      "center_crosses": 4,
+      "section_hatching": true,
+      "separate_A4": true,
+      "four_positions": true,
+      "five_occurrences": true,
+      "form2": {
+        "form2_mm": [
+          185,
+          40
+        ],
+        "checked_graphs": [
+          "1",
+          "2",
+          "4",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "graph9": "unknown_blank_blocker",
+        "graph35": "not_inserted_without_authority",
+        "required_segments": 24,
+        "organization_verified": false,
+        "release_allowed": false
+      },
+      "geometry": {
+        "occurrences": {
+          "P1_GUIDE": {
+            "bbox_mm": [
+              0.0,
+              100.0,
+              0.0,
+              60.0,
+              0.0,
+              22.0
+            ],
+            "volume_mm3": 74903.58416389729,
+            "cylinders": [
+              [
+                3.25,
+                10.0,
+                30.0,
+                0.0,
+                8.0
+              ],
+              [
+                3.25,
+                90.0,
+                30.0,
+                0.0,
+                8.0
+              ],
+              [
+                3.0,
+                20.0,
+                5.0,
+                12.0,
+                22.0
+              ],
+              [
+                3.0,
+                20.0,
+                55.0,
+                12.0,
+                22.0
+              ]
+            ],
+            "position": 1
+          },
+          "P2_SLIDER": {
+            "bbox_mm": [
+              28.0,
+              72.0,
+              11.0,
+              49.0,
+              8.5,
+              32.0
+            ],
+            "volume_mm3": 22120.0,
+            "cylinders": [],
+            "position": 2
+          },
+          "P3_STOP": {
+            "bbox_mm": [
+              15.0,
+              25.0,
+              0.0,
+              60.0,
+              22.0,
+              28.0
+            ],
+            "volume_mm3": 3189.4566720288735,
+            "cylinders": [
+              [
+                3.3,
+                20.0,
+                5.0,
+                22.0,
+                28.0
+              ],
+              [
+                3.3,
+                20.0,
+                55.0,
+                22.0,
+                28.0
+              ]
+            ],
+            "position": 3
+          },
+          "P4_BOLT_L": {
+            "bbox_mm": [
+              15.0,
+              25.000000000000004,
+              -0.7735026918971935,
+              10.773502691897193,
+              14.0,
+              32.0
+            ],
+            "volume_mm3": 742.2508358661046,
+            "cylinders": [
+              [
+                3.0,
+                20.0,
+                5.0,
+                14.0,
+                28.0
+              ]
+            ],
+            "position": 4
+          },
+          "P4_BOLT_R": {
+            "bbox_mm": [
+              15.0,
+              25.000000000000004,
+              49.22649730810281,
+              60.77350269189719,
+              14.0,
+              32.0
+            ],
+            "volume_mm3": 742.2508358661047,
+            "cylinders": [
+              [
+                3.0,
+                20.0,
+                55.0,
+                14.0,
+                28.0
+              ]
+            ],
+            "position": 4
+          }
+        },
+        "quantities": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 2
+        },
+        "pairwise_overlap_mm3": {
+          "P1_GUIDE P2_SLIDER": 0.0,
+          "P1_GUIDE P3_STOP": 0.0,
+          "P1_GUIDE P4_BOLT_L": 0.0,
+          "P1_GUIDE P4_BOLT_R": 0.0,
+          "P2_SLIDER P3_STOP": 0.0,
+          "P2_SLIDER P4_BOLT_L": 0.0,
+          "P2_SLIDER P4_BOLT_R": 0.0,
+          "P3_STOP P4_BOLT_L": 0.0,
+          "P3_STOP P4_BOLT_R": 0.0,
+          "P4_BOLT_L P4_BOLT_R": 0.0
+        },
+        "nominal_clearances_mm": {
+          "left_side": 1.0,
+          "right_side": 1.0,
+          "bottom": 0.5,
+          "stop": 3.0,
+          "blind_bottom": 2.0
+        },
+        "repeated_bolts_equal_shape": true
+      },
+      "linked_sha256": {
+        "specification.pdf": "9a0ea85bb49e8c4ff9e865cf3ae6d8602f0415d125e236b86b01a175fb591ac9",
+        "specification.csv": "2776cd7449f4089270cfa18e22e560acf7c567ac9b3287f32e272c84f7a093a1"
+      }
+    }
+  },
+  "proof_sha256": "c5b7a335b774463d68a89315e21749b9eb9e3dc0e065baab02ec8bdd92d9cb2c",
+  "render_log_sha256": "1852201a0d82eee7938154e93f415164b7bc31932f1890cc559c46b661042b93",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

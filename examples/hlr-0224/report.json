@@ -1,356 +1,129 @@
 {
-  "status": "pass",
-  "geometry": {
-    "faces": 24,
-    "volume_mm3": 66414.30100873383,
-    "analytic_volume_mm3": 66414.30100873434,
-    "material_void_probes": 317,
-    "planes": 21,
-    "cylinders": 3,
-    "cut_planes": [
-      {
-        "section": "A",
-        "independent_parts": 1,
-        "areas_mm2": [
-          2322.0
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "80137cd7362adc3f5efea08951b806dcaca3b8eed8cb16b992b85472f493d644",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "open_bridge_frame_two_unequal_longitudinal_ribs_disconnected_full_sections_fixed_nominal_01",
+    "evidence": {
+      "form1_checked": true,
+      "vector_raster_samples": [
+        938,
+        2973,
+        694,
+        684,
+        679,
+        1079
+      ],
+      "full_cut_bridge_vector_raster_segments": 4,
+      "longitudinal_rib_conventional_root_lines": 2,
+      "hatch_required_probes": 9,
+      "hatch_forbidden_probes": 10,
+      "dimension_lines": 19,
+      "coordinate_table_cells": 18,
+      "roughness_symbol_addresses": 3,
+      "cut_trace_addresses": 8,
+      "manufacturing_release_allowed": false,
+      "paper_spacing": [
+        {
+          "id": "overall-L",
+          "against": "contour",
+          "centerline_gap_mm": 27,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "overall-W",
+          "against": "contour",
+          "centerline_gap_mm": 27,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "base-H",
+          "against": "contour",
+          "centerline_gap_mm": 22,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "far-rail",
+          "against": "contour",
+          "centerline_gap_mm": 20,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "near-rail",
+          "against": "contour",
+          "centerline_gap_mm": 20,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        }
+      ],
+      "geometry": {
+        "faces": 24,
+        "volume_mm3": 66414.30100873383,
+        "analytic_volume_mm3": 66414.30100873434,
+        "material_void_probes": 317,
+        "planes": 21,
+        "cylinders": 3,
+        "cut_planes": [
+          {
+            "section": "A",
+            "independent_parts": 1,
+            "areas_mm2": [
+              2322.0
+            ],
+            "retained_solids": 1
+          },
+          {
+            "section": "B",
+            "independent_parts": 2,
+            "areas_mm2": [
+              240.0,
+              263.9999999999914
+            ],
+            "retained_solids": 1
+          },
+          {
+            "section": "C",
+            "independent_parts": 1,
+            "areas_mm2": [
+              2052.0
+            ],
+            "retained_solids": 1
+          },
+          {
+            "section": "D",
+            "independent_parts": 3,
+            "areas_mm2": [
+              28.0,
+              28.0,
+              168.0
+            ],
+            "retained_solids": 1
+          }
         ],
-        "retained_solids": 1
-      },
-      {
-        "section": "B",
-        "independent_parts": 2,
-        "areas_mm2": [
-          240.0,
-          263.9999999999914
-        ],
-        "retained_solids": 1
-      },
-      {
-        "section": "C",
-        "independent_parts": 1,
-        "areas_mm2": [
-          2052.0
-        ],
-        "retained_solids": 1
-      },
-      {
-        "section": "D",
-        "independent_parts": 3,
-        "areas_mm2": [
-          28.0,
-          28.0,
-          168.0
-        ],
-        "retained_solids": 1
+        "actual_behind_bridge_segments": 4,
+        "longitudinal_rib_root_lines_conventional": 2
       }
-    ],
-    "actual_behind_bridge_segments": 4,
-    "longitudinal_rib_root_lines_conventional": 2
-  },
-  "pdf": {
-    "form1_checked": true,
-    "vector_raster_samples": [
-      938,
-      2973,
-      694,
-      684,
-      679,
-      1079
-    ],
-    "full_cut_bridge_vector_raster_segments": 4,
-    "longitudinal_rib_conventional_root_lines": 2,
-    "hatch_required_probes": 9,
-    "hatch_forbidden_probes": 10,
-    "dimension_lines": 19,
-    "coordinate_table_cells": 18,
-    "roughness_symbol_addresses": 3,
-    "cut_trace_addresses": 8,
-    "manufacturing_release_allowed": false,
-    "paper_spacing": [
-      {
-        "id": "overall-L",
-        "against": "contour",
-        "centerline_gap_mm": 27,
-        "minimum_mm": 10.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "overall-W",
-        "against": "contour",
-        "centerline_gap_mm": 27,
-        "minimum_mm": 10.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "base-H",
-        "against": "contour",
-        "centerline_gap_mm": 22,
-        "minimum_mm": 10.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "far-rail",
-        "against": "contour",
-        "centerline_gap_mm": 20,
-        "minimum_mm": 10.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "near-rail",
-        "against": "contour",
-        "centerline_gap_mm": 20,
-        "minimum_mm": 10.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      }
-    ]
-  },
-  "negatives": [
-    {
-      "case": "STEP:length",
-      "reason": "envelope"
-    },
-    {
-      "case": "STEP:width",
-      "reason": "envelope"
-    },
-    {
-      "case": "STEP:base_h",
-      "reason": "envelope"
-    },
-    {
-      "case": "STEP:left_bridge",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:right_bridge",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:near_rail",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:far_rail",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:r1_start",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:r1_rise",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:r1_fall",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:r1_end",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:r1_shift",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:r1_width",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:r1_height",
-      "reason": "envelope"
-    },
-    {
-      "case": "STEP:r2_start",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:r2_rise",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:r2_fall",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:r2_end",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:r2_shift",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:r2_width",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:r2_height",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:missing_r1",
-      "reason": "envelope"
-    },
-    {
-      "case": "STEP:missing_r2",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:hole1_d",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:hole1_x",
-      "reason": "true independently addressed hole cylinders"
-    },
-    {
-      "case": "STEP:hole1_y",
-      "reason": "true independently addressed hole cylinders"
-    },
-    {
-      "case": "STEP:hole2_d",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:hole2_x",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:hole2_y",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:cb_d",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:cb_depth",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "STEP:no_rear_bridge",
-      "reason": "plane bounds and analytical areas including both actual ribs and bridges"
-    },
-    {
-      "case": "PDF:long_hatched_A",
-      "reason": "('longitudinal rib or rear bridge incorrectly hatched', (662, 135))"
-    },
-    {
-      "case": "PDF:long_hatched_C",
-      "reason": "('longitudinal rib or rear bridge incorrectly hatched', (660, 320))"
-    },
-    {
-      "case": "PDF:unhatched_base_A",
-      "reason": "('required material hatch missing', (620, 166))"
-    },
-    {
-      "case": "PDF:missing_root_A",
-      "reason": "longitudinal rib conventional root border missing"
-    },
-    {
-      "case": "PDF:missing_root_C",
-      "reason": "longitudinal rib conventional root border missing"
-    },
-    {
-      "case": "PDF:unhatched_transverse_ribs",
-      "reason": "('required material hatch missing', (536, 411))"
-    },
-    {
-      "case": "PDF:section_only_B",
-      "reason": "full cut required (rear bridge missing, §7.10)"
-    },
-    {
-      "case": "PDF:section_only_D",
-      "reason": "full cut required (rear bridge missing, §7.10)"
-    },
-    {
-      "case": "PDF:hatch_bridge_B",
-      "reason": "('longitudinal rib or rear bridge incorrectly hatched', (466, 442))"
-    },
-    {
-      "case": "PDF:hatch_bridge_D",
-      "reason": "('longitudinal rib or rear bridge incorrectly hatched', (150, 543))"
-    },
-    {
-      "case": "PDF:wrong_section_label",
-      "reason": "('section label', 'А–А')"
-    },
-    {
-      "case": "PDF:reverse_A",
-      "reason": ""
-    },
-    {
-      "case": "PDF:wrong_length",
-      "reason": "('dimension text', '120±0,2', '121±0,2')"
-    },
-    {
-      "case": "PDF:wrong_bottom_ra",
-      "reason": "('Ra address', (155, 175))"
-    },
-    {
-      "case": "PDF:wrong_r1_end",
-      "reason": ""
-    },
-    {
-      "case": "PDF:wrong_r1_height",
-      "reason": "('dimension text', '18±0,1', '19±0,1')"
-    },
-    {
-      "case": "PDF:wrong_r2_end",
-      "reason": ""
-    },
-    {
-      "case": "PDF:wrong_r2_height",
-      "reason": "('dimension text', '12±0,1', '13±0,1')"
-    },
-    {
-      "case": "PDF:wrong_r1_width",
-      "reason": ""
-    },
-    {
-      "case": "PDF:wrong_r2_width",
-      "reason": ""
-    },
-    {
-      "case": "PDF:swap_hole_id",
-      "reason": ""
-    },
-    {
-      "case": "PDF:wrong_cb_ra",
-      "reason": "('Ra address', (281, 539))"
-    },
-    {
-      "case": "PDF:wrong_cb_depth",
-      "reason": "('hole table cell', 2, 5, '4±0,1')"
-    },
-    {
-      "case": "PDF:wrong_hole_ra",
-      "reason": "exact TT clauses"
-    },
-    {
-      "case": "PDF:missing_general",
-      "reason": ""
-    },
-    {
-      "case": "PDF:masked_rear_bridge",
-      "reason": "rear bridge raster occluded"
-    },
-    {
-      "case": "PDF:fake_bridge_material_edge",
-      "reason": "('extraneous thick contour in view/section', (472.500013563368, 443.0000054253472))"
     }
-  ],
-  "negative_count": 59,
+  },
+  "manufacturing_release_allowed": false,
   "exact_pdf_repeat": true,
-  "step_sha256": "1542f149f505fc0107ebf732e869afa87778fadc0c99fa73f81d7603b7d682b5",
-  "pdf_sha256": "0c711e9d0158387047699cdb7327093df2f86af527f8acba3fac0383a192993b",
-  "requirements_sha256": "3b15016a922de0a58c820e6d514bf274bd44ab2e21ec37589dd9355509935c13",
-  "manufacturing_release_allowed": false
+  "historical_profile_report": {
+    "sha256": "75c9643239fdfe959ca65cb409effa13a15777cd0cd1fa947e6e2f7473c44bcf",
+    "pdf_sha256": "0c711e9d0158387047699cdb7327093df2f86af527f8acba3fac0383a192993b",
+    "negative_cases_not_relabelled_current": true
+  },
+  "sha256": {
+    "SPURV-0224.step": "1542f149f505fc0107ebf732e869afa87778fadc0c99fa73f81d7603b7d682b5",
+    "SPURV-0224.pdf": "80137cd7362adc3f5efea08951b806dcaca3b8eed8cb16b992b85472f493d644",
+    "requirements.json": "3b15016a922de0a58c820e6d514bf274bd44ab2e21ec37589dd9355509935c13"
+  }
 }

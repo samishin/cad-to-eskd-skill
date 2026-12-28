@@ -1,0 +1,46 @@
+--- a/scripts/spurv.py
++++ b/scripts/spurv.py
+@@ -652,6 +652,13 @@
+                     write_json(stage/'report.json',report)
+         info=run(['pdfinfo',stage/'drawing.pdf'],30)
+         if not any(line.split()==['Pages:','1'] for line in info.splitlines()): raise ValueError('Требуется однолистовой PDF.')
++        # Forward gate for actual generator routes selecting auxiliary Form1.
++        # This is selected paper address/ink review, not applicability or release.
++        form1_aux_profiles={'flange','pocket','slotted_plate','conical_sleeve','polar_flange','bearing_cup','dovetail_guide','stepped_section','bent_section','arc_slot_plate','spherical_plate','dual_cone_shaft'}
++        if a.profile in form1_aux_profiles or getattr(a,'require_form1_aux',False):
++            from pdf_form1_aux_gate import review as verify_form1_aux
++            aux=verify_form1_aux(stage/'drawing.pdf',req['designation'],required=True)
++            write_json(stage/'form1-aux-review.json',aux)
+         if sha(step)!=before or sha(model)!=before:raise ValueError('Исходный STEP изменился при выполнении.')
+         shutil.copyfile(model,stage/'source.step');write_json(stage/'requirements.json',req)
+         files={p.name:sha(p) for p in stage.iterdir() if p.is_file()}
+@@ -781,6 +788,7 @@
+     s=sub.add_parser('roughness-review',help='Адресная область Ra и фактические знаки по подтверждённым поверхностям');s.add_argument('pdf',type=Path);s.add_argument('witnesses',type=Path)
+     s=sub.add_parser('spacing-review',help='Адресная проверка внешних размерных линий по бумажным мм');s.add_argument('pdf',type=Path);s.add_argument('witnesses',type=Path)
+     s=sub.add_parser('normcheck',help='Предварительный текстовый нормоконтроль PDF');s.add_argument('pdf',type=Path)
++    s=sub.add_parser('form1-aux-review',help='Физический адрес и видимые графы 19–26 формы 1; не полная проверка ЕСКД');s.add_argument('pdf',type=Path);s.add_argument('--designation',required=True,help='Полное подтверждённое обозначение документа включая СБ');s.add_argument('--diagnostic-only',action='store_true',help='При отсутствии вернуть NOT_OBSERVED, не допуск')
+     s=sub.add_parser('plan',help='Минимум среди явно проверенных кандидатов изображений');s.add_argument('witnesses',type=Path)
+     s=sub.add_parser('sketch-review',help='Ограниченный фото-эскиз: явные адресные наблюдения, не OCR');s.add_argument('image',type=Path);s.add_argument('observations',type=Path)
+     s=sub.add_parser('sketch-step',help='Номинальная пластина из отдельно подтверждённого эскиза');s.add_argument('image',type=Path);s.add_argument('observations',type=Path);s.add_argument('--confirmation',type=Path,required=True);s.add_argument('--step',type=Path,required=True);s.add_argument('--synthetic-fixture',action='store_true',help='Только собственная демонстрационная фикстура')
+@@ -790,8 +798,8 @@
+         s=sub.add_parser(name,help='Вопросы по требованиям' if name=='prepare' else 'Построить и проверить черновик')
+         s.add_argument('step',type=Path);s.add_argument('--profile',choices=PROFILES,required=True);s.add_argument('--requirements',type=Path);s.add_argument('--section-y',type=float)
+         deps(s)
+-        if name=='draw':s.add_argument('--out',type=Path,required=True);s.add_argument('--experimental-headless',action='store_true')
+-    s=sub.add_parser('demo',help='Проверочный запуск встроенного образца');s.add_argument('--profile',choices=PROFILES,default='flange');s.add_argument('--out',type=Path,required=True);s.add_argument('--experimental-headless',action='store_true');deps(s)
++        if name=='draw':s.add_argument('--out',type=Path,required=True);s.add_argument('--experimental-headless',action='store_true');s.add_argument('--require-form1-aux',action='store_true',help='Блокировать черновик без подтверждённых граф 19–26')
++    s=sub.add_parser('demo',help='Проверочный запуск встроенного образца');s.add_argument('--profile',choices=PROFILES,default='flange');s.add_argument('--out',type=Path,required=True);s.add_argument('--experimental-headless',action='store_true');s.add_argument('--require-form1-aux',action='store_true',help='Блокировать черновик без подтверждённых граф 19–26');deps(s)
+     s=sub.add_parser('verify',help='Проверить, не изменились ли файлы результата');s.add_argument('out',type=Path)
+     a=p.parse_args()
+     try:
+@@ -827,6 +835,10 @@
+             from pdf_dimension_spacing import verify as verify_spacing
+             result=verify_spacing(a.pdf,read_json(a.witnesses));emit(result)
+             return 0 if result['accepted'] else 2
++        if a.command=='form1-aux-review':
++            from pdf_form1_aux_gate import review
++            result=review(a.pdf,a.designation,required=not a.diagnostic_only);emit(result)
++            return 0 if result['status']=='CHECKED_SELECTED_GRAPH19_26' else 3
+         if a.command=='normcheck':
+             if not a.pdf.is_file() or a.pdf.suffix.lower()!='.pdf':raise ValueError('Нужен существующий PDF.')
+             from pdf_text_normcheck import inspect

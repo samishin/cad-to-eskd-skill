@@ -1,0 +1,312 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "actual_volumes_mm3": [
+      62391.50456136198,
+      29216.811678385722,
+      2347.5315642733867
+    ],
+    "analytic_volumes_mm3": [
+      62391.504561362024,
+      29216.811678385075,
+      2347.5315642738615
+    ],
+    "intersections_mm3": [
+      [
+        "P1_BASE",
+        "P2_POST",
+        0.0
+      ],
+      [
+        "P1_BASE",
+        "P3_GUSSET",
+        0.0
+      ],
+      [
+        "P2_POST",
+        "P3_GUSSET",
+        0.0
+      ]
+    ],
+    "ring_contact_probe_pairs": 72,
+    "open_contact_probe_pairs": 37,
+    "upper_nonweld_contact_probe_pairs": 21,
+    "real_nominal_seam_lengths_mm": [
+      113.09733552923255,
+      18
+    ],
+    "physical_bead_geometry": false
+  },
+  "pdf": {
+    "actual_CAD_contour_segments": [
+      193,
+      1489,
+      149
+    ],
+    "closed_sign_diameter_mm": 4,
+    "weld_half_arrows": 2,
+    "hatch_witnesses": [
+      [
+        354,
+        354
+      ],
+      [
+        306,
+        306
+      ],
+      [
+        284,
+        284
+      ]
+    ],
+    "hollow_bore_blank_samples": [
+      0,
+      644
+    ],
+    "auxiliary": {
+      "checked_cells": 7,
+      "upper_mm": [
+        127.99994506835935,
+        247.99994506835935
+      ],
+      "lower_mm": [
+        269.99994506835935,
+        414.99994506835935
+      ],
+      "gap_mm": 22,
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          594.000177001953,
+          419.99994506835935
+        ],
+        "bbox_mm": [
+          40.132256444295244,
+          8.387514252132839,
+          69.8636673397488,
+          13.587514464060463
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0265 СБ",
+        "glyphs": 13
+      },
+      "graphics_collision": false
+    },
+    "glyph": {
+      "pdf_sha256": "cb29b62ed633e8aff97a6fd9c6b5bcc1c17cc652b82ff99e28658ede769f0953",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 58,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    }
+  },
+  "specification": {
+    "form2_mm": [
+      185,
+      40
+    ],
+    "checked_graphs": [
+      "1",
+      "2",
+      "4",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "graph9": "unknown_blank_blocker",
+    "graph35": "not_inserted_without_authority",
+    "required_segments": 24,
+    "organization_verified": false,
+    "release_allowed": false,
+    "glyph": {
+      "pdf_sha256": "de34c7aea944a7b81c9714d7cc27453f1783c19b60a8ea3ae129e092825597c3",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 45,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    }
+  },
+  "mutations_rejected": [
+    [
+      "hole_d",
+      "independent three analytic volumes"
+    ],
+    [
+      "hole_shift",
+      "actual cylinder surface address/area"
+    ],
+    [
+      "post_height",
+      "actual envelope/assembly location"
+    ],
+    [
+      "post_outer",
+      "actual envelope/assembly location"
+    ],
+    [
+      "post_inner",
+      "independent three analytic volumes"
+    ],
+    [
+      "sole_shift",
+      "actual envelope/assembly location"
+    ],
+    [
+      "gus_width",
+      "actual envelope/assembly location"
+    ],
+    [
+      "trim_gap",
+      "actual envelope/assembly location"
+    ],
+    [
+      "mirror_gus",
+      "actual envelope/assembly location"
+    ],
+    [
+      "missing_gus",
+      "actual named assembly occurrence graph"
+    ],
+    [
+      "post_shift",
+      "actual envelope/assembly location"
+    ],
+    [
+      "post_lift",
+      "actual envelope/assembly location"
+    ],
+    [
+      "gus_y_shift",
+      "actual envelope/assembly location"
+    ],
+    [
+      "gus_lift",
+      "actual envelope/assembly location"
+    ],
+    [
+      "swapped_names",
+      "actual envelope/assembly location"
+    ],
+    [
+      "extra_bead",
+      "actual named assembly occurrence graph"
+    ],
+    [
+      "missing_hatch",
+      "('actual material hatch', 'P2_POST', 0, 306)"
+    ],
+    [
+      "reverse_cut",
+      ""
+    ],
+    [
+      "wrong_pos",
+      "('addressed text', '3', 257.5, 129.5)"
+    ],
+    [
+      "wrong_weld_address",
+      "('physical arrow', (104, 179), (21, 31), True)"
+    ],
+    [
+      "wrong_open_address",
+      "('physical arrow', (210, 313), (-76, 68), True)"
+    ],
+    [
+      "missing_circle",
+      "closed weld circle diameter 4 on shelf knee"
+    ],
+    [
+      "extra_circle",
+      "open weld actual edge, no closed symbol"
+    ],
+    [
+      "swap_closed",
+      "closed weld circle diameter 4 on shelf knee"
+    ],
+    [
+      "wrong_circle_size",
+      "closed weld circle diameter 4 on shelf knee"
+    ],
+    [
+      "wrong_side",
+      "('addressed text', 'ГОСТ 5264-80-Т1-', 32, 146.5)"
+    ],
+    [
+      "wrong_leg",
+      "('addressed text', '5', 71.01953650580512, 146.5)"
+    ],
+    [
+      "wrong_type",
+      "('addressed text', 'ГОСТ 5264-80-Т1-', 32, 146.5)"
+    ],
+    [
+      "double_arrow",
+      "weld must have one-sided arrow"
+    ],
+    [
+      "wrong_tt_open",
+      "('addressed text', '    косынки (на виде сверху), длина 18 мм.', 405, 290.0)"
+    ],
+    [
+      "wrong_tt_side",
+      "('addressed text', '4. Короткий шов — по ближней кромке подошвы', 405, 282.5)"
+    ],
+    [
+      "old_sole_extension",
+      "assembly coordinate extension starts at actual gusset foot edge"
+    ],
+    [
+      "wrong_quantity",
+      "('specification exact cell', '1', 178, 81.6)"
+    ],
+    [
+      "fake_bead",
+      "no fake weld bead as part"
+    ],
+    [
+      "form2_wrong_count",
+      "FORM2_FIELD_8: '2'"
+    ],
+    [
+      "form2_wrong_designation",
+      "FORM2_FIELD_2: 'СПУРВ.0265 СБ'"
+    ],
+    [
+      "form2_org_placeholder",
+      "FORM2_FIELD_9: 'Учебный образец'"
+    ]
+  ],
+  "same_text_multiset_rejected": [
+    "missing_hatch",
+    "reverse_cut",
+    "wrong_weld_address",
+    "wrong_open_address",
+    "missing_circle",
+    "extra_circle",
+    "swap_closed",
+    "wrong_circle_size",
+    "wrong_side",
+    "double_arrow",
+    "old_sole_extension"
+  ],
+  "sha256": {
+    "SPURV-0265.step": "433de0eeb69090566f1ce2135e476ebbe44b8d8ee074662e2436650e826d1d28",
+    "SPURV-0265.pdf": "cb29b62ed633e8aff97a6fd9c6b5bcc1c17cc652b82ff99e28658ede769f0953",
+    "specification.pdf": "de34c7aea944a7b81c9714d7cc27453f1783c19b60a8ea3ae129e092825597c3",
+    "requirements.json": "8d104587671d67c7bb82a7bc66964faebaa373ff5415bd0f9cb3af29167962fb",
+    "specification.csv": "2643977af547ea8ad2ebcf256c9f7f556cd61eaaa15d99d18c602b76409ce677",
+    "occurrences.csv": "6431f03467d3234b6d523f43a67416191175fa16b9c90a21310fbc1873e7b0a5"
+  }
+}

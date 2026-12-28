@@ -124,9 +124,11 @@ def check_pdf(path,s,geo):
         assert txt((203,284,232,295))=='Ra3,2','tooth flank Ra address'
         assert txt((294,141,321,152))=='Ra1,6','bore Ra address'
         assert txt((128,264,165,276))=='Б(10:1)','detail scale caption'
-        rows=[('Модульm,мм','2'),('Числозубьевz','44'),('Уголпрофиля','20°'),('Уголнаклоназуба','0°'),('Коэффициентвысотыголовки','1'),('Коэффициентрадиальногозазора','0,25'),('Коэффициентсмещенияx','0'),('Исходныйконтур','Учебный,см.ТТ'),('Степеньточности,сопряжение','Неназначены'),('УчебныйконтрольW5,мм','27,75...27,85'),('ЧислозубьевдляW','5'),('Делительныйдиаметрd,мм','88'),('Основнойдиаметрdb*,мм','82,693'),('Диаметрвпадинdf*,мм','83')]
-        for i,(l,r) in enumerate(rows):
-            y=45+i*10.4;assert txt((385.2,y+.2,497.8,y+10.2))==l and txt((498.2,y+.2,579.8,y+10.2))==r,('gear table row',i)
+        from gear_table_0081 import check as check_table
+        from field26 import check as check_field26
+        table=check_table(p);field26=check_field26(p,R['designation'])
+        from aux_locality import inspect as verify_aux
+        verify_aux(p,128)
         paths=p.get_drawings();thick=[];thin=[];arrows=[];circles=[]
         for dr in paths:
             w=(dr.get('width') or 0)/U
@@ -150,7 +152,6 @@ def check_pdf(path,s,geo):
         for y in (40,240):
             arrow_at((145,y),(1,0));assert exact((145,y-2.5),(145,y+2.5),thick),'section trace terminal'
         for y in (57,223):assert exact((278,y),(306,y),thick),'root line in axial section'
-        for j in (0,9,11,14):assert exact((385,45+j*10.4),(580,45+j*10.4),thick),'table part boundary'
         for l,r in [((119.4,174),(165,174)),((278,32),(306,32)),((278,253),(326,253))]:
             assert exact(l,r,thin);arrow_at(l,(-1,0));arrow_at(r,(1,0))
         for x,a,b in [(107,134,146),(262,48,232),(346,90,190),(363,120,160)]:
@@ -187,7 +188,7 @@ def check_pdf(path,s,geo):
             return sum(v<160 for v in z.samples)/len(z.samples)
         assert .03<fraction((281,62,303,82))<.2,'gear body hatch'
         assert all(fraction(box)<.015 for box in ((281,49,303,51),(281,53,303,56),(281,224,303,226.5),(281,229,303,231))),'axial teeth incorrectly hatched'
-        return {'three_conventional_radii':True,'three_thick_table_boundaries':True,'table_cells':28,'checked_dim_lines':7,'profile_section_detail_sample_counts':[len(q) for q in allpts],'tooth_hatching_excluded':True}
+        return {'three_conventional_radii':True,'three_thick_table_boundaries':True,'table_cells':51,'table':table,'field26':field26,'checked_dim_lines':7,'profile_section_detail_sample_counts':[len(q) for q in allpts],'tooth_hatching_excluded':True}
 def reject(fn,label):
     try:fn()
     except (AssertionError,ValueError) as e:return (label,str(e)[:240])
@@ -206,12 +207,41 @@ def main():
         # Alter only hub length with a real Boolean cut.
         p=tmp/'hub_short.step';m=s.cut(cq.Solid.makeBox(100,100,2,cq.Vector(-50,-50,23)));cq.exporters.export(m,str(p));deltas['hub_short']=m.Volume()-s.Volume()
         neg.append(reject(lambda:check_model(p),'hub_short'))
-        for label in ('wrong_teeth','wrong_alpha','pitch_continuous','hatched_tooth','wrong_trace','wrong_fit','wrong_ra','detail_wrong_scale','rough_general_unscaled','rough_bracket_oversized','rough_wrong_value'):
+        for label in ('wrong_teeth','wrong_alpha','wrong_span','invented_control','swap_symbol','pitch_continuous','hatched_tooth','wrong_trace','wrong_fit','wrong_ra','detail_wrong_scale','rough_general_unscaled','rough_bracket_oversized','rough_wrong_value'):
             p=tmp/(label+'.pdf');render(step,p,label);neg.append(reject(lambda:check_pdf(p,s,g),label))
         q=tmp/'masked.pdf'
         with fitz.open(str(pdf)) as d:
             d[0].draw_rect(fitz.Rect(*[v*U for v in (145,286,167,314)]),color=(1,1,1),fill=(1,1,1),overlay=True);d.save(str(q))
         neg.append(reject(lambda:check_pdf(q,s,g),'tooth flank masked'))
+        from field26 import check as verify26
+        for label in ('field26_empty','field26_mask','field26_wrong_angle','field26_wrong_name','table_mask'):
+            q=tmp/(label+'.pdf')
+            with fitz.open(str(pdf)) as d:
+                p=d[0]
+                if label=='table_mask':
+                    box=fitz.Rect(*[v*U for v in (555,128.4,588,136.6)])
+                    p.draw_rect(box,color=(1,1,1),fill=(1,1,1),overlay=True)
+                else:
+                    box=fitz.Rect(*[v*U for v in (40,6,70,17)])
+                    if label=='field26_mask':p.draw_rect(box,color=(1,1,1),fill=(1,1,1),overlay=True)
+                    elif label=='field26_empty':
+                        p.add_redact_annot(box,fill=False);p.apply_redactions(images=0,graphics=0,text=0)
+                    else:
+                        pass
+                d.save(str(q))
+            if label in ('field26_wrong_angle','field26_wrong_name'):
+                from pypdf import PdfReader,PdfWriter
+                from pypdf.generic import ContentStream,NumberObject,FloatObject,TextStringObject
+                rr=PdfReader(str(pdf));ww=PdfWriter(clone_from=rr);page=ww.pages[0];cc=ContentStream(page.get_contents(),ww);ops=cc.operations
+                assert ops[-9][1]==b'cm' and ops[-4][1]==b'Tj'
+                if label=='field26_wrong_angle':
+                    ops[-9]=([NumberObject(1),NumberObject(0),NumberObject(0),NumberObject(1),ops[-9][0][4],FloatObject(1155.0)],b'cm')
+                else:
+                    old=str(ops[-4][0][0]);ops[-4]=([TextStringObject(old[:-1]+'2')],b'Tj')
+                cc.operations=ops;page.replace_contents(cc);ww.write(str(q))
+            neg.append(reject(lambda:check_pdf(q,s,g),label))
+        repeat=tmp/'repeat.pdf';render(step,repeat);assert sha(repeat)==sha(pdf),'exact replay'
+
     result={'status':'educational_verified_only','manufacturing_release_allowed':False,'geometry':g,'pdf':e,'mutations_rejected':neg,'volume_deltas_mm3':deltas,'sha256':{p.name:sha(p) for p in (step,pdf,ROOT/'requirements.json')}}
     (ROOT/'report.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');print(json.dumps(result,ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

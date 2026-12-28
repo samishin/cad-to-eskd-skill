@@ -1,0 +1,446 @@
+{
+  "status": "pass",
+  "step_sha256": "a793b51f122101f3737ec3ed582352cb7b401a28c1ec4f4abb9d24f5d0ac0229",
+  "pdf_sha256": "3788491b8d4ebe1abc73f6efae05cad08b4ba733d42ccd2f9680ac9a6e5d7c75",
+  "geometry": {
+    "faces": 29,
+    "cylinder_addresses": [
+      [
+        13.0,
+        0.0,
+        0.0,
+        26.0,
+        34.0,
+        653.4512719467199
+      ],
+      [
+        10.0,
+        0.0,
+        0.0,
+        34.0,
+        55.0,
+        1319.4689145078
+      ],
+      [
+        11.0,
+        0.0,
+        0.0,
+        22.0,
+        26.0,
+        276.46015351592
+      ],
+      [
+        13.0,
+        0.0,
+        0.0,
+        16.0,
+        22.0,
+        490.08845396003994
+      ],
+      [
+        7.0,
+        0.0,
+        0.0,
+        56.0,
+        59.0,
+        131.94689145078
+      ],
+      [
+        18.0,
+        0.0,
+        0.0,
+        0.0,
+        16.0,
+        1809.5573684678407
+      ],
+      [
+        8.0,
+        0.0,
+        0.0,
+        59.0,
+        68.0,
+        452.38934211696
+      ]
+    ],
+    "chamfer": {
+      "reference_radius_mm": 10.0,
+      "angle_deg": 44.999999999974314,
+      "extent_x_mm": [
+        55.0,
+        56.0
+      ]
+    },
+    "hemisphere": {
+      "radius_mm": 8.0,
+      "center_mm": [
+        68.0,
+        0.0,
+        0.0
+      ],
+      "bbox_mm": [
+        68.0,
+        76.0,
+        -8.0,
+        8.0,
+        -8.0,
+        8.0
+      ],
+      "area_mm2": 402.12385965963347
+    },
+    "planar_face_count": 20,
+    "recess_union_volume_mm3": 685,
+    "analytic_volume_mm3": 34779.392268823976,
+    "adaptive_BRep_volume_mm3": 34779.39226882419,
+    "thread_geometry": "nominal cylindrical surface only",
+    "thread_pitch_mm_author_requirement": 1.5,
+    "thread_tolerance_class": null,
+    "helical_profile_measured": false
+  },
+  "pdf": {
+    "actual_HLR_segments": [
+      1169,
+      580,
+      549,
+      552
+    ],
+    "full_sections": 2,
+    "hatch_solid_ink": [
+      0.09027777777777778,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.08333333333333333
+    ],
+    "hatch_void_ink": [
+      0.0,
+      0.0
+    ],
+    "table_rows": 10,
+    "dimension_lines": 4,
+    "chamfer_dimension_paper_span_mm": 2,
+    "chamfer_glyph_clearance_mm": 1.2741671511530797,
+    "symbolic_thread_lines": 6,
+    "thread_boundary_segments": 6,
+    "symbolic_gap_mm": 1.2,
+    "thread_conditional_length_mm": 22,
+    "thread_cylindrical_length_mm": 21,
+    "cap_heights_mm": {
+      "А-А": [
+        [
+          7.013907403488539,
+          7.013907403488539
+        ]
+      ],
+      "Б-Б": [
+        [
+          6.9768213101455725,
+          6.9768213101455725
+        ]
+      ],
+      "76*": [
+        [
+          3.5000000592424634,
+          3.5000000592424634
+        ]
+      ],
+      "22*": [
+        [
+          3.5000000592424634,
+          3.5000000592424634
+        ]
+      ],
+      "M20×1,5": [
+        [
+          3.5000000592424634,
+          3.5000000592424634,
+          3.4884106550727862,
+          3.5000000592424634
+        ]
+      ],
+      "Сфера R8±0,1": [
+        [
+          3.5023179400763986,
+          3.5000000592424634,
+          3.4884106550727862
+        ]
+      ],
+      "1±0,1×45°±0,5°": [
+        [
+          3.4884106550727862,
+          3.5000000592424634,
+          3.4884106550727862,
+          3.5046358209103343,
+          3.5000000592424634,
+          3.5000000592424634,
+          3.5000000592424634
+        ]
+      ]
+    },
+    "general_roughness_not_assigned": true,
+    "release_allowed": false
+  },
+  "negatives": [
+    {
+      "case": "STEP head_dia",
+      "rejected": true,
+      "reason": "overall bounds"
+    },
+    {
+      "case": "STEP groove1_dia",
+      "rejected": true,
+      "reason": "independent volume"
+    },
+    {
+      "case": "STEP groove1_shift",
+      "rejected": true,
+      "reason": "actual cylinder radius, axis or axial extent"
+    },
+    {
+      "case": "STEP groove2_dia",
+      "rejected": true,
+      "reason": "independent volume"
+    },
+    {
+      "case": "STEP groove2_width",
+      "rejected": true,
+      "reason": "independent volume"
+    },
+    {
+      "case": "STEP thread_major",
+      "rejected": true,
+      "reason": "independent volume"
+    },
+    {
+      "case": "STEP thread_cyl_length",
+      "rejected": true,
+      "reason": "independent volume"
+    },
+    {
+      "case": "STEP thread_boundary",
+      "rejected": true,
+      "reason": "independent volume"
+    },
+    {
+      "case": "STEP sphere_radius",
+      "rejected": true,
+      "reason": "one valid body, full topology"
+    },
+    {
+      "case": "STEP sphere_center",
+      "rejected": true,
+      "reason": "overall bounds"
+    },
+    {
+      "case": "STEP recess_y_depth",
+      "rejected": true,
+      "reason": "independent volume"
+    },
+    {
+      "case": "STEP recess_z_depth",
+      "rejected": true,
+      "reason": "independent volume"
+    },
+    {
+      "case": "STEP recess_y_width",
+      "rejected": true,
+      "reason": "independent volume"
+    },
+    {
+      "case": "STEP recess_z_length",
+      "rejected": true,
+      "reason": "independent volume"
+    },
+    {
+      "case": "STEP recess_swap_depth",
+      "rejected": true,
+      "reason": "('planar address/area', (0, 3, 10, 10, -2.5, 2.5), (0, -1, 0), 15)"
+    },
+    {
+      "case": "PDF no_hatch",
+      "rejected": true,
+      "reason": "('actual material hatch', [0.0, 0.0, 0.0, 0.08333333333333333])"
+    },
+    {
+      "case": "PDF swap_cut",
+      "rejected": true,
+      "reason": "('native HLR contour', 'B', (0.0, -10.0), (0.0, -18.0))"
+    },
+    {
+      "case": "PDF small_label",
+      "rejected": true,
+      "reason": "('physical cap', 'А-А', [3.5069537017442696, 3.5069537017442696])"
+    },
+    {
+      "case": "PDF wrong_label",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'Б-Б', 'А-А')"
+    },
+    {
+      "case": "PDF wrong_length",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '76*', '75*')"
+    },
+    {
+      "case": "PDF wrong_thread_pitch",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'M20×1,5', 'M20×2')"
+    },
+    {
+      "case": "PDF wrong_thread_gap",
+      "rejected": true,
+      "reason": "thread thin line physical gap/extent"
+    },
+    {
+      "case": "PDF wrong_thread_extent",
+      "rejected": true,
+      "reason": "thread thin line physical gap/extent"
+    },
+    {
+      "case": "PDF missing_thread_line",
+      "rejected": true,
+      "reason": "thread thin line physical gap/extent"
+    },
+    {
+      "case": "PDF missing_thread_boundary",
+      "rejected": true,
+      "reason": "thread full-profile boundary"
+    },
+    {
+      "case": "PDF missing_axis",
+      "rejected": true,
+      "reason": "центр (310, 95): нет непрерывного штриха по оси (0, 1)"
+    },
+    {
+      "case": "PDF wrong_recess_label",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'П2', 'П1')"
+    },
+    {
+      "case": "PDF wrong_sphere_radius",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'СфераR8±0,1', 'СфераR9±0,1')"
+    },
+    {
+      "case": "PDF wrong_sphere_ra",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'Ra1,6', 'Ra3,2')"
+    },
+    {
+      "case": "PDF wrong_groove_ra",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'Ra3,2', 'Ra1,6')"
+    },
+    {
+      "case": "PDF wrong_chamfer",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '1±0,1×45°±0,5°', '2±0,1×45°±0,5°')"
+    },
+    {
+      "case": "PDF wrong_groove1",
+      "rejected": true,
+      "reason": "('table cell', 3, 2, '26')"
+    },
+    {
+      "case": "PDF wrong_groove2",
+      "rejected": true,
+      "reason": "('table cell', 6, 3, '14')"
+    },
+    {
+      "case": "PDF wrong_thread_length",
+      "rejected": true,
+      "reason": "('table cell', 5, 2, '56')"
+    },
+    {
+      "case": "PDF wrong_sphere_center",
+      "rejected": true,
+      "reason": "('table cell', 8, 1, '68')"
+    },
+    {
+      "case": "PDF wrong_recess_width",
+      "rejected": true,
+      "reason": "('table cell', 2, 2, '7')"
+    },
+    {
+      "case": "PDF wrong_recess_depth",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'ГлубинаП1:3мм;', 'ГлубинаП1:4мм;')"
+    },
+    {
+      "case": "PDF wrong_thread_field",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'Поледопуска,профильвитковнезаданы.', 'Поледопуска6g,профильвитковнезаданы.')"
+    },
+    {
+      "case": "PDF wrong_tt",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '4.Учебныеотклонения±0,1мм,углов±0,5°.', '4.Учебныеотклонения±0,2мм,углов±0,5°.')"
+    },
+    {
+      "case": "PDF unapproved_general_ra",
+      "rejected": true,
+      "reason": "unapproved general roughness"
+    },
+    {
+      "case": "PDF bad_local_scale",
+      "rejected": true,
+      "reason": "physical local roughness geometry and stroke"
+    },
+    {
+      "case": "PDF bad_local_stroke",
+      "rejected": true,
+      "reason": "physical local roughness geometry and stroke"
+    },
+    {
+      "case": "PDF chamfer_legacy_leader",
+      "rejected": true,
+      "reason": "chamfer first actual endpoint and thin witness"
+    },
+    {
+      "case": "PDF chamfer_wrong_span",
+      "rejected": true,
+      "reason": "chamfer second actual endpoint and thin witness"
+    },
+    {
+      "case": "PDF chamfer_wrong_witness",
+      "rejected": true,
+      "reason": "chamfer second actual endpoint and thin witness"
+    },
+    {
+      "case": "PDF chamfer_missing_witness",
+      "rejected": true,
+      "reason": "chamfer second actual endpoint and thin witness"
+    },
+    {
+      "case": "PDF chamfer_wrong_stroke",
+      "rejected": true,
+      "reason": "chamfer thin dimension continuation"
+    },
+    {
+      "case": "PDF chamfer_wrong_arrow",
+      "rejected": true,
+      "reason": "('arrow', (175, 187), (1.0, 0.0))"
+    },
+    {
+      "case": "PDF chamfer_missing_arrow",
+      "rejected": true,
+      "reason": "('arrow', (177, 187), (-1.0, 0.0))"
+    },
+    {
+      "case": "PDF chamfer_missing_number",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '1±0,1×45°±0,5°', '')"
+    },
+    {
+      "case": "PDF chamfer_wrong_text_position",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '1±0,1×45°±0,5°', '±0,5°')"
+    },
+    {
+      "case": "PDF chamfer_wrong_font",
+      "rejected": true,
+      "reason": "('physical cap', '1±0,1×45°±0,5°', [2.491721931799677, 2.5000000777524995, 2.491721931799677, 2.503311336133629, 2.5000000777524995, 2.5000000777524995, 2.5000000777524995])"
+    }
+  ],
+  "negative_count": 52,
+  "exact_repeat": true,
+  "manufacturing_release_allowed": false
+}

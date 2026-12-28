@@ -1,0 +1,482 @@
+{
+  "status": "pass",
+  "step_sha256": "b2c955919b1890cfeca3edf41ff952d6c9f958b3a28d32fc82f4552092383510",
+  "pdf_sha256": "38c6d00e94f5b33528b4765b1127691bab1290a7f9efb9fb5ad7edce801f5322",
+  "geometry": {
+    "faces": 39,
+    "actual_cylinders": [
+      [
+        20.0,
+        30.0,
+        8.0,
+        1,
+        0,
+        0,
+        20.0,
+        34.0,
+        879.6459430049201
+      ],
+      [
+        3.0,
+        11.0,
+        9.0,
+        0,
+        0,
+        1,
+        0.0,
+        8.0,
+        150.79644737232
+      ],
+      [
+        4.0,
+        100.0,
+        9.0,
+        0,
+        0,
+        1,
+        0.0,
+        8.0,
+        201.06192982976
+      ],
+      [
+        23.0,
+        30.0,
+        8.0,
+        1,
+        0,
+        0,
+        76.0,
+        94.0,
+        1300.619358585846
+      ],
+      [
+        14.0,
+        30.0,
+        8.0,
+        1,
+        0,
+        0,
+        76.0,
+        94.0,
+        791.681348704428
+      ],
+      [
+        12.0,
+        30.0,
+        8.0,
+        1,
+        0,
+        0,
+        20.0,
+        34.0,
+        527.787565802952
+      ],
+      [
+        3.0,
+        15.0,
+        54.0,
+        0,
+        0,
+        1,
+        0.0,
+        8.0,
+        150.79644737232
+      ],
+      [
+        4.0,
+        101.0,
+        50.0,
+        0,
+        0,
+        1,
+        0.0,
+        8.0,
+        100.53096491488
+      ],
+      [
+        2.0,
+        55.474794212168,
+        23.0,
+        1,
+        0,
+        0,
+        34.0,
+        76.0,
+        151.35850749524403
+      ]
+    ],
+    "actual_plane_count": 30,
+    "seat_samples": [
+      {
+        "section_x_mm": 27,
+        "inner_radius_mm": 12,
+        "outer_radius_mm": 20,
+        "samples": 5
+      },
+      {
+        "section_x_mm": 85,
+        "inner_radius_mm": 14,
+        "outer_radius_mm": 23,
+        "samples": 5
+      }
+    ],
+    "fillet_center_yz_mm": [
+      55.474794212167886,
+      23
+    ],
+    "fillet_area_removed_mm2": 1.4466375876826434,
+    "measured_wall_lean_deg": 13.240519915187205,
+    "analytic_volume_mm3": 51892.75330775268,
+    "adaptive_BRep_volume_mm3": 51892.75330775385
+  },
+  "pdf": {
+    "actual_HLR_segments": [
+      437,
+      1323
+    ],
+    "removed_sections": 2,
+    "full_cuts": 1,
+    "C_full_HLR_segments": 522,
+    "C_rear_segments": 478,
+    "C_rib_ink": 0.0,
+    "actual_section_segments": [
+      512,
+      592,
+      44
+    ],
+    "hatch_solid_ink": [
+      0.06944444444444445,
+      0.09027777777777778,
+      0.09722222222222222,
+      0.06944444444444445
+    ],
+    "hatch_void_ink": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "table_rows": 8,
+    "dimension_lines": 3,
+    "leader_count": 13,
+    "cap_heights_mm": {
+      "А-А": [
+        [
+          7.013907403488539,
+          7.013907403488539
+        ]
+      ],
+      "Б-Б": [
+        [
+          6.9768213101455725,
+          6.9768213101455725
+        ]
+      ],
+      "В-В": [
+        [
+          7.004635880152797,
+          7.004635880152797
+        ]
+      ],
+      "110±0,1": [
+        [
+          3.4884106550727862,
+          3.4884106550727862,
+          3.5000000592424634,
+          3.5000000592424634,
+          3.4884106550727862
+        ]
+      ],
+      "60±0,1": [
+        [
+          3.5000000592424634,
+          3.5000000592424634,
+          3.5000000592424634,
+          3.4884106550727862
+        ]
+      ],
+      "8±0,1": [
+        [
+          3.5023179400763986,
+          3.5000000592424634,
+          3.4884106550727862
+        ]
+      ],
+      "R20±0,1": [
+        [
+          3.5000000592424634,
+          3.5000000592424634,
+          3.5000000592424634,
+          3.4884106550727862
+        ]
+      ],
+      "R12±0,1": [
+        [
+          3.4884106550727862,
+          3.5000000592424634,
+          3.5000000592424634,
+          3.4884106550727862
+        ]
+      ],
+      "R23±0,1": [
+        [
+          3.5000000592424634,
+          3.5000000592424634,
+          3.5000000592424634,
+          3.4884106550727862
+        ]
+      ],
+      "R14±0,1": [
+        [
+          3.4884106550727862,
+          3.5046358209103343,
+          3.5000000592424634,
+          3.4884106550727862
+        ]
+      ],
+      "R2±0,1": [
+        [
+          3.5000000592424634,
+          3.5000000592424634,
+          3.4884106550727862
+        ]
+      ]
+    },
+    "general_roughness": {
+      "result": "pass",
+      "main_scale": 1.5,
+      "bracket_scale": 1,
+      "parameter": "Ra 6,3"
+    },
+    "release_allowed": false
+  },
+  "negatives": [
+    {
+      "case": "STEP seat1_shift",
+      "rejected": true,
+      "reason": "('independent volume', 51889.73198313567, 51892.75330775268)"
+    },
+    {
+      "case": "STEP seat2_axis",
+      "rejected": true,
+      "reason": "actual separated seat/fillet/hole/notch cylinder addresses and areas"
+    },
+    {
+      "case": "STEP seat1_radius",
+      "rejected": true,
+      "reason": "one valid body, full topology"
+    },
+    {
+      "case": "STEP seat2_radius",
+      "rejected": true,
+      "reason": "blank and arch bounds"
+    },
+    {
+      "case": "STEP seat2_length",
+      "rejected": true,
+      "reason": "('independent volume', 52154.290896165185, 51892.75330775268)"
+    },
+    {
+      "case": "STEP wall_lean",
+      "rejected": true,
+      "reason": "('independent volume', 51888.93897361006, 51892.75330775268)"
+    },
+    {
+      "case": "STEP wall_height",
+      "rejected": true,
+      "reason": "('independent volume', 52019.60201454951, 51892.75330775268)"
+    },
+    {
+      "case": "STEP wall_fillet",
+      "rejected": true,
+      "reason": "('independent volume', 51858.57649474483, 51892.75330775268)"
+    },
+    {
+      "case": "STEP rib_shift",
+      "rejected": true,
+      "reason": "('planar address/area', (44, 44, 54, 60, 8, 20), (-1, 0, 0), 36)"
+    },
+    {
+      "case": "STEP rib_height",
+      "rejected": true,
+      "reason": "('independent volume', 51898.753307753854, 51892.75330775268)"
+    },
+    {
+      "case": "STEP notch_shift",
+      "rejected": true,
+      "reason": "actual separated seat/fillet/hole/notch cylinder addresses and areas"
+    },
+    {
+      "case": "STEP notch_radius",
+      "rejected": true,
+      "reason": "('independent volume', 51786.53030248964, 51892.75330775268)"
+    },
+    {
+      "case": "STEP hole_shift",
+      "rejected": true,
+      "reason": "actual separated seat/fillet/hole/notch cylinder addresses and areas"
+    },
+    {
+      "case": "STEP hole_dia",
+      "rejected": true,
+      "reason": "('independent volume', 51851.53561213876, 51892.75330775268)"
+    },
+    {
+      "case": "PDF no_hatch",
+      "rejected": true,
+      "reason": "('actual material hatch', [0.0, 0.09027777777777778, 0.09722222222222222, 0.06944444444444445])"
+    },
+    {
+      "case": "PDF swap_seats",
+      "rejected": true,
+      "reason": "actual removed section contour ('B', (18.0, 8.0), (16.0, 8.0))"
+    },
+    {
+      "case": "PDF small_label",
+      "rejected": true,
+      "reason": "('physical cap', 'А-А', [3.5069537017442696, 3.5069537017442696])"
+    },
+    {
+      "case": "PDF wrong_label",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'Б-Б', 'А-А')"
+    },
+    {
+      "case": "PDF wrong_length",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '110±0,1', '109±0,1')"
+    },
+    {
+      "case": "PDF bad_cut",
+      "rejected": true,
+      "reason": "section mark"
+    },
+    {
+      "case": "PDF wrong_seat_radius",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'R14±0,1', 'R13±0,1')"
+    },
+    {
+      "case": "PDF wrong_seat_ra",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'Ra1,6', 'Ra3,2')"
+    },
+    {
+      "case": "PDF wrong_base_ra",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'Ra3,2', 'Ra6,3')"
+    },
+    {
+      "case": "PDF wrong_general_ra",
+      "rejected": true,
+      "reason": "roughness parameter text"
+    },
+    {
+      "case": "PDF rough_general_unscaled",
+      "rejected": true,
+      "reason": "roughness short leg"
+    },
+    {
+      "case": "PDF rough_bracket_oversized",
+      "rejected": true,
+      "reason": "roughness short leg"
+    },
+    {
+      "case": "PDF bad_local_scale",
+      "rejected": true,
+      "reason": "physical local roughness geometry and stroke"
+    },
+    {
+      "case": "PDF bad_local_stroke",
+      "rejected": true,
+      "reason": "physical local roughness geometry and stroke"
+    },
+    {
+      "case": "PDF missing_axis",
+      "rejected": true,
+      "reason": "центр (260, 232): нет непрерывного штриха по оси (1, 0)"
+    },
+    {
+      "case": "PDF wrong_hole_address",
+      "rejected": true,
+      "reason": "leader address"
+    },
+    {
+      "case": "PDF wrong_hole_label",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '2', '1')"
+    },
+    {
+      "case": "PDF wrong_fillet",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'R2±0,1', 'R3±0,1')"
+    },
+    {
+      "case": "PDF wrong_hole_xy",
+      "rejected": true,
+      "reason": "('table cell', 3, 1, '15')"
+    },
+    {
+      "case": "PDF wrong_hole_dia",
+      "rejected": true,
+      "reason": "('table cell', 2, 3, '8')"
+    },
+    {
+      "case": "PDF wrong_seat_station",
+      "rejected": true,
+      "reason": "('table cell', 2, 1, '76')"
+    },
+    {
+      "case": "PDF wrong_rib_station",
+      "rejected": true,
+      "reason": "('table cell', 4, 1, '44')"
+    },
+    {
+      "case": "PDF wrong_lean",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'НаклонотZ13,24°*.', 'НаклонотZ15,24°*.')"
+    },
+    {
+      "case": "PDF wrong_notch_coord",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'Отверстиясквозные.П:X=101,Y=50;', 'Отверстиясквозные.П:X=100,Y=50;')"
+    },
+    {
+      "case": "PDF wrong_base_width",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'Основание:двеполкишириной18мм;', 'Основание:двеполкишириной17мм;')"
+    },
+    {
+      "case": "PDF wrong_wall_coord",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'Y=52/58приZ=25.', 'Y=52/59приZ=25.')"
+    },
+    {
+      "case": "PDF wrong_rib_height",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'Ребро1:Zвершины20;ребро2:18.', 'Ребро1:Zвершины21;ребро2:18.')"
+    },
+    {
+      "case": "PDF wrong_tt",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', 'линейныхразмеров±0,1мм,углов±0,5°.', 'линейныхразмеров±0,2мм,углов±0,5°.')"
+    },
+    {
+      "case": "PDF removed_C",
+      "rejected": true,
+      "reason": "В-В actual full cut rear contour missing"
+    },
+    {
+      "case": "PDF rib_C_hatched",
+      "rejected": true,
+      "reason": "('В-В longitudinal rib wrongly hatched', 0.078125)"
+    },
+    {
+      "case": "PDF rib_C_no_boundary",
+      "rejected": true,
+      "reason": "В-В longitudinal rib boundary missing"
+    }
+  ],
+  "negative_count": 45,
+  "exact_repeat": true,
+  "manufacturing_release_allowed": false
+}

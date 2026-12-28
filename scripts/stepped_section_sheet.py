@@ -142,7 +142,7 @@ def draw(path,g,req,*,wrong_step=False,wrong_bore=False,wrong_table=False,swap_a
                    (349,"Учебный лист. Не для производства.")):
         s.text(408,y,line,3.8,False)
     form1(s,designation=req["designation"],name="Плита переходная",material=req["material"],
-          scale="2:1",page_format="А2",revision=req["revision"],auxiliary=False)
+          scale="2:1",page_format="А2",revision=req["revision"],auxiliary=True)
     s.finish()
 
 

@@ -1,79 +1,141 @@
 {
-  "status": "educational_verified_only",
-  "manufacturing_release_allowed": false,
-  "geometry": {
-    "faces": 23,
-    "outer_cylinder": [
-      [
-        22.0,
-        90.0,
-        0.0,
-        180.00000000001185,
-        90.0,
-        112.0,
-        -22.0,
-        22.0,
-        0.0,
-        24.0
-      ]
-    ],
-    "actual_bottom_vertices": [
-      [
-        0.0,
-        -18.0
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "32c423279e302aeda600522599a601592a1d1747180d986abde1e38b1c23e332",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "asymmetric_stepped_semicircular_cover_opposite_blind_bores_fixed_nominal_01",
+    "evidence": {
+      "true_HLR_samples": [
+        899,
+        1665,
+        1010,
+        871,
+        1143,
+        721,
+        720
       ],
-      [
-        30.0,
-        -18.0
-      ],
-      [
-        0.0,
-        20.0
-      ],
-      [
-        30.0,
-        -28.0
-      ],
-      [
-        72.0,
-        -28.0
-      ],
-      [
-        72.0,
-        -22.0
-      ],
-      [
-        90.0,
-        -22.0
-      ],
-      [
-        90.0,
-        22.0
-      ],
-      [
-        65.0,
-        22.0
-      ],
-      [
-        65.0,
-        30.0
-      ],
-      [
-        25.0,
-        30.0
-      ],
-      [
-        25.0,
-        20.0
-      ]
-    ],
-    "actual_bottom_arc": [
-      [
-        22.0,
-        90.0,
-        0.0,
-        69.11503837897544,
+      "leader_addresses": 17,
+      "shelf_slope_arc": 15,
+      "table_cells": 73,
+      "actual_heading_outline_heights_mm": [
         [
+          "А-А",
+          7.01390740348854
+        ],
+        [
+          "Б-Б",
+          6.9768213101455725
+        ],
+        [
+          "А",
+          7.01390740348854
+        ],
+        [
+          "А",
+          7.01390740348854
+        ],
+        [
+          "Б",
+          6.9768213101455725
+        ],
+        [
+          "Б",
+          6.9768213101455725
+        ],
+        [
+          "Г",
+          7.004635880152798
+        ],
+        [
+          "Г",
+          7.004635880152798
+        ]
+      ],
+      "dimension_cap_mm": 3.5,
+      "centre_crosses": 2,
+      "analytic_semicircle_paper_stations": 38,
+      "max_paper_curve_deviation_mm": 6.804612867914336e-05,
+      "roughness_witness": {
+        "result": "pass",
+        "main_scale": 1.5,
+        "bracket_scale": 1,
+        "parameter": "Ra 6,3"
+      },
+      "stamp": {
+        "format": "А2",
+        "page_mm": [
+          594.0,
+          420.0
+        ],
+        "frame_margins_mm": [
+          20,
+          5,
+          5,
+          5
+        ],
+        "form1_mm": [
+          185,
+          55
+        ],
+        "fields_checked": [
+          "1",
+          "2",
+          "3",
+          "5",
+          "6",
+          "8",
+          "10",
+          "35"
+        ],
+        "approval_checked": false,
+        "mass": {
+          "source": "calculated",
+          "display": "0,911",
+          "mass_kg": "0.911409564675300",
+          "approval_checked": false
+        }
+      },
+      "geometry": {
+        "faces": 23,
+        "outer_cylinder": [
+          [
+            22.0,
+            90.0,
+            0.0,
+            180.00000000001185,
+            90.0,
+            112.0,
+            -22.0,
+            22.0,
+            0.0,
+            24.0
+          ]
+        ],
+        "actual_bottom_vertices": [
+          [
+            0.0,
+            -18.0
+          ],
+          [
+            30.0,
+            -18.0
+          ],
+          [
+            0.0,
+            20.0
+          ],
+          [
+            30.0,
+            -28.0
+          ],
+          [
+            72.0,
+            -28.0
+          ],
+          [
+            72.0,
+            -22.0
+          ],
           [
             90.0,
             -22.0
@@ -81,520 +143,246 @@
           [
             90.0,
             22.0
+          ],
+          [
+            65.0,
+            22.0
+          ],
+          [
+            65.0,
+            30.0
+          ],
+          [
+            25.0,
+            30.0
+          ],
+          [
+            25.0,
+            20.0
           ]
-        ]
-      ]
-    ],
-    "actual_straight_edges": [
-      [
-        [
-          0.0,
-          -18.0
         ],
-        [
-          30.0,
-          -18.0
-        ]
-      ],
-      [
-        [
-          0.0,
-          -18.0
+        "actual_bottom_arc": [
+          [
+            22.0,
+            90.0,
+            0.0,
+            69.11503837897544,
+            [
+              [
+                90.0,
+                -22.0
+              ],
+              [
+                90.0,
+                22.0
+              ]
+            ]
+          ]
         ],
-        [
-          0.0,
-          20.0
-        ]
-      ],
-      [
-        [
-          30.0,
-          -28.0
+        "actual_straight_edges": [
+          [
+            [
+              0.0,
+              -18.0
+            ],
+            [
+              30.0,
+              -18.0
+            ]
+          ],
+          [
+            [
+              0.0,
+              -18.0
+            ],
+            [
+              0.0,
+              20.0
+            ]
+          ],
+          [
+            [
+              30.0,
+              -28.0
+            ],
+            [
+              30.0,
+              -18.0
+            ]
+          ],
+          [
+            [
+              30.0,
+              -28.0
+            ],
+            [
+              72.0,
+              -28.0
+            ]
+          ],
+          [
+            [
+              72.0,
+              -28.0
+            ],
+            [
+              72.0,
+              -22.0
+            ]
+          ],
+          [
+            [
+              72.0,
+              -22.0
+            ],
+            [
+              90.0,
+              -22.0
+            ]
+          ],
+          [
+            [
+              65.0,
+              22.0
+            ],
+            [
+              90.0,
+              22.0
+            ]
+          ],
+          [
+            [
+              65.0,
+              22.0
+            ],
+            [
+              65.0,
+              30.0
+            ]
+          ],
+          [
+            [
+              25.0,
+              30.0
+            ],
+            [
+              65.0,
+              30.0
+            ]
+          ],
+          [
+            [
+              25.0,
+              20.0
+            ],
+            [
+              25.0,
+              30.0
+            ]
+          ],
+          [
+            [
+              0.0,
+              20.0
+            ],
+            [
+              25.0,
+              20.0
+            ]
+          ]
         ],
-        [
-          30.0,
-          -18.0
-        ]
-      ],
-      [
-        [
-          30.0,
-          -28.0
+        "bores": [
+          [
+            9.0,
+            77.0,
+            9.0,
+            0.0,
+            5.0,
+            282.7433388230627
+          ],
+          [
+            11.0,
+            43.0,
+            -6.0,
+            20.0,
+            24.0,
+            276.4601535158836
+          ],
+          [
+            6.0,
+            77.0,
+            9.0,
+            5.0,
+            13.0,
+            301.5928947446003
+          ],
+          [
+            7.0,
+            43.0,
+            -6.0,
+            12.0,
+            20.0,
+            351.85837720203364
+          ]
         ],
-        [
-          72.0,
-          -28.0
-        ]
-      ],
-      [
-        [
-          72.0,
-          -28.0
+        "shelf": [
+          [
+            90.0,
+            111.99999999999733,
+            -22.0,
+            22.0,
+            18.105117766504684,
+            24.0,
+            -0.25881904510298503,
+            0.0,
+            -0.965925826288944,
+            90.0,
+            -50.0,
+            24.0,
+            787.0846823607075
+          ]
         ],
-        [
-          72.0,
-          -22.0
-        ]
-      ],
-      [
-        [
-          72.0,
-          -22.0
+        "volume_mm3": 116103.12925793289,
+        "independent_formula_mm3": 116103.12925789607,
+        "default_volume_mm3": 116103.12925774862,
+        "occt_relative_error_estimate": 3.4434585370787746e-16,
+        "section_loops": [
+          1,
+          1
         ],
-        [
-          90.0,
-          -22.0
-        ]
-      ],
-      [
-        [
-          65.0,
-          22.0
-        ],
-        [
-          90.0,
-          22.0
-        ]
-      ],
-      [
-        [
-          65.0,
-          22.0
-        ],
-        [
-          65.0,
-          30.0
-        ]
-      ],
-      [
-        [
-          25.0,
-          30.0
-        ],
-        [
-          65.0,
-          30.0
-        ]
-      ],
-      [
-        [
-          25.0,
-          20.0
-        ],
-        [
-          25.0,
-          30.0
-        ]
-      ],
-      [
-        [
-          0.0,
-          20.0
-        ],
-        [
-          25.0,
-          20.0
-        ]
-      ]
-    ],
-    "bores": [
-      [
-        9.0,
-        77.0,
-        9.0,
-        0.0,
-        5.0,
-        282.7433388230627
-      ],
-      [
-        11.0,
-        43.0,
-        -6.0,
-        20.0,
-        24.0,
-        276.4601535158836
-      ],
-      [
-        6.0,
-        77.0,
-        9.0,
-        5.0,
-        13.0,
-        301.5928947446003
-      ],
-      [
-        7.0,
-        43.0,
-        -6.0,
-        12.0,
-        20.0,
-        351.85837720203364
-      ]
-    ],
-    "shelf": [
-      [
-        90.0,
-        111.99999999999733,
-        -22.0,
-        22.0,
-        18.105117766504684,
-        24.0,
-        -0.25881904510298503,
-        0.0,
-        -0.965925826288944,
-        90.0,
-        -50.0,
-        24.0,
-        787.0846823607075
-      ]
-    ],
-    "volume_mm3": 116103.12925793289,
-    "independent_formula_mm3": 116103.12925789607,
-    "default_volume_mm3": 116103.12925774862,
-    "occt_relative_error_estimate": 3.4434585370787746e-16,
-    "section_loops": [
-      1,
-      1
-    ],
-    "analytic_plan_arc_top": {
-      "actual_radius": 22.0,
-      "actual_center": [
-        90.0,
-        0.0
-      ],
-      "raw_HLR_max_radial_deviation_mm": 0.13833021646758326,
-      "raw_HLR_points": 346,
-      "analytic_points": 361
-    },
-    "analytic_plan_arc_bottom": {
-      "actual_radius": 22.0,
-      "actual_center": [
-        90.0,
-        -0.0
-      ],
-      "raw_HLR_max_radial_deviation_mm": 1.0658141036401503e-14,
-      "raw_HLR_points": 347,
-      "analytic_points": 361
-    }
-  },
-  "pdf": {
-    "true_HLR_samples": [
-      899,
-      1665,
-      1010,
-      871,
-      1143,
-      721,
-      720
-    ],
-    "leader_addresses": 17,
-    "shelf_slope_arc": 15,
-    "table_cells": 73,
-    "actual_heading_outline_heights_mm": [
-      [
-        "А-А",
-        7.01390740348854
-      ],
-      [
-        "Б-Б",
-        6.9768213101455725
-      ],
-      [
-        "А",
-        7.01390740348854
-      ],
-      [
-        "А",
-        7.01390740348854
-      ],
-      [
-        "Б",
-        6.9768213101455725
-      ],
-      [
-        "Б",
-        6.9768213101455725
-      ],
-      [
-        "Г",
-        7.004635880152798
-      ],
-      [
-        "Г",
-        7.004635880152798
-      ]
-    ],
-    "dimension_cap_mm": 3.5,
-    "centre_crosses": 2,
-    "analytic_semicircle_paper_stations": 38,
-    "max_paper_curve_deviation_mm": 6.804612867914336e-05,
-    "roughness_witness": {
-      "result": "pass",
-      "main_scale": 1.5,
-      "bracket_scale": 1,
-      "parameter": "Ra 6,3"
-    },
-    "stamp": {
-      "format": "А2",
-      "page_mm": [
-        594.0,
-        420.0
-      ],
-      "frame_margins_mm": [
-        20,
-        5,
-        5,
-        5
-      ],
-      "form1_mm": [
-        185,
-        55
-      ],
-      "fields_checked": [
-        "1",
-        "2",
-        "3",
-        "5",
-        "6",
-        "8",
-        "10",
-        "35"
-      ],
-      "approval_checked": false,
-      "mass": {
-        "source": "calculated",
-        "display": "0,911",
-        "mass_kg": "0.911409564675300",
-        "approval_checked": false
+        "analytic_plan_arc_top": {
+          "actual_radius": 22.0,
+          "actual_center": [
+            90.0,
+            0.0
+          ],
+          "raw_HLR_max_radial_deviation_mm": 0.13833021646758326,
+          "raw_HLR_points": 346,
+          "analytic_points": 361
+        },
+        "analytic_plan_arc_bottom": {
+          "actual_radius": 22.0,
+          "actual_center": [
+            90.0,
+            -0.0
+          ],
+          "raw_HLR_max_radial_deviation_mm": 1.0658141036401503e-14,
+          "raw_HLR_points": 347,
+          "analytic_points": 361
+        }
       }
     }
   },
-  "mutations_rejected": [
-    [
-      "STEP:thickness",
-      "extents"
-    ],
-    [
-      "STEP:shelf_start_x",
-      "actual local planar shelf slope and start"
-    ],
-    [
-      "STEP:shelf_slope",
-      "actual local planar shelf slope and start"
-    ],
-    [
-      "STEP:arc_r",
-      "extents"
-    ],
-    [
-      "STEP:lower_step_x",
-      "actual 12 planar contour vertices"
-    ],
-    [
-      "STEP:lower_step_y",
-      "extents"
-    ],
-    [
-      "STEP:upper_step_x",
-      "actual 12 planar contour vertices"
-    ],
-    [
-      "STEP:upper_step_y",
-      "extents"
-    ],
-    [
-      "STEP:top_x",
-      "opposite actual entrance and cylindrical stages"
-    ],
-    [
-      "STEP:top_y",
-      "opposite actual entrance and cylindrical stages"
-    ],
-    [
-      "STEP:top_diameter",
-      "opposite actual entrance and cylindrical stages"
-    ],
-    [
-      "STEP:top_depth",
-      "opposite actual entrance and cylindrical stages"
-    ],
-    [
-      "STEP:top_counterbore_diameter",
-      "opposite actual entrance and cylindrical stages"
-    ],
-    [
-      "STEP:top_counterbore_depth",
-      "opposite actual entrance and cylindrical stages"
-    ],
-    [
-      "STEP:bottom_x",
-      "opposite actual entrance and cylindrical stages"
-    ],
-    [
-      "STEP:bottom_y",
-      "opposite actual entrance and cylindrical stages"
-    ],
-    [
-      "STEP:bottom_diameter",
-      "opposite actual entrance and cylindrical stages"
-    ],
-    [
-      "STEP:bottom_depth",
-      "opposite actual entrance and cylindrical stages"
-    ],
-    [
-      "STEP:bottom_counterbore_diameter",
-      "opposite actual entrance and cylindrical stages"
-    ],
-    [
-      "STEP:bottom_counterbore_depth",
-      "opposite actual entrance and cylindrical stages"
-    ],
-    [
-      "STEP:swap_entries",
-      "opposite actual entrance and cylindrical stages"
-    ],
-    [
-      "PDF:small_A",
-      "('physical nominal size', 'А-А', 5.000000651615361, 7)"
-    ],
-    [
-      "PDF:wrong_B",
-      "('text address', 'Б-Б', 442, 168, [])"
-    ],
-    [
-      "PDF:thickness",
-      "('text address', '24±0,1', 27, 81, [])"
-    ],
-    [
-      "PDF:slope",
-      "('text address', '15°±0,5°', 255, 53, [])"
-    ],
-    [
-      "PDF:swap_vertices",
-      "('text address', 'К3', 91.5, 266, [])"
-    ],
-    [
-      "PDF:radius",
-      "('text address', 'R22±0,2', 287.24737773668835, 162.14716819943456, [])"
-    ],
-    [
-      "PDF:reverse_cut",
-      "('text address', 'А', 37, 231, [])"
-    ],
-    [
-      "PDF:swap_top",
-      "('text address', '1', 173.5, 193, [])"
-    ],
-    [
-      "PDF:swap_bottom",
-      "('text address', '2', 157.5, 377, [])"
-    ],
-    [
-      "PDF:top_depth",
-      "('text address', '12±0,1', 406, 69, [])"
-    ],
-    [
-      "PDF:top_cb_depth",
-      "('text address', '4±0,1', 446, 48, [])"
-    ],
-    [
-      "PDF:bottom_depth",
-      "('text address', '13±0,1', 476, 222, [])"
-    ],
-    [
-      "PDF:bottom_cb_depth",
-      "('text address', '5±0,1', 515, 238, [])"
-    ],
-    [
-      "PDF:top_ra",
-      "('text address', 'Ra 1,6', 380, 43, [])"
-    ],
-    [
-      "PDF:bottom_ra",
-      "('text address', 'Ra 3,2', 454, 256, [])"
-    ],
-    [
-      "PDF:general_unscaled",
-      "roughness short leg"
-    ],
-    [
-      "PDF:bracket_oversized",
-      "roughness short leg"
-    ],
-    [
-      "PDF:top_d",
-      "('text address', '⌀14', 195, 292, [])"
-    ],
-    [
-      "PDF:top_D",
-      "('text address', '⌀22', 256, 292, [])"
-    ],
-    [
-      "PDF:bottom_x",
-      "('text address', '77', 91, 301, [])"
-    ],
-    [
-      "PDF:bottom_d",
-      "('text address', '⌀12', 195, 301, [])"
-    ],
-    [
-      "PDF:bottom_D",
-      "('text address', '⌀18', 256, 301, [])"
-    ],
-    [
-      "PDF:vertex_table",
-      "('text address', '72', 256, 347, [])"
-    ],
-    [
-      "PDF:omit_hatch",
-      "('material hatch missing', 350, 205)"
-    ],
-    [
-      "PDF:masked_table",
-      "missing visible label"
-    ],
-    [
-      "PDF:fake_org",
-      "graph9 empty"
-    ],
-    [
-      "PDF:fake_divider",
-      "graph9 extra divider"
-    ],
-    [
-      "PDF:masked_arc",
-      "real arc raster/vector"
-    ]
-  ],
-  "volume_deltas_mm3": {
-    "thickness": 5122.265422157943,
-    "shelf_start_x": 383.86173573724227,
-    "shelf_slope": -268.198196786223,
-    "arc_r": 1941.1168173729238,
-    "lower_step_x": -479.9999999970605,
-    "lower_step_y": 1008.0000000024447,
-    "upper_step_x": 384.00000000292493,
-    "upper_step_y": 960.0000000024302,
-    "top_x": 2.939486876130104e-09,
-    "top_y": 2.444721758365631e-09,
-    "top_diameter": -182.21237390582974,
-    "top_depth": -153.93804002349498,
-    "top_counterbore_diameter": -141.3716694091563,
-    "top_counterbore_depth": -226.19467105604417,
-    "bottom_x": 2.939486876130104e-09,
-    "bottom_y": 2.444721758365631e-09,
-    "bottom_diameter": -157.07963267697778,
-    "bottom_depth": -113.097335526807,
-    "bottom_counterbore_diameter": -145.29866022602073,
-    "bottom_counterbore_depth": -141.371669409069,
-    "swap_entries": 3.1868694350123405e-09
+  "manufacturing_release_allowed": false,
+  "exact_pdf_repeat": true,
+  "historical_profile_report": {
+    "sha256": "1a87f230f3496a7d04cc5117c516ff7ced2bb31fed5051031c4381e8ab57ee0d",
+    "pdf_sha256": "2c50fee4b43a7b40209fddae6bd3880819edfb08e11bcb69a9b20e6967d868ea",
+    "negative_cases_not_relabelled_current": true
   },
-  "pdf_byte_identical": true,
-  "step_semantically_rechecked": true,
   "sha256": {
     "SPURV-0164.step": "1db9aa2865809118202abdc7453d45019fd4637d8f291cdb665d8e84cc8fd392",
-    "SPURV-0164.pdf": "2c50fee4b43a7b40209fddae6bd3880819edfb08e11bcb69a9b20e6967d868ea",
+    "SPURV-0164.pdf": "32c423279e302aeda600522599a601592a1d1747180d986abde1e38b1c23e332",
     "requirements.json": "d75e3f8d1466fd63fa5f1ef25e8194be08e698e1fe9eca87486d686413415333"
   }
 }

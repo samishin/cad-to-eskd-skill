@@ -1,0 +1,120 @@
+{
+  "id": "СПУРВ.0076",
+  "pdf_sha256": "eb6849170249bfe5f16a2ee0194e89f8f2768f8817255234e1850ed2475dcb72",
+  "profile": "cast_dual_rib_bearing_housing",
+  "evidence": {
+    "pdf_sha256": "eb6849170249bfe5f16a2ee0194e89f8f2768f8817255234e1850ed2475dcb72",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "cast_dual_rib_bearing_housing_fixed_nominal_01",
+    "evidence": {
+      "full_HLR_sample_counts": [
+        1830,
+        2594,
+        1529,
+        1316,
+        1299
+      ],
+      "table_cells": 15,
+      "checked_crosses": 6,
+      "checked_dim_lines": 6,
+      "hatch_raster_dark_fraction": {
+        "long_rib1": 0.0,
+        "long_rib2": 0.0,
+        "trans_rib1": 0.08078947368421052,
+        "trans_rib2": 0.08534883720930232,
+        "base": 0.08045863722977857,
+        "bore_void": 0.0
+      },
+      "geometry": {
+        "faces": 28,
+        "cylinders": [
+          [
+            20.0,
+            0.0,
+            42.0,
+            23.0,
+            77.0
+          ],
+          [
+            14.0,
+            0.0,
+            42.0,
+            22.0,
+            32.0
+          ],
+          [
+            15.0,
+            0.0,
+            42.0,
+            70.0,
+            78.0
+          ],
+          [
+            10.0,
+            0.0,
+            42.0,
+            32.0,
+            70.0
+          ]
+        ],
+        "mounts": [
+          [
+            4.0,
+            12.0,
+            -22.0,
+            0.0,
+            12.0
+          ],
+          [
+            4.0,
+            88.0,
+            -22.0,
+            0.0,
+            12.0
+          ],
+          [
+            4.0,
+            12.0,
+            22.0,
+            0.0,
+            12.0
+          ],
+          [
+            4.0,
+            88.0,
+            22.0,
+            0.0,
+            12.0
+          ]
+        ],
+        "cones": [
+          [
+            44.999999999974314,
+            2.999999999982066,
+            0.0,
+            42.0,
+            22.0,
+            23.0
+          ],
+          [
+            44.999999999974314,
+            97.00000000001704,
+            0.0,
+            42.0,
+            77.0,
+            78.00000000000018
+          ]
+        ],
+        "rib_widths_mm": [
+          8,
+          10
+        ],
+        "volume_mm3": 127267.06505392639
+      }
+    }
+  },
+  "proof_sha256": "3981b75e7ade3807b28cfb40e2aa9ee3ee199dce9bacec868cbbf3f0f25437d9",
+  "render_log_sha256": "b52d2f1ce7b184462cd1a934cc4aa6b8e682f8eb30ed1d3b660e5e069617de62",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

@@ -1,0 +1,73 @@
+{
+  "id": "СПУРВ.0029",
+  "pdf_sha256": "1f23f65a55d4385eff58378b385ec42180f5c4ce3f99cbe2df50f741d1a9ce73",
+  "evidence": {
+    "pdf_sha256": "1f23f65a55d4385eff58378b385ec42180f5c4ce3f99cbe2df50f741d1a9ce73",
+    "checked_section_walls": 2,
+    "normalized_shift_mm": 6.0,
+    "audit": "reopened_inclined_window_and_section",
+    "cad": {
+      "sections_mm": [
+        [
+          -6.0,
+          0.0,
+          -6.0,
+          6.0
+        ],
+        [
+          -4.5,
+          1.5,
+          -6.0,
+          6.0
+        ],
+        [
+          -3.0,
+          3.0,
+          -6.0,
+          6.0
+        ],
+        [
+          -1.5,
+          4.5,
+          -6.0,
+          6.0
+        ],
+        [
+          0.0,
+          6.0,
+          -6.0,
+          6.0
+        ]
+      ],
+      "bounds_mm": [
+        70.0,
+        48.0,
+        24.000000000001
+      ],
+      "volume_mm3": 78917.15044429393,
+      "center_mm": [
+        -3.085390240333343e-14,
+        1.7683176916250886e-16,
+        12.000000000000005
+      ],
+      "diagnostic": {
+        "conclusion": "no_sampled_obstruction",
+        "gap_mm": 0.0,
+        "min_gap_mm": 0,
+        "station_gaps_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "chord_angle_deg": 14.036243467926479,
+        "process_confirmed": false
+      },
+      "manufacturing_release_allowed": false
+    },
+    "shape_signature": "inclined_window_fixed_nominal_v1"
+  },
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

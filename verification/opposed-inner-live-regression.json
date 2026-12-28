@@ -1,0 +1,669 @@
+{
+  "status": "PASS",
+  "preflight_cases": 4,
+  "positives": [
+    {
+      "name": "novel",
+      "step_sha256": "a071b0d015553ebae23bb339c0385cec23599601e79cf887f3bbecdb9e674d13",
+      "pdf_sha256": "8feea3f52402ee558b4c716f0bf55df1ea28693c43ca4313c774e2d8915213f9",
+      "geometry": {
+        "status": "verified_geometry",
+        "profile": "opposed_inner_cone_spindle",
+        "step_sha256": "a071b0d015553ebae23bb339c0385cec23599601e79cf887f3bbecdb9e674d13",
+        "nominals": {
+          "x1": 26.0,
+          "x2": 50.0,
+          "x3": 86.0,
+          "x4": 129.0,
+          "length": 154.0,
+          "d1": 43.0,
+          "d2": 37.0,
+          "d3": 48.5,
+          "d4": 39.0,
+          "d5": 42.0,
+          "g1_x": 33.0,
+          "g1_w": 6.0,
+          "g1_d": 32.0,
+          "g2_x": 99.0,
+          "g2_w": 5.0,
+          "g2_d": 29.0,
+          "g3_x": 69.0,
+          "g3_w": 5.0,
+          "g3_d": 17.0,
+          "bore_d": 11.0,
+          "left_d": 31.0,
+          "left_l": 38.0,
+          "right_d": 27.0,
+          "right_l": 46.0,
+          "flat_x": 58.0,
+          "flat_l": 24.0,
+          "flat_z": 19.8
+        },
+        "face_counts": {
+          "cylinder": 12,
+          "cone": 2,
+          "plane": 15
+        },
+        "outer_bands": [
+          [
+            0.0,
+            26.0,
+            21.5
+          ],
+          [
+            26.0,
+            33.0,
+            18.5
+          ],
+          [
+            33.0,
+            39.0,
+            16.0
+          ],
+          [
+            39.0,
+            50.0,
+            18.5
+          ],
+          [
+            50.0,
+            86.0,
+            24.25
+          ],
+          [
+            86.0,
+            99.0,
+            19.5
+          ],
+          [
+            99.0,
+            104.0,
+            14.5
+          ],
+          [
+            104.0,
+            129.0,
+            19.5
+          ],
+          [
+            129.0,
+            154.0,
+            21.0
+          ]
+        ],
+        "inner_bands": [
+          [
+            38.0,
+            69.0,
+            5.5
+          ],
+          [
+            69.0,
+            74.0,
+            8.5
+          ],
+          [
+            74.0,
+            108.0,
+            5.5
+          ]
+        ],
+        "inner_cones": [
+          [
+            0.0,
+            38.0,
+            15.5,
+            5.5
+          ],
+          [
+            108.0,
+            154.0,
+            5.5,
+            13.5
+          ]
+        ],
+        "removed_section_x": 71.5,
+        "analytic_volume_mm3": 174462.81262650466,
+        "CAD_volume_mm3": 174462.81262650847,
+        "BRep_delta_mm3": [
+          0.0,
+          0.0
+        ],
+        "material_void_probes": 312,
+        "manufacturing_release_allowed": false
+      },
+      "acceptance": {
+        "pdf_sha256": "8feea3f52402ee558b4c716f0bf55df1ea28693c43ca4313c774e2d8915213f9",
+        "step_sha256": "a071b0d015553ebae23bb339c0385cec23599601e79cf887f3bbecdb9e674d13",
+        "ideal_limit_check": {
+          "min_conservative_address_gap_mm": 2.8,
+          "min_conservative_wall_mm": 5.9,
+          "roughness_assignments": {
+            "left_cone": true,
+            "right_cone": true,
+            "remaining": true
+          },
+          "material_assigned": false,
+          "scope": "nominal geometric constraints only; not functional fit or release"
+        },
+        "form1": {
+          "format": "А1",
+          "page_mm": [
+            841.0,
+            594.0
+          ],
+          "frame_margins_mm": [
+            20,
+            5,
+            5,
+            5
+          ],
+          "form1_mm": [
+            185,
+            55
+          ],
+          "fields_checked": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "6",
+            "8",
+            "9",
+            "10",
+            "35"
+          ],
+          "approval_checked": false
+        },
+        "field26": {
+          "status": "CHECKED",
+          "paper_mm": [
+            841.0000013563367,
+            594.000177001953
+          ],
+          "bbox_mm": [
+            36.09624633789062,
+            8.38785876168145,
+            73.90331632826063,
+            13.587858973609075
+          ],
+          "dir": [
+            -1.0,
+            0.0
+          ],
+          "text": "СПУРВ.LIVE-NOVEL",
+          "glyphs": 16
+        },
+        "auxiliary_graphs": "19–25 physical checked",
+        "native_contour_counts": [
+          2186,
+          2410,
+          1079,
+          882
+        ],
+        "removed_section_only": true,
+        "dimension_addresses": 27,
+        "physical_lines": 83,
+        "physical_arrows": 62,
+        "hatch_material_probes": 13,
+        "hatch_void_probes": 11,
+        "glyph_screen": {
+          "pdf_sha256": "8feea3f52402ee558b4c716f0bf55df1ea28693c43ca4313c774e2d8915213f9",
+          "scope": "source-separated flat vector page; candidate intersections require contextual review",
+          "state": "NO_SELECTED_INK_OVERLAP",
+          "dpi": 600,
+          "all_text_runs": 77,
+          "findings": [],
+          "manufacturing_release_allowed": false
+        },
+        "paper_screen": {
+          "pdf_sha256": "8feea3f52402ee558b4c716f0bf55df1ea28693c43ca4313c774e2d8915213f9",
+          "pages": [
+            {
+              "page": 1,
+              "paper_mm": [
+                841.0,
+                594.0
+              ],
+              "provisional_min_width_mm": 0.3,
+              "candidate_paths_below": 0,
+              "width_histogram": {
+                "0.6": 98,
+                "0.3": 1012,
+                "0.8": 4,
+                "0.45": 3,
+                "0.55": 1,
+                "0.52": 4,
+                "0.35": 7,
+                "0.48": 1
+              },
+              "sample_addresses": [],
+              "status": "UNKNOWN_NO_BELOW_THRESHOLD_CANDIDATES"
+            }
+          ],
+          "manufacturing_release_allowed": false,
+          "scope": "selected black vector strokes, paper ink-like reference table; role/print path and absolute applicability require separate review"
+        },
+        "text_normcheck": [],
+        "release_allowed": false
+      },
+      "exact_replay": true
+    },
+    {
+      "name": "boundary",
+      "step_sha256": "af5c57e5905b8bfb26202a9b39f97ea25e739a51036d49c499ae4554edf412b6",
+      "pdf_sha256": "bfdb94fb5ca4332bd57e76c6b2e432bc104934fb8756cf815787655653410f20",
+      "geometry": {
+        "status": "verified_geometry",
+        "profile": "opposed_inner_cone_spindle",
+        "step_sha256": "af5c57e5905b8bfb26202a9b39f97ea25e739a51036d49c499ae4554edf412b6",
+        "nominals": {
+          "x1": 30.0,
+          "x2": 55.0,
+          "x3": 92.0,
+          "x4": 137.0,
+          "length": 166.0,
+          "d1": 46.0,
+          "d2": 40.0,
+          "d3": 50.0,
+          "d4": 38.0,
+          "d5": 44.0,
+          "g1_x": 38.0,
+          "g1_w": 7.0,
+          "g1_d": 34.0,
+          "g2_x": 106.0,
+          "g2_w": 7.0,
+          "g2_d": 32.0,
+          "g3_x": 74.0,
+          "g3_w": 8.0,
+          "g3_d": 20.0,
+          "bore_d": 14.0,
+          "left_d": 34.0,
+          "left_l": 44.0,
+          "right_d": 30.0,
+          "right_l": 52.0,
+          "flat_x": 64.0,
+          "flat_l": 25.0,
+          "flat_z": 22.0
+        },
+        "face_counts": {
+          "cylinder": 12,
+          "cone": 2,
+          "plane": 15
+        },
+        "outer_bands": [
+          [
+            0.0,
+            30.0,
+            23.0
+          ],
+          [
+            30.0,
+            38.0,
+            20.0
+          ],
+          [
+            38.0,
+            45.0,
+            17.0
+          ],
+          [
+            45.0,
+            55.0,
+            20.0
+          ],
+          [
+            55.0,
+            92.0,
+            25.0
+          ],
+          [
+            92.0,
+            106.0,
+            19.0
+          ],
+          [
+            106.0,
+            113.0,
+            16.0
+          ],
+          [
+            113.0,
+            137.0,
+            19.0
+          ],
+          [
+            137.0,
+            166.0,
+            22.0
+          ]
+        ],
+        "inner_bands": [
+          [
+            44.0,
+            74.0,
+            7.0
+          ],
+          [
+            74.0,
+            82.0,
+            10.0
+          ],
+          [
+            82.0,
+            114.0,
+            7.0
+          ]
+        ],
+        "inner_cones": [
+          [
+            0.0,
+            44.0,
+            17.0,
+            7.0
+          ],
+          [
+            114.0,
+            166.0,
+            7.0,
+            15.0
+          ]
+        ],
+        "removed_section_x": 78.0,
+        "analytic_volume_mm3": 189347.70323462968,
+        "CAD_volume_mm3": 189347.70323463745,
+        "BRep_delta_mm3": [
+          0.0,
+          0.0
+        ],
+        "material_void_probes": 312,
+        "manufacturing_release_allowed": false
+      },
+      "acceptance": {
+        "pdf_sha256": "bfdb94fb5ca4332bd57e76c6b2e432bc104934fb8756cf815787655653410f20",
+        "step_sha256": "af5c57e5905b8bfb26202a9b39f97ea25e739a51036d49c499ae4554edf412b6",
+        "ideal_limit_check": {
+          "min_conservative_address_gap_mm": 2.7,
+          "min_conservative_wall_mm": 5.9,
+          "roughness_assignments": {
+            "left_cone": false,
+            "right_cone": false,
+            "remaining": false
+          },
+          "material_assigned": false,
+          "scope": "nominal geometric constraints only; not functional fit or release"
+        },
+        "form1": {
+          "format": "А1",
+          "page_mm": [
+            841.0,
+            594.0
+          ],
+          "frame_margins_mm": [
+            20,
+            5,
+            5,
+            5
+          ],
+          "form1_mm": [
+            185,
+            55
+          ],
+          "fields_checked": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "6",
+            "8",
+            "9",
+            "10",
+            "35"
+          ],
+          "approval_checked": false
+        },
+        "field26": {
+          "status": "CHECKED",
+          "paper_mm": [
+            841.0000013563367,
+            594.000177001953
+          ],
+          "bbox_mm": [
+            31.39298583136664,
+            8.38785876168145,
+            78.60819710625542,
+            13.587858973609075
+          ],
+          "dir": [
+            -1.0,
+            0.0
+          ],
+          "text": "СПУРВ.LIVE-BOUNDARY",
+          "glyphs": 19
+        },
+        "auxiliary_graphs": "19–25 physical checked",
+        "native_contour_counts": [
+          2270,
+          2446,
+          1168,
+          978
+        ],
+        "removed_section_only": true,
+        "dimension_addresses": 27,
+        "physical_lines": 81,
+        "physical_arrows": 60,
+        "hatch_material_probes": 13,
+        "hatch_void_probes": 11,
+        "glyph_screen": {
+          "pdf_sha256": "bfdb94fb5ca4332bd57e76c6b2e432bc104934fb8756cf815787655653410f20",
+          "scope": "source-separated flat vector page; candidate intersections require contextual review",
+          "state": "NO_SELECTED_INK_OVERLAP",
+          "dpi": 600,
+          "all_text_runs": 72,
+          "findings": [],
+          "manufacturing_release_allowed": false
+        },
+        "paper_screen": {
+          "pdf_sha256": "bfdb94fb5ca4332bd57e76c6b2e432bc104934fb8756cf815787655653410f20",
+          "pages": [
+            {
+              "page": 1,
+              "paper_mm": [
+                841.0,
+                594.0
+              ],
+              "provisional_min_width_mm": 0.3,
+              "candidate_paths_below": 0,
+              "width_histogram": {
+                "0.6": 98,
+                "0.3": 1016,
+                "0.8": 4,
+                "0.55": 1,
+                "0.52": 4,
+                "0.35": 7,
+                "0.48": 1
+              },
+              "sample_addresses": [],
+              "status": "UNKNOWN_NO_BELOW_THRESHOLD_CANDIDATES"
+            }
+          ],
+          "manufacturing_release_allowed": false,
+          "scope": "selected black vector strokes, paper ink-like reference table; role/print path and absolute applicability require separate review"
+        },
+        "text_normcheck": [],
+        "release_allowed": false
+      },
+      "exact_replay": true
+    }
+  ],
+  "negative_count": 41,
+  "negatives": [
+    [
+      "wrong_hash",
+      "Не совпал набор требований или SHA-256 STEP."
+    ],
+    [
+      "unknown_fit",
+      "Не совпал набор требований или SHA-256 STEP."
+    ],
+    [
+      "unknown_GDT",
+      "Не совпал набор требований или SHA-256 STEP."
+    ],
+    [
+      "wrong_orientation",
+      "Нужны узкий учебный профиль и явная ориентация."
+    ],
+    [
+      "wrong_title",
+      "Нужны узкий учебный профиль и явная ориентация."
+    ],
+    [
+      "blank_material",
+      "Не подтверждены реквизиты/материал."
+    ],
+    [
+      "unconfirmed_source",
+      "Не подтверждены реквизиты/материал."
+    ],
+    [
+      "bad_revision",
+      "Не подтверждены реквизиты/материал."
+    ],
+    [
+      "wrong_nominal",
+      "Номинальные адреса не совпали с актуальным STEP."
+    ],
+    [
+      "wrong_nominal_type",
+      "Номинальные адреса не совпали с актуальным STEP."
+    ],
+    [
+      "missing_nominal",
+      "Номинальные адреса не совпали с актуальным STEP."
+    ],
+    [
+      "missing_deviation",
+      "Нужны все 27 адресных отклонений."
+    ],
+    [
+      "non_symmetric",
+      "Только подтвержденное симметричное отклонение; другие ручные."
+    ],
+    [
+      "oversized_deviation",
+      "Число вне поддерживаемого диапазона."
+    ],
+    [
+      "missing_Ra",
+      "Нужно явно задать все три группы Ra."
+    ],
+    [
+      "wrong_Ra",
+      "Число вне поддерживаемого диапазона."
+    ],
+    [
+      "ambiguous_general",
+      "При общем Ra обе локальные группы должны быть адресно назначены."
+    ],
+    [
+      "missing_explicit_material",
+      "Не совпал набор требований или SHA-256 STEP."
+    ],
+    [
+      "swapped_cones",
+      "OPPOSED_INNER_CONE: bounded address domain"
+    ],
+    [
+      "missing_inner_groove",
+      "OPPOSED_INNER_CONE: valid body with 29 analytical faces"
+    ],
+    [
+      "mirrored_flat",
+      "OPPOSED_INNER_CONE: single positive-Z flat"
+    ],
+    [
+      "extra_hole",
+      "OPPOSED_INNER_CONE: valid body with 29 analytical faces"
+    ],
+    [
+      "translated_x",
+      "OPPOSED_INNER_CONE: left face X=0"
+    ],
+    [
+      "translated_y",
+      "OPPOSED_INNER_CONE: coaxial cylinder"
+    ],
+    [
+      "rotated_mirror",
+      "OPPOSED_INNER_CONE: single positive-Z flat"
+    ],
+    [
+      "two_solids",
+      "OPPOSED_INNER_CONE: valid body with 29 analytical faces"
+    ],
+    [
+      "older_authority_on_valid_changed_model",
+      "Не совпал набор требований или SHA-256 STEP."
+    ],
+    [
+      "combined_deviation_wall_limit",
+      "Предельные сочетания разрушают адресные ступени, стенку или область канавки. Ручная ветка."
+    ],
+    [
+      "wrong_groove",
+      "OPPOSED_INNER_PDF: ('addressed text', '⌀17±0,1', (528.2, 345), 0)"
+    ],
+    [
+      "wrong_cone",
+      "OPPOSED_INNER_PDF: ('addressed text', '⌀27±0,1', (792.2, 130.0), 0)"
+    ],
+    [
+      "wrong_flat",
+      "OPPOSED_INNER_PDF: ('addressed text', '19,8±0,1', (604.2, 325.2), 0)"
+    ],
+    [
+      "wrong_ratio",
+      "OPPOSED_INNER_PDF: ('addressed text', '1:1,9*', (526.5, 60.5), 0)"
+    ],
+    [
+      "wrong_trace",
+      "OPPOSED_INNER_PDF: ('physical arrow address', (52, 355), (0, -1))"
+    ],
+    [
+      "A_section_only",
+      "OPPOSED_INNER_PDF: ('native contour', (726.0, 172.0), (726.0, 171.90625))"
+    ],
+    [
+      "B_full_cut",
+      "OPPOSED_INNER_PDF: B removed section rear contour or duplication"
+    ],
+    [
+      "A_unhatched",
+      "OPPOSED_INNER_PDF: ('material hatch A', 9.62, -17.379999999999995)"
+    ],
+    [
+      "B_unhatched",
+      "OPPOSED_INNER_PDF: ('material hatch B', -12, -6.5)"
+    ],
+    [
+      "wrong_ra",
+      "OPPOSED_INNER_PDF: ('addressed text', 'Ra 1,6', (526, 188.3), 0)"
+    ],
+    [
+      "unauthorized_general",
+      "OPPOSED_INNER_PDF: unauthorized general roughness"
+    ],
+    [
+      "physical_contour_mask",
+      "OPPOSED_INNER_PDF: ('visible native contour', (65.0, 107.0), (65.0, 107.39814814814815))"
+    ],
+    [
+      "CLI_rehashed_tamper",
+      "OPPOSED_INNER_PDF: ('addressed text', '⌀17±0,1', (528.2, 345), 0)"
+    ]
+  ],
+  "unknown_manual_route": true,
+  "missing_questions": 65,
+  "manufacturing_release_allowed": false
+}

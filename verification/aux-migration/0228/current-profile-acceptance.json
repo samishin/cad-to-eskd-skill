@@ -1,0 +1,83 @@
+{
+  "id": "СПУРВ.0228",
+  "pdf_sha256": "bd29d63f3e71330115c02fef96e71f3a44b4de156f7cc86a55ee0db5c019cf9b",
+  "profile": "stepped_hollow_measuring_spindle_eccentric_perpendicular_communicating_ports",
+  "evidence": {
+    "pdf_sha256": "bd29d63f3e71330115c02fef96e71f3a44b4de156f7cc86a55ee0db5c019cf9b",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "stepped_hollow_measuring_spindle_eccentric_perpendicular_communicating_ports_fixed_nominal_01",
+    "evidence": {
+      "form1_checked": true,
+      "vector_raster_samples": [
+        2464,
+        2970,
+        3091,
+        751
+      ],
+      "addressed_dimensions": 18,
+      "coordinate_table_cells": 24,
+      "hatch_required_probes": 22,
+      "hatch_forbidden_probes": 12,
+      "addressed_roughness": 2,
+      "cut_trace_addresses": 4,
+      "paper_spacing": [
+        {
+          "id": "overall-to-124",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "124-to-99",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "99-to-48",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "48-to-28",
+          "against": "dimension",
+          "centerline_gap_mm": 13,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "groove-width-to-start",
+          "against": "dimension",
+          "centerline_gap_mm": 17,
+          "minimum_mm": 7.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        }
+      ],
+      "manufacturing_release_allowed": false,
+      "geometry": {
+        "faces": 24,
+        "analytic_cylinders": 13,
+        "material_witnesses": 944,
+        "section_loops": [
+          3,
+          1
+        ],
+        "volume_mm3": 146338.78399241346,
+        "manufacturing_release_allowed": false
+      }
+    }
+  },
+  "proof_sha256": "ab57fc44b89655fc1b8ff951d3791d724349da9e4a7f577a66d618559ce6600f",
+  "render_log_sha256": "428676fb17e33afbe33740336bd66017aea71c10c4bb18bfe06ec2b2a3efb20f",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

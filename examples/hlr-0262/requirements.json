@@ -1,0 +1,10 @@
+{
+ "designation":"СПУРВ.0262","name":"Венец с разрывом сектора","revision":"01",
+ "purpose":"Гражданская учебная авторская геометрия многозубого венца измерительного индексирующего приспособления. Не эвольвентный профиль, не подтверждено нормативное зацепление.",
+ "authority":"Учебные номинальные размеры и требования, не выводимы как функциональные из STEP.",
+ "sector":{"start_deg":-120,"end_deg":120,"actual_span_deg":240,"interruption_deg":120,"actual_teeth":8,"centers_deg":[-105,-75,-45,-15,15,45,75,105],"angular_spacing_deg":30,"hypothetical_full_circle_count":12,"full_count_reference_only":true},
+ "tooth":{"kind":"straight-segment authorial internal profile","relative_vertex_angles_deg":[-15,-9,-4,4,9,15],"radii_mm":[48,48,42,42,48,48],"shared_root_endpoints":true,"radial_profile_nominal_not_standard_gear":true},
+ "mounting":{"lower_outer_radius_mm":64,"upper_outer_radius_mm":60,"lower_height_mm":6,"total_height_mm":18,"holes":{"radius_mm":3,"pitch_radius_mm":54,"azimuth_deg":[-90,0,90],"through":true}},
+ "roughness":{"teeth":"3,2","mounting_face":"1,6","hole":"3,2","outer_upper":"3,2"},
+ "linear_general_mm":"±0,2","angle_general":"±1°","material":null,"manufacturing_release_allowed":false
+}

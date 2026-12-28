@@ -1,0 +1,22 @@
+--- a/scripts/pocket_sheet.py
++++ b/scripts/pocket_sheet.py
+@@ -137,7 +137,7 @@
+     zones["technical_note"]=(note,(232,223,413,232),False)
+     form1(s,designation=req["designation"],name="Плита с глухим карманом",
+           material=req["material"],scale="1:1",page_format="А3",
+-          revision=None,blank_organization=True,auxiliary=False)
++          revision=None,blank_organization=True,auxiliary=True)
+     s.finish()
+     return zones
+ 
+--- a/scripts/indexed_flats_sheet.py
++++ b/scripts/indexed_flats_sheet.py
+@@ -103,7 +103,7 @@
+     for i,line in enumerate(TT):
+         s.text(408,272+9*i,line,3.9,False)
+     form1(s,designation=r["designation"],name=r["name"],material=r["material"],scale="2:1",
+-          page_format="А2",revision=r["revision"],auxiliary=False)
++          page_format="А2",revision=r["revision"],auxiliary=True)
+     s.finish()
+ 
+ def audit(path,g,r):

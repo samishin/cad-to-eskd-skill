@@ -1,78 +1,40 @@
 {
-  "status": "pass",
-  "designation": "СПУРВ.0241",
-  "step_sha256": "c36c31eb86d83a2ffcbbf520fe486dfc410174a3f69859cf3219622de07a2801",
-  "pdf_sha256": "c412e759291fcc7ba5f97ef7abcdf886f64051320f4f8db3e8ba5a18bce0c009",
-  "requirements_sha256": "ab240782d5a463d4eddb74e95a93c2e022c2ce482f97d8ecde91a1d4bbb7bea6",
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "30c89dee96dff0615fbb77507f25ddc61022b9805d92059b1f5353ec1bae23b9",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "eccentric_torface_true_spherical_cap_independent_analytic_elliptic_to_round_axial_bore_ring_fixed_nominal_01",
+    "evidence": {
+      "native_vector_segments": [
+        2603,
+        1780,
+        750
+      ],
+      "raster_native_segments": 5133,
+      "hatch_material_witnesses": 35,
+      "void_witnesses": 20,
+      "addressed_Ra": 4,
+      "dimension_and_section_text_count": 12,
+      "geometry": {
+        "faces": 7,
+        "analytic_volume_mm3": 203625.46943507603,
+        "imported_volume_mm3": 203625.4694350722,
+        "material_void_probes": 960,
+        "elliptic_surface_and_two_true_rims": true,
+        "sphere_cap_area_mm2": 376.99111843077515
+      }
+    }
+  },
   "manufacturing_release_allowed": false,
-  "geometry": {
-    "faces": 7,
-    "analytic_volume_mm3": 203625.46943507603,
-    "imported_volume_mm3": 203625.4694350722,
-    "material_void_probes": 960,
-    "elliptic_surface_and_two_true_rims": true,
-    "sphere_cap_area_mm2": 376.99111843077515
+  "exact_pdf_repeat": true,
+  "historical_profile_report": {
+    "sha256": "462960035c8ae9cef84d0319c411996c0453ad9ff8df0eb5f224136aa9150358",
+    "pdf_sha256": "c412e759291fcc7ba5f97ef7abcdf886f64051320f4f8db3e8ba5a18bce0c009",
+    "negative_cases_not_relabelled_current": true
   },
-  "pdf": {
-    "native_vector_segments": [
-      2603,
-      1780,
-      750
-    ],
-    "raster_native_segments": 5133,
-    "hatch_material_witnesses": 35,
-    "void_witnesses": 20,
-    "addressed_Ra": 4,
-    "dimension_and_section_text_count": 12
-  },
-  "negative_cases": 36,
-  "negatives": {
-    "outer_diameter": "analytic volume",
-    "length": "analytic volume",
-    "ellipse_major": "analytic volume",
-    "ellipse_minor": "analytic volume",
-    "transition_depth": "analytic volume",
-    "equal_area_circle": "true ellipse address",
-    "ellipse_rotation": "ellipse axes and extrusion direction",
-    "ellipse_shift": "true ellipse address",
-    "round_diameter": "analytic volume",
-    "round_shift": "cylinder addresses",
-    "round_through": "one solid seven faces",
-    "sphere_x": "sphere center and radius",
-    "sphere_y": "sphere center and radius",
-    "sphere_z": "analytic volume",
-    "sphere_radius": "analytic volume",
-    "sphere_mirror": "sphere center and radius",
-    "sphere_bottom": "sphere center and radius",
-    "sphere_missing": "one solid seven faces",
-    "no_hatch": "('material hatch', 270, 54)",
-    "wrong_cut_direction": "section shaft",
-    "missing_cut_mark": "section stroke",
-    "ellipse_wrong_minor": "('addressed text', '18±0,1', (475, 26.5))",
-    "ellipse_wrong_major": "('addressed text', '28±0,1', (579.3, 135))",
-    "length_wrong": "('addressed text', '36', (298, 247.5))",
-    "depth_wrong": "('addressed text', '16', (278, 236.5))",
-    "outer_wrong": "('addressed text', '⌀90±0,1', (244.3, 135))",
-    "circle_wrong": "('addressed text', '⌀34±0,05', (125, 15.5))",
-    "sphere_offset_wrong": "('addressed text', '30', (351.3, 165))",
-    "sphere_height_wrong": "('addressed text', '4', (348, 231.1))",
-    "sphere_radius_wrong": "('addressed text', 'Сфера R10±0,1', (381, 191.1))",
-    "ellipse_ra_wrong": "('addressed text', 'Ra 3,2', (525, 117.3))",
-    "circle_ra_wrong": "('addressed text', 'Ra 1,6', (175, 107.3))",
-    "sphere_ra_wrong": "('addressed text', 'Ra 1,6', (373, 226.3))",
-    "outer_ra_wrong": "('addressed text', 'Ra 3,2', (316, 12.3))",
-    "orientation_wrong": "('addressed text', '1. Большая ось эллипса лежит в плоскости А-А.', (405, 315))",
-    "white_mask": "unhandled source operator"
-  },
-  "pdf_exact_repeat": true,
-  "glyph_audit": {
-    "dpi": 600,
-    "glyph_source_identity": true,
-    "exact_painting_paths_and_clips_identity": true,
-    "all_text_runs": 49,
-    "overlap_cases": [],
-    "new_only_cases": [],
-    "total_added_pixels": 0,
-    "manufacturing_release_allowed": false
+  "sha256": {
+    "SPURV-0241.step": "c36c31eb86d83a2ffcbbf520fe486dfc410174a3f69859cf3219622de07a2801",
+    "SPURV-0241.pdf": "30c89dee96dff0615fbb77507f25ddc61022b9805d92059b1f5353ec1bae23b9",
+    "requirements.json": "ab240782d5a463d4eddb74e95a93c2e022c2ce482f97d8ecde91a1d4bbb7bea6"
   }
 }

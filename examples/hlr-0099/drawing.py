@@ -50,8 +50,8 @@ def cut(s,g,fn,full=False,mutation=None):
     else:
         for row in loops:
             for a,b in zip(row,row[1:]):s.line(fn(a),fn(b),.6)
-def trace(s,x,y,t,direction=-1,dx=0):
-    s.line((x-2.5,y),(x+2.5,y),.65);s.line((x,y-direction*9),(x,y),.22);s.arrow(x,y,0,direction);s.text(x+dx,y-direction*13,t,5.85 if t=="Д" else 7)
+def trace(s,x,y,t,direction=-1,dx=0,old_overlap=False):
+    s.line((x-2.5,y),(x+2.5,y),.65);s.line((x,y-direction*9),(x,y),.22);s.arrow(x,y,0,direction);s.text(x+dx,y-direction*(13 if old_overlap else 19),t,5.85 if t=="Д" else 7)
 def rough(s,x,y,text):
     # no mandatory material removal method inferred; standard general symbol
     s.line((x-2.5,y-4),(x,y),.22);s.line((x,y),(x+4.5,y-7.8),.22);s.line((x+4.5,y-7.8),(x+28,y-7.8),.22);s.text(x+16,y-3.1,'Ra '+text,3.5)
@@ -95,10 +95,10 @@ def render(step,pdf,mutation=None):
     # Coordinate plan (X,Y,O) with each cut marked and addressed ears.
     s.center((38,215),(263,215),anchors=[(150,215)]);s.center((150,108),(150,321),anchors=[(150,215)])
     s.text(259,208,'X',4);s.text(157,111,'Y',4);s.text(157,221,'O',3.5)
-    for x in (34,266):trace(s,x,215,'А')
+    for x in (34,266):trace(s,x,215,'А',old_overlap=mutation=='old_cut_label_overlap')
     for i,e in enumerate(R['ears']):
         x,y=e['center'];px,py=T((x,y));ty=py
-        for xx in (34,266):trace(s,xx,ty,e['section'],1 if mutation=='wrong_section_direction' and i==1 else -1)
+        for xx in (34,266):trace(s,xx,ty,e['section'],1 if mutation=='wrong_section_direction' and i==1 else -1,old_overlap=mutation=='old_cut_label_overlap')
         s.center((px-11,py),(px+11,py),anchors=[(px,py)]);s.center((px,py-11),(px,py+11),anchors=[(px,py)])
         L=math.hypot(x,y);r=e['diameter']/2;tip=T((x+r*x/L,y+r*y/L))
         if mutation=='wrong_ear_leader' and i==2:tip=T((42+9,15))
@@ -106,14 +106,14 @@ def render(step,pdf,mutation=None):
         s.leader(tip,bend,end,e['id'],4.2)
     # Symmetric slot is locally oriented along X but eccentrically located;
     # all coordinates originate from the centre of central bore.
-    for xx in (45,255):trace(s,xx,144,'Е')
+    for xx in (45,255):trace(s,xx,144,'Е',old_overlap=mutation=='old_cut_label_overlap')
     px,py=T((8,35.5));s.center((px-18,py),(px+18,py),anchors=[(px,py)]);s.center((px,py-9),(px,py+9),anchors=[(px,py)])
     s.circle(px,py,19,.22);s.line((178,144-math.sqrt(19**2-12**2)),(200,113),.22);s.line((200,113),(226,113),.22);s.text(213,111,'Ж',7)
-    # Four actual full-width removed sections, each passes through respective
+    # Б-Б is a true full cut (§7.10); remaining three are removed sections, each passes through respective
     # blind bore centre. Table below records individual heights and depths.
     for i,(g,e) in enumerate(zip(ears,R['ears'])):
         fn=ear_fn(i);cx,cy=[(365,157),(520,157),(365,202),(520,202)][i]
-        cut(s,g,fn,full=(mutation=='wrong_removed_section' and i==2))
+        cut(s,g,fn,full=((i==0 and mutation!='b_section_only') or (mutation=='wrong_removed_section' and i==2)))
         s.text(cx-7,cy-28,e['section']+'-'+e['section'],5.85 if e['section']=='Д' else 7);s.text(cx+24,cy-28,'(1:1)',3.5)
         s.text(cx,cy+6,'Прилив '+e['id'],3.2)
         q=fn((e['center'][0],0));s.center((q[0],cy-e['height']-3),(q[0],cy+3),anchors=[(q[0],cy-e['height']+e['hole_depth']/2)])

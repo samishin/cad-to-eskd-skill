@@ -1,531 +1,352 @@
 {
-  "status": "educational_verified_only",
-  "manufacturing_release_allowed": false,
-  "geometry": {
-    "faces": 15,
-    "cylinders": [
-      [
-        12.0,
-        49.0,
-        0,
-        26.0,
-        0.0,
-        1.0,
-        0.0,
-        38.60769515458681,
-        59.3923048454132,
-        -14.0,
-        14.0,
-        14.0,
-        20.0,
-        703.7167544039825
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "449f2c9a6923fb8aaa0a0baded40bdf9765ae08392f3c3611df65c3c3f148eb4",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "dual_open_cylindrical_segment_prismatic_key_oblique_pocket_fixed_nominal_01",
+    "evidence": {
+      "HLR_sample_counts": [
+        634,
+        1006,
+        642,
+        689,
+        220,
+        284
       ],
-      [
-        9.0,
-        20.0,
-        0,
-        25.0,
-        0.0,
-        1.0,
-        0.0,
-        12.516685226452,
-        27.483314773548,
-        -14.0,
-        14.0,
-        16.0,
-        20.000000000000057,
-        494.809739715564
-      ]
-    ],
-    "planes": [
-      [
-        0.0,
-        0.0,
-        -14.0,
-        14.0,
-        0.0,
-        20.0,
-        560.0
-      ],
-      [
-        0.0,
-        82.0,
-        -14.0,
-        -14.0,
-        0.0,
-        20.000000000000057,
-        1509.450961685045
-      ],
-      [
-        0.0,
-        12.516685226452,
-        -14.0,
-        14.0,
-        20.0,
-        20.0,
-        350.467186340656
-      ],
-      [
-        0.0,
-        82.0,
-        14.0,
-        14.0,
-        0.0,
-        20.000000000000057,
-        1509.450961685045
-      ],
-      [
-        0.0,
-        82.0,
-        -14.0,
-        14.0,
-        0.0,
-        0.0,
-        2225.999999999975
-      ],
-      [
-        59.392304845413,
-        82.0,
-        -14.0,
-        14.0,
-        20.0,
-        20.0,
-        633.015464328436
-      ],
-      [
-        27.483314773548,
-        38.607695154587,
-        -14.0,
-        14.0,
-        20.0,
-        20.0,
-        311.482650669092
-      ],
-      [
-        82.0,
-        82.0,
-        -14.0,
-        14.0,
-        0.0,
-        20.0,
-        560.0
-      ],
-      [
-        67.1878221735052,
-        79.312177826491,
-        -5.665063509461,
-        1.3349364905481949,
-        0.0,
-        4.0,
-        55.999999999999474
-      ],
-      [
-        76.81217782649013,
-        79.31217782649367,
-        1.334936490539,
-        5.66506350946204,
-        0.0,
-        4.0,
-        19.99999999999933
-      ],
-      [
-        64.68782217350173,
-        76.812177826491,
-        -1.334936490539,
-        5.6650635094761945,
-        0.0,
-        4.0,
-        55.999999999999474
-      ],
-      [
-        64.68782217350814,
-        67.18782217351091,
-        -5.665063509461,
-        -1.3349364905384,
-        0.0,
-        4.0,
-        19.99999999999933
-      ],
-      [
-        64.68782217350814,
-        79.312177826491,
-        -5.665063509461,
-        5.665063509463593,
-        4.0,
-        4.0,
-        69.99999999999699
-      ]
-    ],
-    "material_witnesses": 20,
-    "analytic_integrated_volume_mm3": 41984.62692718113,
-    "high_precision_brep_volume_mm3": 41984.62692717637,
-    "groove_segment_area_mm2": [
-      42.10642001512903,
-      88.44261829983051
-    ],
-    "slot_actual_section_vertices": [
-      [
-        0.0,
-        14.0
-      ],
-      [
-        0.0,
-        -14.0
-      ],
-      [
-        82.0,
-        14.0
-      ],
-      [
-        82.0,
-        -14.0
-      ],
-      [
-        67.187822173509,
-        -5.665063509461
-      ],
-      [
-        79.312177826491,
-        1.334936490539
-      ],
-      [
-        64.687822173509,
-        -1.334936490539
-      ],
-      [
-        76.812177826491,
-        5.665063509461
-      ]
-    ],
-    "slot_angle_deg": 30,
-    "slot_depth_mm": 4
-  },
-  "pdf": {
-    "HLR_sample_counts": [
-      634,
-      1006,
-      642,
-      689,
-      220,
-      284
-    ],
-    "raster_dark_fractions": {
-      "A_material": 0.07947252747252748,
-      "A_groove1_void": 0.0,
-      "A_pocket_void": 0.0,
-      "B_material": 0.08025669421018258,
-      "C_material": 0.07956010039343372,
-      "C_pocket_void": 0.0
-    },
-    "dimension_lines": 8,
-    "addressed_texts": 15,
-    "table_cells": 12,
-    "general_Ra_scale": 1.5,
-    "general_Ra_stroke_mm": 0.33,
-    "local_Ra_scale": 1,
-    "local_Ra_stroke_mm": 0.22,
-    "parenthetical_Ra_scale": 1,
-    "crosses": 2,
-    "actual_text_layout": {
-      "physical_label_heights": [
-        {
-          "label": "А-А",
-          "center_baseline_mm": [
-            446,
-            53
+      "raster_dark_fractions": {
+        "A_material": 0.07947252747252748,
+        "A_groove1_void": 0.0,
+        "A_pocket_void": 0.0,
+        "B_material": 0.08025669421018258,
+        "C_material": 0.07956010039343372,
+        "C_pocket_void": 0.0
+      },
+      "dimension_lines": 8,
+      "addressed_texts": 15,
+      "table_cells": 12,
+      "general_Ra_scale": 1.5,
+      "general_Ra_stroke_mm": 0.33,
+      "local_Ra_scale": 1,
+      "local_Ra_stroke_mm": 0.22,
+      "parenthetical_Ra_scale": 1,
+      "crosses": 2,
+      "actual_text_layout": {
+        "physical_label_heights": [
+          {
+            "label": "А-А",
+            "center_baseline_mm": [
+              446,
+              53
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 1.98
+          },
+          {
+            "label": "Б-Б",
+            "center_baseline_mm": [
+              421,
+              145
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 1.98
+          },
+          {
+            "label": "Г-Г",
+            "center_baseline_mm": [
+              503,
+              226
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 1.98
+          },
+          {
+            "label": "В",
+            "center_baseline_mm": [
+              170,
+              224
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 1.98
+          },
+          {
+            "label": "А",
+            "center_baseline_mm": [
+              78,
+              194
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 1.98
+          },
+          {
+            "label": "А",
+            "center_baseline_mm": [
+              263,
+              194
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 1.98
+          },
+          {
+            "label": "Б",
+            "center_baseline_mm": [
+              143,
+              140
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 1.98
+          },
+          {
+            "label": "Б",
+            "center_baseline_mm": [
+              143,
+              218
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 1.98
+          },
+          {
+            "label": "Г",
+            "center_baseline_mm": [
+              247,
+              231
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 1.98
+          },
+          {
+            "label": "Г",
+            "center_baseline_mm": [
+              247,
+              309
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 1.98
+          },
+          {
+            "label": "В",
+            "center_baseline_mm": [
+              247,
+              118
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 1.98
+          }
+        ],
+        "reference_dimension_ink_height_mm": 3.528,
+        "tt_header_omitted": true,
+        "tt_above_form1": true
+      },
+      "geometry": {
+        "faces": 15,
+        "cylinders": [
+          [
+            12.0,
+            49.0,
+            0,
+            26.0,
+            0.0,
+            1.0,
+            0.0,
+            38.60769515458681,
+            59.3923048454132,
+            -14.0,
+            14.0,
+            14.0,
+            20.0,
+            703.7167544039825
           ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 1.98
-        },
-        {
-          "label": "Б-Б",
-          "center_baseline_mm": [
-            421,
-            145
+          [
+            9.0,
+            20.0,
+            0,
+            25.0,
+            0.0,
+            1.0,
+            0.0,
+            12.516685226452,
+            27.483314773548,
+            -14.0,
+            14.0,
+            16.0,
+            20.000000000000057,
+            494.809739715564
+          ]
+        ],
+        "planes": [
+          [
+            0.0,
+            0.0,
+            -14.0,
+            14.0,
+            0.0,
+            20.0,
+            560.0
           ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 1.98
-        },
-        {
-          "label": "Г-Г",
-          "center_baseline_mm": [
-            503,
-            226
+          [
+            0.0,
+            82.0,
+            -14.0,
+            -14.0,
+            0.0,
+            20.000000000000057,
+            1509.450961685045
           ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 1.98
-        },
-        {
-          "label": "В",
-          "center_baseline_mm": [
-            170,
-            224
+          [
+            0.0,
+            12.516685226452,
+            -14.0,
+            14.0,
+            20.0,
+            20.0,
+            350.467186340656
           ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 1.98
-        },
-        {
-          "label": "А",
-          "center_baseline_mm": [
-            78,
-            194
+          [
+            0.0,
+            82.0,
+            14.0,
+            14.0,
+            0.0,
+            20.000000000000057,
+            1509.450961685045
           ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 1.98
-        },
-        {
-          "label": "А",
-          "center_baseline_mm": [
-            263,
-            194
+          [
+            0.0,
+            82.0,
+            -14.0,
+            14.0,
+            0.0,
+            0.0,
+            2225.999999999975
           ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 1.98
-        },
-        {
-          "label": "Б",
-          "center_baseline_mm": [
-            143,
-            140
+          [
+            59.392304845413,
+            82.0,
+            -14.0,
+            14.0,
+            20.0,
+            20.0,
+            633.015464328436
           ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 1.98
-        },
-        {
-          "label": "Б",
-          "center_baseline_mm": [
-            143,
-            218
+          [
+            27.483314773548,
+            38.607695154587,
+            -14.0,
+            14.0,
+            20.0,
+            20.0,
+            311.482650669092
           ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 1.98
-        },
-        {
-          "label": "Г",
-          "center_baseline_mm": [
-            247,
-            231
+          [
+            82.0,
+            82.0,
+            -14.0,
+            14.0,
+            0.0,
+            20.0,
+            560.0
           ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 1.98
-        },
-        {
-          "label": "Г",
-          "center_baseline_mm": [
-            247,
-            309
+          [
+            67.1878221735052,
+            79.312177826491,
+            -5.665063509461,
+            1.3349364905481949,
+            0.0,
+            4.0,
+            55.999999999999474
           ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 1.98
-        },
-        {
-          "label": "В",
-          "center_baseline_mm": [
-            247,
-            118
+          [
+            76.81217782649013,
+            79.31217782649367,
+            1.334936490539,
+            5.66506350946204,
+            0.0,
+            4.0,
+            19.99999999999933
           ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 1.98
-        }
-      ],
-      "reference_dimension_ink_height_mm": 3.528,
-      "tt_header_omitted": true,
-      "tt_above_form1": true
+          [
+            64.68782217350173,
+            76.812177826491,
+            -1.334936490539,
+            5.6650635094761945,
+            0.0,
+            4.0,
+            55.999999999999474
+          ],
+          [
+            64.68782217350814,
+            67.18782217351091,
+            -5.665063509461,
+            -1.3349364905384,
+            0.0,
+            4.0,
+            19.99999999999933
+          ],
+          [
+            64.68782217350814,
+            79.312177826491,
+            -5.665063509461,
+            5.665063509463593,
+            4.0,
+            4.0,
+            69.99999999999699
+          ]
+        ],
+        "material_witnesses": 20,
+        "analytic_integrated_volume_mm3": 41984.62692718113,
+        "high_precision_brep_volume_mm3": 41984.62692717637,
+        "groove_segment_area_mm2": [
+          42.10642001512903,
+          88.44261829983051
+        ],
+        "slot_actual_section_vertices": [
+          [
+            0.0,
+            14.0
+          ],
+          [
+            0.0,
+            -14.0
+          ],
+          [
+            82.0,
+            14.0
+          ],
+          [
+            82.0,
+            -14.0
+          ],
+          [
+            67.187822173509,
+            -5.665063509461
+          ],
+          [
+            79.312177826491,
+            1.334936490539
+          ],
+          [
+            64.687822173509,
+            -1.334936490539
+          ],
+          [
+            76.812177826491,
+            5.665063509461
+          ]
+        ],
+        "slot_angle_deg": 30,
+        "slot_depth_mm": 4
+      }
     }
   },
-  "mutations_rejected": [
-    [
-      "length",
-      "bounds"
-    ],
-    [
-      "width",
-      "bounds"
-    ],
-    [
-      "height",
-      "bounds"
-    ],
-    [
-      "a_x",
-      "independent open cylinder segments: radii, centers, depths, full width, arc areas"
-    ],
-    [
-      "a_radius",
-      "independent open cylinder segments: radii, centers, depths, full width, arc areas"
-    ],
-    [
-      "a_depth",
-      "independent open cylinder segments: radii, centers, depths, full width, arc areas"
-    ],
-    [
-      "b_x",
-      "independent open cylinder segments: radii, centers, depths, full width, arc areas"
-    ],
-    [
-      "b_radius",
-      "independent open cylinder segments: radii, centers, depths, full width, arc areas"
-    ],
-    [
-      "b_depth",
-      "independent open cylinder segments: radii, centers, depths, full width, arc areas"
-    ],
-    [
-      "swap",
-      "independent open cylinder segments: radii, centers, depths, full width, arc areas"
-    ],
-    [
-      "slot_length",
-      "independent pocket plane addresses, widths/length, signed rotation and depth"
-    ],
-    [
-      "slot_width",
-      "independent pocket plane addresses, widths/length, signed rotation and depth"
-    ],
-    [
-      "slot_depth",
-      "independent pocket plane addresses, widths/length, signed rotation and depth"
-    ],
-    [
-      "slot_angle_deg",
-      "independent pocket plane addresses, widths/length, signed rotation and depth"
-    ],
-    [
-      "slot_x",
-      "independent pocket plane addresses, widths/length, signed rotation and depth"
-    ],
-    [
-      "slot_y",
-      "independent pocket plane addresses, widths/length, signed rotation and depth"
-    ],
-    [
-      "reverse_slot",
-      "independent pocket plane addresses, widths/length, signed rotation and depth"
-    ],
-    [
-      "shift",
-      "bounds"
-    ],
-    [
-      "no_A_hatch",
-      "('hatch or void', {'A_material': 0.0, 'A_groove1_void': 0.0, 'A_pocket_void': 0.0, 'B_material': 0.08025669421018258, 'C_material': 0.07956010039343372, 'C_pocket_void': 0.0})"
-    ],
-    [
-      "no_B_hatch",
-      "('hatch or void', {'A_material': 0.07947252747252748, 'A_groove1_void': 0.0, 'A_pocket_void': 0.0, 'B_material': 0.0, 'C_material': 0.07956010039343372, 'C_pocket_void': 0.0})"
-    ],
-    [
-      "B_full_cut",
-      "B-B rear contour"
-    ],
-    [
-      "no_C_hatch",
-      "('hatch or void', {'A_material': 0.07947252747252748, 'A_groove1_void': 0.0, 'A_pocket_void': 0.0, 'B_material': 0.08025669421018258, 'C_material': 0.0, 'C_pocket_void': 0.0})"
-    ],
-    [
-      "small_labels",
-      "('physical label cap height', 'А-А', (446, 53), 5.009444444444444, 3.5277777777777772)"
-    ],
-    [
-      "wrong_g1_x",
-      "('addressed text', '20±0,1', (108, 42.498))"
-    ],
-    [
-      "wrong_g2_x",
-      "('addressed text', '49±0,1', (137, 55.498))"
-    ],
-    [
-      "wrong_R1",
-      "('addressed text', 'R9±0,1', (437.5, 57.598))"
-    ],
-    [
-      "wrong_R2",
-      "('addressed text', 'R12±0,1', (501.5, 57.598))"
-    ],
-    [
-      "wrong_Ra1",
-      "('addressed text', 'Ra 1,6', (380.519, 127.398))"
-    ],
-    [
-      "wrong_Ra2",
-      "('addressed text', 'Ra 3,2', (475.764, 127.398))"
-    ],
-    [
-      "wrong_h1",
-      "('addressed text', '4±0,1', (391.5, 42.098))"
-    ],
-    [
-      "wrong_h2",
-      "('addressed text', '6±0,1', (449.5, 42.098))"
-    ],
-    [
-      "reverse_A",
-      "('addressed normative text', 'А', (78, 194), 0)"
-    ],
-    [
-      "wrong_slot_id",
-      "('addressed text', 'К', (291, 276.47))"
-    ],
-    [
-      "wrong_slot_angle",
-      "('table address', 4, 1, '30°±1°')"
-    ],
-    [
-      "wrong_slot_length",
-      "('table address', 2, 1, '14±0,1')"
-    ],
-    [
-      "wrong_slot_center",
-      "('table address', 0, 1, '72')"
-    ],
-    [
-      "wrong_slot_depth",
-      "('addressed text', '4±0,1', (557, 269.098))"
-    ],
-    [
-      "wrong_general_ra_scale",
-      "('addressed text', 'Ra 6,3', (535.238, 14.597))"
-    ],
-    [
-      "wrong_general_ra_width",
-      "('roughness sign printed line', (515.25, 14.0), (519, 20), 0.33)"
-    ],
-    [
-      "wrong_bracket_ra_scale",
-      "('roughness sign printed line', (567.5, 16), (570, 20), 0.22)"
-    ],
-    [
-      "old_tt_header",
-      "TT header without characteristic"
-    ],
-    [
-      "B hatch masked",
-      "('hatch or void', {'A_material': 0.07947252747252748, 'A_groove1_void': 0.0, 'A_pocket_void': 0.0, 'B_material': 0.0, 'C_material': 0.07956010039343372, 'C_pocket_void': 0.0})"
-    ]
-  ],
-  "volume_deltas_mm3": {
-    "length": 167.9999999986976,
-    "width": 452.8352885042041,
-    "height": 688.7999999987005,
-    "a_x": -1.3169483281672e-09,
-    "a_radius": -22.507463703324902,
-    "a_depth": -127.3556677554152,
-    "b_x": -1.3096723705530167e-09,
-    "b_radius": -36.25736463078647,
-    "b_depth": -176.01370612558094,
-    "swap": -1.3023964129388332e-09,
-    "slot_length": -10.00000000129512,
-    "slot_width": -28.000000001302396,
-    "slot_depth": -35.00000000129512,
-    "slot_angle_deg": -1.3096723705530167e-09,
-    "slot_x": -1.2951204553246498e-09,
-    "slot_y": -1.3023964129388332e-09,
-    "reverse_slot": -1.3096723705530167e-09,
-    "shift": -1.3096723705530167e-09
+  "manufacturing_release_allowed": false,
+  "exact_pdf_repeat": true,
+  "historical_profile_report": {
+    "sha256": "382eb73055d8b156a9d3c51a427888c8e465dce7bf624c296f4ab83d226a56d2",
+    "pdf_sha256": "798a3d06508b851edf2056fcbc0faadb6e0531f51122dfd25d3b2f1f6ca64da5",
+    "negative_cases_not_relabelled_current": true
   },
   "sha256": {
     "SPURV-0162.step": "3ac863b546c67174929effc5d22db12dd2fb2373217f5e89114c1d74c4337c88",
-    "SPURV-0162.pdf": "798a3d06508b851edf2056fcbc0faadb6e0531f51122dfd25d3b2f1f6ca64da5",
+    "SPURV-0162.pdf": "449f2c9a6923fb8aaa0a0baded40bdf9765ae08392f3c3611df65c3c3f148eb4",
     "requirements.json": "f82d44147a10a8356fd88cb494446cffa13ac322137262ef3d31d26ef3977559"
   }
 }

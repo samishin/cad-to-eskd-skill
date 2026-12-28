@@ -1,0 +1,285 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 21,
+    "cylinders": [
+      [
+        9.0,
+        0.0,
+        0.0,
+        10.0,
+        28.0
+      ],
+      [
+        7.0,
+        0.0,
+        0.0,
+        28.0,
+        31.0
+      ],
+      [
+        8.0,
+        0.0,
+        0.0,
+        31.0,
+        55.0
+      ]
+    ],
+    "cones": [
+      [
+        44.999999999974314,
+        63.00000000000718,
+        0.0,
+        0.0,
+        55.0,
+        56.0
+      ]
+    ],
+    "hex_flats": [
+      [
+        0.5,
+        0.866025,
+        12.000000000001943,
+        1.0,
+        10.0
+      ],
+      [
+        1.0,
+        -0.0,
+        12.000000000000004,
+        1.0,
+        10.0
+      ],
+      [
+        -0.5,
+        0.866025,
+        11.999999999998465,
+        1.0,
+        10.0
+      ],
+      [
+        0.5,
+        -0.866025,
+        11.999999999997597,
+        1.0,
+        10.0
+      ],
+      [
+        -1.0,
+        -0.0,
+        11.999999999999998,
+        1.0,
+        10.0
+      ],
+      [
+        -0.5,
+        -0.866025,
+        12.000000000001943,
+        1.0,
+        10.0
+      ]
+    ],
+    "hex_bevels": [
+      [
+        0.5,
+        0.866025,
+        10.999999999996128,
+        1.0000000000005818,
+        0.0,
+        1.0000000000008764
+      ],
+      [
+        1.0,
+        -0.0,
+        11.000000000000002,
+        1.0,
+        0.0,
+        1.0000000000003435
+      ],
+      [
+        -0.5,
+        0.866025,
+        11.000000000003212,
+        1.0000000000005818,
+        0.0,
+        1.0000000000008764
+      ],
+      [
+        0.5,
+        -0.866025,
+        10.999999999995419,
+        1.0000000000005818,
+        0.0,
+        1.000000000002361
+      ],
+      [
+        -1.0,
+        0.0,
+        10.999999999999998,
+        1.0,
+        0.0,
+        1.0000000000003435
+      ],
+      [
+        -0.5,
+        -0.866025,
+        10.999999999996128,
+        1.0000000000005818,
+        0.0,
+        1.000000000002361
+      ]
+    ],
+    "volume_mm3": 14992.610718031903
+  },
+  "pdf": {
+    "HLR_sample_counts": [
+      1655,
+      1051,
+      1032
+    ],
+    "checked_center_crosses": 2,
+    "checked_dimension_lines": 11,
+    "checked_leaders": 2,
+    "lower_fit": {
+      "nominal": "⌀18h6",
+      "deviation": "(-0,011)",
+      "origin_mm": [
+        235.85,
+        145.839
+      ],
+      "baseline_offset_mm": 0.65,
+      "size_ratio": 0.714
+    },
+    "thread_minor_arc": {
+      "radius_mm": 38.8,
+      "sweep_deg": 270.0,
+      "fixed_start_deg": 35.0001,
+      "line_mm": 0.22
+    },
+    "ordinary_chamfer_end_circle_suppressed": true
+  },
+  "mutations_rejected": [
+    [
+      "hex_size",
+      "envelope / hex orientation"
+    ],
+    [
+      "head_chamfer",
+      "hex six flat planes"
+    ],
+    [
+      "head_thickness",
+      "envelope / hex orientation"
+    ],
+    [
+      "shoulder_dia",
+      "cylinder address or length"
+    ],
+    [
+      "groove_shift",
+      "cylinder address or length"
+    ],
+    [
+      "groove_width",
+      "cylinder address or length"
+    ],
+    [
+      "groove_dia",
+      "cylinder address or length"
+    ],
+    [
+      "thread_major",
+      "cylinder address or length"
+    ],
+    [
+      "end_chamfer",
+      "cylinder address or length"
+    ],
+    [
+      "wrong_AF",
+      "['24±0,1']"
+    ],
+    [
+      "wrong_fit",
+      "['⌀18h6(-0,011)']"
+    ],
+    [
+      "wrong_pitch_label",
+      "['M16×1,5-6g']"
+    ],
+    [
+      "wrong_thread_leader",
+      "('addressed label', (365, 138, 373, 162), 'M16×1,5-6g', '')"
+    ],
+    [
+      "thread_second_arrow_missing",
+      "('arrow', (372, 212), (0, 1))"
+    ],
+    [
+      "thread_length_from_chamfer",
+      "['25±0,2']"
+    ],
+    [
+      "thread_gap_bad",
+      "thread major arc missing or duplicated"
+    ],
+    [
+      "wrong_ra",
+      "['Ra1,6']"
+    ],
+    [
+      "thread_arc_missing",
+      "thread major arc missing or duplicated"
+    ],
+    [
+      "thread_arc_full",
+      "fixed profile arc signed extent"
+    ],
+    [
+      "thread_line_short",
+      "symbolic thread line clipped to actual chamfer"
+    ],
+    [
+      "show_wrong_chamfer_circle",
+      "ordinary end chamfer incorrectly drawn in end view"
+    ],
+    [
+      "missing_detail",
+      "detail symbolic thread gap"
+    ],
+    [
+      "general_unscaled",
+      "roughness short leg"
+    ],
+    [
+      "bracket_oversized",
+      "roughness short leg"
+    ],
+    [
+      "general_wrong_value",
+      "roughness parameter text"
+    ],
+    [
+      "thread thin line masked",
+      "thread line invisible"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "hex_size": 83.1384387642629,
+    "head_chamfer": -17.449834535031187,
+    "head_thickness": 99.76612651692449,
+    "shoulder_dia": 51.035172658519514,
+    "groove_shift": 16.02212253426478,
+    "groove_width": -9.424777959815401,
+    "groove_dia": 13.288936925639064,
+    "thread_major": 126.13494504258597,
+    "end_chamfer": -10.296046322406255
+  },
+  "repeat_pdf_byte_exact": true,
+  "sha256": {
+    "SPURV-0073.step": "d440f49ff56f4d53510ca5cfd7ee369824353140fe81719d8324591673bdd75f",
+    "SPURV-0073.pdf": "4f3f181ee9ab1abfddca1b5ff0f96f7e0bd006132c531e4e74e4be2e1451dcd1",
+    "requirements.json": "3620d8f0ab4cc4b02a792a20ad2073f8b89dae661d120bbf0fa06dd53e2e3013"
+  }
+}

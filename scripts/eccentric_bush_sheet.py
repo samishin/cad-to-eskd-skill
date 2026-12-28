@@ -131,7 +131,7 @@ def draw(path,g,r,*,wrong_section=False,wrong_ra=False):
     ]
     for y,t in notes:s.text(217 if y<100 else 233,y,t,3.8,False)
     form1(s,designation=r["designation"],name=NAME,material=r["material"],scale="2:1",
-          page_format="А3",revision=r["revision"],auxiliary=False)
+          page_format="А3",revision=r["revision"],auxiliary=True)
     s.finish()
 
 

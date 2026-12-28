@@ -1,0 +1,259 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 13,
+    "cylinders": [
+      [
+        4.5,
+        12.0,
+        17.2
+      ],
+      [
+        6.614378277661,
+        18.0,
+        19.5
+      ],
+      [
+        3.5,
+        0.5,
+        11.6
+      ],
+      [
+        2.1,
+        0.4,
+        8.5
+      ]
+    ],
+    "tori": [
+      [
+        5.3,
+        0.8,
+        0.0,
+        0.0,
+        17.2,
+        17.2,
+        18.0
+      ],
+      [
+        3.9,
+        0.4,
+        0.0,
+        0.0,
+        11.6,
+        11.6,
+        12.0
+      ]
+    ],
+    "cones": [
+      [
+        44.999999999974314,
+        0.0,
+        0.5000000000000001,
+        3.5
+      ],
+      [
+        44.999999999974314,
+        0.0,
+        0.4,
+        2.5
+      ]
+    ],
+    "spherical_head_and_bottom": [
+      [
+        8.0,
+        0.0,
+        0.0,
+        15.0,
+        19.5,
+        23.0,
+        6.614378277661325
+      ],
+      [
+        2.1,
+        0.0,
+        0.0,
+        8.5,
+        8.5,
+        10.6,
+        2.1
+      ]
+    ],
+    "analytical_hole_volume_mm3": 138.28138943795952,
+    "volume_mm3": 1176.5746678761766,
+    "analytical_volume_mm3": 1176.5746678757405,
+    "stage": "nominal_before_upsetting_only"
+  },
+  "pdf": {
+    "stamp_graph9_blank": true,
+    "actual_HLR_and_section_samples": [
+      1236,
+      2352,
+      1400,
+      108
+    ],
+    "dimension_lines_checked": 10,
+    "unilateral_stacks": [
+      {
+        "nominal": "⌀9",
+        "deviation": "+0,04",
+        "origin_mm": [
+          211.1,
+          105.692
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      },
+      {
+        "nominal": "⌀4,2",
+        "deviation": "+0,05",
+        "origin_mm": [
+          101.1,
+          274.107
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      }
+    ],
+    "actual_letter_size_ratio": 2,
+    "blind_bottom_and_fillet_raster_checked": true,
+    "axial_section_loops": 1
+  },
+  "mutations_rejected": [
+    [
+      "stem_dia",
+      "actual diameters, staged lengths and blind hole"
+    ],
+    [
+      "stem_length",
+      "envelope"
+    ],
+    [
+      "end_chamfer",
+      "actual diameters, staged lengths and blind hole"
+    ],
+    [
+      "shoulder_radius",
+      "actual diameters, staged lengths and blind hole"
+    ],
+    [
+      "neck_dia",
+      "actual diameters, staged lengths and blind hole"
+    ],
+    [
+      "neck_length",
+      "envelope"
+    ],
+    [
+      "underhead_radius",
+      "actual diameters, staged lengths and blind hole"
+    ],
+    [
+      "head_radius",
+      "envelope"
+    ],
+    [
+      "cap_height",
+      "envelope"
+    ],
+    [
+      "rim_height",
+      "envelope"
+    ],
+    [
+      "hole_dia",
+      "faces"
+    ],
+    [
+      "hole_depth",
+      "actual diameters, staged lengths and blind hole"
+    ],
+    [
+      "entry_chamfer",
+      "actual diameters, staged lengths and blind hole"
+    ],
+    [
+      "bottom_radius",
+      "faces"
+    ],
+    [
+      "hole_offset",
+      ""
+    ],
+    [
+      "flat_bottom",
+      "actual diameters, staged lengths and blind hole"
+    ],
+    [
+      "overall",
+      "('addressed size', (176, 18, 184, 25), '24*', '23*')"
+    ],
+    [
+      "stem_length",
+      "('addressed size', (118, 31, 132, 38), '13±0,1', '12±0,1')"
+    ],
+    [
+      "neck_length",
+      "('addressed size', (209, 31, 221, 38), '7±0,1', '6±0,1')"
+    ],
+    [
+      "stem_dia",
+      "('addressed size', (42, 97, 48, 113), '⌀8±0,05', '⌀7±0,05')"
+    ],
+    [
+      "neck_tol",
+      "('addressed size', (208, 98, 216, 112), '⌀9+0,06', '⌀9+0,04')"
+    ],
+    [
+      "rim_height",
+      "('addressed size', (244, 178, 261, 184), '2,5±0,05', '1,5±0,05')"
+    ],
+    [
+      "cap_height",
+      "('addressed size', (269, 191, 286, 198), '4,5±0,05', '3,5±0,05')"
+    ],
+    [
+      "shoulder_radius",
+      "('addressed size', (139, 49, 159, 56), 'R0,6±0,05', 'R0,4±0,05')"
+    ],
+    [
+      "head_radius",
+      "('addressed size', (334, 39, 360, 45), 'СфераR9±0,1', 'СфераR8±0,1')"
+    ],
+    [
+      "wrong_section_direction",
+      "('arrow', (540, 105), (0.0, 1.0))"
+    ],
+    [
+      "small_label",
+      "actual letter size ratio"
+    ],
+    [
+      "hole_depth",
+      "('addressed size', (100, 209, 115, 216), '9,5±0,1', '8,5±0,1')"
+    ],
+    [
+      "hole_tol",
+      "('addressed size', (98, 266, 106, 284), '⌀4,2+0,07', '⌀4,2+0,05')"
+    ],
+    [
+      "bottom_radius",
+      "('addressed size', (174, 326, 198, 333), 'СфераR2,5*', 'СфераR2,1*')"
+    ],
+    [
+      "underhead_radius",
+      "('addressed size', (391, 294, 411, 301), 'R1,0±0,05', 'R0,8±0,05')"
+    ],
+    [
+      "blind wall mask",
+      "raster HLR and section"
+    ]
+  ],
+  "deterministic_pdf": true,
+  "STEP_same_except_FILE_NAME_time": true,
+  "sha256": {
+    "SPURV-0131.step": "cdb9016d9d8450d5645c1e2f91f6092ce2b3731d096567df117cebea41c20b46",
+    "SPURV-0131.pdf": "3cd4b5c35df87c15bdf3eb69097959b242ce38e810feaae10feb8d52aa9736af",
+    "requirements.json": "7e1db812a08f968ad977e1c145c08c47ce16289ac41f2c6ba92bdc57b9414f8d"
+  }
+}

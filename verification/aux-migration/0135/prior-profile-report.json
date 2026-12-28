@@ -1,0 +1,546 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "occurrences": {
+      "P1_HOLDER": {
+        "bbox_mm": [
+          0.0,
+          80.00000000000206,
+          0.0,
+          20.0,
+          0.0,
+          16.0
+        ],
+        "volume_mm3": 24374.769034783,
+        "analytic_volume_mm3": 24374.769034783683,
+        "cylinders": [
+          [
+            2.1,
+            69.0,
+            10.0,
+            5.0,
+            12.0
+          ]
+        ],
+        "position": 1,
+        "address_xcaf": [
+          "0:1:1:1",
+          "0:1:1:1:1"
+        ],
+        "definition_label": "0:1:1:2",
+        "world_matrix_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "P2_INSERT": {
+        "bbox_mm": [
+          58.0,
+          83.00000000000053,
+          3.0,
+          17.000000000001215,
+          12.0,
+          17.0
+        ],
+        "volume_mm3": 1304.961297624476,
+        "analytic_volume_mm3": 1304.9612976244525,
+        "cylinders": [
+          [
+            2.2,
+            69.0,
+            10.0,
+            12.0,
+            14.5
+          ],
+          [
+            4.1,
+            69.0,
+            10.0,
+            14.5,
+            17.0
+          ]
+        ],
+        "position": 2,
+        "address_xcaf": [
+          "0:1:1:1",
+          "0:1:1:1:2"
+        ],
+        "definition_label": "0:1:1:3",
+        "world_matrix_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            58.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            5.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            12.0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "P3_SCREW": {
+        "bbox_mm": [
+          65.0,
+          73.0,
+          6.0,
+          14.0,
+          6.0,
+          17.0
+        ],
+        "volume_mm3": 224.8267543553772,
+        "analytic_volume_mm3": 224.82675435537078,
+        "cylinders": [
+          [
+            4.0,
+            69.0,
+            10.0,
+            14.5,
+            17.0
+          ],
+          [
+            2.0,
+            69.0,
+            10.0,
+            6.0,
+            14.5
+          ]
+        ],
+        "position": 3,
+        "address_xcaf": [
+          "0:1:1:1",
+          "0:1:1:1:3"
+        ],
+        "definition_label": "0:1:1:4",
+        "world_matrix_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            69.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            10.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            6.0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    "quantities": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    },
+    "pairwise_overlap_mm3": {
+      "P1_HOLDER P2_INSERT": 0.0,
+      "P1_HOLDER P3_SCREW": 0.0,
+      "P2_INSERT P3_SCREW": 0.0
+    },
+    "actual_floor_contact_mm2": 266.85719155668573,
+    "actual_side_contacts_mm2": [
+      9.848857801796115,
+      83.99999999999999,
+      48.0,
+      68.46897107449479,
+      23.584952830141496
+    ],
+    "actual_head_contact_mm2": 35.060174014062085,
+    "nominal_bottom_clearance_mm": 1.0,
+    "material_witnesses": 19,
+    "thread_confirmed": false
+  },
+  "pdf": {
+    "HLR_sample_counts": [
+      565,
+      1026,
+      1007,
+      732,
+      1247
+    ],
+    "raster_dark_fractions": {
+      "A_holder": 0.08175110673880964,
+      "A_insert": 0.08607881136950904,
+      "A_screw": 0.0,
+      "B_holder": 0.08175675675675675,
+      "B_insert": 0.08449074074074074,
+      "B_screw": 0.0,
+      "D_holder": 0.08040523844823326,
+      "D_insert": 0.08270521566901408,
+      "D_screw": 0.0,
+      "D_clearance": 0.0
+    },
+    "hatch_direction_scores": {
+      "A_holder": [
+        1.0,
+        0.0
+      ],
+      "A_insert": [
+        0.0,
+        1.0
+      ],
+      "D_holder": [
+        1.0,
+        0.0
+      ],
+      "D_insert": [
+        0.0,
+        1.0
+      ]
+    },
+    "dimension_lines": 8,
+    "actual_positions": 3,
+    "physical_text_layout": {
+      "physical_label_heights": [
+        {
+          "label": "А-А",
+          "center_baseline_mm": [
+            413,
+            58
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 1.98
+        },
+        {
+          "label": "Б-Б",
+          "center_baseline_mm": [
+            400,
+            157
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 1.98
+        },
+        {
+          "label": "В",
+          "center_baseline_mm": [
+            160,
+            240
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 1.98
+        },
+        {
+          "label": "В",
+          "center_baseline_mm": [
+            504,
+            130.5
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 1.98
+        },
+        {
+          "label": "А",
+          "center_baseline_mm": [
+            47,
+            197
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 1.98
+        },
+        {
+          "label": "А",
+          "center_baseline_mm": [
+            262,
+            197
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 1.98
+        },
+        {
+          "label": "Б",
+          "center_baseline_mm": [
+            208,
+            74
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 1.98
+        },
+        {
+          "label": "Б",
+          "center_baseline_mm": [
+            208,
+            119
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 1.98
+        }
+      ],
+      "reference_dimension_ink_height_mm": 3.528,
+      "tt_header_omitted": true,
+      "tt_above_form1": true
+    },
+    "longitudinal_screw_uncut": true,
+    "specification": {
+      "separate_A4": true,
+      "three_positions": true,
+      "three_occurrences": true,
+      "form2": {
+        "form2_mm": [
+          185,
+          40
+        ],
+        "checked_graphs": [
+          "1",
+          "2",
+          "4",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "graph9": "unknown_blank_blocker",
+        "graph35": "not_inserted_without_authority",
+        "required_segments": 24,
+        "organization_verified": false,
+        "release_allowed": false
+      }
+    }
+  },
+  "mutations_rejected": [
+    [
+      "holder_length",
+      "('component bounds/address', 'P1_HOLDER', (0.0, 80.50000000000172, 0.0, 20.0, 0.0, 16.0), (0, 80, 0, 20, 0, 16))"
+    ],
+    [
+      "pocket_floor",
+      "('independent volume', 'P1_HOLDER', 24459.38778478302, 24374.769034783683)"
+    ],
+    [
+      "pocket_shape",
+      "('independent volume', 'P1_HOLDER', 24388.76903478325, 24374.769034783683)"
+    ],
+    [
+      "blind_depth",
+      "('independent volume', 'P1_HOLDER', 24367.841822981827, 24374.769034783683)"
+    ],
+    [
+      "blind_diameter",
+      "('independent volume', 'P1_HOLDER', 24365.31284089569, 24374.769034783683)"
+    ],
+    [
+      "blind_x",
+      "('actual blind, insert bore and screw geometry', 'P1_HOLDER', [(2.1, 69.5, 10.0, 5.0, 12.0)])"
+    ],
+    [
+      "blind_y",
+      "('actual blind, insert bore and screw geometry', 'P1_HOLDER', [(2.1, 69.0, 10.5, 5.0, 12.0)])"
+    ],
+    [
+      "insert_corner",
+      "('component bounds/address', 'P2_INSERT', (58.0, 83.50000000000229, 3.0, 17.000000000000004, 12.0, 17.0), (58, 83, 3, 17, 12, 17))"
+    ],
+    [
+      "insert_thickness",
+      "('component bounds/address', 'P2_INSERT', (58.0, 83.00000000000053, 3.0, 17.000000000001215, 12.0, 17.3), (58, 83, 3, 17, 12, 17))"
+    ],
+    [
+      "insert_bore",
+      "('independent volume', 'P2_INSERT', 1301.427005889187, 1304.9612976244525)"
+    ],
+    [
+      "insert_cb",
+      "('independent volume', 'P2_INSERT', 1298.4424928682768, 1304.9612976244525)"
+    ],
+    [
+      "insert_cb_depth",
+      "('independent volume', 'P2_INSERT', 1293.6798384054346, 1304.9612976244525)"
+    ],
+    [
+      "screw_shank",
+      "('independent volume', 'P3_SCREW', 235.77520475313798, 224.82675435537078)"
+    ],
+    [
+      "screw_head",
+      "('component bounds/address', 'P3_SCREW', (64.9, 73.1, 5.9, 14.1, 6.0, 17.0), (65, 73, 6, 14, 6, 17))"
+    ],
+    [
+      "screw_length",
+      "('component bounds/address', 'P3_SCREW', (65.0, 73.0, 6.0, 14.0, 6.0, 17.4), (65, 73, 6, 14, 6, 17))"
+    ],
+    [
+      "screw_slot",
+      "('independent volume', 'P3_SCREW', 222.3065386001959, 224.82675435537078)"
+    ],
+    [
+      "insert_x",
+      "('occurrence address/transform', 'P2_INSERT', 'local_matrix_mm', [[1.0, 0.0, 0.0, 58.4], [0.0, 1.0, 0.0, 5.0], [0.0, 0.0, 1.0, 12.0], [0, 0, 0, 1]])"
+    ],
+    [
+      "insert_y",
+      "('occurrence address/transform', 'P2_INSERT', 'local_matrix_mm', [[1.0, 0.0, 0.0, 58.0], [0.0, 1.0, 0.0, 5.4], [0.0, 0.0, 1.0, 12.0], [0, 0, 0, 1]])"
+    ],
+    [
+      "insert_gap",
+      "('occurrence address/transform', 'P2_INSERT', 'local_matrix_mm', [[1.0, 0.0, 0.0, 58.0], [0.0, 1.0, 0.0, 5.0], [0.0, 0.0, 1.0, 12.4], [0, 0, 0, 1]])"
+    ],
+    [
+      "insert_rotated",
+      "('occurrence address/transform', 'P2_INSERT', 'local_matrix_mm', [[0.999390827, -0.0348994967, 0.0, 58.0], [0.0348994967, 0.999390827, 0.0, 5.0], [0.0, 0.0, 1.0, 12.0], [0, 0, 0, 1]])"
+    ],
+    [
+      "screw_x",
+      "('occurrence address/transform', 'P3_SCREW', 'local_matrix_mm', [[1.0, 0.0, 0.0, 69.3], [0.0, 1.0, 0.0, 10.0], [0.0, 0.0, 1.0, 6.0], [0, 0, 0, 1]])"
+    ],
+    [
+      "screw_y",
+      "('occurrence address/transform', 'P3_SCREW', 'local_matrix_mm', [[1.0, 0.0, 0.0, 69.0], [0.0, 1.0, 0.0, 10.3], [0.0, 0.0, 1.0, 6.0], [0, 0, 0, 1]])"
+    ],
+    [
+      "screw_gap",
+      "('occurrence address/transform', 'P3_SCREW', 'local_matrix_mm', [[1.0, 0.0, 0.0, 69.0], [0.0, 1.0, 0.0, 10.0], [0.0, 0.0, 1.0, 6.4], [0, 0, 0, 1]])"
+    ],
+    [
+      "screw_rotated",
+      "('occurrence address/transform', 'P3_SCREW', 'local_matrix_mm', [[0.0, -1.0, 0.0, 69.0], [1.0, 0.0, 0.0, 10.0], [0.0, 0.0, 1.0, 6.0], [0, 0, 0, 1]])"
+    ],
+    [
+      "screw_missing",
+      "actual XCAF occurrence names/count"
+    ],
+    [
+      "names_swap",
+      "('occurrence address/transform', 'P2_INSERT', 'local_matrix_mm', [[1.0, 0.0, 0.0, 69.0], [0.0, 1.0, 0.0, 10.0], [0.0, 0.0, 1.0, 6.0], [0, 0, 0, 1]])"
+    ],
+    [
+      "wrong_definition",
+      "independent XCAF tree"
+    ],
+    [
+      "extra_insert",
+      "actual XCAF occurrence names/count"
+    ],
+    [
+      "no_holder_hatch",
+      "('hatch or uncut screw/clearance', {'A_holder': 0.0, 'A_insert': 0.08607881136950904, 'A_screw': 0.0, 'B_holder': 0.08175675675675675, 'B_insert': 0.08449074074074074, 'B_screw': 0.0, 'D_holder': 0.08040523844823326, 'D_insert': 0"
+    ],
+    [
+      "same_hatch",
+      "('distinct hatch direction', {'A_holder': [1.0, 0.0], 'A_insert': [1.0, 0.0], 'D_holder': [1.0, 0.0], 'D_insert': [0.0, 1.0]})"
+    ],
+    [
+      "no_insert_hatch",
+      "('hatch or uncut screw/clearance', {'A_holder': 0.08175110673880964, 'A_insert': 0.08607881136950904, 'A_screw': 0.0, 'B_holder': 0.08175675675675675, 'B_insert': 0.0, 'B_screw': 0.0, 'D_holder': 0.08040523844823326, 'D_insert': 0"
+    ],
+    [
+      "small_label",
+      "('physical label cap height', 'А-А', (413, 58), 5.009444444444444, 3.5277777777777772)"
+    ],
+    [
+      "wrong_caption",
+      "('addressed normative text', 'Б-Б', (400, 157), 0)"
+    ],
+    [
+      "wrong_length",
+      "('addressed text', '83*', (138, 127.498))"
+    ],
+    [
+      "wrong_insert_x",
+      "('addressed text', '58*', (113, 211.498))"
+    ],
+    [
+      "wrong_screw_x",
+      "('addressed text', '69*', (124, 225.498))"
+    ],
+    [
+      "reverse_A",
+      "('addressed normative text', 'А', (47, 197), 0)"
+    ],
+    [
+      "wrong_position_insert",
+      "('addressed text', '2', (231, 154.212))"
+    ],
+    [
+      "wrong_position_screw",
+      "('addressed text', '3', (161.5, 144.212))"
+    ],
+    [
+      "wrong_position_anchor",
+      "three actual position markers"
+    ],
+    [
+      "wrong_clearance",
+      "('addressed text', '1*', (232.298, 378.001))"
+    ],
+    [
+      "detail_missing",
+      "('missing HLR', 4)"
+    ],
+    [
+      "old_tt_header",
+      "TT header without characteristic"
+    ],
+    [
+      "wrong_name",
+      "spec designation/name"
+    ],
+    [
+      "wrong_quantity",
+      "spec count"
+    ],
+    [
+      "spec quantity masked",
+      "spec position or quantity masked"
+    ]
+  ],
+  "sha256": {
+    "SPURV-0135.step": "28b20e8cdac471ef9064d53050982cbb23ce1d5072a4e7774c5529f2a1a096f3",
+    "SPURV-0135.pdf": "3379504d799d50dc10e3c0feb75bf65c8c6dfd0861fa78c1e43cab0cfb9d2e9f",
+    "specification.pdf": "23c5054d0cda074dab69955cd1896702d03c558a7656ee6fa26df5bffab26a77",
+    "specification.csv": "f34be17e05335b233937413184718e6210037fe2837b7db03e4c391a3ce501e5",
+    "requirements.json": "3041c15ff91e4e7493b5f62d29f72c89476d4fe3273966eb7129a957b117adca",
+    "xcaf-inventory.json": "d75bbba69aeb56cbcf7dcbf6203a85a15fad1b5e58e89e885ab8f0989a17f2ae"
+  }
+}

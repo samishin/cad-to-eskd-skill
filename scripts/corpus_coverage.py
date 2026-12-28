@@ -27,6 +27,11 @@ for cat,group in {
  for p in group.split():
     if p in PROFILE_CATEGORIES:raise ValueError('duplicate classification')
     PROFILE_CATEGORIES[p]=cat
+from recovered_profile_routes import PROFILES as RECOVERED_PROFILES
+for profile, meta in RECOVERED_PROFILES.items():
+    if profile in PROFILE_CATEGORIES or meta["category"] not in CATEGORIES: raise ValueError("duplicate or unknown recovered classification")
+    PROFILE_CATEGORIES[profile]=meta["category"]
+
 def coverage(manifest,report=None):
     if sum(t for t,_ in CATEGORIES.values())!=manifest['target']:raise ValueError('target mismatch')
     rows=manifest['sheets']

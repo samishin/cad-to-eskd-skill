@@ -1,0 +1,339 @@
+{
+  "status": "pass",
+  "step_sha256": "1c43f89eefb4f321200d003dc6e83db2e2df2843a537760d98df3266b57f479c",
+  "pdf_sha256": "93aaf469e683ab7f6836c0169804e7b5beab3afe3041a91d2f42b12487ea0988",
+  "geometry": {
+    "solid_count": 1,
+    "cylinders": [
+      {
+        "x1_mm": 0.0,
+        "x2_mm": 14.0,
+        "diameter_mm": 16.0,
+        "axis_yz_mm": [
+          0.0,
+          0.0
+        ],
+        "eccentricity_mm": 0.0,
+        "phase_deg": null
+      },
+      {
+        "x1_mm": 14.0,
+        "x2_mm": 21.0,
+        "diameter_mm": 36.0,
+        "axis_yz_mm": [
+          4.914912265734,
+          3.441458618106
+        ],
+        "eccentricity_mm": 5.999999999999882,
+        "phase_deg": 34.99999999999757
+      },
+      {
+        "x1_mm": 21.0,
+        "x2_mm": 37.0,
+        "diameter_mm": 14.0,
+        "axis_yz_mm": [
+          9.829824531468,
+          6.882917236213
+        ],
+        "eccentricity_mm": 12.000000000000338,
+        "phase_deg": 35.00000000000148
+      },
+      {
+        "x1_mm": 37.0,
+        "x2_mm": 44.0,
+        "diameter_mm": 36.0,
+        "axis_yz_mm": [
+          4.914912265734,
+          3.441458618106
+        ],
+        "eccentricity_mm": 5.999999999999882,
+        "phase_deg": 34.99999999999757
+      },
+      {
+        "x1_mm": 44.0,
+        "x2_mm": 58.0,
+        "diameter_mm": 18.0,
+        "axis_yz_mm": [
+          0.0,
+          0.0
+        ],
+        "eccentricity_mm": 0.0,
+        "phase_deg": null
+      },
+      {
+        "x1_mm": 58.0,
+        "x2_mm": 65.0,
+        "diameter_mm": 36.0,
+        "axis_yz_mm": [
+          -3.830222215595,
+          3.213938048433
+        ],
+        "eccentricity_mm": 5.000000000000279,
+        "phase_deg": 139.99999999999815
+      },
+      {
+        "x1_mm": 65.0,
+        "x2_mm": 83.0,
+        "diameter_mm": 12.0,
+        "axis_yz_mm": [
+          -7.66044443119,
+          6.427876096865
+        ],
+        "eccentricity_mm": 9.999999999999915,
+        "phase_deg": 140.00000000000253
+      },
+      {
+        "x1_mm": 83.0,
+        "x2_mm": 90.0,
+        "diameter_mm": 36.0,
+        "axis_yz_mm": [
+          -3.830222215595,
+          3.213938048433
+        ],
+        "eccentricity_mm": 5.000000000000279,
+        "phase_deg": 139.99999999999815
+      },
+      {
+        "x1_mm": 90.0,
+        "x2_mm": 104.0,
+        "diameter_mm": 16.0,
+        "axis_yz_mm": [
+          0.0,
+          0.0
+        ],
+        "eccentricity_mm": 0.0,
+        "phase_deg": null
+      }
+    ],
+    "planar_transitions": [
+      [
+        0.0,
+        -1.0,
+        201.06192982974667
+      ],
+      [
+        14.0,
+        -1.0,
+        816.8140899333462
+      ],
+      [
+        21.0,
+        1.0,
+        863.9379797371931
+      ],
+      [
+        37.0,
+        -1.0,
+        863.9379797371931
+      ],
+      [
+        44.0,
+        1.0,
+        763.4070148223198
+      ],
+      [
+        58.0,
+        -1.0,
+        763.4070148223198
+      ],
+      [
+        65.0,
+        1.0,
+        904.7786842338604
+      ],
+      [
+        83.0,
+        -1.0,
+        904.7786842338604
+      ],
+      [
+        90.0,
+        1.0,
+        816.8140899333462
+      ],
+      [
+        104.0,
+        1.0,
+        201.06192982974667
+      ]
+    ],
+    "signed_phase_difference_deg": 105.00000000000107,
+    "analytic_volume_mm3": 42191.589337710924,
+    "actual_volume_mm3": 42191.58933771097
+  },
+  "pdf": {
+    "actual_HLR_segments": [
+      1626,
+      1620,
+      1153
+    ],
+    "removed_sections": 2,
+    "hatch_ink": [
+      0.09027777777777778,
+      0.1527777777777778
+    ],
+    "table_rows": 9,
+    "dimension_lines": 1,
+    "cap_heights_mm": {
+      "А-А": [
+        7.013907403488539,
+        7.013907403488539
+      ],
+      "Б-Б": [
+        6.9768213101455725,
+        6.9768213101455725
+      ],
+      "104*": [
+        3.4884106550727862,
+        3.5000000592424634,
+        3.5046358209103343
+      ]
+    },
+    "release_allowed": false
+  },
+  "negatives": [
+    {
+      "case": "STEP first_phase",
+      "rejected": true,
+      "reason": "('actual cylinder interval, axis and phase', 1, 14.0, 21.0, 36.0, 6.00000000000035, 35.99999999999948)"
+    },
+    {
+      "case": "STEP second_phase",
+      "rejected": true,
+      "reason": "('actual cylinder interval, axis and phase', 5, 58.0, 65.0, 36.0, 4.999999999999772, 137.0000000000053)"
+    },
+    {
+      "case": "STEP mirror",
+      "rejected": true,
+      "reason": "('actual cylinder interval, axis and phase', 1, 14.0, 21.0, 36.0, 5.999999999999882, 325.00000000000244)"
+    },
+    {
+      "case": "STEP second_offset",
+      "rejected": true,
+      "reason": "('actual cylinder interval, axis and phase', 6, 65.0, 83.0, 12.0, 11.000000000000227, 140.00000000000054)"
+    },
+    {
+      "case": "STEP cheek_offset",
+      "rejected": true,
+      "reason": "('actual cylinder interval, axis and phase', 1, 14.0, 21.0, 36.0, 6.599999999999771, 35.00000000000241)"
+    },
+    {
+      "case": "STEP cheek_diameter",
+      "rejected": true,
+      "reason": "('actual cylinder interval, axis and phase', 7, 83.0, 90.0, 36.4, 5.000000000000279, 139.99999999999815)"
+    },
+    {
+      "case": "STEP journal_diameter",
+      "rejected": true,
+      "reason": "('actual cylinder interval, axis and phase', 2, 21.0, 37.0, 14.4, 12.000000000000338, 35.00000000000148)"
+    },
+    {
+      "case": "STEP cheek_width",
+      "rejected": true,
+      "reason": "('actual cylinder interval, axis and phase', 5, 58.0, 65.5, 36.0, 5.000000000000279, 139.99999999999815)"
+    },
+    {
+      "case": "STEP main_offset",
+      "rejected": true,
+      "reason": "('actual cylinder interval, axis and phase', 4, 44.0, 58.0, 18.0, 0.2, 0.0)"
+    },
+    {
+      "case": "STEP swap_angles",
+      "rejected": true,
+      "reason": "('actual cylinder interval, axis and phase', 1, 14.0, 21.0, 36.0, 5.999999999999949, 140.00000000000253)"
+    },
+    {
+      "case": "STEP length",
+      "rejected": true,
+      "reason": "('actual cylinder interval, axis and phase', 8, 90.0, 104.5, 16.0, 0.0, 0)"
+    },
+    {
+      "case": "STEP shift",
+      "rejected": true,
+      "reason": "('actual cylinder interval, axis and phase', 0, 0.7, 14.7, 16.0, 0.0, 0)"
+    },
+    {
+      "case": "PDF no_hatch",
+      "rejected": true,
+      "reason": "('section hatch', 'A', 0.0)"
+    },
+    {
+      "case": "PDF small_label",
+      "rejected": true,
+      "reason": "('physical cap', 'А-А', [3.5069537017442696, 3.5069537017442696])"
+    },
+    {
+      "case": "PDF wrong_label",
+      "rejected": true,
+      "reason": "section labels"
+    },
+    {
+      "case": "PDF wrong_end_label",
+      "rejected": true,
+      "reason": "displaced view reference"
+    },
+    {
+      "case": "PDF missing_axis",
+      "rejected": true,
+      "reason": "центр (384.659649062936, 91.23416552757399): нет непрерывного штриха по оси (1, 0)"
+    },
+    {
+      "case": "PDF wrong_vector",
+      "rejected": true,
+      "reason": "('arrow', (384.659649062936, 91.23416552757399), (0.8191520442889769, -0.5735764363510671))"
+    },
+    {
+      "case": "PDF bad_cut",
+      "rejected": true,
+      "reason": "section mark"
+    },
+    {
+      "case": "PDF wrong_length",
+      "rejected": true,
+      "reason": "overall actual dimension"
+    },
+    {
+      "case": "PDF wrong_table_phase",
+      "rejected": true,
+      "reason": "('table cell', 7, 5, '140')"
+    },
+    {
+      "case": "PDF wrong_table_dia",
+      "rejected": true,
+      "reason": "('table cell', 8, 3, '36')"
+    },
+    {
+      "case": "PDF wrong_table_offset",
+      "rejected": true,
+      "reason": "('table cell', 3, 4, '12')"
+    },
+    {
+      "case": "PDF wrong_table_x",
+      "rejected": true,
+      "reason": "('table cell', 6, 2, '65')"
+    },
+    {
+      "case": "PDF swap_table",
+      "rejected": true,
+      "reason": "('table cell', 3, 0, '3')"
+    },
+    {
+      "case": "PDF wrong_tt",
+      "rejected": true,
+      "reason": "TT training tolerance"
+    },
+    {
+      "case": "PDF missing_end",
+      "rejected": true,
+      "reason": "('native HLR contour', 'E', (-3.830222215595, 21.213938048433), (-4.030036725589709, 21.212828963197598))"
+    },
+    {
+      "case": "PDF swapped_section",
+      "rejected": true,
+      "reason": "actual removed section"
+    }
+  ],
+  "negative_count": 28,
+  "exact_repeat": true,
+  "manufacturing_release_allowed": false
+}

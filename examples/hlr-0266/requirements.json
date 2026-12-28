@@ -1,0 +1,25 @@
+{
+ "schema":1,"designation":"СПУРВ.0266","drawing_designation":"СПУРВ.0266 СБ","name":"Кожух сварной","revision":"01",
+ "authority":"Авторское гражданское учебное задание: открытый нерассчитанный кожух осмотровой оснастки, два условных вида соединений. Не сосуд, не герметизация, не расчет нагрузки.",
+ "manufacturing_release_allowed":false,
+ "parts":[
+  {"position":1,"designation":"СПУРВ.0266.001","name":"Обечайка прямоугольная","quantity":1,"occurrences":["P1_SHELL"]},
+  {"position":2,"designation":"СПУРВ.0266.002","name":"Дно вставное","quantity":1,"occurrences":["P2_BOTTOM"]},
+  {"position":3,"designation":"СПУРВ.0266.003","name":"Ушко","quantity":2,"occurrences":["P3_EAR_LEFT","P3_EAR_RIGHT"]}
+ ],
+ "shell":{"size":[120,90,46],"wall":4},
+ "bottom":{"size":[112,82,5],"position":[4,4,5]},
+ "ear":{"size":[22,24,5],"hole_local":[11,12],"hole_d":8,"positions":[[-22,30,16],[120,30,16]]},
+ "gabarits_reference_mm":[164,90,46],
+ "mount_hole_d_deviation_mm":0.1,"mount_center_spacing_mm":142,"mount_center_spacing_deviation_mm":0.2,"mount_center_y_mm":42,"mount_center_y_deviation_mm":0.1,
+ "author_training_weld_conditions":{
+  "material_basis":"Стальные образцы для учебного условного обозначения; марка, свойства, сортамент и процесс не подтверждены.",
+  "standard":"ГОСТ 5264-80","type":"Т1","leg_mm":4,"no_bead_in_STEP":true,"manufacturing_approval":false,
+  "groups":[
+   {"number":1,"kind":"closed_continuous","face":"top inserted bottom","joint_count":1,"pair":["P1_SHELL","P2_BOTTOM"],"polyline":[[4,4,10],[116,4,10],[116,86,10],[4,86,10],[4,4,10]]},
+   {"number":2,"kind":"open_continuous","face":"top ears","joint_count":2,"pairs":[["P1_SHELL","P3_EAR_LEFT"],["P1_SHELL","P3_EAR_RIGHT"]],"segments":[[[0,30,21],[0,54,21]],[[120,30,21],[120,54,21]]]}
+  ]
+ },
+ "detail_drawings_included":false,"mass_material_authority":null,"welding_process_validation":false,
+ "release_blockers":["Материал, свойства, режим, контроль шва, технология, подписи и деталировка не утверждены.","CAD не содержит физические валики и не доказывает провар или герметичность.","Учебная сборка, не производство."]
+}

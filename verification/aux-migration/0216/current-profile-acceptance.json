@@ -1,0 +1,83 @@
+{
+  "id": "СПУРВ.0216",
+  "pdf_sha256": "260003a84252a3161ccfde7339827795abba5d808659d1265656bb681b4c4dd3",
+  "profile": "symmetric_gauge_support_half_view_section_bottom_local",
+  "evidence": {
+    "pdf_sha256": "260003a84252a3161ccfde7339827795abba5d808659d1265656bb681b4c4dd3",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "symmetric_gauge_support_half_view_section_bottom_local_fixed_nominal_01",
+    "evidence": {
+      "form1_checked": true,
+      "vector_raster_samples": [
+        1274,
+        1031,
+        5470,
+        1184
+      ],
+      "actual_half_axis": true,
+      "local_boundary": true,
+      "chamfer_groups": 3,
+      "diameters_broken_beyond_axis": 3,
+      "roughness_addresses": 4,
+      "dimension_count": 17,
+      "manufacturing_release_allowed": false,
+      "paper_spacing": [
+        {
+          "id": "overall-H",
+          "against": "contour",
+          "centerline_gap_mm": 27,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "flange-height",
+          "against": "contour",
+          "centerline_gap_mm": 12,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "OD",
+          "against": "contour",
+          "centerline_gap_mm": 37,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "boss-OD",
+          "against": "contour",
+          "centerline_gap_mm": 31,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        }
+      ],
+      "geometry": {
+        "symmetry": {
+          "mirror_volume_delta_mm3": [
+            2.08092387765646e-09,
+            0.0
+          ],
+          "reflection_samples": [
+            2451,
+            1724
+          ],
+          "axis_physical_edge": false
+        },
+        "faces": 32,
+        "volume_mm3": 120377.8214532666,
+        "analytic_volume_mm3": 120377.82145326988,
+        "material_void_probes": 332,
+        "conical_chamfers": 4,
+        "pocket_quarter_cylinders": 8
+      }
+    }
+  },
+  "proof_sha256": "e6221786f77e16ebb937ff7a822907bfb6f316b560b9d855b150b4e2796d7f73",
+  "render_log_sha256": "8054b8a135ffc9bf768c51d70712950a0dc4dcf8410012acaebdfbda57767c78",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

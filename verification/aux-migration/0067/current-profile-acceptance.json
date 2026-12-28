@@ -1,0 +1,219 @@
+{
+  "id": "СПУРВ.0067",
+  "pdf_sha256": "db14b073e1085ff515c5d46ac7fd2e9f6ce4ccf687abaa1cb1691a89c29cf4c0",
+  "profile": "v_block_relief",
+  "evidence": {
+    "pdf_sha256": "db14b073e1085ff515c5d46ac7fd2e9f6ce4ccf687abaa1cb1691a89c29cf4c0",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "v_block_relief_fixed_nominal_01",
+    "evidence": {
+      "roughness": {
+        "result": "pass",
+        "main_scale": 1.5,
+        "bracket_scale": 1,
+        "parameter": "Ra 6,3"
+      },
+      "text_layout_normative_subset": {
+        "physical_label_heights": [
+          {
+            "label": "А-А",
+            "center_baseline_mm": [
+              435,
+              18
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "Б-Б",
+            "center_baseline_mm": [
+              435,
+              163
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "А",
+            "center_baseline_mm": [
+              41,
+              264
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "А",
+            "center_baseline_mm": [
+              258.5,
+              264
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "Б",
+            "center_baseline_mm": [
+              62,
+              137
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "Б",
+            "center_baseline_mm": [
+              62,
+              354
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          }
+        ],
+        "reference_dimension_ink_height_mm": 3.457,
+        "tt_header_omitted": true,
+        "tt_above_form1": true
+      },
+      "full_HLR_sample_counts": [
+        734,
+        3910,
+        824,
+        1465
+      ],
+      "rear_surfaces_visible_unhatched": true,
+      "table_cells": 15,
+      "checked_crosses": 4,
+      "checked_dim_lines": 15,
+      "checked_positional_leaders": 4,
+      "unilateral": [
+        {
+          "nominal": "⌀8,5",
+          "deviation": "+0,1",
+          "origin_mm": [
+            372.939,
+            275.3
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "⌀15",
+          "deviation": "+0,2",
+          "origin_mm": [
+            499.852,
+            225.3
+          ],
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        }
+      ],
+      "chamfer_exterior_arrows": true,
+      "angle_arc": true,
+      "geometry": {
+        "faces": 37,
+        "cylinders": [
+          [
+            7.5,
+            18.0,
+            11.0,
+            7.0,
+            12.0
+          ],
+          [
+            7.5,
+            82.0,
+            11.0,
+            7.0,
+            12.0
+          ],
+          [
+            7.5,
+            18.0,
+            89.0,
+            7.0,
+            12.0
+          ],
+          [
+            7.5,
+            82.0,
+            89.0,
+            7.0,
+            12.0
+          ],
+          [
+            4.25,
+            18.0,
+            11.0,
+            0.6,
+            7.0
+          ],
+          [
+            4.25,
+            82.0,
+            11.0,
+            0.6,
+            7.0
+          ],
+          [
+            4.25,
+            18.0,
+            89.0,
+            0.6,
+            7.0
+          ],
+          [
+            4.25,
+            82.0,
+            89.0,
+            0.6,
+            7.0
+          ]
+        ],
+        "cones": [
+          [
+            44.999999999974314,
+            18.0,
+            11.0,
+            4.850000000004349,
+            0.0,
+            0.6000000000000008
+          ],
+          [
+            44.999999999974314,
+            82.0,
+            11.0,
+            4.850000000004349,
+            0.0,
+            0.6
+          ],
+          [
+            44.999999999974314,
+            18.0,
+            89.0,
+            4.850000000004349,
+            0.0,
+            0.6000000000000008
+          ],
+          [
+            44.999999999974314,
+            82.0,
+            89.0,
+            4.850000000004349,
+            0.0,
+            0.6
+          ]
+        ],
+        "A_cut_section_z_mm": 26,
+        "A_full_view_z_mm": 38,
+        "B_cut_section_z_mm": 12,
+        "B_full_view_z_mm": 38,
+        "volume_mm3": 209752.71645443403,
+        "analytical_volume_mm3": 209752.71645443424
+      }
+    }
+  },
+  "proof_sha256": "4b04397017bcd6e94f5318747545cb46fdf9139c63b5f944287b54e2d4f74e7c",
+  "render_log_sha256": "1b8dcef70d7a3c14f190106256918064a8491e66fa4d05b3e8cff19468ba0c19",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

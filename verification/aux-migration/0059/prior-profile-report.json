@@ -1,0 +1,210 @@
+{
+  "status": "educational prototype",
+  "manufacturing_release_allowed": false,
+  "verified": {
+    "form1": {
+      "format": "А2",
+      "page_mm": [
+        594.0,
+        420.0
+      ],
+      "frame_margins_mm": [
+        20,
+        5,
+        5,
+        5
+      ],
+      "form1_mm": [
+        185,
+        55
+      ],
+      "fields_checked": [
+        "1",
+        "2",
+        "3",
+        "6",
+        "8",
+        "10",
+        "35"
+      ],
+      "approval_checked": false,
+      "organization_field_9": "blank_unconfirmed",
+      "release_blocker": "organization_not_confirmed"
+    },
+    "source_tokens": 31,
+    "unilateral_deviations": [
+      {
+        "nominal": "⌀48h6",
+        "deviation": "(-0,016)",
+        "origin_mm": [
+          193.85,
+          123.699
+        ],
+        "baseline_offset_mm": 0.65,
+        "size_ratio": 0.714
+      },
+      {
+        "nominal": "⌀20H7",
+        "deviation": "(+0,021)",
+        "origin_mm": [
+          214.1,
+          123.653
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      },
+      {
+        "nominal": "8",
+        "deviation": "+0,025",
+        "origin_mm": [
+          499.162,
+          54.9
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      }
+    ],
+    "thread_arc": {
+      "radius_mm": 30,
+      "sweep_deg": 270.0,
+      "fixed_start_deg": 40.0001,
+      "line_mm": 0.22
+    },
+    "cut_arrows": [
+      {
+        "tip_mm": [
+          111,
+          33
+        ],
+        "direction": [
+          1,
+          0
+        ],
+        "letter": "А",
+        "line_mm": 0.65
+      },
+      {
+        "tip_mm": [
+          111,
+          217
+        ],
+        "direction": [
+          1,
+          0
+        ],
+        "letter": "А",
+        "line_mm": 0.65
+      },
+      {
+        "tip_mm": [
+          315,
+          255
+        ],
+        "direction": [
+          1,
+          0
+        ],
+        "letter": "Б",
+        "line_mm": 0.65
+      },
+      {
+        "tip_mm": [
+          315,
+          369
+        ],
+        "direction": [
+          1,
+          0
+        ],
+        "letter": "Б",
+        "line_mm": 0.65
+      }
+    ],
+    "BRep_A_edges": 38,
+    "BRep_B_edges": 6,
+    "independent_outline_samples": [
+      594,
+      261
+    ],
+    "HLR_projection_samples": [
+      808,
+      836
+    ],
+    "section_visibility": "checked",
+    "dimension_spacing": [
+      {
+        "id": "flange-upper-contour",
+        "against": "contour",
+        "centerline_gap_mm": 10.5,
+        "minimum_mm": 10.0,
+        "both_visible": true,
+        "state": "selected_pair_ok"
+      },
+      {
+        "id": "flange-upper-parallel",
+        "against": "dimension",
+        "centerline_gap_mm": 8.0,
+        "minimum_mm": 7.0,
+        "both_visible": true,
+        "state": "selected_pair_ok"
+      },
+      {
+        "id": "flange-lower-contour",
+        "against": "contour",
+        "centerline_gap_mm": 10.5,
+        "minimum_mm": 10.0,
+        "both_visible": true,
+        "state": "selected_pair_ok"
+      },
+      {
+        "id": "flange-lower-parallel",
+        "against": "dimension",
+        "centerline_gap_mm": 8.5,
+        "minimum_mm": 7.0,
+        "both_visible": true,
+        "state": "selected_pair_ok"
+      }
+    ]
+  },
+  "mutations_rejected": [
+    "slot_shift_same_volume",
+    "whole_flats_shift",
+    "hole_shift_same_volume",
+    "old_detail_letter",
+    "old_tt_heading",
+    "slotdim",
+    "thread",
+    "rough",
+    "swap_tolerance",
+    "missing_b",
+    "printed_zero",
+    "missing_parentheses",
+    "wrong_deviation_row",
+    "missing_thread_arc",
+    "wrong_thread_arc_radius",
+    "arc_on_axis",
+    "shift_reference_arc",
+    "full_thread_circle",
+    "thick_thread_arc",
+    "reverse_A_arrow",
+    "wrong_B_label",
+    "old_spacing_upper",
+    "old_spacing_lower",
+    "tight_parallel_lower",
+    "form9_extra_divider",
+    "form9_invented_organization",
+    "masked_b"
+  ],
+  "volume_delta_mm3": {
+    "slot_shift_same_volume": 7.39496317692101e-05,
+    "whole_flats_shift": -67.54431326757185,
+    "hole_shift_same_volume": -7.671784260310233e-05
+  },
+  "volume_mm3": 175011.70544144028,
+  "approximate_mass_kg_symbolic_threads": 1.373841887715306,
+  "sha256": {
+    "SPURV-0059.step": "62027c440a8e3812b6ed46a004d43a19d45c418b5282156f2ddeba7d4bd22eda",
+    "SPURV-0059.pdf": "d1cce4e1c759c7b841af410d1fd25d7c354fb4f01e85402933544f0307630738",
+    "requirements.json": "4640b1fffbc00a0638799c24e7e3048ebf195a1d1a896c51e0539bd40d40646c"
+  }
+}

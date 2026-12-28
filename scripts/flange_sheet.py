@@ -118,7 +118,7 @@ def drawing(out,g,*,label_factor=1):
     # ГОСТ Р 2.104-2023, форма 1; организация/масса/версия не подтверждены.
     form1(s,designation=g["requirements"]["designation"],name="Фланец со ступицей",
           material=g["requirements"]["material"],scale="1:1",page_format="А3",
-          revision=None,blank_organization=True,auxiliary=False)
+          revision=None,blank_organization=True,auxiliary=True)
     s.finish()
     return w, (p,q,rb_tip,end_tip)
 

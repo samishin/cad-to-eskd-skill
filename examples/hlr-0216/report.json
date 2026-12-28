@@ -1,272 +1,89 @@
 {
-  "status": "pass",
-  "geometry": {
-    "symmetry": {
-      "mirror_volume_delta_mm3": [
-        2.08092387765646e-09,
-        0.0
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "260003a84252a3161ccfde7339827795abba5d808659d1265656bb681b4c4dd3",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "symmetric_gauge_support_half_view_section_bottom_local_fixed_nominal_01",
+    "evidence": {
+      "form1_checked": true,
+      "vector_raster_samples": [
+        1274,
+        1031,
+        5470,
+        1184
       ],
-      "reflection_samples": [
-        2451,
-        1724
+      "actual_half_axis": true,
+      "local_boundary": true,
+      "chamfer_groups": 3,
+      "diameters_broken_beyond_axis": 3,
+      "roughness_addresses": 4,
+      "dimension_count": 17,
+      "manufacturing_release_allowed": false,
+      "paper_spacing": [
+        {
+          "id": "overall-H",
+          "against": "contour",
+          "centerline_gap_mm": 27,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "flange-height",
+          "against": "contour",
+          "centerline_gap_mm": 12,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "OD",
+          "against": "contour",
+          "centerline_gap_mm": 37,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "boss-OD",
+          "against": "contour",
+          "centerline_gap_mm": 31,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        }
       ],
-      "axis_physical_edge": false
-    },
-    "faces": 32,
-    "volume_mm3": 120377.8214532666,
-    "analytic_volume_mm3": 120377.82145326988,
-    "material_void_probes": 332,
-    "conical_chamfers": 4,
-    "pocket_quarter_cylinders": 8
-  },
-  "pdf": {
-    "form1_checked": true,
-    "vector_raster_samples": [
-      1274,
-      1031,
-      5470,
-      1184
-    ],
-    "actual_half_axis": true,
-    "local_boundary": true,
-    "chamfer_groups": 3,
-    "diameters_broken_beyond_axis": 3,
-    "roughness_addresses": 4,
-    "dimension_count": 17,
-    "manufacturing_release_allowed": false,
-    "paper_spacing": [
-      {
-        "id": "overall-H",
-        "against": "contour",
-        "centerline_gap_mm": 27,
-        "minimum_mm": 10.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "flange-height",
-        "against": "contour",
-        "centerline_gap_mm": 12,
-        "minimum_mm": 10.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "OD",
-        "against": "contour",
-        "centerline_gap_mm": 37,
-        "minimum_mm": 10.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
-      },
-      {
-        "id": "boss-OD",
-        "against": "contour",
-        "centerline_gap_mm": 31,
-        "minimum_mm": 10.0,
-        "both_visible": true,
-        "state": "selected_pair_ok"
+      "geometry": {
+        "symmetry": {
+          "mirror_volume_delta_mm3": [
+            2.08092387765646e-09,
+            0.0
+          ],
+          "reflection_samples": [
+            2451,
+            1724
+          ],
+          "axis_physical_edge": false
+        },
+        "faces": 32,
+        "volume_mm3": 120377.8214532666,
+        "analytic_volume_mm3": 120377.82145326988,
+        "material_void_probes": 332,
+        "conical_chamfers": 4,
+        "pocket_quarter_cylinders": 8
       }
-    ]
-  },
-  "negatives": [
-    {
-      "case": "STEP:flange_d",
-      "reason": "envelope"
-    },
-    {
-      "case": "STEP:boss_d",
-      "reason": "horizontal planes"
-    },
-    {
-      "case": "STEP:flange_h",
-      "reason": "horizontal planes"
-    },
-    {
-      "case": "STEP:height",
-      "reason": "envelope"
-    },
-    {
-      "case": "STEP:flange_chamfer",
-      "reason": "horizontal planes"
-    },
-    {
-      "case": "STEP:boss_chamfer",
-      "reason": "horizontal planes"
-    },
-    {
-      "case": "STEP:upper_d",
-      "reason": "horizontal planes"
-    },
-    {
-      "case": "STEP:lower_d",
-      "reason": "horizontal planes"
-    },
-    {
-      "case": "STEP:through_d",
-      "reason": "horizontal planes"
-    },
-    {
-      "case": "STEP:upper_depth",
-      "reason": "horizontal planes"
-    },
-    {
-      "case": "STEP:lower_depth",
-      "reason": "horizontal planes"
-    },
-    {
-      "case": "STEP:bore_chamfer",
-      "reason": "horizontal planes"
-    },
-    {
-      "case": "STEP:one_pocket",
-      "reason": "('BRep mirror asymmetry', 'YZ', 1221.371669419983)"
-    },
-    {
-      "case": "STEP:asym_x",
-      "reason": "('BRep mirror asymmetry', 'YZ', 180.00000000234286)"
-    },
-    {
-      "case": "STEP:asym_y",
-      "reason": "('BRep mirror asymmetry', 'YZ', 140.00000000203727)"
-    },
-    {
-      "case": "STEP:off_axis_y",
-      "reason": "('BRep mirror asymmetry', 'XZ', 280.000000000975)"
-    },
-    {
-      "case": "STEP:pocket_x",
-      "reason": "horizontal planes"
-    },
-    {
-      "case": "STEP:pocket_length",
-      "reason": "horizontal planes"
-    },
-    {
-      "case": "STEP:pocket_width",
-      "reason": "horizontal planes"
-    },
-    {
-      "case": "STEP:pocket_radius",
-      "reason": "horizontal planes"
-    },
-    {
-      "case": "STEP:pocket_depth",
-      "reason": "horizontal planes"
-    },
-    {
-      "case": "STEP:central_ridge_guard",
-      "reason": "axis coincides with projected physical edge; wave boundary/manual route"
-    },
-    {
-      "case": "PDF:no_hatch",
-      "reason": "('missing hatch', (196, 102))"
-    },
-    {
-      "case": "PDF:wrong_left_hatch",
-      "reason": "('unexpected hatch in view or void', (140, 140))"
-    },
-    {
-      "case": "PDF:wrong_right_view",
-      "reason": "missing/moved HLR contour"
-    },
-    {
-      "case": "PDF:solid_divider",
-      "reason": "('extraneous thick contour', 159.99999906751842, 117.00002899169921)"
-    },
-    {
-      "case": "PDF:wave_divider",
-      "reason": "true dash-dot axis divider"
-    },
-    {
-      "case": "PDF:wrong_height",
-      "reason": "('size', '50±0,2', '51±0,2')"
-    },
-    {
-      "case": "PDF:wrong_pocket_center",
-      "reason": "('size', '34±0,1', '35±0,1')"
-    },
-    {
-      "case": "PDF:wrong_upper_d",
-      "reason": "('diameter text', '⌀28±0,1', '⌀29±0,1')"
-    },
-    {
-      "case": "PDF:wrong_bore",
-      "reason": "('diameter text', '⌀20±0,05', '⌀21±0,05')"
-    },
-    {
-      "case": "PDF:wrong_lower_d",
-      "reason": "('diameter text', '⌀32±0,1', '⌀33±0,1')"
-    },
-    {
-      "case": "PDF:wrong_upper_depth",
-      "reason": "('size', '10±0,1', '11±0,1')"
-    },
-    {
-      "case": "PDF:wrong_lower_depth",
-      "reason": "('depth text', '6±0,1', '7±0,1')"
-    },
-    {
-      "case": "PDF:wrong_pocket_depth",
-      "reason": "('depth text', '5±0,1', '6±0,1')"
-    },
-    {
-      "case": "PDF:wrong_chamfer",
-      "reason": "('chamfer label', '2×45°', '3×45°')"
-    },
-    {
-      "case": "PDF:legacy_chamfer_leader",
-      "reason": "chamfer second extension"
-    },
-    {
-      "case": "PDF:wrong_bore_ra",
-      "reason": "('Ra address', (180, 112))"
-    },
-    {
-      "case": "PDF:wrong_lower_ra",
-      "reason": "exact TT, including uniquely addressed lower Ra"
-    },
-    {
-      "case": "PDF:wrong_local_letter",
-      "reason": ""
-    },
-    {
-      "case": "PDF:reverse_local_arrow",
-      "reason": "('arrow address', (244, 175), (0, -1))"
-    },
-    {
-      "case": "PDF:missing_local",
-      "reason": "missing/moved HLR contour"
-    },
-    {
-      "case": "PDF:missing_break",
-      "reason": "local thin wave"
-    },
-    {
-      "case": "PDF:wrong_pocket_length",
-      "reason": "('size', '14±0,1', '15±0,1')"
-    },
-    {
-      "case": "PDF:wrong_radius",
-      "reason": ""
-    },
-    {
-      "case": "PDF:wrong_tt",
-      "reason": "TT above Form 1"
-    },
-    {
-      "case": "PDF:missing_general",
-      "reason": ""
-    },
-    {
-      "case": "PDF:hatch_over_depth_text",
-      "reason": "('hatch over lower depth text', (199, 157))"
     }
-  ],
-  "negative_count": 48,
+  },
+  "manufacturing_release_allowed": false,
   "exact_pdf_repeat": true,
-  "step_sha256": "84600bc839df1f731ebac725fa351e3d0efcf738a782562047daccd5185e0266",
-  "pdf_sha256": "07d6287cc24ad6873ac749a5b8e917d942f46bf959ee7340f746ea007b8b7707",
-  "requirements_sha256": "3f14f0cc530eeeece6f7709ce0799dca71e9123ddee23a932eac13e309293e25",
-  "manufacturing_release_allowed": false
+  "historical_profile_report": {
+    "sha256": "54d1460be0a0a10c9810314db37647f95c829d68d1779221cd1e0f16063a467c",
+    "pdf_sha256": "07d6287cc24ad6873ac749a5b8e917d942f46bf959ee7340f746ea007b8b7707",
+    "negative_cases_not_relabelled_current": true
+  },
+  "sha256": {
+    "SPURV-0216.step": "84600bc839df1f731ebac725fa351e3d0efcf738a782562047daccd5185e0266",
+    "SPURV-0216.pdf": "260003a84252a3161ccfde7339827795abba5d808659d1265656bb681b4c4dd3",
+    "requirements.json": "3f14f0cc530eeeece6f7709ce0799dca71e9123ddee23a932eac13e309293e25"
+  }
 }

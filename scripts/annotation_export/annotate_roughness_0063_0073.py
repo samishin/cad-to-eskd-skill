@@ -234,7 +234,7 @@ def export_to(case,root,out):
   step=root/('SPURV-'+case+'.step');original=root/('SPURV-'+case+'.pdf');reqp=root/'requirements.json';req=json.loads(reqp.read_text())
   passport=json.loads((root/'corpus-passport.json').read_text());assert passport['step_sha256']==sha(step) and passport['profile_requirements_sha256']==sha(reqp) and passport['manufacturing_release_allowed'] is False
   if case=='0063':
-   assert sha(original)=='e1e8ed2e5733d45fb15050a5af7e1d833a4d41e153d93ff0df64d4594bbfa646' and sha(step)==passport['step_sha256'] and sha(reqp)==passport['profile_requirements_sha256'] and sha(original)==passport['pdf_sha256'],'pinned new 0063 source'
+   assert sha(original)=='c3dd3779131ee450486f7778f7c81c7f8a1e4d6954dce628b0b83c6017aec12d' and sha(step)==passport['step_sha256'] and sha(reqp)==passport['profile_requirements_sha256'] and sha(original)==passport['pdf_sha256'],'pinned new 0063 source'
   if case=='0063':check.validate_passport(req);s,g=check.check_model(step);check.check_pdf(original,s,g);methods=('hd','vd','leader','rough')
   else:s,a,b=check.check_model(step);check.check_pdf(original,s,a,b);methods=('hd','vd','leader','rough','frame','datum')
   tr=Trace();generation=lambda p:drawing.render(step,p)
@@ -332,7 +332,7 @@ def materialize(case,pdf,reqp,req,source,reg,designation,tr,codepaths,out):
    a['bbox_px']=box_px(a['bbox_pt'],im.size,sc);a['bbox_mm']=fmt(mm(a['bbox_pt']));a['bbox_pt']=fmt(a['bbox_pt']);a['tip_px']=fmt([v*U*sc for v in a['tip_mm']]);label('arrow_tip',a['bbox_px'])
   (out/'labels.txt').write_text('\n'.join(yolo)+'\n');(out/'classes.txt').write_text('\n'.join(CLASSES)+'\n');overlay.thumbnail((1700,1700));overlay.save(out/'overlay.png')
   result={'schema_version':1,'profile':case,'designation':designation,'revision':reg,'part_group_id':req['designation'],'split':'unassigned','training_only':True,'manufacturing_release_allowed':False,'source':{'pdf_sha256':sha(pdf),'requirements_sha256':sha(reqp),'related_specification_sha256':req.get('specification_sha256'),'step_sha256':{p.name:sha(p) for p in source},'generator_sha256':{p.name:sha(p) for p in codepaths},'regenerated_pdf_exact':True},'page':{'index':0,'physical_mm':fmt([p.rect.width/U,p.rect.height/U]),'dpi':DPI,'pixel_size':list(im.size),'coordinate_origin':'top-left; mm physical PDF; pixels after render matrix','sheet_image_sha256':sha(out/'sheet.png')},'objects':objects,'ocr_spans':spans,'arrow_tips':arrows,'counts':{'objects':len(objects),'ocr_spans':len(spans),'ocr_eligible':sum(s['ocr_eligible'] for s in spans),'ocr_overlapping':sum(not s['ocr_eligible'] for s in spans),'structured_ocr_groups':sum('grouped_ocr' in o for o in objects),'arrows':len(arrows),'yolo_rows':len(yolo)}}
-  if case=='0063':result['source']['supersedes_pdf_sha256']='9b7920c676ca04d3048acfcd2936aba8e59816860df26cef634d8e2b298fc2d2'
+  if case=='0063':result['source']['supersedes_pdf_sha256']='e1e8ed2e5733d45fb15050a5af7e1d833a4d41e153d93ff0df64d4594bbfa646'
   (out/'annotations.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');return result['counts']
 def export(case,root,out):
  if out.exists():raise FileExistsError(out)

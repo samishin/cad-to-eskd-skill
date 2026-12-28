@@ -1,499 +1,333 @@
 {
-  "status": "educational_verified_only",
-  "manufacturing_release_allowed": false,
-  "geometry": {
-    "faces": 10,
-    "volume_mm3": 27709.7766727851,
-    "analytic_volume_mm3": 27709.776672775075,
-    "actual_horizontal_sections": [
-      {
-        "z": 1,
-        "outer_arc_metrics": [
-          [
-            0.0,
-            51.961524227066,
-            60.0,
-            62.831853071819985
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "b080a69ac4e2d07fbc582ff4d7e8823425c515639248eb5ea3e41bbee0bb3e4b",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "reuleaux_three_arc_asymmetric_bore_rotary_plate_fixed_nominal_01",
+    "evidence": {
+      "stamp_ok": true,
+      "real_hlr_samples": [
+        1308,
+        1623,
+        1029,
+        1016
+      ],
+      "actual_floor_raster_samples": 39,
+      "dimension_lines_checked": 6,
+      "hole_table_cells": 24,
+      "actual_radial_leader": true,
+      "actual_letter_height_ratio": 2,
+      "unilateral_stacks": [
+        {
+          "nominal": "⌀12",
+          "deviation": "+0,1",
+          "origin_mm": [
+            144.983,
+            245.3
           ],
-          [
-            30.0,
-            -2.6645352591e-14,
-            60.0,
-            62.831853071819985
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "⌀6",
+          "deviation": "+0,1",
+          "origin_mm": [
+            385.294,
+            304.3
           ],
-          [
-            -30.0,
-            3.552713678801e-15,
-            60.0,
-            62.831853071819985
-          ]
-        ],
-        "holes": [
-          [
-            -16.0,
-            9.0,
-            3.0
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        },
+        {
+          "nominal": "⌀5",
+          "deviation": "+0,1",
+          "origin_mm": [
+            158.8,
+            378.9
           ],
-          [
-            2.0,
-            20.0,
-            10.0
-          ],
-          [
-            15.0,
-            34.0,
-            2.5
-          ]
-        ]
+          "baseline_offset_mm": -2.1,
+          "size_ratio": 0.714
+        }
+      ],
+      "roughness_size_and_stroke": {
+        "result": "pass",
+        "main_scale": 1.5,
+        "bracket_scale": 1,
+        "parameter": "Ra 6,3"
       },
-      {
-        "z": 3,
-        "outer_arc_metrics": [
-          [
-            0.0,
-            51.961524227066,
-            60.0,
-            62.831853071819985
-          ],
-          [
-            30.0,
-            -2.6645352591e-14,
-            60.0,
-            62.831853071819985
-          ],
-          [
-            -30.0,
-            3.552713678801e-15,
-            60.0,
-            62.831853071819985
-          ]
+      "geometry": {
+        "faces": 10,
+        "volume_mm3": 27709.7766727851,
+        "analytic_volume_mm3": 27709.776672775075,
+        "actual_horizontal_sections": [
+          {
+            "z": 1,
+            "outer_arc_metrics": [
+              [
+                0.0,
+                51.961524227066,
+                60.0,
+                62.831853071819985
+              ],
+              [
+                30.0,
+                -2.6645352591e-14,
+                60.0,
+                62.831853071819985
+              ],
+              [
+                -30.0,
+                3.552713678801e-15,
+                60.0,
+                62.831853071819985
+              ]
+            ],
+            "holes": [
+              [
+                -16.0,
+                9.0,
+                3.0
+              ],
+              [
+                2.0,
+                20.0,
+                10.0
+              ],
+              [
+                15.0,
+                34.0,
+                2.5
+              ]
+            ]
+          },
+          {
+            "z": 3,
+            "outer_arc_metrics": [
+              [
+                0.0,
+                51.961524227066,
+                60.0,
+                62.831853071819985
+              ],
+              [
+                30.0,
+                -2.6645352591e-14,
+                60.0,
+                62.831853071819985
+              ],
+              [
+                -30.0,
+                3.552713678801e-15,
+                60.0,
+                62.831853071819985
+              ]
+            ],
+            "holes": [
+              [
+                -16.0,
+                9.0,
+                3.0
+              ],
+              [
+                2.0,
+                20.0,
+                10.0
+              ],
+              [
+                15.0,
+                34.0,
+                2.5
+              ]
+            ]
+          },
+          {
+            "z": 5,
+            "outer_arc_metrics": [
+              [
+                0.0,
+                51.961524227066,
+                60.0,
+                62.831853071819985
+              ],
+              [
+                30.0,
+                -2.6645352591e-14,
+                60.0,
+                62.831853071819985
+              ],
+              [
+                -30.0,
+                3.552713678801e-15,
+                60.0,
+                62.831853071819985
+              ]
+            ],
+            "holes": [
+              [
+                -16.0,
+                9.0,
+                3.0
+              ],
+              [
+                15.0,
+                34.0,
+                2.5
+              ],
+              [
+                2.0,
+                20.0,
+                6.0
+              ]
+            ]
+          },
+          {
+            "z": 11,
+            "outer_arc_metrics": [
+              [
+                0.0,
+                51.961524227066,
+                60.0,
+                62.831853071819985
+              ],
+              [
+                30.0,
+                -2.6645352591e-14,
+                60.0,
+                62.831853071819985
+              ],
+              [
+                -30.0,
+                3.552713678801e-15,
+                60.0,
+                62.831853071819985
+              ]
+            ],
+            "holes": [
+              [
+                -16.0,
+                9.0,
+                3.0
+              ],
+              [
+                15.0,
+                34.0,
+                2.5
+              ],
+              [
+                2.0,
+                20.0,
+                6.0
+              ]
+            ]
+          }
         ],
-        "holes": [
-          [
-            -16.0,
-            9.0,
-            3.0
-          ],
-          [
-            2.0,
-            20.0,
-            10.0
-          ],
-          [
-            15.0,
-            34.0,
-            2.5
-          ]
-        ]
-      },
-      {
-        "z": 5,
-        "outer_arc_metrics": [
-          [
-            0.0,
-            51.961524227066,
-            60.0,
-            62.831853071819985
-          ],
-          [
-            30.0,
-            -2.6645352591e-14,
-            60.0,
-            62.831853071819985
-          ],
-          [
-            -30.0,
-            3.552713678801e-15,
-            60.0,
-            62.831853071819985
-          ]
+        "actual_arc_samples": 492,
+        "actual_cross_sections": [
+          {
+            "y": 20,
+            "xz": [
+              [
+                -26.568542494923797,
+                12.0
+              ],
+              [
+                -26.568542494923797,
+                0.0
+              ],
+              [
+                -4.0,
+                12.0
+              ],
+              [
+                -8.0,
+                0.0
+              ],
+              [
+                26.568542494923804,
+                12.0
+              ],
+              [
+                26.568542494923804,
+                0.0
+              ],
+              [
+                8.0,
+                12.0
+              ],
+              [
+                12.0,
+                0.0
+              ],
+              [
+                12.0,
+                4.0
+              ],
+              [
+                -8.0,
+                4.0
+              ],
+              [
+                8.0,
+                4.0
+              ],
+              [
+                -4.0,
+                4.0
+              ]
+            ]
+          },
+          {
+            "y": 9,
+            "xz": [
+              [
+                -29.321159799855565,
+                12.0
+              ],
+              [
+                -29.321159799855565,
+                0.0
+              ],
+              [
+                -19.0,
+                12.0
+              ],
+              [
+                -19.0,
+                0.0
+              ],
+              [
+                29.321159799855565,
+                12.0
+              ],
+              [
+                29.321159799855565,
+                0.0
+              ],
+              [
+                -13.0,
+                12.0
+              ],
+              [
+                -13.0,
+                0.0
+              ]
+            ]
+          }
         ],
-        "holes": [
-          [
-            -16.0,
-            9.0,
-            3.0
-          ],
-          [
-            15.0,
-            34.0,
-            2.5
-          ],
-          [
-            2.0,
-            20.0,
-            6.0
-          ]
-        ]
-      },
-      {
-        "z": 11,
-        "outer_arc_metrics": [
-          [
-            0.0,
-            51.961524227066,
-            60.0,
-            62.831853071819985
-          ],
-          [
-            30.0,
-            -2.6645352591e-14,
-            60.0,
-            62.831853071819985
-          ],
-          [
-            -30.0,
-            3.552713678801e-15,
-            60.0,
-            62.831853071819985
-          ]
-        ],
-        "holes": [
-          [
-            -16.0,
-            9.0,
-            3.0
-          ],
-          [
-            15.0,
-            34.0,
-            2.5
-          ],
-          [
-            2.0,
-            20.0,
-            6.0
-          ]
-        ]
+        "counterbore_floor_area": 201.06192982974676
       }
-    ],
-    "actual_arc_samples": 492,
-    "actual_cross_sections": [
-      {
-        "y": 20,
-        "xz": [
-          [
-            -26.568542494923797,
-            12.0
-          ],
-          [
-            -26.568542494923797,
-            0.0
-          ],
-          [
-            -4.0,
-            12.0
-          ],
-          [
-            -8.0,
-            0.0
-          ],
-          [
-            26.568542494923804,
-            12.0
-          ],
-          [
-            26.568542494923804,
-            0.0
-          ],
-          [
-            8.0,
-            12.0
-          ],
-          [
-            12.0,
-            0.0
-          ],
-          [
-            12.0,
-            4.0
-          ],
-          [
-            -8.0,
-            4.0
-          ],
-          [
-            8.0,
-            4.0
-          ],
-          [
-            -4.0,
-            4.0
-          ]
-        ]
-      },
-      {
-        "y": 9,
-        "xz": [
-          [
-            -29.321159799855565,
-            12.0
-          ],
-          [
-            -29.321159799855565,
-            0.0
-          ],
-          [
-            -19.0,
-            12.0
-          ],
-          [
-            -19.0,
-            0.0
-          ],
-          [
-            29.321159799855565,
-            12.0
-          ],
-          [
-            29.321159799855565,
-            0.0
-          ],
-          [
-            -13.0,
-            12.0
-          ],
-          [
-            -13.0,
-            0.0
-          ]
-        ]
-      }
-    ],
-    "counterbore_floor_area": 201.06192982974676
-  },
-  "pdf": {
-    "stamp_ok": true,
-    "real_hlr_samples": [
-      1308,
-      1623,
-      1029,
-      1016
-    ],
-    "actual_floor_raster_samples": 39,
-    "dimension_lines_checked": 6,
-    "hole_table_cells": 24,
-    "actual_radial_leader": true,
-    "actual_letter_height_ratio": 2,
-    "unilateral_stacks": [
-      {
-        "nominal": "⌀12",
-        "deviation": "+0,1",
-        "origin_mm": [
-          144.983,
-          245.3
-        ],
-        "baseline_offset_mm": -2.1,
-        "size_ratio": 0.714
-      },
-      {
-        "nominal": "⌀6",
-        "deviation": "+0,1",
-        "origin_mm": [
-          385.294,
-          304.3
-        ],
-        "baseline_offset_mm": -2.1,
-        "size_ratio": 0.714
-      },
-      {
-        "nominal": "⌀5",
-        "deviation": "+0,1",
-        "origin_mm": [
-          158.8,
-          378.9
-        ],
-        "baseline_offset_mm": -2.1,
-        "size_ratio": 0.714
-      }
-    ],
-    "roughness_size_and_stroke": {
-      "result": "pass",
-      "main_scale": 1.5,
-      "bracket_scale": 1,
-      "parameter": "Ra 6,3"
     }
   },
-  "mutations_rejected": [
-    [
-      "side",
-      "envelope"
-    ],
-    [
-      "thickness",
-      "envelope"
-    ],
-    [
-      "arc0",
-      "envelope"
-    ],
-    [
-      "arc1",
-      "envelope"
-    ],
-    [
-      "arc2",
-      "envelope"
-    ],
-    [
-      "vertex",
-      "envelope"
-    ],
-    [
-      "hole1_x",
-      "('actual section hole addresses', 1, [(-16.0, 9.0, 3.0), (2.3, 20.0, 10.0), (15.0, 34.0, 2.5)])"
-    ],
-    [
-      "hole1_y",
-      "('actual section hole addresses', 1, [(-16.0, 9.0, 3.0), (2.0, 20.3, 10.0), (15.0, 34.0, 2.5)])"
-    ],
-    [
-      "hole1_d",
-      "independent volume"
-    ],
-    [
-      "hole2_x",
-      "('actual section hole addresses', 1, [(-15.7, 9.0, 3.0), (2.0, 20.0, 10.0), (15.0, 34.0, 2.5)])"
-    ],
-    [
-      "hole2_y",
-      "('actual section hole addresses', 1, [(-16.0, 9.3, 3.0), (2.0, 20.0, 10.0), (15.0, 34.0, 2.5)])"
-    ],
-    [
-      "hole2_d",
-      "independent volume"
-    ],
-    [
-      "hole3_x",
-      "('actual section hole addresses', 1, [(-16.0, 9.0, 3.0), (2.0, 20.0, 10.0), (15.3, 34.0, 2.5)])"
-    ],
-    [
-      "hole3_y",
-      "('actual section hole addresses', 1, [(-16.0, 9.0, 3.0), (2.0, 20.0, 10.0), (15.0, 34.3, 2.5)])"
-    ],
-    [
-      "hole3_d",
-      "independent volume"
-    ],
-    [
-      "cb_d",
-      "independent volume"
-    ],
-    [
-      "cb_depth",
-      "independent volume"
-    ],
-    [
-      "cb_offset",
-      "('actual section hole addresses', 1, [(-16.0, 9.0, 3.0), (2.4, 20.0, 10.0), (15.0, 34.0, 2.5)])"
-    ],
-    [
-      "cb_top",
-      "('actual section hole addresses', 1, [(-16.0, 9.0, 3.0), (2.0, 20.0, 6.0), (15.0, 34.0, 2.5)])"
-    ],
-    [
-      "radius",
-      "('addressed text', (194, 46, 247, 56), '3дугиR61±0,1', '3дугиR60±0,1')"
-    ],
-    [
-      "hole_address",
-      "('addressed text', (58, 143, 64, 151), '3', '2')"
-    ],
-    [
-      "cut_direction",
-      "('actual arrow', (53, 135), (0.0, -1.0))"
-    ],
-    [
-      "small_label",
-      "actual view label height"
-    ],
-    [
-      "bore",
-      "('addressed text', (129, 242, 159, 250), '⌀13+0,1', '⌀12+0,1')"
-    ],
-    [
-      "fit",
-      "('addressed text', (129, 242, 159, 250), '⌀12+0,2', '⌀12+0,1')"
-    ],
-    [
-      "cb_d",
-      "('addressed text', (124, 296, 164, 309), '⌀21±0,1', '⌀20±0,1')"
-    ],
-    [
-      "thickness",
-      "('addressed text', (32, 259, 38, 280), '13±0,1', '12±0,1')"
-    ],
-    [
-      "cb_depth",
-      "('addressed text', (47, 274, 53, 285), '5±0,1', '4±0,1')"
-    ],
-    [
-      "local_Ra",
-      "('addressed text', (216, 287, 239, 296), 'Ra3,2', 'Ra1,6')"
-    ],
-    [
-      "h2_d",
-      "('addressed text', (369, 299, 401, 308), '⌀7+0,1', '⌀6+0,1')"
-    ],
-    [
-      "h2_x",
-      "('addressed text', (55, 361, 96, 373), '-15', '-16')"
-    ],
-    [
-      "h3_d",
-      "('addressed text', (137, 373, 180, 385), '⌀6+0,1', '⌀5+0,1')"
-    ],
-    [
-      "general_wrong_value",
-      "roughness parameter text"
-    ],
-    [
-      "general_unscaled",
-      "roughness short leg"
-    ],
-    [
-      "bracket_oversized",
-      "roughness short leg"
-    ],
-    [
-      "hatch_A",
-      "('actual material hatch', (85, 259, 112, 271))"
-    ],
-    [
-      "hatch_B",
-      "('actual material hatch', (356, 259, 371, 270))"
-    ],
-    [
-      "physical counterbore floor mask",
-      "visible actual counterbore floor"
-    ]
-  ],
-  "volume_deltas_mm3": {
-    "side": 509.54937732653707,
-    "thickness": 712.8506097923309,
-    "arc0": -199.7421740643913,
-    "arc1": 100.67953682762163,
-    "arc2": 100.679536827618,
-    "vertex": 0.2757778988670907,
-    "hole1_x": -1.0018993634730577e-08,
-    "hole1_y": -1.0018993634730577e-08,
-    "hole1_d": -45.804420899356046,
-    "hole2_x": -1.0018993634730577e-08,
-    "hole2_y": -1.0018993634730577e-08,
-    "hole2_d": -34.777430685262516,
-    "hole3_x": -1.0018993634730577e-08,
-    "hole3_y": -1.0018993634730577e-08,
-    "hole3_d": -29.122563908804295,
-    "cb_d": -50.76813729203786,
-    "cb_depth": -60.31857895894791,
-    "cb_offset": -1.0018993634730577e-08,
-    "cb_top": -1.0018993634730577e-08
+  "manufacturing_release_allowed": false,
+  "exact_pdf_repeat": true,
+  "historical_profile_report": {
+    "sha256": "bc8c40d7f2990ca8724ba758f882150bd1c2b496f75ff8531722026044edea55",
+    "pdf_sha256": "aba89f36fac1a532fd2e54c1e24ca0f55741d121ef2f40a62ad96f6cb4f30eba",
+    "negative_cases_not_relabelled_current": true
   },
-  "deterministic_pdf": true,
-  "STEP_same_except_FILE_NAME_time": true,
   "sha256": {
     "SPURV-0187.step": "710c16040bde303e6a121ccb3ea280256da73883b0e0cae8144dd7cb1988922a",
-    "SPURV-0187.pdf": "aba89f36fac1a532fd2e54c1e24ca0f55741d121ef2f40a62ad96f6cb4f30eba",
+    "SPURV-0187.pdf": "b080a69ac4e2d07fbc582ff4d7e8823425c515639248eb5ea3e41bbee0bb3e4b",
     "requirements.json": "3d58e835664529a6ce997ea843882efd6cfa0a58f0be0f5a26f821e67c8bb433"
   }
 }

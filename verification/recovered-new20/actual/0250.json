@@ -1,0 +1,108 @@
+{
+  "pdf_sha256": "06e87be35b2e5f0d23952d386fb88719e66b6e1b4ff5fc8c2be669b5fb94f4e7",
+  "step_sha256": "460aa8560bad6c67e31cf0cd3fa0cfc43b846e0a6f64926008387b819c354dc4",
+  "requirements_sha256": "2629fd79276d204ed83b363758b78dcec69e7873770a4eec5731aad9a72ec508",
+  "audit": "recovered_educational_actual_cad_pdf_and_linked_replay",
+  "shape_signature": "civil_asymmetric_inclined_pad_local_coverage_excluded_neighbor_fixed_nominal_02",
+  "evidence": {
+    "geometry": {
+      "one_valid_solid": true,
+      "analytical_volume_mm3": 39808.0,
+      "actual_volume_mm3": 39807.99999999999,
+      "physical_substrate_probe_pairs": 42,
+      "zone_area_mm2": 144,
+      "analytic_planes": 16,
+      "true_inclined_face_areas_mm2": [
+        452.54833995939043,
+        375.65942021996466
+      ]
+    },
+    "pdf": {
+      "contours": [
+        12,
+        11,
+        8,
+        21
+      ],
+      "dimension_runs": 19,
+      "boundary_marks": 32,
+      "raster_marks": 34,
+      "raster_gap_ratio": 0.0,
+      "hatch_samples": [
+        1260,
+        852
+      ],
+      "hatch_ink_ratio": [
+        0.005555555555555556,
+        1.0
+      ],
+      "auxiliary": {
+        "checked_cells": 7,
+        "upper_mm": [
+          302.00017700195303,
+          422.00017700195303
+        ],
+        "lower_mm": [
+          444.00017700195303,
+          589.000177001953
+        ],
+        "gap_mm": 22,
+        "field26": {
+          "status": "CHECKED",
+          "paper_mm": [
+            841.0000013563367,
+            594.000177001953
+          ],
+          "bbox_mm": [
+            43.67106929355197,
+            8.38785876168145,
+            66.32548429701063,
+            13.587858973609075
+          ],
+          "dir": [
+            -1.0,
+            0.0
+          ],
+          "text": "СПУРВ.0250",
+          "glyphs": 10
+        },
+        "graphics_collision": false
+      },
+      "glyph_ink_audit": {
+        "pdf_sha256": "06e87be35b2e5f0d23952d386fb88719e66b6e1b4ff5fc8c2be669b5fb94f4e7",
+        "scope": "source-separated flat vector page; candidate intersections require contextual review",
+        "state": "NO_SELECTED_INK_OVERLAP",
+        "dpi": 600,
+        "all_text_runs": 72,
+        "findings": [],
+        "manufacturing_release_allowed": false
+      }
+    },
+    "auxiliary_gate": {
+      "status": "CHECKED_SELECTED_GRAPH19_26",
+      "paper_mm": [
+        841,
+        594
+      ],
+      "full_designation": "СПУРВ.0250",
+      "graph26_direction": [
+        -1,
+        0
+      ],
+      "register_cells": 7,
+      "register_gap_mm": 22,
+      "ink_glyph_witnesses": 89,
+      "ink_line_witnesses": 351,
+      "pdf_sha256": "06e87be35b2e5f0d23952d386fb88719e66b6e1b4ff5fc8c2be669b5fb94f4e7",
+      "manufacturing_release_allowed": false,
+      "complete_normative_review": false,
+      "scope": "selected physical graph19–26 address and visible ink only; not full glyph/manual/normative review"
+    },
+    "exact_pdf_replay": true,
+    "historical_recovered_negative_count": 22,
+    "historical_negative_report_sha256": "f6f92191e14d22f6c5eed747ce717171e1623b0a057fa514f84886bc38168e13",
+    "manufacturing_release_allowed": false
+  },
+  "manufacturing_release_allowed": false,
+  "prebind_verified_linked_assets_not_registry_accepted": false
+}

@@ -1,0 +1,197 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 18,
+    "cylinders": [
+      [
+        0,
+        13.0,
+        58.0,
+        30.0,
+        11.0,
+        16.0
+      ],
+      [
+        0,
+        4.25,
+        20.0,
+        50.0,
+        0.0,
+        16.0
+      ],
+      [
+        0,
+        4.25,
+        80.0,
+        50.0,
+        0.0,
+        16.0
+      ],
+      [
+        1,
+        4.25,
+        20.0,
+        28.0,
+        0.0,
+        12.0
+      ],
+      [
+        0,
+        8.0,
+        58.0,
+        30.0,
+        0.8,
+        11.0
+      ]
+    ],
+    "cones": [
+      [
+        44.999999999974314,
+        58.0,
+        30.0,
+        8.800000000007891
+      ],
+      [
+        59.0000000000198,
+        20.0,
+        14.553657630865132,
+        28.0
+      ]
+    ],
+    "A_cut_section_z_mm": 16,
+    "A_full_view_z_mm": 40,
+    "volume_mm3": 118139.96864979752
+  },
+  "pdf": {
+    "full_HLR_sample_counts": [
+      834,
+      1939,
+      1130,
+      830
+    ],
+    "rear_upright_visible_unhatched": true,
+    "table_cells": 16,
+    "checked_crosses": 4,
+    "checked_dim_lines": 6,
+    "checked_positional_leaders": 3,
+    "fit": {
+      "nominal": "⌀16H7",
+      "deviation": "(+0,018)",
+      "origin_mm": [
+        425.053,
+        139.3
+      ],
+      "baseline_offset_mm": -2.1,
+      "size_ratio": 0.714
+    }
+  },
+  "mutations_rejected": [
+    [
+      "boss_shift",
+      "face count"
+    ],
+    [
+      "boss_height",
+      "bounds"
+    ],
+    [
+      "seat_shift",
+      "cylinder address or depth"
+    ],
+    [
+      "counterbore_reverse",
+      "cylinder address or depth"
+    ],
+    [
+      "mount_shift",
+      "cylinder address or depth"
+    ],
+    [
+      "blind_depth",
+      "cylinder address or depth"
+    ],
+    [
+      "blind_axis",
+      "cylinder address or depth"
+    ],
+    [
+      "section_not_cut",
+      "('full HLR missing or shifted', 2)"
+    ],
+    [
+      "ref",
+      "['Б-Б']"
+    ],
+    [
+      "depth_label",
+      "['5±0,1']"
+    ],
+    [
+      "wrong_fit",
+      "['⌀16H7(+0,018)']"
+    ],
+    [
+      "wrong_ra",
+      "['Ra1,6']"
+    ],
+    [
+      "wrong_table",
+      "('coordinate table', 1, 1)"
+    ],
+    [
+      "reverse_cut_arrow",
+      "('arrow', (43, 244), (0, 1))"
+    ],
+    [
+      "thread_arc_missing",
+      "thread major arc missing or duplicated"
+    ],
+    [
+      "missing_detail",
+      "['118°±1°']"
+    ],
+    [
+      "bad_thread_designation",
+      "thread major diameter extension"
+    ],
+    [
+      "roman_detail",
+      "['В(5:1)']"
+    ],
+    [
+      "tt_header",
+      "TT header or unit"
+    ],
+    [
+      "general_unscaled",
+      "roughness short leg"
+    ],
+    [
+      "bracket_oversized",
+      "roughness short leg"
+    ],
+    [
+      "general_wrong_value",
+      "roughness parameter text"
+    ],
+    [
+      "rear boss masked",
+      "raster contour"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "boss_shift": 170.2350519166066,
+    "boss_height": -215.99999999979627,
+    "seat_shift": 1.8917489796876907e-10,
+    "counterbore_reverse": 2.1827872842550278e-10,
+    "mount_shift": 1.8917489796876907e-10,
+    "blind_depth": -28.372508652537363,
+    "blind_axis": 2.0372681319713593e-10
+  },
+  "sha256": {
+    "SPURV-0065.step": "4556b8184a518ad0075edaf9cffa7b2408fac92aaec93c38a64212a5d7796d37",
+    "SPURV-0065.pdf": "6a2d381491dee24b4608f6931fb56786da8d4a7740ecdc0f2388f7d7b70e219d",
+    "requirements.json": "dd35f636b0ce1a0e487aec3c4c000c42feb5d205923c776c36ae24363e5d2bf2"
+  }
+}

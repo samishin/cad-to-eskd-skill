@@ -1,0 +1,152 @@
+{
+  "id": "СПУРВ.0066",
+  "pdf_sha256": "003833ea2bc2808a3e282054b46e72c3e79fed947315116b7187021826e38888",
+  "profile": "long_threaded_stud",
+  "evidence": {
+    "pdf_sha256": "003833ea2bc2808a3e282054b46e72c3e79fed947315116b7187021826e38888",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "long_threaded_stud_fixed_nominal_01",
+    "evidence": {
+      "detail_letters": {
+        "dimension_digit_height_mm": 3.5,
+        "dimension_digit_raster_height_mm": 3.484,
+        "letters": [
+          {
+            "letter": "А",
+            "glyph_height_mm": 7.014,
+            "raster_height_mm": 7.011,
+            "ratio": 2.013
+          },
+          {
+            "letter": "Б",
+            "glyph_height_mm": 6.977,
+            "raster_height_mm": 6.967,
+            "ratio": 2.0
+          },
+          {
+            "letter": "А",
+            "glyph_height_mm": 7.014,
+            "raster_height_mm": 7.011,
+            "ratio": 2.013
+          },
+          {
+            "letter": "Б",
+            "glyph_height_mm": 6.977,
+            "raster_height_mm": 6.967,
+            "ratio": 2.0
+          }
+        ],
+        "circles_checked": 2,
+        "shelves_checked": 2
+      },
+      "dimension_terminators": 3,
+      "end_thread_arcs": [
+        {
+          "radius_mm": 9.08,
+          "sweep_deg": 270.0001,
+          "fixed_start_deg": 40.0003,
+          "line_mm": 0.22
+        },
+        {
+          "radius_mm": 10.775,
+          "sweep_deg": 269.9999,
+          "fixed_start_deg": 40.0006,
+          "line_mm": 0.22
+        }
+      ],
+      "axis_crosses": 2,
+      "hlr_sample_counts": [
+        946,
+        891,
+        784,
+        737,
+        787,
+        849
+      ],
+      "checked_leaders": 2,
+      "checked_thread_diameter_lines": 2,
+      "checked_chamfer_dimensions": 2,
+      "geometry": {
+        "cylinders": [
+          [
+            1.0,
+            50.0,
+            12.0
+          ],
+          [
+            50.0,
+            53.0,
+            10.5
+          ],
+          [
+            53.0,
+            565.0,
+            15.0
+          ],
+          [
+            565.0,
+            570.0,
+            8.75
+          ],
+          [
+            570.0,
+            619.0,
+            10.0
+          ]
+        ],
+        "cones": [
+          [
+            0.0,
+            1.0000000000000002,
+            44.999999999974314,
+            12.0
+          ],
+          [
+            619.0,
+            620.0,
+            44.999999999974314,
+            10.0
+          ]
+        ],
+        "planes": [
+          [
+            0.0,
+            0.0,
+            11.0
+          ],
+          [
+            50.0,
+            50.0,
+            12.0
+          ],
+          [
+            53.0,
+            53.0,
+            15.0
+          ],
+          [
+            565.0,
+            565.0,
+            15.0
+          ],
+          [
+            570.0,
+            570.0,
+            10.0
+          ],
+          [
+            620.0,
+            620.0,
+            9.0
+          ]
+        ],
+        "faces": 13,
+        "volume_mm3": 402413.6061319292
+      }
+    }
+  },
+  "proof_sha256": "1b6ec12f7925ba47e4be318f7940f88f0292c35031a08cf6a4f96c73b7c5ac98",
+  "render_log_sha256": "33b8f115e56789270716c19dc9ecc3910e87e79a0efadabbdda1b8f4e8555565",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

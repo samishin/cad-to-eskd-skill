@@ -1,0 +1,368 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 13,
+    "volume_mm3": 129203.08025835804,
+    "analytic_volume_mm3": 129203.08025815479,
+    "actual_uv_sections": [
+      {
+        "plane_y": 16.1,
+        "uv_vertices": [
+          [
+            -4.999999999999754,
+            3.999023334699814e-13
+          ],
+          [
+            4.999999999999795,
+            -5.431211036466266e-13
+          ],
+          [
+            7.999999999999917,
+            6.999999999999579
+          ],
+          [
+            -10.000000000000025,
+            7.000000000000243
+          ]
+        ]
+      },
+      {
+        "plane_y": 40,
+        "uv_vertices": [
+          [
+            -4.999999999999754,
+            3.999023334699814e-13
+          ],
+          [
+            4.999999999999795,
+            -5.431211036466266e-13
+          ],
+          [
+            7.999999999999917,
+            6.999999999999579
+          ],
+          [
+            -10.000000000000025,
+            7.000000000000243
+          ]
+        ]
+      },
+      {
+        "plane_y": 64.1,
+        "uv_vertices": [
+          [
+            -4.999999999999754,
+            3.999023334699814e-13
+          ],
+          [
+            4.999999999999795,
+            -5.431211036466266e-13
+          ],
+          [
+            7.999999999999917,
+            6.999999999999579
+          ],
+          [
+            -10.000000000000025,
+            7.000000000000243
+          ]
+        ]
+      }
+    ],
+    "longitudinal_vertices": [
+      [
+        80.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        80.0,
+        26.57437415777959
+      ],
+      [
+        0.0,
+        26.57437415777959
+      ],
+      [
+        16.0,
+        26.574374157787613
+      ],
+      [
+        65.0,
+        26.574374157787613
+      ],
+      [
+        16.0,
+        19.327440894920866
+      ],
+      [
+        65.0,
+        19.327440894920866
+      ]
+    ],
+    "mounting_cylinders": [
+      [
+        53.0,
+        68.0,
+        3.5,
+        0.0,
+        33.13912937236054
+      ],
+      [
+        12.0,
+        12.0,
+        3.5,
+        0.0,
+        22.153212482683536
+      ]
+    ],
+    "actual_stopped_end_wall_areas": [
+      [
+        16.0,
+        97.99999999996255
+      ],
+      [
+        65.0,
+        97.99999999996255
+      ]
+    ]
+  },
+  "pdf": {
+    "stamp_ok": true,
+    "real_hlr_samples": [
+      1278,
+      1319,
+      1284
+    ],
+    "actual_floor_raster_samples": 59,
+    "dimension_lines_checked": 6,
+    "local_coordinate_vertices": 4,
+    "numbered_holes": 2,
+    "actual_angular_arc": true,
+    "actual_letter_height_ratio": 2,
+    "unilateral_stacks": [
+      {
+        "nominal": "⌀7",
+        "deviation": "+0,15",
+        "origin_mm": [
+          377.979,
+          297.9
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      },
+      {
+        "nominal": "⌀7",
+        "deviation": "+0,15",
+        "origin_mm": [
+          377.979,
+          310.9
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      }
+    ],
+    "roughness_size_and_stroke": {
+      "result": "pass",
+      "main_scale": 1.5,
+      "bracket_scale": 1,
+      "parameter": "Ra 6,3"
+    }
+  },
+  "mutations_rejected": [
+    [
+      "body_x",
+      "envelope and incline"
+    ],
+    [
+      "body_y",
+      "envelope and incline"
+    ],
+    [
+      "left_height",
+      "envelope and incline"
+    ],
+    [
+      "slope",
+      "envelope and incline"
+    ],
+    [
+      "slot_origin",
+      "('actual inclined profile', 16.1, [(0.0, 0.0), (64.0, 0.0), (0.0, 18.0), (64.0, 35.148748315592), (27.770370868555, 25.441048447742), (37.429629131445, 28.029238898767), (42.13913992603, 22.044215250051), (24.752475052827, 17.385472438206)])"
+    ],
+    [
+      "slot_start",
+      "analytic volume"
+    ],
+    [
+      "slot_end",
+      "analytic volume"
+    ],
+    [
+      "throat_left",
+      "analytic volume"
+    ],
+    [
+      "throat_right",
+      "analytic volume"
+    ],
+    [
+      "floor_right",
+      "analytic volume"
+    ],
+    [
+      "floor_left",
+      "analytic volume"
+    ],
+    [
+      "floor_slope",
+      "analytic volume"
+    ],
+    [
+      "depth",
+      "analytic volume"
+    ],
+    [
+      "equal_foot",
+      "('actual inclined profile', 16.1, [(0.0, 0.0), (64.0, 0.0), (0.0, 18.0), (64.0, 35.148748315592), (27.170370868555, 25.280278932283), (36.829629131445, 27.868469383309), (42.505065752319, 22.142264779695), (25.118400879116, 17.48352196785)])"
+    ],
+    [
+      "hole1_x",
+      "analytic volume"
+    ],
+    [
+      "hole2_y",
+      "('actual cylinder addresses', [(53.0, 68.5, 3.5, 0.0, 33.13912937236054), (12.0, 12.0, 3.5, 0.0, 22.153212482683536)])"
+    ],
+    [
+      "hole_diameter",
+      "analytic volume"
+    ],
+    [
+      "body_x",
+      "('addressed text', (142, 39, 156, 46), '65±0,1', '64±0,1')"
+    ],
+    [
+      "body_y",
+      "('addressed text', (42, 138, 49, 152), '81±0,1', '80±0,1')"
+    ],
+    [
+      "slot_origin",
+      "('addressed text', (110, 238, 124, 245), '33±0,1', '32±0,1')"
+    ],
+    [
+      "slope",
+      "('addressed text', (518, 62, 536, 70), '16°±0,2°', '15°±0,2°')"
+    ],
+    [
+      "angle_arc",
+      "physical angular arc and sweep"
+    ],
+    [
+      "uv_reverse",
+      "('actual arrow', (407.8117333157176, 112.32554538953366), (0.25881904510252074, 0.9659258262890683))"
+    ],
+    [
+      "left_height",
+      "('addressed text', (297, 143, 304, 156), '19±0,1', '18±0,1')"
+    ],
+    [
+      "slot_start",
+      "('addressed text', (95, 338, 108, 345), '17±0,1', '16±0,1')"
+    ],
+    [
+      "slot_length",
+      "('addressed text', (159, 353, 173, 361), '50±0,1', '49±0,1')"
+    ],
+    [
+      "cut_direction",
+      "('actual arrow', (78, 145), (0.0, -1.0))"
+    ],
+    [
+      "small_label",
+      "actual view label height"
+    ],
+    [
+      "scale_caption",
+      "('addressed text', (386, 39, 427, 51), 'А-А(3:1)', 'А-А(2,5:1)')"
+    ],
+    [
+      "vertex_address",
+      ""
+    ],
+    [
+      "vertex_3",
+      "('addressed text', (366, 237, 423, 250), '+9', '+8')"
+    ],
+    [
+      "hole_label",
+      "('addressed text', (128, 177, 131, 184), '2', '1')"
+    ],
+    [
+      "hole_y",
+      "('addressed text', (325, 305, 360, 318), '69', '68')"
+    ],
+    [
+      "hole_tol",
+      "('addressed text', (360, 292, 397, 305), '⌀7+0,2', '⌀7+0,15')"
+    ],
+    [
+      "local_Ra",
+      "('addressed text', (400, 114, 415, 124), 'Ra3,2', 'Ra1,6')"
+    ],
+    [
+      "general_wrong_value",
+      "roughness parameter text"
+    ],
+    [
+      "general_unscaled",
+      "roughness short leg"
+    ],
+    [
+      "bracket_oversized",
+      "roughness short leg"
+    ],
+    [
+      "hatch_A",
+      "('actual material hatch', (350, 143, 380, 160))"
+    ],
+    [
+      "hatch_B",
+      "('actual material hatch', (95, 287, 110, 310))"
+    ],
+    [
+      "physical floor mask",
+      "visible actual profile floor"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "body_x": 1408.6294246025645,
+    "body_y": 850.3799730983155,
+    "left_height": 2017.2123920454178,
+    "slope": 3032.5497660144465,
+    "slot_origin": 6.121990736573935e-08,
+    "slot_start": 58.80000004840258,
+    "slot_end": -58.799999951559585,
+    "throat_left": -85.74999995149847,
+    "throat_right": -85.74999994723476,
+    "floor_right": -171.49999994511018,
+    "floor_left": -171.49999995365215,
+    "floor_slope": -220.4999999487045,
+    "depth": -342.99999994823884,
+    "equal_foot": 5.915353540331125e-08,
+    "hole1_x": -5.1559466469771,
+    "hole2_y": 5.426409188657999e-08,
+    "hole_diameter": -304.16197674226714
+  },
+  "deterministic_pdf": true,
+  "STEP_same_except_FILE_NAME_time": true,
+  "sha256": {
+    "SPURV-0171.step": "f071bae1677986e28ff06bbad6e76bcbb036b78754450d597eba531fb3198115",
+    "SPURV-0171.pdf": "7dffa4829d6c7236dd20bdf794cdc1fe71ee8fcce218cc3f678ceb0eb8d9b4ce",
+    "requirements.json": "77f276beda2d2780da6e6e6d246cfb62f09fc6f0fcde16677c1f34377873fa44"
+  }
+}

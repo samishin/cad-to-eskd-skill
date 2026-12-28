@@ -1,0 +1,10 @@
+{
+  "schema":1,"designation":"СПУРВ.0251","name":"Упор контрольный","revision":"02","material":"",
+  "authority":"Авторское гражданское учебное задание, новая восстановительная ревизия 02, не прежнее утерянное тело/чертёж. Оснастка измерительного стола. Геометрия подтверждается STEP; свойства, отклонения и Ra заданы явно для учебного примера. Технология, глубина обработки и достижимость твердости не установлены.",
+  "body":{"length":112,"base_length":74,"width":38,"height":26,"deviation_mm":0.2},
+  "tang":{"width":20,"height":14,"y_offset":6,"z_offset":9,"deviation_mm":0.1},
+  "holes":[{"id":"О1","center":[22,19],"through_d":10},{"id":"О2","center":[54,19],"through_d":8,"counter_d":16,"counter_depth":5}],"hole_deviation_mm":0.1,
+  "hardness":{"general_HRC":[38,42],"local_HRC":[52,55],"local_length_from_end_mm":18,"length_deviation_mm":0.1,"local_faces":["tang z upper","tang z lower","tang y front","tang y rear"],"end_face_excluded":true,"other_surfaces_general":true,"offset_paper_mm":0.9,"classification":"material_property_only_no_process_depth"},
+  "finish":{"tang_four_full_lateral_Ra":1.6,"through_and_counterbore_walls_and_shoulder_Ra":3.2,"other_Ra":6.3},
+  "material_confirmed":false,"mass_confirmed":false,"organization_confirmed":false,"manufacturing_release_allowed":false
+}

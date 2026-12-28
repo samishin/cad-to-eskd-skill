@@ -1,0 +1,142 @@
+{
+  "id": "СПУРВ.0222",
+  "pdf_sha256": "8e8ff94b309a50f378de34feb20442bd894f586c2513704d0dd214f2fbd7edf2",
+  "profile": "asymmetric_cone_torus_conveyor_guide_roller_three_indexed_flats",
+  "evidence": {
+    "pdf_sha256": "8e8ff94b309a50f378de34feb20442bd894f586c2513704d0dd214f2fbd7edf2",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "asymmetric_cone_torus_conveyor_guide_roller_three_indexed_flats_fixed_nominal_01",
+    "evidence": {
+      "form1_checked": true,
+      "vector_raster_samples": [
+        2739,
+        2720,
+        3644,
+        3579,
+        1529
+      ],
+      "axial_baseline_stations": 6,
+      "dimension_lines": 18,
+      "radius_leaders": 1,
+      "flat_addresses": 3,
+      "flat_table_cells": 20,
+      "roughness_addresses": 4,
+      "cut_trace_addresses": 2,
+      "diameter_text_axis_bbox_mm": {
+        "⌀44±0,1": [
+          583.6258748372395,
+          182.96600680881073,
+          588.8063079833984,
+          197.03140580919052
+        ],
+        "⌀26±0,1": [
+          610.6256910536024,
+          183.11668667263453,
+          615.8061241997613,
+          196.88307291666663
+        ],
+        "⌀20±0,05": [
+          628.6258412679035,
+          181.80238274468314,
+          633.8062744140624,
+          198.193824089898
+        ],
+        "⌀56±0,1": [
+          638.6257046169704,
+          183.05458882649737,
+          643.8061377631293,
+          196.94913262261284
+        ],
+        "⌀72±0,1": [
+          658.6257327609592,
+          183.15199890136716,
+          663.806165907118,
+          196.84713626437716
+        ],
+        "⌀60±0,1": [
+          680.625983344184,
+          183.11427510579426,
+          685.8064164903428,
+          196.88537682427298
+        ],
+        "⌀28±0,1": [
+          715.6257849799262,
+          183.06811082628036,
+          720.806218126085,
+          196.92940945095484
+        ],
+        "⌀48±0,1": [
+          747.6258558485242,
+          182.9635521782769,
+          752.8063320583767,
+          197.03373124864365
+        ]
+      },
+      "manufacturing_release_allowed": false,
+      "paper_spacing": [
+        {
+          "id": "overall-L",
+          "against": "contour",
+          "centerline_gap_mm": 23,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "OD-L",
+          "against": "contour",
+          "centerline_gap_mm": 21,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "OD-R",
+          "against": "contour",
+          "centerline_gap_mm": 23,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "baseline-near",
+          "against": "contour",
+          "centerline_gap_mm": 43,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        }
+      ],
+      "geometry": {
+        "faces": 23,
+        "volume_mm3": 115946.05086506438,
+        "analytic_volume_mm3": 115946.0508650667,
+        "material_void_probes": 445,
+        "planes": 11,
+        "cylinders": 8,
+        "cones": 3,
+        "torus_quarter": true,
+        "torus_major_minor_mm": [
+          34,
+          6
+        ],
+        "torus_tangent_cylinder_x": 18,
+        "torus_tangent_shoulder_x": 24,
+        "flat_normal_offsets_mm": [
+          17,
+          15,
+          21
+        ],
+        "flat_normal_angles_deg": [
+          0,
+          180,
+          45
+        ]
+      }
+    }
+  },
+  "proof_sha256": "4e3225d83b866d7754e490594293bf642649ddae64a8f9a0431b80d8a9896a8f",
+  "render_log_sha256": "d64a2305f991537ab245e4fc882cabdc9b7b085a94eab21b272280dff49aa2c7",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

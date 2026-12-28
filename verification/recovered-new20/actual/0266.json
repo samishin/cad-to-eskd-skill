@@ -1,0 +1,246 @@
+{
+  "pdf_sha256": "54646df3b5ceecef3a5147cf8349cbeb63d039e49c281f2af5960e4e0712dd15",
+  "step_sha256": "962b11a2a1e052c9087536ed59a936ffacb6392d20673c3b043014753c17479e",
+  "requirements_sha256": "ba96f9bdf05343daa8e23cf8165f0ed4d760bb0009267dd0c16d76b1c820a795",
+  "audit": "recovered_educational_actual_cad_pdf_and_linked_replay",
+  "shape_signature": "civil_welded_rectangular_open_shell_insert_bottom_closed_perimeter_separate_ear_welds_fixed_nominal_01",
+  "evidence": {
+    "geometry": {
+      "step_sha256": "962b11a2a1e052c9087536ed59a936ffacb6392d20673c3b043014753c17479e",
+      "unique_definitions": 3,
+      "leaf_occurrences": 4,
+      "contacts": [
+        [
+          "P1_SHELL",
+          "P2_BOTTOM",
+          1939.9999999999995
+        ],
+        [
+          "P1_SHELL",
+          "P3_EAR_LEFT",
+          119.99999999999997
+        ],
+        [
+          "P1_SHELL",
+          "P3_EAR_RIGHT",
+          119.99999999999997
+        ],
+        [
+          "P2_BOTTOM",
+          "P3_EAR_LEFT",
+          0.0
+        ],
+        [
+          "P2_BOTTOM",
+          "P3_EAR_RIGHT",
+          0.0
+        ],
+        [
+          "P3_EAR_LEFT",
+          "P3_EAR_RIGHT",
+          0.0
+        ]
+      ],
+      "boundary_probes": 342,
+      "closed_loop_edge_lengths_mm": [
+        112.0,
+        82.0,
+        112.0,
+        82.0
+      ],
+      "closed_loop_length_mm": 388.0,
+      "open_seam_lengths_mm": [
+        24,
+        24
+      ],
+      "halfspace_volumes_mm3": [
+        65300.672587712834,
+        62516.672587712805
+      ],
+      "manufacturing_release_allowed": false
+    },
+    "pdf": {
+      "pdf_sha256": "54646df3b5ceecef3a5147cf8349cbeb63d039e49c281f2af5960e4e0712dd15",
+      "contour_segments": [
+        10,
+        270,
+        190,
+        14
+      ],
+      "full_cut_rear_edges": [
+        162,
+        2
+      ],
+      "physical_hatch": [
+        {
+          "cut": 0,
+          "occurrence": "P1_SHELL",
+          "area_mm2": 368,
+          "ink": [
+            471,
+            471
+          ]
+        },
+        {
+          "cut": 0,
+          "occurrence": "P2_BOTTOM",
+          "area_mm2": 560,
+          "ink": [
+            22,
+            22
+          ]
+        },
+        {
+          "cut": 0,
+          "occurrence": "P3_EAR_LEFT",
+          "area_mm2": 70,
+          "ink": [
+            58,
+            58
+          ]
+        },
+        {
+          "cut": 0,
+          "occurrence": "P3_EAR_RIGHT",
+          "area_mm2": 70,
+          "ink": [
+            58,
+            58
+          ]
+        },
+        {
+          "cut": 1,
+          "occurrence": "P1_SHELL",
+          "area_mm2": 368,
+          "ink": [
+            472,
+            472
+          ]
+        },
+        {
+          "cut": 1,
+          "occurrence": "P2_BOTTOM",
+          "area_mm2": 410,
+          "ink": [
+            22,
+            22
+          ]
+        }
+      ],
+      "physical_weld_paths": 6,
+      "weld_half_arrows": 3,
+      "closed_circle_mm": 3.5,
+      "leg_triangle_h_mm": 3.5,
+      "TT_lines": 10,
+      "TT_bounds_mm": [
+        718.0001447889539,
+        445.72507595486104,
+        805.473659939236,
+        508.9720336914062
+      ],
+      "auxiliary_form1": {
+        "upper_start_mm": 302.0,
+        "lower_start_mm": 444.0,
+        "gap_mm": 22,
+        "actual_cells": 7,
+        "actual_divider_widths_mm": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "field26": {
+          "status": "CHECKED",
+          "paper_mm": [
+            841.0000013563367,
+            594.000177001953
+          ],
+          "bbox_mm": [
+            40.13630981445312,
+            8.38785876168145,
+            69.85732082790798,
+            13.587858973609075
+          ],
+          "dir": [
+            -1.0,
+            0.0
+          ],
+          "text": "СПУРВ.0266 СБ",
+          "glyphs": 13
+        }
+      },
+      "manufacturing_release_allowed": false
+    },
+    "auxiliary_gate": {
+      "status": "CHECKED_SELECTED_GRAPH19_26",
+      "paper_mm": [
+        841,
+        594
+      ],
+      "full_designation": "СПУРВ.0266 СБ",
+      "graph26_direction": [
+        -1,
+        0
+      ],
+      "field26_width_mode": "digital",
+      "register_cells": 7,
+      "register_gap_mm": 22,
+      "ink_glyph_witnesses": 93,
+      "ink_line_witnesses": 351,
+      "pdf_sha256": "54646df3b5ceecef3a5147cf8349cbeb63d039e49c281f2af5960e4e0712dd15",
+      "manufacturing_release_allowed": false,
+      "complete_normative_review": false,
+      "scope": "selected physical graph19–26 address and visible ink only; not full glyph/manual/normative review"
+    },
+    "exact_pdf_replay": true,
+    "historical_recovered_negative_count": 49,
+    "historical_negative_report_sha256": "6dd5bd74c7fe9ca5b6dac1d92560513c38b5546e16147603312378e9f0c44b98",
+    "manufacturing_release_allowed": false,
+    "specification": {
+      "format": "A4",
+      "positions": 3,
+      "quantity": [
+        1,
+        1,
+        2
+      ],
+      "form2": {
+        "form2_mm": [
+          185,
+          40
+        ],
+        "checked_graphs": [
+          "1",
+          "2",
+          "4",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "graph9": "unknown_blank_blocker",
+        "graph35": "not_inserted_without_authority",
+        "required_segments": 24,
+        "organization_verified": false,
+        "release_allowed": false
+      },
+      "specification_pdf_sha256": "c5a1a0e38250fc0edfda90df3cf3cff553486ce8f466847df5e2938bd882f58b",
+      "specification_csv_sha256": "b7fe6346b3266595ac3c6e442e535b604dcc0c2dbf02e232a6b97b3a59f1ab9f",
+      "occurrences_csv_sha256": "08acd88b0d6f67f239cc2504f12470905a6bbf4abdbc11bdb1ef004fe4cce2ee"
+    },
+    "linked_sha256": {
+      "specification.pdf": "c5a1a0e38250fc0edfda90df3cf3cff553486ce8f466847df5e2938bd882f58b",
+      "specification.csv": "b7fe6346b3266595ac3c6e442e535b604dcc0c2dbf02e232a6b97b3a59f1ab9f",
+      "occurrences.csv": "08acd88b0d6f67f239cc2504f12470905a6bbf4abdbc11bdb1ef004fe4cce2ee"
+    },
+    "exact_linked_replay": true
+  },
+  "manufacturing_release_allowed": false,
+  "prebind_verified_linked_assets_not_registry_accepted": false
+}

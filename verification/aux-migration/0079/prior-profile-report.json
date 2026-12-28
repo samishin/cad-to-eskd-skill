@@ -1,0 +1,287 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 17,
+    "cylinders": [
+      [
+        0,
+        9.0,
+        0.0,
+        0.0,
+        73.9999999,
+        95.0000001
+      ],
+      [
+        1,
+        2.5,
+        88.0,
+        0.0,
+        -9.000000102709196,
+        9.0000001027092
+      ],
+      [
+        0,
+        7.0,
+        0.0,
+        0.0,
+        70.0,
+        74.0
+      ],
+      [
+        0,
+        9.0,
+        0.0,
+        0.0,
+        42.0,
+        70.0
+      ],
+      [
+        0,
+        12.0,
+        0.0,
+        0.0,
+        10.0,
+        41.2
+      ],
+      [
+        0,
+        17.0,
+        0.0,
+        0.0,
+        0.0,
+        10.0
+      ],
+      [
+        0,
+        17.0,
+        0.0,
+        0.0,
+        0.0,
+        10.0
+      ]
+    ],
+    "cones": [
+      [
+        44.999999999974314,
+        104.00000000000807,
+        0.0,
+        0.0,
+        95.0,
+        96.0
+      ],
+      [
+        44.999999999974314,
+        53.20000000001076,
+        0.0,
+        0.0,
+        41.2,
+        42.0
+      ]
+    ],
+    "volume_mm3": 35707.83498128588,
+    "default_CQ_volume_mm3": 35707.91041526255,
+    "analytical_volume_mm3": 35707.83498153403,
+    "transverse_drill_removed_volume_mm3": 349.98662811416654,
+    "cross_hole_axis_perpendicular_to_flats": true
+  },
+  "pdf": {
+    "roughness": {
+      "result": "pass",
+      "main_scale": 1.5,
+      "bracket_scale": 1,
+      "parameter": "Ra 6,3"
+    },
+    "full_HLR_sample_counts": [
+      1439,
+      426,
+      949
+    ],
+    "checked_dim_lines": 14,
+    "unilateral": [
+      {
+        "nominal": "⌀24h6",
+        "deviation": "(-0,013)",
+        "origin_mm": [
+          121.85,
+          88.784
+        ],
+        "baseline_offset_mm": 0.65,
+        "size_ratio": 0.714
+      },
+      {
+        "nominal": "⌀18h6",
+        "deviation": "(-0,011)",
+        "origin_mm": [
+          177.85,
+          88.839
+        ],
+        "baseline_offset_mm": 0.65,
+        "size_ratio": 0.714
+      },
+      {
+        "nominal": "28",
+        "deviation": "-0,2",
+        "origin_mm": [
+          374.698,
+          138.05
+        ],
+        "baseline_offset_mm": 0.65,
+        "size_ratio": 0.714
+      },
+      {
+        "nominal": "⌀5",
+        "deviation": "+0,1",
+        "origin_mm": [
+          252.3,
+          266.3
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      },
+      {
+        "nominal": "⌀14",
+        "deviation": "-0,1",
+        "origin_mm": [
+          445.85,
+          233.913
+        ],
+        "baseline_offset_mm": 0.65,
+        "size_ratio": 0.714
+      }
+    ],
+    "checked_crosses": 3,
+    "small_circle_center_solid": true,
+    "detail_true_scale": 5,
+    "cross_hole_full_section": true,
+    "image_label_size_ratio": 2,
+    "TT_above_stamp_without_heading": true
+  },
+  "mutations_rejected": [
+    [
+      "flats_width",
+      "bounds"
+    ],
+    [
+      "flats_rotate",
+      "bounds"
+    ],
+    [
+      "neck_diameter",
+      "('cylinder address or radius/axial interval', (0, 12, 0, 0, 10, 41.2))"
+    ],
+    [
+      "shoulder_shift",
+      "('cylinder address or radius/axial interval', (0, 12, 0, 0, 10, 41.2))"
+    ],
+    [
+      "groove_shift",
+      "('cylinder address or radius/axial interval', (0, 9, 0, 0, 42, 70))"
+    ],
+    [
+      "groove_diameter",
+      "('cylinder address or radius/axial interval', (0, 7, 0, 0, 70, 74))"
+    ],
+    [
+      "hole_shift",
+      "('cylinder address or radius/axial interval', (1, 2.5, 88, 0, -9, 9))"
+    ],
+    [
+      "hole_offset",
+      "('cylinder address or radius/axial interval', (1, 2.5, 88, 0, -9, 9))"
+    ],
+    [
+      "hole_rotate",
+      "transverse axis orientation"
+    ],
+    [
+      "tip_chamfer",
+      "('cylinder address or radius/axial interval', (0, 9, 0, 0, 74, 95))"
+    ],
+    [
+      "general_unscaled",
+      "roughness short leg"
+    ],
+    [
+      "bracket_oversized",
+      "roughness short leg"
+    ],
+    [
+      "section_only",
+      "('full HLR missing or shifted', 2)"
+    ],
+    [
+      "wrong_fit",
+      "['⌀18h6(-0,011)']"
+    ],
+    [
+      "wrong_ra",
+      "both seat zones and note"
+    ],
+    [
+      "wrong_groove_offset",
+      "['60±0,1']"
+    ],
+    [
+      "reverse_cut_arrow",
+      "('arrow', (47, 90), (0, 1))"
+    ],
+    [
+      "wrong_tip_chamfer",
+      "['1±0,1×45°']"
+    ],
+    [
+      "missing_detail",
+      "['4±0,1', '⌀14-0,1', 'Ra3,2']"
+    ],
+    [
+      "wrong_small_center",
+      "центр (231, 90): нет непрерывного штриха по оси (1, 0)"
+    ],
+    [
+      "small_image_labels",
+      "image letters approximately double dimension text"
+    ],
+    [
+      "latin_detail",
+      "['Б(5:1)']"
+    ],
+    [
+      "TT_heading",
+      "unneeded requirements heading"
+    ],
+    [
+      "TT_wrong_place",
+      "TT above stamp with change-table gap"
+    ],
+    [
+      "repeat_datum",
+      "image letters approximately double dimension text"
+    ],
+    [
+      "detail root masked",
+      "detail root raster masked"
+    ],
+    [
+      "dimension masked",
+      "addressed label raster invisible"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "flats_width": 75.97023291756341,
+    "flats_rotate": -3.2741809263825417e-10,
+    "neck_diameter": 363.8718275090141,
+    "shoulder_shift": 98.96016858812072,
+    "groove_shift": 1.0186340659856796e-10,
+    "groove_diameter": 26.672121628624154,
+    "hole_shift": 1.7462298274040222e-09,
+    "hole_offset": 0.20238475262885913,
+    "hole_rotate": -4.802132025361061e-10,
+    "tip_chamfer": -11.678347091321484
+  },
+  "sha256": {
+    "SPURV-0079.step": "a0d8fa4db27fde5aa6f5e4e61232ef9d4292be4eb3bcbc073a0e72278dd0b4bd",
+    "SPURV-0079.pdf": "793413ad458188b27e57db853315d397139f174f24701449292691a3c12f48bb",
+    "requirements.json": "efc2ee8197784039274bb1e2cbca178ce707e1c8b306df63358c45e681f75145"
+  }
+}

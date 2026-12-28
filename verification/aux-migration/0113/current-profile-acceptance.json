@@ -1,0 +1,122 @@
+{
+  "id": "СПУРВ.0113",
+  "pdf_sha256": "9ecfa1ebbf10b0b6d7945b612ef58e573b0be43f05b7096d8c52f7b31b473eda",
+  "profile": "fixture_square_end_spindle",
+  "evidence": {
+    "pdf_sha256": "9ecfa1ebbf10b0b6d7945b612ef58e573b0be43f05b7096d8c52f7b31b473eda",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "fixture_square_end_spindle_fixed_nominal_01",
+    "evidence": {
+      "stamp_graph9_blank": true,
+      "actual_HLR_and_section_samples": [
+        2313,
+        3587,
+        439
+      ],
+      "dimension_lines_checked": 14,
+      "unilateral_stacks": [
+        {
+          "nominal": "⌀28h6",
+          "deviation": "(-0,013)",
+          "origin_mm": [
+            31.85,
+            126.782
+          ],
+          "baseline_offset_mm": 0.65,
+          "size_ratio": 0.714
+        }
+      ],
+      "actual_letter_size_ratio": 2,
+      "blind_wall_raster_checked": true,
+      "section_loops": [
+        1,
+        2
+      ],
+      "geometry": {
+        "faces": 22,
+        "cylinders": [
+          [
+            16.0,
+            43.0,
+            52.0
+          ],
+          [
+            14.0,
+            52.5,
+            55.5
+          ],
+          [
+            20.0,
+            28.0,
+            43.0
+          ],
+          [
+            16.0,
+            56.0,
+            68.0
+          ],
+          [
+            14.0,
+            1.0,
+            26.5
+          ],
+          [
+            2.5,
+            78.0,
+            90.0
+          ]
+        ],
+        "tori": [
+          [
+            14.5,
+            0.5,
+            0.0,
+            0.0,
+            52.5,
+            52.0,
+            52.5
+          ],
+          [
+            14.5,
+            0.5,
+            0.0,
+            0.0,
+            55.5,
+            55.5,
+            56.0
+          ],
+          [
+            15.5,
+            1.5,
+            0.0,
+            0.0,
+            26.5,
+            26.5,
+            28.0
+          ]
+        ],
+        "cones": [
+          [
+            44.999999999974314,
+            0.0,
+            1.0000000000000002,
+            14.0
+          ],
+          [
+            51.3401917458902,
+            76.0,
+            78.0,
+            2.500000000000625
+          ]
+        ],
+        "square_planar_faces": 4,
+        "volume_mm3": 62332.18717978751,
+        "analytical_volume_mm3": 62332.187179788314
+      }
+    }
+  },
+  "proof_sha256": "bd7794ae3b33a1091a8d9029c28f071698c102c64e3ba8c61bf4096cf2a97ba9",
+  "render_log_sha256": "8e90010b8945e77f1137db315f9b4bb05db92c0bfb9c777891b6adbd53b86af7",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

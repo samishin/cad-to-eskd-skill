@@ -1,0 +1,94 @@
+{
+  "id": "СПУРВ.0083",
+  "pdf_sha256": "75029f1279554afb122b9d5c56c7ae8fff35ddb7fbf2bac1515c2d516ab55117",
+  "profile": "slotted_adjustment_nut",
+  "evidence": {
+    "pdf_sha256": "75029f1279554afb122b9d5c56c7ae8fff35ddb7fbf2bac1515c2d516ab55117",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "slotted_adjustment_nut_fixed_nominal_01",
+    "evidence": {
+      "HLR_sample_counts": [
+        1146,
+        1655,
+        1032,
+        255
+      ],
+      "dimension_lines": 6,
+      "slot_detail_scale": 5,
+      "unilateral": {
+        "nominal": "6",
+        "deviation": "+0,1",
+        "origin_mm": [
+          456.1,
+          246.175
+        ],
+        "baseline_offset_mm": -2.1,
+        "size_ratio": 0.714
+      },
+      "thread_arc": {
+        "radius_mm": 28,
+        "sweep_deg": 269.9999,
+        "fixed_start_deg": 40.0001,
+        "line_mm": 0.22
+      },
+      "form1_organization_blank": true,
+      "TT_above_stamp_without_heading": true,
+      "geometry": {
+        "faces": 31,
+        "cylinders": [
+          [
+            27.0,
+            0.0,
+            0.0,
+            1.0,
+            28.0
+          ],
+          [
+            13.0,
+            0.0,
+            0.0,
+            1.5,
+            26.5
+          ]
+        ],
+        "cones": [
+          [
+            44.999999999974314,
+            0.0,
+            0.0,
+            -26.000000000023316,
+            0.0,
+            1.0000000000000002
+          ],
+          [
+            44.999999999974314,
+            0.0,
+            0.0,
+            14.500000000013003,
+            0.0,
+            1.5000000000000002
+          ],
+          [
+            44.999999999974314,
+            0.0,
+            0.0,
+            13.499999999988342,
+            26.5,
+            28.0
+          ]
+        ],
+        "slots_checked": 6,
+        "slot_faces": 24,
+        "slot_floor_area_mm2": 53.66604664455511,
+        "volume_mm3": 46731.57129141703,
+        "analytical_volume_mm3": 46731.57129141533,
+        "section_loops": 2,
+        "symbolic_thread_only": true
+      }
+    }
+  },
+  "proof_sha256": "322e888ea6cf248069ea7c11b8749bf76fc424849b9cb89928d58a43661901ad",
+  "render_log_sha256": "76ed36a2c71d3a6fbad2918a5ce3f314c3fc9eb3b1b85a528da88958fdf31bdd",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

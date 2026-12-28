@@ -1,0 +1,11 @@
+{
+  "designation":"СПУРВ.0265", "drawing_designation":"СПУРВ.0265 СБ", "name":"Опора стойки учебная", "revision":"02", "manufacturing_release_allowed":false,
+  "authority":"Авторское гражданское учебное задание: номинальная статическая сборка измерительного приспособления; не проектирование силовой конструкции.",
+  "parts":[{"position":1,"designation":"СПУРВ.0265.001","name":"Плита","quantity":1,"occurrence":"P1_BASE"},{"position":2,"designation":"СПУРВ.0265.002","name":"Стойка","quantity":1,"occurrence":"P2_POST"},{"position":3,"designation":"СПУРВ.0265.003","name":"Косынка","quantity":1,"occurrence":"P3_GUSSET"}],
+  "base":{"size_mm":[100,80,8],"xy_center_mm":[0,0],"holes_d_mm":8,"holes_xy_mm":[[-40,-30],[-40,30],[40,-30],[40,30]]},
+  "post":{"outer_d_mm":36,"inner_d_mm":26,"height_mm":60,"bottom_z_mm":8,"xy_center_mm":[0,0]},
+  "gusset":{"width_mm":6,"center_y_mm":0,"before_cylindrical_trim_profile_xz_mm":[[26,8],[44,8],[26,38],[14,38],[14,23],[26,23]],"trim_cylinder_radius_mm":18},
+  "welds":{"representations":"conditional only; no bead solid; educational steel assumption without confirmed grade or properties; no strength or process validation","standard":"ГОСТ 5264-80","type":"Т1","leg_mm":5,"closed":{"id":"W1","parts":["P1_BASE","P2_POST"],"circle_center_xyz_mm":[0,0,8],"radius_mm":18,"angle_deg":[0,360],"face":"external side of post, above base"},"open":{"id":"W2","parts":["P1_BASE","P3_GUSSET"],"line_start_xyz_mm":[26,-3,8],"line_end_xyz_mm":[44,-3,8],"face":"negative Y side, above base"},"all_other_edges":"not specified as welded"},
+  "assembly":{"gabarit_reference_mm":[100,80,68],"mount_hole_center_pitch_pm_mm":0.1,"mount_diameter_pm_mm":0.1,"post_axis_center_xy_pm_mm":0.1,"gusset_center_y_pm_mm":0.1,"gusset_sole_start_x_pm_mm":0.1},
+  "detail_drawings_included":false,"material_grade_verified":false,"mass_material_authority":null,"welding_process_validation":false
+}

@@ -1,33 +1,7 @@
 {
-  "scope": "Текущий PDF после исправления только графы 9; профильная повторная приёмка пройдена. Отрицательные сценарии прежней редакции хранятся отдельно и не объявлены повторным прогоном.",
-  "old_pdf_sha256": "9c354af5a3fe5472b950307449f0b76c91a38847ec431e1f5cdb86eb9925828b",
-  "pdf_sha256": "1ab2e8a9d17675ee0fa0a88d683031e5340997491ee084b5242a58993c79210a",
-  "stamp_migration": {
-    "unchanged_vector_paths": 3515,
-    "unchanged_text_spans": 94,
-    "old_divider_mm": [
-      [
-        559.00003,
-        394.99996,
-        559.00003,
-        414.99995
-      ]
-    ],
-    "new_divider_mm": [
-      [
-        559.00003,
-        394.99996,
-        559.00003,
-        399.99996
-      ]
-    ],
-    "removed_placeholder": [
-      "Учебный образец"
-    ],
-    "new_org": []
-  },
-  "profile_evidence": {
-    "pdf_sha256": "1ab2e8a9d17675ee0fa0a88d683031e5340997491ee084b5242a58993c79210a",
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "0aa23377a5c11b7c1f465dc8b717cc4ffa60a1cd9acc3bb82c8f1d5a82b2cf9c",
     "audit": "occt_hlr_and_raster_fixed_fixture",
     "shape_signature": "asymmetric_channel_bracket_fixed_nominal_01",
     "evidence": {
@@ -53,7 +27,8 @@
           ],
           "head_mm": 5.500010596381301,
           "free_shaft_mm": 5.250002543131508,
-          "angle_deg": 17.49983635730381
+          "angle_deg": 17.49983635730381,
+          "raster_stations": 17
         },
         {
           "tip_mm": [
@@ -62,7 +37,8 @@
           ],
           "head_mm": 5.500023966510168,
           "free_shaft_mm": 6.046806669846066,
-          "angle_deg": 17.500422433075585
+          "angle_deg": 17.500422433075585,
+          "raster_stations": 19
         }
       ],
       "rotated_view": {
@@ -167,7 +143,16 @@
       }
     }
   },
-  "previous_negative_results": [],
   "manufacturing_release_allowed": false,
-  "release_blocker": "organization_not_confirmed"
+  "exact_pdf_repeat": true,
+  "historical_profile_report": {
+    "sha256": "48e9f6970e268be8451919f23bc9d3693273f9adc050c4af3566ffbf2d698e81",
+    "pdf_sha256": "1ab2e8a9d17675ee0fa0a88d683031e5340997491ee084b5242a58993c79210a",
+    "negative_cases_not_relabelled_current": true
+  },
+  "sha256": {
+    "SPURV-0070.step": "1db0583205c2bdcc0baedae4c7a8f12457d6d86c4657930c1ca375163fd621e1",
+    "SPURV-0070.pdf": "0aa23377a5c11b7c1f465dc8b717cc4ffa60a1cd9acc3bb82c8f1d5a82b2cf9c",
+    "requirements.json": "ee7e72066b17fb9bec50aa51ccb06a97e8a33b9dc753a39a2c41e02a04a62a1b"
+  }
 }

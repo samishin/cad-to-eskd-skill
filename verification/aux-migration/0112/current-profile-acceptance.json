@@ -1,0 +1,416 @@
+{
+  "id": "СПУРВ.0112",
+  "pdf_sha256": "881007f7b3ee65c1bdf6453db1fbc94357d271337562f768e1580973cc8dca1e",
+  "profile": "asymmetric_bushed_pulley_shaft_assembly",
+  "evidence": {
+    "pdf_sha256": "881007f7b3ee65c1bdf6453db1fbc94357d271337562f768e1580973cc8dca1e",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "asymmetric_bushed_pulley_shaft_assembly_fixed_nominal_01",
+    "evidence": {
+      "HLR_samples": [
+        3386,
+        2107,
+        2592,
+        3019
+      ],
+      "position_dots": 8,
+      "dimension_lines": 6,
+      "center_crosses": 2,
+      "section_hatching": true,
+      "embedded_glyph_heights_mm": {
+        "А-А": [
+          7.014,
+          7.014
+        ],
+        "Б-Б": [
+          6.977,
+          6.977
+        ],
+        "110*": [
+          3.488,
+          3.488,
+          3.5
+        ],
+        "60±0,1": [
+          3.5,
+          3.5,
+          3.5,
+          3.488
+        ],
+        "⌀80±0,1": [
+          3.502,
+          3.5,
+          3.5,
+          3.488
+        ],
+        "25*": [
+          3.5,
+          3.5
+        ],
+        "⌀20*": [
+          3.5,
+          3.5
+        ]
+      },
+      "separate_A4": true,
+      "six_positions": true,
+      "eight_occurrences": true,
+      "form2": {
+        "form2_mm": [
+          185,
+          40
+        ],
+        "checked_graphs": [
+          "1",
+          "2",
+          "4",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "graph9": "unknown_blank_blocker",
+        "graph35": "not_inserted_without_authority",
+        "required_segments": 24,
+        "organization_verified": false,
+        "release_allowed": false
+      },
+      "geometry": {
+        "occurrences": {
+          "P1_SHAFT": {
+            "bbox_mm": [
+              0.0,
+              110.0,
+              -10.0,
+              10.0,
+              -10.0,
+              10.0
+            ],
+            "volume_mm3": 34557.51918948773,
+            "cylinders": [
+              [
+                10.0,
+                0.0,
+                0.0,
+                0.0,
+                110.0,
+                6911.503837898001
+              ]
+            ],
+            "cones": [],
+            "position": 1
+          },
+          "P2_PULLEY": {
+            "bbox_mm": [
+              25.0,
+              85.0,
+              -40.0,
+              40.0,
+              -40.0,
+              40.0
+            ],
+            "volume_mm3": 246006.60152957294,
+            "cylinders": [
+              [
+                40.0,
+                0.0,
+                0.0,
+                25.0,
+                47.0,
+                5529.203070317672
+              ],
+              [
+                40.0,
+                0.0,
+                0.0,
+                63.0,
+                85.0,
+                5529.203070317672
+              ],
+              [
+                18.0,
+                0.0,
+                0.0,
+                68.0,
+                85.0,
+                1922.6547039970808
+              ],
+              [
+                12.0,
+                0.0,
+                0.0,
+                40.0,
+                68.0,
+                2111.15026321248
+              ],
+              [
+                15.0,
+                0.0,
+                0.0,
+                25.0,
+                40.0,
+                1413.7166941154999
+              ]
+            ],
+            "cones": [
+              [
+                47.0,
+                55.0,
+                0.785398163397,
+                2559.100572379178
+              ],
+              [
+                55.0,
+                63.0,
+                0.785398163397,
+                2559.1005723789235
+              ]
+            ],
+            "position": 2
+          },
+          "P3_BUSH_L": {
+            "bbox_mm": [
+              25.0,
+              40.0,
+              -15.0,
+              15.0,
+              -15.0,
+              15.0
+            ],
+            "volume_mm3": 5890.486225480992,
+            "cylinders": [
+              [
+                15.0,
+                0.0,
+                0.0,
+                25.0,
+                40.0,
+                1413.7166941154999
+              ],
+              [
+                10.0,
+                0.0,
+                0.0,
+                25.0,
+                40.0,
+                942.4777960770001
+              ]
+            ],
+            "cones": [],
+            "position": 3
+          },
+          "P4_BUSH_R": {
+            "bbox_mm": [
+              68.0,
+              85.0,
+              -18.0,
+              18.0,
+              -18.0,
+              18.0
+            ],
+            "volume_mm3": 11963.184824870197,
+            "cylinders": [
+              [
+                18.0,
+                0.0,
+                0.0,
+                68.0,
+                85.0,
+                1922.6547039970808
+              ],
+              [
+                10.0,
+                0.0,
+                0.0,
+                68.0,
+                85.0,
+                1068.1415022206002
+              ]
+            ],
+            "cones": [],
+            "position": 4
+          },
+          "P5_SPACER_L": {
+            "bbox_mm": [
+              18.0,
+              25.0,
+              -15.0,
+              15.0,
+              -15.0,
+              15.0
+            ],
+            "volume_mm3": 2748.89357189113,
+            "cylinders": [
+              [
+                15.0,
+                0.0,
+                0.0,
+                18.0,
+                25.0,
+                659.7344572539
+              ],
+              [
+                10.0,
+                0.0,
+                0.0,
+                18.0,
+                25.0,
+                439.8229715026
+              ]
+            ],
+            "cones": [],
+            "position": 5
+          },
+          "P5_SPACER_R": {
+            "bbox_mm": [
+              85.0,
+              92.0,
+              -15.0,
+              15.0,
+              -15.0,
+              15.0
+            ],
+            "volume_mm3": 2748.89357189113,
+            "cylinders": [
+              [
+                15.0,
+                0.0,
+                0.0,
+                85.0,
+                92.0,
+                659.7344572539
+              ],
+              [
+                10.0,
+                0.0,
+                0.0,
+                85.0,
+                92.0,
+                439.8229715026
+              ]
+            ],
+            "cones": [],
+            "position": 5
+          },
+          "P6_RING_L": {
+            "bbox_mm": [
+              12.0,
+              18.0,
+              -17.0,
+              17.0,
+              -17.0,
+              17.0
+            ],
+            "volume_mm3": 3562.5660691709045,
+            "cylinders": [
+              [
+                17.0,
+                0.0,
+                0.0,
+                12.0,
+                18.0,
+                640.8849013323601
+              ],
+              [
+                10.0,
+                0.0,
+                0.0,
+                12.0,
+                18.0,
+                376.99111843080004
+              ]
+            ],
+            "cones": [],
+            "position": 6
+          },
+          "P6_RING_R": {
+            "bbox_mm": [
+              92.0,
+              98.0,
+              -17.0,
+              17.0,
+              -17.0,
+              17.0
+            ],
+            "volume_mm3": 3562.5660691709045,
+            "cylinders": [
+              [
+                17.0,
+                0.0,
+                0.0,
+                92.0,
+                98.0,
+                640.8849013323601
+              ],
+              [
+                10.0,
+                0.0,
+                0.0,
+                92.0,
+                98.0,
+                376.99111843080004
+              ]
+            ],
+            "cones": [],
+            "position": 6
+          }
+        },
+        "quantities": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 2,
+          "6": 2
+        },
+        "pairwise_overlap_mm3": {
+          "P1_SHAFT P2_PULLEY": 0.0,
+          "P1_SHAFT P3_BUSH_L": 0.0,
+          "P1_SHAFT P4_BUSH_R": 0.0,
+          "P1_SHAFT P5_SPACER_L": 0.0,
+          "P1_SHAFT P5_SPACER_R": 0.0,
+          "P1_SHAFT P6_RING_L": 0.0,
+          "P1_SHAFT P6_RING_R": 0.0,
+          "P2_PULLEY P3_BUSH_L": 0.0,
+          "P2_PULLEY P4_BUSH_R": 0.0,
+          "P2_PULLEY P5_SPACER_L": 0.0,
+          "P2_PULLEY P5_SPACER_R": 0.0,
+          "P2_PULLEY P6_RING_L": 0.0,
+          "P2_PULLEY P6_RING_R": 0.0,
+          "P3_BUSH_L P4_BUSH_R": 0.0,
+          "P3_BUSH_L P5_SPACER_L": 0.0,
+          "P3_BUSH_L P5_SPACER_R": 0.0,
+          "P3_BUSH_L P6_RING_L": 0.0,
+          "P3_BUSH_L P6_RING_R": 0.0,
+          "P4_BUSH_R P5_SPACER_L": 0.0,
+          "P4_BUSH_R P5_SPACER_R": 0.0,
+          "P4_BUSH_R P6_RING_L": 0.0,
+          "P4_BUSH_R P6_RING_R": 0.0,
+          "P5_SPACER_L P5_SPACER_R": 0.0,
+          "P5_SPACER_L P6_RING_L": 0.0,
+          "P5_SPACER_L P6_RING_R": 0.0,
+          "P5_SPACER_R P6_RING_L": 0.0,
+          "P5_SPACER_R P6_RING_R": 0.0,
+          "P6_RING_L P6_RING_R": 0.0
+        },
+        "nominal_exposed_lengths_mm": {
+          "shaft_left_exposed": 12.0,
+          "shaft_right_exposed": 12.0
+        },
+        "repeated_spacers_equal_shape": true,
+        "repeated_outer_rings_equal_shape": true
+      },
+      "linked_sha256": {
+        "specification.pdf": "3c18ff3c11e1f65933159b8b32dac8dd64f34a4b22332c4c5097c1643ae3a64a",
+        "specification.csv": "63e51d0d88207e87f370d833efb7ac3419d16771e2b48ef426ffa94afb199f74"
+      }
+    }
+  },
+  "proof_sha256": "09f848983fa95e844e98be169900afcafdc2e43f5854e39e5de8b3fe90f57441",
+  "render_log_sha256": "dbebffd54cc59131918dcea2395dfefaaef42fba48183896409c426934f66079",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

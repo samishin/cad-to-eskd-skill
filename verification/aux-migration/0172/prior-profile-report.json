@@ -1,0 +1,187 @@
+{
+  "status": "pass",
+  "step": "58989d2fd957f697488bc3ba0a2465e67f1d3e5b7e0842eec1b2e952753c8bf6",
+  "pdf": "33b01a0b87346bb08d643fc6a8e7554c044bd416a14a7e78d3db6c2463266471",
+  "requirements": "c2da88afd357b07b1ac774b03ad00fc548ef5578aef8c75e2e8037929daa441d",
+  "cad": {
+    "faces": 15,
+    "bends": [
+      [
+        4.0,
+        32.0,
+        6.0,
+        29.999999999998234,
+        24.0,
+        50.265482457407984
+      ],
+      [
+        6.0,
+        32.0,
+        6.0,
+        30.000000000012566,
+        24.0,
+        75.39822368611202
+      ]
+    ],
+    "base_holes": [
+      [
+        2.5,
+        10.0,
+        -6.0,
+        31.415926535899995
+      ],
+      [
+        3.5,
+        22.0,
+        5.0,
+        43.98229715025998
+      ]
+    ],
+    "arm_holes": [
+      [
+        3.0,
+        32.999999999999616,
+        -2.0,
+        37.69911184308206
+      ]
+    ],
+    "volume_mm3": 3360.8761101993005,
+    "theoretical_mm3": 3360.876110196153,
+    "section_loops": 2,
+    "gauge_and_taper_stations": 29
+  },
+  "pdf_proof": {
+    "form1": {
+      "format": "А2",
+      "page_mm": [
+        594.0,
+        420.0
+      ],
+      "frame_margins_mm": [
+        20,
+        5,
+        5,
+        5
+      ],
+      "form1_mm": [
+        185,
+        55
+      ],
+      "fields_checked": [
+        "1",
+        "2",
+        "6",
+        "8",
+        "10",
+        "35"
+      ],
+      "approval_checked": false
+    },
+    "view_segments": {
+      "plan": 416,
+      "front": 73,
+      "section": 138,
+      "aux": 515
+    },
+    "hatch_pixels": 1505,
+    "section_and_aux_label_height_mm": 7,
+    "general_ra": "3,2",
+    "addressed_table_cells": 16,
+    "technical_requirements_physical_boxes_mm": [
+      [
+        410.0000817192925,
+        301.1926835801866,
+        506.39243231879334,
+        305.2615566677517
+      ],
+      [
+        410.0000817192925,
+        309.1926905314127,
+        497.64425828721784,
+        313.26156361897785
+      ],
+      [
+        410.0000817192925,
+        317.1926759507921,
+        508.04013536241314,
+        321.26154903835715
+      ],
+      [
+        410.0000817192925,
+        325.1926829020182,
+        518.0049879286024,
+        329.2615559895833
+      ],
+      [
+        410.0000817192925,
+        333.1926898532443,
+        509.16732754177514,
+        337.2615629408094
+      ],
+      [
+        410.0000817192925,
+        341.19267527262366,
+        447.6701338026258,
+        345.2615483601888
+      ]
+    ],
+    "view_arrow_geometry": [
+      {
+        "tip_mm": [
+          187.96152422706632,
+          73.66025403784438
+        ],
+        "head_mm": 5.500048691507221,
+        "free_shaft_mm": 12.499929715661256,
+        "angle_deg": 17.49998695499993
+      }
+    ]
+  },
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false,
+  "repeat_pdf_exact": true,
+  "negative_cases": {
+    "PDF:base": "('addressed text', '32±0,2', 91, 124, [])",
+    "PDF:radius": "('addressed text', 'R4±0,1', 107, 83, [])",
+    "PDF:arm": "('addressed text', '48±0,2', None, None, [])",
+    "PDF:angle": "('addressed text', '30°±0,5°', 149, 142, [])",
+    "PDF:thickness": "('addressed text', '2±0,1', 375, 94, [])",
+    "PDF:width": "('addressed text', '24±0,2', 30, 224, [])",
+    "PDF:taper": "('addressed text', '12±0,2', 429, 174, [])",
+    "PDF:tip_width": "('addressed text', '12±0,2', 555, 230, [])",
+    "PDF:tip_offset": "('addressed text', '4±0,2', 570, 261, [])",
+    "PDF:hole1": "('addressed text', '⌀5±0,1', 199.5, 325, [])",
+    "PDF:hole2": "('addressed text', '⌀7±0,1', 199.5, 335, [])",
+    "PDF:hole3": "('addressed text', '⌀6±0,1', 199.5, 345, [])",
+    "PDF:hole_s": "('addressed text', '33', 82, 345, [])",
+    "PDF:hole_y": "('addressed text', '10', 129.5, 345, [])",
+    "PDF:swap_base": "('addressed text', '1', 102, 244, [])",
+    "PDF:arm_tag": "('addressed text', '3', 525.5, 207, [])",
+    "PDF:small_A": "('font height', 'А-А', 5.000000651615361, 7)",
+    "PDF:wrong_B": "('addressed text', 'Б', 455, 148, [])",
+    "PDF:omit_hatch": "visible hatch absent",
+    "PDF:rough_value": "('addressed text', 'Ra 3,2', 552, 20, [])",
+    "PDF:rough_scale": "general Ra physical symbol",
+    "PDF:tt_old": "('addressed text', '1. X от левого торца основания; s от касания гиба по плечу.', 410.2, 303, [])",
+    "PDF:old_aux_arrow": "('aux view arrow ГОСТ 2.305-2008 fig14', (187.96152422706632, 73.66025403784438), 2.7000609882842115, 15.299917418884267, 23.02697089312022)",
+    "PDF:wrong_aux_direction": "('aux view arrow ГОСТ 2.305-2008 fig14', (187.96152422706632, 73.66025403784438), -5.499946425726158, 5.499946425726158, 342.49996265021963)",
+    "STEP:base_length": "actual formed extents",
+    "STEP:width": "actual formed extents",
+    "STEP:thickness": "actual formed extents",
+    "STEP:inner_radius": "actual formed extents",
+    "STEP:bend_angle": "actual formed extents",
+    "STEP:arm_length": "actual formed extents",
+    "STEP:arm_taper_start": "true asymmetrical taper boundaries",
+    "STEP:tip_ymin": "true asymmetrical taper boundaries",
+    "STEP:tip_ymax": "true asymmetrical taper boundaries",
+    "STEP:base_hole1_x": "base hole addresses, diameters and wall extent",
+    "STEP:base_hole1_y": "base hole addresses, diameters and wall extent",
+    "STEP:base_hole1_diameter": "base hole addresses, diameters and wall extent",
+    "STEP:base_hole2_x": "base hole addresses, diameters and wall extent",
+    "STEP:base_hole2_y": "base hole addresses, diameters and wall extent",
+    "STEP:base_hole2_diameter": "base hole addresses, diameters and wall extent",
+    "STEP:arm_hole_s": "arm hole true-plane address, diameter and wall extent",
+    "STEP:arm_hole_y": "arm hole true-plane address, diameter and wall extent",
+    "STEP:arm_hole_diameter": "arm hole true-plane address, diameter and wall extent"
+  }
+}

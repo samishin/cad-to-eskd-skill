@@ -8,7 +8,12 @@ class Routes(unittest.TestCase):
     def test_exact_dispatch_set(self):
         tree=ast.parse((ROOT/'scripts/verify_corpus.py').read_text())
         node=next(i for i in tree.body if isinstance(i,ast.Assign) and any(isinstance(t,ast.Name) and t.id=='ROUTES' for t in i.targets))
-        self.assertEqual(KNOWN_PROFILES,ast.literal_eval(node.value))
+        from recovered_profile_routes import PROFILES as recovered
+        from verify_corpus import ROUTES as actual_routes
+        static=ast.literal_eval(node.value)
+        self.assertFalse(static&set(recovered), 'Recovered profile collides with existing dispatch')
+        self.assertEqual(KNOWN_PROFILES,static|set(recovered))
+        self.assertEqual(actual_routes,KNOWN_PROFILES)
     def test_exact_live_cli_set(self):
         tree=ast.parse((ROOT/'scripts/spurv.py').read_text())
         node=next(i for i in tree.body if isinstance(i,ast.Assign) and any(isinstance(t,ast.Name) and t.id=='PROFILES' for t in i.targets))

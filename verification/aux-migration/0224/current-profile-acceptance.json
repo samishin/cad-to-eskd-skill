@@ -1,0 +1,123 @@
+{
+  "id": "СПУРВ.0224",
+  "pdf_sha256": "80137cd7362adc3f5efea08951b806dcaca3b8eed8cb16b992b85472f493d644",
+  "profile": "open_bridge_frame_two_unequal_longitudinal_ribs_disconnected_full_sections",
+  "evidence": {
+    "pdf_sha256": "80137cd7362adc3f5efea08951b806dcaca3b8eed8cb16b992b85472f493d644",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "open_bridge_frame_two_unequal_longitudinal_ribs_disconnected_full_sections_fixed_nominal_01",
+    "evidence": {
+      "form1_checked": true,
+      "vector_raster_samples": [
+        938,
+        2973,
+        694,
+        684,
+        679,
+        1079
+      ],
+      "full_cut_bridge_vector_raster_segments": 4,
+      "longitudinal_rib_conventional_root_lines": 2,
+      "hatch_required_probes": 9,
+      "hatch_forbidden_probes": 10,
+      "dimension_lines": 19,
+      "coordinate_table_cells": 18,
+      "roughness_symbol_addresses": 3,
+      "cut_trace_addresses": 8,
+      "manufacturing_release_allowed": false,
+      "paper_spacing": [
+        {
+          "id": "overall-L",
+          "against": "contour",
+          "centerline_gap_mm": 27,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "overall-W",
+          "against": "contour",
+          "centerline_gap_mm": 27,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "base-H",
+          "against": "contour",
+          "centerline_gap_mm": 22,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "far-rail",
+          "against": "contour",
+          "centerline_gap_mm": 20,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "near-rail",
+          "against": "contour",
+          "centerline_gap_mm": 20,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        }
+      ],
+      "geometry": {
+        "faces": 24,
+        "volume_mm3": 66414.30100873383,
+        "analytic_volume_mm3": 66414.30100873434,
+        "material_void_probes": 317,
+        "planes": 21,
+        "cylinders": 3,
+        "cut_planes": [
+          {
+            "section": "A",
+            "independent_parts": 1,
+            "areas_mm2": [
+              2322.0
+            ],
+            "retained_solids": 1
+          },
+          {
+            "section": "B",
+            "independent_parts": 2,
+            "areas_mm2": [
+              240.0,
+              263.9999999999914
+            ],
+            "retained_solids": 1
+          },
+          {
+            "section": "C",
+            "independent_parts": 1,
+            "areas_mm2": [
+              2052.0
+            ],
+            "retained_solids": 1
+          },
+          {
+            "section": "D",
+            "independent_parts": 3,
+            "areas_mm2": [
+              28.0,
+              28.0,
+              168.0
+            ],
+            "retained_solids": 1
+          }
+        ],
+        "actual_behind_bridge_segments": 4,
+        "longitudinal_rib_root_lines_conventional": 2
+      }
+    }
+  },
+  "proof_sha256": "39a78e8fef7476228559780254e5c15f67ed4948b8b63913082a4c8ded5b12c1",
+  "render_log_sha256": "2fbeb1c4e322b93b40bea5e8c3247ec20fde60966c6f910a6c74ea8e33ae34fb",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

@@ -240,7 +240,7 @@ def export_to(case,root,out):
   sys.path.insert(0,str(root));import drawing;import check;from assembly_sheet import Sheet;from sheet_style import S
   step=root/'SPURV-0084.step';original=root/'SPURV-0084.pdf';reqp=root/'requirements.json';req=json.loads(reqp.read_text())
   passport=json.loads((root/'corpus-passport.json').read_text());assert passport['step_sha256']==sha(step) and passport['pdf_sha256']==sha(original) and passport['profile_requirements_sha256']==sha(reqp) and passport['manufacturing_release_allowed'] is False
-  assert sha(original)=='a617996a4f2d7a4937d2d60435bf33eb437b893b14f5ab37c1977f056cc88200'
+  assert sha(original)=='f77f2bbc64077068549f29dce9d48b03e6f1c3ee6658c9e1e86588e1d30e41b1'
   assert sha(step)=='ab2227b6aa8eb4776b1b97b820ff1db0b44a39b51e76e63310f8c713fe897d33'
   assert sha(reqp)=='85a5a1c2215bccf19679cef2f91eed5e7258d776dd488a9d82aecfc409474320'
   import roughness_symbol
@@ -340,7 +340,7 @@ def materialize(case,pdf,reqp,req,source,reg,designation,tr,codepaths,out):
    a['bbox_px']=box_px(a['bbox_pt'],im.size,sc);a['bbox_mm']=fmt(mm(a['bbox_pt']));a['bbox_pt']=fmt(a['bbox_pt']);a['tip_px']=fmt([v*U*sc for v in a['tip_mm']]);label('arrow_tip',a['bbox_px'])
   (out/'labels.txt').write_text('\n'.join(yolo)+'\n');(out/'classes.txt').write_text('\n'.join(CLASSES)+'\n');overlay.thumbnail((1700,1700));overlay.save(out/'overlay.png')
   result={'schema_version':1,'profile':case,'designation':designation,'revision':reg,'part_group_id':req['designation'],'split':'unassigned','training_only':True,'manufacturing_release_allowed':False,'source':{'pdf_sha256':sha(pdf),'requirements_sha256':sha(reqp),'related_specification_sha256':req.get('specification_sha256'),'step_sha256':{p.name:sha(p) for p in source},'generator_sha256':{p.name:sha(p) for p in codepaths},'regenerated_pdf_exact':True},'page':{'index':0,'physical_mm':fmt([p.rect.width/U,p.rect.height/U]),'dpi':DPI,'pixel_size':list(im.size),'coordinate_origin':'top-left; mm physical PDF; pixels after render matrix','sheet_image_sha256':sha(out/'sheet.png')},'objects':objects,'ocr_spans':spans,'arrow_tips':arrows,'counts':{'objects':len(objects),'ocr_spans':len(spans),'ocr_eligible':sum(s['ocr_eligible'] for s in spans),'ocr_overlapping':sum(not s['ocr_eligible'] for s in spans),'structured_ocr_groups':sum('grouped_ocr' in o for o in objects),'arrows':len(arrows),'raw_arrow_emissions':sum(len(a['emission_ids']) for a in arrows),'coincident_arrow_overprints':sum(len(a['coincident_seqnos']) for a in arrows),'yolo_rows':len(yolo)}}
-  if case=='0084':result['source']['supersedes_pdf_sha256']='5617625bd075d8b8303756f227ae6666145a4411c0768bffbe66a4e8feec1e55'
+  if case=='0084':result['source']['supersedes_pdf_sha256']='a617996a4f2d7a4937d2d60435bf33eb437b893b14f5ab37c1977f056cc88200'
   (out/'annotations.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');return result['counts']
 def export(case,root,out):
  if out.exists():raise FileExistsError(out)

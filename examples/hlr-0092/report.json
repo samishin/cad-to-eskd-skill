@@ -1,313 +1,197 @@
 {
-  "status": "educational_verified_only",
-  "manufacturing_release_allowed": false,
-  "geometry": {
-    "faces": 30,
-    "cylinders": [
-      [
-        5.0,
-        7.0,
-        8.0,
-        13.0,
-        16.0
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "7de9b90ea0548cfda5b8cb6e0c2b162f3b162af9e463c655d9eeaf6afafdbe92",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "asymmetric_milled_reducer_cover_fixed_nominal_01",
+    "evidence": {
+      "HLR_sample_counts": [
+        518,
+        2836,
+        919,
+        713,
+        265
       ],
-      [
-        3.0,
-        103.0,
-        20.0,
-        0.0,
-        16.0
-      ],
-      [
-        3.0,
-        7.0,
-        64.0,
-        0.0,
-        16.0
-      ],
-      [
-        4.0,
-        18.0,
-        18.0,
-        6.0,
-        16.0
-      ],
-      [
-        4.0,
-        18.0,
-        56.0,
-        6.0,
-        16.0
-      ],
-      [
-        4.0,
-        92.0,
-        18.0,
-        6.0,
-        16.0
-      ],
-      [
-        4.0,
-        92.0,
-        56.0,
-        6.0,
-        16.0
-      ],
-      [
-        3.0,
-        7.0,
-        8.0,
-        0.0,
-        13.0
-      ],
-      [
-        4.0,
-        103.0,
-        64.0,
-        0.0,
-        15.4
-      ]
-    ],
-    "cones": [
-      [
-        44.999999999974314,
-        103.0,
-        64.0,
-        11.399999999996414,
-        15.4,
-        16.0
-      ]
-    ],
-    "volume_mm3": 94328.38289429108,
-    "analytic_volume_mm3": 94328.38289429132,
-    "rib_sizes_mm": [
-      [
-        82,
-        7,
-        6
-      ],
-      [
-        8,
-        17,
-        4
-      ]
-    ],
-    "local_section_plane_y": 8
-  },
-  "pdf": {
-    "HLR_sample_counts": [
-      518,
-      2836,
-      919,
-      713,
-      265
-    ],
-    "mount_table_cells": 30,
-    "rib_table_cells": 15,
-    "raster_dark_fractions": {
-      "local_material": 0.08266666666666667,
-      "local_hole": 0.0,
-      "A_long_rib": 0.0,
-      "A_base": 0.08026610677298356,
-      "B_cross_R1": 0.08025568181818182,
-      "B_long_R2": 0.0,
-      "B_void": 0.003406176259361855
-    },
-    "dimension_lines": 11,
-    "crosses": 4,
-    "local_section_plane_y_mm": 8,
-    "actual_text_layout": {
-      "physical_label_heights": [
-        {
-          "label": "А-А",
-          "center_baseline_mm": [
-            443,
-            68
+      "mount_table_cells": 30,
+      "rib_table_cells": 15,
+      "raster_dark_fractions": {
+        "local_material": 0.08266666666666667,
+        "local_hole": 0.0,
+        "A_long_rib": 0.0,
+        "A_base": 0.08026610677298356,
+        "B_cross_R1": 0.08025568181818182,
+        "B_long_R2": 0.0,
+        "B_void": 0.003406176259361855
+      },
+      "dimension_lines": 11,
+      "crosses": 4,
+      "local_section_plane_y_mm": 8,
+      "actual_text_layout": {
+        "physical_label_heights": [
+          {
+            "label": "А-А",
+            "center_baseline_mm": [
+              443,
+              68
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "Б-Б",
+            "center_baseline_mm": [
+              444,
+              199
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "А",
+            "center_baseline_mm": [
+              44,
+              279
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "А",
+            "center_baseline_mm": [
+              275,
+              279
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "Б",
+            "center_baseline_mm": [
+              180,
+              172
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "Б",
+            "center_baseline_mm": [
+              180,
+              340.5
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          }
+        ],
+        "reference_dimension_ink_height_mm": 3.457,
+        "tt_header_omitted": true,
+        "tt_above_form1": true
+      },
+      "geometry": {
+        "faces": 30,
+        "cylinders": [
+          [
+            5.0,
+            7.0,
+            8.0,
+            13.0,
+            16.0
           ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        },
-        {
-          "label": "Б-Б",
-          "center_baseline_mm": [
-            444,
-            199
+          [
+            3.0,
+            103.0,
+            20.0,
+            0.0,
+            16.0
           ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        },
-        {
-          "label": "А",
-          "center_baseline_mm": [
-            44,
-            279
+          [
+            3.0,
+            7.0,
+            64.0,
+            0.0,
+            16.0
           ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        },
-        {
-          "label": "А",
-          "center_baseline_mm": [
-            275,
-            279
+          [
+            4.0,
+            18.0,
+            18.0,
+            6.0,
+            16.0
           ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        },
-        {
-          "label": "Б",
-          "center_baseline_mm": [
-            180,
-            172
+          [
+            4.0,
+            18.0,
+            56.0,
+            6.0,
+            16.0
           ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        },
-        {
-          "label": "Б",
-          "center_baseline_mm": [
-            180,
-            340.5
+          [
+            4.0,
+            92.0,
+            18.0,
+            6.0,
+            16.0
           ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        }
-      ],
-      "reference_dimension_ink_height_mm": 3.457,
-      "tt_header_omitted": true,
-      "tt_above_form1": true
+          [
+            4.0,
+            92.0,
+            56.0,
+            6.0,
+            16.0
+          ],
+          [
+            3.0,
+            7.0,
+            8.0,
+            0.0,
+            13.0
+          ],
+          [
+            4.0,
+            103.0,
+            64.0,
+            0.0,
+            15.4
+          ]
+        ],
+        "cones": [
+          [
+            44.999999999974314,
+            103.0,
+            64.0,
+            11.399999999996414,
+            15.4,
+            16.0
+          ]
+        ],
+        "volume_mm3": 94328.38289429108,
+        "analytic_volume_mm3": 94328.38289429132,
+        "rib_sizes_mm": [
+          [
+            82,
+            7,
+            6
+          ],
+          [
+            8,
+            17,
+            4
+          ]
+        ],
+        "local_section_plane_y": 8
+      }
     }
   },
-  "mutations_rejected": [
-    [
-      "pocket_shift",
-      "cylinders pocket/counterbore/mount address"
-    ],
-    [
-      "pocket_depth",
-      "cylinders pocket/counterbore/mount address"
-    ],
-    [
-      "corner_radius",
-      "cylinders pocket/counterbore/mount address"
-    ],
-    [
-      "rib1_width",
-      "('rib planar address', (14, 96, 39, 39, 6, 12))"
-    ],
-    [
-      "rib2_shift",
-      "('rib planar address', (58, 58, 43, 60, 6, 10))"
-    ],
-    [
-      "rib2_height",
-      "('rib planar address', (58, 58, 43, 60, 6, 10))"
-    ],
-    [
-      "hole3_shift",
-      "cylinders pocket/counterbore/mount address"
-    ],
-    [
-      "hole4_diameter",
-      "cylinders pocket/counterbore/mount address"
-    ],
-    [
-      "cb_depth",
-      "cylinders pocket/counterbore/mount address"
-    ],
-    [
-      "cb_swap",
-      "cylinders pocket/counterbore/mount address"
-    ],
-    [
-      "chamfer_width",
-      "cylinders pocket/counterbore/mount address"
-    ],
-    [
-      "local_no_hatch",
-      "('local section hatch/void', {'local_material': 0.0, 'local_hole': 0.0, 'A_long_rib': 0.0, 'A_base': 0.08026610677298356, 'B_cross_R1': 0.08025568181818182, 'B_long_R2': 0.0, 'B_void': 0.003406176259361855})"
-    ],
-    [
-      "local_thick_break",
-      "local section thin break"
-    ],
-    [
-      "long_rib_hatched",
-      "('A longitudinal exclusion', {'local_material': 0.08266666666666667, 'local_hole': 0.0, 'A_long_rib': 0.08080870037037911, 'A_base': 0.08026610677298356, 'B_cross_R1': 0.08025568181818182, 'B_long_R2': 0.0, 'B_void': 0.00340617625"
-    ],
-    [
-      "B_long_rib_hatched",
-      "('B ribs/void', {'local_material': 0.08266666666666667, 'local_hole': 0.0, 'A_long_rib': 0.0, 'A_base': 0.08026610677298356, 'B_cross_R1': 0.08025568181818182, 'B_long_R2': 0.08016704880445463, 'B_void': 0.003406176259361855})"
-    ],
-    [
-      "wrong_fit",
-      "('mount table cell', 4, 3, '⌀8H7(+0,027)', '⌀8H7(+0,015)')"
-    ],
-    [
-      "wrong_cb",
-      "('mount table cell', 1, 4, '⌀10+0,3', '⌀10+0,2')"
-    ],
-    [
-      "wrong_coord",
-      "('mount table cell', 3, 2, '21', '20')"
-    ],
-    [
-      "wrong_floor_ra",
-      "('text', 'Ra3,2')"
-    ],
-    [
-      "wrong_chamfer",
-      "('addressed normative text', '2. Отв. 4: фаска 0,6±0,1×45°, сверху.', (405, 334), 0)"
-    ],
-    [
-      "reverse_A",
-      "('addressed normative text', 'А', (44, 279), 0)"
-    ],
-    [
-      "wrong_caption",
-      "('addressed normative text', 'Б-Б', (444, 199), 0)"
-    ],
-    [
-      "wrong_rib_height",
-      "('addressed dimension or Ra', '6±0,1', (564.3, 112))"
-    ],
-    [
-      "wrong_rib_width",
-      "('text', '7±0,1')"
-    ],
-    [
-      "wrong_pocket_depth",
-      "('text', '10±0,1')"
-    ],
-    [
-      "small_labels",
-      "('physical label cap height', 'А-А', (443, 68), 5.009444444444444, 3.4572222222222218)"
-    ],
-    [
-      "old_tt_header",
-      "TT header without characteristic"
-    ],
-    [
-      "local hatch masked",
-      "('local section hatch/void', {'local_material': 0.0, 'local_hole': 0.0, 'A_long_rib': 0.0, 'A_base': 0.08026610677298356, 'B_cross_R1': 0.08025568181818182, 'B_long_R2': 0.0, 'B_void': 0.003406176259361855})"
-    ]
-  ],
-  "volume_deltas_mm3": {
-    "pocket_shift": -20.999999999738066,
-    "pocket_depth": 1524.1327412289538,
-    "corner_radius": -60.088514248491265,
-    "rib1_width": 196.8000000002503,
-    "rib2_shift": 2.3283064365386963e-10,
-    "rib2_height": 68.00000000021828,
-    "hole3_shift": 2.6193447411060333e-10,
-    "hole4_diameter": 39.82282847716124,
-    "cb_depth": -25.132741228459054,
-    "cb_swap": 2.473825588822365e-10,
-    "chamfer_width": -6.192079119995469
+  "manufacturing_release_allowed": false,
+  "exact_pdf_repeat": true,
+  "historical_profile_report": {
+    "sha256": "2c801e5f039886c1e7c96b28cf868929195cb6de154cfd43f09fea158d2d57e3",
+    "pdf_sha256": "e7fc61b589069cdeeaddb04a0eb52ad3270d2b4b2ffdbc44d3e83378af1e0091",
+    "negative_cases_not_relabelled_current": true
   },
   "sha256": {
     "SPURV-0092.step": "15bc44dc1ff7a454a758e17164aef8970539857df9fe39945e1e55cf980f6416",
-    "SPURV-0092.pdf": "e7fc61b589069cdeeaddb04a0eb52ad3270d2b4b2ffdbc44d3e83378af1e0091",
+    "SPURV-0092.pdf": "7de9b90ea0548cfda5b8cb6e0c2b162f3b162af9e463c655d9eeaf6afafdbe92",
     "requirements.json": "0a746fedcf826025da9739de64854b61d2c62560c4221eca53bfffd49062ddb8"
   }
 }

@@ -1,0 +1,82 @@
+{
+  "pdf_sha256": "8a5e0422653e714b6573917650f3a7bac88aa3d531c1df47f30f9c19ffd052d2",
+  "raster_dpi": 600,
+  "positive": {
+    "socket_upper_void": {
+      "box_mm": [
+        305,
+        412,
+        338,
+        417
+      ],
+      "dark_pixels": 0,
+      "allowed": [
+        0,
+        0
+      ]
+    },
+    "socket_lower_void": {
+      "box_mm": [
+        305,
+        423,
+        338,
+        428
+      ],
+      "dark_pixels": 0,
+      "allowed": [
+        0,
+        0
+      ]
+    },
+    "material_between_major_minor": {
+      "box_mm": [
+        305,
+        408.5,
+        338,
+        409.1
+      ],
+      "dark_pixels": 1209,
+      "allowed": [
+        100,
+        15000
+      ]
+    },
+    "longitudinal_material_hatch": {
+      "box_mm": [
+        200,
+        402,
+        245,
+        410
+      ],
+      "dark_pixels": 21840,
+      "allowed": [
+        1000,
+        60000
+      ]
+    },
+    "transverse_material_hatch": {
+      "box_mm": [
+        547,
+        242,
+        574,
+        248
+      ],
+      "dark_pixels": 10843,
+      "allowed": [
+        500,
+        40000
+      ]
+    }
+  },
+  "negatives": [
+    {
+      "mutation": "fake_hatch_in_socket",
+      "reason": "('socket_upper_void', 948)"
+    },
+    {
+      "mutation": "masked_material_hatch",
+      "reason": "('longitudinal_material_hatch', 0)"
+    }
+  ],
+  "release_allowed": false
+}

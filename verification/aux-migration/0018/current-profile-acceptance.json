@@ -1,0 +1,372 @@
+{
+  "id": "СПУРВ.0018",
+  "pdf_sha256": "f4460ed7b9282fd5cfc7c6975cc8115eb6b4bd7eaeaf70d0e5891dd53a1f9de0",
+  "profile": "bearing_cup",
+  "evidence": {
+    "pdf_sha256": "f4460ed7b9282fd5cfc7c6975cc8115eb6b4bd7eaeaf70d0e5891dd53a1f9de0",
+    "labels_checked": 35,
+    "section_treatment_zone": {
+      "surface": "seat_inner_before_groove",
+      "axial_mm": [
+        130.0,
+        170.0
+      ],
+      "y_surface_mm": 354.0,
+      "scheme_mm": [
+        74,
+        300,
+        202,
+        364
+      ]
+    },
+    "geometry_gap_mm3": [
+      0.0,
+      0.0
+    ],
+    "sheet_format": {
+      "format": "А2",
+      "page_mm": [
+        594.0,
+        420.0
+      ],
+      "frame_margins_mm": [
+        20,
+        5,
+        5,
+        5
+      ],
+      "form1_mm": [
+        185,
+        55
+      ],
+      "fields_checked": [
+        "1",
+        "2",
+        "3",
+        "6",
+        "8",
+        "9",
+        "10",
+        "35"
+      ],
+      "approval_checked": false
+    },
+    "drawing_scales": [
+      {
+        "view": "Торец",
+        "printed_scale": "2:1",
+        "checks": [
+          {
+            "feature": "rear_bore_x",
+            "pdf_mm": 72.0,
+            "nominal_mm": 36.0
+          },
+          {
+            "feature": "rear_bore_y",
+            "pdf_mm": 72.0,
+            "nominal_mm": 36.0
+          },
+          {
+            "feature": "seat_bore_x",
+            "pdf_mm": 88.0,
+            "nominal_mm": 44.0
+          },
+          {
+            "feature": "seat_bore_y",
+            "pdf_mm": 88.0,
+            "nominal_mm": 44.0
+          },
+          {
+            "feature": "flange_x",
+            "pdf_mm": 180.0,
+            "nominal_mm": 90.0
+          },
+          {
+            "feature": "flange_y",
+            "pdf_mm": 179.9999,
+            "nominal_mm": 90.0
+          }
+        ]
+      },
+      {
+        "view": "А–А",
+        "printed_scale": "2:1",
+        "checks": [
+          {
+            "feature": "axial_upper",
+            "pdf_mm": 115.9999,
+            "nominal_mm": 58.0
+          },
+          {
+            "feature": "axial_lower",
+            "pdf_mm": 115.9999,
+            "nominal_mm": 58.0
+          },
+          {
+            "feature": "bore_step_d36",
+            "pdf_mm": 72.0,
+            "nominal_mm": 36.0
+          }
+        ]
+      },
+      {
+        "view": "Б",
+        "printed_scale": "5:1",
+        "checks": [
+          {
+            "feature": "axial_groove_width",
+            "pdf_mm": 20.0,
+            "nominal_mm": 4.0
+          },
+          {
+            "feature": "radial_groove_depth",
+            "pdf_mm": 10.0,
+            "nominal_mm": 2.0
+          }
+        ]
+      }
+    ],
+    "detail_labels": {
+      "designation": "Б",
+      "source_center_mm": [
+        362.0,
+        93.0
+      ],
+      "shelf_checked": true,
+      "dimension_digit_height_mm": 3.121,
+      "dimension_digit_raster_height_mm": 3.087,
+      "letters": [
+        {
+          "letter": "Б",
+          "glyph_height_mm": 6.124,
+          "raster_height_mm": 6.13,
+          "ratio_to_dimension": 1.986
+        },
+        {
+          "letter": "Б",
+          "glyph_height_mm": 6.124,
+          "raster_height_mm": 6.13,
+          "ratio_to_dimension": 1.986
+        },
+        {
+          "letter": "А",
+          "glyph_height_mm": 6.124,
+          "raster_height_mm": 6.13,
+          "ratio_to_dimension": 1.986
+        },
+        {
+          "letter": "А",
+          "glyph_height_mm": 6.124,
+          "raster_height_mm": 6.13,
+          "ratio_to_dimension": 1.986
+        },
+        {
+          "letter": "А",
+          "glyph_height_mm": 6.124,
+          "raster_height_mm": 6.13,
+          "ratio_to_dimension": 1.986
+        },
+        {
+          "letter": "А",
+          "glyph_height_mm": 6.124,
+          "raster_height_mm": 6.13,
+          "ratio_to_dimension": 1.986
+        }
+      ],
+      "TT_over_stamp": true,
+      "TT_numbered_clauses": 6
+    },
+    "section_trace": {
+      "designation": "А–А",
+      "station_on_sheet_mm": 142.0,
+      "arrow_tips_mm": [
+        [
+          142.0,
+          43.0001
+        ],
+        [
+          142.0,
+          238.9999
+        ]
+      ],
+      "arrow_offsets_mm": [
+        3.0,
+        3.0
+      ],
+      "features": [
+        "ось стакана",
+        "две оси крепёжных отверстий"
+      ],
+      "through_hole_edges_checked": 4,
+      "openings_checked": 2
+    },
+    "dimension_coverage": {
+      "nominals": {
+        "overall": 58.0,
+        "flange": 20.0,
+        "back_step": 24.0,
+        "short_land": 10.0,
+        "groove_width": 4.0,
+        "rear_od": 60.0,
+        "small_id": 36.0,
+        "both_seats_id": 44.0,
+        "flange_od": 90.0,
+        "groove_id": 48.0,
+        "hole": 7.0,
+        "bolt_circle": 74.0,
+        "pitch": 90.0
+      },
+      "tolerances_mm": {
+        "overall": [
+          -0.15,
+          0.15
+        ],
+        "flange": [
+          -0.1,
+          0.1
+        ],
+        "back_step": [
+          -0.1,
+          0.1
+        ],
+        "short_land": [
+          -0.08,
+          0.08
+        ],
+        "groove_width": [
+          0.0,
+          0.1
+        ],
+        "rear_od": [
+          -0.12,
+          0.0
+        ],
+        "small_id": [
+          0.0,
+          0.12
+        ],
+        "both_seats_id": [
+          0.0,
+          0.025
+        ],
+        "flange_od": [
+          -0.2,
+          0.2
+        ],
+        "groove_id": [
+          -0.12,
+          0.12
+        ],
+        "hole": [
+          0.0,
+          0.15
+        ]
+      },
+      "reconstructed_geometry": {
+        "st": 24.0,
+        "fl": 38.0,
+        "g0": 44.0,
+        "g1": 48.0,
+        "end": 58.0,
+        "rear": 30.0,
+        "small": 18.0,
+        "seat": 22.0,
+        "front": 45.0,
+        "groove": 24.0,
+        "h": 3.5,
+        "p": 37.0
+      },
+      "derived_axial": {
+        "long_seat": {
+          "nominal_mm": 20.0,
+          "limits_mm": [
+            19.57,
+            20.33
+          ],
+          "path": [
+            "back_step",
+            "overall",
+            "short_land",
+            "groove_width"
+          ],
+          "missing_deviations": []
+        },
+        "flange_before_groove": {
+          "nominal_mm": 6.0,
+          "limits_mm": [
+            5.72,
+            6.18
+          ],
+          "path": [
+            "flange",
+            "short_land",
+            "groove_width"
+          ],
+          "missing_deviations": []
+        }
+      },
+      "holes": {
+        "count": 4,
+        "termination": "through",
+        "equally_spaced": true
+      }
+    },
+    "roughness_trace": {
+      "source": "ГОСТ 2789-73, приложение 1, таблица 5",
+      "direction": "axial",
+      "profile": "СПУРВ.0018-03",
+      "travel_excludes_unverified_runup": true,
+      "findings": [
+        {
+          "surface": "groove_bottom_d48",
+          "ra_um": 6.3,
+          "base_mm": 2.5,
+          "samples": 5,
+          "evaluation_mm": 12.5,
+          "lower_bound_travel_mm": 12.5,
+          "available_limits_mm": [
+            4.0,
+            4.1
+          ],
+          "length_status": "insufficient_length",
+          "method_confirmed": false
+        },
+        {
+          "surface": "seat_short_d44",
+          "ra_um": 0.8,
+          "base_mm": 0.8,
+          "samples": 5,
+          "evaluation_mm": 4.0,
+          "lower_bound_travel_mm": 4.0,
+          "available_limits_mm": [
+            9.92,
+            10.08
+          ],
+          "length_status": "length_only_ok",
+          "method_confirmed": false
+        },
+        {
+          "surface": "seat_long_d44",
+          "ra_um": 0.8,
+          "base_mm": 0.8,
+          "samples": 5,
+          "evaluation_mm": 4.0,
+          "lower_bound_travel_mm": 4.0,
+          "available_limits_mm": [
+            19.57,
+            20.33
+          ],
+          "length_status": "length_only_ok",
+          "method_confirmed": false
+        }
+      ]
+    },
+    "release_allowed": false,
+    "audit": "stored_pdf_and_step",
+    "shape_signature": "17dfc3845f03ee3a00f1918f823eab755af7851981879d4b3af87b876e8a8f40"
+  },
+  "proof_sha256": "c0f4bd1b51909e475bfca37d583e1efd2d2157c06c6e3b08535ca88f9d415c0f",
+  "render_log_sha256": "d16562f3f54986344089b90c70a9b59d90824d4fdedd80b3f5a44ca0b7bd0e38",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

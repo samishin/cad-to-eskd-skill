@@ -1,519 +1,320 @@
 {
-  "status": "educational_verified_only",
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "b902edd594a434045e3689a15fd0d8665c2d33800a64b53bbe4642896868f8be",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "asymmetric_dual_track_toroidal_guide_roller_fixed_nominal_01",
+    "evidence": {
+      "HLR_sample_counts": [
+        2129,
+        2169,
+        2625,
+        1478,
+        818,
+        284
+      ],
+      "raster_dark_fractions": {
+        "A_material": 0.08017334777898158,
+        "A_bore_void": 0.0,
+        "B_material": 0.09437848972732693,
+        "B_bore_void": 0.0
+      },
+      "dimension_lines": 11,
+      "addressed_texts": 24,
+      "crosses": 3,
+      "actual_text_layout": {
+        "physical_label_heights": [
+          {
+            "label": "А-А",
+            "center_baseline_mm": [
+              120,
+              190
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "Б-Б",
+            "center_baseline_mm": [
+              270,
+              211
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "Г",
+            "center_baseline_mm": [
+              385,
+              50
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "Г",
+            "center_baseline_mm": [
+              219,
+              42
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "В",
+            "center_baseline_mm": [
+              407,
+              225
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "В",
+            "center_baseline_mm": [
+              157,
+              43.5
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "А",
+            "center_baseline_mm": [
+              275,
+              57
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "А",
+            "center_baseline_mm": [
+              275,
+              167
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "Б",
+            "center_baseline_mm": [
+              135,
+              207
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          },
+          {
+            "label": "Б",
+            "center_baseline_mm": [
+              135,
+              317
+            ],
+            "ink_height_mm": 6.985,
+            "ratio_to_dimension": 2.02
+          }
+        ],
+        "reference_dimension_ink_height_mm": 3.457,
+        "tt_header_omitted": true,
+        "tt_above_form1": true
+      },
+      "actual_radius_leaders": 4,
+      "geometry": {
+        "faces": 18,
+        "cylinders": [
+          [
+            14.0,
+            0.0,
+            12.0,
+            -14.0,
+            14.0,
+            -14.0,
+            14.0
+          ],
+          [
+            24.0,
+            1.0,
+            25.0,
+            -24.0,
+            24.0,
+            -24.0,
+            24.0
+          ],
+          [
+            8.0,
+            12.0,
+            62.0,
+            -8.0,
+            8.0,
+            -8.0,
+            8.0
+          ],
+          [
+            11.0,
+            62.0,
+            70.0,
+            -11.0,
+            11.0,
+            -11.0,
+            11.0
+          ],
+          [
+            18.0,
+            29.0,
+            39.0,
+            -18.0,
+            18.0,
+            -18.0,
+            18.0
+          ],
+          [
+            21.0,
+            41.5,
+            68.5,
+            -21.0,
+            21.0,
+            -21.0,
+            21.0
+          ]
+        ],
+        "tori": [
+          [
+            22.0,
+            2.0,
+            25.0,
+            459.3953348766198,
+            25.0,
+            27.0,
+            -24.0,
+            24.0000001,
+            -24.0,
+            24.0000001
+          ],
+          [
+            20.0,
+            2.0,
+            29.0,
+            369.6514348148777,
+            27.0,
+            29.0,
+            -20.0,
+            20.0,
+            -20.0,
+            20.0
+          ],
+          [
+            19.5,
+            1.5,
+            39.0,
+            274.5487617907316,
+            38.99999999999999,
+            40.5,
+            -19.5,
+            19.5,
+            -19.5,
+            19.5
+          ],
+          [
+            20.0,
+            1.0,
+            41.5,
+            203.67527332895483,
+            40.5,
+            41.5,
+            -21.0,
+            21.0,
+            -21.0,
+            21.0
+          ]
+        ],
+        "cones": [
+          [
+            0.785398163397,
+            0.0,
+            1.0000000000000002,
+            -24.0,
+            24.0,
+            -24.0,
+            24.0
+          ],
+          [
+            0.785398163397,
+            68.5,
+            70.0,
+            -21.0,
+            21.0,
+            -21.0,
+            21.0
+          ]
+        ],
+        "planes": [
+          [
+            0.0,
+            0.0,
+            -23.0,
+            23.0,
+            -23.0,
+            23.0
+          ],
+          [
+            12.0,
+            12.0,
+            -14.0,
+            14.0,
+            -14.0,
+            14.0
+          ],
+          [
+            27.0,
+            27.0,
+            -22.0,
+            22.0,
+            -22.0,
+            22.0
+          ],
+          [
+            62.0,
+            62.0,
+            -11.0,
+            11.0,
+            -11.0,
+            11.0
+          ],
+          [
+            70.0,
+            70.0,
+            -19.5,
+            19.5,
+            -19.5,
+            19.5
+          ],
+          [
+            40.5,
+            40.5,
+            -20.0,
+            20.0,
+            -20.0,
+            20.0
+          ]
+        ],
+        "material_witnesses": 19,
+        "analytic_integrated_volume_mm3": 82767.5526853316,
+        "volume_mm3": 82767.55268533,
+        "high_precision_brep_volume_mm3": 82767.5526853311
+      }
+    }
+  },
   "manufacturing_release_allowed": false,
-  "geometry": {
-    "faces": 18,
-    "cylinders": [
-      [
-        14.0,
-        0.0,
-        12.0,
-        -14.0,
-        14.0,
-        -14.0,
-        14.0
-      ],
-      [
-        24.0,
-        1.0,
-        25.0,
-        -24.0,
-        24.0,
-        -24.0,
-        24.0
-      ],
-      [
-        8.0,
-        12.0,
-        62.0,
-        -8.0,
-        8.0,
-        -8.0,
-        8.0
-      ],
-      [
-        11.0,
-        62.0,
-        70.0,
-        -11.0,
-        11.0,
-        -11.0,
-        11.0
-      ],
-      [
-        18.0,
-        29.0,
-        39.0,
-        -18.0,
-        18.0,
-        -18.0,
-        18.0
-      ],
-      [
-        21.0,
-        41.5,
-        68.5,
-        -21.0,
-        21.0,
-        -21.0,
-        21.0
-      ]
-    ],
-    "tori": [
-      [
-        22.0,
-        2.0,
-        25.0,
-        459.3953348766198,
-        25.0,
-        27.0,
-        -24.0,
-        24.0000001,
-        -24.0,
-        24.0000001
-      ],
-      [
-        20.0,
-        2.0,
-        29.0,
-        369.6514348148777,
-        27.0,
-        29.0,
-        -20.0,
-        20.0,
-        -20.0,
-        20.0
-      ],
-      [
-        19.5,
-        1.5,
-        39.0,
-        274.5487617907316,
-        38.99999999999999,
-        40.5,
-        -19.5,
-        19.5,
-        -19.5,
-        19.5
-      ],
-      [
-        20.0,
-        1.0,
-        41.5,
-        203.67527332895483,
-        40.5,
-        41.5,
-        -21.0,
-        21.0,
-        -21.0,
-        21.0
-      ]
-    ],
-    "cones": [
-      [
-        0.785398163397,
-        0.0,
-        1.0000000000000002,
-        -24.0,
-        24.0,
-        -24.0,
-        24.0
-      ],
-      [
-        0.785398163397,
-        68.5,
-        70.0,
-        -21.0,
-        21.0,
-        -21.0,
-        21.0
-      ]
-    ],
-    "planes": [
-      [
-        0.0,
-        0.0,
-        -23.0,
-        23.0,
-        -23.0,
-        23.0
-      ],
-      [
-        12.0,
-        12.0,
-        -14.0,
-        14.0,
-        -14.0,
-        14.0
-      ],
-      [
-        27.0,
-        27.0,
-        -22.0,
-        22.0,
-        -22.0,
-        22.0
-      ],
-      [
-        62.0,
-        62.0,
-        -11.0,
-        11.0,
-        -11.0,
-        11.0
-      ],
-      [
-        70.0,
-        70.0,
-        -19.5,
-        19.5,
-        -19.5,
-        19.5
-      ],
-      [
-        40.5,
-        40.5,
-        -20.0,
-        20.0,
-        -20.0,
-        20.0
-      ]
-    ],
-    "material_witnesses": 19,
-    "analytic_integrated_volume_mm3": 82767.5526853316,
-    "volume_mm3": 82767.55268533,
-    "high_precision_brep_volume_mm3": 82767.5526853311
-  },
-  "pdf": {
-    "HLR_sample_counts": [
-      2129,
-      2169,
-      2625,
-      1478,
-      818,
-      284
-    ],
-    "raster_dark_fractions": {
-      "A_material": 0.08017334777898158,
-      "A_bore_void": 0.0,
-      "B_material": 0.09437848972732693,
-      "B_bore_void": 0.0
-    },
-    "dimension_lines": 11,
-    "addressed_texts": 24,
-    "crosses": 3,
-    "actual_text_layout": {
-      "physical_label_heights": [
-        {
-          "label": "А-А",
-          "center_baseline_mm": [
-            120,
-            190
-          ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        },
-        {
-          "label": "Б-Б",
-          "center_baseline_mm": [
-            270,
-            211
-          ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        },
-        {
-          "label": "Г",
-          "center_baseline_mm": [
-            385,
-            50
-          ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        },
-        {
-          "label": "Г",
-          "center_baseline_mm": [
-            219,
-            42
-          ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        },
-        {
-          "label": "В",
-          "center_baseline_mm": [
-            407,
-            225
-          ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        },
-        {
-          "label": "В",
-          "center_baseline_mm": [
-            157,
-            43.5
-          ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        },
-        {
-          "label": "А",
-          "center_baseline_mm": [
-            275,
-            57
-          ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        },
-        {
-          "label": "А",
-          "center_baseline_mm": [
-            275,
-            167
-          ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        },
-        {
-          "label": "Б",
-          "center_baseline_mm": [
-            135,
-            207
-          ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        },
-        {
-          "label": "Б",
-          "center_baseline_mm": [
-            135,
-            317
-          ],
-          "ink_height_mm": 6.985,
-          "ratio_to_dimension": 2.02
-        }
-      ],
-      "reference_dimension_ink_height_mm": 3.457,
-      "tt_header_omitted": true,
-      "tt_above_form1": true
-    },
-    "actual_radius_leaders": 4
-  },
-  "mutations_rejected": [
-    [
-      "length",
-      "bounds"
-    ],
-    [
-      "track1_d",
-      "bounds"
-    ],
-    [
-      "track2_d",
-      "track/bore diameter and axial addresses"
-    ],
-    [
-      "neck_d",
-      "track/bore diameter and axial addresses"
-    ],
-    [
-      "track1_end",
-      "track/bore diameter and axial addresses"
-    ],
-    [
-      "neck_length",
-      "track/bore diameter and axial addresses"
-    ],
-    [
-      "radius1",
-      "track/bore diameter and axial addresses"
-    ],
-    [
-      "radius2",
-      "track/bore diameter and axial addresses"
-    ],
-    [
-      "radius3",
-      "track/bore diameter and axial addresses"
-    ],
-    [
-      "radius4",
-      "track/bore diameter and axial addresses"
-    ],
-    [
-      "chamfer_left",
-      "track/bore diameter and axial addresses"
-    ],
-    [
-      "chamfer_right",
-      "track/bore diameter and axial addresses"
-    ],
-    [
-      "bore",
-      "track/bore diameter and axial addresses"
-    ],
-    [
-      "cb_left_d",
-      "track/bore diameter and axial addresses"
-    ],
-    [
-      "cb_right_d",
-      "track/bore diameter and axial addresses"
-    ],
-    [
-      "cb_left_depth",
-      "track/bore diameter and axial addresses"
-    ],
-    [
-      "cb_right_depth",
-      "track/bore diameter and axial addresses"
-    ],
-    [
-      "swap_cb",
-      "track/bore diameter and axial addresses"
-    ],
-    [
-      "detail_missing",
-      "('missing HLR', 5)"
-    ],
-    [
-      "missing_right",
-      "('missing HLR', 2)"
-    ],
-    [
-      "no_A_hatch",
-      "('section hatch or void', {'A_material': 0.0, 'A_bore_void': 0.0, 'B_material': 0.09437848972732693, 'B_bore_void': 0.0})"
-    ],
-    [
-      "no_B_hatch",
-      "('section hatch or void', {'A_material': 0.08017334777898158, 'A_bore_void': 0.0, 'B_material': 0.024231582371117256, 'B_bore_void': 0.0})"
-    ],
-    [
-      "wrong_caption",
-      "('addressed normative text', 'Б-Б', (270, 211), 0)"
-    ],
-    [
-      "wrong_track1_end",
-      "('addressed text', '25±0,1', (75.001, 45.498))"
-    ],
-    [
-      "wrong_neck_length",
-      "('addressed text', '10±0,1', (118.001, 169.498))"
-    ],
-    [
-      "wrong_fit1",
-      "('addressed text', '(-0,016)', (30.206, 104.036))"
-    ],
-    [
-      "wrong_fit2",
-      "('addressed text', '(-0,025)', (202.206, 104.178))"
-    ],
-    [
-      "wrong_neck_d",
-      "('addressed text', '⌀36±0,1', (314.298, 260))"
-    ],
-    [
-      "small_view_arrow",
-      "displaced end view arrow physical size and direction"
-    ],
-    [
-      "reverse_A",
-      "('addressed normative text', 'А', (275, 57), 0)"
-    ],
-    [
-      "wrong_chamfer_left",
-      "('addressed text', '1±0,1×45°', (45.5, 191.598))"
-    ],
-    [
-      "wrong_chamfer_right",
-      "('addressed text', '1,5±0,1×45°', (219.999, 194.598))"
-    ],
-    [
-      "wrong_cb_left_d",
-      "('addressed text', '⌀28±0,1', (29.298, 259.998))"
-    ],
-    [
-      "wrong_cb_right_d",
-      "('addressed text', '⌀22±0,1', (202.298, 259.998))"
-    ],
-    [
-      "wrong_bore_fit",
-      "('addressed text', '(+0,018)', (120.456, 249.751))"
-    ],
-    [
-      "wrong_cb_left_depth",
-      "('addressed text', '12±0,1', (62.001, 318.498))"
-    ],
-    [
-      "wrong_cb_right_depth",
-      "('addressed text', '8±0,1', (182.002, 318.498))"
-    ],
-    [
-      "wrong_track1_ra",
-      "('addressed text', 'Ra 0,8', (80.845, 176.398))"
-    ],
-    [
-      "wrong_track2_ra",
-      "('addressed text', 'Ra 1,6', (180.518, 174.398))"
-    ],
-    [
-      "bad_radius_arrow",
-      "('addressed text', 'R2±0,2', (389.841, 239.921))"
-    ],
-    [
-      "wrong_r1",
-      "('addressed text', 'R2±0,2', (389.841, 239.921))"
-    ],
-    [
-      "wrong_r2",
-      "('addressed text', 'R2±0,2', (403.866, 254.87))"
-    ],
-    [
-      "wrong_r3",
-      "('addressed text', 'R1,5±0,2', (420.004, 262.108))"
-    ],
-    [
-      "wrong_r4",
-      "('addressed text', 'R1±0,2', (446.512, 258.123))"
-    ],
-    [
-      "small_labels",
-      "('physical label cap height', 'А-А', (120, 190), 5.009444444444444, 3.4572222222222218)"
-    ],
-    [
-      "old_tt_header",
-      "TT header without characteristic"
-    ],
-    [
-      "B hatch masked",
-      "('section hatch or void', {'A_material': 0.08017334777898158, 'A_bore_void': 0.0, 'B_material': 0.0, 'B_bore_void': 0.0})"
-    ]
-  ],
-  "volume_deltas_mm3": {
-    "length": 355.31412912260566,
-    "track1_d": 611.3538606344955,
-    "track2_d": 584.6876818084856,
-    "neck_d": 231.24047237928608,
-    "track1_end": 212.05750411891495,
-    "neck_length": -183.78317023339332,
-    "radius1": 58.43713756957732,
-    "radius2": -52.32817616929242,
-    "radius3": -57.516671319681336,
-    "radius4": -12.239796819354524,
-    "chamfer_left": -50.771278873071424,
-    "chamfer_right": -62.7407468832389,
-    "bore": -252.8982086123724,
-    "cb_left_d": -159.18449975579279,
-    "cb_right_d": -83.50353273082874,
-    "cb_left_depth": -207.34511513532198,
-    "cb_right_depth": -89.53539062569325,
-    "swap_cb": 1.6007106751203537e-09
+  "exact_pdf_repeat": true,
+  "historical_profile_report": {
+    "sha256": "1d37a5b081c5be7bb7989b21152ffe150fd7b81d7fb46a6b373caec5b69f3885",
+    "pdf_sha256": "60c3b014b9d5040b78dc5273045fbf755e45d211daff5ea208cfc19636e68a80",
+    "negative_cases_not_relabelled_current": true
   },
   "sha256": {
     "SPURV-0122.step": "a350fa5f802cbe09d6e64af46a789ebfa08542eaf8517dc4954f997b60edf433",
-    "SPURV-0122.pdf": "60c3b014b9d5040b78dc5273045fbf755e45d211daff5ea208cfc19636e68a80",
+    "SPURV-0122.pdf": "b902edd594a434045e3689a15fd0d8665c2d33800a64b53bbe4642896868f8be",
     "requirements.json": "cca61aa89f1dc0259898c78ba162518a14b5ad2ddd5516f47bb4b7d57a50150b"
   }
 }

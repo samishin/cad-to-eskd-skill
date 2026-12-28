@@ -1,267 +1,111 @@
 {
-  "status": "pass",
-  "geometry": {
-    "faces": 15,
-    "analytic_volume_mm3": 86922.46656241322,
-    "actual_volume_mm3": 86922.46656241208,
-    "cylinders": [
-      [
-        38.0,
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "10d0984e784eb90efe986cd0e4ab755856d5c113b2beb1c94d6a5175bee85635",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "blind_measuring_cup_flange_flat_partial_90_degree_internal_groove_fixed_nominal_01",
+    "evidence": {
+      "native_HLR_section_counts": [
+        1328,
+        4250,
+        589,
+        2838
+      ],
+      "addressed_labels": 16,
+      "radial_dimension": {
+        "center_mm": [
+          420,
+          226
+        ],
+        "tip_mm": [
+          465.1052457977236,
+          209.5830331203679
+        ],
+        "angle_deg": 20,
+        "radius_paper_mm": 48,
+        "ink_clearance_from_dim_stroke_mm": 0.674163466572176
+      },
+      "bore_axis_gap_mm": 4.600054931640628,
+      "hatch_material": [
+        0.07340950768796728,
+        0.08823529411764706,
+        0.08823529411764706,
+        0.08842161298908703,
+        0.09613291736196763
+      ],
+      "hatch_void": [
         0.0,
-        8.0,
-        1666.87527743696
+        0.0,
+        0.0,
+        0.0
       ],
-      [
-        30.0,
-        8.0,
-        41.0,
-        6220.3534541082
-      ],
-      [
-        21.0,
-        10.0,
-        41.0,
-        3925.4200206604273
-      ],
-      [
-        24.0,
-        20.0,
-        25.0,
-        188.49555921540002
-      ]
-    ],
-    "cones": [
-      [
-        30.0,
-        44.999999999974314,
-        41.0,
-        42.0,
-        262.1300933513629
-      ],
-      [
-        21.0,
-        44.999999999974314,
-        41.0,
-        42.0,
-        191.04396634082036
-      ]
-    ],
-    "sector_degrees": 90,
-    "radial_normals_deg": [
-      -45,
-      45
-    ],
-    "flat_x_mm": 35,
-    "groove_radius_mm": 24
-  },
-  "pdf": {
-    "native_HLR_section_counts": [
-      1328,
-      4250,
-      589,
-      2838
-    ],
-    "addressed_labels": 16,
-    "radial_dimension": {
-      "center_mm": [
-        420,
-        226
-      ],
-      "tip_mm": [
-        465.1052457977236,
-        209.5830331203679
-      ],
-      "angle_deg": 20,
-      "radius_paper_mm": 48,
-      "ink_clearance_from_dim_stroke_mm": 0.674163466572176
-    },
-    "bore_axis_gap_mm": 4.600054931640628,
-    "hatch_material": [
-      0.07340950768796728,
-      0.08823529411764706,
-      0.08823529411764706,
-      0.08842161298908703,
-      0.09613291736196763
-    ],
-    "hatch_void": [
-      0.0,
-      0.0,
-      0.0,
-      0.0
-    ],
-    "release_allowed": false
-  },
-  "negatives": [
-    {
-      "case": "STEP outer_dia",
-      "rejected": true,
-      "reason": "independent analytic volume with actual flat and 90 degree recess"
-    },
-    {
-      "case": "STEP flange_dia",
-      "rejected": true,
-      "reason": "independent analytic volume with actual flat and 90 degree recess"
-    },
-    {
-      "case": "STEP height",
-      "rejected": true,
-      "reason": "independent analytic volume with actual flat and 90 degree recess"
-    },
-    {
-      "case": "STEP flange_h",
-      "rejected": true,
-      "reason": "independent analytic volume with actual flat and 90 degree recess"
-    },
-    {
-      "case": "STEP flat",
-      "rejected": true,
-      "reason": "independent analytic volume with actual flat and 90 degree recess"
-    },
-    {
-      "case": "STEP bore_dia",
-      "rejected": true,
-      "reason": "independent analytic volume with actual flat and 90 degree recess"
-    },
-    {
-      "case": "STEP bore_depth",
-      "rejected": true,
-      "reason": "independent analytic volume with actual flat and 90 degree recess"
-    },
-    {
-      "case": "STEP groove_radius",
-      "rejected": true,
-      "reason": "independent analytic volume with actual flat and 90 degree recess"
-    },
-    {
-      "case": "STEP groove_position",
-      "rejected": true,
-      "reason": "cylinder extent/arc area"
-    },
-    {
-      "case": "STEP groove_width",
-      "rejected": true,
-      "reason": "independent analytic volume with actual flat and 90 degree recess"
-    },
-    {
-      "case": "STEP groove_angle",
-      "rejected": true,
-      "reason": "independent analytic volume with actual flat and 90 degree recess"
-    },
-    {
-      "case": "STEP groove_phase",
-      "rejected": true,
-      "reason": "sector radial plane, angle and phase relative to flat"
-    },
-    {
-      "case": "STEP full_groove",
-      "rejected": true,
-      "reason": "single body, 15 faces"
-    },
-    {
-      "case": "STEP outer_chamfer",
-      "rejected": true,
-      "reason": "independent analytic volume with actual flat and 90 degree recess"
-    },
-    {
-      "case": "STEP inner_chamfer",
-      "rejected": true,
-      "reason": "independent analytic volume with actual flat and 90 degree recess"
-    },
-    {
-      "case": "PDF missing_hatch_A",
-      "rejected": true,
-      "reason": "('material hatch/void', [0.0, 0.0, 0.0, 0.08842161298908703, 0.09613291736196763], [0.0, 0.0, 0.0, 0.0])"
-    },
-    {
-      "case": "PDF missing_hatch_B",
-      "rejected": true,
-      "reason": "('material hatch/void', [0.07340950768796728, 0.08823529411764706, 0.08823529411764706, 0.007825392600479106, 0.009286802582891968], [0.0, 0.0, 0.0, 0.0])"
-    },
-    {
-      "case": "PDF wrong_outer_chamfer",
-      "rejected": true,
-      "reason": "('addressed numeric annotation', '1×45°', 213, 33.4)"
-    },
-    {
-      "case": "PDF missing_cut_mark",
-      "rejected": true,
-      "reason": "section B mark"
-    },
-    {
-      "case": "PDF wrong_cut_direction",
-      "rejected": true,
-      "reason": "('arrow direction', (57, 243), (0, -1))"
-    },
-    {
-      "case": "PDF wrong_bore_fit",
-      "rejected": true,
-      "reason": "numerical H7 upper deviation per table 6; zero not printed"
-    },
-    {
-      "case": "PDF wrong_inner_chamfer",
-      "rejected": true,
-      "reason": "('addressed numeric annotation', '1×45°', 456, 33.4)"
-    },
-    {
-      "case": "PDF wrong_width_tol",
-      "rejected": true,
-      "reason": "('addressed numeric annotation', '5±0,05', 478.2, 85)"
-    },
-    {
-      "case": "PDF swap_bore_ra",
-      "rejected": true,
-      "reason": "Ra assigned to addressed face"
-    },
-    {
-      "case": "PDF wrong_angle_tol",
-      "rejected": true,
-      "reason": "('addressed numeric annotation', \"90°±30'\", 511, 226)"
-    },
-    {
-      "case": "PDF wrong_radius_tol",
-      "rejected": true,
-      "reason": "radius text stays parallel to its oblique dimension line"
-    },
-    {
-      "case": "PDF wrong_tt",
-      "rejected": true,
-      "reason": "('technical requirement', '    перпендикулярно лыске фланца.')"
-    },
-    {
-      "case": "PDF old_tt",
-      "rejected": true,
-      "reason": "technical requirement above Form1 within its width"
-    },
-    {
-      "case": "PDF radius_on_axis",
-      "rejected": true,
-      "reason": "radial dimension independent of axes, 20 degree line to actual R24 arc"
-    },
-    {
-      "case": "PDF radius_wrong_arc",
-      "rejected": true,
-      "reason": "radial dimension independent of axes, 20 degree line to actual R24 arc"
-    },
-    {
-      "case": "PDF radius_wrong_arrow",
-      "rejected": true,
-      "reason": "('arrow direction', (465.1052457977236, 209.5830331203679), (0.9396926207859084, -0.3420201433256687))"
-    },
-    {
-      "case": "PDF radius_flat_text",
-      "rejected": true,
-      "reason": "radius text stays parallel to its oblique dimension line"
-    },
-    {
-      "case": "PDF axis_through_bore_text",
-      "rejected": true,
-      "reason": "physical vertical axis intersects bore label glyph bounds"
+      "release_allowed": false,
+      "geometry": {
+        "faces": 15,
+        "analytic_volume_mm3": 86922.46656241322,
+        "actual_volume_mm3": 86922.46656241208,
+        "cylinders": [
+          [
+            38.0,
+            0.0,
+            8.0,
+            1666.87527743696
+          ],
+          [
+            30.0,
+            8.0,
+            41.0,
+            6220.3534541082
+          ],
+          [
+            21.0,
+            10.0,
+            41.0,
+            3925.4200206604273
+          ],
+          [
+            24.0,
+            20.0,
+            25.0,
+            188.49555921540002
+          ]
+        ],
+        "cones": [
+          [
+            30.0,
+            44.999999999974314,
+            41.0,
+            42.0,
+            262.1300933513629
+          ],
+          [
+            21.0,
+            44.999999999974314,
+            41.0,
+            42.0,
+            191.04396634082036
+          ]
+        ],
+        "sector_degrees": 90,
+        "radial_normals_deg": [
+          -45,
+          45
+        ],
+        "flat_x_mm": 35,
+        "groove_radius_mm": 24
+      }
     }
-  ],
-  "negative_count": 33,
+  },
+  "manufacturing_release_allowed": false,
   "exact_pdf_repeat": true,
-  "step_sha256": "a4ecdee3c8694f15e285a0d85d42731ee51f30872481cc23685ceca2e74ef573",
-  "pdf_sha256": "4f0d0423321d836d596b0b16be1e8ae15e3349f08d917fda4ce7efcd7ddbcee2",
-  "requirements_sha256": "fc22e7bdbc90440504e42272e598bf3fc2e66b926b88daa5d2884d161a45e885",
-  "manufacturing_release_allowed": false
+  "historical_profile_report": {
+    "sha256": "65decda266113d0fa5f544c60a59fdd25a0e771e1a7a4e071e61969253af5763",
+    "pdf_sha256": "4f0d0423321d836d596b0b16be1e8ae15e3349f08d917fda4ce7efcd7ddbcee2",
+    "negative_cases_not_relabelled_current": true
+  },
+  "sha256": {
+    "SPURV-0219.step": "a4ecdee3c8694f15e285a0d85d42731ee51f30872481cc23685ceca2e74ef573",
+    "SPURV-0219.pdf": "10d0984e784eb90efe986cd0e4ab755856d5c113b2beb1c94d6a5175bee85635",
+    "requirements.json": "fc22e7bdbc90440504e42272e598bf3fc2e66b926b88daa5d2884d161a45e885"
+  }
 }

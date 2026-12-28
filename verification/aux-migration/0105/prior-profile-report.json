@@ -1,0 +1,374 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 29,
+    "bends": [
+      [
+        1,
+        3.0,
+        -3.330669073875e-16,
+        5.0,
+        5.0,
+        40.0
+      ],
+      [
+        0,
+        4.0,
+        60.0,
+        6.0,
+        45.0,
+        92.0
+      ],
+      [
+        1,
+        5.0,
+        1.33226762955e-15,
+        5.0,
+        5.0,
+        40.0
+      ],
+      [
+        0,
+        6.0,
+        60.0,
+        6.0,
+        45.0,
+        92.0
+      ]
+    ],
+    "holes_and_notch": [
+      [
+        2,
+        5.0,
+        88.0,
+        25.0,
+        0.0,
+        2.0
+      ],
+      [
+        2,
+        3.5,
+        20.0,
+        50.0,
+        0.0,
+        2.0
+      ],
+      [
+        0,
+        3.0,
+        23.0,
+        14.0,
+        -5.0,
+        -3.0
+      ],
+      [
+        3,
+        4.0,
+        70.0,
+        58.66904755831203,
+        0.7071067811865476,
+        0.7071067811865476
+      ]
+    ],
+    "flange_internal_angles_deg": [
+      90,
+      135
+    ],
+    "volume_mm3": 15584.371639266577,
+    "formula_mm3": 15584.371639267189,
+    "section_loops": [
+      2,
+      2
+    ],
+    "full_visible_edges": [
+      28,
+      20
+    ]
+  },
+  "pdf": {
+    "true_HLR_samples": [
+      1100,
+      1629,
+      1184,
+      867,
+      1070,
+      475
+    ],
+    "smooth_HLR_samples": [
+      117,
+      321,
+      122,
+      87,
+      147,
+      43
+    ],
+    "linear_dims": 9,
+    "true_angle_dimensions": 2,
+    "leader_addresses": 6,
+    "centre_crosses": 4,
+    "table_cells": 25,
+    "section_and_aux_cap_height_mm": [
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927,
+      7.000000118484927
+    ],
+    "dim_cap_height_mm": 3.5000000592424634,
+    "stamp": {
+      "format": "А2",
+      "page_mm": [
+        594.0,
+        420.0
+      ],
+      "frame_margins_mm": [
+        20,
+        5,
+        5,
+        5
+      ],
+      "form1_mm": [
+        185,
+        55
+      ],
+      "fields_checked": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "6",
+        "8",
+        "10",
+        "35"
+      ],
+      "approval_checked": false,
+      "mass": {
+        "source": "calculated",
+        "display": "0,122",
+        "mass_kg": "0.122337317366150",
+        "approval_checked": false
+      }
+    }
+  },
+  "mutations_rejected": [
+    [
+      "STEP:width",
+      "bend radius, actual axis, extent"
+    ],
+    [
+      "STEP:length",
+      "('flat plane, flange length or notch address', (0, 100, 0, 60, 2, 2))"
+    ],
+    [
+      "STEP:thickness",
+      "bend radius, actual axis, extent"
+    ],
+    [
+      "STEP:left_radius",
+      "bend radius, actual axis, extent"
+    ],
+    [
+      "STEP:left_length",
+      "('flat plane, flange length or notch address', (-5, -5, 5, 40, 5, 23))"
+    ],
+    [
+      "STEP:left_start",
+      "bend radius, actual axis, extent"
+    ],
+    [
+      "STEP:left_end",
+      "bend radius, actual axis, extent"
+    ],
+    [
+      "STEP:left_hole_y",
+      "hole/notch axis, radius or extent"
+    ],
+    [
+      "STEP:left_hole_s",
+      "hole/notch axis, radius or extent"
+    ],
+    [
+      "STEP:left_hole_dia",
+      "bend radius, actual axis, extent"
+    ],
+    [
+      "STEP:back_angle",
+      "hole/notch axis, radius or extent"
+    ],
+    [
+      "STEP:back_radius",
+      "bend radius, actual axis, extent"
+    ],
+    [
+      "STEP:back_length",
+      "('flat plane, flange length or notch address', (45, 92, 62.82842712474619, 78.38477631085024, 3.17157287525381, 18.727922061357855))"
+    ],
+    [
+      "STEP:back_start",
+      "bend radius, actual axis, extent"
+    ],
+    [
+      "STEP:back_end",
+      "bend radius, actual axis, extent"
+    ],
+    [
+      "STEP:back_hole_x",
+      "hole/notch axis, radius or extent"
+    ],
+    [
+      "STEP:back_hole_s",
+      "hole/notch axis, radius or extent"
+    ],
+    [
+      "STEP:back_hole_dia",
+      "hole/notch axis, radius or extent"
+    ],
+    [
+      "STEP:base_hole_x",
+      "hole/notch axis, radius or extent"
+    ],
+    [
+      "STEP:base_hole_y",
+      "hole/notch axis, radius or extent"
+    ],
+    [
+      "STEP:base_hole_dia",
+      "hole/notch axis, radius or extent"
+    ],
+    [
+      "STEP:notch_x",
+      "hole/notch axis, radius or extent"
+    ],
+    [
+      "STEP:notch_y",
+      "hole/notch axis, radius or extent"
+    ],
+    [
+      "STEP:notch_r",
+      "hole/notch axis, radius or extent"
+    ],
+    [
+      "PDF:false_section",
+      "('sheet hatch missing', 400, 208)"
+    ],
+    [
+      "PDF:small_section",
+      "designation cap-height"
+    ],
+    [
+      "PDF:aux_scale",
+      "('true projected edge missing', 4)"
+    ],
+    [
+      "PDF:length",
+      "('text address', (157, 48, 173, 55), '101±0,2', '100±0,2')"
+    ],
+    [
+      "PDF:width",
+      "('text address', (33, 241, 41, 255), '61±0,2', '60±0,2')"
+    ],
+    [
+      "PDF:swap_hole",
+      "('text address', (139, 171, 144, 178), '2', '1')"
+    ],
+    [
+      "PDF:notch_radius",
+      "('text address', (192, 276, 205, 283), 'R6±0,1', 'R5±0,1')"
+    ],
+    [
+      "PDF:reverse",
+      "('text address', (33, 241, 41, 255), '60±0,2А', '60±0,2')"
+    ],
+    [
+      "PDF:span",
+      "('text address', (195, 61, 209, 68), '48±0,1', '47±0,1')"
+    ],
+    [
+      "PDF:left_radius",
+      "('text address', (325, 106, 339, 113), 'R4±0,1', 'R3±0,1')"
+    ],
+    [
+      "PDF:thickness",
+      "('text address', (570, 79, 578, 91), '3±0,1', '2±0,1')"
+    ],
+    [
+      "PDF:back_length",
+      "('text address', (509, 192, 524, 206), '23±0,2', '22±0,2')"
+    ],
+    [
+      "PDF:back_angle",
+      "('text address', (469, 175, 484, 183), '130°±1°', '135°±1°')"
+    ],
+    [
+      "PDF:back_radius",
+      "('text address', (453, 218, 468, 225), 'R5±0,1', 'R4±0,1')"
+    ],
+    [
+      "PDF:back_address",
+      "('text address', (114.3, 366.3, 175.7, 375.7), 's=13', 's=12')"
+    ],
+    [
+      "PDF:hole_dia",
+      "('text address', (176.3, 366.3, 231.7, 375.7), '⌀9±0,1', '⌀8±0,1')"
+    ],
+    [
+      "PDF:left_address",
+      "('text address', (114.3, 376.3, 175.7, 385.7), 's=10', 's=9')"
+    ],
+    [
+      "PDF:notch_address",
+      "('text address', (114.3, 386.3, 175.7, 395.7), 'Y=26', 'Y=25')"
+    ],
+    [
+      "PDF:masked_table",
+      "visible marking"
+    ],
+    [
+      "PDF:fake_org",
+      "graph9 blank"
+    ],
+    [
+      "PDF:fake_divider",
+      "graph9 extra divider"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "width": 200.00000000061664,
+    "length": 100.00000000061118,
+    "thickness": 1578.6533126531758,
+    "left_radius": 109.95574287624368,
+    "left_length": 70.00000000060936,
+    "left_start": -48.56637061375295,
+    "left_end": 48.566370614971675,
+    "left_hole_y": 6.129994289949536e-10,
+    "left_hole_s": 6.057234713807702e-10,
+    "left_hole_dia": -20.420352247723713,
+    "back_angle": 41.01523742247264,
+    "back_radius": 73.82742735996362,
+    "back_length": 94.00000000061118,
+    "back_start": -51.85398163335958,
+    "back_end": 51.85398163458922,
+    "back_hole_x": 6.148184183984995e-10,
+    "back_hole_s": 6.148184183984995e-10,
+    "back_hole_dia": -26.70353755490214,
+    "base_hole_x": 6.111804395914078e-10,
+    "base_hole_y": 6.129994289949536e-10,
+    "base_hole_dia": -23.5619449013102,
+    "notch_x": -19.99999999938518,
+    "notch_y": 6.129994289949536e-10,
+    "notch_r": -82.5575191888729
+  },
+  "pdf_byte_identical": true,
+  "step_semantically_rechecked": true,
+  "sha256": {
+    "SPURV-0105.step": "02fda154386c8b075ad3fdf62305bf47ef802465091ced1bad3e62513dc8b52c",
+    "SPURV-0105.pdf": "ed7780414ab1baebba26d867adc82e2fff1b03c1eac13e819e5bdf56cca1da9a",
+    "requirements.json": "cdbbce30deeeead90c1c47c6aa81dda538b5710ec290cfd4350d8a94f4a97c54"
+  }
+}

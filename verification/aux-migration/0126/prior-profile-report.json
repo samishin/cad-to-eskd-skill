@@ -1,0 +1,407 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "faces": 18,
+    "cylinders": [
+      [
+        18.0,
+        -18.0,
+        -12.0,
+        0.0,
+        12.0,
+        538.1167814496
+      ],
+      [
+        12.0,
+        3.0,
+        24.0,
+        0.0,
+        12.0,
+        266.13109341187203
+      ],
+      [
+        14.0,
+        22.0,
+        -6.0,
+        0.0,
+        12.0,
+        326.55358149808796
+      ],
+      [
+        3.0,
+        -18.0,
+        -12.0,
+        0.0,
+        12.0,
+        226.19467105847997
+      ],
+      [
+        2.5,
+        22.0,
+        -6.0,
+        0.0,
+        9.0,
+        141.37166941155002
+      ],
+      [
+        8.0,
+        0.0,
+        0.0,
+        0.0,
+        22.0,
+        993.966670281024
+      ],
+      [
+        5.0,
+        22.0,
+        -6.0,
+        9.0,
+        12.0,
+        94.24777960770001
+      ],
+      [
+        14.0,
+        0.0,
+        0.0,
+        12.0,
+        22.0,
+        879.6459430051999
+      ]
+    ],
+    "planes": 10,
+    "contour_segments": 6,
+    "tangent_points": 6,
+    "actual_support_planes": 3,
+    "derived_arc_and_tangent_angles": [
+      {
+        "center": [
+          -18,
+          -12
+        ],
+        "radius": 18,
+        "sweep_deg": 142.7399095473656,
+        "outward_normal_deg": -75.7937697423394,
+        "actual_tangent_length": 40.24922359498628,
+        "support_mm": 25.21559362918007
+      },
+      {
+        "center": [
+          22,
+          -6
+        ],
+        "radius": 14,
+        "sweep_deg": 111.36989288523337,
+        "outward_normal_deg": 35.576123142893955,
+        "actual_tangent_length": 35.45419580247114,
+        "support_mm": 28.402847667049592
+      },
+      {
+        "center": [
+          3,
+          24
+        ],
+        "radius": 12,
+        "sweep_deg": 105.89019756740102,
+        "outward_normal_deg": -218.53367928970502,
+        "actual_tangent_length": 41.243181254597985,
+        "support_mm": 24.604663083950847
+      }
+    ],
+    "outer_area_mm2": 3107.6825637715365,
+    "material_witnesses": 15,
+    "analytic_integrated_volume_mm3": 38007.183457022285,
+    "volume_mm3": 38007.18345701561,
+    "high_precision_brep_volume_mm3": 38007.18345701103
+  },
+  "pdf": {
+    "HLR_sample_counts": [
+      776,
+      1786,
+      679,
+      865,
+      289
+    ],
+    "raster_dark_fractions": {
+      "A_material": 0.0823495655025414,
+      "A_bore_void": 0.0,
+      "B_material": 0.08023502690959364,
+      "B_cb_void": 0.0,
+      "B_hole_void": 0.0
+    },
+    "dimension_lines": 6,
+    "addressed_texts": 18,
+    "table_cells": 28,
+    "crosses": 4,
+    "actual_text_layout": {
+      "physical_label_heights": [
+        {
+          "label": "А-А",
+          "center_baseline_mm": [
+            365,
+            45
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        },
+        {
+          "label": "Б-Б",
+          "center_baseline_mm": [
+            365,
+            135
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        },
+        {
+          "label": "В",
+          "center_baseline_mm": [
+            495,
+            188
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        },
+        {
+          "label": "В",
+          "center_baseline_mm": [
+            192.5,
+            191.5
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        },
+        {
+          "label": "А",
+          "center_baseline_mm": [
+            42,
+            237
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        },
+        {
+          "label": "А",
+          "center_baseline_mm": [
+            208,
+            237
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        },
+        {
+          "label": "Б",
+          "center_baseline_mm": [
+            30,
+            215
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        },
+        {
+          "label": "Б",
+          "center_baseline_mm": [
+            220,
+            215
+          ],
+          "ink_height_mm": 6.985,
+          "ratio_to_dimension": 2.02
+        }
+      ],
+      "reference_dimension_ink_height_mm": 3.457,
+      "tt_header_omitted": true,
+      "tt_above_form1": true
+    },
+    "actual_arc_identifier_leaders": 3
+  },
+  "mutations_rejected": [
+    [
+      "arc1_radius",
+      "bounds"
+    ],
+    [
+      "arc2_radius",
+      "bounds"
+    ],
+    [
+      "arc3_radius",
+      "bounds"
+    ],
+    [
+      "arc1_center",
+      "bounds"
+    ],
+    [
+      "arc2_center",
+      "actual arc sweep, hole address/bore width or counterbore depth"
+    ],
+    [
+      "arc3_center",
+      "actual arc sweep, hole address/bore width or counterbore depth"
+    ],
+    [
+      "arc3_chord",
+      "bounds"
+    ],
+    [
+      "thickness",
+      "actual arc sweep, hole address/bore width or counterbore depth"
+    ],
+    [
+      "hub_d",
+      "actual arc sweep, hole address/bore width or counterbore depth"
+    ],
+    [
+      "hub_height",
+      "bounds"
+    ],
+    [
+      "bore_d",
+      "actual arc sweep, hole address/bore width or counterbore depth"
+    ],
+    [
+      "keyway_width",
+      "actual arc sweep, hole address/bore width or counterbore depth"
+    ],
+    [
+      "keyway_floor",
+      "keyway actual side/floor addresses"
+    ],
+    [
+      "keyway_side",
+      "keyway actual side/floor addresses"
+    ],
+    [
+      "hole1_d",
+      "actual arc sweep, hole address/bore width or counterbore depth"
+    ],
+    [
+      "hole2_d",
+      "actual arc sweep, hole address/bore width or counterbore depth"
+    ],
+    [
+      "hole1_shift",
+      "actual arc sweep, hole address/bore width or counterbore depth"
+    ],
+    [
+      "hole2_shift",
+      "actual arc sweep, hole address/bore width or counterbore depth"
+    ],
+    [
+      "cb_d",
+      "actual arc sweep, hole address/bore width or counterbore depth"
+    ],
+    [
+      "cb_depth",
+      "actual arc sweep, hole address/bore width or counterbore depth"
+    ],
+    [
+      "cb_side",
+      "actual arc sweep, hole address/bore width or counterbore depth"
+    ],
+    [
+      "detail_missing",
+      "('missing HLR', 4)"
+    ],
+    [
+      "no_A_hatch",
+      "('section hatch or void', {'A_material': 0.0, 'A_bore_void': 0.0, 'B_material': 0.08023502690959364, 'B_cb_void': 0.0, 'B_hole_void': 0.0})"
+    ],
+    [
+      "no_B_hatch",
+      "('section hatch or void', {'A_material': 0.0823495655025414, 'A_bore_void': 0.0, 'B_material': 0.0, 'B_cb_void': 0.0, 'B_hole_void': 0.0})"
+    ],
+    [
+      "wrong_caption",
+      "('addressed normative text', 'Б-Б', (365, 135), 0)"
+    ],
+    [
+      "wrong_hub_height",
+      "('addressed text', '22±0,1', (35.298, 77.997))"
+    ],
+    [
+      "reverse_A",
+      "('addressed normative text', 'А', (42, 237), 0)"
+    ],
+    [
+      "wrong_radial_address",
+      "('addressed text', 'К3', (141.004, 130.611))"
+    ],
+    [
+      "wrong_fit",
+      "('addressed text', '(+0,018)', (490.456, 224.251))"
+    ],
+    [
+      "wrong_key_width",
+      "('addressed text', '5±0,05', (562.298, 249.999))"
+    ],
+    [
+      "wrong_key_depth",
+      "('addressed text', '18,3±0,05', (500.751, 304.498))"
+    ],
+    [
+      "wrong_hub_ra",
+      "('addressed text', 'Ra 3,2', (329.764, 49.398))"
+    ],
+    [
+      "wrong_r2",
+      "('contour table cell', 2, 3, '15', '14')"
+    ],
+    [
+      "wrong_c3",
+      "('contour table cell', 3, 1, '4', '3')"
+    ],
+    [
+      "wrong_hole_center",
+      "('hole table cell', 2, 1, 'К3', 'К2')"
+    ],
+    [
+      "wrong_cb_depth",
+      "('hole table cell', 2, 3, '⌀10+0,2,гл.4±0,1', '⌀10+0,2,гл.3±0,1')"
+    ],
+    [
+      "wrong_hole_tol",
+      "('hole table cell', 2, 2, '⌀5+0,2', '⌀5+0,15')"
+    ],
+    [
+      "small_labels",
+      "('physical label cap height', 'А-А', (365, 45), 5.009444444444444, 3.4572222222222218)"
+    ],
+    [
+      "old_tt_header",
+      "TT header without characteristic"
+    ],
+    [
+      "B hatch masked",
+      "('section hatch or void', {'A_material': 0.0823495655025414, 'A_bore_void': 0.0, 'B_material': 0.0, 'B_cb_void': 0.0, 'B_hole_void': 0.0})"
+    ]
+  ],
+  "volume_deltas_mm3": {
+    "arc1_radius": 309.88181560810335,
+    "arc2_radius": 235.69880806751462,
+    "arc3_radius": 219.29114528430364,
+    "arc1_center": -238.75935223071428,
+    "arc2_center": -102.13392797690176,
+    "arc3_center": -6.6132259808146046,
+    "arc3_chord": -765.8015852905446,
+    "thickness": 733.2063347169096,
+    "hub_d": 132.65374980450724,
+    "hub_height": 161.01172101356497,
+    "bore_d": -100.09023867538781,
+    "keyway_width": -17.99081257342914,
+    "keyway_floor": -32.999999993313395,
+    "keyway_side": 6.686605047434568e-09,
+    "hole1_d": -22.996458217596228,
+    "hole2_d": -14.41991027329641,
+    "hole1_shift": 6.6720531322062016e-09,
+    "hole2_shift": 6.686605047434568e-09,
+    "cb_d": -14.3492244385925,
+    "cb_depth": -17.671458669763524,
+    "cb_side": 6.679329089820385e-09
+  },
+  "sha256": {
+    "SPURV-0126.step": "03f237967a8934f987d83e27bf2b179cade874f3c830b4e44ea606c9a4fbe6c0",
+    "SPURV-0126.pdf": "e6f10796cdae06364ea36a169800d69c000aa95e9c1833a91dd3bd13ff7362ef",
+    "requirements.json": "b79b116ce5d9f1cc4abb09008e84b5e7cbfc6067a2899a476fd1954fb59286a4"
+  }
+}

@@ -100,30 +100,8 @@ def render(step,pdf,mutation=None):
     s.leader(tip,(205,294),(232,294),'',arrow=True)
     s.rough(205,294,'3,2' if mutation!='wrong_ra' else '6,3')
     s.text(148,353,'Эвольвентные участки модели',3.5)
-    # 3-part gear parameter table; non-production omissions are explicit.
-    s.text(487,39,'Параметры зубчатого венца',4.5)
-    x0,x1,x2=385,498,580;rows=[
-      ('Модуль m, мм','2'),
-      ('Число зубьев z','44' if mutation!='wrong_teeth' else '45'),
-      ('Угол профиля','20°' if mutation!='wrong_alpha' else '21°'),
-      ('Угол наклона зуба','0°'),
-      ('Коэффициент высоты головки','1'),
-      ('Коэффициент радиального зазора','0,25'),
-      ('Коэффициент смещения x','0'),
-      ('Исходный контур','Учебный, см. ТТ'),
-      ('Степень точности, сопряжение','Не назначены'),
-      ('Учебный контроль W5, мм','27,75...27,85'),
-      ('Число зубьев для W','5'),
-      ('Делительный диаметр d, мм','88'),
-      ('Основной диаметр db*, мм','82,693'),
-      ('Диаметр впадин df*, мм','83')]
-    y0=45;rowh=10.4;y1=y0+rowh*len(rows)
-    for x in (x0,x1,x2):s.line((x,y0),(x,y1),.6 if x in (x0,x2) else .22)
-    for j in range(len(rows)+1):
-        y=y0+j*rowh;s.line((x0,y),(x2,y),.6 if j in (0,9,11,len(rows)) else .22)
-    for j,(l,r) in enumerate(rows):
-        yy=y0+j*rowh+7;s.text(x0+3,yy,l,3.3,False);s.text((x1+x2)/2,yy,r,3.3)
-    s.text(386,y1+7,'* Справочные размеры модели.',3.1,False)
+    from gear_table_0081 import draw as draw_table
+    draw_table(s,mutation)
     general_finish(s,tip=(524,22),bracket_tip=(574,20),value='Ra 6,3' if mutation!='rough_wrong_value' else 'Ra 9,9',brackets=(565,586,17),main_scale=1. if mutation=='rough_general_unscaled' else 1.5,bracket_scale=1.5 if mutation=='rough_bracket_oversized' else 1.)
     # Technical requirements: explicitly incomplete gear control authority.
     for yy,txt in [(289,'1. Модель зуба эвольвентная, профиль представлен сплайном.'),

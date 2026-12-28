@@ -74,7 +74,42 @@
   "pdf": {
     "three_conventional_radii": true,
     "three_thick_table_boundaries": true,
-    "table_cells": 28,
+    "table_cells": 51,
+    "table": {
+      "table_cells": 51,
+      "top_gap_mm": 20,
+      "right_gap_mm": 0,
+      "columns_mm": [
+        65,
+        10,
+        35
+      ],
+      "part_boundaries_mm": [
+        25.0,
+        128.0,
+        155,
+        179
+      ]
+    },
+    "field26": {
+      "status": "CHECKED",
+      "paper_mm": [
+        594.000177001953,
+        419.99994506835935
+      ],
+      "bbox_mm": [
+        43.923928536309134,
+        8.387514252132839,
+        66.06776962280273,
+        13.587514464060463
+      ],
+      "dir": [
+        -1.0,
+        0.0
+      ],
+      "text": "СПУРВ.0081",
+      "glyphs": 10
+    },
     "checked_dim_lines": 7,
     "profile_section_detail_sample_counts": [
       1518,
@@ -98,11 +133,23 @@
     ],
     [
       "wrong_teeth",
-      "('gear table row', 1)"
+      "('table cell', 1, 2, '45', '44')"
     ],
     [
       "wrong_alpha",
-      "('gear table row', 2)"
+      "('table cell', 2, 2, '21°', '20°')"
+    ],
+    [
+      "wrong_span",
+      "('table cell', 11, 2, '27,70...27,85', '27,75...27,85')"
+    ],
+    [
+      "invented_control",
+      "('table cell', 13, 2, 'ПоГОСТ', 'Не назначен')"
+    ],
+    [
+      "swap_symbol",
+      "('table cell', 1, 1, 'm', 'z')"
     ],
     [
       "pitch_continuous",
@@ -143,6 +190,26 @@
     [
       "tooth flank masked",
       "raster contour"
+    ],
+    [
+      "field26_empty",
+      "FIELD26_EMPTY"
+    ],
+    [
+      "field26_mask",
+      "FIELD26_MASK"
+    ],
+    [
+      "field26_wrong_angle",
+      "FIELD26_ANGLE"
+    ],
+    [
+      "field26_wrong_name",
+      "FIELD26_IDENTITY"
+    ],
+    [
+      "table_mask",
+      "('table glyph ink', 11, 2, '2')"
     ]
   ],
   "volume_deltas_mm3": {
@@ -152,7 +219,9 @@
   },
   "sha256": {
     "SPURV-0081.step": "b29bb789c8557c9521922ca9eefc72883f9f340677317a4ab62ec28dded46c2e",
-    "SPURV-0081.pdf": "860ca26c0ca7117420623dc48d7c1b89b8204b460095e7ea348463e4c4645f9f",
+    "SPURV-0081.pdf": "510759e405fc11d21214399be2f71dd1b89d81ce7973f289aed4d4eca916dac9",
     "requirements.json": "1aa7789083bf5650b6c4a24f5ef3de731e1958e568dd17450548d0d87b47e5ec"
-  }
+  },
+  "exact_replay": true,
+  "physical_audit_sha256": "8118fbbdfab410e7460e8e9d8c6ab330327abbbd595ad4c3eb36b04074f9859e"
 }

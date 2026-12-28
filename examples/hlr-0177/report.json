@@ -1,165 +1,136 @@
 {
-  "status": "pass",
-  "step": "36a71be69abfc8686db7dac7712dc51c92cea558230fe307fa0c6e27cb28464c",
-  "pdf": "1b660bba856199338398ea74068e8ae5d8c06f0974a24d0ddf879d61ff0fc6fe",
-  "requirements": "f17c5711524597acd357bc70d4208fa0b435e8f800f1e99da495a9eecc767f6e",
-  "cad": {
-    "faces": 15,
-    "main_cylinders": [
-      [
-        32.0,
-        -3.552713678801e-15,
-        0.0,
-        180.00000000001185,
-        0.0,
-        62.0,
-        6232.9198247225595
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "d3dc1bb5c869df65f28b7e2b03c8e4ae05faccbd466f457afd99ff4cdf0a5799",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "half_annular_insert_local_sector_recess_opposite_blind_holes_fixed_nominal_01",
+    "evidence": {
+      "form1": {
+        "format": "А2",
+        "page_mm": [
+          594.0,
+          420.0
+        ],
+        "frame_margins_mm": [
+          20,
+          5,
+          5,
+          5
+        ],
+        "form1_mm": [
+          185,
+          55
+        ],
+        "fields_checked": [
+          "1",
+          "2",
+          "6",
+          "8",
+          "10",
+          "35"
+        ],
+        "approval_checked": false
+      },
+      "view_segments": {
+        "front": 322,
+        "right_end": 915,
+        "left_end": 899,
+        "A": 958,
+        "B": 283,
+        "V": 40,
+        "G": 129,
+        "D": 856
+      },
+      "analytic_arc_max_errors_paper_mm": [
+        0.0002789225381879471,
+        0.0004920724220082392,
+        0.000304430745650884,
+        0.0005303074719467738,
+        0.00026376813110054253,
+        0.00039219080034097936
       ],
-      [
-        20.0,
-        1.7763568394e-15,
-        0.0,
-        180.00000000001185,
-        0.0,
-        62.0,
-        3577.9249665886405
+      "hatch_pixels": [
+        479,
+        764,
+        673,
+        1076
       ],
-      [
-        22.0,
-        -8.437694987151e-15,
-        -2.13162820728e-14,
-        69.99999999999824,
-        22.0,
-        35.0,
-        349.41491624925607
-      ]
-    ],
-    "blind_holes": [
-      [
-        2.5,
-        24.0,
-        10.0,
-        0.0,
-        8.0,
-        125.66370614358345
-      ],
-      [
-        3.0,
-        -22.0,
-        13.0,
-        52.0,
-        62.0,
-        188.49555921537515
-      ]
-    ],
-    "volume_mm3": 59664.0804794391,
-    "theoretical_mm3": 59664.08047942615,
-    "section_loops": [
-      1,
-      1,
-      1,
-      1
-    ],
-    "radial_stations": 63,
-    "actual_blind_floor_count": 2,
-    "actual_groove_radial_sides": 2
-  },
-  "pdf_proof": {
-    "form1": {
-      "format": "А2",
-      "page_mm": [
-        594.0,
-        420.0
-      ],
-      "frame_margins_mm": [
-        20,
-        5,
-        5,
-        5
-      ],
-      "form1_mm": [
-        185,
-        55
-      ],
-      "fields_checked": [
-        "1",
-        "2",
-        "6",
-        "8",
-        "10",
-        "35"
-      ],
-      "approval_checked": false
-    },
-    "view_segments": {
-      "front": 322,
-      "right_end": 915,
-      "left_end": 899,
-      "A": 958,
-      "B": 283,
-      "V": 40,
-      "G": 129,
-      "D": 856
-    },
-    "analytic_arc_max_errors_paper_mm": [
-      0.0002789225381879471,
-      0.0004920724220082392,
-      0.000304430745650884,
-      0.0005303074719467738,
-      0.00026376813110054253,
-      0.00039219080034097936
-    ],
-    "hatch_pixels": [
-      479,
-      764,
-      673,
-      1076
-    ],
-    "section_and_aux_label_height_mm": 7,
-    "general_ra": "3,2",
-    "addressed_table_cells": 18
+      "section_and_aux_label_height_mm": 7,
+      "general_ra": "3,2",
+      "addressed_table_cells": 18,
+      "geometry": {
+        "faces": 15,
+        "main_cylinders": [
+          [
+            32.0,
+            -3.552713678801e-15,
+            0.0,
+            180.00000000001185,
+            0.0,
+            62.0,
+            6232.9198247225595
+          ],
+          [
+            20.0,
+            1.7763568394e-15,
+            0.0,
+            180.00000000001185,
+            0.0,
+            62.0,
+            3577.9249665886405
+          ],
+          [
+            22.0,
+            -8.437694987151e-15,
+            -2.13162820728e-14,
+            69.99999999999824,
+            22.0,
+            35.0,
+            349.41491624925607
+          ]
+        ],
+        "blind_holes": [
+          [
+            2.5,
+            24.0,
+            10.0,
+            0.0,
+            8.0,
+            125.66370614358345
+          ],
+          [
+            3.0,
+            -22.0,
+            13.0,
+            52.0,
+            62.0,
+            188.49555921537515
+          ]
+        ],
+        "volume_mm3": 59664.0804794391,
+        "theoretical_mm3": 59664.08047942615,
+        "section_loops": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "radial_stations": 63,
+        "actual_blind_floor_count": 2,
+        "actual_groove_radial_sides": 2
+      }
+    }
   },
   "manufacturing_release_allowed": false,
-  "complete_normative_review": false,
-  "repeat_pdf_exact": true,
-  "negative_cases": {
-    "PDF:length": "('addressed text', '62±0,2', 280, 128, [])",
-    "PDF:outer": "('addressed text', 'R32±0,1', 36, 51, [])",
-    "PDF:inner": "('addressed text', 'R20±0,1', 125.5, 97, [])",
-    "PDF:gx": "('addressed text', '22±0,1', 240, 240, [])",
-    "PDF:glen": "('addressed text', '13±0,1', 275, 250, [])",
-    "PDF:gr": "('addressed text', 'R22±0,1', 178, 155, [])",
-    "PDF:ga": "('addressed text', '40°±0,5°', 136, 224, [])",
-    "PDF:gb": "('addressed text', '70°±0,5°', 114, 207, [])",
-    "PDF:left_depth": "('addressed text', '8±0,1', 53, 290, [])",
-    "PDF:right_depth": "('addressed text', '10±0,1', 344, 285, [])",
-    "PDF:left_y": "('addressed text', '+24', 89, 370, [])",
-    "PDF:left_z": "('addressed text', '10', 139.5, 370, [])",
-    "PDF:left_d": "('addressed text', '⌀5±0,1', 190.5, 370, [])",
-    "PDF:right_y": "('addressed text', '-22', 89, 380, [])",
-    "PDF:right_z": "('addressed text', '13', 139.5, 380, [])",
-    "PDF:right_d": "('addressed text', '⌀6±0,1', 190.5, 380, [])",
-    "PDF:swap_holes": "('addressed text', '1', 448, 65, [])",
-    "PDF:small_A": "('font height', 'А-А', 5.000000651615361, 7)",
-    "PDF:wrong_B": "('addressed text', 'Б-Б', 280, 150, [])",
-    "PDF:omit_hatch": "('actual hatch missing', [84, 764, 673, 1076])",
-    "PDF:rough_value": "('addressed text', 'Ra 3,2', 552, 20, [])",
-    "PDF:rough_scale": "general Ra physical symbol",
-    "STEP:length": "actual half sleeve extents",
-    "STEP:outer_radius": "actual half sleeve extents",
-    "STEP:inner_radius": "outer/bore/groove true cylinder envelopes",
-    "STEP:groove_x0": "outer/bore/groove true cylinder envelopes",
-    "STEP:groove_x1": "outer/bore/groove true cylinder envelopes",
-    "STEP:groove_radius": "outer/bore/groove true cylinder envelopes",
-    "STEP:groove_start_angle": "outer/bore/groove true cylinder envelopes",
-    "STEP:groove_end_angle": "outer/bore/groove true cylinder envelopes",
-    "STEP:left_hole_y": "unequal end hole diameters/axes/depths",
-    "STEP:left_hole_z": "unequal end hole diameters/axes/depths",
-    "STEP:left_hole_diameter": "unequal end hole diameters/axes/depths",
-    "STEP:left_hole_depth": "unequal end hole diameters/axes/depths",
-    "STEP:right_hole_y": "unequal end hole diameters/axes/depths",
-    "STEP:right_hole_z": "unequal end hole diameters/axes/depths",
-    "STEP:right_hole_diameter": "unequal end hole diameters/axes/depths",
-    "STEP:right_hole_depth": "unequal end hole diameters/axes/depths"
+  "exact_pdf_repeat": true,
+  "historical_profile_report": {
+    "sha256": "b55f6b09764fd3986d40164b20a7d85e529e92c506f03312cda061a84f91765c",
+    "pdf_sha256": "1b660bba856199338398ea74068e8ae5d8c06f0974a24d0ddf879d61ff0fc6fe",
+    "negative_cases_not_relabelled_current": true
+  },
+  "sha256": {
+    "SPURV-0177.step": "36a71be69abfc8686db7dac7712dc51c92cea558230fe307fa0c6e27cb28464c",
+    "SPURV-0177.pdf": "d3dc1bb5c869df65f28b7e2b03c8e4ae05faccbd466f457afd99ff4cdf0a5799",
+    "requirements.json": "f17c5711524597acd357bc70d4208fa0b435e8f800f1e99da495a9eecc767f6e"
   }
 }

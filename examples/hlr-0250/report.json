@@ -1,0 +1,183 @@
+{
+  "status": "educational_verified_only",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "one_valid_solid": true,
+    "analytical_volume_mm3": 39808.0,
+    "actual_volume_mm3": 39807.99999999999,
+    "physical_substrate_probe_pairs": 42,
+    "zone_area_mm2": 144,
+    "analytic_planes": 16,
+    "true_inclined_face_areas_mm2": [
+      452.54833995939043,
+      375.65942021996466
+    ]
+  },
+  "pdf": {
+    "contours": [
+      12,
+      11,
+      8,
+      21
+    ],
+    "dimension_runs": 19,
+    "boundary_marks": 32,
+    "raster_marks": 34,
+    "raster_gap_ratio": 0.0,
+    "hatch_samples": [
+      1260,
+      852
+    ],
+    "hatch_ink_ratio": [
+      0.005555555555555556,
+      1.0
+    ],
+    "auxiliary": {
+      "checked_cells": 7,
+      "upper_mm": [
+        302.00017700195303,
+        422.00017700195303
+      ],
+      "lower_mm": [
+        444.00017700195303,
+        589.000177001953
+      ],
+      "gap_mm": 22,
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          841.0000013563367,
+          594.000177001953
+        ],
+        "bbox_mm": [
+          43.67106929355197,
+          8.38785876168145,
+          66.32548429701063,
+          13.587858973609075
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0250",
+        "glyphs": 10
+      },
+      "graphics_collision": false
+    },
+    "glyph_ink_audit": {
+      "pdf_sha256": "06e87be35b2e5f0d23952d386fb88719e66b6e1b4ff5fc8c2be669b5fb94f4e7",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 72,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    }
+  },
+  "mutations_rejected": [
+    [
+      "base",
+      "analytic volume"
+    ],
+    [
+      "shiftA",
+      "physical inclined face address and area"
+    ],
+    [
+      "reverseA",
+      "physical inclined face address and area"
+    ],
+    [
+      "heightA",
+      "bounds"
+    ],
+    [
+      "widthB",
+      "analytic volume"
+    ],
+    [
+      "reverseB",
+      "physical inclined face address and area"
+    ],
+    [
+      "mask_physical",
+      "analytic volume"
+    ],
+    [
+      "no_hatch",
+      "('actual hatch', [1260, 852], [0.005555555555555556, 0.0])"
+    ],
+    [
+      "wrong_cut",
+      ""
+    ],
+    [
+      "false_aux",
+      "('native CAD contour', 'C', (0.0, 0.0), (5.656854249492381, 0.0))"
+    ],
+    [
+      "shift_zone",
+      "addressed H dimension"
+    ],
+    [
+      "mirror_zone",
+      ""
+    ],
+    [
+      "wrong_face",
+      "addressed H dimension"
+    ],
+    [
+      "solid_zone",
+      "true virtual boundary"
+    ],
+    [
+      "thin_zone",
+      "true virtual boundary"
+    ],
+    [
+      "missing_zone",
+      "true virtual boundary"
+    ],
+    [
+      "dot_outside",
+      "physical address dot"
+    ],
+    [
+      "wrong_code",
+      "TT authority"
+    ],
+    [
+      "wrong_stage",
+      "TT authority"
+    ],
+    [
+      "masked_dot",
+      "actual visible coating marks and dots"
+    ],
+    [
+      "masked_D",
+      "actual visible coating marks and dots"
+    ],
+    [
+      "masked_TT",
+      "unsupported content operator"
+    ]
+  ],
+  "same_text_multiset_rejected": [
+    "no_hatch",
+    "false_aux",
+    "shift_zone",
+    "mirror_zone",
+    "wrong_face",
+    "solid_zone",
+    "thin_zone",
+    "missing_zone",
+    "dot_outside"
+  ],
+  "sha256": {
+    "SPURV-0250.step": "460aa8560bad6c67e31cf0cd3fa0cfc43b846e0a6f64926008387b819c354dc4",
+    "SPURV-0250.pdf": "06e87be35b2e5f0d23952d386fb88719e66b6e1b4ff5fc8c2be669b5fb94f4e7",
+    "requirements.json": "f57ae41920da6d1ecb960a4be309859e233b6acd47dd6d4cd54f863615172a2c"
+  }
+}

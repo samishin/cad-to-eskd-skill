@@ -271,8 +271,8 @@
         {
           "label": "А",
           "center_baseline_mm": [
-            83,
-            18
+            94,
+            13.5
           ],
           "ink_height_mm": 6.985,
           "ratio_to_dimension": 2.02
@@ -326,6 +326,38 @@
       "reference_dimension_ink_height_mm": 3.457,
       "tt_header_omitted": true,
       "tt_above_form1": true
+    },
+    "auxiliary_form1": {
+      "checked_cells": 7,
+      "upper_mm": [
+        127.99994506835935,
+        247.99994506835935
+      ],
+      "lower_mm": [
+        269.99994506835935,
+        414.99994506835935
+      ],
+      "gap_mm": 22,
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          594.000177001953,
+          419.99994506835935
+        ],
+        "bbox_mm": [
+          44.02001978556314,
+          8.387514252132839,
+          65.97763192918565,
+          13.587514464060463
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0170",
+        "glyphs": 10
+      },
+      "graphics_collision": false
     }
   },
   "mutations_rejected": [
@@ -530,8 +562,32 @@
       "TT header without characteristic"
     ],
     [
+      "old_A_label",
+      "FIELD26_COLLISION"
+    ],
+    [
+      "old_A_shaft",
+      "FIELD26_GRAPHICS_COLLISION"
+    ],
+    [
+      "wrong_field26_identity",
+      "FIELD26_IDENTITY"
+    ],
+    [
+      "wrong_field26_angle",
+      "FIELD26_ANGLE"
+    ],
+    [
+      "field26_empty",
+      "FIELD26_EMPTY"
+    ],
+    [
       "B hatch masked",
       "('hatch or void', {'A_material': 0.08018959062915107, 'A_hole_void': 0.0, 'A_groove_void': 0.0, 'B_material': 0.0, 'B_slot_void': 0.0, 'C_material': 0.07953039832285115, 'C_slot1_void': 0.0, 'C_slot2_void': 0.0})"
+    ],
+    [
+      "field26 glyph mask",
+      "FIELD26_MASK"
     ]
   ],
   "volume_deltas_mm3": {
@@ -557,7 +613,7 @@
   },
   "sha256": {
     "SPURV-0170.step": "142069de5031448e7050383498ff81ca8c8ad59b260d83ff01806ebc3d2b9d9d",
-    "SPURV-0170.pdf": "1aabeca8676eb5f46676ada5aca745c13d34d4091c203a23a85ce6c12775ce9f",
+    "SPURV-0170.pdf": "3f0f547f8c9a9fab719a7b2b01537dde8ea66f52a18b740b5d82b627dba928d9",
     "requirements.json": "d8593b75f50e3d5af9a65c4fab078bbe862b2c1bd7d464fd93b1c3983907c2e9"
   }
 }

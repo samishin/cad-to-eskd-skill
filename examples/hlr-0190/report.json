@@ -1,511 +1,288 @@
 {
-  "status": "educational_verified_only",
-  "manufacturing_release_allowed": false,
-  "geometry": {
-    "faces": 12,
-    "cylinders": [
-      [
-        25.0,
-        1.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        1.0,
-        10.0,
-        -25.0,
-        25.0,
-        -25.0,
-        25.0,
-        1413.7166941155003
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "3ef9ce599ba38e5cccb5d2b42a775c45c1cc4dc0f4f718b471b770862096af10",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "inclined_through_bore_bushing_independent_flange_annular_groove_fixed_nominal_01",
+    "evidence": {
+      "true_HLR_samples": [
+        1923,
+        1928,
+        1439,
+        2299,
+        1061,
+        883
       ],
-      [
-        6.0,
-        0.9781476007337652,
-        0.2079116908179501,
-        0.0,
-        -5.999999999998125,
-        0.0,
-        -4.4231285301066237e-13,
-        64.0,
-        -12.13404356919,
-        13.737663516086034,
-        -6.0,
-        6.0,
-        2466.6452753616777
+      "leader_addresses": 5,
+      "actual_heading_outline_heights_mm": [
+        [
+          "А-А",
+          7.01390740348854
+        ],
+        [
+          "Б-Б",
+          6.9768213101455725
+        ],
+        [
+          "В",
+          7.004635880152798
+        ],
+        [
+          "А",
+          7.01390740348854
+        ],
+        [
+          "А",
+          7.01390740348854
+        ],
+        [
+          "Б",
+          6.9768213101455725
+        ],
+        [
+          "Б",
+          6.9768213101455725
+        ],
+        [
+          "В",
+          7.004635880152798
+        ]
       ],
-      [
-        22.0,
-        1.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        10.0,
-        35.0,
-        -22.0,
-        22.0,
-        -22.0,
-        22.0,
-        3455.7519189490004
-      ],
-      [
-        19.0,
-        1.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        35.0,
-        40.0,
-        -19.0,
-        19.0,
-        -19.0,
-        19.0,
-        596.9026041820998
-      ],
-      [
-        22.0,
-        1.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        40.0,
-        62.0,
-        -22.0,
-        22.0,
-        -22.0,
-        22.0,
-        3041.061688674719
-      ]
-    ],
-    "chamfers": [
-      [
-        44.999999999974314,
-        1.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        1.0000000000000002,
-        217.70126396977227
-      ],
-      [
-        44.999999999974314,
-        1.0,
-        -0.0,
-        -0.0,
-        0.0,
-        0.0,
-        62.0,
-        64.0,
-        373.20216680533525
-      ]
-    ],
-    "planes": [
-      [
-        0.0,
-        0.0,
-        -24.0,
-        24.0,
-        -24.0,
-        24.0,
-        1.0,
-        0.0,
-        0.0,
-        1693.9333711851193
-      ],
-      [
-        10.0,
-        10.0,
-        -25.0,
-        25.0,
-        -25.0,
-        25.0,
-        1.0,
-        0.0,
-        0.0,
-        442.9645641561608
-      ],
-      [
-        64.0,
-        64.0,
-        -20.0,
-        20.0,
-        -20.0,
-        20.0,
-        1.0,
-        0.0,
-        0.0,
-        1141.013064153315
-      ],
-      [
-        35.0,
-        35.0,
-        -22.0,
-        22.0,
-        -22.0,
-        22.0,
-        1.0,
-        0.0,
-        0.0,
-        386.41589639154495
-      ],
-      [
-        40.0,
-        40.0,
-        -22.0,
-        22.0,
-        -22.0,
-        22.0,
-        1.0,
-        0.0,
-        0.0,
-        386.41589639154495
-      ]
-    ],
-    "tilted_bore_axis_angle_deg": 12,
-    "entry_y": -6,
-    "exit_y": 7.603619946881416,
-    "volume_mm3": 92066.0291792193,
-    "independent_formula_mm3": 92066.0291792197,
-    "default_volume_mm3": 92066.02917921961,
-    "occt_relative_error_estimate": 1.1453074850003744e-15,
-    "section_loops": [
-      2,
-      2
-    ]
-  },
-  "pdf": {
-    "true_HLR_samples": [
-      1923,
-      1928,
-      1439,
-      2299,
-      1061,
-      883
-    ],
-    "leader_addresses": 5,
-    "actual_heading_outline_heights_mm": [
-      [
-        "А-А",
-        7.01390740348854
-      ],
-      [
-        "Б-Б",
-        6.9768213101455725
-      ],
-      [
-        "В",
-        7.004635880152798
-      ],
-      [
-        "А",
-        7.01390740348854
-      ],
-      [
-        "А",
-        7.01390740348854
-      ],
-      [
-        "Б",
-        6.9768213101455725
-      ],
-      [
-        "Б",
-        6.9768213101455725
-      ],
-      [
-        "В",
-        7.004635880152798
-      ]
-    ],
-    "dimension_cap_mm": 3.5,
-    "circle_ellipse_stations": 144,
-    "max_curve_paper_deviation_mm": 0.00217943146874599,
-    "removed_sections_only": true,
-    "centre_crosses": 4,
-    "inclined_axis_clear_of_dimension": true,
-    "roughness_witness": {
-      "result": "pass",
-      "main_scale": 1.5,
-      "bracket_scale": 1,
-      "parameter": "Ra 6,3"
-    },
-    "stamp": {
-      "format": "А2",
-      "page_mm": [
-        594.0,
-        420.0
-      ],
-      "frame_margins_mm": [
-        20,
-        5,
-        5,
-        5
-      ],
-      "form1_mm": [
-        185,
-        55
-      ],
-      "fields_checked": [
-        "1",
-        "2",
-        "3",
-        "5",
-        "6",
-        "8",
-        "10",
-        "35"
-      ],
-      "approval_checked": false,
-      "mass": {
-        "source": "calculated",
-        "display": "0,723",
-        "mass_kg": "0.722718329055150",
-        "approval_checked": false
+      "dimension_cap_mm": 3.5,
+      "circle_ellipse_stations": 144,
+      "max_curve_paper_deviation_mm": 0.00217943146874599,
+      "removed_sections_only": true,
+      "centre_crosses": 4,
+      "inclined_axis_clear_of_dimension": true,
+      "roughness_witness": {
+        "result": "pass",
+        "main_scale": 1.5,
+        "bracket_scale": 1,
+        "parameter": "Ra 6,3"
+      },
+      "stamp": {
+        "format": "А2",
+        "page_mm": [
+          594.0,
+          420.0
+        ],
+        "frame_margins_mm": [
+          20,
+          5,
+          5,
+          5
+        ],
+        "form1_mm": [
+          185,
+          55
+        ],
+        "fields_checked": [
+          "1",
+          "2",
+          "3",
+          "5",
+          "6",
+          "8",
+          "10",
+          "35"
+        ],
+        "approval_checked": false,
+        "mass": {
+          "source": "calculated",
+          "display": "0,723",
+          "mass_kg": "0.722718329055150",
+          "approval_checked": false
+        }
+      },
+      "geometry": {
+        "faces": 12,
+        "cylinders": [
+          [
+            25.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            10.0,
+            -25.0,
+            25.0,
+            -25.0,
+            25.0,
+            1413.7166941155003
+          ],
+          [
+            6.0,
+            0.9781476007337652,
+            0.2079116908179501,
+            0.0,
+            -5.999999999998125,
+            0.0,
+            -4.4231285301066237e-13,
+            64.0,
+            -12.13404356919,
+            13.737663516086034,
+            -6.0,
+            6.0,
+            2466.6452753616777
+          ],
+          [
+            22.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            10.0,
+            35.0,
+            -22.0,
+            22.0,
+            -22.0,
+            22.0,
+            3455.7519189490004
+          ],
+          [
+            19.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            35.0,
+            40.0,
+            -19.0,
+            19.0,
+            -19.0,
+            19.0,
+            596.9026041820998
+          ],
+          [
+            22.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            40.0,
+            62.0,
+            -22.0,
+            22.0,
+            -22.0,
+            22.0,
+            3041.061688674719
+          ]
+        ],
+        "chamfers": [
+          [
+            44.999999999974314,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0000000000000002,
+            217.70126396977227
+          ],
+          [
+            44.999999999974314,
+            1.0,
+            -0.0,
+            -0.0,
+            0.0,
+            0.0,
+            62.0,
+            64.0,
+            373.20216680533525
+          ]
+        ],
+        "planes": [
+          [
+            0.0,
+            0.0,
+            -24.0,
+            24.0,
+            -24.0,
+            24.0,
+            1.0,
+            0.0,
+            0.0,
+            1693.9333711851193
+          ],
+          [
+            10.0,
+            10.0,
+            -25.0,
+            25.0,
+            -25.0,
+            25.0,
+            1.0,
+            0.0,
+            0.0,
+            442.9645641561608
+          ],
+          [
+            64.0,
+            64.0,
+            -20.0,
+            20.0,
+            -20.0,
+            20.0,
+            1.0,
+            0.0,
+            0.0,
+            1141.013064153315
+          ],
+          [
+            35.0,
+            35.0,
+            -22.0,
+            22.0,
+            -22.0,
+            22.0,
+            1.0,
+            0.0,
+            0.0,
+            386.41589639154495
+          ],
+          [
+            40.0,
+            40.0,
+            -22.0,
+            22.0,
+            -22.0,
+            22.0,
+            1.0,
+            0.0,
+            0.0,
+            386.41589639154495
+          ]
+        ],
+        "tilted_bore_axis_angle_deg": 12,
+        "entry_y": -6,
+        "exit_y": 7.603619946881416,
+        "volume_mm3": 92066.0291792193,
+        "independent_formula_mm3": 92066.0291792197,
+        "default_volume_mm3": 92066.02917921961,
+        "occt_relative_error_estimate": 1.1453074850003744e-15,
+        "section_loops": [
+          2,
+          2
+        ]
       }
     }
   },
-  "mutations_rejected": [
-    [
-      "STEP:length",
-      "outer extents"
-    ],
-    [
-      "STEP:flange_diameter",
-      "outer extents"
-    ],
-    [
-      "STEP:flange_length",
-      "('cylinder address', 25, 1, 10)"
-    ],
-    [
-      "STEP:body_diameter",
-      "('cylinder address', 22, 10, 35)"
-    ],
-    [
-      "STEP:chamfer_left",
-      "('cylinder address', 25, 1, 10)"
-    ],
-    [
-      "STEP:chamfer_right",
-      "('cylinder address', 22, 40, 62)"
-    ],
-    [
-      "STEP:chamfer_swap",
-      "('cylinder address', 25, 1, 10)"
-    ],
-    [
-      "STEP:groove_x_start",
-      "('cylinder address', 22, 10, 35)"
-    ],
-    [
-      "STEP:groove_width",
-      "('cylinder address', 19, 35, 40)"
-    ],
-    [
-      "STEP:groove_diameter",
-      "('cylinder address', 19, 35, 40)"
-    ],
-    [
-      "STEP:groove_other_side",
-      "('cylinder address', 22, 10, 35)"
-    ],
-    [
-      "STEP:bore_diameter",
-      "true tilted cylindrical through bore"
-    ],
-    [
-      "STEP:bore_angle_deg",
-      "true tilted cylindrical through bore"
-    ],
-    [
-      "STEP:bore_entry_y",
-      "true tilted cylindrical through bore"
-    ],
-    [
-      "STEP:bore_entry_z",
-      "true tilted cylindrical through bore"
-    ],
-    [
-      "STEP:bore_reverse",
-      "('cylinder address', 19, 35, 40)"
-    ],
-    [
-      "STEP:bore_mirror",
-      "true tilted cylindrical through bore"
-    ],
-    [
-      "STEP:bore_entry_flip",
-      "true tilted cylindrical through bore"
-    ],
-    [
-      "STEP:bore_wrong_plane",
-      "true tilted cylindrical through bore"
-    ],
-    [
-      "STEP:bore_blind",
-      "true tilted cylindrical through bore"
-    ],
-    [
-      "PDF:wrong_B",
-      "('text address', 'Б-Б', 264, 185, [])"
-    ],
-    [
-      "PDF:length_dim",
-      "('text address', '64±0,2', 109, 23, [])"
-    ],
-    [
-      "PDF:flange_length",
-      "('text address', '10±0,1', 55, 40, [])"
-    ],
-    [
-      "PDF:flange_d",
-      "('text address', '⌀50±0,1', 27, 110, [])"
-    ],
-    [
-      "PDF:body_d",
-      "('text address', '⌀44±0,1', 185, 110, [])"
-    ],
-    [
-      "PDF:chamfer_left",
-      "('text address', '1±0,1×45°', 49.5, 172, [])"
-    ],
-    [
-      "PDF:chamfer_right",
-      "('text address', '2±0,1×45°', 196.5, 170, [])"
-    ],
-    [
-      "PDF:body_ra",
-      "('text address', 'Ra 3,2', 148, 171, [])"
-    ],
-    [
-      "PDF:reverse_A",
-      "('text address', 'А', 35, 97, [])"
-    ],
-    [
-      "PDF:entry",
-      "('text address', '6±0,1', 315, 112.5, [])"
-    ],
-    [
-      "PDF:bore_d",
-      "('text address', '⌀12±0,1', 362, 114, [])"
-    ],
-    [
-      "PDF:angle",
-      "('text address', '12°±0,5°', 556.5, 91, [])"
-    ],
-    [
-      "PDF:wrong_angle_arc",
-      "('arrow', (537.6193777412407, 76.93192173960249), (-0.20791169081775934, -0.9781476007338057))"
-    ],
-    [
-      "PDF:wrong_bore_axis",
-      "actual inclined axis, no extra apparent axis"
-    ],
-    [
-      "PDF:axis_over_dimension",
-      "bore axis intersects dimension characters (ГОСТ 2.307-2011 5.31)"
-    ],
-    [
-      "PDF:groove_width",
-      "('text address', '5±0,1', 428.75, 34, [])"
-    ],
-    [
-      "PDF:groove_x",
-      "('text address', '35±0,1', 378.75, 180, [])"
-    ],
-    [
-      "PDF:groove_d",
-      "('text address', '⌀38±0,1', 462, 41, [])"
-    ],
-    [
-      "PDF:bore_ra",
-      "('text address', 'Ra 1,6', 403, 42, [])"
-    ],
-    [
-      "PDF:general_unscaled",
-      "roughness short leg"
-    ],
-    [
-      "PDF:bracket_oversized",
-      "roughness short leg"
-    ],
-    [
-      "PDF:omit_A_hatch",
-      "('material hatch missing', 350, 75)"
-    ],
-    [
-      "PDF:omit_B_hatch",
-      "('material hatch missing', 244, 221)"
-    ],
-    [
-      "PDF:B_full_view",
-      "rear projected contour in removed section"
-    ],
-    [
-      "PDF:scale3_A",
-      "('HLR contour missing', 2)"
-    ],
-    [
-      "PDF:scale_label",
-      "('text address', '(2,5:1)', 388, 30, [])"
-    ],
-    [
-      "PDF:wrong_TT",
-      "('text address', '4. Смещение входа от О к -Y; выход определяется наклоном.', 435, 336, [])"
-    ],
-    [
-      "PDF:wrong_ellipse_center",
-      "центр (258.37669685010064, 244): нет непрерывного штриха по оси (0, 1)"
-    ],
-    [
-      "PDF:masked_dimension",
-      "missing visible label"
-    ],
-    [
-      "PDF:fake_org",
-      "graph9 empty"
-    ],
-    [
-      "PDF:fake_divider",
-      "graph9 extra divider"
-    ],
-    [
-      "PDF:masked_bore_ellipse",
-      "actual circular and elliptical stations"
-    ]
-  ],
-  "volume_deltas_mm3": {
-    "length": 1404.906847055041,
-    "flange_diameter": 791.6813487047184,
-    "flange_length": 442.9645641562529,
-    "body_diameter": 3418.838205269203,
-    "chamfer_left": -95.68767624047177,
-    "chamfer_right": -147.52395502469153,
-    "chamfer_swap": -28.27433388220379,
-    "groove_x_start": 7.275957614183426e-11,
-    "groove_width": -386.41589639143785,
-    "groove_diameter": 302.3782929081208,
-    "groove_other_side": 3.7834979593753815e-10,
-    "bore_diameter": -1284.7110809174046,
-    "bore_angle_deg": -28.688816097943345,
-    "bore_entry_y": -4.220055416226387e-10,
-    "bore_entry_z": 1.8917489796876907e-10,
-    "bore_reverse": 294.20826455240604,
-    "bore_mirror": -8.731149137020111e-11,
-    "bore_entry_flip": -1.6007106751203537e-10,
-    "bore_wrong_plane": 5.2677933126688e-09,
-    "bore_blind": 2876.042404805179
+  "manufacturing_release_allowed": false,
+  "exact_pdf_repeat": true,
+  "historical_profile_report": {
+    "sha256": "79c419718dec27280d34ccf304234668cb6d908b6d1be9f7a85147df39c14c97",
+    "pdf_sha256": "cf9544630624510240a13fa82c7c2c810c8745fecd8c9751073c4b1f2e3beaf7",
+    "negative_cases_not_relabelled_current": true
   },
-  "pdf_byte_identical": true,
-  "step_semantically_rechecked": true,
   "sha256": {
     "SPURV-0190.step": "d8ca7c87edc3672f583d1e3b9cd1d5611534b4da83327081e34bd7f2036a167b",
-    "SPURV-0190.pdf": "cf9544630624510240a13fa82c7c2c810c8745fecd8c9751073c4b1f2e3beaf7",
+    "SPURV-0190.pdf": "3ef9ce599ba38e5cccb5d2b42a775c45c1cc4dc0f4f718b471b770862096af10",
     "requirements.json": "2b776e175f4378e9baf77bf10c2fb7149e14a2129f0ffe96f344a2f0a437a4ee"
   }
 }

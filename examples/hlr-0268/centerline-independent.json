@@ -1,0 +1,118 @@
+{
+  "pdf_sha256": "4710e060bbdc752d0aa4bdd7b875288db22c26a57d4c02c57e6e6e889fb7c15f",
+  "actual_crosses": [
+    {
+      "center_mm": [
+        66,
+        379
+      ],
+      "solid_small_circle": false,
+      "paper_diameter_mm": 16,
+      "stroke_spans_mm": [
+        [
+          -2.6000100453694728,
+          2.6000009324815494
+        ],
+        [
+          -2.5998053656684306,
+          2.600221761067644
+        ]
+      ]
+    },
+    {
+      "center_mm": [
+        334,
+        379
+      ],
+      "solid_small_circle": false,
+      "paper_diameter_mm": 16,
+      "stroke_spans_mm": [
+        [
+          -2.599987114800399,
+          2.5999969482421648
+        ],
+        [
+          -2.5998053656684306,
+          2.600221761067644
+        ]
+      ]
+    },
+    {
+      "center_mm": [
+        66,
+        211
+      ],
+      "solid_small_circle": false,
+      "paper_diameter_mm": 16,
+      "stroke_spans_mm": [
+        [
+          -2.6000100453694728,
+          2.6000009324815494
+        ],
+        [
+          -2.599671427408879,
+          2.600269571940089
+        ]
+      ]
+    },
+    {
+      "center_mm": [
+        334,
+        211
+      ],
+      "solid_small_circle": false,
+      "paper_diameter_mm": 16,
+      "stroke_spans_mm": [
+        [
+          -2.599987114800399,
+          2.5999969482421648
+        ],
+        [
+          -2.599671427408879,
+          2.600269571940089
+        ]
+      ]
+    },
+    {
+      "center_mm": [
+        312,
+        367
+      ],
+      "solid_small_circle": true,
+      "paper_diameter_mm": 8,
+      "stroke_spans_mm": [
+        [
+          -7.999994235568636,
+          7.999998135036833
+        ],
+        [
+          -7.999819946289108,
+          8.000193956163173
+        ]
+      ]
+    },
+    {
+      "center_mm": [
+        312,
+        315
+      ],
+      "solid_small_circle": true,
+      "paper_diameter_mm": 8,
+      "stroke_spans_mm": [
+        [
+          -7.999994235568636,
+          7.999998135036833
+        ],
+        [
+          -7.999811299641976,
+          8.000159539116737
+        ]
+      ]
+    }
+  ],
+  "negative_cases": {
+    "masked_pin_center": "центр (312, 367): разрыв в фактической печати",
+    "masked_mount_center": "центр (66, 379): разрыв в фактической печати"
+  },
+  "scope": "selected actual PDF centerline addresses, not OCR"
+}

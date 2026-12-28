@@ -1,136 +1,44 @@
 {
-  "status": "pass",
-  "designation": "СПУРВ.0236",
-  "step_sha256": "be26ffe9677efa27a80870580aeeeea48303b8d65d9f6aa26c8158f22a835a89",
-  "pdf_sha256": "1893038c8c8dfe4ec8de5b6a0dc0adb310fcbc0b7c2757899c384969e5c844bd",
-  "requirements_sha256": "e66d95c260b65cc2acdd8d36957b072ac9647ab1b21fd1050d39cff07e01531e",
+  "status": "auxiliary_graphic_migration_and_current_profile_acceptance",
+  "verified": {
+    "pdf_sha256": "093e97534449eb3f526ee9baaa7fd84700d26fa32ae64e2025c75f271aa08b3e",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "asymmetric_unequal_wing_adjustment_nut_tangent_external_rounds_single_open_notch_symbolic_internal_thread_fixed_nominal_01",
+    "evidence": {
+      "native_vector_segments": [
+        381,
+        680,
+        474
+      ],
+      "raster_native_segments": 1535,
+      "suppressed_ordinary_entry_segments": 265,
+      "thread_arc_sample_points": 63,
+      "thread_gap_mm": 1.0824999999999996,
+      "hatch_material_witnesses": 18,
+      "void_witnesses": 12,
+      "addressed_Ra": 4,
+      "dimension_text_count": 21,
+      "geometry": {
+        "faces": 22,
+        "analytic_volume_mm3": 14696.560812998243,
+        "imported_volume_mm3": 14696.560812998556,
+        "cylinders": 5,
+        "cones": 2,
+        "planes": 15,
+        "material_void_probes": 131
+      }
+    }
+  },
   "manufacturing_release_allowed": false,
-  "geometry": {
-    "faces": 22,
-    "analytic_volume_mm3": 14696.560812998243,
-    "imported_volume_mm3": 14696.560812998556,
-    "cylinders": 5,
-    "cones": 2,
-    "planes": 15,
-    "material_void_probes": 131
+  "exact_pdf_repeat": true,
+  "historical_profile_report": {
+    "sha256": "d3cc7e71ea59e7e72f90b49667a39b8120e6df94c9a4d2db65ea08fd94e83ebe",
+    "pdf_sha256": "1893038c8c8dfe4ec8de5b6a0dc0adb310fcbc0b7c2757899c384969e5c844bd",
+    "negative_cases_not_relabelled_current": true
   },
-  "pdf": {
-    "native_vector_segments": [
-      381,
-      680,
-      474
-    ],
-    "raster_native_segments": 1535,
-    "suppressed_ordinary_entry_segments": 265,
-    "thread_arc_sample_points": 63,
-    "thread_gap_mm": 1.0824999999999996,
-    "hatch_material_witnesses": 18,
-    "void_witnesses": 12,
-    "addressed_Ra": 4,
-    "dimension_text_count": 21
-  },
-  "negative_cases": 49,
-  "negatives": {
-    "hub_diameter": "analytic volume",
-    "hub_height": "analytic volume",
-    "left_reach": "analytic volume",
-    "right_reach": "analytic volume",
-    "left_height": "analytic volume",
-    "right_height": "analytic volume",
-    "left_width": "analytic volume",
-    "right_width": "analytic volume",
-    "left_radius": "analytic volume",
-    "right_radius": "analytic volume",
-    "left_inner": "analytic volume",
-    "right_inner": "analytic volume",
-    "left_z_lower": "analytic volume",
-    "left_y_shift": "analytic volume",
-    "swapped_ears": "one solid 22 faces",
-    "missing_notch": "one solid 22 faces",
-    "notch_wrong_side": "one solid 22 faces",
-    "notch_center": "5 cylindrical surfaces: address radius axis area",
-    "notch_radius": "analytic volume",
-    "notch_blind": "analytic volume",
-    "bore": "analytic volume",
-    "chamfer": "analytic volume",
-    "mirror": "5 cylindrical surfaces: address radius axis area",
-    "wrong_left_reach": "('addressed text', '28', (96, 105.5))",
-    "wrong_left_height": "('addressed text', '21', (52.3, 80.5))",
-    "wrong_notch_center": "('addressed text', '20', (120, 19.5))",
-    "swap_external_radii": "('addressed text', 'R5', (68.55, 62.7))",
-    "wrong_notch_radius": "('addressed text', 'R3', (148.6, 54.4))",
-    "missing_thread_arc": "thread thin arc weight/count",
-    "wrong_thread_arc_radius": "major thread radius/visibility",
-    "full_thread_arc": "3/4 thread arc",
-    "wrong_thread_thickness": "thread thin arc weight/count",
-    "show_entry_circle": "ordinary entry rim erroneously visible",
-    "swap_widths": "('addressed text', '10', (63.3, 170))",
-    "missing_section_mark": "section stroke",
-    "wrong_cut_direction": "('arrow direction', (74, 170), (0, -1))",
-    "wrong_left_ra": "('addressed text', 'Ra 3,2', (96, 193.3))",
-    "wrong_right_ra": "('addressed text', 'Ra 1,6', (145, 150.3))",
-    "missing_hatch": "('hatch visibility', 260, 84)",
-    "missing_thread_line": "thread longitudinal major line",
-    "wrong_thread_anchor": "thread longitudinal major line",
-    "wrong_thread_class": "('addressed text', 'M16-6H', (282, 40.1))",
-    "wrong_chamfer_value": "('addressed text', '2 фаски 1,5×45°', (348, 104.6))",
-    "wrong_hub_ra": "('addressed text', 'Ra 1,6', (263, 120.3))",
-    "wrong_notch_ra": "('addressed text', 'Ra 3,2', (319, 52.3))",
-    "wrong_symmetry_note": "('addressed text', '2. Боковые плоскости каждого ушка симметричны', (233, 194))",
-    "white_mask_thread": "('visible glyph', 'M16-6H')",
-    "old_section_labels": [
-      {
-        "text": "А",
-        "bbox_mm": [
-          64.77,
-          173.921,
-          71.229,
-          184.473
-        ],
-        "old_overlap_pixels": 122,
-        "new_overlap_pixels": 122,
-        "added_pixels": 0,
-        "removed_pixels": 0
-      },
-      {
-        "text": "А",
-        "bbox_mm": [
-          152.77,
-          173.921,
-          159.229,
-          184.473
-        ],
-        "old_overlap_pixels": 185,
-        "new_overlap_pixels": 185,
-        "added_pixels": 0,
-        "removed_pixels": 0
-      }
-    ],
-    "old_aux_left_position": [
-      {
-        "text": "Инв. № дубл.",
-        "bbox_mm": [
-          9.68,
-          187.708,
-          13.189,
-          201.295
-        ],
-        "old_overlap_pixels": 109,
-        "new_overlap_pixels": 109,
-        "added_pixels": 0,
-        "removed_pixels": 0
-      }
-    ]
-  },
-  "pdf_exact_repeat": true,
-  "glyph_audit": {
-    "dpi": 600,
-    "glyph_source_identity": true,
-    "exact_painting_paths_and_clips_identity": true,
-    "all_text_runs": 60,
-    "overlap_cases": [],
-    "new_only_cases": [],
-    "total_added_pixels": 0,
-    "manufacturing_release_allowed": false
+  "sha256": {
+    "SPURV-0236.step": "be26ffe9677efa27a80870580aeeeea48303b8d65d9f6aa26c8158f22a835a89",
+    "SPURV-0236.pdf": "093e97534449eb3f526ee9baaa7fd84700d26fa32ae64e2025c75f271aa08b3e",
+    "requirements.json": "e66d95c260b65cc2acdd8d36957b072ac9647ab1b21fd1050d39cff07e01531e"
   }
 }

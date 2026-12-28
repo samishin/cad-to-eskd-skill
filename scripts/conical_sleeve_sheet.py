@@ -185,7 +185,7 @@ def draw(path,g,r,mode=""):
     for y,t in notes(r):
         s.text(294,y,t,3.7,False)
     form1(s,designation=r['designation'],name=NAME,material=r['material'],
-          page_format='А3',scale='2:1',revision=r['revision'],auxiliary=False)
+          page_format='А3',scale='2:1',revision=r['revision'],auxiliary=True)
     s.finish()
 
 

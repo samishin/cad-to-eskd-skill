@@ -1,0 +1,139 @@
+{
+  "pdf_sha256": "858704ffaec102fe84f2973984273323f37b929b9935eba4c005fa42ad569d25",
+  "step_sha256": "2c9190266a15e322f7a83e5c525bf72910168496c25459bc9f1429f5c6d96df2",
+  "requirements_sha256": "1735d1b2657cdc0be62058772818bd255797c772f370749390701f907128fbce",
+  "audit": "recovered_educational_actual_cad_pdf_and_linked_replay",
+  "shape_signature": "civil_radial_face_serration_ring_true_slopes_independent_central_bore_fixed_nominal_02",
+  "evidence": {
+    "geometry": {
+      "analytical_volume_mm3": 43139.846562206454,
+      "actual_volume_mm3": 43139.846556213204,
+      "actual_faces": 37,
+      "physical_roof_probe_pairs": 448,
+      "central_bore_void_probes": 448,
+      "true_crest_valley_heights": [
+        13,
+        8
+      ],
+      "true_section_loops": [
+        2,
+        2,
+        1
+      ],
+      "tangent_section_extrema_mm": [
+        26.457513110645905,
+        19.8997487421324,
+        12.426406871192851
+      ]
+    },
+    "pdf": {
+      "native_top_samples": 11941,
+      "native_top_max_error_mm": 1.248758252359039e-08,
+      "actual_cut_segments": [
+        956,
+        1035,
+        221
+      ],
+      "hatch": [
+        [
+          [
+            233,
+            339
+          ],
+          [
+            0.09871244635193133,
+            1.0
+          ]
+        ],
+        [
+          [
+            233,
+            239
+          ],
+          [
+            0.09012875536480687,
+            1.0
+          ]
+        ],
+        [
+          [
+            138,
+            329
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      ],
+      "auxiliary": {
+        "checked_cells": 7,
+        "upper_mm": [
+          302.00017700195303,
+          422.00017700195303
+        ],
+        "lower_mm": [
+          444.00017700195303,
+          589.000177001953
+        ],
+        "gap_mm": 22,
+        "field26": {
+          "status": "CHECKED",
+          "paper_mm": [
+            841.0000013563367,
+            594.000177001953
+          ],
+          "bbox_mm": [
+            43.64465510050455,
+            8.38785876168145,
+            66.3496053483751,
+            13.587858973609075
+          ],
+          "dir": [
+            -1.0,
+            0.0
+          ],
+          "text": "СПУРВ.0263",
+          "glyphs": 10
+        },
+        "graphics_collision": false
+      },
+      "glyph_ink_audit": {
+        "pdf_sha256": "858704ffaec102fe84f2973984273323f37b929b9935eba4c005fa42ad569d25",
+        "scope": "source-separated flat vector page; candidate intersections require contextual review",
+        "state": "NO_SELECTED_INK_OVERLAP",
+        "dpi": 600,
+        "all_text_runs": 60,
+        "findings": [],
+        "manufacturing_release_allowed": false
+      }
+    },
+    "auxiliary_gate": {
+      "status": "CHECKED_SELECTED_GRAPH19_26",
+      "paper_mm": [
+        841,
+        594
+      ],
+      "full_designation": "СПУРВ.0263",
+      "graph26_direction": [
+        -1,
+        0
+      ],
+      "field26_width_mode": "digital",
+      "register_cells": 7,
+      "register_gap_mm": 22,
+      "ink_glyph_witnesses": 89,
+      "ink_line_witnesses": 351,
+      "pdf_sha256": "858704ffaec102fe84f2973984273323f37b929b9935eba4c005fa42ad569d25",
+      "manufacturing_release_allowed": false,
+      "complete_normative_review": false,
+      "scope": "selected physical graph19–26 address and visible ink only; not full glyph/manual/normative review"
+    },
+    "exact_pdf_replay": true,
+    "historical_recovered_negative_count": 16,
+    "historical_negative_report_sha256": "a3799a91c5c67b203d79f57cf24fffd8a34add09d5bfb4559dbd2268763b8b9c",
+    "manufacturing_release_allowed": false
+  },
+  "manufacturing_release_allowed": false,
+  "prebind_verified_linked_assets_not_registry_accepted": false
+}

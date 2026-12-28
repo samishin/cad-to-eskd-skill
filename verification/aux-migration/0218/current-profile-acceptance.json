@@ -1,0 +1,90 @@
+{
+  "id": "СПУРВ.0218",
+  "pdf_sha256": "197938c71224d15f5d97ddefc801ef24fcca66ed75e4df0f2cc17a8c0ed9bd71",
+  "profile": "crossed_separate_v_and_round_bottom_groove_stepped_inspection_rail",
+  "evidence": {
+    "pdf_sha256": "197938c71224d15f5d97ddefc801ef24fcca66ed75e4df0f2cc17a8c0ed9bd71",
+    "audit": "occt_hlr_and_raster_fixed_fixture",
+    "shape_signature": "crossed_separate_v_and_round_bottom_groove_stepped_inspection_rail_fixed_nominal_01",
+    "evidence": {
+      "form1_checked": true,
+      "vector_raster_samples": [
+        836,
+        2390,
+        731,
+        1184,
+        758
+      ],
+      "dimension_count": 18,
+      "roughness_addresses": 5,
+      "cut_trace_addresses": 4,
+      "angle_arc_checked": true,
+      "manufacturing_release_allowed": false,
+      "paper_spacing": [
+        {
+          "id": "overall-L",
+          "against": "contour",
+          "centerline_gap_mm": 50,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "U-position",
+          "against": "contour",
+          "centerline_gap_mm": 25,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "overall-H",
+          "against": "contour",
+          "centerline_gap_mm": 32,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "overall-W",
+          "against": "contour",
+          "centerline_gap_mm": 50,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "step",
+          "against": "contour",
+          "centerline_gap_mm": 22,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        },
+        {
+          "id": "low-H",
+          "against": "contour",
+          "centerline_gap_mm": 23,
+          "minimum_mm": 10.0,
+          "both_visible": true,
+          "state": "selected_pair_ok"
+        }
+      ],
+      "geometry": {
+        "faces": 19,
+        "volume_mm3": 215539.24415332839,
+        "analytic_volume_mm3": 215539.24415332678,
+        "material_void_probes": 276,
+        "planes": 15,
+        "cylinders": 3,
+        "cones": 1,
+        "minimum_nominal_web_between_V_and_U_mm": 15,
+        "drill_tip_depth_mm": 3.6051637141653616
+      }
+    }
+  },
+  "proof_sha256": "01e7f6d96f397a6c45abbc003905b57c51bbe94f447c66602906d50b0463b7dd",
+  "render_log_sha256": "bb97dbb4f00ca8fe6a0169c5b9c27292d55efbdb2eb1eea392342aa86dde494e",
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

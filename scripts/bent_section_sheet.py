@@ -97,10 +97,10 @@ def requirements(s,g,req,xb):
     r,t=g["radius"],g["top"]
     left,right,bottom=X-2*r,X+2*r,Z+2*t
     for x in (left,right):
-        s.line((x,Z),(x,16))
-    s.line((left,18),(right,18))
-    s.arrow(left,18,-1,0);s.arrow(right,18,1,0)
-    s.text(X,15.8,f"⌀{2*r:g} "+req["diameter_dev"],4.6)
+        s.line((x,Z),(x,25))
+    s.line((left,27),(right,27))
+    s.arrow(left,27,-1,0);s.arrow(right,27,1,0)
+    s.text(X,24.8,f"⌀{2*r:g} "+req["diameter_dev"],4.6)
     for y in (Z,bottom):
         s.line((left,y),(25,y))
     s.line((27,Z),(27,bottom))
@@ -163,7 +163,7 @@ def requirements(s,g,req,xb):
     for i,(y,label) in enumerate(zip((211,221,231,315,326,337,349),notes)):
         s.text(344 if i<3 else 408,y,label,4.0,False)
     form1(s,designation=req["designation"],name="Диск переходный",material=req["material"],
-          scale="2:1",page_format="А2",revision=req["revision"],auxiliary=False)
+          scale="2:1",page_format="А2",revision=req["revision"],auxiliary=True)
 
 
 if __name__=="__main__":
