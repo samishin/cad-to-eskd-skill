@@ -8,7 +8,7 @@ import fitz,numpy as np
 from pypdf import PdfReader,PdfWriter
 from pypdf.generic import ContentStream
 U=72/25.4
-ALLOWED={b'l',b'n',b'm',b'w',b'S',b'BT',b'Tm',b'Tf',b'TL',b'Tj',b'T*',b'ET',b'h',b'f*',b'q',b'Q',b'cm',b'd',b'c',b'W*'}
+ALLOWED={b'l',b'n',b'm',b'w',b'S',b'BT',b'Tm',b'Tf',b'TL',b'Tj',b'T*',b'ET',b'h',b'f*',b'q',b'Q',b'cm',b'd',b'c',b'W*',b're'}
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 def fail(reason):raise ValueError(reason)
 def coords(v):

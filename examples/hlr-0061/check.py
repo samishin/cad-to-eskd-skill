@@ -143,6 +143,94 @@ def dist(p,a,b):
     dx,dy=b[0]-a[0],b[1]-a[1];r=dx*dx+dy*dy
     t=max(0,min(1,((p[0]-a[0])*dx+(p[1]-a[1])*dy)/r)) if r else 0
     return math.hypot(p[0]-a[0]-t*dx,p[1]-a[1]-t*dy)
+def axis_symbol_at(page,x,y,bottom):
+    # Derived axis sign §6.6 fig25a: base aligned with diameter-line continuation.
+    h=3.5;half=h*math.tan(math.pi/6)
+    exp=[(x-half,y),(x+half,y),(x,y-h)]
+    def pt(v):return (v.x/U,v.y/U)
+    def close(a,b):return math.dist(a,b)<.06
+    triangles=[];stems=[]
+    for q in page.get_drawings():
+        items=q['items']
+        if q.get('fill')==(0.,0.,0.) and len(items)==3 and all(i[0]=='l' for i in items):
+            v=[pt(i[1]) for i in items]
+            if all(any(close(a,b) for b in v) for a in exp):triangles.append(v)
+        if q.get('color')==(0.,0.,0.) and .17<(q.get('width') or 0)/U<.31:
+            stems.extend((pt(i[1]),pt(i[2])) for i in items if i[0]=='l')
+            for i in items:
+                if i[0]=='re':
+                    x0,y0,x1,y1=[v/U for v in i[1]];corners=[(x0,y0),(x1,y0),(x1,y1),(x0,y1)]
+                    stems.extend(zip(corners,corners[1:]+corners[:1]))
+    assert len(triangles)==1,'axis symbol triangle base inverted or disconnected'
+    def line(a,b):return any((close(a,l) and close(b,r)) or (close(a,r) and close(b,l)) for l,r in stems)
+    assert line((x,y),(x,bottom)) and line((x,y-h),(x,y-8)),'axis symbol diameter continuation/stem'
+    for xx,yy in ((x,y-.5),(x-.5,y-.5),(x+.5,y-.5),(x,y-2),(x,y-5)):
+        q=page.get_pixmap(matrix=fitz.Matrix(5,5),clip=fitz.Rect(*[v*U for v in (xx-.1,yy-.1,xx+.1,yy+.1)]),colorspace=fitz.csGRAY,alpha=False)
+        assert q.samples and min(q.samples)<120,'axis triangle/stem masked'
+    for a,b in [((x-3.5,y-15),(x+3.5,y-15)),((x+3.5,y-15),(x+3.5,y-8)),((x+3.5,y-8),(x-3.5,y-8)),((x-3.5,y-8),(x-3.5,y-15))]:
+        assert line(a,b),'datum frame size 2h'
+    return {'height_mm':h,'apex_angle_deg':60,'frame_height_mm':7,'base_mm':exp[:2],'vertex_mm':exp[2],'diameter_line_mm':[(x,y),(x,bottom)],'scope':'graphic only; functional authority not inferred'}
+
+def app_a_check(page,frames,dim_tokens,axis):
+    """Actual PDF geometry and embedded subset glyph IDs, not nominal point sizes."""
+    import io
+    from fontTools.ttLib import TTFont
+    fonts=[f for f in page.get_fonts(full=True) if 'osifont-italic' in f[3]]
+    assert len(fonts)==1,'one embedded drawing font'
+    b=page.parent.extract_font(fonts[0][0])[-1];assert b,'embedded drawing font'
+    font=TTFont(io.BytesIO(b));units=font['head'].unitsPerEm;order=font.getGlyphOrder()
+    traces=[(''.join(chr(c[0]) for c in tr['chars']),tr) for tr in page.get_texttrace()]
+    def h_of(tr):
+        hs=[]
+        for c in tr['chars']:
+            if not (chr(c[0]).isdigit() or chr(c[0])=='А'):continue
+            g=font['glyf'][order[c[1]]];hs.append(g.yMax*tr['size']/units/U)
+        assert hs,'no bound numeric/source glyph'
+        assert all(abs(h-3.5)<.035 for h in hs),('actual font h',hs)
+        return hs
+    observed=[]
+    for token,count in dim_tokens:
+        matches=[tr for text,tr in traces if text==token]
+        assert len(matches)==count,('dimension token count',token,len(matches))
+        observed.extend(h for tr in matches for h in h_of(tr))
+    lines=[((it[1].x/U,it[1].y/U),(it[2].x/U,it[2].y/U)) for dr in page.get_drawings() if .17<(dr.get('width') or 0)/U<.31 for it in dr['items'] if it[0]=='l']
+    for dr in page.get_drawings():
+        if not .17<(dr.get('width') or 0)/U<.31:continue
+        for it in dr['items']:
+            if it[0]=='re':
+                x0,y0,x1,y1=[v/U for v in it[1]];corners=[(x0,y0),(x1,y0),(x1,y1),(x0,y1)]
+                lines.extend(zip(corners,corners[1:]+corners[:1]))
+    close=lambda a,b:math.dist(a,b)<.06
+    def ln(a,b):
+        assert any((close(a,l) and close(b,r)) or (close(a,r) and close(b,l)) for l,r in lines),('App.A frame or symbol',a,b)
+    def local_font(text,x0,y0,x1,y1):
+        m=[tr for t,tr in traces if t==text and x0<tr['chars'][0][2][0]/U<x1 and y0<tr['chars'][0][2][1]/U<y1]
+        assert len(m)==1,('addressed FCF or datum text',text,x0,y0)
+        return h_of(m[0])
+    def raster(a,b):
+        for i in (.2,.5,.8):
+            x=a[0]+i*(b[0]-a[0]);y=a[1]+i*(b[1]-a[1])
+            pix=page.get_pixmap(matrix=fitz.Matrix(5,5),clip=fitz.Rect(*[v*U for v in (x-.1,y-.1,x+.1,y+.1)]),colorspace=fitz.csGRAY,alpha=False)
+            assert pix.samples and min(pix.samples)<120,'App.A selected stroke masked'
+    symbols=[]
+    for x,y,val,kind in frames:
+        for a,b in [((x,y),(x+29,y)),((x+29,y),(x+29,y+7)),((x+29,y+7),(x,y+7)),((x,y+7),(x,y)),((x+7,y),(x+7,y+7)),((x+22,y),(x+22,y+7))]:
+            ln(a,b);raster(a,b)
+        ss=[((x+.7,y+6.3),(x+6.3,y+.7))] if kind=='runout' else [((x+.7,y+6.3),(x+6.3,y+6.3)),((x+3.5,y+.7),(x+3.5,y+6.3))]
+        for a,b in ss:ln(a,b);raster(a,b)
+        if kind=='runout':
+            tip=(x+6.3,y+.7);witnesses=[]
+            for dr in page.get_drawings():
+                items=dr['items']
+                if dr.get('fill')==(0.,0.,0.) and len(items)==3 and all(it[0]=='l' for it in items):
+                    pts=[(it[1].x/U,it[1].y/U) for it in items]
+                    if close(pts[0],tip):witnesses.append(pts)
+            assert len(witnesses)==1,'radial runout arrow tip'
+        ff=local_font(val,x+7,y,x+22,y+7)+local_font('А',x+22,y,x+29,y+7)
+        symbols.append({'symbol':kind,'frame_height_mm':7,'symbol_extent_mm':5.6,'font_h_range_mm':[min(ff),max(ff)]})
+    xx,yy=axis;ah=local_font('А',xx-3.5,yy-15,xx+3.5,yy-8)
+    return {'dimension_numeric_glyphs':len(observed),'dimension_font_h_range_mm':[min(observed),max(observed)],'datum_font_h_mm':ah[0],'symbols':symbols}
+
 def check_pdf(path,solid):
     from pdf_roughness_witness import check_general_finish
     check_general_finish(path)
@@ -150,6 +238,13 @@ def check_pdf(path,solid):
         assert len(d)==1
         p=d[0]
         verify_form1(p,page_format='А2',designation=R['designation'],name='Вал с двумя пазами',scale='2:1',material=R['material'],revision=R['revision'],mass_contract=mass_contract(solid))
+        from pdf_view_arrows import view_arrow_at
+        th=math.radians(67)
+        tip=(CB[0]-120*math.sin(th),CB[1]-120*math.cos(th))
+        view_arrows=[view_arrow_at(p,(103,49),(0,1)),view_arrow_at(p,tip,(math.sin(th),math.cos(th)))]
+        assert R['datum']=='axis of diameter 30 seat','axis authority'
+        axis=axis_symbol_at(p,45,52,112)
+        app_a=app_a_check(p,[(205,123,'0,04','runout'),(164,117,'0,05','perp')],[('90±0,10',1),('45±0,05',1),('⌀30h6',1),('⌀32h6',1),('28H15',2),('8N9',1),('10N9',1),('67°±0,5°',1)],(45,52))
         cross_checks=[check_cross(p,xy) for xy in [(370,117),(474,267)]]
         assert all(check_raster_cross(p,c['center_mm']) for c in cross_checks)
         rows=[('⌀30h6', (43.2, 93), '(-0,013)', (0, -1), False), ('⌀32h6', (266.2, 93), '(-0,016)', (0, -1), False), ('28H15', (105, 224.4), '(+0,84)', (1, 0), True), ('28H15', (199, 322.4), '(+0,84)', (1, 0), True), ('8N9', (361, 24.4), '(-0,036)', (1, 0), False), ('4', (456.2, 56), '+0,2', (0, -1), True), ('27', (516.7, 185.2), '-0,2', (0.920505, 0.390731), False), ('10N9', (369, 232.8), '(-0,036)', (0.390731, -0.920505), False)]
@@ -179,6 +274,19 @@ def check_pdf(path,solid):
         # Bind the actual dimension strokes to physical witnesses, independently of label text.
         def line(a,b):
             return any((math.dist(a,x)<.055 and math.dist(b,y)<.055) or (math.dist(a,y)<.055 and math.dist(b,x)<.055) for x,y in thin)
+        # Target lies strictly inside the actual annular shoulder, not the shared edge with cylinder.
+        assert R['perpendicularity_shoulder_to_A']==.05
+        shoulder=[f for f in solid.Faces() if f.geomType()=='PLANE' and abs(f.BoundingBox().xmin-45)<1e-5 and abs(f.BoundingBox().xmax-45)<1e-5]
+        assert len(shoulder)==1 and abs(shoulder[0].BoundingBox().ymax-15.6)<1e-5,'physical shoulder'
+        tip=(157,112.6)
+        assert line((160,120),tip),'perpendicularity arrow address on shoulder interior'
+        matches=0
+        for dr in p.get_drawings():
+            items=dr['items']
+            if dr.get('fill')==(0.,0.,0.) and len(items)==3 and all(i[0]=='l' for i in items):
+                pts=[(it[1].x/U,it[1].y/U) for it in items]
+                if math.dist(pts[0],tip)<.06:matches+=1
+        assert matches==1,'perpendicularity arrow missing'
         assert line((458,42),(458,62)),'t1 is tangent-to-floor not chord-to-floor'
         assert line((390,42),(460,42)) and line((380,62),(460,62)),'A dimension extension endpoints'
         th=math.radians(67)
@@ -218,7 +326,7 @@ def check_pdf(path,solid):
         assert not ink(377,48,1) and not ink(362,48,1),'slot A opening incorrectly hatched'
         return {'source_tokens':len(req),'unilateral_deviations':deviations,'native_HLR_edges':[len(x) for x in views],'native_section_edges':[len(x) for x in secs],
                 'projection_samples':[len(x) for x in allpts[:3]],'section_samples':[len(x) for x in allpts[3:]],
-                'dimension_strokes_bound':6,'mass_kg_calculated':round(solid.Volume()*7.85e-6,9)}
+                'dimension_strokes_bound':6,'view_arrows_fig14':view_arrows,'axis_symbol_graphic':axis,'app_a':app_a,'mass_kg_calculated':round(solid.Volume()*7.85e-6,9)}
 def must_reject(fn,label):
     try:fn()
     except (AssertionError,ValueError) as e:return (label,str(e)[:150])
@@ -234,7 +342,7 @@ def main():
             p=tmp/(label+'.step');make_model(p,label)
             bad=cq.importers.importStep(str(p)).val();deltas[label]=bad.Volume()-solid.Volume()
             rejected.append(must_reject(lambda:check_model(p),label))
-        for label in ('ref','depthA','depthB','chord','wrongBanchor','sign','swap_width','angle','duplicate','ra','mass','printed_zero','missing_parentheses','wrong_deviation_row','general_unscaled','bracket_oversized','general_wrong_value'):
+        for label in ('ref','depthA','depthB','chord','wrongBanchor','sign','swap_width','angle','duplicate','ra','mass','printed_zero','missing_parentheses','wrong_deviation_row','general_unscaled','bracket_oversized','general_wrong_value','old_view_arrow','reverse_view_arrow','short_view_stem','old_axis_triangle','axis_off_dimension','old_shoulder_corner','old_triangle_size','old_fcf_symbol','old_fcf_font','short_fcf_frame','wrong_angle_font'):
             p=tmp/(label+'.pdf');render(step,p,label)
             rejected.append(must_reject(lambda:check_pdf(p,solid),label))
         bad=tmp/'white-mask.pdf'
@@ -250,7 +358,14 @@ def main():
         for label,field,testval in [('bad_nominal_row','width',10),('bad_fit','width_fit','Js9'),('bad_depth_sign','depth_dev',[0,-.2]),('bad_length','length_dev',[.2,0]),('bad_root_radius','root_radius_dev',[.2,-.1]),('bad_surface_requirement','Ra_floor',6.3)]:
             r=copy.deepcopy(R);r['keyways'][0][field]=testval
             rejected.append(must_reject(lambda:validate_passport(r),label))
-    report={'status':'local educational prototype, no release','manufacturing_release_allowed':False,'verified':result,'geometry':records,'volume_mm3':solid.Volume(),
+        bad=tmp/'masked_view_arrow.pdf'
+        with fitz.open(str(pdf)) as doc:
+            doc[0].draw_rect(fitz.Rect(*[v*U for v in (102,36,104,41)]),fill=(1,1,1),color=(1,1,1),overlay=True);doc.save(str(bad))
+        rejected.append(must_reject(lambda:check_pdf(bad,solid),'masked_view_arrow'))
+        from pdf_glyph_collision_screen import review
+        glyphs=review(pdf);assert glyphs['state']=='NO_SELECTED_INK_OVERLAP',glyphs
+        repeat=tmp/'repeat.pdf';render(step,repeat);assert repeat.read_bytes()==pdf.read_bytes(),'exact PDF repeat'
+    report={'glyph_screen':glyphs,'exact_pdf_repeat':True,'status':'local educational prototype, no release','manufacturing_release_allowed':False,'verified':result,'geometry':records,'volume_mm3':solid.Volume(),
             'mass_estimate_kg':solid.Volume()*7.85e-6,'mutation_rejections':rejected,'volume_delta_mm3':deltas,
             'sha256':{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in (step,pdf,ROOT/'requirements.json')}}
     (ROOT/'report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n');print(json.dumps(report,ensure_ascii=False,indent=2))

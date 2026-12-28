@@ -85,7 +85,7 @@ def draw(path,g,req,mutation=''):
            'Материал, допуски и Ra не назначены.',
            'Учебный лист. Для изготовления не выпускать.']
     for i,n in enumerate(notes):s.text(254,117+10*i,n,3.55,False)
-    form1(s,designation=ID,name=NAME,material='Не задан',scale='2:1',page_format='А3',revision='')
+    form1(s,designation=ID,name=NAME,material='Не задан',scale='2:1',page_format='А3',revision='',auxiliary_start_override=78 if mutation=='old_aux_overlap' else None)
     s.finish()
 
 def audit(path,g,req):
@@ -94,7 +94,7 @@ def audit(path,g,req):
         if len(d)!=1:raise ValueError('CONE_PDF_PAGES')
         p=d[0]
         if abs(p.rect.width/U-420)>.05 or abs(p.rect.height/U-297)>.05:raise ValueError('CONE_PDF_FORMAT')
-        verify_form1(p,designation=ID,name=NAME,material='Не задан',scale='2:1',page_format='А3',revision='')
+        verify_form1(p,designation=ID,name=NAME,material='Не задан',scale='2:1',page_format='А3',revision='',require_auxiliary=True)
         def txt(a,b,y):
             return ' '.join(p.get_textbox(fitz.Rect(a*U,(y-4.9)*U,b*U,(y+1.6)*U)).split())
         near=lambda a,b:max(abs(x-y) for x,y in zip(a,b))<.035

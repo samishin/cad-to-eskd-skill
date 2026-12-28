@@ -1,0 +1,290 @@
+{
+  "designation": "СПУРВ.0246",
+  "drawing_designation": "СПУРВ.0246 СБ",
+  "name": "Узел крышки (учебный)",
+  "status": "author_civilian_educational_geometry_not_manufacturing",
+  "profile": "lab_cover_fixture_ring_insert_three_fasteners_key_assembly",
+  "base": {
+    "r": 50,
+    "z": [
+      0,
+      18
+    ],
+    "central_blind_well_r": 16,
+    "well_floor_z": 8,
+    "ring_recess_r": [
+      20,
+      31
+    ],
+    "ring_recess_z": [
+      14,
+      18
+    ],
+    "key_recess_xyz": [
+      [
+        -3.2,
+        3.2
+      ],
+      [
+        34.8,
+        43.2
+      ],
+      [
+        15,
+        18
+      ]
+    ],
+    "pin_socket_r": 3.2,
+    "pin_socket_z": [
+      8,
+      18
+    ]
+  },
+  "cover": {
+    "r": 48,
+    "z": [
+      18,
+      26
+    ],
+    "through_bore_r": 16,
+    "ring_recess_r": [
+      20,
+      31
+    ],
+    "ring_recess_z": [
+      18,
+      20
+    ],
+    "key_recess_xyz": [
+      [
+        -3.2,
+        3.2
+      ],
+      [
+        34.8,
+        43.2
+      ],
+      [
+        18,
+        21
+      ]
+    ],
+    "pin_bore_r": 3.2
+  },
+  "ring": {
+    "inner_r": 20.2,
+    "outer_r": 30.8,
+    "z": [
+      14,
+      20
+    ]
+  },
+  "key": {
+    "xyz": [
+      [
+        -3,
+        3
+      ],
+      [
+        35,
+        43
+      ],
+      [
+        15,
+        21
+      ]
+    ]
+  },
+  "pin": {
+    "shank_r": 3,
+    "head_r": 5,
+    "shank_z": [
+      9,
+      26
+    ],
+    "head_z": [
+      26,
+      30
+    ],
+    "socket_bottom_axial_clearance": 1,
+    "radial_nominal_clearance": 0.2,
+    "centres": [
+      [
+        38.0,
+        0.0
+      ],
+      [
+        -18.999999999999993,
+        32.908965343808674
+      ],
+      [
+        -19.000000000000018,
+        -32.90896534380866
+      ]
+    ]
+  },
+  "parts": [
+    {
+      "position": 1,
+      "designation": "СПУРВ.0246.001",
+      "name": "Корпус",
+      "quantity": 1,
+      "occurrences": [
+        "P1_BASE"
+      ]
+    },
+    {
+      "position": 2,
+      "designation": "СПУРВ.0246.002",
+      "name": "Крышка",
+      "quantity": 1,
+      "occurrences": [
+        "P2_COVER"
+      ]
+    },
+    {
+      "position": 3,
+      "designation": "СПУРВ.0246.003",
+      "name": "Кольцо",
+      "quantity": 1,
+      "occurrences": [
+        "P3_RING"
+      ]
+    },
+    {
+      "position": 4,
+      "designation": "СПУРВ.0246.004",
+      "name": "Шпонка установочная",
+      "quantity": 1,
+      "occurrences": [
+        "P4_KEY"
+      ]
+    },
+    {
+      "position": 5,
+      "designation": "СПУРВ.0246.005",
+      "name": "Палец с головкой",
+      "quantity": 3,
+      "occurrences": [
+        "P5_PIN_A",
+        "P5_PIN_B",
+        "P5_PIN_C"
+      ]
+    }
+  ],
+  "nominal_contacts": [
+    {
+      "lower": "P1_BASE",
+      "upper": "P2_COVER",
+      "point": [
+        0,
+        46,
+        18
+      ]
+    },
+    {
+      "lower": "P1_BASE",
+      "upper": "P3_RING",
+      "point": [
+        25,
+        0,
+        14
+      ]
+    },
+    {
+      "lower": "P3_RING",
+      "upper": "P2_COVER",
+      "point": [
+        25,
+        0,
+        20
+      ]
+    },
+    {
+      "lower": "P1_BASE",
+      "upper": "P4_KEY",
+      "point": [
+        0,
+        39,
+        15
+      ]
+    },
+    {
+      "lower": "P4_KEY",
+      "upper": "P2_COVER",
+      "point": [
+        0,
+        39,
+        21
+      ]
+    },
+    {
+      "lower": "P2_COVER",
+      "upper": "P5_PIN_A",
+      "point": [
+        42.0,
+        0.0,
+        26
+      ]
+    },
+    {
+      "lower": "P2_COVER",
+      "upper": "P5_PIN_B",
+      "point": [
+        -14.999999999999993,
+        32.908965343808674,
+        26
+      ]
+    },
+    {
+      "lower": "P2_COVER",
+      "upper": "P5_PIN_C",
+      "point": [
+        -15.000000000000018,
+        -32.90896534380866,
+        26
+      ]
+    }
+  ],
+  "expected_pairs": 21,
+  "expected_occurrences": 7,
+  "expected_unique_definitions": 5,
+  "sections": {
+    "A-A": {
+      "axis": "Y",
+      "coord": 0,
+      "observer": -1,
+      "xdir": [
+        1,
+        0,
+        0
+      ],
+      "longitudinal_no_hatch": [
+        "P5_PIN_A"
+      ]
+    },
+    "B-B": {
+      "axis": "X",
+      "coord": 0,
+      "observer": 1,
+      "xdir": [
+        0,
+        1,
+        0
+      ],
+      "longitudinal_no_hatch": [
+        "P4_KEY"
+      ]
+    }
+  },
+  "manufacturing_release_allowed": false,
+  "analytical_volumes_mm3": {
+    "P1_BASE": 125153.08104051255,
+    "P2_COVER": 47013.6292685412,
+    "P3_RING": 10190.069931183856,
+    "P4_KEY": 288,
+    "P5_PIN_definition": 794.8229413582177
+  },
+  "revision": "01",
+  "source": "Авторский номинальный гражданский измерительный узел; нагрузки, удержание, материал и технология не заданы."
+}

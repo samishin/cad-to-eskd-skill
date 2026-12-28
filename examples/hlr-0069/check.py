@@ -1,6 +1,7 @@
 """Reopen STEP and saved PDF; fixed model addresses, not inferred fits or release."""
 from pathlib import Path
-import math,re,hashlib,json,tempfile
+import math,re,hashlib,json,tempfile,io
+from fontTools.ttLib import TTFont
 import cadquery as cq,fitz
 from geometry import ROOT,R,views,make_model
 from drawing import render,mass_contract,U
@@ -95,6 +96,42 @@ def check_pdf(path,s,geo):
             assert exact(a,b,thin),('vertical dimension',a,b);arrow_at(a,(0,-1));arrow_at(b,(0,1))
         for t,bend in [((486,67),(499,56)),((408.2,265.2),(395,279)),((515,266),(528,280)),((513,118),(526,112))]:
             assert exact(t,bend,thin),('chamfer/Ra/flat leader',t);arrow_at(t,(t[0]-bend[0],t[1]-bend[1]))
+        # Datum A: validate actual supporting contour, physical triangle base and stem to frame.
+        datum_support=((333, 130),(354.5, 130))
+        assert exact(*datum_support,thick),'datum A actual supporting plane contour'
+        datum_vertices=((347.97927405783634, 130), (352.02072594216366, 130), (350, 133.5))
+        datum_witnesses=[]
+        for vv in arrows:
+         pts=[]
+         for q in vv:
+          if not any(math.dist(q,v)<.01 for v in pts):pts.append(q)
+         if len(pts)==3 and all(any(math.dist(q,v)<.065 for v in pts) for q in datum_vertices):datum_witnesses.append(pts)
+        assert len(datum_witnesses)==1,'datum A base on plane and apex outward'
+        assert exact((350, 133.5),(350, 138),thin),'datum A apex-stem-frame connection'
+        datum_frame=(346.5, 138, 353.5, 145)
+        assert any(dr['type']=='s' and any(it[0]=='re' and max(abs(v/U-w) for v,w in zip(it[1],datum_frame))<.06 for it in dr['items']) for dr in p.get_drawings()),'datum A actual frame'
+        assert txt(datum_frame)=='А','datum A label/frame address'
+        # Mandatory App. A: h=3.5 mm actual glyph, triangle equilateral and 2h frame.
+        font_a=TTFont(io.BytesIO(p.parent.extract_font(next(x for x in p.get_fonts() if 'osifont-italic' in x[3])[0])[3]))
+        glyph_order_a=font_a.getGlyphOrder()
+        def physical_h_at(label,box):
+         found=[]
+         for z in p.get_texttrace():
+          t0=''.join(chr(c[0]) for c in z['chars']);rx,ry,rz,rw=(v/U for v in z['bbox'])
+          if t0==label and box[0]<(rx+rz)/2<box[2] and box[1]<(ry+rw)/2<box[3]:
+           heights=[(font_a['glyf'][glyph_order_a[c[1]]].yMax-font_a['glyf'][glyph_order_a[c[1]]].yMin)*z['size']/U/font_a['head'].unitsPerEm for c in z['chars'] if chr(c[0]).isalpha() or chr(c[0]).isdigit()]
+           found.append(heights)
+         assert len(found)==1 and found[0] and all(abs(v-3.5)<.055 for v in found[0]),('GDT/datum physical glyph h',label,found)
+        physical_h_at('А',datum_frame)
+        physical_h_at('0,05',(542, 83, 557, 90))
+        physical_h_at('А',(557, 83, 564, 90))
+        for a,b in [((535.7, 88.25),(541.3, 88.25)),((538.5, 84.75),(538.5, 88.25))]:
+         assert exact(a,b,thin),'perpendicularity physical symbol 1.6h by h'
+        # Raster witness interior of triangle, separated from plane and connecting line.
+        datum_pix=p.get_pixmap(matrix=fitz.Matrix(6,6),clip=fitz.Rect(*[v*U for v in (348,129.8,352,133.29999999999998)]),colorspace=fitz.csGRAY,alpha=False)
+        for q in [(349.4, 131.1),(350.6, 131.1)]:
+         ix,iy=(round(v*U*6)-o for v,o in zip(q,(datum_pix.x,datum_pix.y)))
+         assert datum_pix.samples_mv[iy*datum_pix.stride+ix]<80,'datum A triangle ink masked'
         centers=[check_cross(p,xy) for xy in [(153,155),(83,155),(153,79),(201,223)]]
         assert all(check_raster_cross(p,v['center_mm']) for v in centers)
         # Reconstruct each actual STEP HLR independently from drawing coordinates.
@@ -141,8 +178,11 @@ def main():
         for label in ('flat_shift','boss_chamfer','bore_depth','bore_chamfer','third_mount_shift','counterbore_wrong_mount','counterbore_reverse'):
             p=tmp/(label+'.step');m=make_model(p,label);volume_deltas[label]=m.Volume()-s.Volume()
             neg.append(reject(lambda:check_model(p),label))
-        for label in ('small_image_labels','old_tt_header','tt_left','missing_tt_mm','wrong_A_projection','ref','depth_label','wrong_fit','wrong_ra','wrong_table','reverse_cut_arrow','wrong_hole_address','general_unscaled','bracket_oversized','general_wrong_value'):
-            p=tmp/(label+'.pdf');render(step,p,label);neg.append(reject(lambda:check_pdf(p,s,g),label))
+        for label in ('small_image_labels','old_tt_header','tt_left','missing_tt_mm','wrong_A_projection','ref','depth_label','wrong_fit','wrong_ra','wrong_table','reverse_cut_arrow','wrong_hole_address','general_unscaled','bracket_oversized','general_wrong_value','datum_tip','datum_displaced','datum_stem_gap','datum_label','datum_old_scale','datum_old_frame','gdt_old_symbol','gdt_old_font'):
+            p=tmp/(label+'.pdf');render(step,p,label)
+            if label in ('datum_tip','datum_displaced','datum_stem_gap'):
+                with fitz.open(str(p)) as a,fitz.open(str(pdf)) as b:assert a[0].get_text()==b[0].get_text(),'datum negative changes text'
+            neg.append(reject(lambda:check_pdf(p,s,g),label))
         q=tmp/'masked.pdf'
         with fitz.open(str(pdf)) as d:
             d[0].draw_rect(fitz.Rect(*[v*U for v in (190,212,212,234)]),color=(1,1,1),fill=(1,1,1),overlay=True);d.save(str(q))

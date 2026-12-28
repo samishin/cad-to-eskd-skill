@@ -1,0 +1,50 @@
+{
+  "step_sha256": "aed58118d8966d902c2e7e91269b2a244fa371abd5a41627d8fddc6edf4c3ad5",
+  "requirements_sha256": "1c947ccd080166e816c92d57e211ac89fedb3da082ada269e94051e4ee29bc35",
+  "independent_splitter": true,
+  "cuts": [
+    {
+      "x_center": 21,
+      "split_valid": true,
+      "solid_volume_mm3": 168836.48516355673,
+      "partition_volume_mm3": 168836.4590765226,
+      "normal_dot": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          -1.0,
+          -1.0
+        ]
+      ],
+      "witnesses": {
+        "outside": 209,
+        "negative_side_material": 94,
+        "positive_side_material": 113
+      }
+    },
+    {
+      "x_center": 63,
+      "split_valid": true,
+      "solid_volume_mm3": 168836.48516355673,
+      "partition_volume_mm3": 168836.467616865,
+      "normal_dot": [
+        [
+          1.0000000000000002,
+          1.0000000000000002
+        ],
+        [
+          -1.0000000000000002,
+          -1.0000000000000002
+        ]
+      ],
+      "witnesses": {
+        "outside": 210,
+        "negative_side_material": 123,
+        "positive_side_material": 86
+      }
+    }
+  ],
+  "manufacturing_release_allowed": false
+}

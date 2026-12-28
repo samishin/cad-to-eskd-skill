@@ -1,0 +1,129 @@
+{
+  "id": "0052",
+  "source_step_sha256": "9c239dd6b79e1b9186a1f110d9c110e328c059c7b68564e787ac8b9f9a87d9f3",
+  "source_requirements_sha256": "68e8a09c7ca17f30db75095ceb480342985f380b18556734f275397fc80ca75c",
+  "new_pdf_sha256": "0fe2f468ae5f46dab4e1dd65dce4188f8a32e5392688befd6ea668787cfdebce",
+  "old_pdf_sha256": "a94c5d716fb87cd444add2f248ca52cbed10ed0d23d165e8b93b15425c7b7d72",
+  "geometry": {
+    "features": [
+      {
+        "id": "1",
+        "x": 22,
+        "y": 27,
+        "face": "верх",
+        "d": 9,
+        "seat": 2,
+        "length": 3,
+        "shoulder_z": 10,
+        "cone_end_z": 7,
+        "probes": [
+          [
+            11.0,
+            12
+          ],
+          [
+            8.5,
+            6.5
+          ],
+          [
+            3.5,
+            4
+          ]
+        ]
+      },
+      {
+        "id": "2",
+        "x": 58,
+        "y": 27,
+        "face": "низ",
+        "d": 10,
+        "seat": 3,
+        "length": 4,
+        "shoulder_z": 3,
+        "cone_end_z": 7,
+        "probes": [
+          [
+            1.5,
+            12
+          ],
+          [
+            5.0,
+            7.0
+          ],
+          [
+            9.5,
+            4
+          ]
+        ]
+      }
+    ],
+    "volume": 50855.89610126,
+    "bbox": [
+      0.0,
+      0.0,
+      0.0,
+      80.0,
+      54.0,
+      12.0
+    ]
+  },
+  "profile_evidence": {
+    "pdf_sha256": "0fe2f468ae5f46dab4e1dd65dce4188f8a32e5392688befd6ea668787cfdebce",
+    "manufacturing_release_allowed": false,
+    "cone_addresses": [
+      {
+        "id": "1",
+        "x": 22,
+        "y": 27,
+        "face": "верх",
+        "d": 9,
+        "seat": 2,
+        "length": 3,
+        "shoulder_z": 10,
+        "cone_end_z": 7,
+        "probes": [
+          [
+            11.0,
+            12
+          ],
+          [
+            8.5,
+            6.5
+          ],
+          [
+            3.5,
+            4
+          ]
+        ]
+      },
+      {
+        "id": "2",
+        "x": 58,
+        "y": 27,
+        "face": "низ",
+        "d": 10,
+        "seat": 3,
+        "length": 4,
+        "shoulder_z": 3,
+        "cone_end_z": 7,
+        "probes": [
+          [
+            1.5,
+            12
+          ],
+          [
+            5.0,
+            7.0
+          ],
+          [
+            9.5,
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  "negative_suite": "6 controlled negatives rejected",
+  "byte_exact_pdf_replay": true,
+  "manufacturing_release_allowed": false
+}

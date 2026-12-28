@@ -1,4 +1,14 @@
 {
+  "glyph_screen": {
+    "pdf_sha256": "c74acc86d32a7d85a082b33cca8ee38fe6f838c4c7b79082e58d55767bebda96",
+    "scope": "source-separated flat vector page; candidate intersections require contextual review",
+    "state": "NO_SELECTED_INK_OVERLAP",
+    "dpi": 600,
+    "all_text_runs": 85,
+    "findings": [],
+    "manufacturing_release_allowed": false
+  },
+  "exact_pdf_repeat": true,
   "status": "local educational prototype, no release",
   "manufacturing_release_allowed": false,
   "verified": {
@@ -104,6 +114,86 @@
       173
     ],
     "dimension_strokes_bound": 6,
+    "view_arrows_fig14": [
+      {
+        "tip_mm": [
+          103,
+          49
+        ],
+        "head_mm": 5.500028143988722,
+        "free_shaft_mm": 7.500059000651042,
+        "angle_deg": 17.49978139037514,
+        "raster_stations": 22
+      },
+      {
+        "tip_mm": [
+          363.53941758570716,
+          220.11226458128715
+        ],
+        "head_mm": 5.4999519536375505,
+        "free_shaft_mm": 9.500054722360794,
+        "angle_deg": 17.49988892881295,
+        "raster_stations": 26
+      }
+    ],
+    "axis_symbol_graphic": {
+      "height_mm": 3.5,
+      "apex_angle_deg": 60,
+      "frame_height_mm": 7,
+      "base_mm": [
+        [
+          42.97927405783631,
+          52
+        ],
+        [
+          47.02072594216369,
+          52
+        ]
+      ],
+      "vertex_mm": [
+        45,
+        48.5
+      ],
+      "diameter_line_mm": [
+        [
+          45,
+          52
+        ],
+        [
+          45,
+          112
+        ]
+      ],
+      "scope": "graphic only; functional authority not inferred"
+    },
+    "app_a": {
+      "dimension_numeric_glyphs": 33,
+      "dimension_font_h_range_mm": [
+        3.5000000592424634,
+        3.5115894634121405
+      ],
+      "datum_font_h_mm": 3.5000000592424634,
+      "symbols": [
+        {
+          "symbol": "runout",
+          "frame_height_mm": 7,
+          "symbol_extent_mm": 5.6,
+          "font_h_range_mm": [
+            3.5000000592424634,
+            3.5115894634121405
+          ]
+        },
+        {
+          "symbol": "perp",
+          "frame_height_mm": 7,
+          "symbol_extent_mm": 5.6,
+          "font_h_range_mm": [
+            3.5000000592424634,
+            3.5000000592424634
+          ]
+        }
+      ]
+    },
     "mass_kg_calculated": 0.517026672
   },
   "geometry": [
@@ -191,11 +281,11 @@
     ],
     [
       "swap_width",
-      "10N9: ambiguous or missing addressed nominal"
+      "('dimension token count', '8N9', 2)"
     ],
     [
       "angle",
-      "['67°±0,5°']"
+      "('dimension token count', '67°±0,5°', 0)"
     ],
     [
       "duplicate",
@@ -234,6 +324,50 @@
       "roughness parameter text"
     ],
     [
+      "old_view_arrow",
+      "('aux view arrow ГОСТ 2.305-2008 fig14', (103, 49), 2.7000267876519146, 10.30006035698785, 23.02804625680344)"
+    ],
+    [
+      "reverse_view_arrow",
+      "('aux view arrow base/direction', (103, 49))"
+    ],
+    [
+      "short_view_stem",
+      "('aux view arrow ГОСТ 2.305-2008 fig14', (103, 49), 5.500028143988722, 2.5001488579644047, 17.49978139037514)"
+    ],
+    [
+      "old_axis_triangle",
+      "axis symbol triangle base inverted or disconnected"
+    ],
+    [
+      "axis_off_dimension",
+      "axis symbol triangle base inverted or disconnected"
+    ],
+    [
+      "old_shoulder_corner",
+      "perpendicularity arrow address on shoulder interior"
+    ],
+    [
+      "old_triangle_size",
+      "axis symbol triangle base inverted or disconnected"
+    ],
+    [
+      "old_fcf_symbol",
+      "('App.A frame or symbol', (205.7, 129.3), (211.3, 123.7))"
+    ],
+    [
+      "old_fcf_font",
+      "('actual font h', [3.3000003606106874, 3.3000003606106874, 3.3109275141226435])"
+    ],
+    [
+      "short_fcf_frame",
+      "('App.A frame or symbol', (234, 123), (234, 130))"
+    ],
+    [
+      "wrong_angle_font",
+      "('actual font h', [3.6000000325859416, 3.6000000325859416, 3.6000000325859416, 3.6000000325859416])"
+    ],
+    [
       "masked_section",
       "raster contour occluded"
     ],
@@ -268,6 +402,10 @@
     [
       "bad_surface_requirement",
       "profile is not revision-identical; route to manual review"
+    ],
+    [
+      "masked_view_arrow",
+      "('aux view arrow masked', (103, 49))"
     ]
   ],
   "volume_delta_mm3": {
@@ -280,7 +418,7 @@
   },
   "sha256": {
     "SPURV-0061.step": "b34778e2ca37ee9e9df9dc84d4ce02147bb48ea9e61a9acf0421102f44a80876",
-    "SPURV-0061.pdf": "d7b9cd57b080a3ea700438e617afc327903c6627352b4d151ac1ec0435dde215",
+    "SPURV-0061.pdf": "c74acc86d32a7d85a082b33cca8ee38fe6f838c4c7b79082e58d55767bebda96",
     "requirements.json": "2b00808020b46b121a38c97ab8ec3afede204fbf8a3b2d93cd11bcd60c7d43bf"
   }
 }

@@ -1,0 +1,130 @@
+{
+  "pdf_sha256": "d67a75e0067aee90e35afac8a16c7ea09a63c91e48499a20064a91dc17ff415f",
+  "old_pdf_sha256": "c7f60a86dca1f44835c3e278df485b2ee6a1abada12a3c909f2bdea283550185",
+  "same_text": true,
+  "raster_delta_px": 1905,
+  "only_address_boxes": true,
+  "actual_datum_records": [
+    {
+      "pdf_sha256": "d67a75e0067aee90e35afac8a16c7ea09a63c91e48499a20064a91dc17ff415f",
+      "kind": "full_plane",
+      "label": "А",
+      "base_center": [
+        390,
+        130
+      ],
+      "frame": [
+        386.5,
+        139,
+        393.5,
+        146
+      ],
+      "stem_end": [
+        390,
+        139
+      ],
+      "support": [
+        [
+          350,
+          130
+        ],
+        [
+          430,
+          130
+        ]
+      ],
+      "support_width": 0.6,
+      "thin_width": 0.3,
+      "triangle_height_mm": 3.5,
+      "triangle_apex_angle_deg": 60,
+      "frame_height_mm": 7
+    },
+    {
+      "pdf_sha256": "d67a75e0067aee90e35afac8a16c7ea09a63c91e48499a20064a91dc17ff415f",
+      "kind": "axis_extension",
+      "label": "Б",
+      "base_center": [
+        517,
+        152
+      ],
+      "frame": [
+        528,
+        148.5,
+        535,
+        155.5
+      ],
+      "stem_end": [
+        528,
+        152
+      ],
+      "dimension": [
+        [
+          430,
+          152
+        ],
+        [
+          510,
+          152
+        ]
+      ],
+      "thin_width": 0.3,
+      "triangle_height_mm": 3.5,
+      "triangle_apex_angle_deg": 60,
+      "frame_height_mm": 7
+    }
+  ],
+  "actual_datum_results": [
+    {
+      "status": "addressed_triangle_witness_passed",
+      "kind": "full_plane",
+      "label": "А",
+      "base": [
+        [
+          387.97937588161886,
+          130.00003221299912
+        ],
+        [
+          392.02077433268227,
+          130.00003221299912
+        ]
+      ],
+      "apex": [
+        390.00005357530375,
+        133.50029229058157
+      ],
+      "height_mm": 3.50026007764868,
+      "width_mm": 4.041398451063401,
+      "apex_angle_deg": 59.99565706355939,
+      "frame_height_mm": 7,
+      "size_gate": "selected supplied values only",
+      "manufacturing_release_allowed": false
+    },
+    {
+      "status": "addressed_triangle_witness_passed",
+      "kind": "axis_extension",
+      "label": "Б",
+      "base": [
+        [
+          517.0000535753038,
+          149.97960510253904
+        ],
+        [
+          517.0000535753038,
+          154.0210035536024
+        ]
+      ],
+      "apex": [
+        520.4999691433376,
+        152.00032585991752
+      ],
+      "height_mm": 3.499915568100004,
+      "width_mm": 4.0413984510633725,
+      "apex_angle_deg": 60.00054096922408,
+      "frame_height_mm": 7.0,
+      "size_gate": "selected supplied values only",
+      "manufacturing_release_allowed": false
+    }
+  ],
+  "report_sha256": "18f58bdbdd3e75ec2989fce340d07e43c2cea14cf2596c2acffdadb48752e681",
+  "negative_count": 51
+}

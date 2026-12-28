@@ -10,7 +10,7 @@ from pdf_page_geometry import check_page_geometry, PageGeometryError
 
 FORMATS = {"А0":(841,1189), "А1":(594,841), "А2":(420,594), "А3":(297,420), "А4":(210,297)}
 
-def form1(s, *, designation, name, material, scale, page_format, revision="02", auxiliary=True, mass_display="", organization="", blank_organization=False, name_size=None):
+def form1(s, *, designation, name, material, scale, page_format, revision="02", auxiliary=True, mass_display="", organization="", blank_organization=False, name_size=None, auxiliary_start_override=None):
     """Форма 1, приложение Б ГОСТ Р 2.104-2023. Подписи не подставляются."""
     x,y=s.w-190,s.h-60
     def line(x0,y0,x1,y1,w=.24):
@@ -59,8 +59,12 @@ def form1(s, *, designation, name, material, scale, page_format, revision="02", 
         text(160,49.5,organization,2.8)
     text(167,58.4,"Формат "+page_format,2.4)
     if auxiliary:
-        # Дополнительные графы располагаются слева от рамки.
-        for start,rows in ((78,[(60,"Перв. примен."),(60,"Справ. №")]),
+        # ГОСТ Р 2.104-2023 прил. Б, форма 1: от нижней рамки до
+        # верхней границы графы 25 — 287 мм. Миграция A3 ограничена
+        # этими форматами; точные исторические A0/A1/A2/A4 не перегенерируются
+        # без самостоятельного адресного аудита.
+        upper_start=(s.h-292 if page_format=="А3" else 78) if auxiliary_start_override is None else auxiliary_start_override
+        for start,rows in ((upper_start,[(60,"Перв. примен."),(60,"Справ. №")]),
                            (s.h-150,[(35,"Подп. и дата"),(25,"Инв. № дубл."),(25,"Взам. инв. №"),
                                       (35,"Подп. и дата"),(25,"Инв. № подл.")])):
             top=start
@@ -73,7 +77,74 @@ def form1(s, *, designation, name, material, scale, page_format, revision="02", 
         s.rect(20,5,90,19,.48)
 
 
-def verify_form1(page, *, page_format, designation, name, scale, material=None, revision=None, mass_contract=None, blank_organization=False, organization=""):
+def verify_a3_auxiliary(page, *, required=False):
+    """Физическое наличие и взаимное расположение граф 19–25 на листах А3.
+    Отсутствие блока не выдается как нормативно допустимое: проверяем наличие
+    только в профилях, где это явно задано. В остальных — диагностируем только
+    реально присутствующие блоки, не создавая ложный выпуск КД.
+    """
+    import fitz
+    from collections import Counter
+    width,height=(round(page.rect.width/U,3),round(page.rect.height/U,3))
+    if sorted((width,height))!=[297.0,420.0]:
+        raise ValueError("PDF_FORM1_AUX_SCOPE: нужен физический лист А3.")
+    rows=[]
+    for start,spec in ((height-292,((60,"Перв. примен."),(60,"Справ. №"))),
+                      (height-150,((35,"Подп. и дата"),(25,"Инв. № дубл."),(25,"Взам. инв. №"),(35,"Подп. и дата"),(25,"Инв. № подл.")))):
+        y=start
+        for h,name in spec:rows.append((y,y+h,name));y+=h
+    cells=[];lines=[];left_labels=[]
+    for path in page.get_drawings():
+        if path.get("type")!="s" or path.get("color")!=(0.,0.,0.):continue
+        w=(path.get("width") or 0)/U
+        for it in path["items"]:
+            if it[0]=="re":
+                a,b,c,d=(v/U for v in it[1])
+                if abs(a-8)<.06 and abs(c-20)<.06:
+                    cells.append((round(b,2),round(d,2),w))
+            elif it[0]=="l":
+                a,b=(tuple(v/U for v in q) for q in it[1:])
+                if all(7.95<=q[0]<=20.05 for q in (a,b)) and not all(abs(q[0]-20)<.05 for q in (a,b)):
+                    lines.append((a,b,w))
+    for tr in page.get_texttrace():
+        r=tuple(v/U for v in tr["bbox"])
+        if 8<(r[0]+r[2])/2<13:
+            left_labels.append(tr)
+    if not cells and not lines and not left_labels:
+        if required:raise ValueError("PDF_FORM1_AUX_ABSENT: для профиля требуются графы 19–25.")
+        return {"state":"absent_not_assessed"}
+    if Counter((a,b) for a,b,w in cells)!=Counter((a,b) for a,b,t in rows):
+        raise ValueError("PDF_FORM1_AUX_GRID: графы 19–25 пересекаются, отсутствуют или смещены.")
+    if any(abs(w-.35)>.015 for a,b,w in cells):
+        raise ValueError("PDF_FORM1_AUX_WIDTH: контур вспомогательной графы.")
+    # Exact separate divider, and no competing line through the data block.
+    if len(lines)!=7 or any(not any((abs(a[0]-13)<.06 and abs(b[0]-13)<.06 and abs(min(a[1],b[1])-y)<.06 and abs(max(a[1],b[1])-z)<.06 and abs(w-.24)<.015) for a,b,w in lines) for y,z,_ in rows):
+        raise ValueError("PDF_FORM1_AUX_DIVIDER: посторонняя или неверная линия графы.")
+    if len(left_labels)!=7:raise ValueError("PDF_FORM1_AUX_TEXT: число фактических надписей граф.")
+    # Small clipped raster isolates the auxiliary-cell glyphs from the frame.
+    for y,z,label in rows:
+        t=[r for r in left_labels if y<((r["bbox"][1]+r["bbox"][3])/2/U)<z]
+        if len(t)!=1:raise ValueError("PDF_FORM1_AUX_TEXT: надпись не в своей графе.")
+        q=t[0];b=tuple(v/U for v in q["bbox"])
+        if "".join(chr(c[0]) for c in q["chars"])!=label or q["dir"]!=(0.,-1.) or not (8.2<b[0]<b[2]<12.9 and y+.2<b[1]<b[3]<z-.2) or abs((b[1]+b[3])/2-(y+z)/2)>.15:
+            raise ValueError("PDF_FORM1_AUX_TEXT: неверный адрес/надпись/ориентация графы.")
+        for c in q["chars"]:
+            if chr(c[0]).isspace():continue
+            rr=fitz.Rect(c[3]);px=page.get_pixmap(matrix=fitz.Matrix(5,5),clip=rr,colorspace=fitz.csGRAY,alpha=False)
+            if sum(v<150 for v in px.samples)<2:raise ValueError("PDF_FORM1_AUX_INK: графическая надпись скрыта.")
+        # Actual rendered rectangle and divider sampled away from endpoints.
+        for a,b in (((8,y),(20,y)),((8,z),(20,z)),((8,y),(8,z)),((20,y),(20,z)),((13,y),(13,z))):
+            aa,bb=a,b
+            rr=fitz.Rect(*[v*U for v in (min(a[0],b[0])-.5,min(a[1],b[1])-.5,max(a[0],b[0])+.5,max(a[1],b[1])+.5)])
+            pix=page.get_pixmap(matrix=fitz.Matrix(4,4),clip=rr,colorspace=fitz.csGRAY,alpha=False)
+            for k in (1,2,3,4,5,6,7,8,9):
+                f=k/10;x=round((aa[0]+(bb[0]-aa[0])*f)*U*4)-pix.x;yy=round((aa[1]+(bb[1]-aa[1])*f)*U*4)-pix.y
+                if not any(pix.samples_mv[(yy+j)*pix.stride+x+i]<160 for i in (-1,0,1) for j in (-1,0,1)):
+                    raise ValueError("PDF_FORM1_AUX_INK: линия вспомогательной графы скрыта.")
+    return {"state":"addressed_auxiliary_blocks","upper_start_mm":rows[0][0],"lower_start_mm":rows[2][0],"separation_mm":rows[2][0]-rows[1][1],"cells_checked":7,"manufacturing_release_allowed":False}
+
+
+def verify_form1(page, *, page_format, designation, name, scale, material=None, revision=None, mass_contract=None, blank_organization=False, organization="", require_auxiliary=False):
     """Проверка типового рамочного листа, не состав/подписание всей КД."""
     mass = (check_mass(mass_contract, designation=designation, revision=revision)
             if mass_contract is not None else None)
@@ -114,6 +185,11 @@ def verify_form1(page, *, page_format, designation, name, scale, material=None, 
         raise ValueError("PDF_FORM1_FIELD9: лишняя вертикаль в графе 9.")
     if not all(has((x+a,y+b),(x+c,y+d)) for (a,b),(c,d) in checks):
         raise ValueError("PDF_FORM1_GRID: нарушена размерная сетка основной надписи 185×55.")
+
+    if page_format=="А3":
+        verify_a3_auxiliary(page,required=require_auxiliary)
+    elif require_auxiliary:
+        raise ValueError("PDF_FORM1_AUX_SCOPE: обязательный расширенный контроль пока только А3.")
 
     # Извлечение слов само по себе пропускает белую маску поверх текста.
     # Читаем слова внутри каждой графы и проверяем, что их области не пусты в растре.

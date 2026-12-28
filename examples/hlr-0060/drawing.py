@@ -60,7 +60,14 @@ def aux_edges(solid,ang,thread=False):
     return keep
 def arrow_from(s,a,b,w=.35):
     s.line(a,b,w);dx,dy=b[0]-a[0],b[1]-a[1];m=math.hypot(dx,dy);s.arrow(*b,dx/m,dy/m)
-def endview(s,solid):
+def view_arrow(s,tip,direction,length=12,mutation=None):
+    ux,uy=direction; head=2.7 if mutation=='old_view_arrow' else 5.5
+    half=.55 if mutation=='old_view_arrow' else head*math.tan(math.radians(17.5/2))
+    if mutation=='reverse_view_arrow':ux,uy=-ux,-uy
+    if mutation=='short_view_stem':length=8
+    tail=(tip[0]-length*ux,tip[1]-length*uy);base=(tip[0]-head*ux,tip[1]-head*uy)
+    s.line(tail,tip,.22);s.poly([tip,(base[0]-half*uy,base[1]+half*ux),(base[0]+half*uy,base[1]-half*ux)],fill=1)
+def endview(s,solid,mutation=None):
     projection_draw(s,end_edges(solid),lambda p:(EX+2*p[0],EY-2*p[1]))
     s.center((EX-76,EY),(EX+77,EY),anchors=[(EX,EY)]);s.center((EX,EY-76),(EX,EY+76),anchors=[(EX,EY)])
     # Angular cut locations from the +X index flat. For each cut the
@@ -81,7 +88,7 @@ def endview(s,solid):
             else:s.text(q[0]+3,q[1]-1,letter,7)
         # Additional normal view: incoming direction towards centre (normal to pad).
         p=(EX+94*dx,EY+94*dy);q=(EX+86*dx,EY+86*dy)
-        arrow_from(s,p,q);s.text(p[0]+5,p[1]+1,view,7)
+        view_arrow(s,q,(-dx,-dy),mutation=mutation);s.text(p[0]+5,p[1]+1,view,7)
     # Angular dimensions kept separate from trace arrows and identified by the index normal.
     for ang in (45,-45):
         start=min(0,ang);r=82
@@ -89,10 +96,10 @@ def endview(s,solid):
         p0=(EX+r,EY);p1=(EX+r/math.sqrt(2),EY+(-1 if ang>0 else 1)*r/math.sqrt(2))
         if ang>0:
             s.arrow(*p0,0,1);s.arrow(*p1,-.707,-.707)
-            s.text(EX+85,EY-30,"45°±0,25°",3.1)
+            s.text(EX+83,EY-39,"45°±0,25°",3.1 if mutation=="wrong_angle_font" else 3.5)
         else:
             s.arrow(*p0,0,-1);s.arrow(*p1,-.707,.707)
-            s.text(EX+85,EY+34,"45°±0,25°",3.1)
+            s.text(EX+83,EY+43,"45°±0,25°",3.1 if mutation=="wrong_angle_font" else 3.5)
     # Index plane distance relative to centre axis, no invented mounting coordinates.
     s.hd(EX,EX+64,207,EY+72,EY+2*math.sqrt(36**2-32**2),"32±0,10")
 
@@ -122,14 +129,14 @@ def draw_aux(s,solid,ang,ox,oy,label,thread=False,wrong_role=False,wrong_ra=Fals
         s.hd(X(0),X(28),oy-84,oy-70,oy,"28±0,05")
         s.rough(X(34),Y(16.583),"3,2" if not wrong_ra else "1,6")
     else:
-        s.leader((X(28)+5,oy+5),(X(28)+18,oy+24),(ox+114,oy+24),"⌀7 +0,10" if not wrong_role else "M8×1-6H")
+        s.leader((X(28)+5,oy+5),(ox+94,oy+24),(ox+119,oy+24),"⌀7 +0,10" if not wrong_role else "M8×1-6H")
         s.rough(X(34),Y(16.583),"3,2")
         # Same plane distance given in section B, and common pad extents separately in TT.
 def render(step,pdf,mutation=None):
     solid=cq.importers.importStep(str(step)).val()
     ea=section(solid,(0,0,0),tangent(A));eb=section(solid,(0,0,0),tangent(B))
     s=S(pdf);s.c.setTitle("СПУРВ.0060 - Втулка с площадками")
-    s.rect(20,5,589,415,.6);endview(s,solid)
+    s.rect(20,5,589,415,.6);endview(s,solid,mutation)
     section_draw(s,ea,cutA);section_draw(s,eb,cutB)
     for ox,cy,lab in ((AX,AY,"А-А"),(BX,BY,"Б-Б" if mutation!="sectionref" else "А-А")):
         s.text(ox+60,14,lab,7);s.center((ox-5,cy),(ox+125,cy))
@@ -143,8 +150,15 @@ def render(step,pdf,mutation=None):
     s.vd(212,Y(10),Y(-10),X(1),X(1),"⌀20H7",bound_dev(.021,0,True,mutation))
     s.vd(355,Y(14),Y(-14),X(59),X(59),"⌀28±0,10")
     s.vd(368,Y(24),Y(-24),X(55),X(55),"⌀48h6",bound_dev(0,-.016,True,mutation))
-    s.datum(368,Y(24),"А")
-    s.leader((X(42),Y(30)),(325,55),(357,55),"⌀60±0,10")
+    # Graphic-only correction of existing A on diameter line; functional authority unresolved.
+    ay=Y(24);ax=368+(5 if mutation=='axis_off_dimension' else 0)
+    if mutation=='old_axis_triangle':s.datum(ax,ay,"А")
+    else:
+        h=3.1 if mutation=='old_triangle_size' else 3.5
+        half=1.7 if mutation=='old_triangle_size' else h*math.tan(math.pi/6)
+        s.poly([(ax-half,ay),(ax+half,ay),(ax,ay-h)],fill=1)
+        s.line((ax,ay-h),(ax,ay-8),.22);s.rect(ax-3.5,ay-15,ax+3.5,ay-8,.24);s.text(ax,ay-9.75,"А",3.5)
+    s.leader((X(42),Y(30)),(320,55),(340,55),"⌀60±0,10")
     # Thread convention opening: cylinder minor line is actual, major lines thin.
     for sign in (-1,1):
         x=X(28+sign*4)
@@ -157,16 +171,23 @@ def render(step,pdf,mutation=None):
     s.leader((X(.5),Y(35.5)),(231,46),(247,46),"1×45°")
     s.leader((X(11.5),Y(35.5)),(257,45),(274,45),"1×45°")
     s.leader((X(.5),Y(-10.5)),(232,137),(252,137),"1×45°")
-    s.leader((X(59.5),Y(-23.5)),(325,184),(345,184),"1×45°")
-    s.leader((X(59.5),Y(14.5)),(332,105),(309,105),"1×45°")
+    s.leader((X(59.5),Y(-23.5)),(341,184),(322,184),"1×45°")
+    s.leader((X(59.5),Y(14.5)),(341,105),(322,105),"1×45°")
     s.rough(X(8),Y(-10),"1,6")
-    s.rough(X(53),Y(24),"0,8")
+    s.rough(X(50),Y(24),"0,8")
     # Face perpendicularity to datum A, clear placement.
-    s.frame(230,204,"0,05",(X(0),Y(-31)),(219,207.5),kind="perp")
+    s.frame(230,204,"0,05",(X(0),Y(-31)),(219,207.5),kind="perp",mutation=mutation)
     XB=lambda z:BX+2*z;YB=lambda u:BY-2*u
     # Smooth blind bore: the separate depth ends at the conical shoulder.
     s.center((XB(28),YB(31)),(XB(28),YB(26)));s.center((XB(28),YB(14)),(XB(28),YB(12)))
-    s.vd(XB(28)+2,YB(25),YB(15),XB(28)+7.5,XB(28)+7,"10±0,10" if mutation!="depth" else "11±0,10")
+    
+    d_x=XB(28)+2
+    s.line((XB(28)+7.5,YB(25)),(d_x-2,YB(25)),.22)
+    s.line((XB(28)+7,YB(15)),(d_x-2,YB(15)),.22)
+    s.line((d_x,YB(25)),(d_x,YB(15)),.22);s.arrow(d_x,YB(25),0,-1);s.arrow(d_x,YB(15),0,1)
+    s.line((d_x,YB(25)),(d_x,45),.22)
+    s.dtext(d_x-1.8,53,"10±0,10" if mutation!="depth" else "11±0,10",True)
+
     s.leader((XB(28)-7.6,YB(24.8)),(470,57),(451,57),"0,6×45°")
     # 25 from axis to each pad. The same number is referenced in the requirements for A.
     s.vd(564,YB(25),BY,XB(38),XB(60),"25±0,05")

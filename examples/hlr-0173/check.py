@@ -123,6 +123,8 @@ def check_pdf(path,s,g):
   for l,r,y in ((286,302,206),(774,782,207)):
    assert exact((l-5,y),(r+5,y),thin)
    arrow_at((l,y),(1,0));arrow_at((r,y),(-1,0))
+  assert exact((787,207),(816,207),thin),'short 4mm text dimension-line continuation'
+  for x in (774,782):assert exact((x,140),(x,209),thin),'short dimension extension line'
   for x,y0,y1 in ((675,84,94),(516,174,180)):
    arrow_at((x,y0),(0,1));arrow_at((x,y1),(0,-1))
   assert textclip(p,(594,39,634,46))=='⌀20±0,05','top seat callout address'
@@ -151,9 +153,45 @@ def check_pdf(path,s,g):
    assert exact(a0,tip,ll) and exact(tip,c0,ll),'general rough scale'
    if k==1.5:assert exact(c0,(x+24*k,y-7.8*k),ll) and textclip(p,(x+3,y-12,x+37,y-1))=='Ra6,3'
   assert textclip(p,(803,18,815,27))=='(' and textclip(p,(828,18,836,27))==')','general rough brackets'
+  # Datum A: validate actual supporting contour, physical triangle base and stem to frame.
+  datum_support=((94, 84),(178, 84))
+  assert exact(*datum_support,thick),'datum A actual supporting plane contour'
+  datum_vertices=((127.9792740578363, 84), (132.0207259421637, 84), (130, 80.5))
+  datum_witnesses=[]
+  for vv in arrows:
+   pts=[]
+   for q in vv:
+    if not any(math.dist(q,v)<.01 for v in pts):pts.append(q)
+   if len(pts)==3 and all(any(math.dist(q,v)<.065 for v in pts) for q in datum_vertices):datum_witnesses.append(pts)
+  assert len(datum_witnesses)==1,'datum A base on plane and apex outward'
+  assert exact((130, 80.5),(130, 76),thin),'datum A apex-stem-frame connection'
+  datum_frame=(126.5, 69, 133.5, 76)
+  assert any(dr['type']=='s' and any(it[0]=='re' and max(abs(v/U-w) for v,w in zip(it[1],datum_frame))<.06 for it in dr['items']) for dr in p.get_drawings()),'datum A actual frame'
+  assert textclip(p,datum_frame)=='А','datum A label/frame address'
+  # Mandatory App. A: h=3.5 mm actual glyph, triangle equilateral and 2h frame.
+  font_a=TTFont(io.BytesIO(d.extract_font(next(x for x in p.get_fonts() if 'osifont-italic' in x[3])[0])[3]))
+  glyph_order_a=font_a.getGlyphOrder()
+  def physical_h_at(label,box):
+   found=[]
+   for z in p.get_texttrace():
+    t0=''.join(chr(c[0]) for c in z['chars']);rx,ry,rz,rw=(v/U for v in z['bbox'])
+    if t0==label and box[0]<(rx+rz)/2<box[2] and box[1]<(ry+rw)/2<box[3]:
+     heights=[(font_a['glyf'][glyph_order_a[c[1]]].yMax-font_a['glyf'][glyph_order_a[c[1]]].yMin)*z['size']/U/font_a['head'].unitsPerEm for c in z['chars'] if chr(c[0]).isalpha() or chr(c[0]).isdigit()]
+     found.append(heights)
+   assert len(found)==1 and found[0] and all(abs(v-3.5)<.055 for v in found[0]),('GDT/datum physical glyph h',label,found)
+  physical_h_at('А',datum_frame)
+  physical_h_at('0,1',(802, 101, 817, 108))
+  physical_h_at('А',(817, 101, 824, 108))
+  for a,b in [((795.7, 106.25),(801.3, 106.25)),((798.5, 102.75),(798.5, 106.25))]:
+   assert exact(a,b,thin),'perpendicularity physical symbol 1.6h by h'
+  # Raster witness interior of triangle, separated from plane and connecting line.
+  datum_pix=p.get_pixmap(matrix=fitz.Matrix(6,6),clip=fitz.Rect(*[v*U for v in (128,80.7,132,84.2)]),colorspace=fitz.csGRAY,alpha=False)
+  for q in [(129.4, 82.9),(130.6, 82.9)]:
+   ix,iy=(round(v*U*6)-o for v,o in zip(q,(datum_pix.x,datum_pix.y)))
+   assert datum_pix.samples_mv[iy*datum_pix.stride+ix]<80,'datum A triangle ink masked'
   # Datum triangle and perpendicularity cell, directed to the second actual planar seat.
   assert textclip(p,(126,69,134,76))=='А'
-  for a0,b0 in (((795,101),(824,101)),((802,101),(802,108)),((817,101),(817,108)),((796.6,106.5),(800.5,106.5)),((798.55,102.3),(798.55,106.5))):
+  for a0,b0 in (((795,101),(824,101)),((802,101),(802,108)),((817,101),(817,108)),((795.7,106.25),(801.3,106.25)),((798.5,102.75),(798.5,106.25))):
    assert exact(a0,b0,all_lines) or (a0==(795,101) and any(dr['rect'].x0/U<795.1 and dr['rect'].x1/U>823.9 for dr in p.get_drawings())),'GDT vector'
   assert textclip(p,(802,101,817,108))=='0,1' and textclip(p,(817,101,824,108))=='А'
   assert exact((789,110),A((116,24)),thin);arrow_at(A((116,24)),(-7,22))
@@ -165,7 +203,7 @@ def check_pdf(path,s,g):
     rect=(cols[i]+.3,462+12*k,cols[i+1]-.3,474+12*k)
     assert textclip(p,rect)==re.sub(r'\s+','',txt),('table address',k,i)
     assert len(glyph_witness(p,pix,rect,txt))==1,('table raster text',k,i)
-  for rect,txt in (((82,41,98,48),'12±0,1'),((110,55,162,62),'42±0,1'),((120,198,236,205),'108±0,2'),((286,198,302,205),'8±0,1'),((70,427,206,434),'68±0,2'),((594,39,634,46),'⌀20±0,05'),((675,70,717,76),'5±0,1'),((570,187,635,194),'R18±0,1'),((730,342,790,349),'⌀10±0,1'),((516,181,542,188),'3±0,1')):
+  for rect,txt in (((82,41,98,48),'12±0,1'),((110,55,162,62),'42±0,1'),((120,198,236,205),'108±0,2'),((286,198,302,205),'8±0,1'),((70,427,206,434),'68±0,2'),((594,39,634,46),'⌀20±0,05'),((675,70,717,76),'5±0,1'),((570,187,635,194),'R18±0,1'),((730,342,790,349),'⌀10±0,1'),((516,181,542,188),'3±0,1'),((792,198,813,206),'4±0,1')):
    assert len(glyph_witness(p,pix,rect,txt))==1,('dimension raster',txt,rect)
   for i,t0 in enumerate(NOTES):
    y=448+9*i;sp=glyph_witness(p,pix,(589,y-6,836,y+.6));assert len(sp)==1 and ''.join(chr(c[0]) for c in sp[0]['chars']).strip()==t0.strip(),('note address',i)
@@ -196,8 +234,9 @@ def check_pdf(path,s,g):
   fontref=[f for f in p.get_fonts(full=True) if 'osifont-italic' in f[3]];assert len(fontref)==1
   font=TTFont(io.BytesIO(d.extract_font(fontref[0][0])[3]));upm=font['head'].unitsPerEm;order=font.getGlyphOrder()
   heights=[]
-  for x,y,t0 in ((59,355,'А'),(313,355,'А'),(148,254,'Б'),(148,426,'Б'),(264,254,'В'),(264,426,'В'),(432,64,'Г'),(326,118,'Г'),(666,31,'А–А'),(432,291,'Б–Б'),(642,291,'В–В')):
+  for x,y,t0 in ((59,362,'А'),(313,362,'А'),(148,254,'Б'),(148,426,'Б'),(264,254,'В'),(264,426,'В'),(432,64,'Г'),(326,118,'Г'),(666,31,'А–А'),(432,291,'Б–Б'),(642,291,'В–В')):
    sp=glyph_witness(p,pix,(x-12,y-10,x+12,y+3),t0);assert len(sp)==1,('section label',t0,x,y)
+   if t0=='А':assert abs(sp[0]['chars'][0][2][1]/U-y)<.065,'section А actual label baseline clear from arrow'
    for ch in sp[0]['chars']:
     if chr(ch[0]) not in 'АБВГ':continue
     gl=font['glyf'][order[ch[1]]];h=(gl.yMax-gl.yMin)*sp[0]['size']/upm/U;assert abs(h-7)<.1;heights.append(round(h,3))
@@ -228,9 +267,9 @@ def main():
    if label in ('top_pad_shift','channel_shift','mount_shift','shift'):
     delta=cq.importers.importStep(str(p)).val().Volume()-s.Volume();assert abs(delta)<1e-4; same_volume[label]=delta
    neg.append(reject(lambda:check_model(p),label))
-  for label in ('wrong_hatch','wrong_section_ref','small_label','reverse_cut','wrong_length','wrong_seat','wrong_axis_arc','wrong_radius','wrong_ra','small_general','wrong_gdt','wrong_address'):
+  for label in ('wrong_hatch','wrong_section_ref','small_label','reverse_cut','wrong_length','wrong_seat','wrong_axis_arc','wrong_radius','wrong_ra','small_general','wrong_gdt','wrong_address','datum_tip','datum_displaced','datum_stem_gap','datum_label','datum_old_scale','datum_old_frame','gdt_old_symbol','gdt_old_font','old_section_A_label','old_short_dim_text'):
    print('PDF',label,flush=True);p=t/(label+'.pdf');render(step,p,label)
-   if label=='wrong_seat':assert tokens(p)==tokens(pdf);same_words.append(label)
+   if label in ('wrong_seat','datum_tip','datum_displaced','datum_stem_gap','old_section_A_label','old_short_dim_text'):assert tokens(p)==tokens(pdf);same_words.append(label)
    neg.append(reject(lambda:check_pdf(p,s,g),label))
   for rect,label in (((146,198,200,205),'dimension masked'),((75,499,119,509),'coordinate cell masked'),((660,22,675,31),'section label masked'),((548,100,580,180),'contour masked')):
    p=t/(label+'.pdf')

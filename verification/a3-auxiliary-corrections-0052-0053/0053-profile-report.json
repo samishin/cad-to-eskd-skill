@@ -1,0 +1,158 @@
+{
+  "id": "0053",
+  "source_step_sha256": "e681e594474e33e369ad642dc2bc245ffafd25ba508b8f1eb59bee5d19e55cd5",
+  "source_requirements_sha256": "a5b7078cfa984af0fbd1ce566c20c43e8de664ffc60a73cff81ce3e46b128a32",
+  "new_pdf_sha256": "a4ba2e84fac65648c372e29dd9947a7f81db5dd59a26b7333bec13e22a19bfcd",
+  "old_pdf_sha256": "17230b54fbe684e6bb98399b6f5fb0504577a5214ce4b61c838a55619269f216",
+  "geometry": {
+    "section": [
+      [
+        0,
+        27
+      ],
+      [
+        8,
+        27
+      ],
+      [
+        8,
+        31
+      ],
+      [
+        42,
+        31
+      ],
+      [
+        42,
+        15
+      ],
+      [
+        36,
+        15
+      ],
+      [
+        36,
+        11
+      ],
+      [
+        23,
+        11
+      ],
+      [
+        23,
+        -11
+      ],
+      [
+        36,
+        -11
+      ],
+      [
+        36,
+        -15
+      ],
+      [
+        42,
+        -15
+      ],
+      [
+        42,
+        -31
+      ],
+      [
+        8,
+        -31
+      ],
+      [
+        8,
+        -27
+      ],
+      [
+        0,
+        -27
+      ],
+      [
+        0,
+        -17
+      ],
+      [
+        4,
+        -17
+      ],
+      [
+        4,
+        -14
+      ],
+      [
+        17,
+        -14
+      ],
+      [
+        17,
+        14
+      ],
+      [
+        4,
+        14
+      ],
+      [
+        4,
+        17
+      ],
+      [
+        0,
+        17
+      ]
+    ],
+    "cylinders": [
+      [
+        11.0,
+        23.0,
+        36.0
+      ],
+      [
+        14.0,
+        4.0,
+        17.0
+      ],
+      [
+        15.0,
+        36.0,
+        42.0
+      ],
+      [
+        17.0,
+        0.0,
+        4.0
+      ],
+      [
+        27.0,
+        0.0,
+        8.0
+      ],
+      [
+        31.0,
+        8.0,
+        42.0
+      ]
+    ],
+    "floors": [
+      17,
+      23
+    ],
+    "web_nominal": 6,
+    "web_worst_case": 5.7
+  },
+  "profile_evidence": {
+    "pdf_sha256": "a4ba2e84fac65648c372e29dd9947a7f81db5dd59a26b7333bec13e22a19bfcd",
+    "manufacturing_release_allowed": false,
+    "web_nominal": 6,
+    "web_worst_case": 5.7,
+    "floor_positions": [
+      17,
+      23
+    ]
+  },
+  "negative_suite": "PASS: valid addressed fixture and 11 negative cases.",
+  "byte_exact_pdf_replay": true,
+  "manufacturing_release_allowed": false
+}

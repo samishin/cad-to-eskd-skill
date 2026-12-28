@@ -85,14 +85,18 @@ class S(Base):
     def datum(self,x,y,t):
         self.poly([(x,y),(x-1.7,y-3.1),(x+1.7,y-3.1)],fill=1)
         self.line((x,y-3.1),(x,y-8),.22);self.rect(x-4,y-15,x+4,y-8,.24);self.text(x,y-9.5,t,3.5)
-    def frame(self,x,y,val,tip,bend,kind="runout"):
+    def frame(self,x,y,val,tip,bend,kind="runout",old_symbol=False,old_font=False):
         # Drawn symbols instead of relying on unsupported Unicode glyphs.
         self.rect(x,y,x+29,y+7,.24);self.line((x+7,y),(x+7,y+7));self.line((x+22,y),(x+22,y+7))
         if kind=="runout":
             self.line((x+1.6,y+5.4),(x+5.5,y+1.6),.25);self.arrow(x+5.5,y+1.6,.707,-.707)
         else:
-            self.line((x+1.6,y+5.5),(x+5.5,y+5.5),.25);self.line((x+3.55,y+1.3),(x+3.55,y+5.5),.25)
-        self.text(x+14.5,y+5.35,val,3.3);self.text(x+25.5,y+5.35,"А",3.3)
+            # ГОСТ Р 2.308-2023 прил. А: h=3,5, ширина основания 1,6h.
+            if old_symbol:self.line((x+1.6,y+5.5),(x+5.5,y+5.5),.25);self.line((x+3.55,y+1.3),(x+3.55,y+5.5),.25)
+            else:self.line((x+.7,y+5.25),(x+6.3,y+5.25),.25);self.line((x+3.5,y+1.75),(x+3.5,y+5.25),.25)
+        k=3.3 if old_font else 3.5
+        yy=y+5.35 if old_font else y+5.25
+        self.text(x+14.5,yy,val,k);self.text(x+25.5,yy,"А",k)
         p=(x+29,y+3.5) if tip[0]>x+29 else (x,y+3.5)
         self.line(p,bend,.22);self.line(bend,tip,.22)
         dx,dy=tip[0]-bend[0],tip[1]-bend[1];m=math.hypot(dx,dy);self.arrow(*tip,dx/m,dy/m)

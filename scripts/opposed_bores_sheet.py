@@ -74,7 +74,12 @@ def draw(path,g,req,mode=''):
         s.text((a+b)/2,y-1.6,t,3.8)
         for z,sy in ((a,s1),(b,s2)):
             s.line((z,sy),(z,y+(-2 if sy>y else 2)))
-    height_dim(s,65,189,262,255,'⌀62')
+    # Keep both arrows/diameter dimension/extension lines unchanged; move only
+    # the rotated number clear of the horizontal axis terminating near x259.
+    for y in (65,189):s.line((255,y),(260,y))
+    s.line((262,65),(262,189));s.arrow(262,65,0,-1);s.arrow(262,189,0,1)
+    s.c.saveState();s.c.translate(*s.p(260,127 if mode=='old_od_text' else 139));s.c.rotate(90)
+    s.c.setFont("Drawing",3.8*U);s.c.drawCentredString(0,0,'⌀62');s.c.restoreState()
     height_dim(s,73,181,164,171,'⌀54')
     for tag,x in [('I',XZ),('II',255)]:
         s.line((x,182 if tag=='I' else 190),(x,191 if tag=='I' else 198),.24)
@@ -94,7 +99,7 @@ def draw(path,g,req,mode=''):
         for a,b,t in zip(COL,COL[1:],row):s.text((a+b)/2,89+11*j,t,3.65)
     s.text(267,126,'Глубина входа от указанного торца.',3.45,False)
     for i,t in enumerate(review_notes(req)):s.text(30,222+7*i,t,3.6,False)
-    form1(s,designation=ID,name=NAME,material='Не задан',scale='2:1',page_format='А3',revision='')
+    form1(s,designation=ID,name=NAME,material='Не задан',scale='2:1',page_format='А3',revision='',auxiliary_start_override=78 if mode=='old_aux_overlap' else None)
     s.finish()
 
 def audit(path,g,req):
@@ -103,7 +108,7 @@ def audit(path,g,req):
         if len(d)!=1:raise ValueError('BORE_PDF_PAGES')
         p=d[0]
         if abs(p.rect.width/U-420)>.05 or abs(p.rect.height/U-297)>.05:raise ValueError('BORE_PDF_FORMAT')
-        verify_form1(p,designation=ID,name=NAME,material='Не задан',scale='2:1',page_format='А3',revision='')
+        verify_form1(p,designation=ID,name=NAME,material='Не задан',scale='2:1',page_format='А3',revision='',require_auxiliary=True)
         records=p.get_drawings()
         def near(a,b):return max(abs(c-e) for c,e in zip(a,b))<.035
         def xy(p):return (p.x/U,p.y/U)
@@ -146,6 +151,11 @@ def audit(path,g,req):
                         *[segment((sx,y),(x-2,y),.24) for y in (a,b)],
                         text in p.get_text().splitlines()]):
                 raise ValueError('BORE_PDF_OUTER')
+        # Actual glyph address: shifted along the same diameter dimension,
+        # outside the axis; the old text arrangement is rejected even with same words.
+        od=[r for r in p.get_texttrace() if ''.join(chr(c[0]) for c in r['chars'])=='⌀62']
+        if len(od)!=1 or od[0]['dir']!=(0.,-1.) or abs((od[0]['bbox'][1]+od[0]['bbox'][3])/2/U-139)>.12:
+            raise ValueError('BORE_PDF_OUTER_TEXT_ADDRESS')
         for target,elbow,label in ra(g,req):
             dx,dy=target[0]-elbow[0],target[1]-elbow[1]
             if not (all(segment(a,b,.24) for a,b in ra_lines(target,elbow))

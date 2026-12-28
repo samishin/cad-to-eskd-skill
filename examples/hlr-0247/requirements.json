@@ -1,0 +1,25 @@
+{
+  "schema":1,"designation":"СПУРВ.0247","drawing_designation":"СПУРВ.0247 СБ","name":"Рама контрольная","revision":"01",
+  "authority":"Авторское гражданское учебное задание: номинальная статическая рама и самостоятельно заданные учебные условные обозначения двух групп сварных швов; не конструкторский расчёт.",
+  "manufacturing_release_allowed":false,
+  "parts":[
+    {"position":1,"designation":"СПУРВ.0247.001","name":"Планка опорная","quantity":2,"occurrences":["P1_RAIL_NEAR","P1_RAIL_FAR"]},
+    {"position":2,"designation":"СПУРВ.0247.002","name":"Поперечина","quantity":2,"occurrences":["P2_CROSS_LEFT","P2_CROSS_RIGHT"]}
+  ],
+  "rail":{"size":[180,100,6],"local_holes":[[15,50],[165,50]],"hole_d":8,"positions_y":[0,160]},
+  "crossbar":{"size":[6,260,34],"local_holes_yz":[[50,19],[210,19]],"hole_d":10,"positions_x":[42,132],"bottom_z":6},
+  "author_training_weld_conditions":{
+    "material_basis":"Стальные листовые детали для учебного условного обозначения; марка, свойства и сортамент не подтверждены.",
+    "standard":"ГОСТ 5264-80","type":"Т1","leg_mm":6,"no_bead_in_STEP":true,"manufacturing_approval":false,
+    "groups":[
+      {"number":1,"kind":"continuous","leg_mm":6,"identical_joint_count":2,"technical_requirements":"continuous; open; one-sided; no other edges","face_direction":[-1,0,1],"joints":[
+        {"id":"W1a","rail":"P1_RAIL_NEAR","crossbar":"P2_CROSS_LEFT","x":42,"z":6,"intervals":[[0,100]]},
+        {"id":"W1b","rail":"P1_RAIL_FAR","crossbar":"P2_CROSS_LEFT","x":42,"z":6,"intervals":[[160,260]]}]},
+      {"number":2,"kind":"chain_intermittent","leg_mm":6,"length_mm":30,"pitch_mm":50,"identical_joint_count":2,"technical_requirements":"intermittent 30/50; open; one-sided; no other edges","face_direction":[1,0,1],"joints":[
+        {"id":"W2a","rail":"P1_RAIL_NEAR","crossbar":"P2_CROSS_RIGHT","x":138,"z":6,"intervals":[[10,40],[60,90]]},
+        {"id":"W2b","rail":"P1_RAIL_FAR","crossbar":"P2_CROSS_RIGHT","x":138,"z":6,"intervals":[[170,200],[220,250]]}]}
+    ]
+  },
+  "gabarits_reference_mm":[180,260,40],"assembly_position_deviation_mm":0.1,"mount_diameter_deviation_mm":0.1,"mount_coordinate_deviation_mm":0.1,
+  "detail_drawings_included":false,"mass_material_authority":null,"welding_process_validation":false,"release_blockers":["Марка стали, расход электродов, режим, прочность, контроль шва, технология, подписи и деталировка не утверждены.","CAD не содержит физические валики и не доказывает провар.","Учебный пример, не производство."]
+}

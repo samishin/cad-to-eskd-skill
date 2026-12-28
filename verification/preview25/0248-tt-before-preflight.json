@@ -1,0 +1,31 @@
+{
+  "scope": "preflight only: current manifest and linked sources, selected text review; no CAD verification",
+  "manufacturing_release_allowed": false,
+  "errors": [
+    {
+      "area": "selected_text_review",
+      "reason": "Review explicit findings before strict run; absence is not full normative conformity"
+    }
+  ],
+  "registered": 218,
+  "manifest_sha256": "dbeafcf5c9bcc509195ead0e6beec8249259687a09d937560e5df1b9d0d8d6d3",
+  "annotation": "CURRENT_BUNDLES_HASH_VERIFIED",
+  "spec_screen": "CURRENT_SCREEN_ONLY",
+  "text_review_items": [
+    {
+      "id": "СПУРВ.0248",
+      "page": 1,
+      "code": "TT_LEFT_LOWER_POSITION",
+      "classification": "requires_layout_review",
+      "text": "5. Материал, допуски, шероховатость и технология не заданы.",
+      "bbox_mm": [
+        321.0,
+        546.426,
+        435.166,
+        551.606
+      ],
+      "source": "ГОСТ Р 2.316-2023 пп.6.2–6.3"
+    }
+  ],
+  "state": "REVIEW_OR_BLOCKED"
+}

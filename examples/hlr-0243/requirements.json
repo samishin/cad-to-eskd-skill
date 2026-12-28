@@ -1,0 +1,60 @@
+{
+  "designation": "СПУРВ.0243",
+  "name": "Опора измерительная учебная",
+  "revision": "01",
+  "material": "",
+  "release": "educational_only",
+  "geometry": {
+    "x_mm": 50,
+    "y_mm": 40,
+    "z_right_mm": 40,
+    "z_left_front_mm": 50,
+    "z_left_back_mm": 10,
+    "roof1_equation": "x+z=90",
+    "roof2_equation": "-x+y+z=50"
+  },
+  "limits": {
+    "linear_pm_mm": 0.1,
+    "angular_pm_deg": 1
+  },
+  "datum_A": {
+    "kind": "limited_plane",
+    "surface": "bottom z=0",
+    "x_start_ted_mm": 12,
+    "width_ted_mm": 24,
+    "entire_width_y": true
+  },
+  "datum_B": {
+    "kind": "full_plane",
+    "surface": "x+z=90"
+  },
+  "gdt": {
+    "F1": {
+      "kind": "angularity",
+      "tolerance_mm": 0.05,
+      "datum": "А",
+      "angle_ted_deg": 45
+    },
+    "F2": {
+      "kind": "perpendicularity",
+      "tolerance_mm": 0.05,
+      "datum": "Б"
+    }
+  },
+  "roughness": {
+    "F1_Ra_um": 1.6,
+    "F2_Ra_um": 1.6,
+    "bottom_Ra_um": 3.2,
+    "other_Ra_um": 6.3
+  },
+  "unknown": [
+    "material",
+    "functional loads",
+    "mating geometry",
+    "process",
+    "mass",
+    "organization",
+    "signatures"
+  ],
+  "manufacturing_release_allowed": false
+}

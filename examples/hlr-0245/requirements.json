@@ -1,0 +1,10 @@
+{
+ "designation":"СПУРВ.0245", "name":"Корпус с треугольной камерой", "revision":"01", "purpose":"Гражданская учебная модель корпуса измерительного приспособления. Функции не доказаны.",
+ "base":{"size_mm":[100,80,8],"lower_xyz_mm":[-50,-40,0]},
+ "body":{"size_mm":[70,56,32],"lower_xyz_mm":[-35,-28,8]},
+ "ribs":[{"id":"Р1","x_mm":[35,49],"y_mm":[-21,-13],"z_root_mm":26,"z_foot_mm":8},{"id":"Р2","x_mm":[-49,-35],"y_mm":[10,22],"z_root_mm":20,"z_foot_mm":8}],
+ "pads":[{"id":"П1","x_mm":[-27,-5],"y_mm":[-39,-28],"z_mm":[8,14],"Ra":"1,6"},{"id":"П2","x_mm":[6,34],"y_mm":[28,38],"z_mm":[8,17],"Ra":"3,2"}],
+ "upper_chamber":{"vertices_xy_mm":[[-24,-16],[24,-16],[-4,20]],"z_mm":[30,40]},
+ "lower_chamber":{"vertices_xy_mm":[[-15,-10],[15,-10],[-2.5,12.5]],"z_mm":[16,30]},
+ "upper_wall_Ra":"3,2", "lower_floor_Ra":"1,6", "general_linear_deviation_mm":"±0,2", "general_angle_deviation":"±1°", "material":null, "manufacturing_release_allowed":false
+}

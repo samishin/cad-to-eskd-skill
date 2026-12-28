@@ -2,8 +2,8 @@
   "scope": "Planning progress from supplied report only; run release_status.py separately to validate source snapshot and proofs; no manufacturing or independent conformity claim.",
   "manufacturing_release_allowed": false,
   "target": 20,
-  "registered": 12,
-  "verified": 12,
+  "registered": 20,
+  "verified": 20,
   "report_state": "REPORTED_STRICT_SNAPSHOT_MATCH",
   "errors": [],
   "items": [
@@ -94,58 +94,58 @@
     {
       "id": "СПУРВ.0241",
       "title": "Втулка с торцевой сферической выемкой",
-      "status": "planned_not_registered",
+      "status": "verified_in_report",
       "planned_profile": "annular_bushing_offset_spherical_end_seat_elliptic_pass",
-      "registered_profile": null
+      "registered_profile": "eccentric_torface_true_spherical_cap_independent_analytic_elliptic_to_round_axial_bore_ring"
     },
     {
       "id": "СПУРВ.0242",
       "title": "Корпус с изолированной криволинейной камерой",
-      "status": "planned_not_registered",
+      "status": "verified_in_report",
       "planned_profile": "two_oblique_blind_channels_separate_curved_chamber_housing",
-      "registered_profile": null
+      "registered_profile": "two_oblique_blind_channels_separate_curved_chamber_housing"
     },
     {
       "id": "СПУРВ.0243",
       "title": "Опора измерительная с ограниченной базой",
-      "status": "planned_not_registered",
+      "status": "verified_in_report",
       "planned_profile": "orthogonal_inclined_reference_faces_partial_datum_step_fixture",
-      "registered_profile": null
+      "registered_profile": "civil_measurement_support_limited_planar_datum_two_orthogonal_sloping_planar_faces"
     },
     {
       "id": "СПУРВ.0244",
       "title": "Плита с двухсторонними коническими отверстиями",
-      "status": "planned_not_registered",
+      "status": "verified_in_report",
       "planned_profile": "two_sided_conical_bores_intersected_offset_slot_plate",
-      "registered_profile": null
+      "registered_profile": "civilian_opposite_face_unequal_conical_through_bores_partial_slot_intersection_inspection_plate"
     },
     {
       "id": "СПУРВ.0245",
       "title": "Корпус с многоуровневой трехгранной камерой",
-      "status": "planned_not_registered",
+      "status": "verified_in_report",
       "planned_profile": "triangular_stepped_chamber_crossed_unequal_ribs_cast_like_housing",
-      "registered_profile": null
+      "registered_profile": "civil_housing_nested_asymmetric_triangular_stepped_chamber_equal_volume_unequal_ribs_two_addressed_pads"
     },
     {
       "id": "СПУРВ.0246",
       "title": "Учебный узел крышки с кольцевой вставкой",
-      "status": "planned_not_registered",
+      "status": "verified_in_report",
       "planned_profile": "lab_cover_fixture_ring_insert_three_fasteners_key_assembly",
-      "registered_profile": null
+      "registered_profile": "lab_cover_fixture_ring_insert_three_fasteners_key_assembly"
     },
     {
       "id": "СПУРВ.0247",
       "title": "Учебная рамка с двумя группами сварных соединений",
-      "status": "planned_not_registered",
+      "status": "verified_in_report",
       "planned_profile": "civil_mixed_seam_welded_frame_two_distinct_joint_types_assembly",
-      "registered_profile": null
+      "registered_profile": "civilian_welded_inspection_frame_two_addressed_open_weld_groups_continuous_chain"
     },
     {
       "id": "СПУРВ.0248",
       "title": "Барабан с двумя винтовыми дорожками",
-      "status": "planned_not_registered",
+      "status": "verified_in_report",
       "planned_profile": "drum_two_nonintersecting_opposed_hand_helical_tracks",
-      "registered_profile": null
+      "registered_profile": "internal_opposite_helical_groove_bushing_independent_finite_channels_cylindrical_development"
     }
   ]
 }
