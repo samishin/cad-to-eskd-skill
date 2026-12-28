@@ -9,7 +9,7 @@ from form1_mass import check_mass
 
 FORMATS = {"А0":(841,1189), "А1":(594,841), "А2":(420,594), "А3":(297,420), "А4":(210,297)}
 
-def form1(s, *, designation, name, material, scale, page_format, revision="02", auxiliary=True, mass_display=""):
+def form1(s, *, designation, name, material, scale, page_format, revision="02", auxiliary=True, mass_display="", current_field9=False):
     """Форма 1, приложение Б ГОСТ Р 2.104-2023. Подписи не подставляются."""
     x,y=s.w-190,s.h-60
     def line(x0,y0,x1,y1,w=.24):
@@ -36,7 +36,7 @@ def form1(s, *, designation, name, material, scale, page_format, revision="02", 
     for b in (20,35):line(135,b,185,b,.24)
     for a in (150,167):line(a,15,a,35,.30)
     for a in (140,145):line(a,20,a,35,.24)
-    line(155,35,155,55,.30)
+    line(155,35,155,40 if current_field9 else 55,.30)
     text(180,3.8,"Вер.",2.35)
     text(180,12,revision,3.3)
     text(120,10,designation,5.2)
@@ -49,7 +49,7 @@ def form1(s, *, designation, name, material, scale, page_format, revision="02", 
             raise ValueError("MASS_DISPLAY: надпись не помещается в графу 5.")
         text(158.5,30,mass_display,3.3)
     text(145,38.7,"Лист  1",2.5);text(170,38.7,"Листов  1",2.5)
-    text(170,49.5,"Учебный образец",2.8)
+    if not current_field9: text(170,49.5,"Учебный образец",2.8)
     text(167,58.4,"Формат "+page_format,2.4)
     if auxiliary:
         # Дополнительные графы располагаются слева от рамки.
@@ -66,13 +66,17 @@ def form1(s, *, designation, name, material, scale, page_format, revision="02", 
         s.rect(20,5,90,19,.48)
 
 
-def verify_form1(page, *, page_format, designation, name, scale, material=None, revision=None, mass_contract=None):
+def verify_form1(page, *, page_format, designation, name, scale, material=None, revision=None, mass_contract=None, current_field9=False):
     """Проверка типового рамочного листа, не состав/подписание всей КД."""
     mass = (check_mass(mass_contract, designation=designation, revision=revision)
             if mass_contract is not None else None)
     if page_format not in FORMATS:
         raise ValueError("PDF_FORMAT: формат не входит в профиль А0–А4.")
-    if page.rotation or any(abs(a-b)>0.1 for a,b in zip(page.mediabox,page.cropbox)):
+    if current_field9:
+        from pdf_page_geometry import check_page_geometry,PageGeometryError
+        try:check_page_geometry(page)
+        except PageGeometryError as exc:raise ValueError(f"PDF_FORMAT: {exc}") from exc
+    elif page.rotation or any(abs(a-b)>0.1 for a,b in zip(page.mediabox,page.cropbox)):
         raise ValueError("PDF_FORMAT: лист обрезан или отмечен метаданными поворота.")
     width,height=(round(page.rect.width/U,3),round(page.rect.height/U,3))
     if any(abs(a-b)>.1 for a,b in zip(sorted((width,height)),FORMATS[page_format])):
@@ -100,9 +104,11 @@ def verify_form1(page, *, page_format, designation, name, scale, material=None, 
     x,y=width-190,height-60
     checks=(((0,0),(185,0)),((0,55),(185,55)),((0,0),(0,55)),((185,0),(185,55)),
             ((65,0),(65,55)),((65,15),(185,15)),((65,40),(185,40)),
-            ((135,15),(135,55)),((135,35),(185,35)),((155,35),(155,55)),((167,15),(167,35)))
+            ((135,15),(135,55)),((135,35),(185,35)),((155,35),(155,40 if current_field9 else 55)),((167,15),(167,35)))
     if mass is not None:
         checks+=(((150,15),(150,35)),((135,20),(185,20)))
+    if current_field9 and any(abs(a[0]-(x+155))<.06 and abs(b[0]-(x+155))<.06 and min(max(a[1],b[1]),y+55)-max(min(a[1],b[1]),y+40)>.1 for a,b in segments):
+        raise ValueError("PDF_FORM1_FIELD9: лишняя вертикаль в графе 9.")
     if not all(has((x+a,y+b),(x+c,y+d)) for (a,b),(c,d) in checks):
         raise ValueError("PDF_FORM1_GRID: нарушена размерная сетка основной надписи 185×55.")
 
@@ -138,6 +144,7 @@ def verify_form1(page, *, page_format, designation, name, scale, material=None, 
         ("10", (0,25,17,40), "Разраб. Пров. Т. контр."),
         ("10", (0,45,17,50), "Н. контр."),
     ]
+    if current_field9: cells.append(("9",(135,40,185,55),""))
     if material is not None: cells.append(("3",(65,40,135,55),material))
     if revision is not None: cells.append(("35",(175,5,185,15),revision))
     for field,(a,b,c,d),expected in cells:
