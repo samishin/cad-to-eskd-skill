@@ -1,0 +1,17 @@
+{
+ "schema":1,"designation":"SPURV-EDU-HOLE-2318-T5-9","revision":"01",
+ "standard":"ГОСТ 2.318-81 (2007, Изм.1), ГОСТ 2.311-68 (2007, Изм.1)",
+ "authority":"Авторское гражданское учебное задание: условная плита измерительной оснастки. Коды резьб, шаг, поле и длины полного профиля заданы отдельно и не выводятся из геометрии.",
+ "manufacturing_release_allowed":false,
+ "applicability":"ГОСТ2.318-81 п.2: продольные осевые разрезы в PDF-фрагменте отсутствуют",
+ "stock_mm":[90,55,24],
+ "thread_representation":"symbolic_nominal_minor_cylinder_not_helical",
+ "holes":[
+  {"id":"H5","type":5,"center_mm":[15,15],"minor_model_mm":9,"thread":{"designation":"M10×1-6H","major_mm":10,"pitch_mm":1,"class":"6H","direction":"right","starts":1,"extent":"through"}},
+  {"id":"H6","type":6,"center_mm":[45,15],"minor_model_mm":7,"l1_mm":14,"drill_included_angle_deg":118,"l4_mm":1,"alpha_deg":45,"chamfer_kind":"ordinary_no_special_function","thread":{"designation":"M8×1-6H","major_mm":8,"pitch_mm":1,"class":"6H","direction":"right","starts":1,"extent":"blind","l2_full_mm":10}},
+  {"id":"H7","type":7,"center_mm":[75,15],"minor_model_mm":11,"l1_mm":12,"drill_included_angle_deg":118,"thread":{"designation":"M12×1-6H","major_mm":12,"pitch_mm":1,"class":"6H","direction":"right","starts":1,"extent":"blind","l2_full_mm":12}},
+  {"id":"H8","type":8,"center_mm":[20,40],"minor_model_mm":9,"d2_mm":14,"phi_deg":90,"chamfer_kind":"special_countersink","thread":{"designation":"M10×1-6H","major_mm":10,"pitch_mm":1,"class":"6H","direction":"right","starts":1,"extent":"through"}},
+  {"id":"H9","type":9,"center_mm":[70,40],"d1_mm":6,"d2_mm":12,"l3_mm":2,"phi_deg":90}
+ ],
+ "unknown":["Материал, допуски гладких размеров, Ra, технологическая выполнимость полного профиля/сбега, физический профиль резьбы, контроль, производственная приёмка"]
+}

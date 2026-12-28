@@ -1,0 +1,719 @@
+{
+  "result": "pass",
+  "scope": "educational fragment only; not corpus sheet",
+  "manufacturing_release_allowed": false,
+  "geometry": {
+    "holes": [
+      {
+        "id": "H5",
+        "type": 5,
+        "center_mm": [
+          15,
+          15
+        ],
+        "cylinders": [
+          {
+            "kind": "cyl",
+            "xy": [
+              15.0,
+              15.0
+            ],
+            "radius": 4.5,
+            "z_low": 0.0,
+            "z_high": 24.0
+          }
+        ],
+        "cones": []
+      },
+      {
+        "id": "H6",
+        "type": 6,
+        "center_mm": [
+          45,
+          15
+        ],
+        "cylinders": [
+          {
+            "kind": "cyl",
+            "xy": [
+              45.0,
+              15.0
+            ],
+            "radius": 3.5,
+            "z_low": 10.0,
+            "z_high": 23.0
+          }
+        ],
+        "cones": [
+          {
+            "kind": "cone",
+            "xy": [
+              45.0,
+              15.0
+            ],
+            "angle": 118.0000000000396,
+            "z_low": 7.896987833403621,
+            "z_high": 10.0,
+            "r_low": 2.602806858931217e-12,
+            "r_high": 3.5
+          },
+          {
+            "kind": "cone",
+            "xy": [
+              45.0,
+              15.0
+            ],
+            "angle": 89.99999999994863,
+            "z_low": 23.0,
+            "z_high": 24.0,
+            "r_low": 3.5000000000008966,
+            "r_high": 4.5
+          }
+        ]
+      },
+      {
+        "id": "H7",
+        "type": 7,
+        "center_mm": [
+          75,
+          15
+        ],
+        "cylinders": [
+          {
+            "kind": "cyl",
+            "xy": [
+              75.0,
+              15.0
+            ],
+            "radius": 5.5,
+            "z_low": 12.0,
+            "z_high": 24.0
+          }
+        ],
+        "cones": [
+          {
+            "kind": "cone",
+            "xy": [
+              75.0,
+              15.0
+            ],
+            "angle": 118.0000000000396,
+            "z_low": 8.695266595348244,
+            "z_high": 12.0,
+            "r_low": 4.595435143528448e-12,
+            "r_high": 5.5
+          }
+        ]
+      },
+      {
+        "id": "H8",
+        "type": 8,
+        "center_mm": [
+          20,
+          40
+        ],
+        "cylinders": [
+          {
+            "kind": "cyl",
+            "xy": [
+              20.0,
+              40.0
+            ],
+            "radius": 4.5,
+            "z_low": 0.0,
+            "z_high": 21.5
+          }
+        ],
+        "cones": [
+          {
+            "kind": "cone",
+            "xy": [
+              20.0,
+              40.0
+            ],
+            "angle": 89.99999999994863,
+            "z_low": 21.5,
+            "z_high": 24.0,
+            "r_low": 4.500000000002242,
+            "r_high": 7.0
+          }
+        ]
+      },
+      {
+        "id": "H9",
+        "type": 9,
+        "center_mm": [
+          70,
+          40
+        ],
+        "cylinders": [
+          {
+            "kind": "cyl",
+            "xy": [
+              70.0,
+              40.0
+            ],
+            "radius": 3.0,
+            "z_low": 0.0,
+            "z_high": 19.0
+          },
+          {
+            "kind": "cyl",
+            "xy": [
+              70.0,
+              40.0
+            ],
+            "radius": 6.0,
+            "z_low": 22.0,
+            "z_high": 24.0
+          }
+        ],
+        "cones": [
+          {
+            "kind": "cone",
+            "xy": [
+              70.0,
+              40.0
+            ],
+            "angle": 89.99999999994863,
+            "z_low": 19.0,
+            "z_high": 22.0,
+            "r_low": 3.0000000000026903,
+            "r_high": 6.0
+          }
+        ]
+      }
+    ],
+    "solid_count": 1,
+    "volume_mm3": 112857.43655177661,
+    "analytical_volume_mm3": 112857.43655177696,
+    "material_void_probes": 405,
+    "actual_reimported": true,
+    "helical_thread_present": false
+  },
+  "pdf": {
+    "addressed_callouts": [
+      {
+        "id": "H5",
+        "text": "M10×1-6H",
+        "axis_mm": [
+          150,
+          160
+        ],
+        "shelf_mm": [
+          [
+            90,
+            215
+          ],
+          [
+            30,
+            215
+          ]
+        ],
+        "actual_projected_radii_mm": [
+          9
+        ],
+        "raster_visible_glyphs": [
+          "M",
+          "1",
+          "0",
+          "×",
+          "1",
+          "-",
+          "6",
+          "H"
+        ],
+        "conditional_major_arc": {
+          "radius_mm_paper": 10,
+          "extent_deg": 270,
+          "stroke_mm": 0.22,
+          "gap_mm_paper": 1,
+          "geometry_not_thread_proof": true
+        }
+      },
+      {
+        "id": "H6",
+        "text": "M8×1-6H×10-14/1×45°",
+        "axis_mm": [
+          210,
+          160
+        ],
+        "shelf_mm": [
+          [
+            210,
+            224
+          ],
+          [
+            160,
+            224
+          ]
+        ],
+        "actual_projected_radii_mm": [
+          7
+        ],
+        "raster_visible_glyphs": [
+          "M",
+          "8",
+          "×",
+          "1",
+          "-",
+          "6",
+          "H",
+          "×",
+          "1",
+          "0",
+          "-",
+          "1",
+          "4",
+          "/",
+          "1",
+          "×",
+          "4",
+          "5",
+          "°"
+        ],
+        "conditional_major_arc": {
+          "radius_mm_paper": 8,
+          "extent_deg": 270,
+          "stroke_mm": 0.22,
+          "gap_mm_paper": 1,
+          "geometry_not_thread_proof": true
+        }
+      },
+      {
+        "id": "H7",
+        "text": "M12×1-6H×12",
+        "axis_mm": [
+          270,
+          160
+        ],
+        "shelf_mm": [
+          [
+            330,
+            215
+          ],
+          [
+            390,
+            215
+          ]
+        ],
+        "actual_projected_radii_mm": [
+          11
+        ],
+        "raster_visible_glyphs": [
+          "M",
+          "1",
+          "2",
+          "×",
+          "1",
+          "-",
+          "6",
+          "H",
+          "×",
+          "1",
+          "2"
+        ],
+        "conditional_major_arc": {
+          "radius_mm_paper": 12,
+          "extent_deg": 270,
+          "stroke_mm": 0.22,
+          "gap_mm_paper": 1,
+          "geometry_not_thread_proof": true
+        }
+      },
+      {
+        "id": "H8",
+        "text": "M10×1-6H/⌀14×90°",
+        "axis_mm": [
+          160,
+          110
+        ],
+        "shelf_mm": [
+          [
+            80,
+            55
+          ],
+          [
+            25,
+            55
+          ]
+        ],
+        "actual_projected_radii_mm": [
+          9,
+          14
+        ],
+        "raster_visible_glyphs": [
+          "M",
+          "1",
+          "0",
+          "×",
+          "1",
+          "-",
+          "6",
+          "H",
+          "/",
+          "⌀",
+          "1",
+          "4",
+          "×",
+          "9",
+          "0",
+          "°"
+        ],
+        "conditional_major_arc": {
+          "radius_mm_paper": 10,
+          "extent_deg": 270,
+          "stroke_mm": 0.22,
+          "gap_mm_paper": 1,
+          "geometry_not_thread_proof": true
+        }
+      },
+      {
+        "id": "H9",
+        "text": "⌀6/⌀12×2×90°",
+        "axis_mm": [
+          260,
+          110
+        ],
+        "shelf_mm": [
+          [
+            340,
+            55
+          ],
+          [
+            395,
+            55
+          ]
+        ],
+        "actual_projected_radii_mm": [
+          6,
+          12
+        ],
+        "raster_visible_glyphs": [
+          "⌀",
+          "6",
+          "/",
+          "⌀",
+          "1",
+          "2",
+          "×",
+          "2",
+          "×",
+          "9",
+          "0",
+          "°"
+        ],
+        "conditional_major_arc": null
+      }
+    ],
+    "visible_HLR_circles": 7,
+    "conditional_major_arcs": 4,
+    "axis_dots": 5,
+    "applicability": "§2: no longitudinal axial sections; top projection only",
+    "manufacturing_release_allowed": false
+  },
+  "thread_authority": [
+    {
+      "id": "H5",
+      "source": "author educational requirements, not BRep inference",
+      "thread": {
+        "designation": "M10×1-6H",
+        "major_mm": 10,
+        "pitch_mm": 1,
+        "class": "6H",
+        "direction": "right",
+        "starts": 1,
+        "extent": "through"
+      },
+      "drawing_scale": "2:1",
+      "model_minor_mm": 9,
+      "tabulated_thread_limits_verified": false,
+      "manufacturing_feasibility_verified": false
+    },
+    {
+      "id": "H6",
+      "source": "author educational requirements, not BRep inference",
+      "thread": {
+        "designation": "M8×1-6H",
+        "major_mm": 8,
+        "pitch_mm": 1,
+        "class": "6H",
+        "direction": "right",
+        "starts": 1,
+        "extent": "blind",
+        "l2_full_mm": 10
+      },
+      "drawing_scale": "2:1",
+      "model_minor_mm": 7,
+      "tabulated_thread_limits_verified": false,
+      "manufacturing_feasibility_verified": false
+    },
+    {
+      "id": "H7",
+      "source": "author educational requirements, not BRep inference",
+      "thread": {
+        "designation": "M12×1-6H",
+        "major_mm": 12,
+        "pitch_mm": 1,
+        "class": "6H",
+        "direction": "right",
+        "starts": 1,
+        "extent": "blind",
+        "l2_full_mm": 12
+      },
+      "drawing_scale": "2:1",
+      "model_minor_mm": 11,
+      "tabulated_thread_limits_verified": false,
+      "manufacturing_feasibility_verified": false
+    },
+    {
+      "id": "H8",
+      "source": "author educational requirements, not BRep inference",
+      "thread": {
+        "designation": "M10×1-6H",
+        "major_mm": 10,
+        "pitch_mm": 1,
+        "class": "6H",
+        "direction": "right",
+        "starts": 1,
+        "extent": "through"
+      },
+      "drawing_scale": "2:1",
+      "model_minor_mm": 9,
+      "tabulated_thread_limits_verified": false,
+      "manufacturing_feasibility_verified": false
+    }
+  ],
+  "negative_count": 37,
+  "negative": [
+    {
+      "case": "STEP:move_axis",
+      "rejected": true,
+      "reason": "('addressed surface count', 'H6')",
+      "sha256": "df21a9c88e81fadaeaf1b9e990149a8d2de2bddf5b19583020d3b7d3f5eb1a2b"
+    },
+    {
+      "case": "STEP:swap_holes",
+      "rejected": true,
+      "reason": "('addressed surface count', 'H6')",
+      "sha256": "9dce90c5b1f399b88686ad16e572d9fc7684e33ef980e230e0c942ce4829a2e9"
+    },
+    {
+      "case": "STEP:wrong_blind_cyl",
+      "rejected": true,
+      "reason": "('actual cylinder', 'H6', {'kind': 'cyl', 'xy': (45.0, 15.0), 'radius': 3.5, 'z_low': 9.0, 'z_high': 23.0}, (3.5, 10, 23))",
+      "sha256": "c489bc708733732dd302136cd86d6589e6e249932b7922ed2d06f689963f926c"
+    },
+    {
+      "case": "STEP:wrong_blind_tip",
+      "rejected": true,
+      "reason": "('actual cone', 'H6', {'kind': 'cone', 'xy': (45.0, 15.0), 'angle': 99.99999999998113, 'z_low': 7.063151290878531, 'z_high': 10.0, 'r_low': 7.105427357601002e-15, 'r_high': 3.5}, (118, 7.896987833403539, 10, 0, 3.5))",
+      "sha256": "d418c8ac218bab581c92d14680870017c19513f65470c19d98d878fc2b31baaa"
+    },
+    {
+      "case": "STEP:wrong_chamfer",
+      "rejected": true,
+      "reason": "('actual cylinder', 'H6', {'kind': 'cyl', 'xy': (45.0, 15.0), 'radius': 3.5, 'z_low': 10.0, 'z_high': 22.5}, (3.5, 10, 23))",
+      "sha256": "9e2846c3df553ead9d3d79198f04de9b6713cbd02b9551526f32ff1b067f28cc"
+    },
+    {
+      "case": "STEP:wrong_cs_angle",
+      "rejected": true,
+      "reason": "('actual cylinder', 'H8', {'kind': 'cyl', 'xy': (20.0, 40.0), 'radius': 4.5, 'z_low': 0.0, 'z_high': 21.902250922057}, (4.5, 0, 21.5))",
+      "sha256": "4380e24320c00f064779e450daab254fe1fe4a33666fee571d97640a847b96b7"
+    },
+    {
+      "case": "STEP:wrong_cs_d",
+      "rejected": true,
+      "reason": "('actual cylinder', 'H8', {'kind': 'cyl', 'xy': (20.0, 40.0), 'radius': 4.5, 'z_low': 0.0, 'z_high': 21.0}, (4.5, 0, 21.5))",
+      "sha256": "e223d4f06802f705c3a72d4c5c2c1fd7b27cef25866964ff382916dcbb117e26"
+    },
+    {
+      "case": "STEP:wrong_cb_depth",
+      "rejected": true,
+      "reason": "('actual cylinder', 'H9', {'kind': 'cyl', 'xy': (70.0, 40.0), 'radius': 3.0, 'z_low': 0.0, 'z_high': 18.0}, (3, 0, 19))",
+      "sha256": "449ccf7c56e41ae59aed22d105d8b245ff1e453e90474556da7cee4c50120429"
+    },
+    {
+      "case": "STEP:wrong_compound_angle",
+      "rejected": true,
+      "reason": "('actual cylinder', 'H9', {'kind': 'cyl', 'xy': (70.0, 40.0), 'radius': 3.0, 'z_low': 0.0, 'z_high': 19.482701106468}, (3, 0, 19))",
+      "sha256": "ee0fa86421ed81a1cb29d6f5952d94c28b9acdc1006c5116b08c2e610167eb7e"
+    },
+    {
+      "case": "STEP:wrong_minor",
+      "rejected": true,
+      "reason": "('actual cylinder', 'H5', {'kind': 'cyl', 'xy': (15.0, 15.0), 'radius': 4.75, 'z_low': 0.0, 'z_high': 24.0}, (4.5, 0, 24))",
+      "sha256": "b9b6f1e20f18ab7df73ef12e7f7ad0142f6c701ea654f67439d146897782a9b9"
+    },
+    {
+      "case": "STEP:extra_hole",
+      "rejected": true,
+      "reason": "unassigned hole surface",
+      "sha256": "be8cb57c4349b655ecbdff80dbf40f80a378e801057c4829b98ad62d3f29eeaf"
+    },
+    {
+      "case": "PDF:swap_labels",
+      "rejected": true,
+      "reason": "('addressed shelf text', 'H5', 'M10×1-6H')",
+      "sha256": "16e5a66faaf4323b5b245f694450dea350dae505c440b2e390e063cb625a6361"
+    },
+    {
+      "case": "PDF:swap_thread_drill",
+      "rejected": true,
+      "reason": "('addressed shelf text', 'H6', 'M8×1-6H×10-14/1×45°')",
+      "sha256": "32e166665bd5a05e92798a4eae181e0a8451994f50209bc0df6bb3b37eb34a4b"
+    },
+    {
+      "case": "PDF:blind_vertex_depth",
+      "rejected": true,
+      "reason": "('addressed shelf text', 'H6', 'M8×1-6H×10-14/1×45°')",
+      "sha256": "f59c683cbd960dc75fa726ee421a1ca9df4c6d005bedec9d5c72390be0c2e68c"
+    },
+    {
+      "case": "PDF:wrong_chamfer_text",
+      "rejected": true,
+      "reason": "('addressed shelf text', 'H6', 'M8×1-6H×10-14/1×45°')",
+      "sha256": "cab7fff9e00ac6468ee50931bc5d65a336329532fe4b3f6ac3f01a529accf1da"
+    },
+    {
+      "case": "PDF:missing_thread_class",
+      "rejected": true,
+      "reason": "('addressed shelf text', 'H7', 'M12×1-6H×12')",
+      "sha256": "5422e47b8f45ad8ec91ee2ff5ba3df5a1867419c787e8a0fba6566e96ed15e29"
+    },
+    {
+      "case": "PDF:wrong_cs_angle_text",
+      "rejected": true,
+      "reason": "('addressed shelf text', 'H8', 'M10×1-6H/⌀14×90°')",
+      "sha256": "44741eca14e48685d4729d2a490360e029d568d2a994782c585778f892022704"
+    },
+    {
+      "case": "PDF:wrong_compound_order",
+      "rejected": true,
+      "reason": "('addressed shelf text', 'H9', '⌀6/⌀12×2×90°')",
+      "sha256": "ff354bcafbc848a10b26053a09718fe034387bcc5bcb9a7a0a5417dc17b0291e"
+    },
+    {
+      "case": "PDF:threaded_type9",
+      "rejected": true,
+      "reason": "('addressed shelf text', 'H9', '⌀6/⌀12×2×90°')",
+      "sha256": "c4579774d7d6e576047bd9a1dd3461111639b39faf19cd2ec8b294ce4bb46f2d"
+    },
+    {
+      "case": "PDF:edge_not_axis",
+      "rejected": true,
+      "reason": "axis dot not present",
+      "sha256": "6756db91a4c5b5ac57fa6d2daf870354c432dae37c3a29cdf4e82d6c24f62571"
+    },
+    {
+      "case": "PDF:missing_dot",
+      "rejected": true,
+      "reason": "axis dot not present",
+      "sha256": "d06c87dd3f809384b3c523bbbb89c439a532319ad4983c0b4c36427ff823330d"
+    },
+    {
+      "case": "PDF:reversed_dot",
+      "rejected": true,
+      "reason": "axis dot not present",
+      "sha256": "9a32981976277bb0c9f31117bd6a33665f4f8bd3b6ad03a6edc48eb047004675"
+    },
+    {
+      "case": "PDF:full_major_circle",
+      "rejected": true,
+      "reason": "('missing/incorrect 3/4 thin nominal-major arc', 'H5')",
+      "sha256": "4189ef3da4ead9445f5ea2ae962bc4473629e2d72312f0cbd70e0d793a45c295"
+    },
+    {
+      "case": "PDF:thick_major_arc",
+      "rejected": true,
+      "reason": "('missing/incorrect 3/4 thin nominal-major arc', 'H5')",
+      "sha256": "53bd596779d32f37b6342570dbff4e6dc4d164be88eb03601a93fe409ed1152a"
+    },
+    {
+      "case": "PDF:missing_major_arc",
+      "rejected": true,
+      "reason": "('missing/incorrect 3/4 thin nominal-major arc', 'H7')",
+      "sha256": "4ba9e87a245c88bdf8616baa8cc4e4a03dfaa894613d55de51800ea997c08e81"
+    },
+    {
+      "case": "PDF:show_ordinary_chamfer",
+      "rejected": true,
+      "reason": "",
+      "sha256": "e32570bcdddea8bdafc6ad206d4e54c230ea32dc8071789e3d7b1056cd3029ad"
+    },
+    {
+      "case": "PDF:masked_label",
+      "rejected": true,
+      "reason": "('glyph masked', 'H5', 'M')",
+      "sha256": "1cb1704e0dad29c159796cd58609f2b8e117ec21b8587e1da119e871a28947d9"
+    },
+    {
+      "case": "PDF:masked_leader",
+      "rejected": true,
+      "reason": "('leader masked', 'H5')",
+      "sha256": "7ac607b8f4c107875811e5a7797b1d6faf1c2d9067b2eda16cc2361747d7dd97"
+    },
+    {
+      "case": "PDF:masked_dot",
+      "rejected": true,
+      "reason": "axis dot hidden",
+      "sha256": "048280af13155c59bb1a7748947b02093e71fc72d4792a3385f61113d010c15e"
+    },
+    {
+      "case": "PDF:masked_circle",
+      "rejected": true,
+      "reason": "masked circle",
+      "sha256": "aa866ddff24a2dcfee471413186632dfb2b682d25161c1731101a75667c9117c"
+    },
+    {
+      "case": "PDF:masked_major_arc",
+      "rejected": true,
+      "reason": "arc error or masked",
+      "sha256": "bf360d1492bad0d44f2b32d0c096611171246b4117d1c4fed78e14db6a698ed6"
+    },
+    {
+      "case": "authority:wrong_role",
+      "rejected": true,
+      "reason": "type 9 is unthreaded",
+      "sha256": "0e63e86771afd11ceb9de19ecee96b2ebac4ee35d53cfbeb5f070c05f2c7229d"
+    },
+    {
+      "case": "authority:swap_l1_l2",
+      "rejected": true,
+      "reason": "('author thread metadata changed', 'H6', ('M8×1-6H', 8, 1, '6H', 'right', 1, 'blind', 14))",
+      "sha256": "e567c8b30de380027f0f1a39920688becdf047f58f88c4e2d4f6ca63759029fd"
+    },
+    {
+      "case": "authority:wrong_pitch",
+      "rejected": true,
+      "reason": "('author thread metadata changed', 'H6', ('M8×1-6H', 8, 1.5, '6H', 'right', 1, 'blind', 10))",
+      "sha256": "e1a7d63ad447454e46046e8134e0adcc0bf30a409340f5a6bd6c04112081cf4e"
+    },
+    {
+      "case": "authority:missing_authority",
+      "rejected": true,
+      "reason": "missing author authority",
+      "sha256": "7cc172de04403f4ce326a78d2b5cc4116e8634b3cb846ff1fe55efc51b03df92"
+    },
+    {
+      "case": "authority:inferred_thread",
+      "rejected": true,
+      "reason": "CAD inference forbidden",
+      "sha256": "0175033c02b4bd95cdfbcebfcb8e65db6df9898046e21a4c67da3d9a30f10630"
+    },
+    {
+      "case": "authority:wrong_hand",
+      "rejected": true,
+      "reason": "('author thread metadata changed', 'H5', ('M10×1-6H', 10, 1, '6H', 'left', 1, 'through', None))",
+      "sha256": "1f9eba1b3b2ac45743ef7449cdc12bcd86c924dbe8a147e333a16b56e25484b7"
+    }
+  ],
+  "deterministic_pdf": true,
+  "step_repeat_except_timestamp": true,
+  "sha256": {
+    "educational.step": "98310aae69d3f3889f86c021e11220e55f10eb90244f73dc733a60f4828db107",
+    "educational.pdf": "08f6e03407501712f0a98168f65ea3b9722c20442471b5c793c67b6fcacff13d",
+    "requirements.json": "ace38a831bc40d8adb8cc21411610a48ff9d4dfa68bc9ec9d4ecd09d6cc4def2"
+  }
+}

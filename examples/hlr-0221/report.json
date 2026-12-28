@@ -1,0 +1,245 @@
+{
+  "status": "pass",
+  "geometry": {
+    "faces": 19,
+    "analytic_volume_mm3": 119994.33686659913,
+    "actual_volume_mm3": 119994.33686659874,
+    "cylinders": [
+      [
+        9.0,
+        92.0,
+        13.0,
+        0.0,
+        38.0,
+        1074.42468752778
+      ],
+      [
+        6.0,
+        16.0,
+        32.0,
+        0.0,
+        18.0,
+        678.58401317544
+      ]
+    ],
+    "plane_count": 17,
+    "slope_angle_deg": 45,
+    "pocket_floor_z_mm": [
+      30,
+      34
+    ],
+    "Ra_faces_verified": 4
+  },
+  "pdf": {
+    "native_HLR_section_counts": [
+      7,
+      350,
+      138,
+      128
+    ],
+    "addressed_labels": 22,
+    "radial_arrow_tip_mm": [
+      258.4115427318801,
+      245.0
+    ],
+    "radius_glyph_clearance_mm": 0.6741517883084936,
+    "hatch_material": [
+      0.08819214258544802,
+      0.08823529411764706,
+      0.06729193225277727,
+      0.08823529411764706,
+      0.058823529411764705
+    ],
+    "hatch_void": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "release_allowed": false
+  },
+  "negatives": [
+    {
+      "case": "STEP length",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP width",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP low_height",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP high_height",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP slope_x",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP slope_angle",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP chamfer",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP bore_x",
+      "rejected": true,
+      "reason": "two addressed cylindrical faces / bore and open semicircle"
+    },
+    {
+      "case": "STEP bore_y",
+      "rejected": true,
+      "reason": "two addressed cylindrical faces / bore and open semicircle"
+    },
+    {
+      "case": "STEP bore_dia",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP cutout_y",
+      "rejected": true,
+      "reason": "two addressed cylindrical faces / bore and open semicircle"
+    },
+    {
+      "case": "STEP cutout_r",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP pocket_x",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP pocket_width",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP pocket_depth1",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP pocket_depth2",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "PDF no_hatch_A",
+      "rejected": true,
+      "reason": "('material hatch/void', [0.0, 0.0, 0.0, 0.08823529411764706, 0.058823529411764705], [0.0, 0.0, 0.0, 0.0, 0.0])"
+    },
+    {
+      "case": "PDF no_hatch_B",
+      "rejected": true,
+      "reason": "('material hatch/void', [0.08819214258544802, 0.08823529411764706, 0.06729193225277727, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0])"
+    },
+    {
+      "case": "PDF wrong_height_tol",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '38±0,1', 296.2, 108)"
+    },
+    {
+      "case": "PDF wrong_chamfer",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '1×45°', 82, 83.4)"
+    },
+    {
+      "case": "PDF wrong_angle",
+      "rejected": true,
+      "reason": "slope angular inscription"
+    },
+    {
+      "case": "PDF wrong_top_ra",
+      "rejected": true,
+      "reason": "Ra assigned to addressed face"
+    },
+    {
+      "case": "PDF radius_on_axis",
+      "rejected": true,
+      "reason": "oblique radius independent of axes to actual R9 arc"
+    },
+    {
+      "case": "PDF wrong_radius_arc",
+      "rejected": true,
+      "reason": "oblique radius independent of axes to actual R9 arc"
+    },
+    {
+      "case": "PDF wrong_radius",
+      "rejected": true,
+      "reason": "radius inscription orientation"
+    },
+    {
+      "case": "PDF wrong_width_tol",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '12±0,1', 329.2, 214)"
+    },
+    {
+      "case": "PDF missing_cut_mark",
+      "rejected": true,
+      "reason": "section A mark"
+    },
+    {
+      "case": "PDF wrong_cut_direction",
+      "rejected": true,
+      "reason": "('arrow direction', (62, 214), (0, -1))"
+    },
+    {
+      "case": "PDF wrong_depth_tol",
+      "rejected": true,
+      "reason": "('addressed numeric annotation', '8±0,05', 301.2, 318)"
+    },
+    {
+      "case": "PDF wrong_slope_ra",
+      "rejected": true,
+      "reason": "Ra assigned to addressed face"
+    },
+    {
+      "case": "PDF axis_through_bore",
+      "rejected": true,
+      "reason": "physical axis intersects bore label"
+    },
+    {
+      "case": "PDF wrong_fit",
+      "rejected": true,
+      "reason": "numeric H7 upper deviation, zero not printed"
+    },
+    {
+      "case": "PDF wrong_bore_ra",
+      "rejected": true,
+      "reason": "Ra assigned to addressed face"
+    },
+    {
+      "case": "PDF wrong_tt",
+      "rejected": true,
+      "reason": "('technical requirement', '    линейных размеров ±0,2 мм, углов ±1°.')"
+    },
+    {
+      "case": "PDF old_tt",
+      "rejected": true,
+      "reason": "technical requirement above Form1 within its width"
+    }
+  ],
+  "negative_count": 35,
+  "exact_pdf_repeat": true,
+  "step_sha256": "40a9e34902cae46a3caa32411a6e8dd03a1f6af427f42443d91f40000bc2a3e8",
+  "pdf_sha256": "95ca4dd41a36b5b5029bd7fa3949ba9e1d057a36481ff769061c3f9bc160614a",
+  "requirements_sha256": "30ea96352d92cffd82557bce835c2c8f8d54bf7c5c7b6fda469a3267269f9a21",
+  "manufacturing_release_allowed": false
+}

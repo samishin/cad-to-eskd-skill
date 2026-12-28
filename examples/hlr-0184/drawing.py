@@ -55,14 +55,25 @@ def render(step,pdf,mutation=None):
  s.hd(45,201,30,84,86,w('length_dim','78±0,2','79±0,2'))
  s.hd(45,81,48,84,70,w('left_length','18±0,1','19±0,1'))
  s.hd(81,129,48,70,70,w('tri_length','24±0,1','25±0,1'))
- s.leader(F((8,14)),(60,64),(35,64),w('left_d','⌀28±0,1','⌀29±0,1'))
+ # Keep the contour target; place the diameter text between the two
+ # length extension lines rather than letting x45 cross its glyphs.
+ s.leader(F((8,14)),(60,64),(35 if mutation=='left_d_overlap' else 79,64),w('left_d','⌀28±0,1','⌀29±0,1'))
  s.leader(F((66,12)),(179,64),(208,64),w('right_d','⌀24±0,1','⌀25±0,1'))
  s.leader(F((.5,-13.5)),(34,147),(65,147),w('chamfer_left','1±0,1×45°','2±0,1×45°'))
  s.leader(F((77.5,-11.5)),(207,146),(240,146),w('chamfer_right','1±0,1×45°','2±0,1×45°'))
  rough_lead(s,F((30,-10)),(111,145),w('tri_ra','3,2','1,6'))
  rough_lead(s,F((65,-12)),(163,151),w('cyl_ra','1,6','3,2'))
  for fn in (F,A):
-  p0=fn((0,0));p1=fn((78,0));s.center((p0[0]-7,p0[1]),(p1[0]+5,p1[1]),anchors=[p0,p1])
+  p0=fn((0,0));p1=fn((78,0))
+  if fn is F:s.center((p0[0]-7,p0[1]),(p1[0]+5,p1[1]),anchors=[p0,p1])
+  else:
+   from centerlines import center_segments
+   # Only the existing A-A phase is trimmed at the vertical bore label.
+   gaps=[] if mutation=='bore_axis_overlap' else [(484,494) if mutation=='bore_axis_excess' else (486.65,491.95)]
+   for a,b in center_segments((p0[0]-7,p0[1]),(p1[0]+5,p1[1]),anchors=[p0,p1]):
+    pieces=[(a[0],b[0])]
+    for lo,hi in gaps:pieces=[v for x,y in pieces for v in ((x,min(y,lo)),(max(x,hi),y)) if v[1]-v[0]>1e-6]
+    for x,y in pieces:s.line((x,p0[1]),(y,p0[1]),.2)
  s.center((38,235),(81,235),anchors=[(45,235)]);s.center((129,235),(206,235),anchors=[(201,235)])
  if mutation=='duplicate_axis':s.center((81,235),(129,235))
  for x in (35,208):cut_mark(s,(x,235),'А',w('reverse_A',(0,-1),(0,1)))
@@ -80,7 +91,15 @@ def render(step,pdf,mutation=None):
  s.hd(234,314,281,262,262,w('tri_width','32±0,1','33±0,1'))
  s.vd(328,187,262,274,314,w('tri_height','30±0,1','31±0,1'))
  s.vd(220,237,262,234,234,w('tri_base','10±0,1','11±0,1'))
- s.center((235,237),(320,237),anchors=[(274,237)]);s.center((274,183),(274,291),anchors=[(274,237)]);s.text(279,233,'О',3.5)
+ s.center((235,237),(320,237),anchors=[(274,237)])
+ # Preserve section B-B centre crossing and all strokes outside its width text.
+ from centerlines import center_segments
+ gaps=[] if mutation=='tri_axis_overlap' else [(272,284) if mutation=='tri_axis_excess' else (275.85,281.25)]
+ for a,b in center_segments((274,183),(274,291),anchors=[(274,237)]):
+  pieces=[(a[1],b[1])]
+  for lo,hi in gaps:pieces=[v for x,y in pieces for v in ((x,min(y,lo)),(max(x,hi),y)) if v[1]-v[0]>1e-6]
+  for x,y in pieces:s.line((274,x),(274,y),.2)
+ s.text(279,233,'О',3.5)
  center(s,G((0,0)),48,55);s.text(458,234,'О',3.5)
  general_finish(s,tip=(524,22),bracket_tip=(574,20),value='Ra 6,3',brackets=(565,586,17),main_scale=w('general_unscaled',1.5,1),bracket_scale=w('bracket_oversized',1,1.5))
  for y,t in TT:s.text(405,y,t,3,False)
