@@ -93,11 +93,17 @@ with tempfile.TemporaryDirectory() as work:
     script_dir=Path(skill["path"]).parent/"scripts"
     preflight=run_json([sys.executable,str(script_dir/"profile_preflight.py"),*ROUTE],
                        cwd=project,env=env)
-    assert preflight["route"]=="reference" and preflight["profile_reference"]=="references/stepped-section.md"
-    assert preflight["unhandled_features"]==[] and preflight["release_allowed"] is False
-    report=run_json([sys.executable,"-S",str(script_dir/"check_bundle.py")],cwd=project,env=env)
+    # The previously fixed-reference example has since gained a guarded live
+    # draft route. Preserve the stricter semantic checks, not the stale label.
+    assert preflight["route"]=="draft" and preflight["profile_reference"]=="references/stepped-section.md"
+    assert preflight["auto_draft_candidate"] is True and "prepare --profile stepped_section" in preflight["draft_entrypoint"]
+    assert preflight["unhandled_features"]==[] and preflight["missing_required_features"]==[] and preflight["release_allowed"] is False
+    blocked=run_json([sys.executable,str(script_dir/"profile_preflight.py"),*ROUTE,"unknown_feature"],cwd=project,env=env)
+    assert blocked["route"]=="manual" and blocked["unhandled_features"]==["unknown_feature"]
+    assert blocked["auto_draft_candidate"] is False and blocked["draft_entrypoint"] is None and blocked["release_allowed"] is False
+    report=run_json([sys.executable,str(script_dir/"check_bundle.py")],cwd=project,env=env)
     assert report["package_integrity"]=="pass" and report["files_checked"]==34
     assert report["release_guard_scopes"]==3 and report["production_allowed"] is False
     assert snapshot(package)==before
 
-print("PASS: скилл найден один раз, маршрут А2 и 34 файла проверены из папки другого проекта.")
+print("PASS: скилл найден один раз, ограниченный черновой маршрут А2 и 34 файла проверены из папки другого проекта.")

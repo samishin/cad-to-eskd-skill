@@ -1,6 +1,6 @@
 {
   "scope": "selected actual grid and field review; not full specification or manufacturing approval",
-  "passed": 20,
+  "passed": 21,
   "sheets": [
     {
       "id": "СПУРВ.0027",
@@ -578,6 +578,36 @@
       "id": "СПУРВ.0180",
       "spec_path": "examples/hlr-0180/specification.pdf",
       "spec_sha256": "bae1f1469e0a764513db54137b8f9d30144d847e44e7d9750d929b042f858446",
+      "status": "passed",
+      "evidence": {
+        "form2_mm": [
+          185,
+          40
+        ],
+        "checked_graphs": [
+          "1",
+          "2",
+          "4",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "graph9": "unknown_blank_blocker",
+        "graph35": "not_inserted_without_authority",
+        "required_segments": 24,
+        "organization_verified": false,
+        "release_allowed": false
+      },
+      "release_allowed": false
+    },
+    {
+      "id": "СПУРВ.0227",
+      "spec_path": "examples/hlr-0227/specification.pdf",
+      "spec_sha256": "fade5db712116cf9e717803ce4da1f21c3af0ed87ebf02e72b2ef255e85a66c5",
       "status": "passed",
       "evidence": {
         "form2_mm": [

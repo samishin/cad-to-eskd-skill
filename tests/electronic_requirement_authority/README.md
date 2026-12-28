@@ -1,0 +1,5 @@
+# Synthetic electronic requirement source contract
+
+3 positive base cases, 40 negative scenarios across subtest groups after independent adversarial review. See [normative context](../../references/electronic-requirement-authority.md). Only manually normalized synthetic records checked; no CAD/PMI/PDF extraction or exhaustive compliance claim. Source duplication, even equal values, is referred to review by conservative project policy, not stated as a universal normative violation. Only geometry nominal in mm, attribute/annotation/drawing fields listed in `FIELDS` are supported. Auxiliary documents and chosen source require explicit confirmation. No release permission.
+
+An independent review found invalid PASS on missing attribute explanation, unconfirmed absence of annotation role, wrong source of reference, inverted limits outside expected fields, missing observed reciprocal link location, malformed decimal tokens. Each corrected gate was rerun. Role/statement/location flags are explicitly normalized observations, not proof of extraction.

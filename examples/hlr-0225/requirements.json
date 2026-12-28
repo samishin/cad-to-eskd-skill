@@ -1,0 +1,11 @@
+{
+ "schema":1,"designation":"СПУРВ.0225","name":"Плита контрольная","material":"Сталь 45 ГОСТ 1050-2013","revision":"01",
+ "authority":"Авторское гражданское учебное задание: номиналы CAD; отклонения и Ra назначены отдельно только для примера; не утверждённая КД.","manufacturing_release_allowed":false,
+ "body":{"length":100,"width":60,"height":20,"deviation_mm":0.2},
+ "keyhole":{"left_center":[24,30],"right_center":[74,30],"center_spacing":50,"center_deviation_mm":0.1,"left_lower_radius":12,"left_upper_radius":16,"right_radius":8,"radius_deviation_mm":0.1,"neck_width":8,"neck_deviation_mm":0.1,"upper_step_depth":5,"depth_deviation_mm":0.1,
+ "left_tangent_blend_radius":0.8,"left_tangent_blend_count":4,"right_tangent_blend_radius":1.2,"right_tangent_blend_count":2,"blend_deviation_mm":0.05,"tangent_blends":true},
+ "holes":[{"id":"О1","x":10,"y":10,"through_diameter":6,"deviation_mm":0.1},{"id":"О2","x":90,"y":50,"through_diameter":6,"deviation_mm":0.1}],
+ "local_Ra":{"plate_bottom":3.2,"all_keyhole_vertical_walls":1.6,"step_floor":3.2,"both_hole_walls":3.2},"general_Ra":6.3,"general_scope":"Все прочие поверхности, кроме явно адресованных стенок и плоскостей.",
+ "detail":{"source_radius_mm":3.5,"enlarged_scale":10,"left_detail":"В","right_detail":"Г"},
+ "organization_confirmed":false,"mass_confirmed":false,"no_load_or_process_claim":true
+}

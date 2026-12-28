@@ -1,0 +1,14 @@
+{
+ "schema":1,"designation":"СПУРВ.0228","name":"Шпиндель измерительный","material":"Сталь 45 ГОСТ 1050-2013","revision":"01",
+ "authority":"Авторское гражданское учебное задание: номиналы CAD; отклонения и Ra назначены отдельно только для примера; не утверждённая КД.",
+ "manufacturing_release_allowed":false,
+ "length":150,"outer_stages":[{"x":[0,28],"diameter":36},{"x":[28,48],"diameter":48},{"x":[48,99],"diameter":40},{"x":[99,124],"diameter":36},{"x":[124,150],"diameter":28}],
+ "outer_deviation_mm":0.1,"station_deviation_mm":0.1,"overall_deviation_mm":0.2,
+ "groove":{"x_start":64,"width":6,"diameter":34,"deviation_mm":0.1},
+ "axial_bore":{"diameter":12,"left_diameter":20,"left_depth":12,"right_diameter":16,"right_depth":12,"deviation_mm":0.1},
+ "radial_ports":[{"id":"О1","x":84,"axis":"Z","direction":"+","y":0,"diameter":8,"counterbore_diameter":12,"counterbore_floor_z":15,"through_to_axial_bore":true,"deviation_mm":0.1},
+                 {"id":"О2","x":111,"axis":"Y","direction":"+","z":3,"diameter":6,"through_to_axial_bore":true,"deviation_mm":0.1}],
+ "local_Ra":{"outer_stage_3":1.6,"through_axial_bore":0.8},"general_Ra":6.3,"general_scope":"Все прочие поверхности, кроме явно названных цилиндрических поверхностей Ø40 и Ø12",
+ "section_planes":{"A":{"axis":"Y","coordinate":0,"observer":-1,"type":"full"},"B":{"axis":"X","coordinate":111,"observer":1,"type":"removed_section"}},
+ "organization_confirmed":false,"mass_confirmed":false,"no_load_or_process_claim":true
+}

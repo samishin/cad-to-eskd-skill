@@ -66,7 +66,8 @@
     "actual_HLR_and_section_samples": [
       2044,
       893,
-      353,
+      277,
+      914,
       308
     ],
     "dimension_lines_checked": 11,
@@ -100,6 +101,9 @@
       "line_mm": 0.22
     },
     "pin_hole_true_section_loops": 2,
+    "full_cut_scale": "2:1",
+    "full_cut_HLR_samples": 914,
+    "retained_hex_rear_edges": 6,
     "pin_hole_wall_raster_checked": true
   },
   "mutations_rejected": [
@@ -244,6 +248,14 @@
       "('addressed size', (95, 288, 129, 296), '2скр.R0,6±0,05', '2скр.R0,4±0,05')"
     ],
     [
+      "removed_A",
+      "('physical HLR vector', 3)"
+    ],
+    [
+      "wrong_cut_scale",
+      "explicit special profile, no production"
+    ],
+    [
       "pin hole wall mask",
       "raster HLR and section"
     ]
@@ -273,7 +285,7 @@
   "STEP_same_except_FILE_NAME_time": true,
   "sha256": {
     "SPURV-0103.step": "8303e679e9facbb374c276423b9d53fabfbb141e5a6b6bab1f90d430a45ead99",
-    "SPURV-0103.pdf": "73fa07ac311787c6d31f0be955481f42b71955ea0e6f716b908b9b119bc70851",
+    "SPURV-0103.pdf": "54d06a8cf1e002172b9d09ac7069f44f1d47b7488326d8aaa835a83c60eadf0e",
     "requirements.json": "57fdf11cb806af10943f8027b5433427e118feade3b0b518ca4026a9a3161797"
   }
 }

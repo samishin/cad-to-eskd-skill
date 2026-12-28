@@ -1,0 +1,146 @@
+{
+  "status": "pass",
+  "geometry": {
+    "faces": 25,
+    "analytic_volume_mm3": 145701.04476957838,
+    "imported_volume_mm3": 145701.04476957806,
+    "cylinders": 6,
+    "planes": 19,
+    "connectivity_witnesses": 22
+  },
+  "pdf": {
+    "native_HLR_segment_counts": [
+      5,
+      521,
+      205,
+      251
+    ],
+    "addressed_texts": 28,
+    "hatch_sample_results": {
+      "A": {
+        "samples_void_material": [
+          574,
+          541
+        ],
+        "black_ratios": [
+          0.05574912891986063,
+          1.0
+        ]
+      },
+      "B": {
+        "samples_void_material": [
+          140,
+          1020
+        ],
+        "black_ratios": [
+          0.014285714285714285,
+          1.0
+        ]
+      }
+    },
+    "release_allowed": false
+  },
+  "negatives": [
+    {
+      "case": "STEP length",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP chamfer",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP floor1",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP floor2",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP pocket_x",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP port_y",
+      "rejected": true,
+      "reason": "6 cylinder addresses, radii, length and wall area"
+    },
+    {
+      "case": "STEP port_dia",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "STEP hole_x",
+      "rejected": true,
+      "reason": "6 cylinder addresses, radii, length and wall area"
+    },
+    {
+      "case": "STEP counter_depth",
+      "rejected": true,
+      "reason": "independent analytic volume"
+    },
+    {
+      "case": "PDF no_hatch_A",
+      "rejected": true,
+      "reason": "('actual hatch material/void', 'A', [574, 541], [0.05574912891986063, 0.009242144177449169])"
+    },
+    {
+      "case": "PDF no_hatch_B",
+      "rejected": true,
+      "reason": "('actual hatch material/void', 'B', [140, 1020], [0.014285714285714285, 0.00196078431372549])"
+    },
+    {
+      "case": "PDF wrong_chamfer",
+      "rejected": true,
+      "reason": "('addressed text', '1×45°', (83, 29.5))"
+    },
+    {
+      "case": "PDF missing_cut_mark",
+      "rejected": true,
+      "reason": "section mark"
+    },
+    {
+      "case": "PDF wrong_cut_dir",
+      "rejected": true,
+      "reason": "('arrow direction', (78, 224), (0, -1))"
+    },
+    {
+      "case": "PDF wrong_depth_tol",
+      "rejected": true,
+      "reason": "('addressed text', '12±0,1', (339.3, 55))"
+    },
+    {
+      "case": "PDF wrong_fit",
+      "rejected": true,
+      "reason": "('addressed text', '⌀10H7', (349.3, 54.2))"
+    },
+    {
+      "case": "PDF swap_ra",
+      "rejected": true,
+      "reason": "Ra address text"
+    },
+    {
+      "case": "PDF wrong_tt",
+      "rejected": true,
+      "reason": "('TT', '2. Координаты осей общие для двух торцов.')"
+    },
+    {
+      "case": "PDF old_tt",
+      "rejected": true,
+      "reason": "TT within stamp width"
+    }
+  ],
+  "negative_count": 19,
+  "exact_pdf_repeat": true,
+  "step_sha256": "f09bec7b538af93cd06e71d9ae186f30b9867024429365aedeceefecee8e6ec1",
+  "pdf_sha256": "aecabf268fc3a49a2b60c86e5c914d990cc9965121955e9f9a9b413c0b44901d",
+  "requirements_sha256": "c376f7ee4e6b0d14c90072b5e92ea0521c09ed9d32d4ee177ae1070549600c2f",
+  "manufacturing_release_allowed": false
+}
