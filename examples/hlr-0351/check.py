@@ -1,3 +1,4 @@
+from terminal_tick import audit_pdf
 import math,hashlib,json,sys,tempfile
 from pathlib import Path
 import numpy as np,fitz,cadquery as cq
@@ -45,6 +46,7 @@ def check_model(path):
   aa=sorted(area(lp)for lp in closed_loops(g['section']));need(len(aa)==(2,2,3)[i] and abs(sum(aa)-section_areas()[i])<.001,'actual independent section area and separated material islands');areas.append(aa)
  return s,gs,{'faces':30,'actual_cylinders':cy,'actual_cone':co,'analytic_volume_mm3':expected_volume(),'actual_volume_mm3':s.Volume(),'actual_material_void_witnesses':dict(counts),'actual_normal_address_witnesses':probes,'actual_sections':areas,'section_material_islands':[2,2,3],'actual_axis_angle_deg':35,'skew_axis_distance_mm':3}
 def check_pdf(path,s,gs):
+ audit_pdf(path,'0351')
  with fitz.open(str(path)) as d:
   need(len(d)==1 and d[0].rotation==0,'one unrotated A1 sheet');p=d[0];verify_form1(p,page_format='А1',designation='СПУРВ.0351',name='Кронштейн измерительного упора',scale='2:1',material='',revision='01',blank_organization=True);aux=check_aux(p,'СПУРВ.0351')
   # This flat black drawing profile does not permit opaque nonblack overpaint (including local white masks).
@@ -85,8 +87,8 @@ def check_pdf(path,s,gs):
   for q,r in [((65,121),(36,121)),((65,145),(36,145)),((65,335),(65,368)),((285,335),(285,368)),((65,215),(36,215)),((65,335),(36,335)),((379,224),(379,188)),((399,224),(399,188)),((379,238),(379,198)),((385,238),(385,198)),((x0,226),(x0,208)),((x1,226),(x1,208)),((cx1-12,481),(48,481)),((cx1-12,489),(48,489))]:need(exact(q,r,.30),'actual extension from geometric feature')
   leaders=[(F((33-16/rt,32+16/rt)),(78,39),(42,39)),(G((uc+12/rt,35+12/rt)),(680,42),(726,42)),(T((17,17)),(88,276),(51,276)),(T((84+12*u[0],38+12*u[1])),(290,236),(323,236)),(T((10+6/rt,47+6/rt)),(102,200),(120,200)),(T((99+4.5/rt,7-4.5/rt)),(287,352),(312,352)),(T((60,50)),(176,197),(190,197)),(A((19,38)),(425,214),(463,214)),(A((13,41)),(368,209),(335,209)),(B((nn+1,40)),(660,198),(697,198)),(B((nn-3.5,40.5)),(593,191),(550,191)),(C((c1-3.5,5)),(cx1-25,465),(cx1-50,465)),(C((c1+6,10)),(cx1+24,452),(cx1+52,452)),(C((c2+4.5,6)),(cx2+25,460),(cx2+55,460))]
   for q,el,end in leaders:need(exact(q,el,.30)and exact(el,end,.30),'actual leader from addressed feature');arr(q,(q[0]-el[0],q[1]-el[1]))
-  marks=[(q,(-1,0),(0,1))for q in((131,204),(131,343))]+[(T((84+n[0]*v,38+n[1]*v)),(-u[0],u[1]),(n[0],-n[1]))for v in(-51,32)]+[(T((x,47+(x-10)*(-40/89))),(-nc[0],nc[1]),(cc[0],-cc[1]))for x in(-2,125)]
-  for q,d0,u0 in marks:need(exact(plus(q,u0,-5),plus(q,u0,5),.8)and exact(plus(q,d0,-12),q,.30),'actual cut station and direction');arr(q,d0,True)
+  marks=[(q,(-1,0),(0,1))for q in((131,204),(131,343))]+[(T((84+n[0]*v,38+n[1]*v)),(-u[0],u[1]),(n[0],-n[1]))for v in(-51,32)]+[(plus(T((x,47+(x-10)*(-40/89))),(cc[0],-cc[1]),-3 if x==-2 else 0),(-nc[0],nc[1]),(cc[0],-cc[1]))for x in(-2,125)]
+  for q,d0,u0 in marks:need(exact(plus(q,d0,-12),q,.30),'actual cut station and direction');arr(q,d0,True)
   q=(233-42*n[0],259+42*n[1]);d0=(n[0],-n[1]);need(exact(plus(q,d0,-13),q,.30),'actual normal auxiliary sight direction');arr(q,d0,True)
   # Physical angle arcs and directed dimension arrows on the actual E2 azimuth, not a projected ellipse.
   q=T((84,38));a0=(q[0]+25,q[1]);a1=(q[0]+25*u[0],q[1]-25*u[1]);need(exact(q,(q[0]+34,q[1]),.30)and exact(q,(q[0]+34*u[0],q[1]-34*u[1]),.30),'actual two angle rays');arr(a0,(0,1));arr(a1,(-u[1],-u[0]));need(any(abs((r.get('width')or 0)/U-.30)<.005 and any(it[0]=='c' and ((eq(tuple(v/U for v in it[1]),a0,.04)and eq(tuple(v/U for v in it[-1]),a1,.04))or(eq(tuple(v/U for v in it[-1]),a0,.04)and eq(tuple(v/U for v in it[1]),a1,.04)))for it in r['items'])for r in paths),'actual angular arc endpoints');need(black((q[0]+25*math.cos(t/2),q[1]-25*math.sin(t/2))),'actual angle arc ink')

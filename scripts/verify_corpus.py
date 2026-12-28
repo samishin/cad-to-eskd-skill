@@ -21,6 +21,8 @@ from fourth_wave_routes import PROFILES as FOURTH_WAVE_PROFILES
 ROUTES.update(FOURTH_WAVE_PROFILES)
 from fifth_wave_routes import ACTIVE_PROFILES as FIFTH_WAVE_PROFILES
 ROUTES.update(FIFTH_WAVE_PROFILES)
+from sixth_wave_routes import PROFILES as SIXTH_WAVE_PROFILES
+ROUTES.update(SIXTH_WAVE_PROFILES)
 
 def canonical(base,rel):
     if not isinstance(rel,str) or not rel.strip():
@@ -108,6 +110,11 @@ def _run(base,script,*arguments,interpreter=sys.executable,timeout=100):
 
 def _measure_archived(row,base,lib,cad_python,folder):
     kind=row["profile"]
+    from terminal_transition_gate import BINDINGS,validate as validate_terminal
+    sid=row['id'].split('.')[-1]
+    if sid in BINDINGS:validate_terminal(base,sid)
+    if kind in SIXTH_WAVE_PROFILES:
+        return json.loads(_run(base,'scripts/sixth_wave_pair.py',kind,row['step'],row['pdf'],row['requirements'],timeout=900))
     if kind in FIFTH_WAVE_PROFILES:
         return json.loads(_run(base,'scripts/fifth_wave_pair.py',kind,row['step'],row['pdf'],row['requirements'],timeout=600))
     if kind in FOURTH_WAVE_PROFILES:

@@ -3,7 +3,7 @@
   "revision": "01",
   "profile": "civil_rectangular_gauge_block_swept_round_bottom_slot_connected_square_pocket",
   "step_sha256": "e77532b14c02df8fa3af0850d689eb8ac9febc91ab6e8a0bd65d3a3fa6eeb73a",
-  "pdf_sha256": "1ab7327c7bdd3261180b12b7a882b4c1faa940d5046b227c0dd0795758027ea7",
+  "pdf_sha256": "ee8e7748a6da225b5dda6c6c2d6cf56c35464c84090749b9caef77c4c6e39f3b",
   "profile_requirements_sha256": "a2edc582db63c29e38e9a5c81014efc296cd897bc0ff24a915305ceff186782a",
   "manufacturing_release_allowed": false,
   "release_blockers": [
@@ -11,5 +11,12 @@
     "Не утверждены материал, Ra, способ изготовления криволинейного паза и контроль производства",
     "Не подтверждены функциональная точность, нагрузка, прочность и технологическая реализуемость",
     "Полный независимый нормоконтроль и нативный КОМПАС/CDW не проверены"
-  ]
+  ],
+  "terminal_correction_sha256": "bc999f0575a44f0cb68e5c4a941b9cfa8f4f0e1ef6ca849ef06224680f8cedc4",
+  "terminal_correction_scope": "selected physically verified cut-terminal length and end offset only",
+  "terminal_strict_profile_report_sha256": "0cd9dcc231bc808a58fd60f75aae23bfe8198c0c6106ba020cc4eef43a399db9",
+  "terminal_new_negative_count": 11,
+  "terminal_existing_negative_count": 27,
+  "terminal_exact_pdf_replay": true,
+  "terminal_preexisting_glyph_review": []
 }

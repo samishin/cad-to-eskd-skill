@@ -3,12 +3,19 @@
   "revision": "01",
   "profile": "civil_tapered_longitudinal_multitooth_profile_two_station_same_phase",
   "step_sha256": "698eed316261d9ab3116df7b2f60c42e0249a1f8ecc5261705ed8c4a08f90804",
-  "pdf_sha256": "cc46ad184a36e83d765ab60e7e2a6c82d6a16bd85cadfe6a63131af6ff0ebb67",
+  "pdf_sha256": "dfd8e3f21bdaa924047ed59ac304af42080a035d366cd94aa80f6d5e5ad5af7a",
   "profile_requirements_sha256": "0d48f14703e9144c5d784e68661b72ba1493d13e223a0d8ba1001e15af195eb1",
   "manufacturing_release_allowed": false,
   "release_blockers": [
     "Авторский внутренний полигональный конический профиль из 30 наклонных плоскостей; не доказаны стандартизованное шлицевое сопряжение, исходный контур, нагрузки, функциональная работоспособность.",
     "Учебные допуски и локальные Ra, материал, масса, технология, расчет прочности и функциональное сопряжение не заданы.",
     "Подписи, организация-разработчик, независимый полный нормоконтроль, нативный КОМПАС/CDW не подтверждены."
-  ]
+  ],
+  "terminal_correction_sha256": "f3a7ede2135f2d9c8eb13241713bd32270028f19739263ba4defb2058bc2ac0a",
+  "terminal_correction_scope": "selected physically verified cut-terminal length and end offset only",
+  "terminal_strict_profile_report_sha256": "e296c46fd3409efc7648c1dd7633d32368fb6126cff0ca91e9b587768d1860e8",
+  "terminal_new_negative_count": 11,
+  "terminal_existing_negative_count": 53,
+  "terminal_exact_pdf_replay": true,
+  "terminal_preexisting_glyph_review": []
 }

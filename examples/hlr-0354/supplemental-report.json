@@ -1,0 +1,198 @@
+{
+  "pdf_sha256": "723ad320ec508f08c0984c6a402c7406f96c59f4c1ca55bd1a477a47943f1188",
+  "step_sha256": "027a34b60e3c2408888401894d75f6aa0784895c0771153deb4c6991831bd810",
+  "actual_local_roughness_crops": [
+    {
+      "surface": "P.minusX",
+      "state": "machined",
+      "label": "Ra 3,2",
+      "true_contact": [
+        120,
+        94
+      ],
+      "actual_model_probe": [
+        15,
+        -10,
+        18
+      ],
+      "crop_mm": [
+        92.5,
+        78.6,
+        119,
+        89.1
+      ],
+      "pixel_exact": 156123
+    },
+    {
+      "surface": "P.plusX",
+      "state": "machined",
+      "label": "Ra 3,2",
+      "true_contact": [
+        200,
+        94
+      ],
+      "actual_model_probe": [
+        55,
+        -10,
+        18
+      ],
+      "crop_mm": [
+        204,
+        78.6,
+        238,
+        89.1
+      ],
+      "pixel_exact": 200445
+    },
+    {
+      "surface": "R.minusX",
+      "state": "machined",
+      "label": "Ra 3,2",
+      "true_contact": [
+        262,
+        94
+      ],
+      "actual_model_probe": [
+        86,
+        -6,
+        18
+      ],
+      "crop_mm": [
+        227,
+        58.6,
+        261,
+        69.2
+      ],
+      "pixel_exact": 201804
+    },
+    {
+      "surface": "R.plusX",
+      "state": "unmachined_cast",
+      "label": "Ra 12,5",
+      "true_contact": [
+        342,
+        94
+      ],
+      "actual_model_probe": [
+        126,
+        -6,
+        18
+      ],
+      "crop_mm": [
+        342.6,
+        79.6,
+        376,
+        90.2
+      ],
+      "pixel_exact": 198290
+    },
+    {
+      "surface": "Q.minusX",
+      "state": "unmachined_cast",
+      "label": "Ra 12,5",
+      "true_contact": [
+        246,
+        191
+      ],
+      "actual_model_probe": [
+        78,
+        108,
+        21
+      ],
+      "crop_mm": [
+        207,
+        185.6,
+        243,
+        196.1
+      ],
+      "pixel_exact": 212148
+    },
+    {
+      "surface": "Q.plusX",
+      "state": "unmachined_cast",
+      "label": "Ra 12,5",
+      "true_contact": [
+        326,
+        191
+      ],
+      "actual_model_probe": [
+        118,
+        108,
+        21
+      ],
+      "crop_mm": [
+        331.5,
+        185.6,
+        367,
+        196.1
+      ],
+      "pixel_exact": 209160
+    },
+    {
+      "surface": "F1.bottom",
+      "state": "machined",
+      "label": "Ra 1,6",
+      "true_contact": [
+        489,
+        157
+      ],
+      "actual_model_probe": [
+        22,
+        19.5,
+        -6
+      ],
+      "crop_mm": [
+        489,
+        164.6,
+        525,
+        175.2
+      ],
+      "pixel_exact": 213601
+    },
+    {
+      "surface": "F2.bottom",
+      "state": "machined",
+      "label": "Ra 1,6",
+      "true_contact": [
+        548,
+        292
+      ],
+      "actual_model_probe": [
+        117,
+        66,
+        -6
+      ],
+      "crop_mm": [
+        553,
+        305.6,
+        590,
+        316.2
+      ],
+      "pixel_exact": 220752
+    }
+  ],
+  "actual_negative_rejections": [
+    [
+      "rough_added_crossing",
+      "('physical roughness shelf crop extra or missing ink', 'P.minusX', 1398)"
+    ],
+    [
+      "rough_bar_mask",
+      "('physical roughness shelf crop extra or missing ink', 'P.minusX', 176)"
+    ],
+    [
+      "rough_cast_ring_top_mask",
+      "('physical roughness shelf crop extra or missing ink', 'R.plusX', 166)"
+    ],
+    [
+      "rough_shelf_mask",
+      "('physical roughness shelf crop extra or missing ink', 'R.plusX', 392)"
+    ],
+    [
+      "sight_head_mask",
+      "('actual bottom view arrow', ['HEAD_INK_OCCLUDED'])"
+    ]
+  ],
+  "manufacturing_release_allowed": false,
+  "scope": "selected local roughness crop and true CAD contour adress, explicit method only, actual sight arrow head; not universal"
+}

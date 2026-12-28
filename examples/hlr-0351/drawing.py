@@ -1,3 +1,4 @@
+from terminal_tick import draw_tick
 from geometry import ROOT,validate_authority,views
 import math,cadquery as cq
 from sheet_style import S,U,CAP
@@ -26,7 +27,11 @@ def big(s,q,d):
  x,y=q;dx,dy=d;v=(x-5.5*dx,y-5.5*dy);s.poly([q,(v[0]-.85*dy,v[1]+.85*dx),(v[0]+.85*dy,v[1]-.85*dx)],fill=1)
 def mark(s,q,d,axis,t,xy,m):
  if m=='reverse_'+t:d=(-d[0],-d[1])
- s.line((q[0]-5*axis[0],q[1]-5*axis[1]),(q[0]+5*axis[0],q[1]+5*axis[1]),.8);s.line((q[0]-12*d[0],q[1]-12*d[1]),q,.30);big(s,q,d);s.text(*xy,t,7)
+ sg=(-1 if q[1]<250 else 1) if t=='А' else ((-1 if q[1]>260 else 1) if t=='Б' else (-1 if q[0]<100 else 1))
+ if t=='В' and sg==-1 and m not in ('terminal_old','relocation_missing_shift'):
+  q=(q[0]-3*axis[0],q[1]-3*axis[1])
+  if m=='relocation_wrong_station':q=(q[0]+axis[1],q[1]-axis[0])
+ draw_tick(s,q,(sg*axis[0],sg*axis[1]),5,m,first=(t=='А' and sg==-1),width=.8,first_vector=(-axis[0],-axis[1]));s.line((q[0]-12*d[0],q[1]-12*d[1]),q,.30);big(s,q,d);s.text(*xy,t,7)
 def table(s,xs,y0,rows):
  dy=12
  for i in range(len(rows)+1):s.line((xs[0],y0+dy*i),(xs[-1],y0+dy*i),.60 if i in (0,len(rows)) else .30)

@@ -1,3 +1,4 @@
+from terminal_tick import draw_tick
 from geometry import *
 from sheet_style import S,U,CAP
 from paper_form1_layout import form1
@@ -28,7 +29,8 @@ def big(s,q,d):
  x,y=q;dx,dy=d;u=(x-5.5*dx,y-5.5*dy);s.poly([q,(u[0]-.85*dy,u[1]+.85*dx),(u[0]+.85*dy,u[1]-.85*dx)],fill=1)
 def mark(s,q,d,u,label,m):
  if m=='reverse_'+label:d=(-d[0],-d[1])
- s.line((q[0]-5*u[0],q[1]-5*u[1]),(q[0]+5*u[0],q[1]+5*u[1]),.8)
+ sg=(1 if q[1]>250 else -1) if label=='А' else (-1 if q[0]>478 else 1)
+ draw_tick(s,q,(sg*u[0],sg*u[1]),5,m,first=(label=='А' and q[1]>250),width=.8,first_vector=(-u[0],-u[1]))
  s.line((q[0]-12*d[0],q[1]-12*d[1]),q,.30);big(s,q,d);s.text(q[0]-20*d[0]+4*u[0],q[1]-20*d[1]+4*u[1]+2,label,7)
 def arc_axis(s,c,r,a,b,m=None):
  from centerlines import center_segments

@@ -1,0 +1,1207 @@
+{
+  "schema": "selected_physical_addresses_edu_v1",
+  "designation": "СПУРВ.0355",
+  "revision": "01",
+  "step_sha256": "ca2eca9e90b85784fda9ce41e2190f3e5ddeb34cfbb2487a5c8859f150a77969",
+  "pdf_sha256": "5b04594fb3d5659666f42ac35a2e9023c7bf3eaa733db21c7addb948dd3fb0d9",
+  "requirements_sha256": "d9718213cdf98990c6a0af4b049f2cf44b707f729d02956b03bfbfee523c53df",
+  "coordinates": "paper_mm_top_left",
+  "selected_dimension_addresses": [
+    {
+      "id": "body_width",
+      "nominal_mm": 120,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          80,
+          125
+        ],
+        [
+          320,
+          125
+        ]
+      ],
+      "authority_json_address": "/shell/bottom_half_x*2",
+      "text": "120",
+      "bbox_mm": [
+        197.19998,
+        120.12514,
+        202.79964,
+        124.87216
+      ],
+      "glyph_origins_mm": [
+        [
+          197.19998,
+          123.40026
+        ],
+        [
+          198.6953,
+          123.40026
+        ],
+        [
+          200.74599,
+          123.40026
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "body_height",
+      "nominal_mm": 24,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          53,
+          62
+        ],
+        [
+          53,
+          110
+        ]
+      ],
+      "authority_json_address": "/shell/z_open",
+      "text": "24",
+      "bbox_mm": [
+        47.92489,
+        83.84517,
+        52.67191,
+        88.1535
+      ],
+      "glyph_origins_mm": [
+        [
+          51.20001,
+          88.15349
+        ],
+        [
+          51.20001,
+          86.10278
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "BA_x",
+      "nominal_mm": 30,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          140,
+          382
+        ],
+        [
+          200,
+          382
+        ]
+      ],
+      "authority_json_address": "/bosses/0/center_xy/0 (negative X)",
+      "text": "30",
+      "bbox_mm": [
+        167.91855,
+        377.12509,
+        172.07987,
+        381.87208
+      ],
+      "glyph_origins_mm": [
+        [
+          167.91855,
+          380.40021
+        ],
+        [
+          170.02623,
+          380.40021
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "BB_x",
+      "nominal_mm": 25,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          200,
+          398
+        ],
+        [
+          250,
+          398
+        ]
+      ],
+      "authority_json_address": "/bosses/1/center_xy/0",
+      "text": "25",
+      "bbox_mm": [
+        222.88493,
+        393.12506,
+        227.11678,
+        397.87205
+      ],
+      "glyph_origins_mm": [
+        [
+          222.88493,
+          396.40018
+        ],
+        [
+          224.93565,
+          396.40018
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "BA_y",
+      "nominal_mm": 15,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          105,
+          270
+        ],
+        [
+          105,
+          300
+        ]
+      ],
+      "authority_json_address": "/bosses/0/center_xy/1 (negative Y)",
+      "text": "15",
+      "bbox_mm": [
+        99.92487,
+        283.16295,
+        104.67188,
+        286.83943
+      ],
+      "glyph_origins_mm": [
+        [
+          103.19999,
+          286.8394
+        ],
+        [
+          103.19999,
+          285.3441
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "BB_y",
+      "nominal_mm": 16,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          290,
+          238
+        ],
+        [
+          290,
+          270
+        ]
+      ],
+      "authority_json_address": "/bosses/1/center_xy/1",
+      "text": "16",
+      "bbox_mm": [
+        284.92488,
+        252.1688,
+        289.6719,
+        255.83363
+      ],
+      "glyph_origins_mm": [
+        [
+          288.2,
+          255.83363
+        ],
+        [
+          288.2,
+          254.33833
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "rib1_thickness",
+      "nominal_mm": 2.4,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          189,
+          271.6
+        ],
+        [
+          189,
+          276.4
+        ]
+      ],
+      "authority_json_address": "/ribs/0/thickness",
+      "text": "2,4",
+      "bbox_mm": [
+        183.92488,
+        256.33692,
+        188.6719,
+        261.6611
+      ],
+      "glyph_origins_mm": [
+        [
+          187.20001,
+          261.6611
+        ],
+        [
+          187.20001,
+          259.61038
+        ],
+        [
+          187.20001,
+          258.59453
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "rib2_thickness",
+      "nominal_mm": 2.8,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          226,
+          303.2
+        ],
+        [
+          226,
+          308.8
+        ]
+      ],
+      "authority_json_address": "/ribs/1/thickness",
+      "text": "2,8",
+      "bbox_mm": [
+        220.92489,
+        288.33462,
+        225.67191,
+        293.66347
+      ],
+      "glyph_origins_mm": [
+        [
+          224.20001,
+          293.66345
+        ],
+        [
+          224.20001,
+          291.61273
+        ],
+        [
+          224.20001,
+          290.59686
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "rib3_thickness",
+      "nominal_mm": 2,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          158,
+          258
+        ],
+        [
+          162,
+          258
+        ]
+      ],
+      "authority_json_address": "/ribs/2/thickness",
+      "text": "2",
+      "bbox_mm": [
+        145.97549,
+        253.12505,
+        148.02449,
+        257.87207
+      ],
+      "glyph_origins_mm": [
+        [
+          145.97549,
+          256.40018
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "BA_top",
+      "nominal_mm": 15,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          490,
+          42
+        ],
+        [
+          520,
+          42
+        ]
+      ],
+      "authority_json_address": "/bosses/0/top_radius*2",
+      "text": "⌀15",
+      "bbox_mm": [
+        501.69121,
+        37.12499,
+        508.30605,
+        41.87201
+      ],
+      "glyph_origins_mm": [
+        [
+          501.69121,
+          40.40012
+        ],
+        [
+          504.62958,
+          40.40012
+        ],
+        [
+          506.12492,
+          40.40012
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "BA_base",
+      "nominal_mm": 17,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          488,
+          103
+        ],
+        [
+          522,
+          103
+        ]
+      ],
+      "authority_json_address": "/bosses/0/base_radius*2",
+      "text": "⌀17",
+      "bbox_mm": [
+        501.7329,
+        98.12523,
+        508.26432,
+        102.87225
+      ],
+      "glyph_origins_mm": [
+        [
+          501.7329,
+          101.40036
+        ],
+        [
+          504.67131,
+          101.40036
+        ],
+        [
+          506.16665,
+          101.40036
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "S1_height",
+      "nominal_mm": 18,
+      "reference_only": false,
+      "individual_tolerance": {
+        "upper_mm": 0.1,
+        "lower_mm": -0.1,
+        "display": "symmetric_plusminus"
+      },
+      "arrow_tips_mm": [
+        [
+          432,
+          56
+        ],
+        [
+          432,
+          92
+        ]
+      ],
+      "authority_json_address": "/explicit_educational_requirements/0",
+      "text": "18±0,1",
+      "bbox_mm": [
+        426.92502,
+        68.81449,
+        431.67206,
+        79.18401
+      ],
+      "glyph_origins_mm": [
+        [
+          430.20014,
+          79.18403
+        ],
+        [
+          430.20014,
+          77.68872
+        ],
+        [
+          430.20014,
+          75.42439
+        ],
+        [
+          430.20014,
+          73.38317
+        ],
+        [
+          430.20014,
+          71.32771
+        ],
+        [
+          430.20014,
+          70.31185
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "BA_depth",
+      "nominal_mm": 11,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          530,
+          56
+        ],
+        [
+          530,
+          78
+        ]
+      ],
+      "authority_json_address": "/bosses/0/top_z - blind_bore_floor_z",
+      "text": "11",
+      "bbox_mm": [
+        524.92494,
+        65.50492,
+        529.67198,
+        68.49763
+      ],
+      "glyph_origins_mm": [
+        [
+          528.20006,
+          68.49761
+        ],
+        [
+          528.20006,
+          67.0023
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "BA_bore",
+      "nominal_mm": 8,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          513,
+          67
+        ]
+      ],
+      "authority_json_address": "/bosses/0/blind_bore_radius*2",
+      "text": "⌀8",
+      "bbox_mm": [
+        562.39939,
+        67.22505,
+        567.60007,
+        71.97207
+      ],
+      "glyph_origins_mm": [
+        [
+          562.39939,
+          70.50018
+        ],
+        [
+          565.3378,
+          70.50018
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "BB_top",
+      "nominal_mm": 13,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          602,
+          131
+        ],
+        [
+          628,
+          131
+        ]
+      ],
+      "authority_json_address": "/bosses/1/top_radius*2",
+      "text": "⌀13",
+      "bbox_mm": [
+        611.72713,
+        126.1252,
+        618.2701,
+        130.87222
+      ],
+      "glyph_origins_mm": [
+        [
+          611.72713,
+          129.40033
+        ],
+        [
+          614.66554,
+          129.40033
+        ],
+        [
+          616.16084,
+          129.40033
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "BB_base",
+      "nominal_mm": 15,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          600,
+          192
+        ],
+        [
+          630,
+          192
+        ]
+      ],
+      "authority_json_address": "/bosses/1/base_radius*2",
+      "text": "⌀15",
+      "bbox_mm": [
+        611.69122,
+        187.12506,
+        618.30606,
+        191.87207
+      ],
+      "glyph_origins_mm": [
+        [
+          611.69122,
+          190.40018
+        ],
+        [
+          614.62958,
+          190.40018
+        ],
+        [
+          616.12492,
+          190.40018
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "BB_height",
+      "nominal_mm": 15,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          644,
+          151
+        ],
+        [
+          644,
+          181
+        ]
+      ],
+      "authority_json_address": "/bosses/1/top_z",
+      "text": "15",
+      "bbox_mm": [
+        638.92474,
+        164.16311,
+        643.67174,
+        167.8395
+      ],
+      "glyph_origins_mm": [
+        [
+          642.19986,
+          167.83953
+        ],
+        [
+          642.19986,
+          166.34422
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "BB_depth",
+      "nominal_mm": 6,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          590,
+          151
+        ],
+        [
+          590,
+          163
+        ]
+      ],
+      "authority_json_address": "/bosses/1/top_z - blind_bore_floor_z",
+      "text": "6",
+      "bbox_mm": [
+        584.92502,
+        155.91542,
+        589.67202,
+        158.08497
+      ],
+      "glyph_origins_mm": [
+        [
+          588.20014,
+          158.085
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "BB_bore",
+      "nominal_mm": 6,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          621,
+          157
+        ]
+      ],
+      "authority_json_address": "/bosses/1/blind_bore_radius*2",
+      "text": "⌀6",
+      "bbox_mm": [
+        661.44563,
+        128.2249,
+        666.55359,
+        132.97192
+      ],
+      "glyph_origins_mm": [
+        [
+          661.44563,
+          131.50003
+        ],
+        [
+          664.38404,
+          131.50003
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "floor",
+      "nominal_mm": 3,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          432,
+          175
+        ],
+        [
+          432,
+          181
+        ]
+      ],
+      "authority_json_address": "/shell/floor_thickness",
+      "text": "3",
+      "bbox_mm": [
+        426.92502,
+        164.94566,
+        431.67206,
+        167.05492
+      ],
+      "glyph_origins_mm": [
+        [
+          430.20014,
+          167.05493
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "rib1_height",
+      "nominal_mm": 15,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          465,
+          240
+        ],
+        [
+          465,
+          270
+        ]
+      ],
+      "authority_json_address": "/ribs/0/wall_top_z",
+      "text": "15",
+      "bbox_mm": [
+        459.92494,
+        253.16297,
+        464.67198,
+        256.8394
+      ],
+      "glyph_origins_mm": [
+        [
+          463.20006,
+          256.8394
+        ],
+        [
+          463.20006,
+          255.3441
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "rib1_tip",
+      "nominal_mm": 8,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          549,
+          283
+        ],
+        [
+          565,
+          283
+        ]
+      ],
+      "authority_json_address": "/ribs/0/floor_tip (negative X)",
+      "text": "8",
+      "bbox_mm": [
+        555.869,
+        278.12506,
+        558.13126,
+        282.87207
+      ],
+      "glyph_origins_mm": [
+        [
+          555.869,
+          281.40018
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "rib2_height",
+      "nominal_mm": 13,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          665,
+          333
+        ],
+        [
+          665,
+          359
+        ]
+      ],
+      "authority_json_address": "/ribs/1/wall_top_z",
+      "text": "13",
+      "bbox_mm": [
+        659.92488,
+        344.19889,
+        664.67192,
+        347.80349
+      ],
+      "glyph_origins_mm": [
+        [
+          663.2,
+          347.80349
+        ],
+        [
+          663.2,
+          346.30817
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "rib2_tip",
+      "nominal_mm": 18,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          565,
+          372
+        ],
+        [
+          601,
+          372
+        ]
+      ],
+      "authority_json_address": "/ribs/1/floor_tip",
+      "text": "18",
+      "bbox_mm": [
+        581.12004,
+        367.12505,
+        584.87765,
+        371.87205
+      ],
+      "glyph_origins_mm": [
+        [
+          581.12004,
+          370.40017
+        ],
+        [
+          582.61539,
+          370.40017
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "rib3_height",
+      "nominal_mm": 11,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          478,
+          426
+        ],
+        [
+          478,
+          448
+        ]
+      ],
+      "authority_json_address": "/ribs/2/wall_top_z",
+      "text": "11",
+      "bbox_mm": [
+        472.92479,
+        435.50486,
+        477.67179,
+        438.49757
+      ],
+      "glyph_origins_mm": [
+        [
+          476.19992,
+          438.49752
+        ],
+        [
+          476.19992,
+          437.00218
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "rib3_tip",
+      "nominal_mm": 12,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          541,
+          461
+        ],
+        [
+          565,
+          461
+        ]
+      ],
+      "authority_json_address": "/ribs/2/floor_tip",
+      "text": "12",
+      "bbox_mm": [
+        551.22678,
+        456.12504,
+        554.77113,
+        460.87204
+      ],
+      "glyph_origins_mm": [
+        [
+          551.22678,
+          459.40017
+        ],
+        [
+          552.72212,
+          459.40017
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "base_y",
+      "nominal_mm": 80,
+      "reference_only": false,
+      "individual_tolerance": null,
+      "arrow_tips_mm": [
+        [
+          485,
+          475
+        ],
+        [
+          645,
+          475
+        ]
+      ],
+      "authority_json_address": "/shell/bottom_half_y*2",
+      "text": "80",
+      "bbox_mm": [
+        562.84209,
+        470.12505,
+        567.16004,
+        474.87205
+      ],
+      "glyph_origins_mm": [
+        [
+          562.84209,
+          473.40017
+        ],
+        [
+          565.10642,
+          473.40017
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "normal_wall_thickness",
+      "nominal_mm": 3,
+      "individual_tolerance": null,
+      "reference_only": false,
+      "arrow_tips_mm": [
+        [
+          442.97506337084207,
+          34.01340180557989
+        ],
+        [
+          448.9714083329566,
+          33.804004825364885
+        ]
+      ],
+      "authority_json_address": "/shell/wall_normal_thickness",
+      "actual_wall_plane_contacts_mm": [
+        [
+          443.74285229829707,
+          56
+        ],
+        [
+          449.73919726041163,
+          55.790603019784996
+        ]
+      ],
+      "text": "3",
+      "bbox_mm": [
+        431.92028,
+        29.23831,
+        434.02954,
+        33.98533
+      ],
+      "glyph_origins_mm": [
+        [
+          431.92028,
+          32.51343
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    }
+  ],
+  "selected_roughness_addresses": [
+    {
+      "id": "RA_S1",
+      "parameter": "Ra",
+      "value_um": 3.2,
+      "formation": "material_removal_required",
+      "surface": "BA top annular z18",
+      "authority_json_address": "/explicit_educational_requirements/1",
+      "arrow_tips_mm": [
+        [
+          516,
+          56
+        ]
+      ],
+      "text": "Ra 3,2",
+      "bbox_mm": [
+        550.05183,
+        23.17511,
+        561.58062,
+        27.92213
+      ],
+      "glyph_origins_mm": [
+        [
+          550.05183,
+          26.45024
+        ],
+        [
+          552.52975,
+          26.45024
+        ],
+        [
+          554.53299,
+          26.45024
+        ],
+        [
+          556.40807,
+          26.45024
+        ],
+        [
+          558.51574,
+          26.45024
+        ],
+        [
+          559.53161,
+          26.45024
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    }
+  ],
+  "selected_section_addresses": [
+    {
+      "axis": "Y",
+      "coordinate_mm": -15,
+      "observer": -1,
+      "kind": "full_cut",
+      "rear_only_raster_points": 327,
+      "longitudinal_rib_exemption": null
+    },
+    {
+      "axis": "Y",
+      "coordinate_mm": 16,
+      "observer": -1,
+      "kind": "full_cut",
+      "rear_only_raster_points": 96,
+      "longitudinal_rib_exemption": null
+    },
+    {
+      "axis": "Y",
+      "coordinate_mm": -2,
+      "observer": -1,
+      "kind": "full_cut",
+      "rear_only_raster_points": 213,
+      "longitudinal_rib_exemption": "R1"
+    },
+    {
+      "axis": "Y",
+      "coordinate_mm": -18,
+      "observer": -1,
+      "kind": "full_cut",
+      "rear_only_raster_points": 377,
+      "longitudinal_rib_exemption": "R2"
+    },
+    {
+      "axis": "X",
+      "coordinate_mm": -20,
+      "observer": -1,
+      "kind": "full_cut",
+      "rear_only_raster_points": 213,
+      "longitudinal_rib_exemption": "R3"
+    }
+  ],
+  "explicit_source_notes": [
+    "four 2° wall inclinations",
+    "rib midplane coordinates -2/-18/-20 from geometric axes",
+    "ГОСТ 25349-88 reference 20 °C/50 %; actual measurement not done; conditional stabilization only on confirmed injection/pressing"
+  ],
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false
+}

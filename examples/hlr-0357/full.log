@@ -1,0 +1,30 @@
+CAD PASS 361
+PDF PASS {'actual_CAD_contour_segments': 2987, 'actual_raster_witnesses': 2987, 'actual_component_hatch_clips': 3, 'actual_directed_arrows': 25, 'actual_straight_return_reference_dimensions': 3, 'actual_radius_addresses': 6, 'actual_position_addresses': 2, 'actual_shell_only_section_and_rail_contact_section': True, 'scale_main_2_to_1_sections_5_to_1': True}
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/cadquery/utils.py:82: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+REJECT thin
+REJECT rail_shift
+REJECT rail_angle
+REJECT rail_gap
+REJECT rail_penetration
+REJECT missing_rail
+REJECT duplicate_rail
+REJECT swapped_ids
+REJECT missing_rail_hatch
+REJECT wrong_label
+REJECT reverse_A
+REJECT wrong_length
+REJECT wrong_position
+REJECT wrong_radius
+REJECT wrong_return
+REJECT wrong_document
+REJECT wrong_quantity
+REJECT fake_release
+REJECT fake_weld_part
+REJECT form2_wrong_count
+REJECT authority_designation
+REJECT authority_revision
+REJECT authority_manufacturing_release_allowed
+REJECT masked_actual_A_arrow
+REJECT masked_actual_spec_quantity
+PASS 25

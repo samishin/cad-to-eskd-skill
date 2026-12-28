@@ -1,0 +1,366 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0369",
+  "drawing_designation": "СПУРВ.0369 СБ",
+  "name": "Органайзер учебный с двумя вкладышами",
+  "revision": "02",
+  "profile": "civil_display_tray_two_unequal_recesses_clipped_polygon_and_d_shape_three_fixed_definitions_two_open_notches_and_offset_through_insert_bore",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "units": "mm",
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_and_static_assembly_only",
+    "status": "source_only_not_model_verified",
+    "scope": "Неподвижная учебная модель настольного гражданского органайзера, два раздельных вкладыша; не изделие реального производства, не утверждение съёмности, фиксации, рабочего назначения или усилий."
+  },
+  "definitions": {
+    "P1": {
+      "designation": "СПУРВ.0369.001",
+      "name": "Плита",
+      "base_xyz": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          120,
+          76,
+          14
+        ]
+      ],
+      "recess_A": {
+        "polygon_xy": [
+          [
+            12,
+            14
+          ],
+          [
+            54,
+            14
+          ],
+          [
+            54,
+            36
+          ],
+          [
+            48,
+            42
+          ],
+          [
+            12,
+            42
+          ]
+        ],
+        "floor_z": 8,
+        "mouth_z": 14
+      },
+      "recess_B": {
+        "circle_center_xy": [
+          86,
+          38
+        ],
+        "radius": 18,
+        "retained_region": "x>=76",
+        "floor_z": 9,
+        "mouth_z": 14
+      },
+      "through_holes": [
+        {
+          "xy": [
+            8,
+            60
+          ],
+          "diameter": 6
+        },
+        {
+          "xy": [
+            112,
+            62
+          ],
+          "diameter": 6
+        }
+      ]
+    },
+    "P2": {
+      "designation": "СПУРВ.0369.002",
+      "name": "Вкладыш прямоугольный",
+      "local_xyz": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          36,
+          22,
+          12
+        ]
+      ],
+      "open_notches": [
+        {
+          "id": "N1",
+          "centerline_x": 10,
+          "end_center_y": 6,
+          "radius": 3,
+          "mouth_y": 0,
+          "floor_z": 7,
+          "top_z": 12
+        },
+        {
+          "id": "N2",
+          "centerline_x": 28,
+          "end_center_y": 9,
+          "radius": 4,
+          "mouth_y": 0,
+          "floor_z": 7,
+          "top_z": 12
+        }
+      ],
+      "note": "Both notch contours open in local -Y and upper face; semicircular rear ends true, floors flat."
+    },
+    "P3": {
+      "designation": "СПУРВ.0369.003",
+      "name": "Вкладыш D-образный",
+      "local_circle_center_xy": [
+        0,
+        0
+      ],
+      "radius": 15,
+      "retained_region": "x>=-9",
+      "z": [
+        0,
+        15
+      ],
+      "through_bore": {
+        "center_xy": [
+          3,
+          0
+        ],
+        "radius": 5,
+        "axis": [
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  "assembly": {
+    "root": "SPURV_0369_STATIC",
+    "occurrences": [
+      {
+        "id": "P1_BASE",
+        "part": "P1",
+        "position": 1,
+        "translation_xyz": [
+          0,
+          0,
+          0
+        ],
+        "rotation_matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "id": "P2_RECT_INSERT",
+        "part": "P2",
+        "position": 2,
+        "translation_xyz": [
+          14,
+          16,
+          8
+        ],
+        "rotation_matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "id": "P3_D_INSERT",
+        "part": "P3",
+        "position": 3,
+        "translation_xyz": [
+          86,
+          38,
+          9
+        ],
+        "rotation_matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "contacts": "P1/P2 only horizontal z8 footprint; P1/P3 only horizontal z9 D footprint minus through bore; P2/P3 no contact; nominal zero volumetric overlap; pending actual BRep/XCAF",
+    "bore_note": "P3 bore through insert only; P1 floor at z9 remains solid"
+  },
+  "BOM": {
+    "rows": [
+      {
+        "position": 1,
+        "definition": "P1",
+        "quantity": 1
+      },
+      {
+        "position": 2,
+        "definition": "P2",
+        "quantity": 1
+      },
+      {
+        "position": 3,
+        "definition": "P3",
+        "quantity": 1
+      }
+    ],
+    "spec_table": "ГОСТ Р2.106-2019 Изм.1 приложение А форма1",
+    "titleblock": "ГОСТ Р2.104-2023 форма2",
+    "linked_detail_sheets_pending": true
+  },
+  "sections": [
+    {
+      "id": "А-А",
+      "plane": "y=38",
+      "observer_from": "+Y",
+      "features": [
+        "pocket A; rear boundary of rectangular insert P2 lies on y=38; P2 is visible unsectioned behind cutting plane, B-B and C-C cut P2 interior",
+        "pocket B and actual D bore",
+        "independent bottom contacts"
+      ],
+      "role": "full_cut"
+    },
+    {
+      "id": "Б-Б",
+      "plane": "x=24",
+      "observer_from": "+X",
+      "features": [
+        "N1 actual axial semicircular termination, floor",
+        "A bottom contact"
+      ],
+      "role": "full_cut"
+    },
+    {
+      "id": "В-В",
+      "plane": "x=42",
+      "observer_from": "+X",
+      "features": [
+        "N2 floor and open mouth",
+        "A bottom contact"
+      ],
+      "role": "full_cut"
+    }
+  ],
+  "unknown_fields": {
+    "material_each": null,
+    "mass_each": null,
+    "general_tolerances": null,
+    "individual_tolerances": null,
+    "fits": null,
+    "datum_system": null,
+    "surface_roughness": null,
+    "coating": null,
+    "manufacturing_process": null,
+    "functional_clearance": null,
+    "fastening_method": null,
+    "assembly_sequence": null,
+    "removability": null,
+    "load": null
+  },
+  "layout": "Сборочный A1 2:1, план с тремя адресными разрезами, действительная геометрия за секущей плоскостью; позиции1–3 по реальным вхождениям. Отдельная А4 спецификация + linked детальные листы для всех деталей (не добавлять в счётчик). Не изображать покупной крепеж или способ удержания без источника.",
+  "source_amendment": {
+    "authority": "authorial correction of our independent educational source only",
+    "original_revision": "01",
+    "reviewed_revision_sha256": "b03394754059c400fd625353dd87e40c125bcd5f5a00c46cc70e41d74795f5a8",
+    "original_source_sha256": "23607e48cff4308ff2cbe99a6d46d61b28149542a2b02c5383aa09688b05d61b",
+    "original_source_archive_sha256": "4d75f0206560c60941b321a5bb6d738e62f012fda515fcefd72ed2171ac9c0c9",
+    "reviewed_bundle_sha256": "5adf697d25f8d6bbb9377a453a86ff5ed50164cd32e5f4c09c9a1dd0c8a7c352",
+    "exact_numerical_geometry_and_unknown_fields_unchanged": true,
+    "corrected_source_assertions": [
+      "section A-A y38 lies exactly at P2 final boundary; P2 is not internally cut, B-B/C-C cut P2",
+      "source probe pocket_gap at [77,38,10] is exactly on P3 boundary; interior/void classification of P3 is undefined at boundary; original P1/P2 false results retained; two additional independent offset observations are X76.9 outside and X77.1 inside"
+    ],
+    "no_new_design_intent": true
+  },
+  "source_plan_provenance": {
+    "sha256": "23607e48cff4308ff2cbe99a6d46d61b28149542a2b02c5383aa09688b05d61b",
+    "archive_sha256": "4d75f0206560c60941b321a5bb6d738e62f012fda515fcefd72ed2171ac9c0c9",
+    "original_revision": "01",
+    "authored_revision02_sha256": "b886fbd9a142e604a6995b8c56a685e72be54a54e84b7bb6d46c701e61d4ffdb",
+    "original_reviewed_revision01_sha256": "b03394754059c400fd625353dd87e40c125bcd5f5a00c46cc70e41d74795f5a8",
+    "no_nominal_changes": true
+  },
+  "actual_section_interpretation": {
+    "status": "AUTHOR_CORRECTED_EDUCATIONAL_ASSERTION",
+    "exact_plane_preserved": "y=38",
+    "P2_extent_y": [
+      16,
+      38
+    ],
+    "detail": "Секущая совпадает с задней торцевой гранью P2. Поз. 2 видна позади плоскости обычным контуром; Б-Б и В-В действительно рассекают ее внутренний материал. Исходная геометрия, плоскость и положения неизменны."
+  },
+  "actual_boundary_probe_interpretation": {
+    "id": "pocket_gap",
+    "xyz": [
+      77,
+      38,
+      10
+    ],
+    "status": "AUTHOR_CORRECTED_BOUNDARY_UNDEFINED",
+    "corrected_expected": [
+      false,
+      false,
+      null
+    ],
+    "actual_boundary_inclusive": [
+      false,
+      false,
+      true
+    ],
+    "cause": "X=77 точно на плоской границе P3; внутреннюю/внешнюю классификацию в граничной точке не определяем. Фактически проверяются смещения −0,1/+0,1 мм."
+  },
+  "linked_detail_revisions": {
+    "P1": "01",
+    "P2": "01",
+    "P3": "01",
+    "basis": "Separate unchanged educational detail identities and geometry; only assembly source interpretation and assembly stamp rev02 changed."
+  }
+}

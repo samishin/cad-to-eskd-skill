@@ -1,3 +1,4 @@
+from terminal_tick import draw_tick
 from geometry import *
 from sheet_style import S,U,CAP
 from paper_form1_layout import form1
@@ -61,7 +62,7 @@ def cutmark(s,point,theta,label,m=None):
  a=math.radians(theta);u=(-math.sin(a),-math.cos(a));d=(-math.cos(a),math.sin(a))
  if m=='reverse_'+label:d=(-d[0],-d[1])
  for sign in (-1,1):
-  q=(point[0]+sign*13*u[0],point[1]+sign*13*u[1]);s.line((q[0]-5*u[0],q[1]-5*u[1]),(q[0]+5*u[0],q[1]+5*u[1]),.8);s.line((q[0]-13*d[0],q[1]-13*d[1]),q,.30);bigarrow(s,*q,*d)
+  q=(point[0]+sign*13*u[0],point[1]+sign*13*u[1]);draw_tick(s,q,(sign*u[0],sign*u[1]),5,m,first=(theta==0 and sign==-1),width=.8,first_vector=(-u[0],-u[1]));s.line((q[0]-13*d[0],q[1]-13*d[1]),q,.30);bigarrow(s,*q,*d)
   s.text(q[0]+4,q[1]+12,label,7) if label=='Б' and sign==-1 else s.text(q[0]-20*d[0]+sign*3*u[0],q[1]-20*d[1]+sign*3*u[1]+2,label,7)
 def sectionfull(s,g,fn,m,label):
  if m!='section_only_'+label:outline(s,g['full'],fn)

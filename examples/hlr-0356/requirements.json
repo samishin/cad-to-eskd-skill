@@ -1,0 +1,40 @@
+{
+ "schema":1,"designation":"СПУРВ.0356","revision":"01","name":"Платформа наземного учебного оптического стенда",
+ "profile":"civil_ground_lab_platform_four_unequal_underside_open_pockets_perforated_rib_lattice_three_integral_pads_two_levels",
+ "authority":"Самостоятельная геометрия гражданского наземного лабораторного учебного образца. Не деталь космического аппарата, не полётное изделие, не полезная нагрузка или функциональная оптика. Только номиналы и отдельно заданные учебные графические требования.",
+ "manufacturing_release_allowed":false,"units":"mm","model_stage":"finished_educational",
+ "geometry":{
+ "body_xyz":[[0,150],[0,104],[0,22]],
+ "pockets":{
+ "C1":{"xyz":[[8,65],[8,43],[0,14]],"open_faces":["Z0"]},
+ "C2":{"xyz":[[8,65],[53,96],[0,10]],"open_faces":["Z0"]},
+ "C3":{"xyz":[[89,150],[8,43],[0,12]],"open_faces":["Z0","X150"]},
+ "C4":{"xyz":[[89,142],[53,104],[0,16]],"open_faces":["Z0","Y104"]}
+ },
+ "window":{"xy":[[70,84],[35,59]],"corner_R":3,"z":[0,22],"open_faces":["Z0","Z22"],"relation":"disjoint from all four pockets and pads"},
+ "pads":{
+ "P1":{"xyz":[[14,38],[16,34],[22,26]]},
+ "P2":{"xyz":[[103,127],[60,78],[22,26]]},
+ "P3":{"xyz":[[22,52],[66,88],[22,30]]}},
+ "webs":{"vertical_rib_x":[65,89],"horizontal_rib_y":[43,53],"window_side_web_min_mm":5,"pocket_ceiling_thicknesses_mm":{"C1":8,"C2":12,"C3":10,"C4":6}}
+ },
+ "surface_authority":{
+ "P1.top":{"plane_z":26,"Ra_max_um":1.6,"process":null},
+ "P2.top":{"plane_z":26,"Ra_max_um":3.2,"process":null},
+ "P3.top":{"plane_z":30,"Ra_max_um":0.8,"process":null}},
+ "dimension_authority":{
+ "envelope":{"L":150,"W":104,"body_height":22},
+ "pocket_addresses":"X,Y,width,length,depth per geometry; edges open explicit, do not dimension missing outer wall",
+ "pad_addresses":"X,Y,width,length,height per geometry; P1/P2 equal nominal geometry but independent surface identities",
+ "window_addresses":"X70,Y35,width14,length24,4R3",
+ "explicit_educational_deviations_pm_mm":{"envelope_LW":0.2,"body_height":0.1,"pad_height":0.1,"window_width":0.1},
+ "other_tolerances":null
+ },
+ "section_plan":[
+ {"mark":"А-А","normal_axis":"Y","coordinate":70,"observer":"+Y","addresses":["C2","C4","vertical_rib","P2","P3"],"kind":"full_cut"},
+ {"mark":"Б-Б","normal_axis":"X","coordinate":110,"observer":"-X","addresses":["C3","C4","horizontal_rib","P2"],"kind":"full_cut"},
+ {"mark":"В-В","normal_axis":"X","coordinate":77,"observer":"+X","addresses":["window","vertical_rib"],"kind":"full_cut"}
+ ],
+ "other_requirements":{"material":null,"mass":null,"density":null,"fits":null,"GD_and_T":null,"optical_alignment":null,"thermal_stability":null,"stiffness":null,"loads":null,"manufacturing_process":null,"inspection":null,"remaining_Ra":null},
+ "release_blockers":["Не заданы материал, плотность/масса, полные допуски, контроль, реальные функциональные требования.","Не подтверждены технологичность, углы/радиусы инструмента, жёсткость, стабильность размеров и пригодность для измерений.","Требуются actual CAD/PDF, профессиональный нормоконтроль, проверка КОМПАС и авторитетное утверждение. Не полётный и не рабочий измерительный узел."]
+}

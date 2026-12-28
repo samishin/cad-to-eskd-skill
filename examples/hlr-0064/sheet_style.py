@@ -65,10 +65,11 @@ class S(Base):
         else:
             self.line((a,y),(b,y),.22);self.arrow(a,y,-1,0);self.arrow(b,y,1,0)
             self.dtext((a+b)/2,y-1.6,t,dev=dev)
-    def vd(self,x,a,b,xa,xb,t,dev=None):
+    def vd(self,x,a,b,xa,xb,t,dev=None,*,outside_y=None,continuation=True):
         for y,q in [(a,xa),(b,xb)]:self.line((q,y),(x+(-2 if x<q else 2),y),.22)
         self.line((x,a),(x,b),.22);self.arrow(x,a,0,-1);self.arrow(x,b,0,1)
-        self.dtext(x-1.8,(a+b)/2,t,True,dev)
+        if outside_y is not None and continuation:self.line((x,a),(x,outside_y-6.5),.22)
+        self.dtext(x-1.8,(a+b)/2 if outside_y is None else outside_y,t,True,dev)
     def leader(self,a,b,end,t,size=3.5,arrow=True):
         self.line(a,b,.22);self.line(b,end,.22)
         if arrow:

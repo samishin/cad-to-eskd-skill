@@ -1,3 +1,4 @@
+from terminal_tick import draw_tick
 import math,csv
 from geometry import ROOT,views,read_occurrences,closed_loops
 import json
@@ -42,7 +43,7 @@ def mark(s,x,y,t,d,m,tag):
  if m=='missing_'+tag:return
  dx,dy=d
  if m=='reverse_'+tag:dx,dy=-dx,-dy
- s.line((x-5*dy,y+5*dx),(x+5*dy,y-5*dx),.8);s.line((x-13*dx,y-13*dy),(x,y),.30);bigarrow(s,x,y,dx,dy)
+ draw_tick(s,(x,y),((-1 if x==45 else 1),0) if tag=='A' else (0,(-1 if y==218 else 1)),5,m,first=(tag=='A' and x==45),width=.8,first_vector=(-dy,dx));s.line((x-13*dx,y-13*dy),(x,y),.30);bigarrow(s,x,y,dx,dy)
  if tag=='A':s.text(x, y+18,t,7)
  else:s.text(x-20*dx,y+2,t,7)
 def pos(s,anchor,el,end,n):

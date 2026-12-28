@@ -1,3 +1,4 @@
+from terminal_tick import audit_pdf
 from geometry import ROOT,R,V,sha,make_model,views
 from drawing import render,U
 from auxiliary_check import check_aux
@@ -110,6 +111,7 @@ def check_model(path):
   measured.append({'origin_mm':p,'normal':n,'actual_circle_radii_mm':sorted(radii),'material_components':1,'boundary_loops':2,'analytic_area_mm2':20*math.pi,'sampled_area_mm2':areas[1]-areas[0]})
  return s,gs,{'faces':12,'analytic_volume_mm3':volume,'adaptive_imported_volume_mm3':props.Mass(),'centerline_length_mm_reference':length,'actual_cylinder_addresses':6,'actual_torus_addresses':4,'actual_tangent_and_end_ring_groups':seams,'bend_planes_dihedral_deg':90,'normal_thickness_witnesses':nprobes,'normal_probe_counts_by_path_part':counts,'connected_centerline_void_witnesses':void+len(path_void),'open_normal_end_witnesses':64,'equal_actual_normal_sections':measured}
 def check_pdf(path,s,gs):
+ audit_pdf(path,'0286')
  d=fitz.open(path);p=d[0];need(len(d)==1 and not p.rotation,'one page');verify_form1(p,page_format='А1',designation='СПУРВ.0286',name='Трубка пространственно изогнутая',scale='2:1',material='',revision='01',blank_organization=True)
  aux=check_aux(p,'СПУРВ.0286');lines=[];arrows=[];curves=[]
  for dr in p.get_drawings():
@@ -144,14 +146,14 @@ def check_pdf(path,s,gs):
     q,r=fn(x),fn(y);need(exact(q,r,.6),('native CAD contour',q,r));need(black(((q[0]+r[0])/2,(q[1]+r[1])/2)),('visible native contour',q,r));n+=1
   counts.append(n)
  # Three same-letter section stations, true normal direction including oblique sources.
- for yy in (122,158):
-  need(exact((430,yy-5),(430,yy+5),.8) and exact((443,yy),(430,yy),.30),'actual straight normal source');arr((430,yy),(-1,0),True)
+ for yy in (121,159):
+  need(exact((443,yy),(430,yy),.30),'actual straight normal source');arr((430,yy),(-1,0),True)
  Bp=D((79,18-9*S3));Cp=D((P4[1]+7.5,9+7.5*S3))
  for ctr,th in ((Bp,30),(Cp,60)):
   e=(math.sin(math.radians(th)),math.cos(math.radians(th)));v=(-math.cos(math.radians(th)),math.sin(math.radians(th)))
   for sg in (-1,1):
-   x,y=ctr[0]+18*sg*e[0],ctr[1]+18*sg*e[1]
-   need(exact((x-5*e[0],y-5*e[1]),(x+5*e[0],y+5*e[1]),.8) and exact((x-13*v[0],y-13*v[1]),(x,y),.30),'actual oblique normal source');arr((x,y),v,True)
+   x,y=ctr[0]+19*sg*e[0],ctr[1]+19*sg*e[1]
+   need(exact((x-13*v[0],y-13*v[1]),(x,y),.30),'actual oblique normal source');arr((x,y),v,True)
  # Real circular section plotted once under §7.7; no duplicate circles in blank area.
  for q in ((650,330),(710,330),(680,300),(680,360)):
   need(not black(q,1),'duplicate of identical section forbidden')

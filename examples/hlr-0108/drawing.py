@@ -1,6 +1,7 @@
 """One-sheet A2, true HLR and actual axial cut; symbolic internal thread only."""
 from pathlib import Path
 import math
+from terminal_tick import draw_tick
 import cadquery as cq
 from geometry import ROOT,R,views,closed_loops
 from sheet_style import S,U,CAP
@@ -42,7 +43,7 @@ def hatching(s,loops,fn,box=None):
     if box:s.c.restoreState()
 def cut_mark(s,y,mutation=None):
     x=72
-    s.line((x,y-4),(x,y+4),.65)
+    draw_tick(s,(x,y),(0,-1 if y<112 else 1),4,mutation,first=y==70)
     d=-1 if mutation!='reverse_cut' else 1
     s.line((x-d*10,y),(x,y),.22);s.arrow(x,y,d,0)
     s.text(x-d*14,y-3 if y<112 else y+10,'А',7)

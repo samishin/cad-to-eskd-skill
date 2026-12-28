@@ -1,0 +1,208 @@
+{
+  "probes": 156,
+  "raw_casting_stage": "BLOCKED_VR1_2_3_AND_ENTERPRISE_RULE_UNKNOWN",
+  "raw_sha256": "72769e36c96e3881f48ac0384dc1a0abd14e0a49be351bec0a5dce564d0c893f",
+  "scope": "source-only arithmetic, not CAD/PDF verification",
+  "selected_local_widths": {
+    "D_P": {
+      "deviations_um": [
+        -300,
+        300
+      ],
+      "endpoint_states": [
+        "machined",
+        "machined"
+      ],
+      "limits_um": [
+        39700,
+        40300
+      ],
+      "selected_reference": "M",
+      "width_um": 600
+    },
+    "D_Q": {
+      "deviations_um": [
+        -550,
+        550
+      ],
+      "endpoint_states": [
+        "unmachined_cast",
+        "unmachined_cast"
+      ],
+      "limits_um": [
+        39450,
+        40550
+      ],
+      "selected_reference": "C",
+      "width_um": 1100
+    },
+    "D_R": {
+      "deviations_um": [
+        -550,
+        550
+      ],
+      "endpoint_states": [
+        "machined",
+        "unmachined_cast"
+      ],
+      "limits_um": [
+        39450,
+        40550
+      ],
+      "selected_reference": "C",
+      "width_um": 1100
+    }
+  },
+  "targeted_negatives": [
+    {
+      "equal_volume": true,
+      "name": "P_shift_6",
+      "rejected": "P_address"
+    },
+    {
+      "equal_volume": true,
+      "name": "Q_shift_minus_6",
+      "rejected": "Q_address"
+    },
+    {
+      "equal_volume": true,
+      "name": "R_shift_5",
+      "rejected": "R_address"
+    },
+    {
+      "equal_volume": true,
+      "name": "F1_shift_hole",
+      "rejected": "F1_address"
+    },
+    {
+      "equal_volume": true,
+      "name": "surface_swap_not_visible_in_step",
+      "rejected": "surface_authority_exact"
+    },
+    {
+      "equal_volume": true,
+      "name": "R_swapped_endpoints",
+      "rejected": "dimension_authority_D_R"
+    },
+    {
+      "equal_volume": true,
+      "name": "missing_cast_reference",
+      "rejected": "dimension_authority_D_R"
+    },
+    {
+      "equal_volume": true,
+      "name": "missing_machining_reference",
+      "rejected": "dimension_authority_D_R"
+    },
+    {
+      "equal_volume": true,
+      "name": "wrong_nominal_bin",
+      "rejected": "dimension_authority_D_Q"
+    },
+    {
+      "equal_volume": true,
+      "name": "cast_as_whole_class",
+      "rejected": "reference_C"
+    },
+    {
+      "equal_volume": true,
+      "name": "asymmetric_without_authority",
+      "rejected": "reference_C"
+    },
+    {
+      "equal_volume": true,
+      "name": "reference_scope_wrong",
+      "rejected": "reference_M"
+    },
+    {
+      "equal_volume": true,
+      "name": "invent_VR1",
+      "rejected": "raw_stage_not_inferred"
+    },
+    {
+      "equal_volume": true,
+      "name": "invent_enterprise_rule",
+      "rejected": "raw_stage_not_inferred"
+    },
+    {
+      "equal_volume": true,
+      "name": "wrong_stage",
+      "rejected": "stage"
+    },
+    {
+      "equal_volume": true,
+      "name": "wrong_section",
+      "rejected": "cut_addresses"
+    },
+    {
+      "equal_volume": false,
+      "name": "hole_blind",
+      "rejected": "F2_address"
+    },
+    {
+      "equal_volume": true,
+      "name": "invent_mass",
+      "rejected": "unknowns_not_inferred"
+    },
+    {
+      "equal_volume": true,
+      "name": "release_true",
+      "rejected": "identity/release"
+    },
+    {
+      "equal_volume": true,
+      "name": "wrong_revision",
+      "rejected": "identity/release"
+    }
+  ],
+  "volume_mm3": 348620.72581683943,
+  "witnesses": {
+    "F1": {
+      "bottom_net_area_mm2": 453.7345175425633,
+      "hole_probes": 21
+    },
+    "F2": {
+      "bottom_net_area_mm2": 701.4601836602552,
+      "hole_probes": 21
+    },
+    "P": {
+      "common_yz": [
+        -10.0,
+        18.0
+      ],
+      "nominal_mm": 40,
+      "opposing_planes_x": [
+        15,
+        55
+      ],
+      "plane_area_each_mm2": 480,
+      "probes": 36
+    },
+    "Q": {
+      "common_yz": [
+        108.0,
+        21.0
+      ],
+      "nominal_mm": 40,
+      "opposing_planes_x": [
+        78,
+        118
+      ],
+      "plane_area_each_mm2": 416,
+      "probes": 36
+    },
+    "R": {
+      "common_yz": [
+        -6.0,
+        21.0
+      ],
+      "nominal_mm": 40,
+      "opposing_planes_x": [
+        86,
+        126
+      ],
+      "plane_area_each_mm2": 312,
+      "probes": 36
+    }
+  }
+}

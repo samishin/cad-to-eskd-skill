@@ -20,7 +20,10 @@ class Routes(unittest.TestCase):
         self.assertFalse((static|set(recovered)|set(newwave)|set(thirdwave))&set(fourthwave))
         from fifth_wave_routes import ACTIVE_PROFILES as fifthwave
         self.assertFalse((static|set(recovered)|set(newwave)|set(thirdwave)|set(fourthwave))&set(fifthwave))
-        self.assertEqual(KNOWN_PROFILES,static|set(recovered)|set(newwave)|set(thirdwave)|set(fourthwave)|set(fifthwave))
+        from sixth_wave_routes import PROFILES as sixthwave
+        before=static|set(recovered)|set(newwave)|set(thirdwave)|set(fourthwave)|set(fifthwave)
+        self.assertFalse(before&set(sixthwave))
+        self.assertEqual(KNOWN_PROFILES,before|set(sixthwave))
         self.assertEqual(actual_routes,KNOWN_PROFILES)
     def test_exact_live_cli_set(self):
         tree=ast.parse((ROOT/'scripts/spurv.py').read_text())

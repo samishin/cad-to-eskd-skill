@@ -1,5 +1,6 @@
 """One-sheet A2, first-angle views, actual Z=0 full cut with unequal end slots."""
 import math
+from terminal_tick import draw_tick
 import cadquery as cq
 from geometry import ROOT,R,views,closed_loops
 from sheet_style import S,U,CAP
@@ -37,7 +38,7 @@ def hatching(s,loops):
     s.c.restoreState()
 def cut_mark(s,x,mutation=None):
     y=113;direction=1 if mutation!='reverse_cut' else -1
-    s.line((x-4,y),(x+4,y),.65)
+    draw_tick(s,(x,y),(-1 if x<425 else 1,0),4,mutation,first=x==365)
     s.line((x,y-direction*10),(x,y),.22);s.arrow(x,y,0,direction)
     s.text(x,y-direction*14,'А',7)
 def rough_lead(s,tip,bend,value):

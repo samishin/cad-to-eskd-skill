@@ -1,3 +1,4 @@
+from terminal_tick import draw_tick
 from geometry import ROOT,validate_authority,views
 import math,json,cadquery as cq
 from sheet_style import S,U,CAP
@@ -25,7 +26,7 @@ def big(s,q,d):
  x,y=q;dx,dy=d;u=(x-5.5*dx,y-5.5*dy);s.poly([q,(u[0]-.85*dy,u[1]+.85*dx),(u[0]+.85*dy,u[1]-.85*dx)],fill=1)
 def mark(s,q,d,u,t,xy,m):
  if m=='reverse_'+t:d=(-d[0],-d[1])
- s.line((q[0]-5*u[0],q[1]-5*u[1]),(q[0]+5*u[0],q[1]+5*u[1]),.8);s.line((q[0]-12*d[0],q[1]-12*d[1]),q,.30);big(s,q,d);s.text(*xy,t,7)
+ draw_tick(s,q,(0,(-1 if q[1]==147 else 1)) if t=='А' else ((-1 if q[0]==68 else 1),0),5,m,first=(t=='А' and q[1]==147),width=.8,first_vector=(-u[0],-u[1]));s.line((q[0]-12*d[0],q[1]-12*d[1]),q,.30);big(s,q,d);s.text(*xy,t,7)
 def table(s,xs,y0,rows):
  dy=12
  for i in range(len(rows)+1):s.line((xs[0],y0+dy*i),(xs[-1],y0+dy*i),.60 if i in (0,len(rows)) else .30)

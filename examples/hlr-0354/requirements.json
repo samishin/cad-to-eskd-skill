@@ -1,0 +1,36 @@
+{
+ "schema":1,"designation":"СПУРВ.0354","revision":"01","name":"Корпус измерительной оснастки с раздельными площадками",
+ "profile":"civil_open_shell_three_addressed_equal_width_bosses_disjoint_machined_cast_surface_states_two_underfoot_mounting_pads",
+ "authority":"Собственное независимое гражданское учебное задание: номинальная геометрия открытого измерительного кожуха и явные условные требования к состоянию адресных поверхностей. Не промышленное КД, не проект отливки, не утверждение технологии.",
+ "manufacturing_release_allowed":false,"units":"mm","model_stage":"FINISHED_EDUCATIONAL_01",
+ "coordinate_system":{"origin":"front-left-bottom external body corner before integral feet","x":"right","y":"rear","z":"up"},
+ "geometry":{
+ "outer_box_xyz":[[0,144],[0,100],[0,48]],
+ "open_cavity_xyz":[[10,134],[10,90],[8,48]],
+ "bosses":{
+ "P":{"box_xyz":[[15,55],[-20,0],[6,30]],"role":"front machined width land"},
+ "Q":{"box_xyz":[[78,118],[100,116],[8,34]],"role":"rear unmachined width boss"},
+ "R":{"box_xyz":[[86,126],[-12,0],[8,34]],"role":"front mixed width boss"}},
+ "feet":{
+ "F1":{"box_xyz":[[8,36],[15,33],[-6,0]],"hole_center_xy":[22,24],"hole_d":8,"hole_z":[-6,8]},
+ "F2":{"box_xyz":[[102,132],[62,88],[-6,0]],"hole_center_xy":[117,75],"hole_d":10,"hole_z":[-6,8]}}
+ },
+ "surface_authority":{
+ "P.minusX":{"state":"machined","Ra_um":3.2},"P.plusX":{"state":"machined","Ra_um":3.2},
+ "Q.minusX":{"state":"unmachined_cast","Ra_um":12.5},"Q.plusX":{"state":"unmachined_cast","Ra_um":12.5},
+ "R.minusX":{"state":"machined","Ra_um":3.2},"R.plusX":{"state":"unmachined_cast","Ra_um":12.5},
+ "F1.bottom":{"state":"machined","Ra_um":1.6},"F2.bottom":{"state":"machined","Ra_um":1.6}
+ },
+ "dimension_authority":{
+ "D_P":{"nominal_mm":40,"endpoints":["P.minusX","P.plusX"],"stage":"finished_part","individual_status":"explicitly_absent","machining_reference":"M","casting_reference":null},
+ "D_Q":{"nominal_mm":40,"endpoints":["Q.minusX","Q.plusX"],"stage":"finished_part","individual_status":"explicitly_absent","machining_reference":null,"casting_reference":"C"},
+ "D_R":{"nominal_mm":40,"endpoints":["R.minusX","R.plusX"],"stage":"finished_part","individual_status":"explicitly_absent","machining_reference":"M","casting_reference":"C"}
+ },
+ "reference_authority":{
+ "M":{"standard":"ГОСТ 30893.1-2002","class":"m","applies_to":["D_P","D_R"],"scope":"finished_selected_local_linear_width","field":"symmetric"},
+ "C":{"standard":"ГОСТ Р 53464-2009","class":"8","class_role":"explicit_local_table_class_not_whole_casting_class","applies_to":["D_Q","D_R"],"scope":"finished_selected_local_linear_width","field":"symmetric"}},
+ "casting_stage":{"raw_geometry":null,"raw_dimension_authority":null,"whole_casting_accuracy_class":null,"VR1_VR2_VR3_assignment":null,"molding_process":null,"enterprise_rule_5_3":null,"stock_allowances":null,"casting_mass_class":null},
+ "other_requirements":{"other_sizes":"Nominal only pending tolerances; individual tolerances not silently assigned.","other_surfaces":"Unspecified, not implicitly unnormalized.","material":null,"mass":null,"density":null,"GD_and_T":null,"fit":null,"technology":null,"inspection":null,"functional_load":null},
+ "section_plan":[{"mark":"А-А","normal_axis":"X","coordinate":22,"observer":"+X","addresses":["P","F1","cavity"]},{"mark":"Б-Б","normal_axis":"X","coordinate":117,"observer":"-X","addresses":["Q","R","F2","cavity"]}],
+ "release_blockers":["Не заданы материал, плотность/масса, полные допуски и нормы формы/расположения, назначение и контроль.","Не заданы геометрия/класс отливки, литейная форма, ВР, припуски, СТП и технология.","Требуется независимый actual CAD/PDF, профессиональный нормоконтроль, проверка КОМПАС и утверждение."]
+}

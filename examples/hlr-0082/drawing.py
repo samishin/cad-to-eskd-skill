@@ -1,5 +1,6 @@
 """One-sheet A2 true orthographic views, axial cut, symbolic external thread."""
 import math
+from terminal_tick import draw_tick
 from geometry import ROOT,R,views,closed_loops
 import cadquery as cq
 from sheet_style import S,U,CAP
@@ -28,9 +29,9 @@ def hatching(s,g,fn):
     for k in range(0,1015,4):s.line((k,0),(k-420,420),.22)
     s.c.restoreState()
 def mass_contract(s):return {'designation':R['designation'],'revision':R['revision'],'stage':'prototype','drawing_kind':'part','source':'calculated','context_ref':'Авторское учебное задание СПУРВ.0082','volume_ref':'STEP, мм³','density_ref':'Учебное значение 7850 кг/м³','volume_mm3':f'{s.Volume():.6f}','density_kg_m3':str(R['density_kg_m3']),'display_unit':'кг','decimal_places':3}
-def cut_mark(s,x,y,t,direction):
+def cut_mark(s,x,y,t,direction,mutation=None):
     # Plane y=0 seen edge-on in the left view. Arrow from -Y is leftward.
-    s.line((x,y-4),(x,y+4),.65)
+    draw_tick(s,(x,y),(0,-1 if y<112 else 1),4,mutation,first=y==68)
     s.line((x-direction*9,y),(x,y),.22);s.arrow(x,y,direction,0)
     s.text(x-direction*12,y-4 if y<112 else y+10,t,7)
 def thread_lines(s,fn,mutation=None):
@@ -52,7 +53,7 @@ def render(step,pdf,mutation=None):
     for cx in (70,380):
         s.center((cx-38,112),(cx+38,112),anchors=[(cx,112)])
         s.center((cx,74),(cx,150),anchors=[(cx,112)])
-    for yy in (68,156):cut_mark(s,380,yy,'А',1 if mutation=='reverse_cut_arrow' else -1)
+    for yy in (68,156):cut_mark(s,380,yy,'А',1 if mutation=='reverse_cut_arrow' else -1,mutation)
     if mutation!='thread_arc_missing':s.arc(70,112,20,35,360 if mutation=='thread_arc_full' else 270,.22)
     thread_lines(s,front,mutation);thread_lines(s,A,mutation)
     if mutation!='thread_boundary_missing':s.line(A((52,-9.2)),A((52,9.2)),.6)

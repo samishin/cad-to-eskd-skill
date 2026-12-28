@@ -1,3 +1,4 @@
+from terminal_tick import audit_pdf
 import json,math,hashlib,sys,tempfile,csv
 from pathlib import Path
 import fitz,numpy as np
@@ -92,6 +93,7 @@ def vectors(p):
  return lines,arrows,dots,rects
 
 def check_pdf(path,d,gs):
+ audit_pdf(path,'0303')
  doc=fitz.open(path);p=doc[0];need(len(doc)==1,'one assembly A1');verify_form1(p,page_format='А1',designation='СПУРВ.0303 СБ',name='Установочный узел',scale='2:1',material='',revision='01',blank_organization=True);aux=check_aux(p,'СПУРВ.0303 СБ')
  lines,arrows,dots,rects=vectors(p);bins={}
  for a,b,w in lines:
@@ -107,8 +109,8 @@ def check_pdf(path,d,gs):
   need(any(all(any(math.dist(q,v)<.065 for v in vv) for q in exp) for vv in arrows),('physical arrow',t,d))
  def dim(a,b):need(exact(a,b,.30),'dimension span');arrow(a,(a[0]-b[0],a[1]-b[1]));arrow(b,(b[0]-a[0],b[1]-a[1]))
  for a,b in [((55,415),(335,415)),((35,230),(35,390)),((355,38),(355,130)),((690,117),(690,145))]:dim(a,b)
- for x in (45,348):need(exact((x+5,340),(x-5,340),.8) and exact((x,353),(x,340),.30),'actual A cut trace');arrow((x,340),(0,-1),True)
- for y in (218,402):need(exact((255,y-5),(255,y+5),.8) and exact((268,y),(255,y),.30),'actual B cut trace');arrow((255,y),(-1,0),True)
+ for x in (45,348):need(exact((x,353),(x,340),.30),'actual A cut trace');arrow((x,340),(0,-1),True)
+ for y in (218,402):need(exact((268,y),(255,y),.30),'actual B cut trace');arrow((255,y),(-1,0),True)
  for tip,el,end in [(A((36,41)),(485,48),(515,48)),(B((65,28)),(565,235),(590,235)),(F((75,7)),(230,150),(260,150))]:
   need(exact(tip,el,.30) and exact(el,end,.30) and any(eq(q,(tip[0]-.6,tip[1]-.6,tip[0]+.6,tip[1]+.6),.04) for q in dots) and black(tip),'actual position shelf and correct owner anchor')
  f,t,ac,bc=gs;counts=[];samples=0

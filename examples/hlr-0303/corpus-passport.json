@@ -3,7 +3,7 @@
   "revision": "01",
   "profile": "civil_static_adjustable_stop_plate_two_different_pin_lock_assemblies",
   "step_sha256": "e7f8d9cdd2e8718cf1ae8f268b2376c85a5239e0da945a161bbc957b8f667631",
-  "pdf_sha256": "df17cc20f95baa69500967d81fe450a22dda4ee7efd1e90464f6506b39d792a4",
+  "pdf_sha256": "bd4f396d69538f8fb3f8184021251807ef16102c82c4895c34cc500c5f81236c",
   "profile_requirements_sha256": "4e1f6cdd891e901a3fbc170e98cd54066eec19537e881986820885d969a1bffd",
   "manufacturing_release_allowed": false,
   "release_blockers": [
@@ -21,5 +21,12 @@
     "specification-B.pdf": "519ec63efb8ad9a1cc8884b63501f9c25c426f583a7da96ded9445d30e428266",
     "specification-B.csv": "c799430547652b49060287426bd292a7156ec6a87d2524231a37994d96cbe62e",
     "occurrences.csv": "f9027a342ace473f2eded687c2ff3a7d5c04d9798cd4e6938777b05255602ce6"
-  }
+  },
+  "terminal_correction_sha256": "55c14782b1a5921656a93cb06bb375f08734a30fb1a36661560770e8ec3c905c",
+  "terminal_correction_scope": "selected physically verified cut-terminal length and end offset only",
+  "terminal_strict_profile_report_sha256": "fd8220b8650ec79ee3bbda792d7121b665bc1431c362151b524256e8aa89b145",
+  "terminal_new_negative_count": 9,
+  "terminal_existing_negative_count": 51,
+  "terminal_exact_pdf_replay": true,
+  "terminal_preexisting_glyph_review": []
 }

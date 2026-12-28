@@ -1,0 +1,110 @@
+{
+  "pdf_sha256": "723ad320ec508f08c0984c6a402c7406f96c59f4c1ca55bd1a477a47943f1188",
+  "step_sha256": "027a34b60e3c2408888401894d75f6aa0784895c0771153deb4c6991831bd810",
+  "requirements_sha256": "72769e36c96e3881f48ac0384dc1a0abd14e0a49be351bec0a5dce564d0c893f",
+  "source_references": [
+    {
+      "id": "M",
+      "standard": "ГОСТ 30893.1-2002",
+      "official_card": "https://protect.gost.ru/gost/details/cf89243c-2a6b-4cfd-b59f-5b54850152d0",
+      "table": "4.3 table 1 >30≤120 m ±0.30",
+      "scan": "https://www.vel-vent.ru/content/files/gost/download/GOST-30893.1-2002.pdf#page=5"
+    },
+    {
+      "id": "C",
+      "standard": "ГОСТ Р 53464-2009",
+      "official_card": "https://protect.gost.ru/gost/details/a9827cbf-67c8-492e-9980-19704bf327c3",
+      "table": "5.1 table 1 >25≤40 class8 width1.10 exactly40; >40≤63 width1.20 not used",
+      "scan": "https://aztlcom.ru/wp-content/uploads/gost-53464-2009.pdf#page=9"
+    }
+  ],
+  "scope": "source-anchored local finished size only; no shape/location/raw/enterprise inference",
+  "rows": {
+    "D_P": {
+      "stage": "finished_part",
+      "endpoint_states": [
+        "machined",
+        "machined"
+      ],
+      "applicable_references": [
+        {
+          "id": "M",
+          "width_mm": "0.60",
+          "row": "sv30<=120"
+        }
+      ],
+      "selected_reference": "M",
+      "selected_row": "sv30<=120",
+      "full_width_mm": "0.60",
+      "deviations_mm": [
+        "-0.30",
+        "0.30"
+      ],
+      "limits_mm": [
+        "39.70",
+        "40.30"
+      ],
+      "individual_status": "explicitly_absent"
+    },
+    "D_Q": {
+      "stage": "finished_part",
+      "endpoint_states": [
+        "unmachined_cast",
+        "unmachined_cast"
+      ],
+      "applicable_references": [
+        {
+          "id": "C",
+          "width_mm": "1.10",
+          "row": "sv25<=40"
+        }
+      ],
+      "selected_reference": "C",
+      "selected_row": "sv25<=40",
+      "full_width_mm": "1.10",
+      "deviations_mm": [
+        "-0.55",
+        "0.55"
+      ],
+      "limits_mm": [
+        "39.45",
+        "40.55"
+      ],
+      "individual_status": "explicitly_absent"
+    },
+    "D_R": {
+      "stage": "finished_part",
+      "endpoint_states": [
+        "machined",
+        "unmachined_cast"
+      ],
+      "applicable_references": [
+        {
+          "id": "M",
+          "width_mm": "0.60",
+          "row": "sv30<=120"
+        },
+        {
+          "id": "C",
+          "width_mm": "1.10",
+          "row": "sv25<=40"
+        }
+      ],
+      "selected_reference": "C",
+      "selected_row": "sv25<=40",
+      "full_width_mm": "1.10",
+      "deviations_mm": [
+        "-0.55",
+        "0.55"
+      ],
+      "limits_mm": [
+        "39.45",
+        "40.55"
+      ],
+      "individual_status": "explicitly_absent"
+    }
+  },
+  "manufacturing_release_allowed": false,
+  "raw_casting_stage": "BLOCKED",
+  "terminal_locality_sha256": "b330d7efaf8176ba18bb0666cbaf08e501d0daff1b176a5380d42b8e1c209319"
+}

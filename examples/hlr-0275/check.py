@@ -1,3 +1,4 @@
+from terminal_tick import audit_pdf
 from geometry import ROOT,R,V,sha,make_model,views
 from drawing import render,U
 from auxiliary_check import check_aux
@@ -87,6 +88,7 @@ def check_model(path):
  need(all(not s.isInside(V(*q),1e-6) for q in under),'the voids are connected below raised bridge, not separate sealed cavities')
  return s,{'faces':22,'analytic_volume_mm3':volume,'adaptive_imported_volume_mm3':props.Mass(),'actual_cylinder_addresses':8,'actual_planar_addresses':14,'actual_tangent_seams':len(tangent),'normal_thickness_mm':2,'normal_thickness_witnesses':len(normal),'addressed_material_void_probes':len(probes),'continuous_material_bridge_witnesses':len(links),'two_window_void_witnesses':len(voids),'common_under_bridge_void_witnesses':len(under)}
 def check_pdf(path,s,gs):
+ audit_pdf(path,'0275')
  d=fitz.open(path);p=d[0];need(len(d)==1 and not p.rotation,'one page');verify_form1(p,page_format='А1',designation='СПУРВ.0275',name='Панель с полукруглой перемычкой',scale='2:1',material='',revision='01',blank_organization=True)
  aux=check_aux(p,'СПУРВ.0275');lines=[];arrows=[];curves=[]
  for dr in p.get_drawings():
@@ -137,9 +139,9 @@ def check_pdf(path,s,gs):
  need(len(behind)>=2,'full B cut, not only isolated material islands')
  # Section direction and physical defined marks.
  for xx in (86,334):
-  need(exact((xx-5,285),(xx+5,285),.8) and exact((xx,298),(xx,285),.30),'actual A section marks');arr((xx,285),(0,-1),True)
+  need(exact((xx,298),(xx,285),.30),'actual A section marks');arr((xx,285),(0,-1),True)
  for yy in (193,377):
-  need(exact((210,yy-5),(210,yy+5),.8) and exact((223,yy),(210,yy),.30),'actual B section marks');arr((210,yy),(-1,0),True)
+  need(exact((223,yy),(210,yy),.30),'actual B section marks');arr((210,yy),(-1,0),True)
  spans=[((100,61),(320,61)),((42,205),(42,365)),((350,83),(350,125)),((377,235),(377,269)),((377,269),(377,301)),((377,301),(377,335)),((377,335),(377,365)),((172,397),(248,397)),((100,386),(124,386)),((298,183),(320,183)),((80,347),(80,365)),((346,205),(346,223))]
  for q,r in spans:
   need(exact(q,r,.30),'dimension span');m=math.dist(q,r);v=((q[0]-r[0])/m,(q[1]-r[1])/m);arr(q,v);arr(r,(-v[0],-v[1]))

@@ -1,3 +1,4 @@
+from terminal_tick import audit_pdf
 from geometry import ROOT,R,V,sha,make_model,views
 from drawing import render,U
 from auxiliary_check import check_aux
@@ -58,6 +59,7 @@ def check_model(path):
     need(all(s.isInside(V(*q),1e-6)==material(*q) for q in probes),'addresses, real interruption, through-hole probes')
     return s,{'faces':50,'analytic_volume_mm3':vol,'imported_volume_mm3':s.Volume(),'actual_cylinder_addresses':5,'actual_tooth_vertices_both_ends':2*len(P),'actual_straight_tooth_edges':len(P)-1,'actual_tooth_centers_deg':actual,'actual_teeth':8,'full_circle_count_reference_only':12,'material_void_probes':len(probes)}
 def check_pdf(path,s,gs):
+    audit_pdf(path,'0262')
     d=fitz.open(path);p=d[0];need(len(d)==1 and not p.rotation,'one page');verify_form1(p,page_format='А1',designation='СПУРВ.0262',name='Венец с разрывом сектора',scale='2:1',material='',revision='01',blank_organization=True)
     aux=check_aux(p,'СПУРВ.0262')
     lines=[];arrows=[]
@@ -92,7 +94,7 @@ def check_pdf(path,s,gs):
     for q,r in zip(P[20:26],P[21:26]):
         q,r=D(q),D(r);need(exact(q,r,.6) and all(black((q[0]+(r[0]-q[0])*v,q[1]+(r[1]-q[1])*v)) for v in (.01,.2,.4,.6,.8,.99)),'actual visible enlarged tooth segment')
     for x in (145,375):
-        need(exact((x-4,290),(x+4,290),.8) and exact((x,302),(x,290),.30),'cut mark');arr((x,290),(0,-1))
+        need(exact((x,302),(x,290),.30),'cut mark');arr((x,290),(0,-1))
     for q,r in [((136,74),(136,110)),((391,98),(391,110))]:
         need(exact(q,r,.30),'dimension span');arr(q,(0,-1));arr(r,(0,1))
     for q,r in [((165,74),(134,74)),((161,110),(134,110)),((353,98),(393,98)),((353,110),(393,110))]:need(exact(q,r,.30),'extension from actual edge')

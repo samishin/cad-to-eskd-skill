@@ -1,0 +1,510 @@
+{
+  "geometry": {
+    "states": {
+      "A": {
+        "actual_XCAF_addresses": {
+          "P1_PLATE": {
+            "address": [
+              "0:1:1:1",
+              "0:1:1:1:1"
+            ],
+            "definition": "0:1:1:2",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "P2_ECC_INSERT": {
+            "address": [
+              "0:1:1:1",
+              "0:1:1:1:2"
+            ],
+            "definition": "0:1:1:3",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                82.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                50.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                2.0
+              ],
+              [
+                0,
+                0,
+                0,
+                1
+              ]
+            ]
+          }
+        },
+        "root": "SPURV_0359_A",
+        "actual_nominal_contact_mm2": 205.0953133425238,
+        "positive_volume_intersection_mm3": 0,
+        "actual_plate_cylinders": [
+          [
+            4.0,
+            85.0,
+            16.0,
+            100.53096491487999
+          ],
+          [
+            3.0,
+            45.0,
+            35.0,
+            75.39822368613599
+          ],
+          [
+            8.0,
+            28.0,
+            35.0,
+            352.92107252403196
+          ],
+          [
+            10.2,
+            82.0,
+            50.0,
+            81.699308591994
+          ],
+          [
+            10.2,
+            82.0,
+            50.0,
+            273.96477899164074
+          ],
+          [
+            6.0,
+            82.0,
+            50.0,
+            75.39822368616
+          ]
+        ],
+        "actual_insert_cylinders": [
+          [
+            10.0,
+            82.0,
+            50.0,
+            364.97102789135994
+          ],
+          [
+            3.0,
+            84.5,
+            49.0,
+            113.09733552923998
+          ]
+        ],
+        "actual_bore_center_xy": [
+          84.5,
+          49
+        ],
+        "actual_material_void_probes": 311,
+        "same_composition_count": 2,
+        "motion_proven": false
+      },
+      "B": {
+        "actual_XCAF_addresses": {
+          "P1_PLATE": {
+            "address": [
+              "0:1:1:1",
+              "0:1:1:1:1"
+            ],
+            "definition": "0:1:1:2",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "P2_ECC_INSERT": {
+            "address": [
+              "0:1:1:1",
+              "0:1:1:1:2"
+            ],
+            "definition": "0:1:1:3",
+            "matrix": [
+              [
+                0.0,
+                -1.0,
+                0.0,
+                82.0
+              ],
+              [
+                1.0,
+                0.0,
+                0.0,
+                50.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                2.0
+              ],
+              [
+                0,
+                0,
+                0,
+                1
+              ]
+            ]
+          }
+        },
+        "root": "SPURV_0359_B",
+        "actual_nominal_contact_mm2": 205.09531334252495,
+        "positive_volume_intersection_mm3": 0,
+        "actual_plate_cylinders": [
+          [
+            4.0,
+            85.0,
+            16.0,
+            100.53096491487999
+          ],
+          [
+            3.0,
+            45.0,
+            35.0,
+            75.39822368613599
+          ],
+          [
+            8.0,
+            28.0,
+            35.0,
+            352.92107252403196
+          ],
+          [
+            10.2,
+            82.0,
+            50.0,
+            81.699308591994
+          ],
+          [
+            10.2,
+            82.0,
+            50.0,
+            273.96477899164074
+          ],
+          [
+            6.0,
+            82.0,
+            50.0,
+            75.39822368616
+          ]
+        ],
+        "actual_insert_cylinders": [
+          [
+            10.0,
+            82.0,
+            50.0,
+            364.97102789135994
+          ],
+          [
+            3.0,
+            83.0,
+            52.5,
+            113.09733552923998
+          ]
+        ],
+        "actual_bore_center_xy": [
+          83,
+          52.5
+        ],
+        "actual_material_void_probes": 311,
+        "same_composition_count": 2,
+        "motion_proven": false
+      }
+    },
+    "cross_file_definition_equal_geometric_symdiff": true,
+    "motion_claim": false,
+    "state_B_is_not_extra_BOM": true
+  },
+  "pdf": {
+    "actual_CAD_contour_segments": 3965,
+    "actual_vector_raster_samples": 3965,
+    "actual_component_hatch_clips": 4,
+    "actual_hatch_material_void_probes": 6,
+    "cut_mark_minimum_to_actual_outline_mm": 10.5,
+    "actual_cut_stroke_width_mm": 0.8,
+    "actual_cut_stroke_length_mm": 8,
+    "actual_tip_from_outer_end_mm": 2.5,
+    "actual_directed_arrows": 10,
+    "actual_centerline_cross_witnesses": 16,
+    "actual_enlarged_element_nominal_gap_witnesses": [
+      [
+        399.3147556224916,
+        434.4607742891702
+      ],
+      [
+        576.3147556224916,
+        434.4607742891702
+      ]
+    ],
+    "exact_state_table_cells": 15,
+    "selected_label_digit_font_ratio": 2,
+    "no_motion_claim": true
+  },
+  "spec": {
+    "form2_mm": [
+      185,
+      40
+    ],
+    "checked_graphs": [
+      "1",
+      "2",
+      "4",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "graph9": "unknown_blank_blocker",
+    "graph35": "not_inserted_without_authority",
+    "required_segments": 24,
+    "organization_verified": false,
+    "release_allowed": false,
+    "actual_row_glyph_masks": 10
+  },
+  "glyph_audit": {
+    "pdf_sha256": "46b0170a567798c599fc5e7d2a78235545ddd19cdaeb81ea4b1e68b88414ff32",
+    "scope": "source-separated flat vector page; candidate intersections require contextual review",
+    "state": "NO_SELECTED_INK_OVERLAP",
+    "dpi": 600,
+    "all_text_runs": 73,
+    "findings": [],
+    "manufacturing_release_allowed": false
+  },
+  "spec_glyph_audit": {
+    "pdf_sha256": "6768140863de497190a91f072459a809a628127d42097aa3acd031d852776ccb",
+    "scope": "source-separated flat vector page; candidate intersections require contextual review",
+    "state": "NO_SELECTED_INK_OVERLAP",
+    "dpi": 600,
+    "all_text_runs": 40,
+    "findings": [],
+    "manufacturing_release_allowed": false
+  },
+  "negatives": [
+    {
+      "mutation": "bore_shift",
+      "reason": "actual eccentric bore center"
+    },
+    {
+      "mutation": "keyhole_shift",
+      "reason": "actual plate radius/center"
+    },
+    {
+      "mutation": "edge_shift",
+      "reason": "actual plate radius/center"
+    },
+    {
+      "mutation": "receiver_angle",
+      "reason": "('actual material/void', [82.0, 60.5, 2.5], False)"
+    },
+    {
+      "mutation": "tongue_short",
+      "reason": "('actual volume', 'insert_mm3')"
+    },
+    {
+      "mutation": "wrong_floor",
+      "reason": "('actual volume', 'base_mm3')"
+    },
+    {
+      "mutation": "lift",
+      "reason": "actual declared fixed pose"
+    },
+    {
+      "mutation": "penetration",
+      "reason": "actual declared fixed pose"
+    },
+    {
+      "mutation": "missing_insert",
+      "reason": "XCAF count"
+    },
+    {
+      "mutation": "duplicate_insert",
+      "reason": "XCAF count"
+    },
+    {
+      "mutation": "swapped_ids",
+      "reason": "actual declared fixed pose"
+    },
+    {
+      "mutation": "angle45",
+      "reason": "actual declared fixed pose"
+    },
+    {
+      "mutation": "angle180",
+      "reason": "actual declared fixed pose"
+    },
+    {
+      "mutation": "angle270",
+      "reason": "actual declared fixed pose"
+    },
+    {
+      "mutation": "clone_A",
+      "reason": "actual declared fixed pose"
+    },
+    {
+      "mutation": "root_A",
+      "reason": "exact state root identity"
+    },
+    {
+      "mutation": "missing_hatch",
+      "reason": "actual 4 component hatch clips"
+    },
+    {
+      "mutation": "section_only",
+      "reason": "('actual CAD contour', (480.0, 294.0), (480.0, 310.0))"
+    },
+    {
+      "mutation": "alternate_actual_A",
+      "reason": "('actual CAD contour', (642.0, 90.100251257868), (642.0, 86.0))"
+    },
+    {
+      "mutation": "wrong_B_caption",
+      "reason": "('address label', 'Положение Б (90°)', 600, 37)"
+    },
+    {
+      "mutation": "wrong_B_center",
+      "reason": "actual horizontal centerline"
+    },
+    {
+      "mutation": "wrong_B_detail",
+      "reason": "('actual CAD contour', (610.0, 352.25062814467), (610.0, 342.0))"
+    },
+    {
+      "mutation": "wrong_cut_label",
+      "reason": "('address label', 'А–А', 205, 272)"
+    },
+    {
+      "mutation": "short_cut",
+      "reason": "cut stroke 8 mm and tip 2.5 mm from outer end"
+    },
+    {
+      "mutation": "reverse_A",
+      "reason": ""
+    },
+    {
+      "mutation": "wrong_position",
+      "reason": "('address label', '2', 296.0, 46.5)"
+    },
+    {
+      "mutation": "wrong_length",
+      "reason": "('address label', '120*', 205, 250.4)"
+    },
+    {
+      "mutation": "wrong_B_table",
+      "reason": "('address label', '83', 129.0, 421)"
+    },
+    {
+      "mutation": "fake_motion",
+      "reason": "technical note"
+    },
+    {
+      "mutation": "wrong_document",
+      "reason": ""
+    },
+    {
+      "mutation": "wrong_quantity",
+      "reason": "('actual spec cell', 1, '1', '2')"
+    },
+    {
+      "mutation": "fake_release",
+      "reason": "('actual spec cell', 0, 'Не выпущ.', 'Выпущен')"
+    },
+    {
+      "mutation": "fake_weld_part",
+      "reason": "unexpected specification row"
+    },
+    {
+      "mutation": "form2_wrong_count",
+      "reason": "FORM2_FIELD_8: '2'"
+    },
+    {
+      "mutation": "authority_designation",
+      "reason": "exact raw authority"
+    },
+    {
+      "mutation": "authority_revision",
+      "reason": "exact raw authority"
+    },
+    {
+      "mutation": "authority_manufacturing_release_allowed",
+      "reason": "exact raw authority"
+    },
+    {
+      "mutation": "masked_actual_A_arrow",
+      "reason": "masked arrow"
+    },
+    {
+      "mutation": "masked_actual_spec_quantity",
+      "reason": "('spec physical row glyph hidden', '1')"
+    },
+    {
+      "mutation": "state_B_bom_as_A",
+      "reason": "actual per-state BOM not sum"
+    }
+  ],
+  "negative_count": 40,
+  "exact_pdf_replay": true,
+  "fresh_normalized_STEP_exact": true,
+  "fresh_paired_export_order_A_then_B": true,
+  "exact_XCAF_addresses_and_transforms": true,
+  "exact_spec_csv_occurrence_replay": true,
+  "exact_both_state_bom_replay": true,
+  "manufacturing_release_allowed": false
+}

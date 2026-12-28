@@ -243,6 +243,7 @@ def export_to(case,root,out):
   capture=lambda:tr.capture(Sheet,[(S,x) for x in methods],functions=extra);source=[step];designation=req['designation'];reg='01'
   codepaths=[root/n for n in ('drawing.py','sheet_style.py','geometry.py','form1_layout.py','assembly_sheet.py','check.py')]+([root/'projection.py'] if case=='0063' else [])+[Path(__file__).resolve().parents[1]/n for n in ('drawing_numbers.py','centerlines.py')]
   if case=='0059':codepaths += [Path(__file__).resolve().parents[1]/'pdf_dimension_spacing.py']
+  if case=='0059' and (root/'terminal_tick.py').is_file():codepaths += [root/'terminal_tick.py',Path(__file__).resolve().parents[1]/'pdf_thread_section_witness.py']
   if extra:codepaths += [Path(__file__).resolve().parents[1]/n for n in ('roughness_symbol.py','pdf_roughness_witness.py')]
  else:
   sys.path.insert(0,str(root/'scripts'));import reworked_assembly_sheet as a;from assembly_sheet import Sheet

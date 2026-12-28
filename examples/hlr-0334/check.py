@@ -1,3 +1,4 @@
+from terminal_tick import audit_pdf
 import math,hashlib,json,sys,tempfile
 from pathlib import Path
 import numpy as np,fitz,cadquery as cq
@@ -56,6 +57,7 @@ def check_model(path):
   section.append({'material_islands':islands,'boundary_loop_count':len(aa),'actual_material_areas_mm2':actual,'analytic_mm2':expected})
  return s,gs,{'faces':15,'actual_cylinders':cyl,'analytic_volume_mm3':volume(),'imported_volume_mm3':s.Volume(),'actual_material_void_witnesses':dict(counts),'actual_normal_and_end_witnesses':probes,'actual_sections':section}
 def check_pdf(path,s,gs):
+ audit_pdf(path,'0334')
  with fitz.open(str(path)) as d:
   need(len(d)==1 and d[0].rotation==0,'one unrotated A1 sheet');p=d[0];verify_form1(p,page_format='А1',designation='СПУРВ.0334',name='Кольцо разрезное',scale='2:1',material='',revision='01',blank_organization=True);aux=check_aux(p,'СПУРВ.0334')
   # This flat black drawing profile does not permit opaque nonblack overpaint (including local white masks).
@@ -100,7 +102,7 @@ def check_pdf(path,s,gs):
   leaders=[(T((-32/rt,32/rt)),(72,146),(42,146)),(T((-20/rt,-20/rt)),(68,290),(42,290)),(T((45,15)),(260,155),(304,155)),(T((49,-16)),(260,290),(304,290)),(A((8,10)),(520,110),(560,110)),(B((39+5/rt,7+5/rt)),(567,251),(599,251)),(C((-39+2.5/rt,7+2.5/rt)),(650,251),(686,251))]
   for q,el,end in leaders:need(exact(q,el,.30)and exact(el,end,.30),'physical leader address and shelf');arr(q,(q[0]-el[0],q[1]-el[1]))
   for q,d0,u in [((223,147),(-1,0),(0,1)),((223,297),(-1,0),(0,1)),((68,190),(0,-1),(1,0)),((285,190),(0,-1),(1,0)),((68,236),(0,1),(1,0)),((285,236),(0,1),(1,0))]:
-   need(exact(plus(q,u,-5),plus(q,u,5),.8)and exact(plus(q,d0,-12),q,.30),'cut mark direction and source');arr(q,d0,True)
+   need(exact(plus(q,d0,-12),q,.30),'cut mark direction and source');arr(q,d0,True)
   need(exact((250,122),(250,135),.30),'auxiliary view direction source');arr((250,135),(0,1),True)
   from centerlines import check_cross
   for q in ((145,220),(322,71),(538,271),(622,271)):check_cross(p,q);need(black(q),'actual centre crossing ink')

@@ -1,0 +1,81 @@
+{
+  "pdf_sha256": "5b04594fb3d5659666f42ac35a2e9023c7bf3eaa733db21c7addb948dd3fb0d9",
+  "step_sha256": "ca2eca9e90b85784fda9ce41e2190f3e5ddeb34cfbb2487a5c8859f150a77969",
+  "actual_center_crosses_and_extensions": [
+    {
+      "id": "BA",
+      "center_mm": [
+        140,
+        300
+      ],
+      "actual_vector_and_1200dpi_ink": true
+    },
+    {
+      "id": "BB",
+      "center_mm": [
+        250,
+        238
+      ],
+      "actual_vector_and_1200dpi_ink": true
+    },
+    {
+      "id": "geometric_axes",
+      "center_mm": [
+        200,
+        270
+      ],
+      "actual_vector_and_1200dpi_ink": true
+    },
+    {
+      "shared_extension_x": 140,
+      "span_mm": [
+        320,
+        384
+      ],
+      "unique": true
+    },
+    {
+      "shared_extension_x": 200,
+      "span_mm": [
+        360,
+        400
+      ],
+      "unique": true
+    },
+    {
+      "shared_extension_x": 250,
+      "span_mm": [
+        256,
+        400
+      ],
+      "unique": true
+    }
+  ],
+  "tiny_glyph_mask_witness": {
+    "symbol": "18±0,1 explicit symmetric tolerance sign ±",
+    "white_mask_mm": [
+      428.00174999999996,
+      73.37541666666665,
+      428.0417499999999,
+      73.41541666666664
+    ],
+    "actual_coarse_missing_dark_pixels": 0,
+    "actual_1200dpi_missing_dark_pixels": 1
+  },
+  "actual_negative_rejections": [
+    [
+      "actual_center_mask",
+      "('actual 1200dpi center cross ink gap', 'geometric_axes')"
+    ],
+    [
+      "actual_1200dpi_only_plusminus_mask",
+      "('actual 1200dpi glyph ink missing', '18±0,1')"
+    ],
+    [
+      "actual_B_1to1_geometry_label_2to1",
+      "actual addressed HLR/full-cut contour"
+    ]
+  ],
+  "manufacturing_release_allowed": false,
+  "scope": "selected actual physical centers and tiny symmetric tolerance glyph; not stacked deviations, no universal PDF claim"
+}

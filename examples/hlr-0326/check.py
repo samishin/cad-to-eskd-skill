@@ -1,3 +1,4 @@
+from terminal_tick import audit_pdf
 import math,hashlib,json,sys,tempfile
 from pathlib import Path
 import numpy as np,fitz
@@ -103,6 +104,7 @@ def check_model(path):
 
 F=lambda q:(175+2*q[0],125-2*q[1]);T=lambda q:(175+2*q[0],300-2*q[1]);D=lambda q:(485+2*q[0],300-2*q[1]);A=lambda q:(440+2*q[0],125-2*q[1]);B=lambda q:(700+2*q[0],125-2*q[1])
 def check_pdf(path,s,gs):
+ audit_pdf(path,'0326')
  d=fitz.open(path);p=d[0];need(len(d)==1 and not p.rotation,'one sheet');verify_form1(p,page_format='А1',designation='СПУРВ.0326',name='Диск с дорожками',scale='2:1',material='',revision='01',blank_organization=True);aux=check_aux(p,'СПУРВ.0326')
  lines=[];arrows=[];curves=[]
  for dr in p.get_drawings():
@@ -144,7 +146,7 @@ def check_pdf(path,s,gs):
  rt2=math.sqrt(2);u=(1/rt2,-1/rt2);dr=(-1/rt2,-1/rt2)
  marks=[((175+sg*135*u[0],300+sg*135*u[1]),dr,u) for sg in (-1,1)]+[(D((x,-4)),(0,1),(1,0)) for x in (-66,66)]
  for q,d0,u0 in marks:
-  need(exact((q[0]-5*u0[0],q[1]-5*u0[1]),(q[0]+5*u0[0],q[1]+5*u0[1]),.8) and exact((q[0]-12*d0[0],q[1]-12*d0[1]),q,.30),'actual section address');arr(q,d0,True)
+  need(exact((q[0]-12*d0[0],q[1]-12*d0[1]),q,.30),'actual section address');arr(q,d0,True)
  need(exact((245,142),(245,129),.30),'actual opposite view arrow source');arr((245,129),(0,-1),True)
  # Real centre marks for both P2 arc centres and both disk axes.
  from centerlines import check_cross

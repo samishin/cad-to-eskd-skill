@@ -1,34 +1,7 @@
 {
   "status": "screening_only_not_release",
-  "pdf_sha256": "d16b187f5eded13c59ca05220eee16074033da87f9c460d763d70d6ef374ce1a",
-  "findings": [
-    {
-      "page": 1,
-      "code": "IMAGE_LABEL_SIZE_RATIO",
-      "classification": "requires_font_review",
-      "text": "Б-Б",
-      "bbox_mm": [
-        560.522,
-        449.426,
-        567.481,
-        454.606
-      ],
-      "source": "ГОСТ Р 2.316-2023 п.5.10"
-    },
-    {
-      "page": 1,
-      "code": "IMAGE_LABEL_SIZE_RATIO",
-      "classification": "requires_font_review",
-      "text": "А-А",
-      "bbox_mm": [
-        560.279,
-        471.426,
-        567.722,
-        476.606
-      ],
-      "source": "ГОСТ Р 2.316-2023 п.5.10"
-    }
-  ],
+  "pdf_sha256": "c27e4c0396416bd3a26fb9df617583d697ea49ee13a930ecb50cc2b6f1a8f45d",
+  "findings": [],
   "physical_font_screen": {
     "status": "selected_embedded_metrics_screen",
     "labels": [
@@ -138,8 +111,33 @@
         "median_dimension_digit_outline_h_mm": 3.5000000592424634,
         "dimension_samples": 14,
         "ratio": 0.9966887417218543,
-        "classification": "requires_font_review",
-        "table_reference_witness": null,
+        "classification": "confirmed_table_reference_not_image_label",
+        "table_reference_witness": {
+          "classification": "confirmed_table_reference_not_image_label",
+          "column_header": "Разрез/сечение",
+          "column_x_mm": [
+            533.0,
+            595.0
+          ],
+          "header_row_y_mm": [
+            424.0,
+            435.0
+          ],
+          "reference_row_y_mm": [
+            446.0,
+            457.0
+          ],
+          "matching_heading_bbox_mm": [
+            [
+              543.044,
+              225.852,
+              556.962,
+              236.213
+            ]
+          ],
+          "rendered_rule_samples": 74,
+          "scope": "not full normative or glyph visibility review"
+        },
         "scope": "physical embedded glyph outline from text trace; selected local letter raster ink separately; numerical screen threshold is internal, not ЕСКД tolerance"
       },
       {
@@ -160,8 +158,33 @@
         "median_dimension_digit_outline_h_mm": 3.5000000592424634,
         "dimension_samples": 14,
         "ratio": 1.0019867549668875,
-        "classification": "requires_font_review",
-        "table_reference_witness": null,
+        "classification": "confirmed_table_reference_not_image_label",
+        "table_reference_witness": {
+          "classification": "confirmed_table_reference_not_image_label",
+          "column_header": "Разрез/сечение",
+          "column_x_mm": [
+            533.0,
+            595.0
+          ],
+          "header_row_y_mm": [
+            424.0,
+            435.0
+          ],
+          "reference_row_y_mm": [
+            468.0,
+            479.0
+          ],
+          "matching_heading_bbox_mm": [
+            [
+              342.557,
+              225.852,
+              357.444,
+              236.213
+            ]
+          ],
+          "rendered_rule_samples": 74,
+          "scope": "not full normative or glyph visibility review"
+        },
         "scope": "physical embedded glyph outline from text trace; selected local letter raster ink separately; numerical screen threshold is internal, not ЕСКД tolerance"
       }
     ]

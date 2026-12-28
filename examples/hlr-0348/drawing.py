@@ -1,3 +1,4 @@
+from terminal_tick import draw_tick
 import math,csv
 from geometry import ROOT,R,views,read_occurrences,closed_loops,validate_authority
 from sheet_style import S,U,CAP
@@ -39,7 +40,7 @@ def mark(s,x,y,t,m,tag):
  if m=='missing_'+tag:return
  dx,dy=0,-1
  if m=='reverse_'+tag:dy=1
- s.line((x-5,y),(x+5,y),.8);s.line((x,y-13*dy),(x,y),.30);bigarrow(s,x,y,dx,dy);s.text(x,y+21,t,7)
+ draw_tick(s,(x,y),((-1 if x==35 else 1),0),5,m,first=(tag=='A' and x==35),width=.8,first_vector=(-1,0));s.line((x,y-13*dy),(x,y),.30);bigarrow(s,x,y,dx,dy);s.text(x,y+21,t,7)
 def pos(s,anchor,el,end,n):
  s.line(anchor,el,.30);s.line(el,end,.30);s.c.circle(*s.p(*anchor),.60*U,stroke=0,fill=1);s.text((el[0]+end[0])/2,el[1]-1.5,str(n),5)
 def render(step,alternate,pdf,m=None,authority_path=ROOT/'requirements.json'):

@@ -1,0 +1,442 @@
+{
+  "scope": "four existing profiles, ten addressed terminal corrections only; does not increase portfolio count; 0059 legacy helper default verified on four actual old PDF addresses separately",
+  "shared_script_old_sha256": "9083f3d533b1c189149387180fca29723b2bf7ea0014a2529eea3b6f18a6d007",
+  "shared_script_new_sha256": "6e7715fdee7487af548a68902f6bbf5591443f5170ef83e780f2777138cd6554",
+  "rows": [
+    {
+      "id": "СПУРВ.0064",
+      "old_registry_row": {
+        "id": "СПУРВ.0064",
+        "profile": "equal_bore_dual_fit",
+        "step": "examples/hlr-0064/SPURV-0064.step",
+        "pdf": "examples/hlr-0064/SPURV-0064.pdf",
+        "requirements": "examples/hlr-0064/corpus-passport.json",
+        "cad_sha256": "d16eb185c202ff293cd8401317bfcb05298023e5f73242dfd5196df5e588e767",
+        "pdf_sha256": "facdb27fb08fe810b8673fe57186603f63872a09d07a279f73715cb42038f579",
+        "requirements_sha256": "fac32ab13b9e7b5cc2fd760e93021a5e78eca34602a623ccd6210aa593970bbb",
+        "status": "training"
+      },
+      "new_registry_row": {
+        "id": "СПУРВ.0064",
+        "profile": "equal_bore_dual_fit",
+        "step": "examples/hlr-0064/SPURV-0064.step",
+        "pdf": "examples/hlr-0064/SPURV-0064.pdf",
+        "requirements": "examples/hlr-0064/corpus-passport.json",
+        "cad_sha256": "d16eb185c202ff293cd8401317bfcb05298023e5f73242dfd5196df5e588e767",
+        "pdf_sha256": "bf888d38a1b2c9581072a3b9b7acd5f4ec7f1da643d465312e1919d37cd41108",
+        "requirements_sha256": "eccafe86bf063829638f80986dad7557a35a7b385f5cc3fd3cd0e792e2cad826",
+        "status": "training"
+      },
+      "old_file_inventory": {
+        "report.json": "0c5748b92b22ee9812654cd6d1978509155d449d062f5ee7874f5ee7c2fe7699",
+        "form1_layout.py": "4d94e0991d7f186361cdffc51cda80377dd5b4855ce36e0f77173b70209e7985",
+        "sheet_style.py": "f412e5982cc6e4a37de1eccbbdcbd106c640f4b124960d2b16b9a6a7319d995f",
+        "README.md": "4b08151acb859fe1df439056fa013948f73886f0e553f7a21d771d64846b8e32",
+        "check.py": "263a5e356ccec20fdaa836b4ad7130e90a9819307e32da5426131dd28bf4b488",
+        "geometry.py": "5e9387ecbd2a14a2c9535a800397595dfaca7c87e93aa693be8523e058737b9a",
+        "form1_mass.py": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+        "requirements.json": "b613656e85885bc1b53aace93083edb317451969eadf38800cef981bc6cda9b8",
+        "assembly_sheet.py": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+        "profile.md": "4b08151acb859fe1df439056fa013948f73886f0e553f7a21d771d64846b8e32",
+        "projection.py": "0b944ca4b1170445a36478d9fce8b9e255636af3faf33fa42e943c8c3f67db81",
+        "drawing.py": "c1705bde92adae21bdbb7caaa0b3984f8a41dcb4cc10faa498478e1b241deb60",
+        "SPURV-0064.step": "d16eb185c202ff293cd8401317bfcb05298023e5f73242dfd5196df5e588e767",
+        "SPURV-0064.pdf": "facdb27fb08fe810b8673fe57186603f63872a09d07a279f73715cb42038f579",
+        "datum_orientation_gate.py": "7f3be77b61c32edb8186abd9e307ff55aadcfa67809bb18e09c2b635cdea0865",
+        "corpus-passport.json": "fac32ab13b9e7b5cc2fd760e93021a5e78eca34602a623ccd6210aa593970bbb"
+      },
+      "new_file_inventory": {
+        "report.json": "054dd5d3f971b9aaf2db663ebac4213b94ba944c5b84056d2ebcb22d4e20f716",
+        "form1_layout.py": "4d94e0991d7f186361cdffc51cda80377dd5b4855ce36e0f77173b70209e7985",
+        "sheet_style.py": "f412e5982cc6e4a37de1eccbbdcbd106c640f4b124960d2b16b9a6a7319d995f",
+        "terminal-proof.json": "4183e46deaa3616c63eadaa355d0bbd642b7f25121bb549c66c3512d99d72219",
+        "README.md": "4b08151acb859fe1df439056fa013948f73886f0e553f7a21d771d64846b8e32",
+        "check.py": "35380a2d9411e67c8ac1384093f0ccb24b50a5987241fa5e0fb98afeb6d0c47f",
+        "geometry.py": "5e9387ecbd2a14a2c9535a800397595dfaca7c87e93aa693be8523e058737b9a",
+        "form1_mass.py": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+        "requirements.json": "b613656e85885bc1b53aace93083edb317451969eadf38800cef981bc6cda9b8",
+        "assembly_sheet.py": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+        "profile.md": "4b08151acb859fe1df439056fa013948f73886f0e553f7a21d771d64846b8e32",
+        "projection.py": "0b944ca4b1170445a36478d9fce8b9e255636af3faf33fa42e943c8c3f67db81",
+        "drawing.py": "e68b363836d130bd03121994e715597e6601ed66fab59f97729882c344d9daea",
+        "terminal_tick.py": "a9669fd32b381b23b71427ce3cc8995de869f79f898f88d6c723a528f2c082bb",
+        "SPURV-0064.step": "d16eb185c202ff293cd8401317bfcb05298023e5f73242dfd5196df5e588e767",
+        "SPURV-0064.pdf": "bf888d38a1b2c9581072a3b9b7acd5f4ec7f1da643d465312e1919d37cd41108",
+        "datum_orientation_gate.py": "7f3be77b61c32edb8186abd9e307ff55aadcfa67809bb18e09c2b635cdea0865",
+        "corpus-passport.json": "eccafe86bf063829638f80986dad7557a35a7b385f5cc3fd3cd0e792e2cad826"
+      },
+      "changed_files": {
+        "SPURV-0064.pdf": {
+          "old": "facdb27fb08fe810b8673fe57186603f63872a09d07a279f73715cb42038f579",
+          "new": "bf888d38a1b2c9581072a3b9b7acd5f4ec7f1da643d465312e1919d37cd41108"
+        },
+        "check.py": {
+          "old": "263a5e356ccec20fdaa836b4ad7130e90a9819307e32da5426131dd28bf4b488",
+          "new": "35380a2d9411e67c8ac1384093f0ccb24b50a5987241fa5e0fb98afeb6d0c47f"
+        },
+        "corpus-passport.json": {
+          "old": "fac32ab13b9e7b5cc2fd760e93021a5e78eca34602a623ccd6210aa593970bbb",
+          "new": "eccafe86bf063829638f80986dad7557a35a7b385f5cc3fd3cd0e792e2cad826"
+        },
+        "drawing.py": {
+          "old": "c1705bde92adae21bdbb7caaa0b3984f8a41dcb4cc10faa498478e1b241deb60",
+          "new": "e68b363836d130bd03121994e715597e6601ed66fab59f97729882c344d9daea"
+        },
+        "report.json": {
+          "old": "0c5748b92b22ee9812654cd6d1978509155d449d062f5ee7874f5ee7c2fe7699",
+          "new": "054dd5d3f971b9aaf2db663ebac4213b94ba944c5b84056d2ebcb22d4e20f716"
+        },
+        "terminal-proof.json": {
+          "old": null,
+          "new": "4183e46deaa3616c63eadaa355d0bbd642b7f25121bb549c66c3512d99d72219"
+        },
+        "terminal_tick.py": {
+          "old": null,
+          "new": "a9669fd32b381b23b71427ce3cc8995de869f79f898f88d6c723a528f2c082bb"
+        }
+      },
+      "new_pdf_sha256": "bf888d38a1b2c9581072a3b9b7acd5f4ec7f1da643d465312e1919d37cd41108",
+      "unchanged_step_sha256": "d16eb185c202ff293cd8401317bfcb05298023e5f73242dfd5196df5e588e767",
+      "unchanged_raw_sha256": "b613656e85885bc1b53aace93083edb317451969eadf38800cef981bc6cda9b8",
+      "old_original_profile_tests": 28,
+      "new_terminal_tests": 9,
+      "glyph_state": "REVIEW_SELECTED_INK_OVERLAP",
+      "preexisting_glyph_review": [
+        {
+          "text": "4±0,1",
+          "bbox_mm": [
+            315.396,
+            76.034,
+            321.201,
+            85.962
+          ],
+          "overlap_pixels": 195
+        }
+      ],
+      "strict_exact_replay": true,
+      "terminal_scope_only": true,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "СПУРВ.0082",
+      "old_registry_row": {
+        "id": "СПУРВ.0082",
+        "profile": "socket_shoulder_screw",
+        "step": "examples/hlr-0082/SPURV-0082.step",
+        "pdf": "examples/hlr-0082/SPURV-0082.pdf",
+        "requirements": "examples/hlr-0082/corpus-passport.json",
+        "cad_sha256": "6649c1a9a847e5a4a61ec13d1b41959bedad84af71892828e45765d70a680629",
+        "pdf_sha256": "1dd66ea047569928a7b869b3092538cee07f4e4acbc2de3068659cf73a6b897a",
+        "requirements_sha256": "d6f6c2850c655f7b49f698f3002acb4a43dc692be45436f333fc085875c7f3b3",
+        "status": "training"
+      },
+      "new_registry_row": {
+        "id": "СПУРВ.0082",
+        "profile": "socket_shoulder_screw",
+        "step": "examples/hlr-0082/SPURV-0082.step",
+        "pdf": "examples/hlr-0082/SPURV-0082.pdf",
+        "requirements": "examples/hlr-0082/corpus-passport.json",
+        "cad_sha256": "6649c1a9a847e5a4a61ec13d1b41959bedad84af71892828e45765d70a680629",
+        "pdf_sha256": "4b03161a4de47262f0fd21be21b4103e313eca9aab3457454013a77b3a62d8e4",
+        "requirements_sha256": "7b71ca87073a2adf92be1222719b5ba7e6054894544ddf3f3af603a42d80a503",
+        "status": "training"
+      },
+      "old_file_inventory": {
+        "report.json": "9e911633ef6f7e0d4c478e1c7c167e7b675ee7fd452cd71ba36e768745d8d3da",
+        "form1_layout.py": "4d94e0991d7f186361cdffc51cda80377dd5b4855ce36e0f77173b70209e7985",
+        "sheet_style.py": "f412e5982cc6e4a37de1eccbbdcbd106c640f4b124960d2b16b9a6a7319d995f",
+        "SPURV-0082.step": "6649c1a9a847e5a4a61ec13d1b41959bedad84af71892828e45765d70a680629",
+        "README.md": "34df6ec3ff33204e2cf1cd44327366043610a05d10284fd64cce4e93fc3b3898",
+        "check.py": "fec22fc48ccf81ae983cc907aecf62d346c246a7b1458fc74c758e1472932fe1",
+        "geometry.py": "b469b36ece46577a9ffec69e44d469c67deca2528db15fe91cd4fbab295d8672",
+        "form1_mass.py": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+        "requirements.json": "4208d5a2be257036962c2b5227ab094e45be8c2070d24e370d9156a4dd3df3d7",
+        "SPURV-0082.pdf": "1dd66ea047569928a7b869b3092538cee07f4e4acbc2de3068659cf73a6b897a",
+        "assembly_sheet.py": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+        "profile.md": "eb0d8cb578f96372e61521cb2b5248592ced4103fbf55a36e49e90ff3ca58556",
+        "drawing.py": "403a218aac83f12c001c9ab95f6fe236c9484da0ceae915243f4b647d5290c6d",
+        "corpus-passport.json": "d6f6c2850c655f7b49f698f3002acb4a43dc692be45436f333fc085875c7f3b3"
+      },
+      "new_file_inventory": {
+        "report.json": "a4a5a3e9dc883cd6f42a67b9467e7e79e812c714153041aabe2147b38858d312",
+        "form1_layout.py": "4d94e0991d7f186361cdffc51cda80377dd5b4855ce36e0f77173b70209e7985",
+        "sheet_style.py": "f412e5982cc6e4a37de1eccbbdcbd106c640f4b124960d2b16b9a6a7319d995f",
+        "SPURV-0082.step": "6649c1a9a847e5a4a61ec13d1b41959bedad84af71892828e45765d70a680629",
+        "terminal-proof.json": "3a9d527cd83c14f6eaa10eabd223f4270673f0d575a7762ac355d6a0c20b5240",
+        "README.md": "34df6ec3ff33204e2cf1cd44327366043610a05d10284fd64cce4e93fc3b3898",
+        "check.py": "7b3394afe18e869b0dc696fb17440b9d0d3ba739c4e90e7f0d260d48badda8ab",
+        "geometry.py": "b469b36ece46577a9ffec69e44d469c67deca2528db15fe91cd4fbab295d8672",
+        "form1_mass.py": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+        "requirements.json": "4208d5a2be257036962c2b5227ab094e45be8c2070d24e370d9156a4dd3df3d7",
+        "SPURV-0082.pdf": "4b03161a4de47262f0fd21be21b4103e313eca9aab3457454013a77b3a62d8e4",
+        "assembly_sheet.py": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+        "profile.md": "eb0d8cb578f96372e61521cb2b5248592ced4103fbf55a36e49e90ff3ca58556",
+        "drawing.py": "f0f9ebfbd96fec4fd94f432ab8138ddf03001e8f1c5d9f6c7db701bf47316834",
+        "terminal_tick.py": "a9669fd32b381b23b71427ce3cc8995de869f79f898f88d6c723a528f2c082bb",
+        "corpus-passport.json": "7b71ca87073a2adf92be1222719b5ba7e6054894544ddf3f3af603a42d80a503"
+      },
+      "changed_files": {
+        "SPURV-0082.pdf": {
+          "old": "1dd66ea047569928a7b869b3092538cee07f4e4acbc2de3068659cf73a6b897a",
+          "new": "4b03161a4de47262f0fd21be21b4103e313eca9aab3457454013a77b3a62d8e4"
+        },
+        "check.py": {
+          "old": "fec22fc48ccf81ae983cc907aecf62d346c246a7b1458fc74c758e1472932fe1",
+          "new": "7b3394afe18e869b0dc696fb17440b9d0d3ba739c4e90e7f0d260d48badda8ab"
+        },
+        "corpus-passport.json": {
+          "old": "d6f6c2850c655f7b49f698f3002acb4a43dc692be45436f333fc085875c7f3b3",
+          "new": "7b71ca87073a2adf92be1222719b5ba7e6054894544ddf3f3af603a42d80a503"
+        },
+        "drawing.py": {
+          "old": "403a218aac83f12c001c9ab95f6fe236c9484da0ceae915243f4b647d5290c6d",
+          "new": "f0f9ebfbd96fec4fd94f432ab8138ddf03001e8f1c5d9f6c7db701bf47316834"
+        },
+        "report.json": {
+          "old": "9e911633ef6f7e0d4c478e1c7c167e7b675ee7fd452cd71ba36e768745d8d3da",
+          "new": "a4a5a3e9dc883cd6f42a67b9467e7e79e812c714153041aabe2147b38858d312"
+        },
+        "terminal-proof.json": {
+          "old": null,
+          "new": "3a9d527cd83c14f6eaa10eabd223f4270673f0d575a7762ac355d6a0c20b5240"
+        },
+        "terminal_tick.py": {
+          "old": null,
+          "new": "a9669fd32b381b23b71427ce3cc8995de869f79f898f88d6c723a528f2c082bb"
+        }
+      },
+      "new_pdf_sha256": "4b03161a4de47262f0fd21be21b4103e313eca9aab3457454013a77b3a62d8e4",
+      "unchanged_step_sha256": "6649c1a9a847e5a4a61ec13d1b41959bedad84af71892828e45765d70a680629",
+      "unchanged_raw_sha256": "4208d5a2be257036962c2b5227ab094e45be8c2070d24e370d9156a4dd3df3d7",
+      "old_original_profile_tests": 29,
+      "new_terminal_tests": 7,
+      "glyph_state": "NO_SELECTED_INK_OVERLAP",
+      "preexisting_glyph_review": [],
+      "strict_exact_replay": true,
+      "terminal_scope_only": true,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "СПУРВ.0108",
+      "old_registry_row": {
+        "id": "СПУРВ.0108",
+        "profile": "blind_threaded_fixture_pin_two_grooves",
+        "step": "examples/hlr-0108/SPURV-0108.step",
+        "pdf": "examples/hlr-0108/SPURV-0108.pdf",
+        "requirements": "examples/hlr-0108/corpus-passport.json",
+        "cad_sha256": "76e3707e77d876c500069499596399834cc023f31416c0b4eec1d9ebfa5c8ee9",
+        "pdf_sha256": "c8a5ed4b2f5b36260a71773351ac0e587f2ad811b39dabd95979ecde435a4329",
+        "requirements_sha256": "4f22ced558c7eddbe81735b9b75d2fd5433c35b112ea39dfdafc6986d7e1424b",
+        "status": "training"
+      },
+      "new_registry_row": {
+        "id": "СПУРВ.0108",
+        "profile": "blind_threaded_fixture_pin_two_grooves",
+        "step": "examples/hlr-0108/SPURV-0108.step",
+        "pdf": "examples/hlr-0108/SPURV-0108.pdf",
+        "requirements": "examples/hlr-0108/corpus-passport.json",
+        "cad_sha256": "76e3707e77d876c500069499596399834cc023f31416c0b4eec1d9ebfa5c8ee9",
+        "pdf_sha256": "697ac85867d546b92dbe9f68fcb74b28fb3276fd4cb1e5c16b00a963ec33560a",
+        "requirements_sha256": "38f6d2cf1d7ccc29f3c04d429c60a9625f0a11e597279e4b1f9fdebf8a8b567a",
+        "status": "training"
+      },
+      "old_file_inventory": {
+        "report.json": "f41548e9b10efc013333789c67f68b9c2484e54755f88632a2f032930bb7616d",
+        "SPURV-0108.pdf": "c8a5ed4b2f5b36260a71773351ac0e587f2ad811b39dabd95979ecde435a4329",
+        "SPURV-0108.step": "76e3707e77d876c500069499596399834cc023f31416c0b4eec1d9ebfa5c8ee9",
+        "form1_layout.py": "4d94e0991d7f186361cdffc51cda80377dd5b4855ce36e0f77173b70209e7985",
+        "sheet_style.py": "f412e5982cc6e4a37de1eccbbdcbd106c640f4b124960d2b16b9a6a7319d995f",
+        "drawing_numbers.py": "968368a21e019c328557eb2d0ea6a20e2871a2abce66fdc4bb970accdb3f1587",
+        "dimension_deviation_layout.py": "c4965d3dec53f23d3aa9aa18abe56906b97be7915acd1b3ac29886fa7bd53515",
+        "README.md": "556b37e1a75834f258df0af403d613c839e48d1fd48150c761dafeda534a694f",
+        "check.py": "373298a4aefbbad4ea5011a80e9196261129b8cf667d08e103e298cb61260be5",
+        "geometry.py": "c738bd02a601d878ade188a810d167e21fb8cf1a5fefc2d7db72dd169634edea",
+        "form1_mass.py": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+        "requirements.json": "d8ad9b3ccaa1d8c773c8dbbca213d6266564fe528a9c8b09128ba3ddc0f8432a",
+        "assembly_sheet.py": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+        "profile.md": "efeae87a0ef594d2d9f44f78f522c0f438b86d0120a5f3c9f5afac38a8461e48",
+        "pdf_unilateral_deviation.py": "0ba4dac3866eff61e3025b08c1b92130f7c22d27db077f4d650767df92238cbf",
+        "drawing.py": "d077ef63f93f7c64a8268e73a8a377b9023ad4e615b0137695a19dcc42e2864e",
+        "centerlines.py": "ced88f8d6feadfa529d20943df5ff7c5ec97419c0bc240e8c16680ebbb884944",
+        "section_geometry.py": "652b2a7a093be9d7f3356844827979f33e12c378dd17d65915a928a7699c15d6",
+        "corpus-passport.json": "4f22ced558c7eddbe81735b9b75d2fd5433c35b112ea39dfdafc6986d7e1424b"
+      },
+      "new_file_inventory": {
+        "report.json": "c25d0859217524508f465d97f3a152746453165580e1968aec72635292ad2afd",
+        "SPURV-0108.pdf": "697ac85867d546b92dbe9f68fcb74b28fb3276fd4cb1e5c16b00a963ec33560a",
+        "SPURV-0108.step": "76e3707e77d876c500069499596399834cc023f31416c0b4eec1d9ebfa5c8ee9",
+        "form1_layout.py": "4d94e0991d7f186361cdffc51cda80377dd5b4855ce36e0f77173b70209e7985",
+        "sheet_style.py": "f412e5982cc6e4a37de1eccbbdcbd106c640f4b124960d2b16b9a6a7319d995f",
+        "drawing_numbers.py": "968368a21e019c328557eb2d0ea6a20e2871a2abce66fdc4bb970accdb3f1587",
+        "dimension_deviation_layout.py": "c4965d3dec53f23d3aa9aa18abe56906b97be7915acd1b3ac29886fa7bd53515",
+        "terminal-proof.json": "c57a5a688efeff214904532cbdfc8c31de32c31081aa3e9da09e56d01493e095",
+        "README.md": "556b37e1a75834f258df0af403d613c839e48d1fd48150c761dafeda534a694f",
+        "check.py": "5646e33f5d1e684de34d3b315471e522340ad78b7b4207007c48349aae7b58fc",
+        "geometry.py": "c738bd02a601d878ade188a810d167e21fb8cf1a5fefc2d7db72dd169634edea",
+        "form1_mass.py": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+        "requirements.json": "d8ad9b3ccaa1d8c773c8dbbca213d6266564fe528a9c8b09128ba3ddc0f8432a",
+        "assembly_sheet.py": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+        "profile.md": "efeae87a0ef594d2d9f44f78f522c0f438b86d0120a5f3c9f5afac38a8461e48",
+        "pdf_unilateral_deviation.py": "0ba4dac3866eff61e3025b08c1b92130f7c22d27db077f4d650767df92238cbf",
+        "drawing.py": "b554ec5acd7536b8fa8d02f7bdd8827ebae32c4d4655bbbee93f0b4af25960ab",
+        "terminal_tick.py": "a9669fd32b381b23b71427ce3cc8995de869f79f898f88d6c723a528f2c082bb",
+        "centerlines.py": "ced88f8d6feadfa529d20943df5ff7c5ec97419c0bc240e8c16680ebbb884944",
+        "section_geometry.py": "652b2a7a093be9d7f3356844827979f33e12c378dd17d65915a928a7699c15d6",
+        "corpus-passport.json": "38f6d2cf1d7ccc29f3c04d429c60a9625f0a11e597279e4b1f9fdebf8a8b567a"
+      },
+      "changed_files": {
+        "SPURV-0108.pdf": {
+          "old": "c8a5ed4b2f5b36260a71773351ac0e587f2ad811b39dabd95979ecde435a4329",
+          "new": "697ac85867d546b92dbe9f68fcb74b28fb3276fd4cb1e5c16b00a963ec33560a"
+        },
+        "check.py": {
+          "old": "373298a4aefbbad4ea5011a80e9196261129b8cf667d08e103e298cb61260be5",
+          "new": "5646e33f5d1e684de34d3b315471e522340ad78b7b4207007c48349aae7b58fc"
+        },
+        "corpus-passport.json": {
+          "old": "4f22ced558c7eddbe81735b9b75d2fd5433c35b112ea39dfdafc6986d7e1424b",
+          "new": "38f6d2cf1d7ccc29f3c04d429c60a9625f0a11e597279e4b1f9fdebf8a8b567a"
+        },
+        "drawing.py": {
+          "old": "d077ef63f93f7c64a8268e73a8a377b9023ad4e615b0137695a19dcc42e2864e",
+          "new": "b554ec5acd7536b8fa8d02f7bdd8827ebae32c4d4655bbbee93f0b4af25960ab"
+        },
+        "report.json": {
+          "old": "f41548e9b10efc013333789c67f68b9c2484e54755f88632a2f032930bb7616d",
+          "new": "c25d0859217524508f465d97f3a152746453165580e1968aec72635292ad2afd"
+        },
+        "terminal-proof.json": {
+          "old": null,
+          "new": "c57a5a688efeff214904532cbdfc8c31de32c31081aa3e9da09e56d01493e095"
+        },
+        "terminal_tick.py": {
+          "old": null,
+          "new": "a9669fd32b381b23b71427ce3cc8995de869f79f898f88d6c723a528f2c082bb"
+        }
+      },
+      "new_pdf_sha256": "697ac85867d546b92dbe9f68fcb74b28fb3276fd4cb1e5c16b00a963ec33560a",
+      "unchanged_step_sha256": "76e3707e77d876c500069499596399834cc023f31416c0b4eec1d9ebfa5c8ee9",
+      "unchanged_raw_sha256": "d8ad9b3ccaa1d8c773c8dbbca213d6266564fe528a9c8b09128ba3ddc0f8432a",
+      "old_original_profile_tests": 36,
+      "new_terminal_tests": 7,
+      "glyph_state": "NO_SELECTED_INK_OVERLAP",
+      "preexisting_glyph_review": [],
+      "strict_exact_replay": true,
+      "terminal_scope_only": true,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "id": "СПУРВ.0114",
+      "old_registry_row": {
+        "id": "СПУРВ.0114",
+        "profile": "opposed_unequal_end_slot_fixture_nut",
+        "step": "examples/hlr-0114/SPURV-0114.step",
+        "pdf": "examples/hlr-0114/SPURV-0114.pdf",
+        "requirements": "examples/hlr-0114/corpus-passport.json",
+        "cad_sha256": "6072da98659c4ea4c30b43d407b084866544940589f2b9829443c5bca3a18775",
+        "pdf_sha256": "898c93dd971f946bd7c33c52824d059a3d823b2d5bb3f57818381c60b215153e",
+        "requirements_sha256": "7e3979a81477d5b7699360b7884b65074edb3cac0f3e99c97b034c99ca6c8587",
+        "status": "training"
+      },
+      "new_registry_row": {
+        "id": "СПУРВ.0114",
+        "profile": "opposed_unequal_end_slot_fixture_nut",
+        "step": "examples/hlr-0114/SPURV-0114.step",
+        "pdf": "examples/hlr-0114/SPURV-0114.pdf",
+        "requirements": "examples/hlr-0114/corpus-passport.json",
+        "cad_sha256": "6072da98659c4ea4c30b43d407b084866544940589f2b9829443c5bca3a18775",
+        "pdf_sha256": "9c2d9a8a709cb52109da3dc885cb05fe15c707cfdb7f35fc56770138faf91e33",
+        "requirements_sha256": "1b30305963ed69cb6a9604b684d6b0c989f89b22e90b7179ee030da9709c82ea",
+        "status": "training"
+      },
+      "old_file_inventory": {
+        "report.json": "9d75fb86dbf2b4f155bb3aeb653f658037da7b6782180a3f5cfc901ec90d4421",
+        "form1_layout.py": "4d94e0991d7f186361cdffc51cda80377dd5b4855ce36e0f77173b70209e7985",
+        "sheet_style.py": "f412e5982cc6e4a37de1eccbbdcbd106c640f4b124960d2b16b9a6a7319d995f",
+        "drawing_numbers.py": "968368a21e019c328557eb2d0ea6a20e2871a2abce66fdc4bb970accdb3f1587",
+        "dimension_deviation_layout.py": "c4965d3dec53f23d3aa9aa18abe56906b97be7915acd1b3ac29886fa7bd53515",
+        "README.md": "a6f5eba30de0410ede98e9f2634b69c75c8fc3c09611bebd4c5e94fbcba53312",
+        "check.py": "79edb03423695f50f02fa84298ceca49cc5d48d013ab90d2290d442b526cb056",
+        "SPURV-0114.pdf": "898c93dd971f946bd7c33c52824d059a3d823b2d5bb3f57818381c60b215153e",
+        "geometry.py": "52dbf508cc863877c83e0e8bbcdcd50ed071c09710d3d295b66933caaca7bc54",
+        "form1_mass.py": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+        "requirements.json": "4ba4346d1c993a9082791dcf98a75c78ed3a352fa5f7949846bb2c915aa67d76",
+        "SPURV-0114.step": "6072da98659c4ea4c30b43d407b084866544940589f2b9829443c5bca3a18775",
+        "assembly_sheet.py": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+        "profile.md": "6e90bd4b553ab73f957eda87f2aa52ee80fd1b8bf2c860d238e4f0e11542f177",
+        "pdf_unilateral_deviation.py": "0ba4dac3866eff61e3025b08c1b92130f7c22d27db077f4d650767df92238cbf",
+        "drawing.py": "1a57fb9d4a66b9c3b89f5b12a37d9b9bf59f3e7e62ab295dd93fd1ed3a1c1e5c",
+        "centerlines.py": "ced88f8d6feadfa529d20943df5ff7c5ec97419c0bc240e8c16680ebbb884944",
+        "section_geometry.py": "652b2a7a093be9d7f3356844827979f33e12c378dd17d65915a928a7699c15d6",
+        "corpus-passport.json": "7e3979a81477d5b7699360b7884b65074edb3cac0f3e99c97b034c99ca6c8587"
+      },
+      "new_file_inventory": {
+        "report.json": "a85f88233775e647e0cede242c60756bb6033a4ccbff572dafbb6be779253093",
+        "form1_layout.py": "4d94e0991d7f186361cdffc51cda80377dd5b4855ce36e0f77173b70209e7985",
+        "sheet_style.py": "f412e5982cc6e4a37de1eccbbdcbd106c640f4b124960d2b16b9a6a7319d995f",
+        "drawing_numbers.py": "968368a21e019c328557eb2d0ea6a20e2871a2abce66fdc4bb970accdb3f1587",
+        "dimension_deviation_layout.py": "c4965d3dec53f23d3aa9aa18abe56906b97be7915acd1b3ac29886fa7bd53515",
+        "terminal-proof.json": "67b4cc1d01b2128676b582177546bfad88296c1634804a88d1fccde338e0e261",
+        "README.md": "a6f5eba30de0410ede98e9f2634b69c75c8fc3c09611bebd4c5e94fbcba53312",
+        "check.py": "e2831b54acd42c1fa918f191f990e17c26f20912ffcbe69f91ae5a8c3c6a9dbb",
+        "SPURV-0114.pdf": "9c2d9a8a709cb52109da3dc885cb05fe15c707cfdb7f35fc56770138faf91e33",
+        "geometry.py": "52dbf508cc863877c83e0e8bbcdcd50ed071c09710d3d295b66933caaca7bc54",
+        "form1_mass.py": "97c989589a93b65dd3f213c965ec906d60b21a7b98272ccd35709deab2b0f8af",
+        "requirements.json": "4ba4346d1c993a9082791dcf98a75c78ed3a352fa5f7949846bb2c915aa67d76",
+        "SPURV-0114.step": "6072da98659c4ea4c30b43d407b084866544940589f2b9829443c5bca3a18775",
+        "assembly_sheet.py": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94",
+        "profile.md": "6e90bd4b553ab73f957eda87f2aa52ee80fd1b8bf2c860d238e4f0e11542f177",
+        "pdf_unilateral_deviation.py": "0ba4dac3866eff61e3025b08c1b92130f7c22d27db077f4d650767df92238cbf",
+        "drawing.py": "bcb6a2fbe32db6f013681cc3c032dd0fb292b0d3a612146ee3e1a76a4d17f941",
+        "terminal_tick.py": "a9669fd32b381b23b71427ce3cc8995de869f79f898f88d6c723a528f2c082bb",
+        "centerlines.py": "ced88f8d6feadfa529d20943df5ff7c5ec97419c0bc240e8c16680ebbb884944",
+        "section_geometry.py": "652b2a7a093be9d7f3356844827979f33e12c378dd17d65915a928a7699c15d6",
+        "corpus-passport.json": "1b30305963ed69cb6a9604b684d6b0c989f89b22e90b7179ee030da9709c82ea"
+      },
+      "changed_files": {
+        "SPURV-0114.pdf": {
+          "old": "898c93dd971f946bd7c33c52824d059a3d823b2d5bb3f57818381c60b215153e",
+          "new": "9c2d9a8a709cb52109da3dc885cb05fe15c707cfdb7f35fc56770138faf91e33"
+        },
+        "check.py": {
+          "old": "79edb03423695f50f02fa84298ceca49cc5d48d013ab90d2290d442b526cb056",
+          "new": "e2831b54acd42c1fa918f191f990e17c26f20912ffcbe69f91ae5a8c3c6a9dbb"
+        },
+        "corpus-passport.json": {
+          "old": "7e3979a81477d5b7699360b7884b65074edb3cac0f3e99c97b034c99ca6c8587",
+          "new": "1b30305963ed69cb6a9604b684d6b0c989f89b22e90b7179ee030da9709c82ea"
+        },
+        "drawing.py": {
+          "old": "1a57fb9d4a66b9c3b89f5b12a37d9b9bf59f3e7e62ab295dd93fd1ed3a1c1e5c",
+          "new": "bcb6a2fbe32db6f013681cc3c032dd0fb292b0d3a612146ee3e1a76a4d17f941"
+        },
+        "report.json": {
+          "old": "9d75fb86dbf2b4f155bb3aeb653f658037da7b6782180a3f5cfc901ec90d4421",
+          "new": "a85f88233775e647e0cede242c60756bb6033a4ccbff572dafbb6be779253093"
+        },
+        "terminal-proof.json": {
+          "old": null,
+          "new": "67b4cc1d01b2128676b582177546bfad88296c1634804a88d1fccde338e0e261"
+        },
+        "terminal_tick.py": {
+          "old": null,
+          "new": "a9669fd32b381b23b71427ce3cc8995de869f79f898f88d6c723a528f2c082bb"
+        }
+      },
+      "new_pdf_sha256": "9c2d9a8a709cb52109da3dc885cb05fe15c707cfdb7f35fc56770138faf91e33",
+      "unchanged_step_sha256": "6072da98659c4ea4c30b43d407b084866544940589f2b9829443c5bca3a18775",
+      "unchanged_raw_sha256": "4ba4346d1c993a9082791dcf98a75c78ed3a352fa5f7949846bb2c915aa67d76",
+      "old_original_profile_tests": 39,
+      "new_terminal_tests": 7,
+      "glyph_state": "NO_SELECTED_INK_OVERLAP",
+      "preexisting_glyph_review": [],
+      "strict_exact_replay": true,
+      "terminal_scope_only": true,
+      "manufacturing_release_allowed": false
+    }
+  ],
+  "old_original_profile_tests": 132,
+  "new_terminal_tests": 30,
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

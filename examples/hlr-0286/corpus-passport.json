@@ -3,7 +3,7 @@
   "revision": "01",
   "profile": "civil_nonpressure_spatial_bent_tube_two_nonparallel_bends_distinct_center_planes",
   "step_sha256": "7782854ae3b94bbb1a5023e66aaaa97e929aaa5c3d43c8632e392130eaf7f679",
-  "pdf_sha256": "e783e3a1aa299b04e684cb021ee8fa426d778d06d6ec7f84d64b29938144886f",
+  "pdf_sha256": "8448c88e1be3e530999b6922df3ea7b9cf55a50742151de23c7035a31ffd5161",
   "profile_requirements_sha256": "8f0f32e9e47cceb66a366731f762f8446bc01121916eb991b2e6b4061b5a566b",
   "manufacturing_release_allowed": false,
   "release_blockers": [
@@ -12,5 +12,14 @@
     "Не утверждены рабочие нагрузки, давление, прочность, герметичность",
     "Функциональная допустимость условно заданных учебных отклонений и шероховатости не подтверждена",
     "Полный независимый нормоконтроль и нативный КОМПАС/CDW не проверены"
-  ]
+  ],
+  "terminal_correction_sha256": "8e9fb424b0e111ae5966aa70b3862ade7b70978c2e25dad22ed29863313b31b1",
+  "terminal_correction_scope": "selected physically verified cut-terminal length, end offset and seven addressed translations along unchanged cutting planes",
+  "terminal_strict_profile_report_sha256": "5ae9af68a083ccb8f1f1ba7c67838474fb991aa5009b8306f9ab6dd1fdb4f673",
+  "terminal_new_negative_count": 13,
+  "terminal_existing_negative_count": 45,
+  "terminal_exact_pdf_replay": true,
+  "terminal_relocation_count": 6,
+  "terminal_min_contour_clearance_mm": 1.2992159206449025,
+  "terminal_preexisting_glyph_review": []
 }

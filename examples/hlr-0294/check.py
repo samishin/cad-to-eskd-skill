@@ -76,7 +76,9 @@ def model(path):
  return s,views(s),{'faces':30,'tori':ts,'cylinders':cs,'normal_witnesses':dict(count),'circular_normal_sections':sections,'pocket_and_connectivity_witnesses':n,'volume_mm3_diagnostic':s.Volume()}
 
 F=lambda q:(85+2*q[0],105-2*q[1]);T=lambda q:(85+2*q[0],380-2*q[1]);A=lambda q:(410+2*q[0],150-2*q[1]);B=lambda q:(410+2*q[0],280-2*q[1]);C=lambda q:(410+2*q[0],410-2*q[1])
+from terminal_tick import audit_pdf
 def pdfcheck(path,s,gs):
+ audit_pdf(path,"0294")
  d=fitz.open(path);p=d[0];need(len(d)==1 and not p.rotation,'one sheet');verify_form1(p,page_format='А1',designation='СПУРВ.0294',name='Блок с криволинейным пазом',scale='2:1',material='',revision='01',blank_organization=True);aux=check_aux(p,'СПУРВ.0294')
  lines=[];arrows=[];curves=[]
  for dr in p.get_drawings():
@@ -112,8 +114,8 @@ def pdfcheck(path,s,gs):
     if tuple(sorted((tuple(round(v,3) for v in x),tuple(round(v,3) for v in y)))) not in sec:rs+=1
   counts.append(n);rear.append(rs)
  for x in (115,185):
-  for y in (168,392):need(exact((x,y-5),(x,y+5),.8) and exact((x+12,y),(x,y),.30),'cut markers');arr((x,y),(-1,0),True)
- for x in (74,296):need(exact((x-5,252),(x+5,252),.8) and exact((x,264),(x,252),.30),'C cut markers');arr((x,252),(0,-1),True)
+  for y in (168,392):need(exact((x+12,y),(x,y),.30),'cut markers');arr((x,y),(-1,0),True)
+ for x in (74,296):need(exact((x,264),(x,252),.30),'C cut markers');arr((x,252),(0,-1),True)
  for q,r in [((85,126),(285,126)),((311,180),(311,380)),((64,45),(64,105)),((85,410),(145,410)),((51,336),(51,380)),((208,270),(208,296)),((395,100),(395,150)),((622,264),(622,280)),((636,256),(636,280)),((624,374),(624,410))]:
   need(exact(q,r,.30),'dimension span');arr(q,(q[0]-r[0],q[1]-r[1]));arr(r,(r[0]-q[0],r[1]-q[1]))
  for tip,bend,end in [(T((30+20/math.sqrt(2),42-20/math.sqrt(2))),(210,361),(258,361)),(B((55+20*math.cos(math.radians(75)),5+20*math.sin(math.radians(75)))),(520+68/math.tan(math.radians(75)),202),(605,202)),((454,108),(454,77),(490,77))]:need(exact(tip,bend,.30) and exact(bend,end,.30),'real radius leader');arr(tip,(tip[0]-bend[0],tip[1]-bend[1]))

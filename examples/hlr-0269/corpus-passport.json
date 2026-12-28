@@ -3,7 +3,7 @@
   "revision": "01",
   "profile": "civil_open_bayonet_sleeve_two_unequal_opposite_handed_connected_radial_sector_slots",
   "step_sha256": "bab7241bb9c4860928f27a00d513b71103bb4c6bd85eb5dd821852097798787c",
-  "pdf_sha256": "d16b187f5eded13c59ca05220eee16074033da87f9c460d763d70d6ef374ce1a",
+  "pdf_sha256": "c27e4c0396416bd3a26fb9df617583d697ea49ee13a930ecb50cc2b6f1a8f45d",
   "profile_requirements_sha256": "12a707a93b318f4dedae4eb40830295d1d7756407cbdecb2be0e652a9a3f6fc1",
   "manufacturing_release_allowed": false,
   "release_blockers": [
@@ -13,5 +13,17 @@
     "Допустимость сводной таблицы для конкретного рабочего чертежа требует отдельного нормативного подтверждения"
   ],
   "pre_release_graphical_correction": "ГОСТ 2.305-2008 §7.10: Б-Б/В-В полные разрезы, А-А сечение; STEP и требования неизменны",
-  "historical_pdf_sha256": "b58d0af38ed8fef7c05fd72d97c01e49de04e95057fcb4cb0d59a25f65ded3b6"
+  "historical_pdf_sha256": "b58d0af38ed8fef7c05fd72d97c01e49de04e95057fcb4cb0d59a25f65ded3b6",
+  "prior_section_correction_evidence": {
+    "status": "historical exact intermediate",
+    "sha256": "1132c77bd3fa649b0d4fa97ff63592e213ec51394792d99eef6ae63610ab9da3",
+    "intermediate_pdf_sha256": "d16b187f5eded13c59ca05220eee16074033da87f9c460d763d70d6ef374ce1a"
+  },
+  "terminal_correction_sha256": "815d71d4daa3acbdba7f5c832ecc233d8d73307dd0b4a3b8425c9c34b321f756",
+  "terminal_correction_scope": "selected physically verified cut-terminal length and end offset only",
+  "terminal_strict_profile_report_sha256": "8ddf42f40d475beb92961cfabf907c2728a89714b7d04e86abd1376360923554",
+  "terminal_new_negative_count": 13,
+  "terminal_existing_negative_count": 55,
+  "terminal_exact_pdf_replay": true,
+  "terminal_preexisting_glyph_review": []
 }

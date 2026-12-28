@@ -53,6 +53,8 @@ def audit(root,profile,step,pdf,passport):
     if sid=="0084":
         from fork0084_datum_gate import validate as validate_0084
         expected=validate_0084(root,folder,step,pdf,req,p,expected)
+    from terminal_transition_gate import BINDINGS,validate as validate_terminal
+    if sid in BINDINGS:expected=validate_terminal(root,sid,expected)
     if p!=expected:
         raise ValueError("Не совпала привязка паспорта к STEP/требованиям; запрет выпуска обязателен.")
     sys.path.insert(0,str(folder))

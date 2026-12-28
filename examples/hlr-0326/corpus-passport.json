@@ -3,7 +3,7 @@
   "revision": "01",
   "profile": "civil_nonconjugate_radial_disc_sinusoidal_sector_two_distinct_open_paths",
   "step_sha256": "0f4c3b0f7244432e2b739b9672d5c86cb69d94084a52d3d543b41c966b328726",
-  "pdf_sha256": "1236cb9845bb058185dfcfc6737ccb3413fc409f25c862ee61710bc9a3e3cc6d",
+  "pdf_sha256": "412fee39bbc4b0faf2b8771827bd4f5623a69a924f97fb2c54ab61c2771dfdaf",
   "profile_requirements_sha256": "f4b247447daf6fafe92ea39ab4121183ee13e521851a3f5b2f31da91dd5bc51d",
   "manufacturing_release_allowed": false,
   "release_blockers": [
@@ -12,5 +12,12 @@
     "Не установлены назначение, нагрузки, движение и работоспособность; не нормативный кулачок",
     "Синусоидальное задание в STEP представлено аппроксимацией сплайном; численные проверки не производственные допуски",
     "Не подтверждены технологическое изготовление, контроль, полный независимый нормоконтроль и нативный КОМПАС/CDW"
-  ]
+  ],
+  "terminal_correction_sha256": "7b6601a4756ffa2ba2111f42634a8edc9dda4d548b0b5dd95be4cc11b960cb3f",
+  "terminal_correction_scope": "selected physically verified cut-terminal length and end offset only",
+  "terminal_strict_profile_report_sha256": "9306e229a7b5c1c4922289e0d79073dd2ef4702790eac7d09a2622eb877509e8",
+  "terminal_new_negative_count": 9,
+  "terminal_existing_negative_count": 50,
+  "terminal_exact_pdf_replay": true,
+  "terminal_preexisting_glyph_review": []
 }
