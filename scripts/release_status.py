@@ -18,7 +18,9 @@ from new_wave_routes import PROFILES as NEW_WAVE_PROFILES
 KNOWN_PROFILES.update(NEW_WAVE_PROFILES)
 from third_wave_routes import PROFILES as THIRD_WAVE_PROFILES
 KNOWN_PROFILES.update(THIRD_WAVE_PROFILES)
-FIXED_WAVE_PROFILES={**NEW_WAVE_PROFILES,**THIRD_WAVE_PROFILES}
+from fourth_wave_routes import PROFILES as FOURTH_WAVE_PROFILES
+KNOWN_PROFILES.update(FOURTH_WAVE_PROFILES)
+FIXED_WAVE_PROFILES={**NEW_WAVE_PROFILES,**THIRD_WAVE_PROFILES,**FOURTH_WAVE_PROFILES}
 COUNT_KEYS={'objects','ocr_spans','ocr_eligible','ocr_overlapping','structured_ocr_groups','arrows','yolo_rows'}
 EXTRA_COUNTS={'raw_arrow_emissions','coincident_arrow_overprints'}
 ROW_KEYS={'id','profile','step','pdf','requirements','cad_sha256','pdf_sha256','requirements_sha256','status'}
@@ -386,6 +388,14 @@ def spec_screen_status(path,s):
                 require(isinstance(des,str) and des.startswith(i+'.') and des!=i,f'{i}: child specification designation missing')
                 nom[name]=links[name];exact_document_designations[(i,name)]=des
             require(exact_document_designations[(i,'specification-A.pdf')]!=exact_document_designations[(i,'specification-B.pdf')],f'{i}: distinct child designation required')
+        if s['rows'][i]['profile']=='civil_two_plane_static_fixture_three_identical_pads_one_nested_subassembly':
+            require(i=='СПУРВ.0321',f'{i}: fixed nested specification identity mismatch')
+            raw=detail['profile_requirements']; sub=raw.get('subassembly')
+            require(raw.get('designation')==i and isinstance(sub,dict) and sub.get('designation')==i+'.100',f'{i}: explicit child specification authority missing')
+            require(set(links)=={'specification.pdf','specification.csv','specification-A.pdf','specification-A.csv','occurrences.csv','expanded.csv'},f'{i}: exact six nested linked assets required')
+            nom['specification-A.pdf']=links['specification-A.pdf']
+            exact_document_designations[(i,'specification.pdf')]=i
+            exact_document_designations[(i,'specification-A.pdf')]=sub['designation']
         for name,h in nom.items():expected[(i,name)]=(str(Path(s['rows'][i]['pdf']).with_name(name)),h)
     seen=set()
     for q in report['sheets']:

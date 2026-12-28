@@ -1,0 +1,224 @@
+{
+  "state": "fresh_0216_view_plan_physical_rebind_pass",
+  "scope": "actual fixed STEP/PDF profile fresh checks; projected geometry bbox, not annotation bounds; no manufacturing release",
+  "source_sha256": {
+    "SPURV-0216.step": "84600bc839df1f731ebac725fa351e3d0efcf738a782562047daccd5185e0266",
+    "SPURV-0216.pdf": "260003a84252a3161ccfde7339827795abba5d808659d1265656bb681b4c4dd3",
+    "requirements.json": "3f14f0cc530eeeece6f7709ce0799dca71e9123ddee23a932eac13e309293e25",
+    "check.py": "315d4c6f894bf3694ae75834b7e84a84d899910077674cca25cfcc265370d168",
+    "view-plan.json": "47514977ba3f5e0818a02d92288529bf7202716976c26f5e2c4e753729da7db9",
+    "report.json": "593fbc6786d0458f9e79dfe45a766943ac9e977a3a7cdb395c0167209e55cf86"
+  },
+  "old_pdf_sha256": "07d6287cc24ad6873ac749a5b8e917d942f46bf959ee7340f746ea007b8b7707",
+  "new_pdf_sha256": "260003a84252a3161ccfde7339827795abba5d808659d1265656bb681b4c4dd3",
+  "prior_current_report_matches_fresh": true,
+  "fresh_geometry": {
+    "symmetry": {
+      "mirror_volume_delta_mm3": [
+        2.08092387765646e-09,
+        0.0
+      ],
+      "reflection_samples": [
+        2451,
+        1724
+      ],
+      "axis_physical_edge": false
+    },
+    "faces": 32,
+    "volume_mm3": 120377.8214532666,
+    "analytic_volume_mm3": 120377.82145326988,
+    "material_void_probes": 332,
+    "conical_chamfers": 4,
+    "pocket_quarter_cylinders": 8
+  },
+  "fresh_pdf": {
+    "form1_checked": true,
+    "vector_raster_samples": [
+      1274,
+      1031,
+      5470,
+      1184
+    ],
+    "actual_half_axis": true,
+    "local_boundary": true,
+    "chamfer_groups": 3,
+    "diameters_broken_beyond_axis": 3,
+    "roughness_addresses": 4,
+    "dimension_count": 17,
+    "manufacturing_release_allowed": false,
+    "paper_spacing": [
+      {
+        "id": "overall-H",
+        "against": "contour",
+        "centerline_gap_mm": 27,
+        "minimum_mm": 10.0,
+        "both_visible": true,
+        "state": "selected_pair_ok"
+      },
+      {
+        "id": "flange-height",
+        "against": "contour",
+        "centerline_gap_mm": 12,
+        "minimum_mm": 10.0,
+        "both_visible": true,
+        "state": "selected_pair_ok"
+      },
+      {
+        "id": "OD",
+        "against": "contour",
+        "centerline_gap_mm": 37,
+        "minimum_mm": 10.0,
+        "both_visible": true,
+        "state": "selected_pair_ok"
+      },
+      {
+        "id": "boss-OD",
+        "against": "contour",
+        "centerline_gap_mm": 31,
+        "minimum_mm": 10.0,
+        "both_visible": true,
+        "state": "selected_pair_ok"
+      }
+    ]
+  },
+  "candidate_geometry_extents": {
+    "MAIN_view": {
+      "actual_geometry_bbox_mm": [
+        70.0,
+        67.99999999999821,
+        160.0,
+        168.0
+      ],
+      "declared_bbox_mm": [
+        40,
+        25,
+        335,
+        208
+      ],
+      "projected_segment_endpoints": 2256
+    },
+    "MAIN_cut": {
+      "actual_geometry_bbox_mm": [
+        160.0,
+        68.0,
+        250.0,
+        168.0
+      ],
+      "declared_bbox_mm": [
+        40,
+        25,
+        335,
+        208
+      ],
+      "projected_segment_endpoints": 1020
+    },
+    "TOP": {
+      "actual_geometry_bbox_mm": [
+        70.0,
+        220.00022213309188,
+        250.0,
+        399.9997778669081
+      ],
+      "declared_bbox_mm": [
+        63,
+        214,
+        257,
+        407
+      ],
+      "projected_segment_endpoints": 10940
+    },
+    "А": {
+      "actual_geometry_bbox_mm": [
+        404.0,
+        77.48910703678492,
+        450.0,
+        234.5108929632151
+      ],
+      "declared_bbox_mm": [
+        390,
+        40,
+        490,
+        250
+      ],
+      "projected_segment_endpoints": 2144
+    }
+  },
+  "view_selection": {
+    "status": "selected_declared_minimum",
+    "selected": [
+      "MAIN",
+      "TOP",
+      "А"
+    ],
+    "coverage": {
+      "MAIN": [
+        "counterbore_and_bore",
+        "outer_steps"
+      ],
+      "TOP": [
+        "concentric_top_circles"
+      ],
+      "А": [
+        "bottom_pocket_outline"
+      ]
+    },
+    "target_count": 4,
+    "rejected_witnesses": [],
+    "missing_targets": [],
+    "release_allowed": false,
+    "scope": "minimum among declared evidenced candidates with declared bounding boxes only"
+  },
+  "rejected_metadata_cases": [
+    {
+      "mutation": "actual original stale plan",
+      "reason": "top-level actual revision mismatch"
+    },
+    {
+      "mutation": "stale nested combination",
+      "reason": "Половина вида и разреза: нет подтверждённой симметрии/границы."
+    },
+    {
+      "mutation": "stale nested witness 0",
+      "reason": "missing proof or layout"
+    },
+    {
+      "mutation": "stale nested witness 1",
+      "reason": "missing proof or layout"
+    },
+    {
+      "mutation": "stale nested witness 2",
+      "reason": "missing proof or layout"
+    },
+    {
+      "mutation": "stale nested witness 3",
+      "reason": "missing proof or layout"
+    },
+    {
+      "mutation": "missing local physical target",
+      "reason": "missing proof or layout"
+    },
+    {
+      "mutation": "axis coincides physical contour",
+      "reason": "Половина вида и разреза: нет подтверждённой симметрии/границы."
+    },
+    {
+      "mutation": "full view not symmetric",
+      "reason": "Половина вида и разреза: нет подтверждённой симметрии/границы."
+    },
+    {
+      "mutation": "cut not symmetric",
+      "reason": "Половина вида и разреза: нет подтверждённой симметрии/границы."
+    },
+    {
+      "mutation": "local view without parent",
+      "reason": "Нет связи с опорным изображением."
+    },
+    {
+      "mutation": "reclassify cut witness as visible",
+      "reason": "missing proof or layout"
+    }
+  ],
+  "negative_count": 12,
+  "manufacturing_release_allowed": false,
+  "source_pdf_step_requirements_report_unchanged": true
+}

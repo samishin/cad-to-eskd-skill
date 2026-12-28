@@ -1,0 +1,280 @@
+{
+  "scope": "synthetic only",
+  "positive": 2,
+  "negative": 37,
+  "results": [
+    {
+      "name": "seven features",
+      "status": "MOCK_MATCH",
+      "features": 7,
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "reordered exact identities",
+      "status": "MOCK_MATCH",
+      "features": 7,
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "scope",
+      "status": "BLOCKED",
+      "reason": "not a native observation",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "authority_sha256",
+      "status": "BLOCKED",
+      "reason": "wrong authority",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "model_sha256",
+      "status": "BLOCKED",
+      "reason": "wrong model_sha256",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "pdf_sha256",
+      "status": "BLOCKED",
+      "reason": "wrong pdf_sha256",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "observed_note",
+      "status": "BLOCKED",
+      "reason": "missing exported drawing declaration",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "document_general_enabled",
+      "status": "BLOCKED",
+      "reason": "general tolerance disabled",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "tolerance_file_state",
+      "status": "BLOCKED",
+      "reason": "tolerance file missing/unknown",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "tolerance_file_sha256",
+      "status": "BLOCKED",
+      "reason": "tolerance file missing or differs from pinned identity",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "tolerance_file_sha256",
+      "status": "BLOCKED",
+      "reason": "tolerance file missing or differs from pinned identity",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "observed_class",
+      "status": "BLOCKED",
+      "reason": "wrong observed class",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "edge kind linear",
+      "status": "BLOCKED",
+      "reason": "wrong feature class/role",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "edge role reference",
+      "status": "BLOCKED",
+      "reason": "wrong feature class/role",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "edge nominal 3",
+      "status": "BLOCKED",
+      "reason": "wrong nominal",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "edge unit deg",
+      "status": "BLOCKED",
+      "reason": "wrong unit",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "edge applied_source individual",
+      "status": "BLOCKED",
+      "reason": "wrong general table/source",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "edge table 1",
+      "status": "BLOCKED",
+      "reason": "wrong general table/source",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "edge limits ['1.9', '2.1']",
+      "status": "BLOCKED",
+      "reason": "incorrect limits",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "edge limits ['2.2', '1.8']",
+      "status": "BLOCKED",
+      "reason": "incorrect limits",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "edge limits ['NaN', '2.2']",
+      "status": "BLOCKED",
+      "reason": "nonfinite",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "edge limits [True, '2.2']",
+      "status": "BLOCKED",
+      "reason": "exact decimal required",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "edge limits [1.8, 2.2]",
+      "status": "BLOCKED",
+      "reason": "exact decimal required",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "edge limits ['1.8']",
+      "status": "BLOCKED",
+      "reason": "missing limits",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "rounding",
+      "status": "BLOCKED",
+      "reason": "incorrect limits",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "angle side",
+      "status": "BLOCKED",
+      "reason": "wrong shorter side",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "angle table",
+      "status": "BLOCKED",
+      "reason": "wrong general table/source",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "individual override",
+      "status": "BLOCKED",
+      "reason": "wrong individual source",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "individual table",
+      "status": "BLOCKED",
+      "reason": "wrong individual source",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "reference applied",
+      "status": "BLOCKED",
+      "reason": "reference/basic dimension assigned a tolerance",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "basic limits",
+      "status": "BLOCKED",
+      "reason": "reference/basic dimension assigned a tolerance",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "duplicate observation",
+      "status": "BLOCKED",
+      "reason": "duplicate feature identity",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "missing row",
+      "status": "BLOCKED",
+      "reason": "missing or extra features",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "unexpected row",
+      "status": "BLOCKED",
+      "reason": "missing or extra features",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "small edge",
+      "status": "BLOCKED",
+      "reason": "unresolved scope: individual_required_below_0_5_mm",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "fit unsupported",
+      "status": "BLOCKED",
+      "reason": "unresolved scope: fit_field",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "other standard",
+      "status": "BLOCKED",
+      "reason": "unresolved scope: other_standard_review",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "unsupported process",
+      "status": "BLOCKED",
+      "reason": "unsupported declaration",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    },
+    {
+      "name": "tampered authority",
+      "status": "BLOCKED",
+      "reason": "authority hash",
+      "native_observation": false,
+      "manufacturing_release_allowed": false
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "designation": "СПУРВ.0310",
+  "revision": "01",
+  "name": "Вал с плоской гранью",
+  "source": "Авторский учебный гражданский вал-профиль: сферический пояс, срезанный одной плоскостью, отдельный цилиндрический бурт. Только номинальная геометрия.",
+  "manufacturing_release_allowed": false,
+  "requirements": {
+    "material": null,
+    "roughness": null,
+    "tolerances": null,
+    "technology": null,
+    "fits": null,
+    "loads": null,
+    "purpose": null
+  },
+  "nominal_geometry_mm": {
+    "axis": "Z",
+    "length": 80,
+    "left_journal_radius": 14,
+    "left_journal_end_z": 25,
+    "ring_radius": 17,
+    "ring_z": [
+      10,
+      16
+    ],
+    "sphere_radius": 25,
+    "sphere_center_xyz": [
+      0,
+      0,
+      40
+    ],
+    "sphere_z": [
+      25,
+      55
+    ],
+    "flat_plane": "Y=18, retained Y<=18, only spherical band",
+    "right_journal_radius": 12,
+    "right_journal_z": [
+      55,
+      80
+    ]
+  }
+}

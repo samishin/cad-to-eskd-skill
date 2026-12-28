@@ -1,0 +1,130 @@
+{
+  "cad": {
+    "solid_volume_mm3": 130220.17763138487,
+    "analytic_volume_mm3": 130220.17763138449,
+    "actual_step_floor_mm2": 216.0,
+    "actual_step_wall_mm2": 359.99999999999994,
+    "actual_wedge_slope_area_mm2": 294.1836161311503,
+    "actual_wedge_slope_deg": 11.768288932020644,
+    "actual_material_void_probes": 1582,
+    "actual_section_loops": [
+      2,
+      2
+    ]
+  },
+  "pdf": {
+    "actual_HLR_and_section_segments": 719,
+    "actual_hatch_clips": 2,
+    "actual_address_leaders": 3,
+    "actual_dimension_lines": 4,
+    "actual_table_cells": 16
+  },
+  "negative_count": 25,
+  "negatives": [
+    {
+      "mutation": "base_l",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "base_w",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "base_h",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "slot_shift_x",
+      "reason": "('addressed actual semicylinder', 30)"
+    },
+    {
+      "mutation": "slot_shift_y",
+      "reason": "('independent volume', 130320.97763138489, 130220.17763138449)"
+    },
+    {
+      "mutation": "slot_length",
+      "reason": "('independent volume', 129740.17763138482, 130220.17763138449)"
+    },
+    {
+      "mutation": "slot_radius",
+      "reason": "('independent volume', 128811.34583860185, 130220.17763138449)"
+    },
+    {
+      "mutation": "blind_slot",
+      "reason": "('independent volume', 132443.49616210282, 130220.17763138449)"
+    },
+    {
+      "mutation": "step_shift",
+      "reason": "('actual planar face address', (32, 68, 43, 49, 14, 14), (0, 0, 1), 216)"
+    },
+    {
+      "mutation": "step_length",
+      "reason": "('independent volume', 130160.17763138481, 130220.17763138449)"
+    },
+    {
+      "mutation": "step_width",
+      "reason": "('independent volume', 129860.17763138481, 130220.17763138449)"
+    },
+    {
+      "mutation": "step_floor",
+      "reason": "('independent volume', 130328.17763138487, 130220.17763138449)"
+    },
+    {
+      "mutation": "no_step",
+      "reason": "('independent volume', 132380.17763138507, 130220.17763138449)"
+    },
+    {
+      "mutation": "mirror_step",
+      "reason": "('independent volume', 130280.17763138519, 130220.17763138449)"
+    },
+    {
+      "mutation": "symmetric_step",
+      "reason": "('independent volume', 128120.17763138501, 130220.17763138449)"
+    },
+    {
+      "mutation": "no_wedge",
+      "reason": "('independent volume', 129500.17763138475, 130220.17763138449)"
+    },
+    {
+      "mutation": "wedge_shift",
+      "reason": "('actual planar face address', (45, 57, 23, 28, 0, 24), (0, 0.9789804197376051, -0.20395425411200105), 294.1836161311503)"
+    },
+    {
+      "mutation": "wedge_length",
+      "reason": "('independent volume', 130280.17763138484, 130220.17763138449)"
+    },
+    {
+      "mutation": "wedge_reach",
+      "reason": "('independent volume', 130292.17763138481, 130220.17763138449)"
+    },
+    {
+      "mutation": "wedge_reverse",
+      "reason": "('actual planar face address', (45, 57, 23, 28, 0, 24), (0, 0.9789804197376051, -0.20395425411200105), 294.1836161311503)"
+    },
+    {
+      "mutation": "wedge_mirror",
+      "reason": "('independent volume', 130280.17763138484, 130220.17763138449)"
+    },
+    {
+      "mutation": "no_hatch",
+      "reason": "actual hatch clipping"
+    },
+    {
+      "mutation": "wrong_section",
+      "reason": "('missing text', 'А–А')"
+    },
+    {
+      "mutation": "wrong_depth",
+      "reason": "('missing text', '10*')"
+    },
+    {
+      "mutation": "wrong_coordinate",
+      "reason": "('coordinate table', 4, 1, '45–57')"
+    }
+  ],
+  "repeat_pdf_byte_exact": true,
+  "step_sha256": "b04846be83b6a3caaf21bd4c8ff17cd9567fd17b736d3495aa1b2190a540674b",
+  "pdf_sha256": "b0c09012d75b3ecb443f4f0e1789617fe197bd827b5bcba7539b68aca3c3c1ec",
+  "requirements_sha256": "4d3cc176ecd5ac1e7ce529f61d41fb9e1b91be80a3057c9e0391a1125b188f41",
+  "manufacturing_release_allowed": false
+}

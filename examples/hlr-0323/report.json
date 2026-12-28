@@ -1,0 +1,425 @@
+{
+  "cad": {
+    "XCAF_leaf_count": 5,
+    "XCAF_definition_count": 5,
+    "actual_occurrence_addresses": {
+      "P1_BASE": {
+        "address": [
+          "0:1:1:1",
+          "0:1:1:1:1"
+        ],
+        "definition": "0:1:1:2",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "P2_X": {
+        "address": [
+          "0:1:1:1",
+          "0:1:1:1:2"
+        ],
+        "definition": "0:1:1:3",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            10.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            25.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            8.0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "P3_Y": {
+        "address": [
+          "0:1:1:1",
+          "0:1:1:1:3"
+        ],
+        "definition": "0:1:1:4",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            45.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            5.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            14.0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "P4_A": {
+        "address": [
+          "0:1:1:1",
+          "0:1:1:1:4"
+        ],
+        "definition": "0:1:1:5",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            55.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            39.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "P5_B": {
+        "address": [
+          "0:1:1:1",
+          "0:1:1:1:5"
+        ],
+        "definition": "0:1:1:6",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            85.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            48.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    "analytic_holes": 5,
+    "material_void_probes": 224,
+    "pair_count": 10,
+    "actual_nominal_contacts": [
+      {
+        "pair": [
+          "P1_BASE",
+          "P2_X"
+        ],
+        "actual_area_mm2": 2681.4601836602556,
+        "expected": 2681.460183660255
+      },
+      {
+        "pair": [
+          "P1_BASE",
+          "P3_Y"
+        ],
+        "actual_area_mm2": 839.9999999999999,
+        "expected": 840
+      },
+      {
+        "pair": [
+          "P1_BASE",
+          "P4_A"
+        ],
+        "actual_area_mm2": 150.79644737232,
+        "expected": 150.79644737231007
+      },
+      {
+        "pair": [
+          "P1_BASE",
+          "P5_B"
+        ],
+        "actual_area_mm2": 201.06192982976,
+        "expected": 201.06192982974676
+      },
+      {
+        "pair": [
+          "P2_X",
+          "P3_Y"
+        ],
+        "actual_area_mm2": 531.7256661176917,
+        "expected": 531.7256661176918
+      },
+      {
+        "pair": [
+          "P2_X",
+          "P4_A"
+        ],
+        "actual_area_mm2": 113.09733552923998,
+        "expected": 113.09733552923255
+      },
+      {
+        "pair": [
+          "P2_X",
+          "P5_B"
+        ],
+        "actual_area_mm2": 150.79644737232002,
+        "expected": 150.79644737231007
+      },
+      {
+        "pair": [
+          "P3_Y",
+          "P4_A"
+        ],
+        "actual_area_mm2": 113.09733552923998,
+        "expected": 113.09733552923255
+      }
+    ],
+    "noncontacts": [
+      [
+        "P3_Y",
+        "P5_B"
+      ],
+      [
+        "P4_A",
+        "P5_B"
+      ]
+    ],
+    "analytic_total_volume_mm3": 98960.0
+  },
+  "pdf": {
+    "actual_HLR_segments": 1006,
+    "actual_hatch_clips": 8,
+    "unhatched_pin_material_crops": 3,
+    "group_cells": 12,
+    "plate_reference_cells": 15,
+    "actual_positions": 5
+  },
+  "spec": {
+    "form2_mm": [
+      185,
+      40
+    ],
+    "checked_graphs": [
+      "1",
+      "2",
+      "4",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "graph9": "unknown_blank_blocker",
+    "graph35": "not_inserted_without_authority",
+    "required_segments": 24,
+    "organization_verified": false,
+    "release_allowed": false
+  },
+  "negative_count": 33,
+  "negatives": [
+    {
+      "mutation": "missing_pad",
+      "reason": "('material/void', (45.1, 53.1, 8.1), True)"
+    },
+    {
+      "mutation": "short_pad",
+      "reason": "('material/void', (45.1, 5.1, 13.9), True)"
+    },
+    {
+      "mutation": "missing_hole",
+      "reason": ""
+    },
+    {
+      "mutation": "misaligned_hole",
+      "reason": "('true hole', 'P2_X', (3, 55, 39, 1, 8, 14, 113.09733552923255))"
+    },
+    {
+      "mutation": "hole_radius",
+      "reason": "('true hole', 'P2_X', (4, 85, 48, 1, 8, 14, 150.79644737231007))"
+    },
+    {
+      "mutation": "pin_radius",
+      "reason": "('actual pin cylinder', 'P5_B')"
+    },
+    {
+      "mutation": "pin_short",
+      "reason": "('actual pin cylinder', 'P4_A')"
+    },
+    {
+      "mutation": "missing_plate",
+      "reason": "XCAF hierarchy/count"
+    },
+    {
+      "mutation": "plate_shift",
+      "reason": "('true hole', 'P2_X', (3, 55, 39, 1, 8, 14, 113.09733552923255))"
+    },
+    {
+      "mutation": "plate_gap",
+      "reason": "('true hole', 'P3_Y', (3, 55, 39, 1, 14, 20, 113.09733552923255))"
+    },
+    {
+      "mutation": "missing_pin",
+      "reason": "XCAF hierarchy/count"
+    },
+    {
+      "mutation": "swap_ids",
+      "reason": "('actual pin cylinder', 'P5_B')"
+    },
+    {
+      "mutation": "pin_shift",
+      "reason": "('actual pin cylinder', 'P5_B')"
+    },
+    {
+      "mutation": "pin_lift",
+      "reason": "('actual pin cylinder', 'P4_A')"
+    },
+    {
+      "mutation": "missing_hatch",
+      "reason": "wrong component hatch convention"
+    },
+    {
+      "mutation": "hatched_pins",
+      "reason": "wrong component hatch convention"
+    },
+    {
+      "mutation": "wrong_section",
+      "reason": "('address label', 'А–А', 190, 395)"
+    },
+    {
+      "mutation": "wrong_gabarit",
+      "reason": "('address label', '110*', 190, 348)"
+    },
+    {
+      "mutation": "reverse_A",
+      "reason": "('dim/address', (65, 251), (65, 242))"
+    },
+    {
+      "mutation": "wrong_position",
+      "reason": "('address label', '4', 255, 389)"
+    },
+    {
+      "mutation": "wrong_coordinate",
+      "reason": "('group cell', 1, 1, '85')"
+    },
+    {
+      "mutation": "wrong_plate_table",
+      "reason": "('plate reference cell', 1, 1, '10')"
+    },
+    {
+      "mutation": "wrong_quantity",
+      "reason": "('actual spec cell', 5, '1', '2')"
+    },
+    {
+      "mutation": "fake_pin_standard",
+      "reason": "unexpected specification row"
+    },
+    {
+      "mutation": "form2_wrong_count",
+      "reason": "FORM2_FIELD_8: '2'"
+    },
+    {
+      "mutation": "form2_org_placeholder",
+      "reason": "FORM2_FIELD_9: 'Учебный образец'"
+    },
+    {
+      "mutation": "wrong_document",
+      "reason": "actual documentation row"
+    },
+    {
+      "mutation": "wrong_designation",
+      "reason": ""
+    },
+    {
+      "mutation": "wrong_revision",
+      "reason": ""
+    },
+    {
+      "mutation": "wrong_release",
+      "reason": ""
+    },
+    {
+      "mutation": "csv_wrong_quantity",
+      "reason": "actual CSV rows"
+    },
+    {
+      "mutation": "csv_wrong_designation",
+      "reason": "actual CSV rows"
+    },
+    {
+      "mutation": "csv_wrong_occurrence",
+      "reason": "actual CSV rows"
+    }
+  ],
+  "repeat_pdf_spec_csv_byte_exact": true,
+  "step_sha256": "3f19ccfca83e0bc5b4f5a2f464e3901cbc38585f3fcc14fa1394ac869f514c22",
+  "pdf_sha256": "9c111bdc07a54d6467dbd91ef0841bcfa2f60c0ed841887196279ec4ddde3e66",
+  "spec_sha256": "64bab7331f6778dd218274d4cab533aaa2cf7b7bee0014e18edf3ae84b87c136",
+  "requirements_sha256": "dad8310df5bd410d54839c768749c4e15efba0974757fe1e83c25422c5385787",
+  "manufacturing_release_allowed": false
+}

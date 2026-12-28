@@ -1,0 +1,46 @@
+{
+  "aux_grid_raster_witnesses": 351,
+  "actual_contour_raster_samples": 126,
+  "actual_arrow_tips": 15,
+  "actual_axis_strokes": 41,
+  "actual_section_address_raster_samples": 18,
+  "selected_outer_spacing_mm": [
+    27.00002615186903,
+    19.0000245836046,
+    37.00000254313151
+  ],
+  "dpi": 600,
+  "negative_cases": [
+    {
+      "mutation": "graph26_mask",
+      "rejected": "masked graph26"
+    },
+    {
+      "mutation": "aux_grid_mask",
+      "rejected": "masked auxiliary grid"
+    },
+    {
+      "mutation": "contour_mask",
+      "rejected": "CAD contour white mask"
+    },
+    {
+      "mutation": "arrow_mask",
+      "rejected": "masked dimension or address arrow"
+    },
+    {
+      "mutation": "axis_mask",
+      "rejected": "masked axis stroke"
+    },
+    {
+      "mutation": "wedge_mask",
+      "rejected": "masked true wedge plane"
+    },
+    {
+      "mutation": "reference_arrow_mask",
+      "rejected": "masked dimension or address arrow"
+    }
+  ],
+  "negative_count": 7,
+  "pdf_sha256": "b0c09012d75b3ecb443f4f0e1789617fe197bd827b5bcba7539b68aca3c3c1ec",
+  "manufacturing_release_allowed": false
+}

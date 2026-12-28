@@ -1,0 +1,83 @@
+{
+  "scope": "two physically resized transverse sections and their local dimensions, title captions, centreline strokes and radial leaders; all other content unchanged",
+  "primary_source": "ГОСТ 2.302-68 §3, selected standard scale 2:1, prohibited 3:1 absent from table: https://irkat.ru/wp-content/docs/2019/Obrazovanie/Uchebnii_plan/TM/Uchebniki/GOST-2_302-68.pdf#page=2",
+  "old_pdf_sha256": "35fdb4e43d8d1f7b1c0db94ff7128631d49b27ffe824d0057af26f6c1429f3d7",
+  "new_pdf_sha256": "c11a27992c38524bd79f26a212746e79446a8897ee18d8e2f08c00cfa1faa7a8",
+  "unchanged_STEP_sha256": "dc4db4aca4aa7dca9b009cb4c74733f892e4ec07056416d9a81084db0d2e9ca7",
+  "unchanged_requirements_sha256": "3ed226e91ea3e3560e6c80f69396fd9e685669c68e7b95ff3e4fa0e364ce604a",
+  "local_regions_mm": [
+    [
+      89,
+      190,
+      310,
+      450
+    ],
+    [
+      379,
+      190,
+      600,
+      450
+    ]
+  ],
+  "outside_raster_comparison": [
+    {
+      "dpi": 300,
+      "pixels_compared": 53770082,
+      "changed_outside_pixels": 0
+    },
+    {
+      "dpi": 600,
+      "pixels_compared": 214852580,
+      "changed_outside_pixels": 0
+    }
+  ],
+  "unchanged_outside_thick_vector_paths": 2597,
+  "manufacturing_release_allowed": false,
+  "physical_section_scale_measurements": [
+    {
+      "center_mm": [
+        200,
+        320
+      ],
+      "actual_contour_width_mm": 134.00002492268877,
+      "actual_contour_height_mm": 140.0000032212999,
+      "physical_ratio_width": 2.000000371980429,
+      "physical_ratio_height": 2.00000004601857
+    },
+    {
+      "center_mm": [
+        490,
+        320
+      ],
+      "actual_contour_width_mm": 134.0001756456163,
+      "actual_contour_height_mm": 140.0000032212999,
+      "physical_ratio_width": 2.0000026215763627,
+      "physical_ratio_height": 2.00000004601857
+    }
+  ],
+  "negative_scale_cases": [
+    [
+      "mask_resized_section_contour",
+      "actual dense contour raster"
+    ],
+    [
+      "mask_section_dimension_partial",
+      "('actual embedded glyph ink missing', '15', '1')"
+    ],
+    [
+      "old_scale_3",
+      "('actual physical section scale not 2:1', 200, 201.00001585218638, 210.00010172526038)"
+    ],
+    [
+      "label_only_2",
+      "('actual physical section scale not 2:1', 200, 201.00001585218638, 210.00010172526038)"
+    ],
+    [
+      "old_axis_scale",
+      "actual resized section centreline"
+    ]
+  ],
+  "old_3_pdf_byte_exact_reproduced": true,
+  "new_pdf_byte_exact_reproduced": true,
+  "full_negative_rejections": 37
+}

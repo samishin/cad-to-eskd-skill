@@ -1,0 +1,50 @@
+{
+  "aux_grid_raster_witnesses": 351,
+  "actual_contour_raster_samples": 245,
+  "actual_arrow_tips": 15,
+  "hatch_black_white_witnesses": 30,
+  "actual_dimension_line_samples": 54,
+  "selected_outer_spacing_mm": [
+    27,
+    17,
+    24
+  ],
+  "dpi": 600,
+  "negative_cases": [
+    {
+      "mutation": "graph26_mask",
+      "rejected": "masked graph26"
+    },
+    {
+      "mutation": "aux_grid_mask",
+      "rejected": "masked auxiliary grid"
+    },
+    {
+      "mutation": "contour_mask",
+      "rejected": "masked main contour"
+    },
+    {
+      "mutation": "arrow_mask",
+      "rejected": "masked dimension or section arrow"
+    },
+    {
+      "mutation": "radius_shelf_mask",
+      "rejected": "dimension/radius shelf masked"
+    },
+    {
+      "mutation": "hatchA_mask",
+      "rejected": "physical section hatch or nonmaterial false hatch"
+    },
+    {
+      "mutation": "hatchB_mask",
+      "rejected": "physical section hatch or nonmaterial false hatch"
+    },
+    {
+      "mutation": "hatchC_mask",
+      "rejected": "physical section hatch or nonmaterial false hatch"
+    }
+  ],
+  "negative_count": 8,
+  "pdf_sha256": "8bdd8c8702d325a37ed021fca0622f3ebcd7c9d7a948ea01adc7ab0dfac8f6be",
+  "manufacturing_release_allowed": false
+}

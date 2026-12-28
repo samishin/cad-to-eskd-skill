@@ -1,0 +1,9 @@
+{
+ "designation":"СПУРВ.0326","name":"Диск с дорожками","revision":"01","profile":"civil_nonconjugate_radial_disc_sinusoidal_sector_two_distinct_open_paths",
+ "manufacturing_release_allowed":false,
+ "authority":{"type":"authorial_educational_geometry_only","units":"mm","origin":"disk centre bottom face, positive Z toward upper face","features":[
+ {"id":"D0","diameter_mm":120,"height_mm":18,"bore_diameter_mm":20},
+ {"id":"P1","face_z_mm":18,"depth_mm":4,"path_angle_deg":[-80,65],"radial_center_law":{"R_mm":28,"amplitude_mm":3,"harmonic":2,"phase_deg":20},"radial_band_width_mm":6,"ends":"radial straight walls, open path not loop","geometry_representation":"interpolated BRep spline, analytic formula master, diagnostic radial-error gate not manufacturing tolerance"},
+ {"id":"P2","face_z_mm":0,"depth_mm":5,"normal_band_width_mm":4,"arcs":[{"center_xy_mm":[-32,4],"radius_mm":16,"start_deg":-90,"end_deg":0,"direction":"CCW"},{"center_xy_mm":[4,4],"radius_mm":20,"start_deg":180,"end_deg":90,"direction":"CW"}],"common_tangent_xy_mm":[-16,4],"ends":"normal straight walls, open path not loop"}],
+ "material":null,"roughness":null,"tolerances":null,"function":null,"loads":null,"technology":null}
+}

@@ -1,0 +1,459 @@
+{
+  "scope": "pre-strict isolated candidate; actual selected route smoke only, all 20 exact author leaves, no common count; 278 prior strict unchanged",
+  "registry_sha256": "e88fe5494956f7818cb2bc2129d95a874a5b07c0f99ac138f245fd2eaee56fb3",
+  "candidate_rows": 298,
+  "source_snapshot_file_count": 5819,
+  "source_snapshot_sha256": "b3b72c3f4990a986bc24a24172e09421fc2dce83898bbabc827fad5d5432da6a",
+  "code_snapshot_count": 2977,
+  "code_snapshot_sha256": "f46f4fa5270054fa9191334d8125dbf36a56cc27db07e9a2a3feb928229d0414",
+  "actual_selected_smoke": {
+    "0310": {
+      "stdout_sha256": "c8d54f3cd3ccf8cb601ebc601f767f602f0df9e44c77444fa2476a2bd49b0f0b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audit": "fourth_wave_actual_cad_pdf_and_linked_replay",
+      "pdf_sha256": "96ab888f9afd979aaccee45557a2f6f5d5f4a3fd9a3e30abe286af26fe3b179c",
+      "step_sha256": "3f85f1c6c48c157fc033cc227bc6546836cb6261452f3155ce5a50f3c2be5a1e",
+      "exact_pdf_replay": true,
+      "exact_linked_replay": false,
+      "guard": {
+        "exact_regular_leaf_members": 24,
+        "unexpected_module_policy": "fail_closed",
+        "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules"
+      },
+      "helper": {
+        "shared_helpers_bound": 12,
+        "imported_helper_paths_bound": true,
+        "author_import_order": "author_leaf_first"
+      },
+      "extra_evidence_keys": [
+        "glyph",
+        "paper_line_width_screen",
+        "shared_helper_guard",
+        "source_inventory_guard"
+      ]
+    },
+    "0313": {
+      "stdout_sha256": "461f4f0b7ef0422f0a956677923172ee039c61a4d093c2839d02de78c576fd4b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audit": "fourth_wave_actual_cad_pdf_and_linked_replay",
+      "pdf_sha256": "8f4c88af155222615829f694cd3a977a36aa5075f848d83266b81cc77ae8eab0",
+      "step_sha256": "b2befa5b76980005c7833f91af2ae8980f4cdb06ced09560cae1f9b8d76a65a9",
+      "exact_pdf_replay": true,
+      "exact_linked_replay": false,
+      "guard": null,
+      "helper": null,
+      "extra_evidence_keys": [
+        "glyph",
+        "paper_line_width_screen"
+      ]
+    },
+    "0315": {
+      "stdout_sha256": "5cdbece73e507289b2411fe6e57ce115a2a0fa33563d58dd5fa0df720dedb492",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audit": "fourth_wave_actual_cad_pdf_and_linked_replay",
+      "pdf_sha256": "2cda835a89d4d3539ee06a0a75301fab89a9b776c4f1fd30c502d772558c8631",
+      "step_sha256": "e7dc807325d1b2d8c93bb216f4ec5902bfe6ecf3957a3620fd98856640e39afc",
+      "exact_pdf_replay": true,
+      "exact_linked_replay": false,
+      "guard": {
+        "exact_regular_leaf_members": 24,
+        "unexpected_module_policy": "fail_closed",
+        "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules"
+      },
+      "helper": {
+        "shared_helpers_bound": 12,
+        "imported_helper_paths_bound": true,
+        "author_import_order": "author_leaf_first"
+      },
+      "extra_evidence_keys": [
+        "glyph",
+        "shared_helper_guard",
+        "source_inventory_guard"
+      ]
+    },
+    "0317": {
+      "stdout_sha256": "51c8950d0e20c9b8c192218141c89c125d2c9b71d81e2b10bba72ae41da4b885",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audit": "fourth_wave_actual_cad_pdf_and_linked_replay",
+      "pdf_sha256": "8bdd8c8702d325a37ed021fca0622f3ebcd7c9d7a948ea01adc7ab0dfac8f6be",
+      "step_sha256": "08f7368ad9cf34c9a47d13cf832d35fc3e171a4c25e96a8337aa2cfa0cf276b4",
+      "exact_pdf_replay": true,
+      "exact_linked_replay": false,
+      "guard": {
+        "exact_regular_leaf_members": 21,
+        "unexpected_module_policy": "fail_closed",
+        "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules"
+      },
+      "helper": {
+        "shared_helpers_bound": 12,
+        "imported_helper_paths_bound": true,
+        "author_import_order": "author_root_first"
+      },
+      "extra_evidence_keys": [
+        "fresh_independent_step_pdf_exact",
+        "glyph",
+        "old_caption_overlap_rejected",
+        "physical",
+        "shared_helper_guard",
+        "source_inventory_guard"
+      ]
+    },
+    "0318": {
+      "stdout_sha256": "60148c5ca318b175c25a5bd6f7e814486189a3ab12418e0b957f95521be4757c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audit": "fourth_wave_actual_cad_pdf_and_linked_replay",
+      "pdf_sha256": "e9ecfbd7504fca01f96185926e89d4adde194a4fc69a45506b97911a3c99934f",
+      "step_sha256": "65f530a6f2a5b76bd9bd5f894a28d5d6f5cb417381d6b0cb4c880a9e9a46e403",
+      "exact_pdf_replay": true,
+      "exact_linked_replay": false,
+      "guard": null,
+      "helper": null,
+      "extra_evidence_keys": [
+        "glyph",
+        "paper_line_width_screen"
+      ]
+    },
+    "0321": {
+      "stdout_sha256": "6b20094eeeed8a65efbfe422ad884026f88e0a0f8e70cf52f05369132bbb8866",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audit": "fourth_wave_actual_cad_pdf_and_linked_replay",
+      "pdf_sha256": "66c85697900e21fed33b9c71a05dc3d0a2676ff84d630f1380caa634e9ec0a91",
+      "step_sha256": "007d7cf8c2b6fab49430c7055a55c4b9439e248f30cedc0b7c0a176b1820d848",
+      "exact_pdf_replay": true,
+      "exact_linked_replay": true,
+      "guard": {
+        "exact_regular_leaf_members": 33,
+        "unexpected_module_policy": "fail_closed",
+        "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules"
+      },
+      "helper": {
+        "shared_helpers_bound": 12,
+        "imported_helper_paths_bound": true,
+        "author_import_order": "author_leaf_first"
+      },
+      "extra_evidence_keys": [
+        "expanded",
+        "form2_shared",
+        "glyph",
+        "occurrences",
+        "shared_helper_guard",
+        "source_inventory_guard",
+        "specifications"
+      ]
+    },
+    "0322": {
+      "stdout_sha256": "136dc5aefcb819466b1c7f700c7a24ebcc74b0d51967158d75f6629a9740895a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audit": "fourth_wave_actual_cad_pdf_and_linked_replay",
+      "pdf_sha256": "c17d6db6b1c3d865908b8c6d765f3e51c7ff70a1685640b2cd9460aafe6693ab",
+      "step_sha256": "f4d93dc95bcc539dfa20564ebc0fedfb5ca70900a2de9fdf7b2f001ca16f0af0",
+      "exact_pdf_replay": true,
+      "exact_linked_replay": true,
+      "guard": null,
+      "helper": null,
+      "extra_evidence_keys": [
+        "form2_shared",
+        "glyph",
+        "paper_line_width_screen",
+        "specification"
+      ]
+    },
+    "0323": {
+      "stdout_sha256": "e7e167ece083c9ffedb2796f4ce0ad8270bda3857591f993ee94c9f6906b71e3",
+      "stderr_sha256": "8302901cfb596636ff037423fc874acf33727d64fad3282c3a5104a1dba6d3b6",
+      "audit": "fourth_wave_actual_cad_pdf_and_linked_replay",
+      "pdf_sha256": "9c111bdc07a54d6467dbd91ef0841bcfa2f60c0ed841887196279ec4ddde3e66",
+      "step_sha256": "3f19ccfca83e0bc5b4f5a2f464e3901cbc38585f3fcc14fa1394ac869f514c22",
+      "exact_pdf_replay": true,
+      "exact_linked_replay": true,
+      "guard": null,
+      "helper": null,
+      "extra_evidence_keys": [
+        "exact_actual_XCAF_contract",
+        "form2_shared",
+        "fresh_independent_step_pdf_exact",
+        "glyph",
+        "physical",
+        "specification"
+      ]
+    },
+    "0324": {
+      "stdout_sha256": "958b5a1c7d7ef3f6a11cf27af7588a11bd01305d9c7932953a9eed47a9e44552",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audit": "fourth_wave_actual_cad_pdf_and_linked_replay",
+      "pdf_sha256": "f0069442910f55598619ebc34af5405f95040b2797a07767e87e4a1bfb151846",
+      "step_sha256": "89bb2600607fc1cb221488e97d292f6b54ecee43d05e417a9c01de0de1e8fa8b",
+      "exact_pdf_replay": true,
+      "exact_linked_replay": true,
+      "guard": {
+        "exact_regular_leaf_members": 28,
+        "unexpected_module_policy": "fail_closed",
+        "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules"
+      },
+      "helper": {
+        "shared_helpers_bound": 12,
+        "imported_helper_paths_bound": true,
+        "author_import_order": "author_leaf_first"
+      },
+      "extra_evidence_keys": [
+        "form2_shared",
+        "glyph",
+        "physical_ink",
+        "section_contact",
+        "shared_helper_guard",
+        "source_inventory_guard",
+        "specification"
+      ]
+    },
+    "0325": {
+      "stdout_sha256": "5db8d88e494d92a696fa2d9428168b9e0fe5bb2b453b8c877d6b7319157f2e96",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audit": "fourth_wave_actual_cad_pdf_and_linked_replay",
+      "pdf_sha256": "35fdb4e43d8d1f7b1c0db94ff7128631d49b27ffe824d0057af26f6c1429f3d7",
+      "step_sha256": "dc4db4aca4aa7dca9b009cb4c74733f892e4ec07056416d9a81084db0d2e9ca7",
+      "exact_pdf_replay": true,
+      "exact_linked_replay": false,
+      "guard": null,
+      "helper": null,
+      "extra_evidence_keys": [
+        "glyph"
+      ]
+    },
+    "0326": {
+      "stdout_sha256": "e401b52086967717b03809da2597f115151aaf0f15423b4b2eb8179b684665ed",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audit": "fourth_wave_actual_cad_pdf_and_linked_replay",
+      "pdf_sha256": "1236cb9845bb058185dfcfc6737ccb3413fc409f25c862ee61710bc9a3e3cc6d",
+      "step_sha256": "0f4c3b0f7244432e2b739b9672d5c86cb69d94084a52d3d543b41c966b328726",
+      "exact_pdf_replay": true,
+      "exact_linked_replay": false,
+      "guard": {
+        "exact_regular_leaf_members": 24,
+        "unexpected_module_policy": "fail_closed",
+        "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules"
+      },
+      "helper": {
+        "shared_helpers_bound": 12,
+        "imported_helper_paths_bound": true,
+        "author_import_order": "author_leaf_first"
+      },
+      "extra_evidence_keys": [
+        "glyph",
+        "shared_helper_guard",
+        "source_inventory_guard"
+      ]
+    },
+    "0327": {
+      "stdout_sha256": "7cd376c232aa0447bfa71a2255ab1f4f0edd22506769ee2e0145a49c8118921c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audit": "fourth_wave_actual_cad_pdf_and_linked_replay",
+      "pdf_sha256": "8057a7f555e7ef111de5e4b3955eff91d6dcfc32f339e2d6f508d146615535f0",
+      "step_sha256": "30e1cd9e3f61ee561e17c62ed73ec75ff49aefcb0de412e461b221fc3a5daa4e",
+      "exact_pdf_replay": true,
+      "exact_linked_replay": false,
+      "guard": null,
+      "helper": null,
+      "extra_evidence_keys": [
+        "fresh_independent_step_pdf_exact",
+        "glyph",
+        "physical"
+      ]
+    },
+    "0328": {
+      "stdout_sha256": "4c794e4a8d5de603e8d17bf97dd4e1148bd43fddf7ac8089d383299ab656c50c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audit": "fourth_wave_actual_cad_pdf_and_linked_replay",
+      "pdf_sha256": "855ae2251f05f1230d2786711abe34962a488b463d59ee47a46d31895bfc7bb1",
+      "step_sha256": "290737e7ce1bea91dcb1e41497a66590bbc864200ef7371df955af9f1e4a41bc",
+      "exact_pdf_replay": true,
+      "exact_linked_replay": false,
+      "guard": {
+        "exact_regular_leaf_members": 25,
+        "unexpected_module_policy": "fail_closed",
+        "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules"
+      },
+      "helper": {
+        "shared_helpers_bound": 12,
+        "imported_helper_paths_bound": true,
+        "author_import_order": "author_leaf_first"
+      },
+      "extra_evidence_keys": [
+        "glyph",
+        "paper_line_width_screen",
+        "shared_helper_guard",
+        "source_inventory_guard"
+      ]
+    }
+  },
+  "all_twenty_regular_source_guards": {
+    "0309": {
+      "exact_regular_leaf_members": 21,
+      "unexpected_module_policy": "fail_closed",
+      "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules",
+      "shared_helpers_bound": 12,
+      "imported_helper_paths_bound": false,
+      "author_import_order": "author_root_first"
+    },
+    "0310": {
+      "exact_regular_leaf_members": 24,
+      "unexpected_module_policy": "fail_closed",
+      "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules",
+      "shared_helpers_bound": 12,
+      "imported_helper_paths_bound": false,
+      "author_import_order": "author_leaf_first"
+    },
+    "0311": {
+      "exact_regular_leaf_members": 24,
+      "unexpected_module_policy": "fail_closed",
+      "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules",
+      "shared_helpers_bound": 12,
+      "imported_helper_paths_bound": false,
+      "author_import_order": "author_leaf_first"
+    },
+    "0312": {
+      "exact_regular_leaf_members": 21,
+      "unexpected_module_policy": "fail_closed",
+      "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules",
+      "shared_helpers_bound": 12,
+      "imported_helper_paths_bound": false,
+      "author_import_order": "author_root_first"
+    },
+    "0313": {
+      "exact_regular_leaf_members": 24,
+      "unexpected_module_policy": "fail_closed",
+      "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules",
+      "shared_helpers_bound": 12,
+      "imported_helper_paths_bound": false,
+      "author_import_order": "author_leaf_first"
+    },
+    "0314": {
+      "exact_regular_leaf_members": 21,
+      "unexpected_module_policy": "fail_closed",
+      "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules",
+      "shared_helpers_bound": 12,
+      "imported_helper_paths_bound": false,
+      "author_import_order": "author_root_first"
+    },
+    "0315": {
+      "exact_regular_leaf_members": 24,
+      "unexpected_module_policy": "fail_closed",
+      "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules",
+      "shared_helpers_bound": 12,
+      "imported_helper_paths_bound": false,
+      "author_import_order": "author_leaf_first"
+    },
+    "0316": {
+      "exact_regular_leaf_members": 24,
+      "unexpected_module_policy": "fail_closed",
+      "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules",
+      "shared_helpers_bound": 12,
+      "imported_helper_paths_bound": false,
+      "author_import_order": "author_leaf_first"
+    },
+    "0317": {
+      "exact_regular_leaf_members": 21,
+      "unexpected_module_policy": "fail_closed",
+      "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules",
+      "shared_helpers_bound": 12,
+      "imported_helper_paths_bound": false,
+      "author_import_order": "author_root_first"
+    },
+    "0318": {
+      "exact_regular_leaf_members": 25,
+      "unexpected_module_policy": "fail_closed",
+      "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules",
+      "shared_helpers_bound": 12,
+      "imported_helper_paths_bound": false,
+      "author_import_order": "author_leaf_first"
+    },
+    "0319": {
+      "exact_regular_leaf_members": 20,
+      "unexpected_module_policy": "fail_closed",
+      "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules",
+      "shared_helpers_bound": 12,
+      "imported_helper_paths_bound": false,
+      "author_import_order": "author_leaf_first"
+    },
+    "0320": {
+      "exact_regular_leaf_members": 27,
+      "unexpected_module_policy": "fail_closed",
+      "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules",
+      "shared_helpers_bound": 12,
+      "imported_helper_paths_bound": false,
+      "author_import_order": "author_leaf_first"
+    },
+    "0321": {
+      "exact_regular_leaf_members": 33,
+      "unexpected_module_policy": "fail_closed",
+      "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules",
+      "shared_helpers_bound": 12,
+      "imported_helper_paths_bound": false,
+      "author_import_order": "author_leaf_first"
+    },
+    "0322": {
+      "exact_regular_leaf_members": 29,
+      "unexpected_module_policy": "fail_closed",
+      "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules",
+      "shared_helpers_bound": 12,
+      "imported_helper_paths_bound": false,
+      "author_import_order": "author_leaf_first"
+    },
+    "0323": {
+      "exact_regular_leaf_members": 26,
+      "unexpected_module_policy": "fail_closed",
+      "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules",
+      "shared_helpers_bound": 12,
+      "imported_helper_paths_bound": false,
+      "author_import_order": "author_root_first"
+    },
+    "0324": {
+      "exact_regular_leaf_members": 28,
+      "unexpected_module_policy": "fail_closed",
+      "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules",
+      "shared_helpers_bound": 12,
+      "imported_helper_paths_bound": false,
+      "author_import_order": "author_leaf_first"
+    },
+    "0325": {
+      "exact_regular_leaf_members": 27,
+      "unexpected_module_policy": "fail_closed",
+      "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules",
+      "shared_helpers_bound": 12,
+      "imported_helper_paths_bound": false,
+      "author_import_order": "author_leaf_first"
+    },
+    "0326": {
+      "exact_regular_leaf_members": 24,
+      "unexpected_module_policy": "fail_closed",
+      "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules",
+      "shared_helpers_bound": 12,
+      "imported_helper_paths_bound": false,
+      "author_import_order": "author_leaf_first"
+    },
+    "0327": {
+      "exact_regular_leaf_members": 21,
+      "unexpected_module_policy": "fail_closed",
+      "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules",
+      "shared_helpers_bound": 12,
+      "imported_helper_paths_bound": false,
+      "author_import_order": "author_root_first"
+    },
+    "0328": {
+      "exact_regular_leaf_members": 25,
+      "unexpected_module_policy": "fail_closed",
+      "bytecode_cache_policy": "empty cache only; no untrusted precompiled modules",
+      "shared_helpers_bound": 12,
+      "imported_helper_paths_bound": false,
+      "author_import_order": "author_leaf_first"
+    }
+  },
+  "release_status_contract_tests": 122,
+  "release_status_test_log_sha256": "bf3c15cab3b718d45ba27aa19db294ef826a26735dc67c5251cc6f662d68e157",
+  "common_strict_pending": true,
+  "manufacturing_release_allowed": false,
+  "historical_pre_scale_correction": true,
+  "superseded_for_corrected_ids": [
+    "СПУРВ.0320",
+    "СПУРВ.0325"
+  ]
+}

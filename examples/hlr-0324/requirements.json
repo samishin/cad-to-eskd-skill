@@ -1,0 +1,21 @@
+{
+ "designation":"СПУРВ.0324","drawing_designation":"СПУРВ.0324 СБ","revision":"01","name":"Блок склеиваемый",
+ "profile":"civil_bonded_curved_gauge_block_two_distinct_cylindrical_contact_arcs",
+ "source":"Собственная гражданская учебная сборка. Автором условно заданы две области склеивания, без марки клея, слоя и технологии. Не утверждены пригодность, прочность, рабочая посадка или способ крепления опоры.",
+ "parts":[
+  {"position":1,"designation":"СПУРВ.0324.001","name":"Основание","quantity":1,"occurrences":["P1_BASE"]},
+  {"position":2,"designation":"СПУРВ.0324.002","name":"Обойма","quantity":1,"occurrences":["P2_WRAP"]},
+  {"position":3,"designation":"СПУРВ.0324.003","name":"Опора","quantity":1,"occurrences":["P3_SUPPORT"]},
+  {"position":4,"designation":"СПУРВ.0324.004","name":"Сектор","quantity":1,"occurrences":["P4_SECTOR"]}
+ ],
+ "base":{"envelope_mm":[150,80,8],"integral_post":{"center_xy_mm":[35,40],"radius_mm":15,"z_mm":[8,30]},"support_pocket":{"center_xy_mm":[100,40],"radius_mm":11,"z_mm":[4,8]}},
+ "support":{"center_xy_mm":[100,40],"foot_radius_mm":11,"foot_z_mm":[4,8],"post_radius_mm":9,"post_z_mm":[8,25],"mount_connection":"not_assigned; nominal contact only"},
+ "wrap":{"outer_radius_mm":20,"inner_radius_mm":15,"angle_deg":[20,240],"z_mm":[10,27]},
+ "sector":{"outer_radius_mm":14,"inner_radius_mm":9,"angle_deg":[35,115],"z_mm":[11,22]},
+ "bond_authority":{"source":"authorial educational conditional designation only","representation":"coincident BRep faces; no adhesive volume; 2s graphical only","interfaces":[
+  {"id":"Е1","owners":["P1_BASE","P2_WRAP"],"center_xy_mm":[35,40],"radius_mm":15,"angle_deg":[20,240],"z_mm":[10,27],"closed_line":false,"tt_item":2},
+  {"id":"Е2","owners":["P3_SUPPORT","P4_SECTOR"],"center_xy_mm":[100,40],"radius_mm":9,"angle_deg":[35,115],"z_mm":[11,22],"closed_line":false,"tt_item":3}
+ ],"adhesive_material":null,"layer_thickness_mm":null,"process":null,"strength":null,"tolerances":null},
+ "sections":[{"designation":"А","axis":"X","coordinate_mm":35,"observer":-1},{"designation":"Б","axis":"X","coordinate_mm":100,"observer":-1}],
+ "manufacturing_release_allowed":false
+}

@@ -1,0 +1,11 @@
+{
+ "designation":"СПУРВ.0321","drawing_designation":"СПУРВ.0321 СБ","revision":"01","name":"Узел с опорными плитами","profile":"civil_two_plane_static_fixture_three_identical_pads_one_nested_subassembly",
+ "authority":{"type":"authorial_educational_geometry_only","units":"mm","origin":"left front bottom of base",
+ "base":{"size_mm":[140,80,12],"holes_xy_d_mm":[[18,20,8],[32,23,4],[85,20,8],[71,17,4],[110,51,8],[107,65,4],[8,72,8],[132,8,8]]},
+ "shared_support":{"designation":"СПУРВ.0321.002","size_mm":[30,20,6],"local_center_xy":[0,0],"holes_xy_d_mm":[[-7,0,8],[7,3,4]],"uses":[{"path":"P3_SUPPORT_1","world_xyz_mm":[25,20,12],"rotation_z_deg":0},{"path":"P3_SUPPORT_2","world_xyz_mm":[78,20,12],"rotation_z_deg":180},{"path":"P1_RAISED/S1_SUPPORT_3","world_xyz_mm":[110,58,28],"rotation_z_deg":90}]},
+ "subassembly":{"path":"P1_RAISED","world_xyz_mm":[110,58,12],"connector":{"path":"P1_RAISED/S2_CONNECTOR","lower_mm":[32,40,5],"upper_mm":[26,36,11],"height_mm":16,"holes_local_xy_d_mm":[[0,-7,8],[-3,7,4]]}},
+ "material":null,"roughness":null,"tolerances":null,"functional_requirements":null,"technology":null},
+ "root_parts":[{"position":1,"designation":"СПУРВ.0321.100","name":"Узел приподнятый","section":"Сборочные единицы","quantity":1,"occurrences":["P1_RAISED"]},{"position":2,"designation":"СПУРВ.0321.001","name":"Плита основания","section":"Детали","quantity":1,"occurrences":["P2_BASE"]},{"position":3,"designation":"СПУРВ.0321.002","name":"Плита опорная","section":"Детали","quantity":2,"occurrences":["P3_SUPPORT_1","P3_SUPPORT_2"]}],
+ "subassembly":{"designation":"СПУРВ.0321.100","name":"Узел приподнятый","parts":[{"position":1,"designation":"СПУРВ.0321.002","name":"Плита опорная","section":"Детали","quantity":1,"occurrences":["S1_SUPPORT_3"]},{"position":2,"designation":"СПУРВ.0321.101","name":"Элемент переходный","section":"Детали","quantity":1,"occurrences":["S2_CONNECTOR"]}]},
+ "manufacturing_release_allowed":false
+}

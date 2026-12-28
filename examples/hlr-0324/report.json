@@ -1,0 +1,852 @@
+{
+  "geometry": {
+    "step_sha256": "89bb2600607fc1cb221488e97d292f6b54ecee43d05e417a9c01de0de1e8fa8b",
+    "occurrences": {
+      "P1_BASE": {
+        "volume_mm3": 110030.35279093057,
+        "analytic_volume_mm3": 110030.35279093201,
+        "definition_label": "0:1:1:2",
+        "address": [
+          "0:1:1:1",
+          "0:1:1:1:1"
+        ],
+        "placement_mm": [
+          0,
+          0,
+          0
+        ]
+      },
+      "P2_WRAP": {
+        "volume_mm3": 5711.58997715174,
+        "analytic_volume_mm3": 5711.589977151442,
+        "definition_label": "0:1:1:3",
+        "address": [
+          "0:1:1:1",
+          "0:1:1:1:2"
+        ],
+        "placement_mm": [
+          35,
+          40,
+          10
+        ]
+      },
+      "P3_SUPPORT": {
+        "volume_mm3": 5846.503928330589,
+        "analytic_volume_mm3": 5846.503928330605,
+        "definition_label": "0:1:1:4",
+        "address": [
+          "0:1:1:1",
+          "0:1:1:1:3"
+        ],
+        "placement_mm": [
+          100,
+          40,
+          4
+        ]
+      },
+      "P4_SECTOR": {
+        "volume_mm3": 883.1366015090574,
+        "analytic_volume_mm3": 883.1366015091309,
+        "definition_label": "0:1:1:5",
+        "address": [
+          "0:1:1:1",
+          "0:1:1:1:4"
+        ],
+        "placement_mm": [
+          100,
+          40,
+          11
+        ]
+      }
+    },
+    "quantities": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    },
+    "xcaf_unique_definitions": 4,
+    "xcaf_named_occurrences": 4,
+    "pairwise_nonoverlap_count": 6,
+    "actual_contact_regions": [
+      {
+        "id": "Е1",
+        "owners": [
+          "P1_BASE",
+          "P2_WRAP"
+        ],
+        "center_xy_mm": [
+          35,
+          40
+        ],
+        "radius_mm": 15,
+        "angle_deg": [
+          20,
+          240
+        ],
+        "z_mm": [
+          10,
+          27
+        ],
+        "actual_common_face_area_mm2": 979.1297103689402,
+        "analytic_face_area_mm2": 979.1297103688188,
+        "actual_opposing_normals": [
+          [
+            -0.6427876096865396,
+            0.7660444431189778,
+            0.0
+          ],
+          [
+            0.6427876096865396,
+            -0.7660444431189778,
+            -0.0
+          ]
+        ],
+        "local_owner_probes": 140,
+        "closed_line": false,
+        "physical_layer": false
+      },
+      {
+        "id": "Е2",
+        "owners": [
+          "P3_SUPPORT",
+          "P4_SECTOR"
+        ],
+        "center_xy_mm": [
+          100,
+          40
+        ],
+        "radius_mm": 9,
+        "angle_deg": [
+          35,
+          115
+        ],
+        "z_mm": [
+          11,
+          22
+        ],
+        "actual_common_face_area_mm2": 138.23007675790498,
+        "analytic_face_area_mm2": 138.23007675795088,
+        "actual_opposing_normals": [
+          [
+            0.2588190451025205,
+            0.9659258262890683,
+            -0.0
+          ],
+          [
+            -0.2588190451025206,
+            -0.9659258262890683,
+            0.0
+          ]
+        ],
+        "local_owner_probes": 140,
+        "closed_line": false,
+        "physical_layer": false
+      }
+    ],
+    "actual_radial_cuts": [
+      {
+        "coordinate_mm": 35,
+        "actual_section_occurrences": [
+          "P1_BASE",
+          "P2_WRAP"
+        ],
+        "remaining_halfspace_mm3": {
+          "P1_BASE": 79854.91097329708,
+          "P2_WRAP": 1817.3240836386517
+        }
+      },
+      {
+        "coordinate_mm": 100,
+        "actual_section_occurrences": [
+          "P1_BASE",
+          "P3_SUPPORT",
+          "P4_SECTOR"
+        ],
+        "remaining_halfspace_mm3": {
+          "P1_BASE": 31239.734577831267,
+          "P3_SUPPORT": 2923.251964165303,
+          "P4_SECTOR": 607.1564135375627
+        }
+      }
+    ],
+    "xcaf_inventory": {
+      "schema_version": 1,
+      "status": "observed_inventory",
+      "route": "manual",
+      "release_allowed": false,
+      "specification_authority": "unknown_not_provided",
+      "source_observation": {
+        "schema_marker": "'AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }'",
+        "local_usage_entity_count": 4,
+        "usage_labels_observed": 4,
+        "usage_label_parse_complete": true,
+        "external_reference_markers": []
+      },
+      "hierarchy_status": "xcaf_tree_observed_not_source_equivalence",
+      "source_name_status": "matching_name_multiset_only_not_address_verified",
+      "material_status": "unknown_not_extracted",
+      "warnings": [],
+      "root_count": 1,
+      "roots": [
+        {
+          "label": "0:1:1:1",
+          "root_shape_solids": 4,
+          "root_shape_volume_mm3_observed": 122471.58329792
+        }
+      ],
+      "local_usage_count": 4,
+      "expanded_node_count": 5,
+      "expanded_leaf_occurrence_count": 4,
+      "unique_leaf_definition_count": 4,
+      "unique_assembly_definition_count": 1,
+      "expanded_leaf_solid_count": 4,
+      "root_solid_count": 4,
+      "definitions": [
+        {
+          "definition_label": "0:1:1:1",
+          "kind": "assembly",
+          "observed_name": "SPURV_0324",
+          "shape_solids": 4,
+          "direct_component_labels": [
+            "0:1:1:1:1",
+            "0:1:1:1:2",
+            "0:1:1:1:3",
+            "0:1:1:1:4"
+          ],
+          "material": null,
+          "material_status": "unknown_not_extracted",
+          "expanded_occurrence_count_including_root": 1,
+          "expanded_leaf_occurrence_count": 0,
+          "direct_child_definition_counts": {
+            "0:1:1:2": 1,
+            "0:1:1:3": 1,
+            "0:1:1:4": 1,
+            "0:1:1:5": 1
+          }
+        },
+        {
+          "definition_label": "0:1:1:2",
+          "kind": "leaf",
+          "observed_name": "P1_BASE",
+          "shape_solids": 1,
+          "direct_component_labels": [],
+          "material": null,
+          "material_status": "unknown_not_extracted",
+          "shape_valid": true,
+          "expanded_occurrence_count_including_root": 1,
+          "expanded_leaf_occurrence_count": 1,
+          "direct_child_definition_counts": {}
+        },
+        {
+          "definition_label": "0:1:1:3",
+          "kind": "leaf",
+          "observed_name": "P2_WRAP",
+          "shape_solids": 1,
+          "direct_component_labels": [],
+          "material": null,
+          "material_status": "unknown_not_extracted",
+          "shape_valid": true,
+          "expanded_occurrence_count_including_root": 1,
+          "expanded_leaf_occurrence_count": 1,
+          "direct_child_definition_counts": {}
+        },
+        {
+          "definition_label": "0:1:1:4",
+          "kind": "leaf",
+          "observed_name": "P3_SUPPORT",
+          "shape_solids": 1,
+          "direct_component_labels": [],
+          "material": null,
+          "material_status": "unknown_not_extracted",
+          "shape_valid": true,
+          "expanded_occurrence_count_including_root": 1,
+          "expanded_leaf_occurrence_count": 1,
+          "direct_child_definition_counts": {}
+        },
+        {
+          "definition_label": "0:1:1:5",
+          "kind": "leaf",
+          "observed_name": "P4_SECTOR",
+          "shape_solids": 1,
+          "direct_component_labels": [],
+          "material": null,
+          "material_status": "unknown_not_extracted",
+          "shape_valid": true,
+          "expanded_occurrence_count_including_root": 1,
+          "expanded_leaf_occurrence_count": 1,
+          "direct_child_definition_counts": {}
+        }
+      ],
+      "occurrences": [
+        {
+          "address_xcaf": [
+            "0:1:1:1"
+          ],
+          "parent_address_xcaf": null,
+          "occurrence_label": "0:1:1:1",
+          "definition_label": "0:1:1:1",
+          "kind": "assembly",
+          "occurrence_name_observed": "SPURV_0324",
+          "definition_name_observed": "SPURV_0324",
+          "name_status": "observed_xcaf_not_verified_source",
+          "local_matrix_mm": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "world_matrix_mm": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "material": null,
+          "material_status": "unknown_not_extracted"
+        },
+        {
+          "address_xcaf": [
+            "0:1:1:1",
+            "0:1:1:1:1"
+          ],
+          "parent_address_xcaf": [
+            "0:1:1:1"
+          ],
+          "occurrence_label": "0:1:1:1:1",
+          "definition_label": "0:1:1:2",
+          "kind": "leaf",
+          "occurrence_name_observed": "P1_BASE",
+          "definition_name_observed": "P1_BASE",
+          "name_status": "observed_xcaf_not_verified_source",
+          "local_matrix_mm": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "world_matrix_mm": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "material": null,
+          "material_status": "unknown_not_extracted"
+        },
+        {
+          "address_xcaf": [
+            "0:1:1:1",
+            "0:1:1:1:2"
+          ],
+          "parent_address_xcaf": [
+            "0:1:1:1"
+          ],
+          "occurrence_label": "0:1:1:1:2",
+          "definition_label": "0:1:1:3",
+          "kind": "leaf",
+          "occurrence_name_observed": "P2_WRAP",
+          "definition_name_observed": "P2_WRAP",
+          "name_status": "observed_xcaf_not_verified_source",
+          "local_matrix_mm": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              35.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              40.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              10.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "world_matrix_mm": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              35.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              40.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              10.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "material": null,
+          "material_status": "unknown_not_extracted"
+        },
+        {
+          "address_xcaf": [
+            "0:1:1:1",
+            "0:1:1:1:3"
+          ],
+          "parent_address_xcaf": [
+            "0:1:1:1"
+          ],
+          "occurrence_label": "0:1:1:1:3",
+          "definition_label": "0:1:1:4",
+          "kind": "leaf",
+          "occurrence_name_observed": "P3_SUPPORT",
+          "definition_name_observed": "P3_SUPPORT",
+          "name_status": "observed_xcaf_not_verified_source",
+          "local_matrix_mm": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              100.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              40.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              4.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "world_matrix_mm": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              100.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              40.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              4.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "material": null,
+          "material_status": "unknown_not_extracted"
+        },
+        {
+          "address_xcaf": [
+            "0:1:1:1",
+            "0:1:1:1:4"
+          ],
+          "parent_address_xcaf": [
+            "0:1:1:1"
+          ],
+          "occurrence_label": "0:1:1:1:4",
+          "definition_label": "0:1:1:5",
+          "kind": "leaf",
+          "occurrence_name_observed": "P4_SECTOR",
+          "definition_name_observed": "P4_SECTOR",
+          "name_status": "observed_xcaf_not_verified_source",
+          "local_matrix_mm": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              100.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              40.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              11.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "world_matrix_mm": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              100.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              40.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              11.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "material": null,
+          "material_status": "unknown_not_extracted"
+        }
+      ],
+      "identity_scope": "XCAF document-local definition label; never part-number authority or cross-file identity"
+    },
+    "manufacturing_release_allowed": false
+  },
+  "pdf": {
+    "pdf_sha256": "f0069442910f55598619ebc34af5405f95040b2797a07767e87e4a1bfb151846",
+    "actual_axis_strokes": 76,
+    "actual_native_contours": [
+      360,
+      1785,
+      12,
+      84
+    ],
+    "section_hatch_witnesses": {
+      "A:P1_BASE": 2165,
+      "A:P2_WRAP": 117,
+      "B:P1_BASE": 836,
+      "B:P3_SUPPORT": 668,
+      "B:P4_SECTOR": 72
+    },
+    "position_dots": 4,
+    "addressed_reference_dimensions": 3,
+    "actual_open_bond_regions": [
+      {
+        "id": "E1",
+        "physical_arc_deg": [
+          20,
+          240
+        ],
+        "paper_radius_mm": 30,
+        "physical_ink_widths_mm": [
+          1.2000000000000002,
+          1.1500000000000001,
+          1.2000000000000002,
+          1.2000000000000002,
+          1.2000000000000002
+        ],
+        "section_bond_endpoints_mm": [
+          [
+            520,
+            130
+          ],
+          [
+            520,
+            96
+          ]
+        ],
+        "closed_line": false
+      },
+      {
+        "id": "E2",
+        "physical_arc_deg": [
+          35,
+          115
+        ],
+        "paper_radius_mm": 18,
+        "physical_ink_widths_mm": [
+          1.2000000000000002,
+          1.2000000000000002,
+          1.1500000000000001,
+          1.2000000000000002,
+          1.1500000000000001
+        ],
+        "section_bond_endpoints_mm": [
+          [
+            532,
+            308
+          ],
+          [
+            532,
+            286
+          ]
+        ],
+        "closed_line": false
+      }
+    ],
+    "actual_glue_K_symbols": 2,
+    "addressed_table_cells": 18,
+    "auxiliary": {
+      "upper_start_mm": 302.0,
+      "lower_start_mm": 444.0,
+      "gap_mm": 22,
+      "actual_cells": 7,
+      "actual_divider_widths_mm": [
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "field26": {
+        "status": "CHECKED",
+        "paper_mm": [
+          841.0000013563367,
+          594.000177001953
+        ],
+        "bbox_mm": [
+          40.120338567097974,
+          8.38785876168145,
+          69.87255460951063,
+          13.587858973609075
+        ],
+        "dir": [
+          -1.0,
+          0.0
+        ],
+        "text": "СПУРВ.0324 СБ",
+        "glyphs": 13
+      }
+    },
+    "manufacturing_release_allowed": false
+  },
+  "specification": {
+    "form2": {
+      "form2_mm": [
+        185,
+        40
+      ],
+      "checked_graphs": [
+        "1",
+        "2",
+        "4",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "graph9": "unknown_blank_blocker",
+      "graph35": "not_inserted_without_authority",
+      "required_segments": 24,
+      "organization_verified": false,
+      "release_allowed": false
+    },
+    "count_rows": 4,
+    "named_occurrences": 4,
+    "physical_spec_cells": 20,
+    "spec_sha256": "5c00d8f3e5a1aecdee742f1012d69078bc21e0a23edaed415b5fd901a654278e",
+    "csv_sha256": "531cc8721d246406ec9a27eb2b9adffe9cd92f540d4c9ce90e06797f43254875",
+    "occurrences_sha256": "cde667b49086129d0e8ca242cd6023ac8f3dc6481b5b98c11e4f1f870f260c1a",
+    "field26_absent": true,
+    "adhesive_material_not_invented": true
+  },
+  "glyph_audit": {
+    "dpi": 600,
+    "glyph_source_identity": true,
+    "exact_painting_paths_and_clips_identity": true,
+    "all_text_runs": 75,
+    "overlap_cases": [],
+    "new_only_cases": [],
+    "total_added_pixels": 0,
+    "manufacturing_release_allowed": false,
+    "pdf_sha256": "f0069442910f55598619ebc34af5405f95040b2797a07767e87e4a1bfb151846"
+  },
+  "negatives": {
+    "base_length": "('volume', 'P1_BASE', 110670.35279093057, 110030.35279093201)",
+    "post_radius": "('volume', 'P1_BASE', 112172.91898067878, 110030.35279093201)",
+    "wrap_gap": "('volume', 'P2_WRAP', 5514.458528797532, 5711.589977151442)",
+    "wrap_overlap": "('volume', 'P2_WRAP', 5906.110412945129, 5711.589977151442)",
+    "wrap_start": "('volume', 'P2_WRAP', 5685.628204528534, 5711.589977151442)",
+    "wrap_end": "('volume', 'P2_WRAP', 5737.551749774497, 5711.589977151442)",
+    "wrap_close": "('volume', 'P2_WRAP', 9346.23814442984, 5711.589977151442)",
+    "wrap_shift": "('native XCAF transform', 'P2_WRAP', [[1.0, 0.0, 0.0, 36.0], [0.0, 1.0, 0.0, 40.0], [0.0, 0.0, 1.0, 10.0], [0, 0, 0, 1]])",
+    "wrap_z": "('native XCAF transform', 'P2_WRAP', [[1.0, 0.0, 0.0, 35.0], [0.0, 1.0, 0.0, 40.0], [0.0, 0.0, 1.0, 11.0], [0, 0, 0, 1]])",
+    "missing_wrap": "assertion",
+    "missing_support": "assertion",
+    "support_gap": "('native XCAF transform', 'P3_SUPPORT', [[1.0, 0.0, 0.0, 100.0], [0.0, 1.0, 0.0, 40.0], [0.0, 0.0, 1.0, 4.2], [0, 0, 0, 1]])",
+    "support_overlap": "('native XCAF transform', 'P3_SUPPORT', [[1.0, 0.0, 0.0, 100.0], [0.0, 1.0, 0.0, 40.0], [0.0, 0.0, 1.0, 3.8], [0, 0, 0, 1]])",
+    "sector_gap": "('volume', 'P4_SECTOR', 855.183408209114, 883.1366015091309)",
+    "sector_overlap": "('volume', 'P4_SECTOR', 910.4754389122877, 883.1366015091309)",
+    "sector_start": "('volume', 'P4_SECTOR', 872.0973939905833, 883.1366015091309)",
+    "sector_end": "('volume', 'P4_SECTOR', 894.1758090278801, 883.1366015091309)",
+    "sector_shift": "('native XCAF transform', 'P4_SECTOR', [[1.0, 0.0, 0.0, 101.0], [0.0, 1.0, 0.0, 40.0], [0.0, 0.0, 1.0, 11.0], [0, 0, 0, 1]])",
+    "sector_z": "('native XCAF transform', 'P4_SECTOR', [[1.0, 0.0, 0.0, 100.0], [0.0, 1.0, 0.0, 40.0], [0.0, 0.0, 1.0, 12.0], [0, 0, 0, 1]])",
+    "missing_sector": "assertion",
+    "swap_names": "('volume', 'P4_SECTOR', 5711.58997715174, 883.1366015091309)",
+    "extra_sector": "assertion",
+    "base_unhatched_A": "('actual hatch material', 'A', 'P1_BASE', np.float64(471.0), np.float64(137.0))",
+    "insert_unhatched_B": "('actual hatch material', 'B', 'P3_SUPPORT', np.float64(530.0505050505051), np.float64(320.0505050505051))",
+    "wrong_labels": "('addressed label', 'А–А', 550, 60)",
+    "reverse_A": "section stroke/shaft",
+    "missing_axes": "('actual centerline stroke', (145.0, 60.0), (145.0, 67.44))",
+    "missing_glue_E1": "arc start",
+    "missing_glue_E2": "arc start",
+    "closed_glue_arc": "no false closed/extended arc",
+    "short_glue_arc": "arc end",
+    "wrong_glue_width": "arc start",
+    "wrong_glue_leader": "real adhesive bond leader",
+    "swap_glue_refs": "('addressed label', 'п. 3', 424.0, 268.5)",
+    "offset_glue_sign": "actual K symbol, not solder C",
+    "solder_sign": "actual K symbol, not solder C",
+    "spurious_closed_circle": "no unsupported closed seam circle",
+    "missing_glue_sign_E1": "actual K symbol, not solder C",
+    "missing_glue_sign_E2": "actual K symbol, not solder C",
+    "wrong_length": "dimension label",
+    "vd0": "dimension label",
+    "vd1": "dimension label",
+    "missing_position": "position dot/shelf",
+    "wrong_position": "('addressed label', '4', 355.0, 178.5)",
+    "swap_table_owners": "('addressed label', '3–4', 450.0, 441)",
+    "wrong_note": "TT 3. Склеивание поз. 3 и 4 в Е2.",
+    "old_TT_position": "TT bound above Form1",
+    "aux_old_position": "FORM1_AUX_GRAPH19_25: (302.00017700195303, 60, 'Перв. примен.', 0, 0, 0)",
+    "field26_empty": "FIELD26_EMPTY",
+    "field26_wrong_angle": "FIELD26_ANGLE",
+    "field26_wrong_id": "FIELD26_IDENTITY",
+    "field26_mask": "FIELD26_MASK",
+    "wrong_doc": "documentation row",
+    "missing_row": "position cell",
+    "wrong_quantity": "quantity tied to XCAF",
+    "invented_material": "no invented adhesive material or extra row",
+    "spec_field26": "no field26 on textual specification",
+    "form2_wrong_count": "FORM2_FIELD_8: '2'",
+    "form2_old_height": "FORM2_GRID_MISSING",
+    "form2_litera_missing": "FORM2_GRID_MISSING",
+    "form2_org_split": "FORM2_GRID_EXTRA",
+    "form2_missing_count": "FORM2_FIELD_8: ''",
+    "form2_wrong_designation": "FORM2_FIELD_2: 'СПУРВ.0324 СБ'",
+    "authority": "assertion"
+  },
+  "negative_count": 64,
+  "exact_pdf_spec_csv_replay": true,
+  "manufacturing_release_allowed": false
+}

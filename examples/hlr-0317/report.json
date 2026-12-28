@@ -1,0 +1,137 @@
+{
+  "cad": {
+    "solid_volume_mm3": 12098.67228627015,
+    "analytic_volume_mm3": 12098.672286269282,
+    "center_curve_length_mm": 120.98672286269283,
+    "actual_cylinder_areas_mm2": [
+      235.61944901925003,
+      392.6990816987499,
+      392.69908169875004,
+      549.7787143782499,
+      785.3981633975001,
+      942.4777960769998
+    ],
+    "normal_thickness_probes": 1905,
+    "actual_section_loops": [
+      1,
+      1,
+      1
+    ]
+  },
+  "pdf": {
+    "actual_HLR_and_section_segments": 1234,
+    "actual_hatch_clips": 3,
+    "actual_address_leaders": 3,
+    "actual_dimension_lines": 5,
+    "actual_table_cells": 9,
+    "actual_directed_arrows": 15
+  },
+  "negative_count": 25,
+  "negatives": [
+    {
+      "mutation": "thickness",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "width",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "foot_radius",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "left_radius",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "right_radius",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "foot_length",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "left_leg",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "top_length",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "right_end",
+      "reason": "('independent volume', 11998.672286270144, 12098.672286269282)"
+    },
+    {
+      "mutation": "chord_foot",
+      "reason": "('independent volume', 11870.353755551952, 12098.672286269282)"
+    },
+    {
+      "mutation": "chord_left",
+      "reason": "('independent volume', 11756.194490193162, 12098.672286269282)"
+    },
+    {
+      "mutation": "chord_right",
+      "reason": "('independent volume', 11470.796326795185, 12098.672286269282)"
+    },
+    {
+      "mutation": "mirror_foot",
+      "reason": "('true addressed cylindrical transition', 10, 4, 3)"
+    },
+    {
+      "mutation": "mirror_height",
+      "reason": "('true addressed cylindrical transition', 10, 4, 3)"
+    },
+    {
+      "mutation": "no_hatch",
+      "reason": "actual hatch clipping"
+    },
+    {
+      "mutation": "wrong_section",
+      "reason": "('missing text', 'А–А')"
+    },
+    {
+      "mutation": "wrong_radius",
+      "reason": "actual address leader"
+    },
+    {
+      "mutation": "wrong_thickness",
+      "reason": "('actual label address', '2')"
+    },
+    {
+      "mutation": "wrong_center",
+      "reason": "('coordinate table', 3, 1, '62')"
+    },
+    {
+      "mutation": "old_caption_overlap",
+      "reason": "('actual label address', 'В–В')"
+    },
+    {
+      "mutation": "old_radius_not_radial",
+      "reason": "actual radial leader line"
+    },
+    {
+      "mutation": "reverse_A",
+      "reason": "('actual directed arrow absent', (52, 205), (0, -1))"
+    },
+    {
+      "mutation": "wrong_designation",
+      "reason": ""
+    },
+    {
+      "mutation": "wrong_revision",
+      "reason": ""
+    },
+    {
+      "mutation": "wrong_release",
+      "reason": ""
+    }
+  ],
+  "repeat_pdf_byte_exact": true,
+  "step_sha256": "08f7368ad9cf34c9a47d13cf832d35fc3e171a4c25e96a8337aa2cfa0cf276b4",
+  "pdf_sha256": "8bdd8c8702d325a37ed021fca0622f3ebcd7c9d7a948ea01adc7ab0dfac8f6be",
+  "requirements_sha256": "ba4b251fb92795dbd9de3b36d35d55b75a230ccd30261112d108ed9251726069",
+  "manufacturing_release_allowed": false
+}

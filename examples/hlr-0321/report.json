@@ -1,0 +1,899 @@
+{
+  "status": "passed",
+  "model": {
+    "native_nodes": 7,
+    "actual_leaf_occurrences": 5,
+    "unique_leaf_definitions": 3,
+    "unique_assembly_definitions": 2,
+    "local_usages": 6,
+    "actual_shared_definition": "0:1:1:3",
+    "native_names": [
+      "P1_RAISED",
+      "P2_BASE",
+      "P3_SUPPORT_1",
+      "P3_SUPPORT_2",
+      "S1_SUPPORT_3",
+      "S2_CONNECTOR",
+      "SPURV_0321"
+    ],
+    "physical_geometry_probes": 806,
+    "pairwise_tests": 10,
+    "max_overlap_mm3": 0,
+    "nominal_contact_pairs": [
+      [
+        "P2_BASE",
+        "P3_SUPPORT_1"
+      ],
+      [
+        "P2_BASE",
+        "P3_SUPPORT_2"
+      ],
+      [
+        "P1_RAISED/S2_CONNECTOR",
+        "P2_BASE"
+      ],
+      [
+        "P1_RAISED/S1_SUPPORT_3",
+        "P1_RAISED/S2_CONNECTOR"
+      ]
+    ],
+    "leaf_bounds": {
+      "P2_BASE": [
+        0,
+        0,
+        0,
+        140,
+        80,
+        12
+      ],
+      "P3_SUPPORT_1": [
+        10,
+        10,
+        12,
+        40,
+        30,
+        18
+      ],
+      "P3_SUPPORT_2": [
+        63,
+        10,
+        12,
+        93,
+        30,
+        18
+      ],
+      "P1_RAISED/S1_SUPPORT_3": [
+        100,
+        43,
+        28,
+        120,
+        73,
+        34
+      ],
+      "P1_RAISED/S2_CONNECTOR": [
+        94,
+        38,
+        12,
+        126,
+        78,
+        28
+      ]
+    },
+    "base_volume_mm3": 130931.68171043687,
+    "support_volume_mm3": 3223.0088815692247,
+    "connector_volume_mm3": 15690.690350851266,
+    "functional_claim": false,
+    "native_inventory": {
+      "schema_version": 1,
+      "status": "observed_inventory",
+      "route": "manual",
+      "release_allowed": false,
+      "specification_authority": "unknown_not_provided",
+      "source_observation": {
+        "schema_marker": "'AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }'",
+        "local_usage_entity_count": 6,
+        "usage_labels_observed": 6,
+        "usage_label_parse_complete": true,
+        "external_reference_markers": []
+      },
+      "hierarchy_status": "xcaf_tree_observed_not_source_equivalence",
+      "source_name_status": "matching_name_multiset_only_not_address_verified",
+      "material_status": "unknown_not_extracted",
+      "warnings": [],
+      "root_count": 1,
+      "roots": [
+        {
+          "label": "0:1:1:1",
+          "root_shape_solids": 5,
+          "root_shape_volume_mm3_observed": 156291.398706
+        }
+      ],
+      "local_usage_count": 6,
+      "expanded_node_count": 7,
+      "expanded_leaf_occurrence_count": 5,
+      "unique_leaf_definition_count": 3,
+      "unique_assembly_definition_count": 2,
+      "expanded_leaf_solid_count": 5,
+      "root_solid_count": 5,
+      "definitions": [
+        {
+          "definition_label": "0:1:1:1",
+          "kind": "assembly",
+          "observed_name": "SPURV_0321",
+          "shape_solids": 5,
+          "direct_component_labels": [
+            "0:1:1:1:1",
+            "0:1:1:1:2",
+            "0:1:1:1:3",
+            "0:1:1:1:4"
+          ],
+          "material": null,
+          "material_status": "unknown_not_extracted",
+          "expanded_occurrence_count_including_root": 1,
+          "expanded_leaf_occurrence_count": 0,
+          "direct_child_definition_counts": {
+            "0:1:1:2": 1,
+            "0:1:1:3": 2,
+            "0:1:1:4": 1
+          }
+        },
+        {
+          "definition_label": "0:1:1:2",
+          "kind": "leaf",
+          "observed_name": "P2_BASE",
+          "shape_solids": 1,
+          "direct_component_labels": [],
+          "material": null,
+          "material_status": "unknown_not_extracted",
+          "shape_valid": true,
+          "expanded_occurrence_count_including_root": 1,
+          "expanded_leaf_occurrence_count": 1,
+          "direct_child_definition_counts": {}
+        },
+        {
+          "definition_label": "0:1:1:3",
+          "kind": "leaf",
+          "observed_name": "P3_SUPPORT_1",
+          "shape_solids": 1,
+          "direct_component_labels": [],
+          "material": null,
+          "material_status": "unknown_not_extracted",
+          "shape_valid": true,
+          "expanded_occurrence_count_including_root": 3,
+          "expanded_leaf_occurrence_count": 3,
+          "direct_child_definition_counts": {}
+        },
+        {
+          "definition_label": "0:1:1:4",
+          "kind": "assembly",
+          "observed_name": "P1_RAISED",
+          "shape_solids": 2,
+          "direct_component_labels": [
+            "0:1:1:4:1",
+            "0:1:1:4:2"
+          ],
+          "material": null,
+          "material_status": "unknown_not_extracted",
+          "expanded_occurrence_count_including_root": 1,
+          "expanded_leaf_occurrence_count": 0,
+          "direct_child_definition_counts": {
+            "0:1:1:3": 1,
+            "0:1:1:5": 1
+          }
+        },
+        {
+          "definition_label": "0:1:1:5",
+          "kind": "leaf",
+          "observed_name": "S2_CONNECTOR",
+          "shape_solids": 1,
+          "direct_component_labels": [],
+          "material": null,
+          "material_status": "unknown_not_extracted",
+          "shape_valid": true,
+          "expanded_occurrence_count_including_root": 1,
+          "expanded_leaf_occurrence_count": 1,
+          "direct_child_definition_counts": {}
+        }
+      ],
+      "occurrences": [
+        {
+          "address_xcaf": [
+            "0:1:1:1"
+          ],
+          "parent_address_xcaf": null,
+          "occurrence_label": "0:1:1:1",
+          "definition_label": "0:1:1:1",
+          "kind": "assembly",
+          "occurrence_name_observed": "SPURV_0321",
+          "definition_name_observed": "SPURV_0321",
+          "name_status": "observed_xcaf_not_verified_source",
+          "local_matrix_mm": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "world_matrix_mm": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "material": null,
+          "material_status": "unknown_not_extracted"
+        },
+        {
+          "address_xcaf": [
+            "0:1:1:1",
+            "0:1:1:1:1"
+          ],
+          "parent_address_xcaf": [
+            "0:1:1:1"
+          ],
+          "occurrence_label": "0:1:1:1:1",
+          "definition_label": "0:1:1:2",
+          "kind": "leaf",
+          "occurrence_name_observed": "P2_BASE",
+          "definition_name_observed": "P2_BASE",
+          "name_status": "observed_xcaf_not_verified_source",
+          "local_matrix_mm": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "world_matrix_mm": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "material": null,
+          "material_status": "unknown_not_extracted"
+        },
+        {
+          "address_xcaf": [
+            "0:1:1:1",
+            "0:1:1:1:2"
+          ],
+          "parent_address_xcaf": [
+            "0:1:1:1"
+          ],
+          "occurrence_label": "0:1:1:1:2",
+          "definition_label": "0:1:1:3",
+          "kind": "leaf",
+          "occurrence_name_observed": "P3_SUPPORT_1",
+          "definition_name_observed": "P3_SUPPORT_1",
+          "name_status": "observed_xcaf_not_verified_source",
+          "local_matrix_mm": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              25.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              20.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              12.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "world_matrix_mm": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              25.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              20.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              12.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "material": null,
+          "material_status": "unknown_not_extracted"
+        },
+        {
+          "address_xcaf": [
+            "0:1:1:1",
+            "0:1:1:1:3"
+          ],
+          "parent_address_xcaf": [
+            "0:1:1:1"
+          ],
+          "occurrence_label": "0:1:1:1:3",
+          "definition_label": "0:1:1:3",
+          "kind": "leaf",
+          "occurrence_name_observed": "P3_SUPPORT_2",
+          "definition_name_observed": "P3_SUPPORT_1",
+          "name_status": "observed_xcaf_not_verified_source",
+          "local_matrix_mm": [
+            [
+              -1.0,
+              -0.0,
+              0.0,
+              78.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0,
+              20.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              12.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "world_matrix_mm": [
+            [
+              -1.0,
+              -0.0,
+              0.0,
+              78.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0,
+              20.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              12.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "material": null,
+          "material_status": "unknown_not_extracted"
+        },
+        {
+          "address_xcaf": [
+            "0:1:1:1",
+            "0:1:1:1:4"
+          ],
+          "parent_address_xcaf": [
+            "0:1:1:1"
+          ],
+          "occurrence_label": "0:1:1:1:4",
+          "definition_label": "0:1:1:4",
+          "kind": "assembly",
+          "occurrence_name_observed": "P1_RAISED",
+          "definition_name_observed": "P1_RAISED",
+          "name_status": "observed_xcaf_not_verified_source",
+          "local_matrix_mm": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              110.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              58.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              12.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "world_matrix_mm": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              110.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              58.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              12.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "material": null,
+          "material_status": "unknown_not_extracted"
+        },
+        {
+          "address_xcaf": [
+            "0:1:1:1",
+            "0:1:1:1:4",
+            "0:1:1:4:1"
+          ],
+          "parent_address_xcaf": [
+            "0:1:1:1",
+            "0:1:1:1:4"
+          ],
+          "occurrence_label": "0:1:1:4:1",
+          "definition_label": "0:1:1:3",
+          "kind": "leaf",
+          "occurrence_name_observed": "S1_SUPPORT_3",
+          "definition_name_observed": "P3_SUPPORT_1",
+          "name_status": "observed_xcaf_not_verified_source",
+          "local_matrix_mm": [
+            [
+              0.0,
+              -1.0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              16.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "world_matrix_mm": [
+            [
+              0.0,
+              -1.0,
+              0.0,
+              110.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              58.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              28.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "material": null,
+          "material_status": "unknown_not_extracted"
+        },
+        {
+          "address_xcaf": [
+            "0:1:1:1",
+            "0:1:1:1:4",
+            "0:1:1:4:2"
+          ],
+          "parent_address_xcaf": [
+            "0:1:1:1",
+            "0:1:1:1:4"
+          ],
+          "occurrence_label": "0:1:1:4:2",
+          "definition_label": "0:1:1:5",
+          "kind": "leaf",
+          "occurrence_name_observed": "S2_CONNECTOR",
+          "definition_name_observed": "S2_CONNECTOR",
+          "name_status": "observed_xcaf_not_verified_source",
+          "local_matrix_mm": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "world_matrix_mm": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              110.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              58.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              12.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "material": null,
+          "material_status": "unknown_not_extracted"
+        }
+      ],
+      "identity_scope": "XCAF document-local definition label; never part-number authority or cross-file identity"
+    }
+  },
+  "pdf": {
+    "actual_native_segments": [
+      19,
+      843,
+      361,
+      277
+    ],
+    "physical_contour_probe_count": 3905,
+    "actual_dimension_text_count": 38,
+    "actual_hatch_witnesses": {
+      "A:P2_BASE": 20,
+      "A:P3_SUPPORT_1": 20,
+      "A:P3_SUPPORT_2": 20,
+      "B:P2_BASE": 20,
+      "B:P1_RAISED/S1_SUPPORT_3": 20,
+      "B:P1_RAISED/S2_CONNECTOR": 20
+    },
+    "actual_void_white_witnesses": 7,
+    "aux": {
+      "cells": 7,
+      "upper_mm": [
+        302.00017700195303,
+        422.00017700195303
+      ],
+      "lower_mm": [
+        444.00017700195303,
+        589.000177001953
+      ],
+      "gap_mm": 22,
+      "field26_designation": "СПУРВ.0321 СБ",
+      "rotation_deg": 180,
+      "glyph_dark_pixels": [
+        1006,
+        1347,
+        1266,
+        1387,
+        2193,
+        233,
+        1214,
+        1383,
+        1285,
+        1014,
+        1003,
+        1721
+      ]
+    }
+  },
+  "specifications": {
+    "root": {
+      "form2": {
+        "form2_mm": [
+          185,
+          40
+        ],
+        "checked_graphs": [
+          "1",
+          "2",
+          "4",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "graph9": "unknown_blank_blocker",
+        "graph35": "not_inserted_without_authority",
+        "required_segments": 24,
+        "organization_verified": false,
+        "release_allowed": false
+      },
+      "count_rows": 3,
+      "actual_cells": 15,
+      "pdf_sha256": "b79baa0df289895b2589843d12747d88fded8193b603fef545abe7f51ce07d3b",
+      "csv_sha256": "20727729b5d7395d7bdf8292d4bd2e62e7e4201f248fb96d24de60113c0a1760",
+      "field26_absent": true
+    },
+    "A": {
+      "form2": {
+        "form2_mm": [
+          185,
+          40
+        ],
+        "checked_graphs": [
+          "1",
+          "2",
+          "4",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "graph9": "unknown_blank_blocker",
+        "graph35": "not_inserted_without_authority",
+        "required_segments": 24,
+        "organization_verified": false,
+        "release_allowed": false
+      },
+      "count_rows": 2,
+      "actual_cells": 10,
+      "pdf_sha256": "0a7029df64a2aef2eb0b93ad6901e3dbc264385c83c48fa8e66ab9ab2025ef7b",
+      "csv_sha256": "49485ec38e578fad9472bf21bd9865e2920985b1722455a40ef3f5e2600d63e0",
+      "field26_absent": true
+    }
+  },
+  "glyph": {
+    "SPURV-0321.pdf": {
+      "dpi": 600,
+      "glyph_source_identity": true,
+      "exact_painting_paths_and_clips_identity": true,
+      "all_text_runs": 79,
+      "overlap_cases": [],
+      "new_only_cases": [],
+      "total_added_pixels": 0,
+      "manufacturing_release_allowed": false
+    },
+    "specification.pdf": {
+      "dpi": 600,
+      "glyph_source_identity": true,
+      "exact_painting_paths_and_clips_identity": true,
+      "all_text_runs": 46,
+      "overlap_cases": [],
+      "new_only_cases": [],
+      "total_added_pixels": 0,
+      "manufacturing_release_allowed": false
+    },
+    "specification-A.pdf": {
+      "dpi": 600,
+      "glyph_source_identity": true,
+      "exact_painting_paths_and_clips_identity": true,
+      "all_text_runs": 36,
+      "overlap_cases": [],
+      "new_only_cases": [],
+      "total_added_pixels": 0,
+      "manufacturing_release_allowed": false
+    }
+  },
+  "negative_count": 54,
+  "negatives": {
+    "base_length": "('physical leaf bounds', 'P2_BASE')",
+    "base_hole_shift": "('actual cylindrical holes and addresses', 'P2_BASE')",
+    "plate_height": "('physical leaf bounds', 'P3_SUPPORT_1')",
+    "support_hole_shift": "('actual cylindrical holes and addresses', 'P3_SUPPORT_1')",
+    "connector_height": "('physical leaf bounds', 'P1_RAISED/S2_CONNECTOR')",
+    "connector_hole_wrong": "('actual cylindrical holes and addresses', 'P1_RAISED/S2_CONNECTOR')",
+    "missing_nested": "exact nested group addresses",
+    "missing_connector": "exact nested group addresses",
+    "missing_direct": "exact nested group addresses",
+    "split_definition": "native XCAF actual definition count and nested usage",
+    "swap_names": "('native world rotation/translation', 'P3_SUPPORT_1', [[-1.0, -0.0, 0.0, 78.0], [0.0, -1.0, 0.0, 20.0], [0.0, 0.0, 1.0, 12.0], [0, 0, 0, 1]])",
+    "nested_shift": "('native world rotation/translation', 'S1_SUPPORT_3', [[0.0, -1.0, 0.0, 110.0], [1.0, 0.0, 0.0, 58.0], [0.0, 0.0, 1.0, 29.0], [0, 0, 0, 1]])",
+    "nested_rotation": "('native world rotation/translation', 'S1_SUPPORT_3', [[1.0, 0.0, 0.0, 110.0], [0.0, 1.0, 0.0, 58.0], [0.0, 0.0, 1.0, 28.0], [0, 0, 0, 1]])",
+    "direct_shift": "('native world rotation/translation', 'P3_SUPPORT_2', [[-1.0, -0.0, 0.0, 78.6], [0.0, -1.0, 0.0, 20.0], [0.0, 0.0, 1.0, 12.0], [0, 0, 0, 1]])",
+    "direct_rotation": "('native world rotation/translation', 'P3_SUPPORT_2', [[1.0, 0.0, 0.0, 78.0], [0.0, 1.0, 0.0, 20.0], [0.0, 0.0, 1.0, 12.0], [0, 0, 0, 1]])",
+    "flatten_sub": "exact nested group addresses",
+    "group_shift": "('native world rotation/translation', 'P1_RAISED', [[1.0, 0.0, 0.0, 110.0], [0.0, 1.0, 0.0, 58.7], [0.0, 0.0, 1.0, 12.0], [0, 0, 0, 1]])",
+    "base_unhatched_A": "('actual hatch material and orientation', 'A', 'P2_BASE', (np.float64(2.0), 20, np.float64(1.5)))",
+    "support_unhatched_A": "('actual hatch material and orientation', 'A', 'P3_SUPPORT_1', (np.float64(10.799999999999997), 20, np.float64(14.699999999999989)))",
+    "support_unhatched_B": "('actual hatch material and orientation', 'B', 'P1_RAISED/S1_SUPPORT_3', (110, np.float64(43.599999999999994), np.float64(29.400000000000006)))",
+    "section_only_A": "('native actual projected contour', (568.0, 121.0), (567.609756097561, 121.0))",
+    "section_only_B": "('native actual projected contour', (530.0, 315.0), (529.609756097561, 315.0))",
+    "wrong_length": "('addressed text', '140*', (200, 407.499))",
+    "wrong_height": "('addressed text', '34*', (357.298, 96))",
+    "reverse_A": "actual A cut trace",
+    "reverse_B": "actual B cut trace",
+    "missing_A": "actual A cut trace",
+    "missing_B": "actual B cut trace",
+    "wrong_pos1": "('addressed text', '1', (300, 39.212))",
+    "wrong_pos3": "('addressed text', '3', (456, 89.212))",
+    "swap_address": "('addressed text', '3.1', (86.0, 463.099))",
+    "wrong_elev": "('addressed text', '28', (234.0, 485.099))",
+    "wrong_rot": "('addressed text', '180°', (284.0, 474.099))",
+    "wrong_note": "('addressed text', '3. Все три плиты одной конструкции;', (652, 471))",
+    "root_missing_row": "('spec local row', 'root', 2, '2')",
+    "root_wrong_quantity": "('spec local row', 'root', 3, '2')",
+    "root_wrong_child_designation": "('spec local row', 'root', 2, 'СПУРВ.0321.001')",
+    "root_flatten_children": "no flattened/invented row",
+    "root_spec_field26": "spec no graph26",
+    "A_missing_row": "('spec local row', 'A', 2, '2')",
+    "A_wrong_quantity": "('spec local row', 'A', 1, '1')",
+    "A_wrong_child_designation": "('spec local row', 'A', 2, 'СПУРВ.0321.101')",
+    "A_flatten_children": "no flattened/invented row",
+    "A_spec_field26": "spec no graph26",
+    "masked_assembly_field26": "field26 actual ink",
+    "masked_contour": "('physical visible contour', (60.0, 385.0), (60.0, 225.0))",
+    "masked_root_quantity": "spec actual row ink",
+    "masked_child_quantity": "spec actual row ink",
+    "csv_occurrence_duplicate": "exact parent/local occurrence CSV, no flatten or swapped addresses",
+    "expanded_double_count": "separate expanded demand exactly counts three shared plates, not direct+BOM twice",
+    "authority_support_qty": "raw authority SHA mismatch: manual review",
+    "authority_orientation": "raw authority SHA mismatch: manual review",
+    "authority_material": "raw authority SHA mismatch: manual review",
+    "authority_release": "raw authority SHA mismatch: manual review"
+  },
+  "exact_replay": true,
+  "pdf_replay_exact": true,
+  "step_sha256": "007d7cf8c2b6fab49430c7055a55c4b9439e248f30cedc0b7c0a176b1820d848",
+  "pdf_sha256": "66c85697900e21fed33b9c71a05dc3d0a2676ff84d630f1380caa634e9ec0a91",
+  "requirements_sha256": "9840b2246f173c9a22f3d60125ef171645dd8e0df22f979bca5d97e8208c7aeb",
+  "manufacturing_release_allowed": false,
+  "linked_sha256": {
+    "specification.pdf": "b79baa0df289895b2589843d12747d88fded8193b603fef545abe7f51ce07d3b",
+    "specification.csv": "20727729b5d7395d7bdf8292d4bd2e62e7e4201f248fb96d24de60113c0a1760",
+    "specification-A.pdf": "0a7029df64a2aef2eb0b93ad6901e3dbc264385c83c48fa8e66ab9ab2025ef7b",
+    "specification-A.csv": "49485ec38e578fad9472bf21bd9865e2920985b1722455a40ef3f5e2600d63e0",
+    "occurrences.csv": "4d6702a55efc5243eeee6efef8ccca7f33cd26bedbaed4cd4e508050b077b769",
+    "expanded.csv": "86fc36caf3d8078c6cac851b3ee95e7ed95360e550471ab5762a9bc24a3e1a15"
+  }
+}

@@ -1,0 +1,735 @@
+{
+  "schema": "selected_physical_addresses_edu_v1",
+  "designation": "СПУРВ.0325",
+  "pdf_sha256": "c11a27992c38524bd79f26a212746e79446a8897ee18d8e2f08c00cfa1faa7a8",
+  "step_sha256": "dc4db4aca4aa7dca9b009cb4c74733f892e4ec07056416d9a81084db0d2e9ca7",
+  "requirements_sha256": "3ed226e91ea3e3560e6c80f69396fd9e685669c68e7b95ff3e4fa0e364ce604a",
+  "coordinates": "paper_mm_top_left",
+  "selected_dimension_addresses": [
+    {
+      "id": "length",
+      "nominal_mm": 50.0,
+      "tolerance": null,
+      "arrow_tips_mm": [
+        [
+          45,
+          50
+        ],
+        [
+          45,
+          150
+        ]
+      ],
+      "authority_json_address": "/outer/length_mm",
+      "text": "50",
+      "bbox_mm": [
+        39.92488,
+        97.88505,
+        44.6719,
+        102.11757
+      ],
+      "glyph_origins_mm": [
+        [
+          43.2,
+          102.11757
+        ],
+        [
+          43.2,
+          99.93869
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "lower_axial_station",
+      "nominal_mm": 22.0,
+      "tolerance": null,
+      "arrow_tips_mm": [
+        [
+          477,
+          106
+        ],
+        [
+          477,
+          150
+        ]
+      ],
+      "authority_json_address": "/lower/z_mm/1",
+      "text": "22",
+      "bbox_mm": [
+        471.92503,
+        125.94942,
+        476.67202,
+        130.04917
+      ],
+      "glyph_origins_mm": [
+        [
+          475.20015,
+          130.04916
+        ],
+        [
+          475.20015,
+          127.99845
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "outer_diameter",
+      "nominal_mm": 70.0,
+      "tolerance": null,
+      "arrow_tips_mm": [
+        [
+          555,
+          30
+        ],
+        [
+          555,
+          170
+        ]
+      ],
+      "authority_json_address": "/outer/diameter_mm",
+      "text": "⌀70",
+      "bbox_mm": [
+        549.92487,
+        96.45518,
+        554.67191,
+        103.54536
+      ],
+      "glyph_origins_mm": [
+        [
+          553.2,
+          103.54538
+        ],
+        [
+          553.2,
+          100.60697
+        ],
+        [
+          553.2,
+          98.50879
+        ]
+      ],
+      "orientation": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "outer_flat",
+      "nominal_mm": 32.0,
+      "tolerance": null,
+      "arrow_tips_mm": [
+        [
+          665,
+          188
+        ],
+        [
+          729,
+          188
+        ]
+      ],
+      "authority_json_address": "/outer/flat_x_mm",
+      "text": "32",
+      "bbox_mm": [
+        694.92085,
+        183.12491,
+        699.07757,
+        187.87193
+      ],
+      "glyph_origins_mm": [
+        [
+          694.92085,
+          186.40003
+        ],
+        [
+          697.02856,
+          186.40003
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "convex_center_distance",
+      "nominal_mm": 15.0,
+      "tolerance": null,
+      "arrow_tips_mm": [
+        [
+          200,
+          412
+        ],
+        [
+          230,
+          412
+        ]
+      ],
+      "authority_json_address": "/void_profile/convex_center_distance_mm",
+      "text": "15",
+      "bbox_mm": [
+        213.16076,
+        407.12506,
+        216.8372,
+        411.87206
+      ],
+      "glyph_origins_mm": [
+        [
+          213.16076,
+          410.40019
+        ],
+        [
+          214.65606,
+          410.40019
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "upper_flat",
+      "nominal_mm": 21.0,
+      "tolerance": null,
+      "arrow_tips_mm": [
+        [
+          490,
+          412
+        ],
+        [
+          532,
+          412
+        ]
+      ],
+      "authority_json_address": "/upper/flat_x_mm",
+      "text": "21",
+      "bbox_mm": [
+        509.22684,
+        407.12506,
+        512.77495,
+        411.87206
+      ],
+      "glyph_origins_mm": [
+        [
+          509.22684,
+          410.40019
+        ],
+        [
+          511.27758,
+          410.40019
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "convex_radius",
+      "nominal_mm": 8.0,
+      "tolerance": null,
+      "arrow_tips_mm": [
+        [
+          243.85640646055103,
+          312.0
+        ]
+      ],
+      "leader_mm": [
+        [
+          243.85640646055103,
+          312.0
+        ],
+        [
+          217.87564434701787,
+          327.0
+        ],
+        [
+          204,
+          327.0
+        ]
+      ],
+      "authority_json_address": "/void_profile/convex_radius_mm",
+      "text": "R8",
+      "bbox_mm": [
+        208.5678,
+        322.22503,
+        213.308,
+        326.97205
+      ],
+      "glyph_origins_mm": [
+        [
+          208.5678,
+          325.50016
+        ],
+        [
+          211.04575,
+          325.50016
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "concave_radius",
+      "nominal_mm": 10.0,
+      "tolerance": null,
+      "arrow_tips_mm": [
+        [
+          177.40063648693456,
+          310.0
+        ]
+      ],
+      "leader_mm": [
+        [
+          177.40063648693456,
+          310.0
+        ],
+        [
+          186.63824079396858,
+          304.6666666666667
+        ],
+        [
+          198.5,
+          304.6666666666667
+        ]
+      ],
+      "authority_json_address": "/void_profile/concave_radius_mm",
+      "text": "R10",
+      "bbox_mm": [
+        189.55473,
+        299.89173,
+        195.58162,
+        304.63875
+      ],
+      "glyph_origins_mm": [
+        [
+          189.55473,
+          303.16685
+        ],
+        [
+          192.03268,
+          303.16685
+        ],
+        [
+          193.52798,
+          303.16685
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    }
+  ],
+  "selected_construction_table_cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "role": "header_or_index",
+      "text": "Пояс",
+      "bbox_mm": [
+        647.1338,
+        255.32505,
+        654.86868,
+        260.07207
+      ],
+      "glyph_origins_mm": [
+        [
+          647.1338,
+          258.60017
+        ],
+        [
+          649.78738,
+          258.60017
+        ],
+        [
+          651.59602,
+          258.60017
+        ],
+        [
+          653.46636,
+          258.60017
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "role": "header_or_index",
+      "text": "Дуги R8",
+      "bbox_mm": [
+        698.81609,
+        255.32505,
+        714.18487,
+        260.07207
+      ],
+      "glyph_origins_mm": [
+        [
+          698.81609,
+          258.60017
+        ],
+        [
+          701.53138,
+          258.60017
+        ],
+        [
+          703.17861,
+          258.60017
+        ],
+        [
+          705.02045,
+          258.60017
+        ],
+        [
+          707.5696,
+          258.60017
+        ],
+        [
+          709.44468,
+          258.60017
+        ],
+        [
+          711.92261,
+          258.60017
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "role": "header_or_index",
+      "text": "Дуги R10",
+      "bbox_mm": [
+        747.17171,
+        255.32505,
+        763.82719,
+        260.07207
+      ],
+      "glyph_origins_mm": [
+        [
+          747.17171,
+          258.60017
+        ],
+        [
+          749.88704,
+          258.60017
+        ],
+        [
+          751.53423,
+          258.60017
+        ],
+        [
+          753.37606,
+          258.60017
+        ],
+        [
+          755.92518,
+          258.60017
+        ],
+        [
+          757.80026,
+          258.60017
+        ],
+        [
+          760.27823,
+          258.60017
+        ],
+        [
+          761.77357,
+          258.60017
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "role": "header_or_index",
+      "text": "Лыска",
+      "bbox_mm": [
+        801.10399,
+        255.32505,
+        811.89558,
+        260.07207
+      ],
+      "glyph_origins_mm": [
+        [
+          801.10399,
+          258.60017
+        ],
+        [
+          803.84301,
+          258.60017
+        ],
+        [
+          806.55353,
+          258.60017
+        ],
+        [
+          807.95387,
+          258.60017
+        ],
+        [
+          809.89062,
+          258.60017
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "role": "header_or_index",
+      "text": "Нижний",
+      "bbox_mm": [
+        643.57816,
+        265.32506,
+        658.42445,
+        270.07208
+      ],
+      "glyph_origins_mm": [
+        [
+          643.57816,
+          268.60019
+        ],
+        [
+          646.23174,
+          268.60019
+        ],
+        [
+          648.7809,
+          268.60019
+        ],
+        [
+          651.11168,
+          268.60019
+        ],
+        [
+          653.30478,
+          268.60019
+        ],
+        [
+          655.85394,
+          268.60019
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "role": "descriptive_actual_contour_count_not_dimension",
+      "text": "3",
+      "bbox_mm": [
+        705.44548,
+        265.32506,
+        707.55474,
+        270.07208
+      ],
+      "glyph_origins_mm": [
+        [
+          705.44548,
+          268.60019
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "role": "descriptive_actual_contour_count_not_dimension",
+      "text": "3",
+      "bbox_mm": [
+        754.44525,
+        265.32506,
+        756.55451,
+        270.07208
+      ],
+      "glyph_origins_mm": [
+        [
+          754.44525,
+          268.60019
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "role": "descriptive_actual_contour_count_not_dimension",
+      "text": "Нет",
+      "bbox_mm": [
+        803.26759,
+        265.32506,
+        809.73352,
+        270.07208
+      ],
+      "glyph_origins_mm": [
+        [
+          803.26759,
+          268.60019
+        ],
+        [
+          805.92118,
+          268.60019
+        ],
+        [
+          807.77722,
+          268.60019
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "role": "header_or_index",
+      "text": "Верхний",
+      "bbox_mm": [
+        643.36719,
+        275.32508,
+        658.63124,
+        280.0721
+      ],
+      "glyph_origins_mm": [
+        [
+          643.36719,
+          278.6002
+        ],
+        [
+          645.87363,
+          278.6002
+        ],
+        [
+          647.72971,
+          278.6002
+        ],
+        [
+          649.71396,
+          278.6002
+        ],
+        [
+          651.31847,
+          278.6002
+        ],
+        [
+          653.51157,
+          278.6002
+        ],
+        [
+          656.06073,
+          278.6002
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "role": "descriptive_actual_contour_count_not_dimension",
+      "text": "4",
+      "bbox_mm": [
+        705.37107,
+        275.32508,
+        707.62868,
+        280.0721
+      ],
+      "glyph_origins_mm": [
+        [
+          705.37107,
+          278.6002
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "role": "descriptive_actual_contour_count_not_dimension",
+      "text": "3",
+      "bbox_mm": [
+        754.44525,
+        275.32508,
+        756.55451,
+        280.0721
+      ],
+      "glyph_origins_mm": [
+        [
+          754.44525,
+          278.6002
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "role": "descriptive_actual_contour_count_not_dimension",
+      "text": "1",
+      "bbox_mm": [
+        805.75151,
+        275.32508,
+        807.24883,
+        280.0721
+      ],
+      "glyph_origins_mm": [
+        [
+          805.75151,
+          278.6002
+        ]
+      ],
+      "orientation": [
+        1.0,
+        0.0
+      ]
+    }
+  ],
+  "scope_limit": "selected physical size spans and educational descriptive count table only; not complete dimension detector, not OCR training-ready; no tolerance inference",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false
+}

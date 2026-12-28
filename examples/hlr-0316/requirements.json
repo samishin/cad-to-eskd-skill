@@ -1,0 +1,17 @@
+{
+ "designation":"СПУРВ.0316","revision":"01","name":"Плита с буртами",
+ "profile":"civil_asymmetric_pocketed_step_plate_opposite_lips_partial_through_finger",
+ "source":"Собственная гражданская учебная геометрия одной детали. Назначение, материал, рабочие требования и технология не заданы.",
+ "base_envelope_mm":[120,80,18],
+ "pockets":[
+  {"address":"К1","x":[12,52],"y":[12,52],"floor_z":7,"corner_radius":4},
+  {"address":"К2","x":[68,108],"y":[28,68],"floor_z":10,"corner_radius":6}
+ ],
+ "lips":[
+  {"address":"П1","x":[14,50],"y":[0,10],"top_z":30},
+  {"address":"П2","x":[72,108],"y":[70,80],"top_z":25}
+ ],
+ "channel":{"address":"К3","axis":"Y","center_x":31,"center_z":19,"width":6,"height":10,"corner_radius":1,"through_lip":"П1","communicates_only":"К1","does_not_touch":"П2","cutter_end_not_physical_dimension":true},
+ "sections":[{"designation":"А","axis":"Y","coordinate":5,"observer":-1},{"designation":"Б","axis":"X","coordinate":30,"observer":-1},{"designation":"В","axis":"X","coordinate":88,"observer":-1}],
+ "material":null,"fits":null,"tolerances":null,"roughness":null,"technology":null,"manufacturing_release_allowed":false
+}

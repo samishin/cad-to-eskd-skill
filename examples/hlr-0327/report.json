@@ -1,0 +1,306 @@
+{
+  "cad": {
+    "solid_volume_mm3": 143333.3333333238,
+    "integrated_volume_mm3": 143333.33333333334,
+    "integrated_intervals_mm3": [
+      61691.66666666667,
+      81641.66666666667
+    ],
+    "plane_equations_and_areas": [
+      [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        1087.9999999999998
+      ],
+      [
+        [
+          0.05989229072793675,
+          -0.0,
+          -0.9982048454657793,
+          -27.949735673041975
+        ],
+        3706.6540167648345
+      ],
+      [
+        [
+          0.11241988546402652,
+          -0.7026242841491658,
+          -0.7026242841491658,
+          -42.15745704894573
+        ],
+        1565.5593249700225
+      ],
+      [
+        [
+          0.1191452206179969,
+          -0.9928768384869743,
+          -0.0,
+          -39.7150735394896
+        ],
+        1057.5329782092037
+      ],
+      [
+        [
+          0.0,
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        4799.9999999978
+      ],
+      [
+        [
+          -0.0,
+          1.0,
+          0.0,
+          -0.0
+        ],
+        3099.99999999995
+      ],
+      [
+        [
+          1.0,
+          0.0,
+          0.0,
+          50.0
+        ],
+        79.99999999999999
+      ],
+      [
+        [
+          1.0,
+          0.0,
+          0.0,
+          100.0
+        ],
+        1806.0
+      ],
+      [
+        [
+          0.1191452206179969,
+          -0.9928768384869743,
+          -0.0,
+          -43.68658089345992
+        ],
+        956.8155517130903
+      ]
+    ],
+    "step_area_mm2": 79.99999999999999,
+    "material_void_probes": 318,
+    "actual_removed_sections": [
+      {
+        "x_mm": 20,
+        "vertices_yz_mm": [
+          [
+            0.0,
+            29.199999999999957
+          ],
+          [
+            33.999999999997584,
+            29.199999999999957
+          ],
+          [
+            42.40000000000019,
+            20.799999999998374
+          ],
+          [
+            42.40000000000185,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "area_mm2": 1202.8000000000034
+      },
+      {
+        "x_mm": 45,
+        "vertices_yz_mm": [
+          [
+            0.0,
+            30.699999999999704
+          ],
+          [
+            36.49999999999834,
+            30.699999999999704
+          ],
+          [
+            45.40000000000417,
+            21.800000000000082
+          ],
+          [
+            45.399999999990776,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "area_mm2": 1354.1749999999442
+      },
+      {
+        "x_mm": 80,
+        "vertices_yz_mm": [
+          [
+            0.0,
+            32.79999999999936
+          ],
+          [
+            39.999999999999396,
+            32.79999999999936
+          ],
+          [
+            53.60000000000747,
+            19.20000000000475
+          ],
+          [
+            53.599999999997834,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "area_mm2": 1665.6000000000997
+      }
+    ],
+    "actual_longitudinal_section": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        40.0
+      ],
+      [
+        50.000000000001386,
+        45.999999999988724
+      ],
+      [
+        50.0,
+        50.0
+      ],
+      [
+        100.00000000000135,
+        55.99999999998913
+      ],
+      [
+        100.0,
+        0.0
+      ]
+    ],
+    "actual_longitudinal_area_mm2": 4799.999999999473
+  },
+  "pdf": {
+    "actual_HLR_and_section_segments": 34,
+    "actual_hatch_clips": 4,
+    "actual_removed_sections": 3,
+    "actual_full_cuts": 1,
+    "actual_dimension_lines": 5,
+    "actual_table_cells": 16
+  },
+  "negative_count": 22,
+  "negatives": [
+    {
+      "mutation": "W_slope",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "H_slope",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "S_slope",
+      "reason": "('independent integrated volume', 142033.33333331943, 143333.33333333334)"
+    },
+    {
+      "mutation": "step_height",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "no_step",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "H_jump",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "S_jump",
+      "reason": "('independent integrated volume', 143664.58333331955, 143333.33333333334)"
+    },
+    {
+      "mutation": "step_station",
+      "reason": "('independent integrated volume', 143173.01333332423, 143333.33333333334)"
+    },
+    {
+      "mutation": "length",
+      "reason": "bounds"
+    },
+    {
+      "mutation": "symmetry",
+      "reason": "('missing true plane', (0.11914522061843064, -0.9928768384869221, -0.0, -39.71507353947688))"
+    },
+    {
+      "mutation": "mirror_x",
+      "reason": "('missing true plane', (0.11914522061843064, -0.9928768384869221, -0.0, -39.71507353947688))"
+    },
+    {
+      "mutation": "wrong_sign",
+      "reason": "('missing true plane', (0.11914522061843064, -0.9928768384869221, -0.0, -39.71507353947688))"
+    },
+    {
+      "mutation": "no_hatch",
+      "reason": "actual hatch clipping"
+    },
+    {
+      "mutation": "wrong_station",
+      "reason": "('actual CAD projection or intersection missing', (450.0, 71.60000000000008), (517.9999999999952, 71.60000000000008))"
+    },
+    {
+      "mutation": "wrong_label",
+      "reason": "('actual label address', 'А–А')"
+    },
+    {
+      "mutation": "wrong_length",
+      "reason": "('actual label address', '100')"
+    },
+    {
+      "mutation": "wrong_step_table",
+      "reason": "('coordinate table', 3, 1, '50')"
+    },
+    {
+      "mutation": "reverse_A",
+      "reason": "actual section direction"
+    },
+    {
+      "mutation": "old_step_address",
+      "reason": "actual dimension line"
+    },
+    {
+      "mutation": "wrong_designation",
+      "reason": ""
+    },
+    {
+      "mutation": "wrong_revision",
+      "reason": ""
+    },
+    {
+      "mutation": "wrong_release",
+      "reason": ""
+    }
+  ],
+  "repeat_pdf_byte_exact": true,
+  "step_sha256": "30e1cd9e3f61ee561e17c62ed73ec75ff49aefcb0de412e461b221fc3a5daa4e",
+  "pdf_sha256": "8057a7f555e7ef111de5e4b3955eff91d6dcfc32f339e2d6f508d146615535f0",
+  "requirements_sha256": "c3a3b12efcba7c4628a6f9d7dddfc38ee60f391e1b4b08248bfb17b5a02133af",
+  "manufacturing_release_allowed": false
+}

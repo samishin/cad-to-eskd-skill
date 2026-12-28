@@ -1,6 +1,6 @@
 {
   "step_sha256": "84600bc839df1f731ebac725fa351e3d0efcf738a782562047daccd5185e0266",
-  "pdf_sha256": "07d6287cc24ad6873ac749a5b8e917d942f46bf959ee7340f746ea007b8b7707",
+  "pdf_sha256": "260003a84252a3161ccfde7339827795abba5d808659d1265656bb681b4c4dd3",
   "sheet_mm": [
     594,
     420
@@ -18,13 +18,13 @@
       ],
       "combination_evidence": {
         "step_sha256": "84600bc839df1f731ebac725fa351e3d0efcf738a782562047daccd5185e0266",
-        "pdf_sha256": "07d6287cc24ad6873ac749a5b8e917d942f46bf959ee7340f746ea007b8b7707",
+        "pdf_sha256": "260003a84252a3161ccfde7339827795abba5d808659d1265656bb681b4c4dd3",
         "status": "pass",
         "view_symmetric": true,
         "cut_symmetric": true,
         "boundary": "symmetry_axis",
         "contour_coincides_with_axis": false,
-        "address": "report.json:geometry.symmetry;pdf.actual_half_axis"
+        "address": "report.json:verified.evidence.geometry.symmetry;verified.evidence.actual_half_axis;view-plan-proof.json:fresh_geometry/fresh_pdf"
       }
     },
     {
@@ -80,38 +80,38 @@
   "witnesses": [
     {
       "step_sha256": "84600bc839df1f731ebac725fa351e3d0efcf738a782562047daccd5185e0266",
-      "pdf_sha256": "07d6287cc24ad6873ac749a5b8e917d942f46bf959ee7340f746ea007b8b7707",
+      "pdf_sha256": "260003a84252a3161ccfde7339827795abba5d808659d1265656bb681b4c4dd3",
       "status": "pass",
       "candidate": "MAIN",
       "target": "outer_steps",
-      "address": "report.json:pdf.vector_raster_samples[0]",
+      "address": "report.json:verified.evidence.vector_raster_samples[0]",
       "witness_type": "visible"
     },
     {
       "step_sha256": "84600bc839df1f731ebac725fa351e3d0efcf738a782562047daccd5185e0266",
-      "pdf_sha256": "07d6287cc24ad6873ac749a5b8e917d942f46bf959ee7340f746ea007b8b7707",
+      "pdf_sha256": "260003a84252a3161ccfde7339827795abba5d808659d1265656bb681b4c4dd3",
       "status": "pass",
       "candidate": "MAIN",
       "target": "counterbore_and_bore",
-      "address": "report.json:pdf.vector_raster_samples[1];geometry.material_void_probes",
+      "address": "report.json:verified.evidence.vector_raster_samples[1];verified.evidence.geometry.material_void_probes",
       "witness_type": "cut"
     },
     {
       "step_sha256": "84600bc839df1f731ebac725fa351e3d0efcf738a782562047daccd5185e0266",
-      "pdf_sha256": "07d6287cc24ad6873ac749a5b8e917d942f46bf959ee7340f746ea007b8b7707",
+      "pdf_sha256": "260003a84252a3161ccfde7339827795abba5d808659d1265656bb681b4c4dd3",
       "status": "pass",
       "candidate": "TOP",
       "target": "concentric_top_circles",
-      "address": "report.json:pdf.vector_raster_samples[2]",
+      "address": "report.json:verified.evidence.vector_raster_samples[2]",
       "witness_type": "visible"
     },
     {
       "step_sha256": "84600bc839df1f731ebac725fa351e3d0efcf738a782562047daccd5185e0266",
-      "pdf_sha256": "07d6287cc24ad6873ac749a5b8e917d942f46bf959ee7340f746ea007b8b7707",
+      "pdf_sha256": "260003a84252a3161ccfde7339827795abba5d808659d1265656bb681b4c4dd3",
       "status": "pass",
       "candidate": "А",
       "target": "bottom_pocket_outline",
-      "address": "report.json:pdf.vector_raster_samples[3];pdf.local_boundary",
+      "address": "report.json:verified.evidence.vector_raster_samples[3];verified.evidence.local_boundary",
       "witness_type": "visible"
     }
   ],
