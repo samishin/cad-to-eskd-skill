@@ -1,0 +1,863 @@
+--- /dev/null
++++ b/scripts/live_cut_terminal.py
+@@ -0,0 +1,148 @@
++"""Constrained live A3 cut roles for flange/pocket/slotted_plate, new policy only.
++Historic static render/check default unchanged. Fig14 long head is adopted cut style,
++not a universal cut-head norm. Authority: actual CAD geometry passed by profile generator;
++independent source formulas here, not renderer-produced coordinates.
++"""
++from pathlib import Path
++import math,hashlib,json,tempfile
++import fitz,numpy as np
++from live_cut_v7_pinned import inspect,U
++from live_cut_geometry import CutTerminal
++from pdf_glyph_collision_screen import key
++def textkey(t):
++ # Embedded subset glyph IDs legitimately differ when selected letter is omitted.
++ # Unicode, glyph boxes, origins, text attributes + whole-page pixel diff remain exact.
++ return key(dict(t,chars=[(c[0],c[2],c[3]) for c in t['chars']]),('seqno','linewidth'))
++def raster_diff_outside(a,b,boxes,dpi):
++ f=dpi/72.;ht=math.ceil(a.rect.height*f);wd=math.ceil(a.rect.width*f);outside=inside=0
++ for y0 in range(0,ht,768):
++  y1=min(ht,y0+768);clip=fitz.Rect(0,y0/f,a.rect.width,y1/f);p=a.get_pixmap(matrix=fitz.Matrix(f,f),clip=clip,colorspace=fitz.csGRAY,alpha=False);q=b.get_pixmap(matrix=fitz.Matrix(f,f),clip=clip,colorspace=fitz.csGRAY,alpha=False);need((p.x,p.y,p.width,p.height)==(q.x,q.y,q.width,q.height),'whole raster alignment');d=np.frombuffer(p.samples_mv,np.uint8).reshape((p.height,p.stride))!=np.frombuffer(q.samples_mv,np.uint8).reshape((q.height,q.stride));rr=np.arange(p.y,p.y+p.height);sel=(rr>=y0)&(rr<y1);d=d[sel];rr=rr[sel];x=(p.x+np.arange(p.width)+.5)/(f*U);y=(rr+.5)/(f*U);roi=np.zeros(d.shape,bool)
++  for z in boxes:roi|=((x>=z[0])&(x<=z[2]))[None,:]&((y>=z[1])&(y<=z[3]))[:,None]
++  outside+=int((d&~roi).sum());inside+=int((d&roi).sum())
++ need(outside==0 and inside>0,('noncut raster locality',dpi,outside,inside));return {'dpi':dpi,'changed_outside':outside,'changed_inside':inside}
++POLICY='source-addressed-cut-terminal-a3-v1'
++HEAD=5.5;ANGLE=17.5;SHAFT=12.;STEM=.25;LABEL_DY=23.
++def need(x,msg):
++ if not x:raise ValueError('LIVE_CUT: '+str(msg))
++def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
++def expected(profile,g):
++ if profile=='flange':
++  r=g['diameters']['outer']/2;xs=(105-r-8,105+r+8);y=106;w=.65;outline=('circle',(105,106),r);shift=0
++ elif profile=='pocket':
++  d=g['dimensions_mm'];xs=(54,61+d['length']+7);y=59+d['width']-d['offset_y']-d['pocket_width']/2;w=.65;outline=('rect',(61,59),(61+d['length'],59+d['width']));shift=0
++ elif profile=='slotted_plate':
++  d=g['dimensions_mm'];sl=[f for f in g['features']if f['kind']=='slot'];need(sl and all(abs(f['y']-sl[0]['y'])<.0001 for f in sl),'source section stations not shared');xs=(38,44+d['length_x']+6);y=56+d['length_y']-sl[0]['y'];w=.62;outline=('rect',(44,56),(44+d['length_x'],56+d['length_y']));shift=1
++ else:raise ValueError('unknown cut profile')
++ roles=[CutTerminal('А:left' if z<0 else 'А:right',(x,y),(z,0),(0,-1),shift,w)for z,x in zip((-1,1),xs)]
++ return roles,outline
++def role_draw(sheet,base,side,width,*,shift=0,look=(0,-1),size=6.9,mutation=None,label_dy=LABEL_DY):
++ z=CutTerminal('А:left'if side<0 else'А:right',base,(side,0),look,shift,width);p=z.paper();q=p['tip'];u=p['outward'];d=p['look']
++ if mutation=='wrong_plane':q=(q[0],q[1]+1);p=dict(p,tip=q,outer=(p['outer'][0],p['outer'][1]+1),inner=(p['inner'][0],p['inner'][1]+1))
++ if mutation=='short':p['inner']=(q[0]-3*u[0],q[1]-3*u[1]);p['outer']=(q[0]+2.5*u[0],q[1]+2.5*u[1])
++ if mutation=='wrong_offset':p['inner']=(q[0]-4.2*u[0],q[1]-4.2*u[1]);p['outer']=(q[0]+4*u[0],q[1]+4*u[1])
++ if mutation=='wrong_role':d=(-d[0],-d[1])
++ sheet.line(p['outer'],p['inner'],width)
++ tail=(q[0]-SHAFT*d[0],q[1]-SHAFT*d[1]);sheet.line(tail,q,STEM)
++ b=(q[0]-HEAD*d[0],q[1]-HEAD*d[1]);half=HEAD*math.tan(math.radians(ANGLE/2));n=(-d[1],d[0]);sheet.poly([q,(b[0]+half*n[0],b[1]+half*n[1]),(b[0]-half*n[0],b[1]-half*n[1])],fill=1)
++ sheet.text(q[0],q[1]+label_dy,'А',size)
++def xy(p):return p.x/U,p.y/U
++def contour_proof(page,outline):
++ paths=page.get_drawings();out=[]
++ if outline[0]=='circle':
++  c,r=outline[1:];rows=[]
++  for i,p in enumerate(paths):
++   if p.get('color')!=(0.,0.,0.)or p.get('dashes')!='[] 0' or abs((p.get('width')or 0)/U-.5)>.004 or len(p['items'])!=4 or any(t[0]!='c'for t in p['items']):continue
++   b=p['rect'];v=(b.x0/U,b.y0/U,b.x1/U,b.y1/U);e=(c[0]-r,c[1]-r,c[0]+r,c[1]+r)
++   if max(abs(x-y)for x,y in zip(v,e))<.035:rows.append((i,v))
++  need(len(rows)==1,'source actual outer circle .50 not unique');out=[{'path':rows[0][0],'bbox_mm':rows[0][1],'width_mm':.5,'support':'closed actual cubic contour, four items'}]
++  return out,(c[0]-r,c[0]+r)
++ a,b=outline[1:];pts=[a,(b[0],a[1]),b,(a[0],b[1])];edges=list(zip(pts,pts[1:]+pts[:1]));hits=[]
++ for i,p in enumerate(paths):
++  if p.get('color')!=(0.,0.,0.)or p.get('dashes')!='[] 0' or abs((p.get('width')or 0)/U-.5)>.004:continue
++  for j,item in enumerate(p['items']):
++   if item[0]=='re':
++    br=item[1];corners=[xy(br.tl),xy(br.tr),xy(br.br),xy(br.bl)];items=list(zip(corners,corners[1:]+corners[:1]))
++   elif item[0]=='l':items=[tuple(map(xy,item[1:]))]
++   else:continue
++   for x,y in items:
++    for n,(q,r)in enumerate(edges):
++     if min(max(math.dist(x,q),math.dist(y,r)),max(math.dist(x,r),math.dist(y,q)))<.035:hits.append((n,i,j))
++ need(sorted(n for n,_,_ in hits)==list(range(4)),'actual four source outline edges .50 not unique');return [{'edge':n,'path':i,'item':j,'width_mm':.5}for n,i,j in hits],(a[0],b[0])
++def rect_crop(page,box,dpi=1200):
++ pix=page.get_pixmap(dpi=dpi,clip=fitz.Rect(*(v*U for v in box)),colorspace=fitz.csGRAY,alpha=False);sc=dpi/25.4
++ X=(pix.x+np.arange(pix.width)+.5)[None,:]/sc;Y=(pix.y+np.arange(pix.height)+.5)[:,None]/sc
++ return X,Y,np.frombuffer(pix.samples_mv,dtype=np.uint8).reshape((pix.height,pix.stride)),pix
++def band(X,Y,a,b,w,extra=0):
++ l=math.dist(a,b);u=((b[0]-a[0])/l,(b[1]-a[1])/l);xx=X-a[0];yy=Y-a[1];t=xx*u[0]+yy*u[1];n=-xx*u[1]+yy*u[0];return(t>=-extra)&(t<=l+extra)&(abs(n)<=w/2+extra)
++def tri(X,Y,v,pad=0):
++ # halfplane distances, positive orientation independent
++ z=[]
++ for a,b in zip(v,v[1:]+v[:1]):
++  l=math.dist(a,b);z.append(((X-a[0])*(b[1]-a[1])-(Y-a[1])*(b[0]-a[0]))/l)
++ return ((z[0]>=-pad)&(z[1]>=-pad)&(z[2]>=-pad))|((z[0]<=pad)&(z[1]<=pad)&(z[2]<=pad))
++def audit(pdf,g,profile,background):
++ """Source role geometry and exact actual vector/physical raster, with independent
++ background generated without selected cut roles. Never general PDF recognition."""
++ roles,outline=expected(profile,g)
++ with fitz.open(pdf)as doc,fitz.open(background)as bg:
++  need(len(doc)==len(bg)==1 and doc[0].rect==bg[0].rect,'one physical page');page=doc[0];back=bg[0]
++  paths=page.get_drawings();bpaths=back.get_drawings();tr=page.get_texttrace();bt=back.get_texttrace();seen=set();labels=set();out=[];boxes=[]
++  main,lim=contour_proof(page,outline)
++  for role in roles:
++   p=role.paper();need(role.check_main_width(.5),'same-view width');t=p['tip'];d=p['look'];u=p['outward'];near=1 if u[0]>0 else -1
++   r,keys=inspect(page,{'id':role.address,'role':'cut','tip_mm':t,'direction':d,'shaft_width_mm':STEM,'tick_width_mm':p['width'],'near_tick_end_sign':near})
++   need(not r['issues'] and len(keys)==3,('physical role',role.address,r['issues']));ii={k[1]for k in keys};need(len(ii)==3 and not seen&ii,'unique physical role paths');seen|=ii
++   for k,v in [('tick_length_mm',8.2),('tick_tip_offset_mm',2.5),('tick_actual_shaft_offset_mm',2.5),('head_mm',HEAD),('angle_deg',ANGLE),('free_shaft_mm',SHAFT-HEAD)]:need(abs(r[k]-v)<(.04 if k=='angle_deg'else .003),('actual role exact',role.address,k,r[k]))
++   a,b=tuple(r['tick_near_endpoint_mm']),tuple(r['tick_far_endpoint_mm']);q=tuple(r['actual_tip_mm']);tail=tuple(r['actual_shaft_far_mm'])
++   clearance=(lim[0]-max(a[0],b[0]))if u[0]<0 else(min(a[0],b[0])-lim[1])
++   need(clearance>p['width']/2+.25+.1,('tick contour clearance',role.address,clearance))
++   matches=[(i,x)for i,x in enumerate(tr)if ''.join(chr(c[0])for c in x['chars'])=='А'and abs((x['bbox'][0]+x['bbox'][2])/2/U-t[0])<.4 and abs(x['chars'][0][2][1]/U-(t[1]+(18. if profile=='slotted_plate' else 19. if profile=='pocket' else LABEL_DY)))<.12]
++   need(len(matches)==1 and matches[0][0]not in labels,('actual cut label address',role.address));li,lt=matches[0];labels.add(li);lb=tuple(v/U for v in lt['bbox'])
++   headidx=next(k[1]for k in keys if k[0]=='head');verts=[]
++   for item in paths[headidx]['items']:
++    for v in item[1:]:
++     x=xy(v)
++     if not any(math.dist(x,y)<.001 for y in verts):verts.append(x)
++   need(len(verts)==3,'triangle vertices')
++   box=(min(a[0],b[0],tail[0],lb[0])-.5,min(a[1],b[1],tail[1],lb[1])-.5,max(a[0],b[0],tail[0],lb[2])+.5,max(a[1],b[1],tail[1],lb[3])+.5)
++   boxes.append(box);X,Y,img,px=rect_crop(page,box);XX,YY,other,bpx=rect_crop(back,box);need((px.x,px.y,px.width,px.height)==(bpx.x,bpx.y,bpx.width,bpx.height),'raster align')
++   # New logical marker envelope vs source background; allow only independently
++   # addressed flange collinear source centerline on inward side.
++   tmask=band(X,Y,a,b,p['width'],.12);smask=band(X,Y,tail,q,STEM,.12);hmask=tri(X,Y,verts,.10);glyphbox=(X>=lb[0])&(X<=lb[2])&(Y>=lb[1])&(Y<=lb[3])
++   allowed=(np.abs(Y-t[1])<=.14)&((X-t[0])*u[0]<0)&tmask if profile=='flange' else np.zeros(img.shape,bool)
++   overlap=int(((other<140)&(tmask|smask|hmask|glyphbox)&~allowed).sum());need(overlap==0,('actual unrelated background ink in cut/label role',role.address,overlap))
++   core=band(X,Y,a,b,p['width']-.16,-.12);need(core.sum()>100 and np.all(img[core]<140),'actual full cut tick core')
++   need(((img<140)&glyphbox).sum()>100,'actual letter glyph visible')
++   out.append({**r,'outward_vector':u,'actual_label_bbox_mm':lb,'actual_label_role':'А','actual_main_width_mm':.5,'contour_clearance_centerline_mm':clearance,'other_background_role_ink_pixels':overlap,'collinear_source_axis_ink_pixels':int(((other<140)&allowed).sum()),'strict_tick_dark_pixels':int(core.sum())})
++  need([key(p,('seqno',))for i,p in enumerate(paths)if i not in seen]==[key(p,('seqno',))for p in bpaths],'non-cut source vector path mismatch')
++  need([textkey(t)for i,t in enumerate(tr)if i not in labels]==[textkey(t)for t in bt],'non-cut source text mismatch')
++  locality=[raster_diff_outside(page,back,boxes,dpi)for dpi in(300,600)]
++ return {'policy':POLICY,'scope':'selected source-derived A3 physical cut roles; adoption of Fig14 style; no universal or production claim','pdf_sha256':sha(pdf),'geometry_canonical_sha256':hashlib.sha256(json.dumps(g,sort_keys=True,ensure_ascii=False,separators=(',',':')).encode()).hexdigest(),'source_step_sha256':g['requirements']['step_sha256'],'source_authority':g['requirements'],'source_main_contour':main,'physical_roles':out,'source_background_sha256':sha(background),'noncut_vector_and_text_replay_exact':True,'noncut_actual_raster_locality':locality,'manufacturing_release_allowed':False,'complete_normative_review':False}
++def source_hashes(profile):
++ names=['live_cut_terminal.py','live_cut_geometry.py','live_cut_v7_pinned.py','assembly_sheet.py','pdf_glyph_collision_screen.py','pdf_early_label_height.py']
++ names+=({'flange':['flange_sheet.py','flange_geometry.py','run_flange.py'],'pocket':['pocket_sheet.py','pocket_geometry.py','pdf_sections.py'],'slotted_plate':['slot_sheet.py','slot_geometry.py']}[profile])
++ return {n:sha(Path(__file__).with_name(n))for n in names}
++def receipt(pdf,g,profile,render):
++ with tempfile.TemporaryDirectory()as td:
++  bg=Path(td)/'background.pdf';render(bg,g,live_terminal=True,live_hidden=True);result=audit(pdf,g,profile,bg)
++ result['source_file_sha256']=source_hashes(profile)
++ return result
++def verify_package(out,profile,files):
++ """Fresh selected physical replay in addition to preexisting package byte checks.
++ A historical package without this policy is not silently claimed current.
++ Geometry authority was measured at authorized draw; verify is not a new CAD inspection.
++ """
++ get=lambda n:json.loads((out/n).read_text());g=get('geometry.json');req=get('requirements.json');stored=get('acceptance.json')
++ need(g.get('requirements')==req and req['step_sha256']==files['source.step'] and stored.get('release_allowed')is False and stored.get('pdf_sha256')==files['drawing.pdf'],'source authority or PDF binding')
++ prior=stored.get('live_cut_terminal');need(isinstance(prior,dict)and prior.get('policy')==POLICY,'legacy cut receipt missing; regenerate current live draft')
++ need(prior.get('source_file_sha256')==source_hashes(profile),'live cut source revision differs; regenerate current draft')
++ if profile=='flange':from flange_sheet import drawing as render,check as check
++ elif profile=='pocket':from pocket_sheet import draw as render,audit as check
++ elif profile=='slotted_plate':from slot_sheet import draw as render,audit as check,check_live_pdf_layout
++ else:raise ValueError('unsupported new live cut profile')
++ with tempfile.TemporaryDirectory()as td:
++  replay=Path(td)/'drawing.pdf';meta=render(replay,g,live_terminal=True);need(replay.read_bytes()==(out/'drawing.pdf').read_bytes(),'exact current source PDF replay differs');fresh=check(out/'drawing.pdf',g,meta,live_terminal=True)
++  if profile=='slotted_plate':
++   check_live_pdf_layout(out/'drawing.pdf',g,meta);fresh['live_layout_scope']=g['live_layout'];fresh['live_layout_text_bounds_checked']=True
++ need(json.loads(json.dumps(fresh,ensure_ascii=False))==stored,'fresh cut physical/source receipt differs')
++ return True
+--- /dev/null
++++ b/scripts/live_cut_geometry.py
+@@ -0,0 +1,31 @@
++"""SOURCE-ONLY proposed explicit cut marker helper; never imported by current SKILL.
++Only paper geometry of already source-addressed terminal. CAD truth/clearance/width/ink independent gates are required.
++"""
++import math
++from dataclasses import dataclass
++@dataclass(frozen=True)
++class CutTerminal:
++    address: str
++    old_tip: tuple
++    outward: tuple
++    look: tuple
++    shift_mm: float=0
++    width_mm: float=.65
++    def _checked(self):
++        if not isinstance(self.address,str) or not self.address: raise ValueError('source address missing')
++        for p in (self.old_tip,self.outward,self.look):
++            if not isinstance(p,tuple) or len(p)!=2 or any(type(x) not in (int,float) or not math.isfinite(x)for x in p):raise ValueError('invalid vector')
++        if abs(math.hypot(*self.outward)-1)>1e-8 or abs(math.hypot(*self.look)-1)>1e-8:raise ValueError('unit direction required')
++        if abs(sum(x*y for x,y in zip(self.outward,self.look)))>1e-8:raise ValueError('look not normal to section')
++        if type(self.shift_mm) not in (int,float)or not math.isfinite(self.shift_mm)or self.shift_mm<0:raise ValueError('shift must remain outward along original cutting line')
++        if type(self.width_mm)not in (int,float)or not math.isfinite(self.width_mm)or self.width_mm<=0:raise ValueError('explicit physical tick width required')
++    def at(self,q,v,k):return tuple(x+k*y for x,y in zip(q,v))
++    def paper(self):
++        self._checked();tip=self.at(self.old_tip,self.outward,self.shift_mm)
++        return {'address':self.address,'tip':tip,'outward':self.outward,'look':self.look,'outer':self.at(tip,self.outward,2.5),'inner':self.at(tip,self.outward,-5.7),'width':self.width_mm}
++    def draw_tick(self,sheet):
++        p=self.paper();sheet.line(p['outer'],p['inner'],p['width']);return p
++    def check_main_width(self,actual_s):
++        self._checked()
++        if type(actual_s)not in (int,float)or not math.isfinite(actual_s)or not .5<=actual_s<=1.4 or not actual_s<=self.width_mm<=1.5*actual_s:raise ValueError('independent same-view physical width review')
++        return True
+--- /dev/null
++++ b/scripts/live_cut_v7_pinned.py
+@@ -0,0 +1,206 @@
++"""Addressed filled sight/cut arrows, paper mm, strict selected physical scope.
++ГОСТ 2.305-2008 §5.8 Fig14 is direct for sight; for cut style its application
++is an explicitly adopted engineering convention, not a quoted numeric cut rule.
++Cut tick positioning §6.5 is direct for cuts. No dimension arrow validation.
++Caller supplies independently authorized target manifest SHA; not CAD recognition.
++"""
++from pathlib import Path
++import math,hashlib,json
++import fitz
++U=72/25.4
++EPS=.035
++SCOPE='selected-filled-sight-and-cut-arrows-v1'
++CONVENTION='cut-adopts-fig14-geometry'
++def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
++def need(x,msg):
++ if not x:raise ValueError(msg)
++def vec(p):return isinstance(p,list) and len(p)==2 and all(type(x) in (float,int) and math.isfinite(x) for x in p)
++def near(a,b):return math.dist(a,b)<EPS
++def unit(v):
++ n=math.hypot(*v);need(.999<=n<=1.001,'direction must be unit');return tuple(x/n for x in v)
++def xy(p):return p.x/U,p.y/U
++def dot(a,b):return sum(x*y for x,y in zip(a,b))
++def sub(a,b):return tuple(x-y for x,y in zip(a,b))
++def add(a,b,k=1):return tuple(x+k*y for x,y in zip(a,b))
++def black_fill(d):return d.get('fill')==(0.,0.,0.) and d.get('fill_opacity',1)==1
++def black_line(d):return d.get('color')==(0.,0.,0.) and d.get('stroke_opacity',1)==1 and d.get('dashes') in (None,'[] 0')
++def vertices(d):
++ if len(d['items']) not in (2,3) or any(t[0]!='l' for t in d['items']):return []
++ v=[]
++ for t in d['items']:
++  for p in t[1:]:
++   x=xy(p)
++   if not any(math.dist(x,y)<.005 for y in v):v.append(x)
++ return v if len(v)==3 else []
++
++def raster(page,points,inside,band,margin=.1):
++ # Render targeted ROI at 720 dpi. Exclude eroded edges at .06mm so anti-alias
++ # and sub-pixel geometry are not confused with visible ink. Tiny masks within
++ # excluded boundaries are unknown; this is not complete vector paint analysis.
++ factor=10; x0=min(x for x,y in points)-margin;y0=min(y for x,y in points)-margin;x1=max(x for x,y in points)+margin;y1=max(y for x,y in points)+margin
++ pix=page.get_pixmap(matrix=fitz.Matrix(factor,factor),clip=fitz.Rect(x0*U,y0*U,x1*U,y1*U),colorspace=fitz.csGRAY,alpha=False);bins={};b=pix.samples_mv
++ for j in range(pix.height):
++  y=(pix.y+j+.5)/(factor*U)
++  for i in range(pix.width):
++   x=(pix.x+i+.5)/(factor*U);q=(x,y)
++   if inside(q):
++    z=bins.setdefault(band(q),[0,0]);z[0]+=int(b[j*pix.stride+i]<140);z[1]+=1
++ total=sum(x[1] for x in bins.values());dark=sum(x[0] for x in bins.values());fraction=dark/total if total else 0
++ visible=total>=10 and fraction>=.985 and all(n>=1 and (d/n>=.94 if n>=10 else d==n) for d,n in bins.values())
++ return {'total':total,'dark':dark,'fraction':fraction,'bands':bins,'visible':visible}
++def triangle_ink(page,v,tip,d,h):
++ e=[];s=1 if (v[1][0]-v[0][0])*(v[2][1]-v[0][1])-(v[1][1]-v[0][1])*(v[2][0]-v[0][0])>0 else -1
++ for a,b in zip(v,v[1:]+v[:1]):
++  x,y=sub(b,a);L=math.hypot(x,y);need(L>.003,'degenerate triangle');e.append((a,x,y,L))
++ o=(-d[1],d[0]);return raster(page,v,lambda q:all(s*(x*(q[1]-a[1])-y*(q[0]-a[0]))/L>=.06 for a,x,y,L in e),lambda q:f'{int(max(0,-dot(sub(q,tip),d))/max(.35,h/6))}:{dot(sub(q,tip),o)>0}')
++def outline_ink(page,v,w):
++ # Supported optional outline: .20-.30 mm, solid opaque black. Explicitly sample
++ # the outer half beyond filled triangle; an inside black fill cannot prove that
++ # an outline is printed. Exclude .025 mm inside edge and .035 mm at outer edge.
++ orient=1 if cross2(sub(v[1],v[0]),sub(v[2],v[0]))>0 else -1;out=[]
++ for a,b in zip(v,v[1:]+v[:1]):
++  L=math.dist(a,b);d=tuple(x/L for x in sub(b,a));outward=(orient*d[1],-orient*d[0]);
++  one=raster(page,[a,b],lambda q:.16<=dot(sub(q,a),d)<=L-.16 and .025<=dot(sub(q,a),outward)<=w/2-.035,lambda q:str(int(dot(sub(q,a),d)/.45)),margin=w/2+.06);out.append(one)
++ return {'edges':out,'visible':all(q['visible'] for q in out)}
++def cross2(a,b):return a[0]*b[1]-a[1]*b[0]
++def segment_axis_intersection(a,b,origin,d):
++ # Actual segment a+t(b-a) against an infinite unit-direction axis.
++ # Return physical crossing and t on segment, not a dot-product projection.
++ v=sub(b,a);den=cross2(v,d)
++ if abs(den)<1e-10:return None
++ t=cross2(sub(origin,a),d)/den
++ if not 0<t<1:return None
++ return add(a,v,t),t
++
++def boundary_status(v,lo,hi,legacy_band):
++ # Precision allowance is NOT a permissive acceptance band. Near numeric
++ # limits (+/-1e-4) and former tolerated outside limits are review, not pass.
++ vals=[(v-lo,'lower')] if lo is not None else []
++ if hi is not None:vals.append((hi-v,'upper'))
++ for distance,side in vals:
++  if abs(distance)<=1e-4 or -legacy_band<=distance<0:return 'review'
++  if distance<-legacy_band:return 'outside'
++ return 'inside'
++def mark_bounds(out,err,label,v,lo,hi,band,outside_code):
++ r=boundary_status(v,lo,hi,band)
++ if r=='review':
++  out.setdefault('numeric_border_parameters',[]).append({'parameter':label,'value':v,'limits':[lo,hi]})
++  if 'BORDER_NUMERIC_REVIEW' not in err:err.append('BORDER_NUMERIC_REVIEW')
++ elif r=='outside' and outside_code not in err:err.append(outside_code)
++def segment_ink(page,a,b,w):
++ d=unit([x/math.dist(a,b) for x in sub(b,a)]);o=(-d[1],d[0]);L=math.dist(a,b);r=w/2-.06;need(r>.015,'unsupported thin raster witness')
++ return raster(page,[a,b],lambda q:.06<=dot(sub(q,a),d)<=L-.06 and abs(dot(sub(q,a),o))<=r,lambda q:str(int(dot(sub(q,a),d)/.35)),margin=w/2+.03)
++
++def inspect(page,spec):
++ expected_tip=tuple(spec['tip_mm']);d=unit(spec['direction']);o=(-d[1],d[0]);paths=page.get_drawings();candidates=[];stems=[];ticks=[]
++ # Declared point is solely an address query. All lengths, angle, raster and
++ # stem/tick positions below use the observed unique actual triangle vertex.
++ for i,p in enumerate(paths):
++  v=vertices(p)
++  if p.get('fill') is not None and v:
++   hits=[x for x in v if near(x,expected_tip)]
++   if len(hits)==1:candidates.append((i,p,v,hits[0]))
++ out={'id':spec['id'],'role':spec['role'],'expected_tip_mm':expected_tip,'issues':[]};err=out['issues'];keys=[]
++ if len(candidates)!=1:err.append('MISSING_OR_AMBIGUOUS_FILLED_HEAD');return out,keys
++ i,p,v,tip=candidates[0];keys.append(('head',i));out.update(tip_mm=tip,actual_tip_mm=tip,address_delta_mm=math.dist(tip,expected_tip));a,b=[x for x in v if x!=tip];ha,hb=-dot(sub(a,tip),d),-dot(sub(b,tip),d);wa,wb=dot(sub(a,tip),o),dot(sub(b,tip),o);mean_h=(ha+hb)/2
++ # Match each observed line relative to the actual head tip, not address drift.
++ for ii,pa in enumerate(paths):
++  for jj,t in enumerate(pa['items']):
++   if t[0]!='l':continue
++   aa,bb=map(xy,t[1:]);w=(pa.get('width') or 0.)/U
++   if pa.get('color') is None or math.dist(aa,bb)<EPS:continue
++   if near(aa,tip) or near(bb,tip):
++    e,c=(aa,bb) if near(aa,tip) else (bb,aa)
++    if abs(dot(sub(c,tip),o))<EPS and abs(w-spec['shaft_width_mm'])<.01:stems.append((ii,jj,pa,e,c,w))
++   if spec['role']=='cut' and abs(w-spec['tick_width_mm'])<.01 and abs(dot(sub(aa,tip),d))<EPS and abs(dot(sub(bb,tip),d))<EPS and dot(sub(aa,tip),o)*dot(sub(bb,tip),o)<0:ticks.append((ii,jj,pa,aa,bb,w))
++ if not black_fill(p):err.append('HEAD_NOT_SOLID_OPAQUE_BLACK')
++ stroke=p.get('color');stroke_width=(p.get('width') or 0.)/U
++ if stroke is None:
++  if p.get('type') not in ('f',None):err.append('HEAD_UNSUPPORTED_STROKE_STATE')
++ else:
++  if not black_line(p) or not .20-1e-4<=stroke_width<=.30+1e-4:err.append('HEAD_STROKE_NOT_SOLID_OPAQUE_BLACK_OR_BOUNDED')
++  else:
++   ow=outline_ink(page,v,stroke_width);out['outline_ink']=ow;out['outline_width_mm']=stroke_width
++   if not ow['visible']:err.append('HEAD_OUTLINE_INK_OCCLUDED')
++ if not (min(ha,hb)>0 and abs(ha-hb)<EPS and wa*wb<0 and abs(wa+wb)<EPS):err.append('HEAD_DIRECTION_OR_SYMMETRY');return out,keys
++ # Length is the intersection of the arrow axis with the actual base segment,
++ # not the mean of the axial wing projections. Opposite transverse widths
++ # give the barycentric weights at the physical axis. Positive weights are
++ # guaranteed by the opposite-side test above.
++ h=(ha*abs(wb)+hb*abs(wa))/(abs(wa)+abs(wb))
++ base_center=add(tip,d,-h)
++ # Included angle is the actual angle between the two physical wing vectors;
++ # averaging their axial projections can hide a tiny out-of-range angle when asymmetric.
++ va,vb=sub(a,tip),sub(b,tip)
++ ang=math.degrees(math.atan2(abs(cross2(va,vb)),dot(va,vb)));head=triangle_ink(page,v,tip,d,h);out.update(head_mm=h,head_midpoint_projection_mm=mean_h,head_wing_axial_mm=[ha,hb],head_wing_transverse_mm=[wa,wb],actual_axis_base_intersection_mm=base_center,angle_deg=ang,head_ink=head)
++ if not head['visible']:err.append('HEAD_INK_OCCLUDED')
++ if len(stems)!=1:err.append('MISSING_OR_AMBIGUOUS_SHAFT');return out,keys
++ i,j,p,e,c,w=stems[0];keys.append(('line',i,j));L=math.dist(e,c);sd=tuple(x/L for x in sub(e,c));align=math.degrees(math.atan2(abs(cross2(sd,d)),dot(sd,d)));gap=math.dist(e,tip)
++ # Declared axis is an independently authorized directional datum, not a
++ # fitted axis. The actual segment must support it. Numerical geometry
++ # support limits below are diagnostic, NOT normative angle tolerances.
++ out.update(actual_shaft_tip_mm=e,actual_shaft_far_mm=c,actual_shaft_angle_deviation_deg=align,shaft_tip_gap_mm=gap,shaft_width_mm=w)
++ if align>.01 or gap>.001:err.append('SHAFT_AXIS_ALIGNMENT_REVIEW')
++ if not black_line(p):err.append('SHAFT_NOT_SOLID_OPAQUE_BLACK')
++ crossing=segment_axis_intersection(a,b,c,sd)
++ if crossing is None:err.append('SHAFT_BASE_INTERSECTION_REVIEW');return out,keys
++ actual_base,_=crossing;along=dot(sub(actual_base,c),sd);actual_head=L-along
++ out.update(actual_shaft_base_intersection_mm=actual_base,free_shaft_mm=along,head_on_shaft_segment_mm=actual_head,free_shaft_declared_axis_projection_mm=-dot(sub(c,tip),d)-h)
++ if not 0<along<L:err.append('REVERSED_OR_ABSENT_FREE_SHAFT')
++ else:
++  si=segment_ink(page,c,actual_base,w);out['shaft_ink']=si
++  if not si['visible']:err.append('SHAFT_INK_OCCLUDED')
++ style_code='REVIEW_CUT_ARROW_STYLE' if spec['role']=='cut' else 'SIGHT_FIG14_GEOMETRY'
++ mark_bounds(out,err,'head_mm',h,5,None,.015,style_code)
++ # A near-tip endpoint offset or tiny axis skew must not turn a physical
++ # short segment into PASS: require both declared and actual witnesses.
++ mark_bounds(out,err,'head_on_shaft_segment_mm',actual_head,5,None,.015,style_code)
++ mark_bounds(out,err,'free_shaft_mm',along,5,None,.015,style_code)
++ mark_bounds(out,err,'angle_deg',ang,15,20,.05,style_code)
++ if spec['role']=='cut':
++  if len(ticks)!=1:err.append('MISSING_OR_AMBIGUOUS_CUT_TICK');return out,keys
++  i,j,p,a,b,w=ticks[0];keys.append(('line',i,j));side=spec['near_tick_end_sign'];vab=sub(b,a);Lt=math.dist(a,b);tilt=math.degrees(math.asin(min(1.,abs(dot(vab,d))/Lt)));tilt_actual=math.degrees(math.asin(min(1.,abs(dot(vab,sd))/Lt)))
++  if not black_line(p):err.append('TICK_NOT_SOLID_OPAQUE_BLACK')
++  # Measure along the actual tick segment from its intersection with the
++  # declared arrow axis through the observed vertex. The declared near side
++  # selects an actual endpoint, not the closest rounded projection.
++  cross_tick=segment_axis_intersection(a,b,tip,d)
++  cross_physical=segment_axis_intersection(a,b,c,sd)
++  if cross_tick is None or cross_physical is None:err.append('CUT_TICK_INTERSECTION_REVIEW');return out,keys
++  q,t=cross_tick;z,t0=cross_physical
++  near_end,far_end=(a,b) if dot(sub(a,q),o)*side>0 else (b,a)
++  if not dot(sub(near_end,q),o)*side>0 or not dot(sub(far_end,q),o)*side<0:err.append('CUT_TICK_INTERSECTION_REVIEW');return out,keys
++  offset=math.dist(near_end,q);other=math.dist(far_end,q);actual_offset=math.dist(near_end,z)
++  out.update(tick_length_mm=Lt,tick_tip_offset_mm=offset,tick_actual_shaft_offset_mm=actual_offset,tick_projected_offset_mm=abs(dot(sub(near_end,tip),o)),tick_axis_intersection_mm=q,tick_actual_shaft_intersection_mm=z,tick_near_endpoint_mm=near_end,tick_far_endpoint_mm=far_end,tick_perpendicular_deviation_deg=tilt,tick_actual_shaft_perpendicular_deviation_deg=tilt_actual)
++  # Internal support limit only, not a numeric requirement quoted from GOST.
++  # Independently authorized direction and physically observed shaft may
++  # differ slightly. Both relative angles must satisfy the support limit;
++  # never combine their separate nominal approvals into a physical PASS.
++  for parameter,deviation in [('tick_perpendicular_deviation_deg',tilt),('tick_actual_shaft_perpendicular_deviation_deg',tilt_actual)]:
++   if deviation>.1:
++    if 'CUT_TICK_ALIGNMENT_REVIEW' not in err:err.append('CUT_TICK_ALIGNMENT_REVIEW')
++   mark_bounds(out,err,parameter,deviation,None,.1,0.,'CUT_TICK_ALIGNMENT_REVIEW')
++  mark_bounds(out,err,'tick_tip_offset_mm',offset,2,3,.015,'CUT_TICK_OFFSET_2_TO_3_MM')
++  mark_bounds(out,err,'tick_actual_shaft_offset_mm',actual_offset,2,3,.015,'CUT_TICK_OFFSET_2_TO_3_MM')
++  side_delta=offset-other;physical_side_delta=actual_offset-math.dist(far_end,z)
++  if (side_delta>1e-4 or physical_side_delta>1e-4) and 'CUT_TICK_OFFSET_2_TO_3_MM' not in err:err.append('CUT_TICK_OFFSET_2_TO_3_MM')
++  elif abs(side_delta)<=1e-4 or abs(physical_side_delta)<=1e-4:err.append('CUT_TICK_NEAR_SIDE_REVIEW')
++  ti=segment_ink(page,a,b,w);out['tick_ink']=ti
++  if not ti['visible']:err.append('TICK_INK_OCCLUDED')
++ return out,keys
++
++def verify(pdf,manifest,expected_manifest_sha256):
++ need(sha(manifest)==expected_manifest_sha256,'manifest not independently pinned');j=json.loads(Path(manifest).read_text());need(j.get('scope')==SCOPE and j.get('cut_style_convention')==CONVENTION and j.get('pdf_sha256')==sha(pdf),'wrong role convention or PDF identity')
++ specs=j.get('arrows');need(isinstance(specs,list) and specs,'empty address inventory');ids=set();tips=[]
++ for s in specs:
++  need(type(s)==dict and isinstance(s.get('id'),str) and s['id'].strip() and s['id'] not in ids,'invalid or duplicate address id');ids.add(s['id']);need(s.get('role') in ('sight','cut') and vec(s.get('tip_mm')) and vec(s.get('direction')),'unsupported role/address');need(not any(near(s['tip_mm'],t) for t in tips),'ambiguous shared tip');tips.append(s['tip_mm']);unit(s['direction']);need(type(s.get('shaft_width_mm')) in (int,float) and .17<=s['shaft_width_mm']<=.5,'unsupported shaft width')
++  if s['role']=='cut':need(type(s.get('tick_width_mm')) in (float,int) and .5<=s['tick_width_mm']<=1.5 and type(s.get('near_tick_end_sign'))==int and s['near_tick_end_sign'] in (-1,1),'unsupported cut tick declaration')
++  else:need('tick_width_mm' not in s and 'near_tick_end_sign' not in s,'sight/cut cross-label')
++ seen=set();rows=[]
++ with fitz.open(pdf) as x:
++  need(len(x)==1 and x[0].rotation==0 and max(abs(a-b) for a,b in zip(x[0].mediabox,x[0].cropbox))<.035*U,'unsupported page')
++  for s in specs:
++   r,keys=inspect(x[0],s)
++   if set(keys)&seen:r['issues'].append('PHYSICAL_OBJECT_REUSED')
++   seen.update(keys);rows.append(r)
++ return {'scope':'source-pinned selected addressed filled sight/cut arrow style; role authority external; cut style explicit Fig14 convention only','pdf_sha256':sha(pdf),'manifest_sha256':expected_manifest_sha256,'selected':len(rows),'rows':rows,'selected_clear':all(not r['issues'] for r in rows),'manufacturing_release_allowed':False,'complete_normative_review':False}
+--- a/scripts/flange_sheet.py
++++ b/scripts/flange_sheet.py
+@@ -26,7 +26,7 @@
+     a["back_ra"]="Ra "+fmt(r["back_ra"])
+     return a
+ 
+-def drawing(out,g,*,label_factor=1):
++def drawing(out,g,*,label_factor=1,live_terminal=False,live_hidden=False,terminal_mutation=None):
+     s=Sheet(out,420,297); a=annotations(g); w={}
+     d=g["diameters"]; ro,rh,rb,rr,rp=(d[k]/2 for k in ("outer","hub","bore","holes","pcd"))
+     face=BACK-g["total"]; shoulder=BACK-g["plate"]
+@@ -35,7 +35,8 @@
+         s.text(x,y,value,size)
+         w[key]={"text":value,"box":[x-max(12,len(value)*1.25),y-4.1,x+max(12,len(value)*1.25),y+1.5]}
+     def dash(on):s.c.setDash([5*PT_PER_MM,1.3*PT_PER_MM,1.1*PT_PER_MM,1.3*PT_PER_MM] if on else [])
+-    def circle(x,y,r,width=.45):
++    def circle(x,y,r,width=None):
++        if width is None:width=.5 if live_terminal else .45
+         s.c.setLineWidth(width*PT_PER_MM)
+         s.c.circle(*s.p(x,y),r*PT_PER_MM,stroke=1,fill=0)
+     def leader(tip,elbow,end,arrow=True):
+@@ -71,10 +72,15 @@
+     dash(False)
+     for x,y in g["hole_centers"]:
+         circle(CX+x,CY-y,rr)
+-    for x in (CX-ro-8,CX+ro+8):
+-        s.line((x-3,CY),(x+3,CY),.65)
+-        s.line((x,CY+8),(x,CY),.42);s.arrow(x,CY,0,-1)
+-        s.text(x,CY+15,"А",6.9*label_factor)
++    for side,x in zip((-1,1),(CX-ro-8,CX+ro+8)):
++        if live_terminal:
++            if not live_hidden:
++                from live_cut_terminal import role_draw
++                role_draw(s,(x,CY),side,.65,size=6.9*label_factor,mutation=terminal_mutation if side<0 else None)
++        else:
++            s.line((x-3,CY),(x+3,CY),.65)
++            s.line((x,CY+8),(x,CY),.42);s.arrow(x,CY,0,-1)
++            s.text(x,CY+15,"А",6.9*label_factor)
+     p=(CX+rp/sqrt(2),CY-rp/sqrt(2))
+     if len(g["hole_centers"])==8:
+         # На 45° находится центр отверстия. Указываем свободную дугу между отверстиями.
+@@ -122,7 +128,7 @@
+     s.finish()
+     return w, (p,q,rb_tip,end_tip)
+ 
+-def check(pdf,g,meta):
++def check(pdf,g,meta,*,live_terminal=False):
+     import fitz
+     zones,tips=meta
+     pages=pdf_words(pdf)
+@@ -152,7 +158,7 @@
+                            revision=None,blank_organization=True)
+         ro=g["diameters"]["outer"]/2
+         label_height=check_labels(page,(SX-20,62,SX+20,70),
+-            [("А",(CX-ro-13,CY+7,CX-ro-3,CY+17)),("А",(CX+ro+3,CY+7,CX+ro+13,CY+17)),
++            [("А",(CX-ro-13,CY+(12 if live_terminal else 7),CX-ro-3,CY+(25 if live_terminal else 17))),("А",(CX+ro+3,CY+(12 if live_terminal else 7),CX+ro+13,CY+(25 if live_terminal else 17))),
+              ("А",(SX-15,44,SX,54)),("А",(SX,44,SX+15,54))])
+         circles=[]
+         for path in paths:
+@@ -215,8 +221,12 @@
+         if raster.ratio((x-w,y0,x+w,y1))>.012:raise ValueError("Отверстие разреза заштриховано.")
+     if any(raster.ratio((x-2,y0,x+2,y1))<.025 for x in (SX-stripe,SX+stripe)):
+         raise ValueError("В разрезе не видна штриховка материала.")
+-    return {"annotations_checked":len(zones),"circles_checked":len(expected),"leader_tips_checked":len(tips),
++    result={"annotations_checked":len(zones),"circles_checked":len(expected),"leader_tips_checked":len(tips),
+             "section_checks":5,"label_height":label_height,"form1":stamp,"derived_axial":{"hub_projection":hub_projection},"pdf_sha256":sha(pdf),"release_allowed":False}
++    if live_terminal:
++        from live_cut_terminal import receipt
++        result['live_cut_terminal']=receipt(pdf,g,'flange',drawing)
++    return result
+ 
+ if __name__=="__main__":
+     cli=argparse.ArgumentParser(description=__doc__)
+--- a/scripts/pocket_sheet.py
++++ b/scripts/pocket_sheet.py
+@@ -35,7 +35,7 @@
+         "wall_ra":((DX,DY-18),(331,98),(357,98)),
+         "floor_ra":((DX+23,DY),(359,123),(389,123))}
+ 
+-def draw(out,g,swap=None,*,detail_factor=ZOOM,section_shift=0,reverse_section=False,label_factor=1):
++def draw(out,g,swap=None,*,detail_factor=ZOOM,section_shift=0,reverse_section=False,label_factor=1,live_terminal=False,live_hidden=False,terminal_mutation=None):
+     s=Sheet(out,420,297)
+     d,req=g["dimensions_mm"],g["requirements"]
+     tol,r=req["tolerances_mm"],req["roughness_um"]
+@@ -79,7 +79,7 @@
+         text(key,(elbow[0]+end[0])/2+(3 if key.endswith("_ra") else 0),elbow[1]-1.5,size=3.15)
+     s.rect(20,5,415,292,.50)
+     s.rect(PX,PY,PX+L,PY+W,.5)
+-    s.c.setLineWidth(.48*U); s.c.roundRect(*s.p(xl,yb),(xr-xl)*U,(yb-yt)*U,pr*U,stroke=1,fill=0)
++    s.c.setLineWidth((.5 if live_terminal else .48)*U); s.c.roundRect(*s.p(xl,yb),(xr-xl)*U,(yb-yt)*U,pr*U,stroke=1,fill=0)
+     xdim("length",PX,PX+L,PY,PY,29)
+     xdim("offset_x",PX,xl,PY,yt+pr,46)
+     xdim("pocket_length",xl,xr,yb-pr,yb-pr,176)
+@@ -88,10 +88,15 @@
+     ydim("pocket_width",yt,yb,xr-pr,xr-pr,225)
+     cy=(yt+yb)/2+section_shift
+     sign=1 if reverse_section else -1
+-    for x in (PX-7,PX+L+7):
+-        s.line((x-2.5,cy),(x+2.5,cy),.65)
+-        s.line((x,cy-8*sign),(x,cy),.38);s.arrow(x,cy,0,sign)
+-        s.text(x,cy+15,"А",6.6*label_factor)
++    for side,x in zip((-1,1),(PX-7,PX+L+7)):
++        if live_terminal:
++            if not live_hidden:
++                from live_cut_terminal import role_draw
++                role_draw(s,(x,cy),side,.65,look=(0,sign),size=6.6*label_factor,label_dy=19.,mutation=terminal_mutation if side<0 else None)
++        else:
++            s.line((x-2.5,cy),(x+2.5,cy),.65)
++            s.line((x,cy-8*sign),(x,cy),.38);s.arrow(x,cy,0,sign)
++            s.text(x,cy+15,"А",6.6*label_factor)
+     leader("plan_radius")
+ 
+     # Один контур с истинными сопряжениями в сечении и отсечённой штриховкой.
+@@ -141,7 +146,7 @@
+     s.finish()
+     return zones
+ 
+-def audit(pdf,g,zones):
++def audit(pdf,g,zones,*,live_terminal=False):
+     import fitz
+     pages=pdf_words(pdf)
+     if len(pages)!=1 or any(abs(float(pages[0].get(k))/U-v)>.25 for k,v in (("width",420),("height",297))):
+@@ -161,10 +166,10 @@
+                            name="Плита с глухим карманом",scale="1:1",material=g["requirements"]["material"],
+                            revision=None,blank_organization=True)
+         scales=verify_pocket_scales(doc[0],g["dimensions_mm"])
+-        trace=pocket_trace(doc[0],g["dimensions_mm"])
++        trace=pocket_trace(doc[0],g["dimensions_mm"],live_terminal=live_terminal)
+         cy=(yt+yb)/2
+         label_height=check_labels(doc[0],(120,21,153,29),
+-           [("А",(49,cy+7,59,cy+17)),("А",(PX+g["dimensions_mm"]["length"]+2,cy+7,PX+g["dimensions_mm"]["length"]+12,cy+17)),
++           [("А",(49,cy+(12 if live_terminal else 7),59,cy+(25 if live_terminal else 17))),("А",(PX+g["dimensions_mm"]["length"]+2,cy+(12 if live_terminal else 7),PX+g["dimensions_mm"]["length"]+12,cy+(25 if live_terminal else 17))),
+             ("А",(121,187,136,197)),("А",(136,187,151,197)),
+             ("Б",(xl+14,fy+7,xl+24,fy+17)),("Б",(309,75,330,86))])
+         elems=[item for path in doc[0].get_drawings() for item in path["items"]]
+@@ -182,10 +187,14 @@
+         raise ValueError("А–А: граница плоского дна не соответствует STEP.")
+     if gr.ratio((xl+12,SY+3,xr-24,fy-3))>.012 or gr.ratio((xl+12,fy+1.3,xr-11,fy+5))<.028:
+         raise ValueError("А–А: потеряно различие между металлом и полостью.")
+-    return {"pdf_sha256":sha(pdf),"labels_checked":len(zones),"leaders_checked":len(leaders),
++    result={"pdf_sha256":sha(pdf),"labels_checked":len(zones),"leaders_checked":len(leaders),
+             "detail_scale":ZOOM,"label_height":label_height,"drawing_scales":scales,"form1":stamp,"section_trace":trace,"solid_gaps_mm3":g["boolean_gap_mm3"],"release_allowed":False}
+-
+-def generate(step, requirements, out, lib, cad_python):
++    if live_terminal:
++        from live_cut_terminal import receipt
++        result['live_cut_terminal']=receipt(pdf,g,'pocket',draw)
++    return result
++
++def generate(step, requirements, out, lib, cad_python,*,live_terminal=False):
+     if out.exists() or out.is_symlink() or not out.parent.is_dir():
+         raise ValueError("Нужна новая папка результата.")
+     cmd=[cad_python,str(Path(__file__).with_name("pocket_geometry.py")),str(step),str(requirements),"--freecad-lib",str(lib)]
+@@ -195,7 +204,7 @@
+     with tempfile.TemporaryDirectory(dir=out.parent) as tmp:
+         stage=Path(tmp)/"checked";stage.mkdir()
+         pdf=stage/"drawing.pdf"
+-        ev=audit(pdf,g,draw(pdf,g))
++        ev=audit(pdf,g,draw(pdf,g,live_terminal=live_terminal),live_terminal=live_terminal)
+         for filename,res in (("geometry.json",g),("acceptance.json",ev)):
+             (stage/filename).write_text(json.dumps(res,ensure_ascii=False,indent=2)+"\n")
+         stage.rename(out)
+@@ -205,7 +214,7 @@
+     cli=argparse.ArgumentParser(description=__doc__)
+     cli.add_argument("step",type=Path);cli.add_argument("requirements",type=Path);cli.add_argument("output",type=Path)
+     cli.add_argument("--freecad-lib",type=Path,required=True);cli.add_argument("--cad-python",default="/usr/bin/python3")
+-    p=cli.parse_args()
+-    try:out=generate(p.step,p.requirements,p.output,p.freecad_lib,p.cad_python)
++    cli.add_argument("--live-terminal",action="store_true");p=cli.parse_args()
++    try:out=generate(p.step,p.requirements,p.output,p.freecad_lib,p.cad_python,live_terminal=p.live_terminal)
+     except (OSError,ValueError,RuntimeError,subprocess.TimeoutExpired) as exc:cli.exit(2,f"Чертёж не выдан: {exc}\n")
+     print(json.dumps(out,ensure_ascii=False,indent=2))
+--- a/scripts/slot_sheet.py
++++ b/scripts/slot_sheet.py
+@@ -63,7 +63,7 @@
+     # Центральная метка вокруг позиционного номера, не центр торцевой дуги.
+     return (((x-7,y),(x-3,y)),((x+3,y),(x+7,y)),((x,y-4),(x,y-2.25)),((x,y+2.25),(x,y+4)))
+ 
+-def draw(out,g,swap=False,*,label_factor=1):
++def draw(out,g,swap=False,*,label_factor=1,live_terminal=False,live_hidden=False,terminal_mutation=None):
+     s=Sheet(out,420,297)
+     d,req=g["dimensions_mm"],g["requirements"]
+     L,W,T=(d[k] for k in ("length_x","length_y","thickness_z"))
+@@ -90,12 +90,12 @@
+             s.line((v,a),(v,b),.23);s.arrow(v,a,0,-1);s.arrow(v,b,0,1)
+             text(key,v-1.65,(a+b)/2,label,3.2,True)
+     s.rect(20,5,415,292,.5)
+-    s.rect(X,Y,X+L,Y+W,.47)
++    s.rect(X,Y,X+L,Y+W,.5 if live_terminal else .47)
+     cx=lambda a:X+a
+     cy=lambda a:Y+W-a
+     for f in g["features"]:
+         x,y=cx(f["x"]),cy(f["y"])
+-        s.c.setLineWidth(.43*U)
++        s.c.setLineWidth((.5 if live_terminal else .43)*U)
+         if f["kind"]=="round":
+             s.c.circle(*s.p(x,y),f["diameter"]*U/2,stroke=1,fill=0)
+         else:
+@@ -108,9 +108,14 @@
+     dim("length_x",X,X+L,39,Y,"X")
+     dim("length_y",Y,Y+W,30,X,"Y")
+     sy=cy(slots[0]["y"])
+-    for x in (X-6,X+L+6):
+-        s.line((x-2.5,sy),(x+2.5,sy),.62);s.line((x,sy+8),(x,sy),.41)
+-        s.arrow(x,sy,0,-1);s.text(x,sy+15,"А",6.5*label_factor)
++    for side,x in zip((-1,1),(X-6,X+L+6)):
++        if live_terminal:
++            if not live_hidden:
++                from live_cut_terminal import role_draw
++                role_draw(s,(x,sy),side,.62,shift=1,size=6.5*label_factor,label_dy=18.,mutation=terminal_mutation if side<0 else None)
++        else:
++            s.line((x-2.5,sy),(x+2.5,sy),.62);s.line((x,sy+8),(x,sy),.41)
++            s.arrow(x,sy,0,-1);s.text(x,sy+15,"А",6.5*label_factor)
+     s.text(X-1,Y+W+8,"0",2.9)
+     s.line((X+6,Y+W+5),(X+22,Y+W+5));s.arrow(X+22,Y+W+5,1,0)
+     s.line((X-6,Y+W-4),(X-6,Y+W-17));s.arrow(X-6,Y+W-17,0,-1)
+@@ -168,7 +173,7 @@
+     s.finish()
+     return boxes,tips
+ 
+-def audit(pdf,g,meta):
++def audit(pdf,g,meta,*,live_terminal=False):
+     import fitz
+     zones,tips=meta
+     pages=pdf_words(pdf)
+@@ -197,7 +202,7 @@
+         d=g["dimensions_mm"];L,W=(d["length_x"],d["length_y"])
+         sy=Y+W-next(f["y"] for f in g["features"] if f["kind"]=="slot");cx=X+L/2
+         label_height=check_labels(page,(cx-20,31,cx+20,39),
+-            [("А",(X-11,sy+7,X-1,sy+17)),("А",(X+L+1,sy+7,X+L+11,sy+17)),
++            [("А",(X-12 if live_terminal else X-11,sy+(12 if live_terminal else 7),X-2 if live_terminal else X-1,sy+(21 if live_terminal else 17))),("А",(X+L+2 if live_terminal else X+L+1,sy+(12 if live_terminal else 7),X+L+12 if live_terminal else X+L+11,sy+(21 if live_terminal else 17))),
+              ("А",(cx-15,159,cx,169)),("А",(cx,159,cx+15,169))])
+         paths=page.get_drawings()
+     near=lambda p,q:hypot(p[0]-q[0],p[1]-q[1])<.08
+@@ -271,8 +276,12 @@
+             if bound((xa,SY+T),(xb,SY+T)):raise ValueError("Сквозной паз ошибочно закрыт дном.")
+         elif not bound((xa,SY+f["depth"]),(xb,SY+f["depth"])) or gr.ratio((xa+4,SY+T-3,xb-4,SY+T-.4))<.02:
+             raise ValueError("Нет подтверждения дна глухого паза.")
+-    return {"pdf_sha256":sha(pdf),"labels_checked":len(zones),"features_checked":len(g["features"]),
++    result={"pdf_sha256":sha(pdf),"labels_checked":len(zones),"features_checked":len(g["features"]),
+             "finish_leaders_checked":len(tips),"label_height":label_height,"form1":stamp,"release_allowed":False}
++    if live_terminal:
++        from live_cut_terminal import receipt
++        result['live_cut_terminal']=receipt(pdf,g,'slotted_plate',draw)
++    return result
+ 
+ def check_live_pdf_layout(pdf,g,meta):
+     """Strictly bound visible text in each generated table cell and stamp."""
+@@ -301,7 +310,7 @@
+     g=json.loads(p.stdout)
+     with tempfile.TemporaryDirectory(dir=out.parent) as temp:
+         stage=Path(temp)/"checked";stage.mkdir()
+-        pdf=stage/"drawing.pdf";meta=draw(pdf,g);result=audit(pdf,g,meta)
++        pdf=stage/"drawing.pdf";meta=draw(pdf,g,live_terminal=live);result=audit(pdf,g,meta,live_terminal=live)
+         if live:
+             check_live_pdf_layout(pdf,g,meta)
+             result["live_layout_scope"]=g["live_layout"]
+--- a/scripts/pdf_sections.py
++++ b/scripts/pdf_sections.py
+@@ -124,9 +124,11 @@
+             "through_hole_edges_checked":len(nominal),"openings_checked":2}
+ 
+ 
+-def pocket_trace(page,d):
++def pocket_trace(page,d,*,live_terminal=False):
+     y=59+d["width"]-d["offset_y"]-d["pocket_width"]/2
+-    return {**verify_trace(page,axis=0,marker_boxes=((49,70,59,149),(215,70,222,149)),
+-                           label_boxes=((50,80,58,160),(215,80,221,160)), section_box=(121,187,151,198),
++    mark=((51.4,y-1,59.8,y+1),(61+d["length"]+1.2,y-1,61+d["length"]+9.6,y+1)) if live_terminal else ((49,70,59,149),(215,70,222,149))
++    labels=((49,y+12,59,y+25),(61+d["length"]+2,y+12,61+d["length"]+12,y+25)) if live_terminal else ((50,80,58,160),(215,80,221,160))
++    return {**verify_trace(page,axis=0,marker_boxes=mark,
++                           label_boxes=labels, section_box=(121,187,151,198),
+                            direction=(0,-1), outline_limits=(61,61+d["length"]),expected_station=y),
+             "features":["середина глухого кармана"]}
+--- a/scripts/run_flange.py
++++ b/scripts/run_flange.py
+@@ -6,7 +6,7 @@
+ import tempfile
+ from flange_sheet import drawing,check
+ 
+-def generate(step,req,output,lib,cad_python):
++def generate(step,req,output,lib,cad_python,*,live_terminal=False):
+     if output.exists() or output.is_symlink() or not output.parent.is_dir():
+         raise ValueError("Нужна новая папка результата в существующей папке.")
+     cmd=[cad_python,str(Path(__file__).with_name("flange_geometry.py")),str(step),str(req),"--freecad-lib",str(lib)]
+@@ -16,7 +16,7 @@
+     with tempfile.TemporaryDirectory(dir=output.parent) as tmp:
+         stage=Path(tmp)/"checked";stage.mkdir()
+         pdf=stage/"drawing.pdf"
+-        out=check(pdf,g,drawing(pdf,g))
++        out=check(pdf,g,drawing(pdf,g,live_terminal=live_terminal),live_terminal=live_terminal)
+         for filename,res in (("geometry.json",g),("acceptance.json",out)):
+             (stage/filename).write_text(json.dumps(res,ensure_ascii=False,indent=2)+"\n")
+         stage.rename(output)
+@@ -26,7 +26,7 @@
+     cli=argparse.ArgumentParser(description=__doc__)
+     cli.add_argument("step",type=Path);cli.add_argument("requirements",type=Path);cli.add_argument("output",type=Path)
+     cli.add_argument("--freecad-lib",type=Path,required=True);cli.add_argument("--cad-python",default="/usr/bin/python3")
+-    p=cli.parse_args()
+-    try:out=generate(p.step,p.requirements,p.output,p.freecad_lib,p.cad_python)
++    cli.add_argument("--live-terminal",action="store_true");p=cli.parse_args()
++    try:out=generate(p.step,p.requirements,p.output,p.freecad_lib,p.cad_python,live_terminal=p.live_terminal)
+     except (OSError,ValueError,RuntimeError,subprocess.TimeoutExpired) as exc:cli.exit(2,f"Чертёж не выдан: {exc}\n")
+     print(json.dumps(out,ensure_ascii=False,indent=2))
+--- a/scripts/spurv.py
++++ b/scripts/spurv.py
+@@ -585,7 +585,7 @@
+         write_json(rpath,inner)
+         if a.profile in ['flange','pocket','slotted_plate','eccentric_bush','conical_sleeve','polar_flange','bearing_cup','dovetail_guide','stepped_section','bent_section','arc_slot_plate','spherical_plate','dual_cone_shaft','opposed_inner_cone_spindle']:
+             script={'flange':'run_flange.py','pocket':'pocket_sheet.py','slotted_plate':'slot_sheet.py','eccentric_bush':'eccentric_bush_live.py','conical_sleeve':'conical_sleeve_live.py','polar_flange':'polar_flange_live.py','bearing_cup':'bearing_cup_live.py','dovetail_guide':'dovetail_guide_live.py','stepped_section':'stepped_section_live.py','bent_section':'bent_section_live.py','arc_slot_plate':'arc_slot_live.py','spherical_plate':'spherical_plate_live.py','dual_cone_shaft':'dual_cone_shaft_live.py','opposed_inner_cone_spindle':'opposed_inner_cone_spindle_live.py'}[a.profile]
+-            run([sys.executable,SCRIPTS/script,model,rpath,stage,'--freecad-lib',a.freecad_lib,'--cad-python',a.cad_python]+(['--live'] if a.profile=='slotted_plate' else []))
++            run([sys.executable,SCRIPTS/script,model,rpath,stage,'--freecad-lib',a.freecad_lib,'--cad-python',a.cad_python]+(['--live'] if a.profile=='slotted_plate' else ['--live-terminal'] if a.profile in ('flange','pocket') else []))
+             report=read_json(stage/'acceptance.json')
+             if report.get('release_allowed') is not False or report.get('pdf_sha256')!=sha(stage/'drawing.pdf'): raise ValueError('Не подтверждён PDF профиля.')
+             if a.profile=='slotted_plate':
+@@ -701,6 +701,9 @@
+         from pdf_form1_aux_gate import review as verify_aux
+         aux=verify_aux(out/'drawing.pdf',read_json(out/'requirements.json')['designation'],required=True)
+         if read_json(out/'form1-aux-review.json')!=json.loads(json.dumps(aux,ensure_ascii=False)):raise ValueError('Повторная проверка граф 19–26 не совпала.')
++    if r['profile'] in ('flange','pocket','slotted_plate'):
++        from live_cut_terminal import verify_package
++        verify_package(out,r['profile'],files)
+     if r['profile']=='slotted_plate':
+         if any(not p.is_file() or p.is_symlink() for p in out.iterdir()):raise ValueError('В комплект добавлен каталог или ссылка.')
+         acc=read_json(out/'acceptance.json');geom=read_json(out/'geometry.json')
+@@ -805,7 +808,7 @@
+         acc=read_json(out/'acceptance.json');geom=read_json(out/'geometry.json');req=read_json(out/'requirements.json')
+         if acc.get('release_allowed') is not False or acc.get('pdf_sha256')!=files['drawing.pdf'] or geom.get('step_sha256')!=files['source.step'] or acc.get('live_layout_scope')!=geom.get('live_layout') or geom.get('requirements')!=req or geom.get('control',{}).get('plane_from_flange_mm')!=req.get('plane_from_flange_mm') or acc.get('control_diameter_mm')!=req.get('diameter_at_plane_mm'):
+             raise ValueError('Протокол conical_sleeve не связан с PDF, геометрией, контрольной плоскостью и требованиями.')
+-    emit({'status':'hashes_match','meaning':'Целостность и повторная адресная физическая проверка; не полный нормоконтроль.' if r['profile']=='opposed_inner_cone_spindle' else 'Целостность после генерации; не повторный нормоконтроль.','manufacturing_release_allowed':False});return 0
++    emit({'status':'hashes_match','meaning':'Целостность и повторная адресная физическая проверка; не полный нормоконтроль.' if r['profile'] in ('opposed_inner_cone_spindle','flange','pocket','slotted_plate') else 'Целостность после генерации; не повторный нормоконтроль.','manufacturing_release_allowed':False});return 0
+ 
+ def main():
+     p=argparse.ArgumentParser(description=__doc__);sub=p.add_subparsers(dest='command',required=True)
+--- /dev/null
++++ b/tests/live_first3_cut_policy.py
+@@ -0,0 +1,91 @@
++"""Actual civil educational fixtures; source-only live cut migration. No production authorization."""
++from pathlib import Path
++import copy,hashlib,json,sys,subprocess,shutil,tempfile,math,os
++import fitz
++ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'scripts'))
++from live_cut_terminal import audit,source_hashes,expected,receipt,verify_package,U,POLICY,textkey
++from pdf_glyph_collision_screen import key
++from flange_sheet import drawing as fd,check as fc
++from pocket_sheet import draw as pd,audit as pc
++from slot_sheet import draw as sd,audit as sc
++O=ROOT/'actual';O.mkdir(exist_ok=True);CAD='/usr/bin/python3';LIB='/usr/lib/freecad-python3/lib'
++def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
++def write(p,x):Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n');return p
++def run(args,code=0):
++ p=subprocess.run([sys.executable,str(ROOT/'scripts/spurv.py'),*map(str,args)],capture_output=True,text=True,cwd=ROOT,timeout=180)
++ try:r=json.loads(p.stdout)
++ except Exception:raise AssertionError((p.returncode,p.stdout[-1000:],p.stderr[-1000:]))
++ assert p.returncode==code,(args,p.returncode,r,p.stderr[-1000:]);assert r.get('manufacturing_release_allowed')is False
++ return r
++deps=['--freecad-lib',LIB,'--cad-python',CAD]
++def create():
++ src=O/'fixture-input';src.mkdir(exist_ok=True)
++ if all((src/(n+'.step')).is_file() for n in ('flange-novel','flange-boundary','pocket-novel','pocket-boundary')):return src
++ code=r"""
++import sys
++from pathlib import Path
++sys.path.insert(0,sys.argv[1]);sys.path.insert(0,sys.argv[2])
++import FreeCAD as A,Part
++from pocket_geometry import rounded_tool
++from math import cos,sin,tau
++V=A.Vector;root=Path(sys.argv[3])
++for name,n,ro,rh,rb,rr,rp,z1,z2 in [('flange-novel',4,54.25,30.5,24.5,3.5,43,11,36),('flange-boundary',8,65,34,21,4,50,16,30)]:
++ b=Part.makeCylinder(ro,z1).fuse(Part.makeCylinder(rh,z2-z1,V(0,0,z1))).cut(Part.makeCylinder(rb,z2))
++ for i in range(n):
++  a=i*tau/n;b=b.cut(Part.makeCylinder(rr,z1,V(rp*cos(a),rp*sin(a),0)))
++ b=b.removeSplitter();assert b.isValid() and len(b.Solids)==1;b.exportStep(str(root/(name+'.step')))
++for name,L,W,T,px,py,z,pw,ph,plan,blend in [('pocket-novel',145,98,23,25,22,9,83,49,5.5,.6),('pocket-boundary',140,90,20,24,20,9,65,42,4,.5)]:
++ b=Part.makeBox(L,W,T).cut(rounded_tool(Part,V,px,py,z,pw,ph,T-z+2,plan,blend)).removeSplitter()
++ assert b.isValid() and len(b.Solids)==1;b.exportStep(str(root/(name+'.step')))
++"""
++ r=subprocess.run([CAD,'-c',code,LIB,str(ROOT/'scripts'),str(src)],capture_output=True,text=True,timeout=60);assert r.returncode==0,r.stderr
++ return src
++def draw_case(name,profile,step,req):
++ folder=O/name
++ rr=run(['draw',step,'--profile',profile,'--requirements',req,'--out',folder,*deps],0);v=run(['verify',folder],0);assert v['status']=='hashes_match';assert sha(folder/'source.step')==sha(step)==rr['step_sha256'];assert json.load(open(folder/'requirements.json'))==json.load(open(req));return folder
++def positive(folder,profile):
++ g=json.load(open(folder/'geometry.json'));a=json.load(open(folder/'acceptance.json'));r=a['live_cut_terminal'];assert r['policy']==POLICY and r['source_file_sha256']==source_hashes(profile);assert r['source_step_sha256']==sha(folder/'source.step');assert r['pdf_sha256']==sha(folder/'drawing.pdf');assert len(r['physical_roles'])==2 and all(x['other_background_role_ink_pixels']==0 for x in r['physical_roles'])
++ return {'case':folder.name,'profile':profile,'step_sha256':sha(folder/'source.step'),'pdf_sha256':sha(folder/'drawing.pdf'),'raw_sha256':sha(folder/'requirements.json'),'acceptance_sha256':sha(folder/'acceptance.json'),'source_file_sha256':r['source_file_sha256'],'actual_roles':r['physical_roles'],'noncut_actual_raster_locality':r['noncut_actual_raster_locality']}
++def negatives(folder,profile):
++ g=json.load(open(folder/'geometry.json'));render,check={'flange':(fd,fc),'pocket':(pd,pc),'slotted_plate':(sd,sc)}[profile];rejected={}
++ with tempfile.TemporaryDirectory()as td:
++  T=Path(td);bg=T/'background.pdf';render(bg,g,live_terminal=True,live_hidden=True)
++  def reject(name,fn):
++   try:fn()
++   except (ValueError,AssertionError)as e:rejected[name]=str(e)
++   else:raise AssertionError(('FALSE PASS',name,profile))
++  for mode in ('short','wrong_offset','wrong_plane','wrong_role'):
++   p=T/(mode+'.pdf');render(p,g,live_terminal=True,terminal_mutation=mode);reject(mode,lambda p=p:audit(p,g,profile,bg))
++  # actual original numeric short / wrong offset; width and shape may be legacy, not reclassified.
++  p=T/'legacy.pdf';render(p,g);reject('legacy_short_and_old_head',lambda:audit(p,g,profile,bg))
++  pos=expected(profile,g)[0][0].paper();q=pos['tip'];u=pos['outward'];cx=q[0]+u[0]*1.4;cy=q[1];p=T/'mask.pdf'
++  with fitz.open(folder/'drawing.pdf')as d:
++   rect=fitz.Rect((cx-.35)*U,(cy-.35)*U,(cx+.35)*U,(cy+.35)*U);old=d[0].get_drawings();d[0].draw_rect(rect,color=None,fill=(1,1,1),overlay=True);assert [key(k)for k in old]==[key(k)for k in d[0].get_drawings()[:len(old)]];d.save(p)
++  reject('actual_tick_mask_retained_vector',lambda:audit(p,g,profile,bg))
++  p=T/'duplicate.pdf'
++  with fitz.open(folder/'drawing.pdf')as d:
++   a,b=pos['outer'],pos['inner'];d[0].draw_line(fitz.Point(*(x*U for x in a)),fitz.Point(*(x*U for x in b)),color=(0,0,0),width=pos['width']*U);d.save(p)
++  reject('actual_duplicate_tick',lambda:audit(p,g,profile,bg))
++  # Package hash rebind attacks: independently rerun physical package reader and reject stale/removed receipt.
++  for mode in ('missing_cut_receipt','stale_source_receipt','wrong_geometry_authority','wrong_pdf_after_rehash'):
++   f=T/mode;shutil.copytree(folder,f);pack=json.load(open(f/'package.json'));acc=json.load(open(f/'acceptance.json'));geom=json.load(open(f/'geometry.json'))
++   if mode=='missing_cut_receipt':acc.pop('live_cut_terminal');write(f/'acceptance.json',acc)
++   elif mode=='stale_source_receipt':acc['live_cut_terminal']['source_file_sha256']['live_cut_terminal.py']='0'*64;write(f/'acceptance.json',acc)
++   elif mode=='wrong_geometry_authority':geom['requirements']['step_sha256']='0'*64;write(f/'geometry.json',geom)
++   else:shutil.copyfile(p,f/'drawing.pdf');acc['pdf_sha256']=sha(f/'drawing.pdf');acc['live_cut_terminal']['pdf_sha256']=sha(f/'drawing.pdf');write(f/'acceptance.json',acc)
++   for n in pack['files_sha256']:pack['files_sha256'][n]=sha(f/n)
++   write(f/'package.json',pack);reject(mode,lambda f=f,pack=pack:verify_package(f,profile,pack['files_sha256']))
++ # Actual user-level stale raw requirement must block publication.
++ bad=O/(profile+'-stale-requirements.json');rq=json.load(open(folder/'requirements.json'));rq['step_sha256']='0'*64;write(bad,rq);dest=O/(profile+'-stale-output')
++ code=3;res=run(['draw',folder/'source.step','--profile',profile,'--requirements',bad,'--out',dest,*deps],code);assert not dest.exists();rejected['actual_stale_raw_no_publish']=res.get('status')
++ return rejected
++def main():
++ src=create();results=[];ns={}
++ for profile in ('flange','pocket'):
++  for case in ('novel','boundary'):
++   name=profile+'-'+case;step=src/(name+'.step');req=json.load(open(ROOT/'examples'/profile/'requirements.json'));req.update(step_sha256=sha(step),designation='LIVE.'+profile.upper()+'.'+case.upper(),source='Авторское учебное задание, рев. 01')
++   rp=write(src/(name+'.json'),req);folder=draw_case(name,profile,step,rp);results.append(positive(folder,profile));print('PASS',name,flush=True)
++ for profile,key0 in [('flange','flange'),('pocket','pocket'),('slotted_plate','slots-guide')]:
++  folder=O/key0;results.append(positive(folder,profile));ns[profile]=negatives(folder,profile);print('NEG',profile,len(ns[profile]),flush=True)
++ write(O/'first3-actual-report.json',{'scope':'actual nominal/novel/boundary and selected independent cut negatives; slot external original suite separate','positive':results,'negative':ns,'manufacturing_release_allowed':False,'complete_normative_review':False})
++if __name__=='__main__':main()
+--- /dev/null
++++ b/tests/live_first3_static_preservation.py
+@@ -0,0 +1,38 @@
++"""Exact replay of six old registered PDFs, bounded new cut changes only."""
++from pathlib import Path
++import hashlib,json,sys
++import fitz
++ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'scripts'))
++from live_cut_terminal import receipt,textkey,U,raster_diff_outside,expected,inspect,STEM
++from pdf_glyph_collision_screen import key
++from flange_sheet import drawing,check
++from pocket_sheet import draw as pd,audit as pc
++from slot_sheet import draw as sd,audit as sc
++O=ROOT/'actual/static-replay';O.mkdir(parents=True,exist_ok=True)
++def sha(f): return hashlib.sha256(Path(f).read_bytes()).hexdigest()
++def main():
++ results=[]
++ for name,profile,source,render,verify in [('flange','flange','flange',drawing,check),('pocket','pocket','pocket',pd,pc)]+[('slots-'+i,'slotted_plate','slots/'+i,sd,sc)for i in ('guide','seat','bridge','locators')]:
++  src=ROOT/'examples'/source;g=json.load(open(src/'geometry.json'));f=O/name;f.mkdir(exist_ok=True);old=src/'drawing.pdf';replay=f/'legacy.pdf';new=f/'live.pdf';meta=render(replay,g);assert sha(old)==sha(replay);assert verify(replay,g,meta)==json.load(open(src/'acceptance.json'));render(new,g,live_terminal=True);r=receipt(new,g,profile,render)
++  with fitz.open(old)as a,fitz.open(new)as b:
++   x,y=a[0].get_drawings(),b[0].get_drawings();assert len(x)==len(y);u,v=a[0].get_texttrace(),b[0].get_texttrace();assert len(u)==len(v)
++   dif=[i for i,(p,q)in enumerate(zip(x,y))if key(p,('seqno',))!=key(q,('seqno',))];width=[i for i in dif if key(x[i],('seqno','width'))==key(y[i],('seqno','width'))];geom=sorted(set(dif)-set(width));assert len(geom)==6
++   # independently proved actual cut indices from new PDF, not path appearance alone.
++   expected_indices=[]
++   for z in expected(profile,g)[0]:
++    a0=z.paper();_,indices=inspect(b[0],{'id':z.address,'role':'cut','tip_mm':a0['tip'],'direction':a0['look'],'shaft_width_mm':STEM,'tick_width_mm':a0['width'],'near_tick_end_sign':1 if a0['outward'][0]>0 else -1});expected_indices.extend(k[1] for k in indices)
++   assert sorted(expected_indices)==geom
++   # Pinned gate receipt fields differ by version; use source role physical endpoints and candidate path envelopes.
++   gd=[i for i,(p,q)in enumerate(zip(u,v))if textkey(p)!=textkey(q)];assert len(gd)==2 and all(''.join(chr(c[0])for c in u[i]['chars'])==''.join(chr(c[0])for c in v[i]['chars'])=='А' for i in gd)
++   wproof=[];rois=[]
++   for i in width:
++    w1,w2=x[i]['width']/U,y[i]['width']/U;assert .4<w1<.5 and abs(w2-.5)<.001;wproof.append([i,w1,w2])
++   for i in dif:
++    a0,b0=x[i]['rect'],y[i]['rect'];rois.append((min(a0.x0,b0.x0)/U-.7,min(a0.y0,b0.y0)/U-.7,max(a0.x1,b0.x1)/U+.7,max(a0.y1,b0.y1)/U+.7))
++   for i in gd:
++    z=fitz.Rect(u[i]['bbox'])|fitz.Rect(v[i]['bbox']);rois.append((z.x0/U-.7,z.y0/U-.7,z.x1/U+.7,z.y1/U+.7))
++   raster=[raster_diff_outside(a[0],b[0],rois,k)for k in (300,600)]
++   results.append({'case':name,'legacy_pdf_exact_sha256':sha(old),'new_pdf_sha256':sha(new),'same_path_count':len(x),'cut_changed_paths':geom,'width_only_main_view_paths':wproof,'moved_cut_label_paths':gd,'outside_roi':raster,'complete_normative_review':False,'manufacturing_release_allowed':False,'actual_cut_receipt':r})
++  print('PASS',name,flush=True)
++ (O/'report.json').write_text(json.dumps(results,ensure_ascii=False,indent=2)+'\n')
++if __name__=='__main__':main()

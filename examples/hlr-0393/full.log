@@ -1,0 +1,34 @@
+LIGHT {'actual_volume': 65007.698689804485, 'actual_true_cylinders': [{'address': 'T', 'radius': 10, 'axis': 2, 'center': (18, 18), 'area': 753.9822368497934, 'extent': [20, 34]}, {'address': 'S', 'radius': 7, 'axis': 0, 'center': (35, 10), 'area': 439.82297127469394, 'extent': [60, 72.1]}, {'address': 'B', 'radius': 4, 'axis': 2, 'center': (45, 15), 'area': 150.79644737232002, 'extent': [0, 6]}], 'actual_oblique_end_ellipses': [{'address': 'T', 'normal': (-0.19611613513818402, 0, 0.9805806756909201), 'center': (18, 18, 32), 'actual_minor_radius': 10.0, 'actual_major_radius': 10.198039027186, 'actual_area': 320.3808448882954}, {'address': 'S', 'normal': (0.9578262852211513, -0.2873478855663454, 0), 'center': (70, 35, 10), 'actual_minor_radius': 7.0, 'actual_major_radius': 7.308214556237, 'actual_area': 160.71603212512503}], 'actual_end_ellipse_station_evaluations': 80, 'actual_blind_floor_z6': True, 'actual_faces': 12, 'actual_integral_boss_count': 2, 'actual_probes': 1540, 'actual_material_sections': {'A': {'loop_areas_mm2': [1408.2509842673433], 'independent_exact_area': 1408.250984267225}, 'B': {'loop_areas_mm2': [3139.999999999959], 'independent_exact_area': 3140}, 'V': {'loop_areas_mm2': [1380.9454083401624], 'independent_exact_area': 1380.945408340067}}} {'contours': 1019, 'raster': 7930, 'cut_marks': 6, 'cut_stroke_mm': 8, 'cut_offset_mm': 2.5, 'hatch_groups': 3, 'actual_projected_circle_radius_errors_mm': {'T': 0.005590146769410609, 'R': 0.004129900387718877, 'D': 0.00228853530471973}}
+REPLAY PASS
+REJECT T_reverse 
+REJECT T_flat 
+REJECT T_height 
+REJECT T_radius 
+REJECT T_shift 
+REJECT S_reverse 
+REJECT S_flat 
+REJECT S_height 
+REJECT S_radius 
+REJECT S_shift 
+REJECT B_shift 
+REJECT B_depth 
+REJECT B_through 
+REJECT B_radius 
+REJECT no_T 
+REJECT no_S 
+REJECT no_B 
+REJECT wrong_B ('actual CAD contour', (575.0, 230.0), (575.0, 330.0))
+REJECT wrong_bottom ('actual CAD contour', (570.0, 70.0), (570.0, 170.0))
+REJECT missing_hatch actual hatch clips
+REJECT short_cut cut stroke length8 and outer offset2.5
+REJECT reverse_A 
+REJECT wrong_depth ('vertical dimension', '6')
+REJECT wrong_T ('addressed note', 'Торец T: при X=8, Z=30; при X=28, Z=34.')
+REJECT missing_axes 
+REJECT faceted_projection ('missing true circular projection', (136, 289), 20)
+REJECT crowded_label_A ('address label', 'А', 88.5, 281.0)
+REJECT authority_designation 
+REJECT authority_revision 
+REJECT authority_manufacturing_release_allowed 
+REJECT covered_actual_glyph actual selected glyph masked
+PASS 31

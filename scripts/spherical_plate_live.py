@@ -135,7 +135,7 @@ def layout(g,r):
     TT=[('1. X от средней вертикальной плоскости, Y от А–А.',322),('2. Глубина сферы от плоскости дна ступени.',328),('3. Зенковки со стороны ступени.',334),('4. Неуказанные поверхности: общий знак Ra.',340),('5. Учебный лист. Не для производства.',352)]
     for text,yy in TT:tx(text,(405,yy),(404,yy-6,588,yy+2),center=False)
     return texts,lines,arrows,marks,rough,TT
-def render(step,pdf,g,r,mutation=None):
+def render(step,pdf,g,r,mutation=None,*,live_terminal=True,live_hidden=False):
     validate(g,r);f,t,a,b,c,ev=actual_views(step,g);z=g['size_mm'];q=g['seat'];L,W,T=z['length'],z['width'],z['thickness'];sx=q['x']
     s=Sheet(pdf);s.c.setTitle(r['designation']+' - '+NAME);s.rect(20,5,589,415,.6)
     outline(s,f,front);outline(s,t,top)
@@ -152,6 +152,10 @@ def render(step,pdf,g,r,mutation=None):
     for j,p in enumerate(g['ports']):
         fn=B if j!=1 else C;xx=p['x'] if j!=1 else -p['x'];s.center(fn((xx,T+6)),fn((xx,-5)),anchors=[fn((xx,0))])
     texts,lines,arrows,marks,rough,TT=layout(g,r)
+    if live_terminal:
+        from live_cut_fourth3 import strip_layout,draw_roles
+        texts,lines,arrows=strip_layout(texts,lines,arrows,marks)
+        if not live_hidden:draw_roles(s,g,'spherical_plate',mutation)
     for a0,b0,w in lines:s.line(a0,b0,w)
     for p,d in arrows:
         dx,dy=d;m=math.hypot(dx,dy);s.arrow(*p,dx/m,(-dy if mutation=='reverse_cut' and p==marks[0][0] else dy)/m)
@@ -172,10 +176,15 @@ def render(step,pdf,g,r,mutation=None):
         for j,text in enumerate(row):s.text((COLS[j]+COLS[j+1])/2,ROWS[i]+8,text,3.5)
     form1(s,designation=r['designation'],name=NAME,material=r['material'],scale='2:1',page_format='А2',revision=r['revision'],auxiliary=True,blank_organization=True,name_size=3.5)
     s.finish();return ev
-def audit(step,pdf,g,r):
+def audit(step,pdf,g,r,*,live_terminal=True):
+    from live_cut_fourth3 import receipt,strip_layout,expected
+    terminal_receipt=receipt(pdf,step,g,r,'spherical_plate') if live_terminal else None
     if not __debug__:raise RuntimeError('SPHERICAL_PLATE: Python -O audit disabled.')
     limits=validate(g,r);f,t,a,b,c,ev=actual_views(step,g);z=g['size_mm'];q=g['seat'];L,W,T=z['length'],z['width'],z['thickness'];sx=q['x'];floor=T-q['step_depth']
     texts,lines,arrows,marks,rough,TT=layout(g,r)
+    if live_terminal:
+        texts,lines,arrows=strip_layout(texts,lines,arrows,marks)
+        for _,lab,(x,y),_ in expected('spherical_plate',g):texts.append((lab,(x,y),(x-8,y-12,x+8,y+4),False,7,True))
     with fitz.open(str(pdf)) as doc:
         page,=doc;assert abs(page.rect.width/U-594)<.02 and abs(page.rect.height/U-420)<.02
         form=verify_form1(page,page_format='А2',designation=r['designation'],name=NAME,material=r['material'],scale='2:1',revision=r['revision'],blank_organization=True)
@@ -325,7 +334,7 @@ def audit(step,pdf,g,r):
                 txt(text,rect,3.5 if i and any(c.isdigit() for c in text) else None)
         txt('Ra '+r['roughness']['general'],(528,8,563,23));txt('(',(561,7,570,23));txt(')',(582,7,589,23));
         txt(r['designation'],(469,360,579,375));txt(r['title'],(469,375,539,400));txt(r['material'],(469,400,539,415))
-    return {'pdf_sha256':sha(pdf),'step_sha256':g['step_sha256'],'ideal_limit_check':limits,'form1':form,'section_areas_compared':ev,'HLR_samples':sample_counts,'HLR_segment_counts':seg_counts,'physical_section_label_heights_mm':labels,'physical_dimension_digit_heights_mm':[min(numbers),max(numbers)],'hatch_regions_checked':len(hatch),'size_addresses':5,'seat_addresses':6,'hole_addresses':15,'roughness_groups':3,'general_finish':rough_e,'release_allowed':False}
+    return {**({'live_cut_terminal':terminal_receipt} if live_terminal else {}),'pdf_sha256':sha(pdf),'step_sha256':g['step_sha256'],'ideal_limit_check':limits,'form1':form,'section_areas_compared':ev,'HLR_samples':sample_counts,'HLR_segment_counts':seg_counts,'physical_section_label_heights_mm':labels,'physical_dimension_digit_heights_mm':[min(numbers),max(numbers)],'hatch_regions_checked':len(hatch),'size_addresses':5,'seat_addresses':6,'hole_addresses':15,'roughness_groups':3,'general_finish':rough_e,'release_allowed':False}
 def generate(step,req,out,lib,cad_python):
     if out.exists() or out.is_symlink() or not out.parent.is_dir():raise ValueError('Нужна новая папка.')
     p=subprocess.run([cad_python,str(Path(__file__).with_name('spherical_plate_live_geometry.py')),str(step),'--freecad-lib',str(lib)],capture_output=True,text=True,timeout=120)

@@ -126,11 +126,15 @@ def layout(g,r):
            '6. Материал не назначен.' if r['material']==NO_MATERIAL else '6. Материал учебный, из исходного задания.','7. Учебный лист. Не для производства.']
     for i,v in enumerate(notes):tx(v,(652,478+i*7),size=3.25,ct=False)
     return {'lines':ls,'arrows':ars,'texts':ts,'rough':rough,'marks':marks,'centers':center,'tapers':tapers}
-def render(step,pdf,g,r,mut=None):
+def render(step,pdf,g,r,mut=None,*,live_terminal=True,live_hidden=False):
     validate(g,r);f,t,a,b=actual_views(step,g)
     s=S(pdf,paper_mode=True);s.w,s.h=841,594;s.c.setPageSize((841*U,594*U));s.c.setTitle(r['designation']+' - '+NAME);s.rect(20,5,836,589,.6)
     outline(s,f,F);outline(s,t,T);cut(s,a,A,removed=mut=='A_section_only',omit_hatch=mut=='A_unhatched');cut(s,b,B,removed=mut!='B_full_cut',omit_hatch=mut=='B_unhatched')
     z=layout(g,r)
+    if live_terminal:
+        from live_cut_fourth3 import strip_opposed,draw_roles
+        z=strip_opposed(z)
+        if not live_hidden:draw_roles(s,g,'opposed_inner_cone_spindle',mut)
     for a0,b0,boxes in z['centers']:draw_center(s,a0,b0,break_boxes=boxes,width=L)
     for a0,b0,w in z['lines']:s.line(a0,b0,w)
     for i,(q,d,sect) in enumerate(z['arrows']):
@@ -156,9 +160,14 @@ def render(step,pdf,g,r,mut=None):
 def need(b,msg):
     if not b:raise ValueError('OPPOSED_INNER_PDF: '+str(msg))
 def eq(a,b,t=.00003):return len(a)==len(b) and all(abs(x-y)<t for x,y in zip(a,b))
-def audit(step,pdf,g,r):
+def audit(step,pdf,g,r,*,live_terminal=True):
+    from live_cut_fourth3 import receipt,strip_opposed,expected
+    terminal_receipt=receipt(pdf,step,g,r,'opposed_inner_cone_spindle') if live_terminal else None
     if not __debug__:raise RuntimeError('Python -O запрещён.')
     limits=validate(g,r);f,t,a,b=actual_views(step,g);z=layout(g,r);p0=g['nominals']
+    if live_terminal:
+        z=strip_opposed(z)
+        for _,lab,(x,y),_ in expected('opposed_inner_cone_spindle',g):z['texts'].append((lab,(x,y),False,7,True,None))
     with fitz.open(pdf) as doc:
         need(len(doc)==1 and not doc[0].rotation,'one A1 page');p=doc[0]
         stamp=verify_form1(p,page_format='А1',designation=r['designation'],name=NAME,scale='2:1',material=material_display(r),revision=r['revision'],blank_organization=True)
@@ -246,7 +255,7 @@ def audit(step,pdf,g,r):
     gs=glyph_screen(pdf);ps=paper_screen(pdf);ns=normcheck(pdf)
     need(gs.get('state')=='NO_SELECTED_INK_OVERLAP',('actual glyph collision/unsupported',gs))
     need(all(x['candidate_paths_below']==0 for x in ps['pages']),('paper width',ps));need(not ns,('normcheck',ns))
-    result={'pdf_sha256':sha(pdf),'step_sha256':g['step_sha256'],'ideal_limit_check':limits,'form1':stamp,'field26':ff,'auxiliary_graphs':'19–25 physical checked','native_contour_counts':counts,'removed_section_only':True,'dimension_addresses':len(dimension_keys),'physical_lines':len(z['lines']),'physical_arrows':len(z['arrows']),'hatch_material_probes':hc,'hatch_void_probes':vc,'glyph_screen':gs,'paper_screen':ps,'text_normcheck':ns,'release_allowed':False}
+    result={**({'live_cut_terminal':terminal_receipt} if live_terminal else {}),'pdf_sha256':sha(pdf),'step_sha256':g['step_sha256'],'ideal_limit_check':limits,'form1':stamp,'field26':ff,'auxiliary_graphs':'19–25 physical checked','native_contour_counts':counts,'removed_section_only':True,'dimension_addresses':len(dimension_keys),'physical_lines':len(z['lines']),'physical_arrows':len(z['arrows']),'hatch_material_probes':hc,'hatch_void_probes':vc,'glyph_screen':gs,'paper_screen':ps,'text_normcheck':ns,'release_allowed':False}
     return json.loads(json.dumps(result,ensure_ascii=False,allow_nan=False))
 def write(path,o):path.write_text(json.dumps(o,ensure_ascii=False,indent=2,allow_nan=False)+'\n')
 def generate(step,req,out,lib=None,cad_python=None):

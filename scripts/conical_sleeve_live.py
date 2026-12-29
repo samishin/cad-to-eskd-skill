@@ -91,7 +91,7 @@ def cone_tip(g,f):
     return A((h+f*(H-h),r0+f*(r1-r0)))
 def arrow_lead(s,t,b):
     s.line(t,b,.22);dx,dy=t[0]-b[0],t[1]-b[1];m=math.hypot(dx,dy);s.arrow(*t,dx/m,dy/m)
-def draw(path,step,g,r,*,mutation=''):
+def draw(path,step,g,r,*,mutation='',live_terminal=True,live_hidden=False):
     validate(g,r);t,a=projections(step,g);s=Sheet(path);s.c.setTitle(r['designation']+' - '+NAME);s.rect(20,5,589,415,.6)
     outline(s,t,end);section(s,a,wrong=mutation=='wrong_hatch')
     z,h,H,R,b,c,r0,r1=g['size'];rp=SC*R/2;p=r['plane_from_flange_mm'];D=r['diameter_at_plane_mm'];xp=X+SC*p
@@ -99,7 +99,11 @@ def draw(path,step,g,r,*,mutation=''):
     s.center((X-8,Y),(X+SC*H+8,Y),anchors=[(xp,Y)])
     if mutation!='missing_control_line':s.center((xp,Y-SC*D/2-8),(xp,Y+SC*D/2+8),anchors=[(xp,Y)])
     for cx in (V-rp-8,V+rp+8):
-        s.line((cx-3,Y),(cx+3,Y),.8);s.line((cx,Y+8),(cx,Y),.22);s.arrow(cx,Y,0,1 if mutation=='reverse_cut' else -1);s.text(cx,Y+16,'А',7)
+        if live_terminal:
+            if not live_hidden:
+                from live_cut_terminal import role_draw
+                role_draw(s,(cx,Y),-1 if cx<V else 1,.8,size=7,label_dy=23.,mutation='wrong_role' if mutation=='reverse_cut' else mutation if mutation in ('short','wrong_offset','wrong_plane','wrong_role') else None)
+        else:s.line((cx-3,Y),(cx+3,Y),.8);s.line((cx,Y+8),(cx,Y),.22);s.arrow(cx,Y,0,1 if mutation=='reverse_cut' else -1);s.text(cx,Y+16,'А',7)
     s.text(330,25,'А-А',4 if mutation=='small_label' else 7)
     for k,spec in dimensions(g,r).items():
         aa,bb=spec['tips'];s.line(*spec.get('line',(aa,bb)),.22)
@@ -130,7 +134,9 @@ def draw(path,step,g,r,*,mutation=''):
     form1(s,designation=r['designation'],name=r['title'],material=r['material'],scale='2,5:1',page_format='А2',revision=r['revision'],auxiliary=True,blank_organization=True,name_size=3.5)
     s.finish()
 
-def audit(path,step,g,r):
+def audit(path,step,g,r,*,live_terminal=True):
+    from live_cut_second3 import receipt
+    terminal_receipt=receipt(path,step,g,r,'conical_sleeve') if live_terminal else None
     limits=validate(g,r);t,a=projections(step,g)
     with fitz.open(str(path)) as doc:
         if len(doc)!=1:raise ValueError('CONE_PDF: один лист.')
@@ -174,7 +180,8 @@ def audit(path,step,g,r):
                 l,u=sorted((horizontals[0][0][0],horizontals[0][1][0]))
                 if not all(exact(q,v,thin) for q,v in [((l,ty-4.8),(l,ty+.7)),((l,ty+.7),(u,ty+.7)),((u,ty+.7),(u,ty-4.8))]):raise ValueError('CONE_BASIC: неполная рамка.')
             text_rects.append((rect,dev['layout'] if dev else 'same_height'))
-        for cx in (V-rp-8,V+rp+8):arrow_at((cx,Y),(0,-1))
+        if not live_terminal:
+            for cx in (V-rp-8,V+rp+8):arrow_at((cx,Y),(0,-1))
         for center in [(V,Y),(xp,Y)]:
             check_cross(p,center);check_raster_cross(p,center)
         for tip,bend in [(cone_tip(g,.35),(334,58)),(cone_tip(g,.65),(435,75))]:
@@ -243,7 +250,7 @@ def audit(path,step,g,r):
                 hs.append(height)
             if not hs or not any(abs(v-3.5)<.13 for v in hs):raise ValueError('CONE_FONT: размерный свидетель отсутствует.')
             dim_h.append([min(hs),max(hs)]);digit_counts.append(len(hs))
-        return {'pdf_sha256':sha(path),'form':stamp,'dimensions_checked':7,'basic_dimensions_checked':1,'cone_sign_checked':True,'actual_HLR_counts':[len(q) for q in groups],'control_plane_mm':r['plane_from_flange_mm'],'control_diameter_mm':r['diameter_at_plane_mm'],'ideal_limit_check':limits,'physical_image_label_heights_mm':label_h,'physical_dim_height_ranges_mm':dim_h,'dimension_raster_digit_counts':digit_counts,'live_layout_scope':g['live_layout'],'release_allowed':False}
+        return {**({'live_cut_terminal':terminal_receipt} if live_terminal else {}),'pdf_sha256':sha(path),'form':stamp,'dimensions_checked':7,'basic_dimensions_checked':1,'cone_sign_checked':True,'actual_HLR_counts':[len(q) for q in groups],'control_plane_mm':r['plane_from_flange_mm'],'control_diameter_mm':r['diameter_at_plane_mm'],'ideal_limit_check':limits,'physical_image_label_heights_mm':label_h,'physical_dim_height_ranges_mm':dim_h,'dimension_raster_digit_counts':digit_counts,'live_layout_scope':g['live_layout'],'release_allowed':False}
 def generate(step,reqpath,out,lib,cad_python):
     if out.exists() or out.is_symlink() or not out.parent.is_dir():raise ValueError("Нужна новая папка результата.")
     before=sha(step);r=jsonread(reqpath)

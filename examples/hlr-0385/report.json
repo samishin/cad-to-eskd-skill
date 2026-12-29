@@ -1,0 +1,262 @@
+{
+  "status": "PASS",
+  "geometry": {
+    "actual_volume": 118829.77895553011,
+    "actual_6_plane_witnesses": [
+      {
+        "address": "V_lower",
+        "area_mm2": 301.7349830563238,
+        "normal": [
+          0.29827499313600375,
+          0.954479978035012,
+          0.0
+        ],
+        "vertices": [
+          [
+            84.0,
+            43.0,
+            0.0
+          ],
+          [
+            84.0,
+            43.0,
+            18.0
+          ],
+          [
+            100.0,
+            38.0,
+            18.0
+          ],
+          [
+            100.0,
+            38.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "address": "V_upper",
+        "area_mm2": 394.7708195903036,
+        "normal": [
+          0.6839411288811967,
+          -0.7295372041402098,
+          0.0
+        ],
+        "vertices": [
+          [
+            100.0,
+            58.0,
+            0.0
+          ],
+          [
+            100.0,
+            58.0,
+            18.0
+          ],
+          [
+            84.0,
+            43.0,
+            18.0
+          ],
+          [
+            84.0,
+            43.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "address": "P_floor",
+        "area_mm2": 247.38633753699335,
+        "normal": [
+          -0.2425356250360977,
+          -0.0,
+          0.9701425001453908
+        ],
+        "vertices": [
+          [
+            46.0,
+            52.0,
+            9.0
+          ],
+          [
+            62.0,
+            32.0,
+            13.0
+          ],
+          [
+            38.0,
+            32.0,
+            7.0
+          ]
+        ]
+      },
+      {
+        "address": "P_wall0",
+        "area_mm2": 191.99999999994182,
+        "normal": [
+          -0.0,
+          1.0,
+          0.0
+        ],
+        "vertices": [
+          [
+            62.0,
+            32.0,
+            13.0
+          ],
+          [
+            38.0,
+            32.0,
+            7.0
+          ],
+          [
+            62.0,
+            32.0,
+            18.0
+          ],
+          [
+            38.0,
+            32.0,
+            18.0
+          ]
+        ]
+      },
+      {
+        "address": "P_wall1",
+        "area_mm2": 179.28747864811982,
+        "normal": [
+          -0.7808688094432255,
+          -0.6246950475541804,
+          2.0549861012095936e-16
+        ],
+        "vertices": [
+          [
+            46.0,
+            52.0,
+            9.0
+          ],
+          [
+            62.0,
+            32.0,
+            13.0
+          ],
+          [
+            46.0,
+            52.0,
+            18.0
+          ],
+          [
+            62.0,
+            32.0,
+            18.0
+          ]
+        ]
+      },
+      {
+        "address": "P_wall2",
+        "area_mm2": 215.40659228538178,
+        "normal": [
+          0.9284766908852593,
+          -0.3713906763541038,
+          -0.0
+        ],
+        "vertices": [
+          [
+            38.0,
+            32.0,
+            7.0
+          ],
+          [
+            46.0,
+            52.0,
+            9.0
+          ],
+          [
+            38.0,
+            32.0,
+            18.0
+          ],
+          [
+            46.0,
+            52.0,
+            18.0
+          ]
+        ]
+      }
+    ],
+    "actual_C_half_cylinder_radius_mm": 9,
+    "actual_P_floor_vertex_heights_mm": [
+      7,
+      13,
+      9
+    ],
+    "actual_faces": 15,
+    "actual_top_inner_wires": 1,
+    "actual_bottom_inner_wires": 0,
+    "actual_void_components": 3,
+    "actual_probes": 1220,
+    "actual_material_sections": {
+      "A": {
+        "loop_areas_mm2": [
+          1098.0
+        ],
+        "actual_material_area_mm2": 1098.0
+      },
+      "B": {
+        "loop_areas_mm2": [
+          1419.659999999993
+        ],
+        "actual_material_area_mm2": 1419.659999999993
+      },
+      "V": {
+        "loop_areas_mm2": [
+          1642.5600000000325
+        ],
+        "actual_material_area_mm2": 1642.5600000000325
+      }
+    }
+  },
+  "pdf": {
+    "contours": 615,
+    "raster": 7816,
+    "cut_marks": 6,
+    "cut_stroke_mm": 8,
+    "cut_offset_mm": 2.5,
+    "hatch_groups": 3
+  },
+  "negative_count": 27,
+  "negatives": [
+    "C_shift",
+    "C_radius",
+    "C_closed",
+    "V_mirror",
+    "V_shift",
+    "V_apex",
+    "P_shift",
+    "P_reverse",
+    "P_flat",
+    "P_through",
+    "P_depth",
+    "no_C",
+    "no_V",
+    "no_P",
+    "wrong_B",
+    "wrong_bottom",
+    "missing_hatch",
+    "short_cut",
+    "reverse_A",
+    "wrong_floor",
+    "missing_axes",
+    "crowded_BV",
+    "crowded_axis_A",
+    "authority_designation",
+    "authority_revision",
+    "authority_manufacturing_release_allowed",
+    "covered_actual_glyph"
+  ],
+  "exact_pdf_replay": true,
+  "fresh_normalized_STEP_exact": true,
+  "source_semantic_review_required": false,
+  "manufacturing_release_allowed": false
+}

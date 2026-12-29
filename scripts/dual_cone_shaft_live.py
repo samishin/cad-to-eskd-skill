@@ -101,7 +101,7 @@ def layout(g,r):
         ('6. Материал не назначен.' if r['material']==NO_MATERIAL else '6. Материал учебный, из исходного задания.',340),('7. Учебный лист. Не для производства.',352)]
     for text,yy in TT:tx(text,(405,yy),(404,yy-6,588,yy+2),center=False)
     return texts,lines,arrows,marks,rough,TT
-def render(step,pdf,g,r,mutation=None):
+def render(step,pdf,g,r,mutation=None,*,live_terminal=True,live_hidden=False):
     validate(g,r);f,t,a,b,ev=actual_views(step,g);X=[0]+[g['stations_mm'][f'x{i}'] for i in range(1,7)];w,tc,z=[g['slot'][k] for k in ('width','end_center_x','floor_z')]
     s=Sheet(pdf);s.c.setTitle(r['designation']+' - '+NAME);s.rect(20,5,589,415,.6)
     outline(s,f,F);outline(s,t,T)
@@ -111,6 +111,10 @@ def render(step,pdf,g,r,mutation=None):
     for fn in (F,T,A,B):s.center(fn((-9,0)),fn((X[6]+9,0)),anchors=[fn((0,0)),fn((X[6],0))]+([fn((tc,0))] if fn==T else []))
     s.center(T((tc,w/2+5)),T((tc,-w/2-5)),anchors=[T((tc,0))])
     texts,lines,arrows,marks,rough,TT=layout(g,r)
+    if live_terminal:
+        from live_cut_fourth3 import strip_layout,draw_roles
+        texts,lines,arrows=strip_layout(texts,lines,arrows,marks)
+        if not live_hidden:draw_roles(s,g,'dual_cone_shaft',mutation)
     for a0,b0,w0 in lines:s.line(a0,b0,w0)
     for p,d in arrows:
         dx,dy=d;m=math.hypot(dx,dy);s.arrow(*p,dx/m,(-dy if mutation=='reverse_cut' and p==marks[0][0] else dy)/m)
@@ -132,10 +136,15 @@ def render(step,pdf,g,r,mutation=None):
         for j,text in enumerate(row):s.text((COLS[j]+COLS[j+1])/2,ROWS[i]+8,text,3.5)
     form1(s,designation=r['designation'],name=NAME,material=material_display(r),scale='2:1',page_format='А2',revision=r['revision'],auxiliary=True,blank_organization=True,name_size=3.5)
     s.finish();return ev
-def audit(step,pdf,g,r):
+def audit(step,pdf,g,r,*,live_terminal=True):
+    from live_cut_fourth3 import receipt,strip_layout,expected
+    terminal_receipt=receipt(pdf,step,g,r,'dual_cone_shaft') if live_terminal else None
     if not __debug__:raise RuntimeError('DUAL_CONE_SHAFT: Python -O audit disabled.')
     limits=validate(g,r);f,t,a,b,ev=actual_views(step,g);X=[0]+[g['stations_mm'][f'x{i}'] for i in range(1,7)];r1=g['diameters_mm']['d1']/2;slot_w,tc,z=[g['slot'][k] for k in ('width','end_center_x','floor_z')]
     texts,lines,arrows,marks,rough,TT=layout(g,r)
+    if live_terminal:
+        texts,lines,arrows=strip_layout(texts,lines,arrows,marks)
+        for _,lab,(x,y),_ in expected('dual_cone_shaft',g):texts.append((lab,(x,y),(x-8,y-12,x+8,y+4),False,7,True))
     with fitz.open(str(pdf)) as doc:
         page,=doc;assert abs(page.rect.width/U-594)<.02 and abs(page.rect.height/U-420)<.02
         form=verify_form1(page,page_format='А2',designation=r['designation'],name=NAME,material=material_display(r),scale='2:1',revision=r['revision'],blank_organization=True)
@@ -289,7 +298,7 @@ def audit(step,pdf,g,r):
             txt('Ra '+r['roughness']['remaining'],(528,8,563,23));txt('(',(561,7,570,23));txt(')',(582,7,589,23))
         txt(r['designation'],(469,360,579,375));txt(r['title'],(469,375,539,400))
         if r['material']!=NO_MATERIAL:txt(r['material'],(469,400,539,415))
-    return {'pdf_sha256':sha(pdf),'step_sha256':g['step_sha256'],'ideal_limit_check':limits,'form1':form,'section_areas_compared':ev,'HLR_samples':sample_counts,'HLR_segment_counts':seg_counts,'physical_section_label_heights_mm':labels,'physical_dimension_digit_heights_mm':[min(numbers),max(numbers)],'hatch_regions_checked':len(hatch),'station_addresses':6,'diameter_addresses':4,'slot_addresses':3,'roughness_groups':3,'adaptive_geometry':g['high_precision'],'general_finish':rough_e,'release_allowed':False}
+    return {**({'live_cut_terminal':terminal_receipt} if live_terminal else {}),'pdf_sha256':sha(pdf),'step_sha256':g['step_sha256'],'ideal_limit_check':limits,'form1':form,'section_areas_compared':ev,'HLR_samples':sample_counts,'HLR_segment_counts':seg_counts,'physical_section_label_heights_mm':labels,'physical_dimension_digit_heights_mm':[min(numbers),max(numbers)],'hatch_regions_checked':len(hatch),'station_addresses':6,'diameter_addresses':4,'slot_addresses':3,'roughness_groups':3,'adaptive_geometry':g['high_precision'],'general_finish':rough_e,'release_allowed':False}
 
 def generate(step,req,out,lib,cad_python):
     if out.exists() or out.is_symlink() or not out.parent.is_dir():raise ValueError('Нужна новая папка.')

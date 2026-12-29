@@ -1,0 +1,73 @@
+{
+  "registry_sha256": "5ae59dccd5d403e759901f8febc22c4c6582eb3d9d12a043d20862a0492df911",
+  "registered_count": 338,
+  "closest_actual_rows": [
+    {
+      "id": "СПУРВ.0055",
+      "profile": "ramp_pocket",
+      "status": "training",
+      "step": "examples/ramp-pocket/plate.step",
+      "cad_sha256": "41ea858e7c9a11d3532eb5154ab1e4fbe0bb4ec71f85a1bfc066b3e51c0ab660",
+      "pdf": "examples/ramp-pocket/drawing.pdf",
+      "pdf_sha256": "db8868346d36da21915063c67724f98845046f7ce8fd0b3345825f0cfdd31f1b",
+      "requirements": "examples/ramp-pocket/requirements.json",
+      "requirements_sha256": "547013ff1fdaa289efe9eb7304c7c8dd2534868cc81292e0a4328cdc9363415b"
+    },
+    {
+      "id": "СПУРВ.0144",
+      "profile": "round_rounded_rectangle_loft_guard",
+      "step": "examples/hlr-0144/SPURV-0144.step",
+      "pdf": "examples/hlr-0144/SPURV-0144.pdf",
+      "requirements": "examples/hlr-0144/corpus-passport.json",
+      "cad_sha256": "e32d06dbfe2db475ddf1dbbca8431ba20b25f39da4c9c2c899b22240450421e4",
+      "pdf_sha256": "592c24b2259232e7688c4a74d06bbbae08929c9a99cedbbc79a077a9ab66704c",
+      "requirements_sha256": "b1a76639685614e227a396f79a88f4d3da688eb946ba7a0e6a9930b03687e5c6",
+      "status": "training"
+    },
+    {
+      "id": "СПУРВ.0254",
+      "profile": "civil_L_housing_disjoint_elliptic_horizontal_triangular_vertical_cavities",
+      "step": "examples/hlr-0254/SPURV-0254.step",
+      "pdf": "examples/hlr-0254/SPURV-0254.pdf",
+      "requirements": "examples/hlr-0254/corpus-passport.json",
+      "cad_sha256": "8a55011c17241fa27a10d3f3bc675288c7c305fc6bebb97022afb1718348953f",
+      "pdf_sha256": "afb5735e789a20ec80c975b70aa7c2f4da6961f25e52260a10a02cf635b53059",
+      "requirements_sha256": "ae57e5b6f17095a7bb010cf9a7d808e43593f5d29d358e2a368395e75caf3170",
+      "status": "training"
+    },
+    {
+      "id": "СПУРВ.0295",
+      "profile": "civil_two_level_step_plate_nonparallel_blind_polygonal_pockets",
+      "step": "examples/hlr-0295/SPURV-0295.step",
+      "pdf": "examples/hlr-0295/SPURV-0295.pdf",
+      "requirements": "examples/hlr-0295/corpus-passport.json",
+      "cad_sha256": "8e8be5ff1521db489dcb2ec5f3b0e22e6a5bad1acf7e2f605fbed5b572c24c4e",
+      "pdf_sha256": "cb41482a824380ac3ea57fe1b0d374d5766c479a2aee2d24ef199d5602024e20",
+      "requirements_sha256": "f7e40a4e9b9325732b34aa6449830547c21c77986296f12fe2caeeb66c17f962",
+      "status": "training"
+    },
+    {
+      "id": "СПУРВ.0344",
+      "profile": "civil_gauge_template_two_narrow_disjoint_through_capsules_one_unequal_end_tangent_hull_one_edge_open_round_end_notch_min_nominal_web",
+      "step": "examples/hlr-0344/SPURV-0344.step",
+      "pdf": "examples/hlr-0344/SPURV-0344.pdf",
+      "requirements": "examples/hlr-0344/corpus-passport.json",
+      "cad_sha256": "23633dad2c3ee9c18c339755411b04421b454c8099fddd64416f8796adf921b8",
+      "pdf_sha256": "062df1938b1ca42dcf52904aaed1b6282ce0b2711c323186395c535fa5f6dea9",
+      "requirements_sha256": "c22303a6b4948c7597335e8eb00545c7496d0c711ac2320198e426986c94755b",
+      "status": "training"
+    },
+    {
+      "id": "СПУРВ.0363",
+      "profile": "civil_variable_wall_block_two_orthogonal_inclined_pads_two_disjoint_different_inclined_blind_pockets_four_explicit_local_surface_methods",
+      "step": "examples/hlr-0363/SPURV-0363.step",
+      "pdf": "examples/hlr-0363/SPURV-0363.pdf",
+      "requirements": "examples/hlr-0363/corpus-passport.json",
+      "cad_sha256": "13c86757d6f5ac4266d04748f30f74f1b05214a5f68cccb764660108ef011d5a",
+      "pdf_sha256": "bcfd7f944332727567150c7aee6d7e41a633fa7584fbbfcb801b081fc50dee9f",
+      "requirements_sha256": "afdd19dbdb57d292a5447baa54184255af6a812f8c9fa9dbed973173d2739c79",
+      "status": "training"
+    }
+  ],
+  "distinction": "0376 actual opposite axial blind planar loft voids top/bottom with independent through cylinder; not 0295 two top inclined/stepped floors, 0254 orthogonal elliptic/triangular cavities, 0363 two inclined pads, 0344 through planar template or 0144 round-to-rectangular flange guard."
+}

@@ -35,7 +35,7 @@ def layout(g):
         "wall_ra":((DX,DY-18),(331,98),(357,98)),
         "floor_ra":((DX+23,DY),(359,123),(389,123))}
 
-def draw(out,g,swap=None,*,detail_factor=ZOOM,section_shift=0,reverse_section=False,label_factor=1):
+def draw(out,g,swap=None,*,detail_factor=ZOOM,section_shift=0,reverse_section=False,label_factor=1,live_terminal=False,live_hidden=False,terminal_mutation=None):
     s=Sheet(out,420,297)
     d,req=g["dimensions_mm"],g["requirements"]
     tol,r=req["tolerances_mm"],req["roughness_um"]
@@ -79,7 +79,7 @@ def draw(out,g,swap=None,*,detail_factor=ZOOM,section_shift=0,reverse_section=Fa
         text(key,(elbow[0]+end[0])/2+(3 if key.endswith("_ra") else 0),elbow[1]-1.5,size=3.15)
     s.rect(20,5,415,292,.50)
     s.rect(PX,PY,PX+L,PY+W,.5)
-    s.c.setLineWidth(.48*U); s.c.roundRect(*s.p(xl,yb),(xr-xl)*U,(yb-yt)*U,pr*U,stroke=1,fill=0)
+    s.c.setLineWidth((.5 if live_terminal else .48)*U); s.c.roundRect(*s.p(xl,yb),(xr-xl)*U,(yb-yt)*U,pr*U,stroke=1,fill=0)
     xdim("length",PX,PX+L,PY,PY,29)
     xdim("offset_x",PX,xl,PY,yt+pr,46)
     xdim("pocket_length",xl,xr,yb-pr,yb-pr,176)
@@ -88,10 +88,15 @@ def draw(out,g,swap=None,*,detail_factor=ZOOM,section_shift=0,reverse_section=Fa
     ydim("pocket_width",yt,yb,xr-pr,xr-pr,225)
     cy=(yt+yb)/2+section_shift
     sign=1 if reverse_section else -1
-    for x in (PX-7,PX+L+7):
-        s.line((x-2.5,cy),(x+2.5,cy),.65)
-        s.line((x,cy-8*sign),(x,cy),.38);s.arrow(x,cy,0,sign)
-        s.text(x,cy+15,"А",6.6*label_factor)
+    for side,x in zip((-1,1),(PX-7,PX+L+7)):
+        if live_terminal:
+            if not live_hidden:
+                from live_cut_terminal import role_draw
+                role_draw(s,(x,cy),side,.65,look=(0,sign),size=6.6*label_factor,label_dy=19.,mutation=terminal_mutation if side<0 else None)
+        else:
+            s.line((x-2.5,cy),(x+2.5,cy),.65)
+            s.line((x,cy-8*sign),(x,cy),.38);s.arrow(x,cy,0,sign)
+            s.text(x,cy+15,"А",6.6*label_factor)
     leader("plan_radius")
 
     # Один контур с истинными сопряжениями в сечении и отсечённой штриховкой.
@@ -141,7 +146,7 @@ def draw(out,g,swap=None,*,detail_factor=ZOOM,section_shift=0,reverse_section=Fa
     s.finish()
     return zones
 
-def audit(pdf,g,zones):
+def audit(pdf,g,zones,*,live_terminal=False):
     import fitz
     pages=pdf_words(pdf)
     if len(pages)!=1 or any(abs(float(pages[0].get(k))/U-v)>.25 for k,v in (("width",420),("height",297))):
@@ -161,10 +166,10 @@ def audit(pdf,g,zones):
                            name="Плита с глухим карманом",scale="1:1",material=g["requirements"]["material"],
                            revision=None,blank_organization=True)
         scales=verify_pocket_scales(doc[0],g["dimensions_mm"])
-        trace=pocket_trace(doc[0],g["dimensions_mm"])
+        trace=pocket_trace(doc[0],g["dimensions_mm"],live_terminal=live_terminal)
         cy=(yt+yb)/2
         label_height=check_labels(doc[0],(120,21,153,29),
-           [("А",(49,cy+7,59,cy+17)),("А",(PX+g["dimensions_mm"]["length"]+2,cy+7,PX+g["dimensions_mm"]["length"]+12,cy+17)),
+           [("А",(49,cy+(12 if live_terminal else 7),59,cy+(25 if live_terminal else 17))),("А",(PX+g["dimensions_mm"]["length"]+2,cy+(12 if live_terminal else 7),PX+g["dimensions_mm"]["length"]+12,cy+(25 if live_terminal else 17))),
             ("А",(121,187,136,197)),("А",(136,187,151,197)),
             ("Б",(xl+14,fy+7,xl+24,fy+17)),("Б",(309,75,330,86))])
         elems=[item for path in doc[0].get_drawings() for item in path["items"]]
@@ -182,10 +187,14 @@ def audit(pdf,g,zones):
         raise ValueError("А–А: граница плоского дна не соответствует STEP.")
     if gr.ratio((xl+12,SY+3,xr-24,fy-3))>.012 or gr.ratio((xl+12,fy+1.3,xr-11,fy+5))<.028:
         raise ValueError("А–А: потеряно различие между металлом и полостью.")
-    return {"pdf_sha256":sha(pdf),"labels_checked":len(zones),"leaders_checked":len(leaders),
+    result={"pdf_sha256":sha(pdf),"labels_checked":len(zones),"leaders_checked":len(leaders),
             "detail_scale":ZOOM,"label_height":label_height,"drawing_scales":scales,"form1":stamp,"section_trace":trace,"solid_gaps_mm3":g["boolean_gap_mm3"],"release_allowed":False}
+    if live_terminal:
+        from live_cut_terminal import receipt
+        result['live_cut_terminal']=receipt(pdf,g,'pocket',draw)
+    return result
 
-def generate(step, requirements, out, lib, cad_python):
+def generate(step, requirements, out, lib, cad_python,*,live_terminal=False):
     if out.exists() or out.is_symlink() or not out.parent.is_dir():
         raise ValueError("Нужна новая папка результата.")
     cmd=[cad_python,str(Path(__file__).with_name("pocket_geometry.py")),str(step),str(requirements),"--freecad-lib",str(lib)]
@@ -195,7 +204,7 @@ def generate(step, requirements, out, lib, cad_python):
     with tempfile.TemporaryDirectory(dir=out.parent) as tmp:
         stage=Path(tmp)/"checked";stage.mkdir()
         pdf=stage/"drawing.pdf"
-        ev=audit(pdf,g,draw(pdf,g))
+        ev=audit(pdf,g,draw(pdf,g,live_terminal=live_terminal),live_terminal=live_terminal)
         for filename,res in (("geometry.json",g),("acceptance.json",ev)):
             (stage/filename).write_text(json.dumps(res,ensure_ascii=False,indent=2)+"\n")
         stage.rename(out)
@@ -205,7 +214,7 @@ if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)
     cli.add_argument("step",type=Path);cli.add_argument("requirements",type=Path);cli.add_argument("output",type=Path)
     cli.add_argument("--freecad-lib",type=Path,required=True);cli.add_argument("--cad-python",default="/usr/bin/python3")
-    p=cli.parse_args()
-    try:out=generate(p.step,p.requirements,p.output,p.freecad_lib,p.cad_python)
+    cli.add_argument("--live-terminal",action="store_true");p=cli.parse_args()
+    try:out=generate(p.step,p.requirements,p.output,p.freecad_lib,p.cad_python,live_terminal=p.live_terminal)
     except (OSError,ValueError,RuntimeError,subprocess.TimeoutExpired) as exc:cli.exit(2,f"Чертёж не выдан: {exc}\n")
     print(json.dumps(out,ensure_ascii=False,indent=2))

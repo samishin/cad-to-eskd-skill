@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0388",
+  "revision": "01",
+  "profile": "civil_obliquely_translated_true_elliptical_prism_independent_vertical_through_and_two_opposite_round_elliptical_blind_cavities",
+  "name": "Образец учебный с наклонными образующими эллиптической призмы",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "authorial_educational_geometry_confirmed_for_verification",
+    "scope": "Учебная геометрия; проверяемые номиналы, не выпуск КД."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "joining_method": null,
+    "load": null
+  },
+  "geometry": {
+    "body": {
+      "z": [
+        0,
+        40
+      ],
+      "horizontal_ellipse_semiaxes_xy": [
+        30,
+        18
+      ],
+      "center_at_z": "(z/4,0)",
+      "translation_vector": [
+        10,
+        0,
+        40
+      ],
+      "true_ruled_surface": true,
+      "section_planes_parallel_xy": true
+    },
+    "T_vertical_through": {
+      "center_xy": [
+        5,
+        8
+      ],
+      "radius": 4,
+      "axis": [
+        0,
+        0,
+        1
+      ]
+    },
+    "A_top_blind_circular": {
+      "center_xy": [
+        20,
+        -6
+      ],
+      "radius": 3,
+      "z": [
+        32,
+        40
+      ],
+      "floor_z": 32
+    },
+    "B_bottom_blind_ellipse": {
+      "center_xy": [
+        -10,
+        -7
+      ],
+      "semiaxes_xy": [
+        4,
+        2
+      ],
+      "z": [
+        0,
+        7
+      ],
+      "floor_z": 7,
+      "true_elliptical_cylinder": true
+    }
+  },
+  "views": {
+    "top_bottom": "actual translated equal-section ellipses, independent through circle and distinct blind face mouths; coordinate addresses in common geometry origin",
+    "front": "true lateral obliquity and physical x translation10 over z40, not draft or axisymmetric cone",
+    "A-A": "full vertical y8 through T axis, real oblique lateral contours",
+    "Б-Б": "full vertical y-6 through top round blind (B off-plane, rear geometry true)",
+    "В-В": "full vertical y-7 through bottom ellipse center; its actual semi-axis along X, independent depth7",
+    "Г-Г": "full vertical x-10 through bottom ellipse center along Y; its other true semi-axis"
+  }
+}

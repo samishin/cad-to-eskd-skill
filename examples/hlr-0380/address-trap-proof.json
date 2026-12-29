@@ -1,0 +1,147 @@
+{
+  "scope": "supplemental actual readback of already counted four STEP negatives; no additional negative count",
+  "step_sha256": "b18f525c7c59fa441a8d7e913c2d79c9b3accc1209fc50dcd95250299418a490",
+  "cases": {
+    "L_mirror": {
+      "volume_delta_mm3": -2.9103830456733704e-10,
+      "actual_valid_STEP": true,
+      "actual_changed_address_probes": [
+        {
+          "xyz": [
+            6,
+            -5,
+            7
+          ],
+          "nominal": false,
+          "mutated": true
+        },
+        {
+          "xyz": [
+            -6,
+            -5,
+            7
+          ],
+          "nominal": true,
+          "mutated": false
+        }
+      ]
+    },
+    "R_mirror": {
+      "volume_delta_mm3": 2.9103830456733704e-11,
+      "actual_valid_STEP": true,
+      "actual_changed_address_probes": [
+        {
+          "xyz": [
+            -7,
+            4,
+            89
+          ],
+          "nominal": false,
+          "mutated": true
+        },
+        {
+          "xyz": [
+            -7,
+            -4,
+            89
+          ],
+          "nominal": true,
+          "mutated": false
+        },
+        {
+          "xyz": [
+            -7.827,
+            -4.683,
+            82.429
+          ],
+          "nominal": true,
+          "mutated": false
+        },
+        {
+          "xyz": [
+            -3.827,
+            7.317,
+            85.429
+          ],
+          "nominal": false,
+          "mutated": true
+        },
+        {
+          "xyz": [
+            -5.827,
+            -8.683,
+            87.429
+          ],
+          "nominal": true,
+          "mutated": false
+        },
+        {
+          "xyz": [
+            -4.827,
+            4.317,
+            89.429
+          ],
+          "nominal": false,
+          "mutated": true
+        }
+      ]
+    },
+    "F_rotate": {
+      "volume_delta_mm3": -8.731149137020111e-10,
+      "actual_valid_STEP": true,
+      "actual_changed_address_probes": [
+        {
+          "xyz": [
+            22,
+            0,
+            45
+          ],
+          "nominal": false,
+          "mutated": true
+        },
+        {
+          "xyz": [
+            0,
+            22,
+            45
+          ],
+          "nominal": true,
+          "mutated": false
+        },
+        {
+          "xyz": [
+            22,
+            0,
+            51.5
+          ],
+          "nominal": false,
+          "mutated": true
+        }
+      ]
+    },
+    "F_shift": {
+      "volume_delta_mm3": -8.731149137020111e-11,
+      "actual_valid_STEP": true,
+      "actual_changed_address_probes": [
+        {
+          "xyz": [
+            22,
+            0,
+            43.5
+          ],
+          "nominal": true,
+          "mutated": false
+        },
+        {
+          "xyz": [
+            22,
+            0,
+            51.5
+          ],
+          "nominal": false,
+          "mutated": true
+        }
+      ]
+    }
+  }
+}

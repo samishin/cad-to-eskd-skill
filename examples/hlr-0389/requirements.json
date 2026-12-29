@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0389",
+  "revision": "01",
+  "profile": "civil_block_top_true_spherical_cap_blind_recess_independent_side_elliptical_flat_end_blind_cavity_and_triangular_open_through_notch",
+  "name": "Образец учебный со сферической и эллиптической выемками",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "actual_educational_geometry_only_pending_verification",
+    "scope": "Учебная гражданская форма, без рабочего назначения и выпуска КД; ни технология, ни эксплуатационные свойства не установлены."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "joining_method": null,
+    "load": null
+  },
+  "geometry": {
+    "body_xyz": [
+      0,
+      100,
+      0,
+      70,
+      0,
+      30
+    ],
+    "S_top_spherical_cap": {
+      "center_xyz": [
+        30,
+        25,
+        32
+      ],
+      "radius": 10,
+      "opening_plane_z": 30,
+      "lowest_z": 22,
+      "true_sphere": true
+    },
+    "E_side_blind_elliptical": {
+      "axis": "X",
+      "x": [
+        88,
+        100
+      ],
+      "yz_center": [
+        50,
+        14
+      ],
+      "yz_semiaxes": [
+        8,
+        5
+      ],
+      "flat_end_x": 88
+    },
+    "N_edge_open_triangle_through": {
+      "vertices_xy": [
+        [
+          0,
+          50
+        ],
+        [
+          0,
+          65
+        ],
+        [
+          12,
+          57
+        ]
+      ],
+      "z": [
+        0,
+        30
+      ]
+    }
+  },
+  "views": {
+    "top": "actual circular opening radius sqrt(96), sphere radius10 separately on actual axial section; triangular edge-open notch",
+    "right": "true side ellipse semi-axes8,5, no circular substitution",
+    "A-A": "full vertical y25 through sphere center and true floor z22",
+    "Б-Б": "full vertical x94 through actual elliptical side cavity, true yz profile",
+    "В-В": "full horizontal z14 through E axis, depth12 and planar floor, distinct N notch",
+    "Г-Г": "full vertical y57 through open N and actual rear material"
+  },
+  "source_plan_provenance": {
+    "sha256": "1288c713e77a7a5effcd59773375db297835f89f3223d5868e5530c3f276f921",
+    "revision": "SOURCE-PLAN-01",
+    "no_nominal_changes": true
+  }
+}

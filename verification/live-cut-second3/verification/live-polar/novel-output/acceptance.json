@@ -1,0 +1,815 @@
+{
+  "live_cut_terminal": {
+    "policy": "source-addressed-cut-terminal-round-a3-a2-v1",
+    "scope": "selected source-derived A3/A2 physical cut roles; adoption of Fig14 style; no universal or production claim",
+    "pdf_sha256": "a25a3afe82ce5aa3bf99e4978769e567bd18320180d6c130d7e1ea9c0377c185",
+    "geometry_canonical_sha256": "ab7fc49a8ab77f9320e77f8854c1999e28bbc5e8af2f46e9f82f7b881db536ca",
+    "source_step_sha256": "2202749d0b47a924f1a4af8073e4e219b9d3432fb2c98e331b941ba2b29f8047",
+    "source_main_contour": [
+      {
+        "paths": [
+          1
+        ],
+        "bbox_mm": [
+          42.0,
+          126.0,
+          318.0,
+          402.0
+        ],
+        "width_mm": 0.6
+      }
+    ],
+    "physical_roles": [
+      {
+        "id": "А:left",
+        "role": "cut",
+        "expected_tip_mm": [
+          33.0,
+          264
+        ],
+        "issues": [],
+        "tip_mm": [
+          33.00000175899929,
+          263.999949476454
+        ],
+        "actual_tip_mm": [
+          33.00000175899929,
+          263.999949476454
+        ],
+        "address_delta_mm": 5.055415689874927e-05,
+        "head_mm": 5.499987284342409,
+        "head_midpoint_projection_mm": 5.49998728434241,
+        "head_wing_axial_mm": [
+          5.49998728434241,
+          5.49998728434241
+        ],
+        "head_wing_transverse_mm": [
+          0.8465272479587185,
+          -0.8465326309204073
+        ],
+        "actual_axis_base_intersection_mm": [
+          33.00000175899929,
+          269.4999367607964
+        ],
+        "angle_deg": 17.500018943038892,
+        "head_ink": {
+          "total": 3157,
+          "dark": 3157,
+          "fraction": 1.0,
+          "bands": {
+            "0:True": [
+              22,
+              22
+            ],
+            "0:False": [
+              10,
+              10
+            ],
+            "1:False": [
+              98,
+              98
+            ],
+            "1:True": [
+              120,
+              120
+            ],
+            "2:False": [
+              202,
+              202
+            ],
+            "2:True": [
+              224,
+              224
+            ],
+            "3:False": [
+              306,
+              306
+            ],
+            "3:True": [
+              328,
+              328
+            ],
+            "4:False": [
+              410,
+              410
+            ],
+            "4:True": [
+              432,
+              432
+            ],
+            "5:False": [
+              492,
+              492
+            ],
+            "5:True": [
+              513,
+              513
+            ]
+          },
+          "visible": true
+        },
+        "actual_shaft_tip_mm": [
+          33.00000175899929,
+          263.999949476454
+        ],
+        "actual_shaft_far_mm": [
+          33.00000175899929,
+          275.99994913736975
+        ],
+        "actual_shaft_angle_deviation_deg": 0.0,
+        "shaft_tip_gap_mm": 0.0,
+        "shaft_width_mm": 0.2499998597635163,
+        "actual_shaft_base_intersection_mm": [
+          33.00000175899929,
+          269.4999367607964
+        ],
+        "free_shaft_mm": 6.500012376573352,
+        "head_on_shaft_segment_mm": 5.49998728434241,
+        "free_shaft_declared_axis_projection_mm": 6.500012376573353,
+        "shaft_ink": {
+          "total": 543,
+          "dark": 543,
+          "fraction": 1.0,
+          "bands": {
+            "18": [
+              12,
+              12
+            ],
+            "17": [
+              30,
+              30
+            ],
+            "16": [
+              30,
+              30
+            ],
+            "15": [
+              30,
+              30
+            ],
+            "14": [
+              30,
+              30
+            ],
+            "13": [
+              30,
+              30
+            ],
+            "12": [
+              30,
+              30
+            ],
+            "11": [
+              27,
+              27
+            ],
+            "10": [
+              30,
+              30
+            ],
+            "9": [
+              30,
+              30
+            ],
+            "8": [
+              30,
+              30
+            ],
+            "7": [
+              30,
+              30
+            ],
+            "6": [
+              30,
+              30
+            ],
+            "5": [
+              30,
+              30
+            ],
+            "4": [
+              30,
+              30
+            ],
+            "3": [
+              30,
+              30
+            ],
+            "2": [
+              30,
+              30
+            ],
+            "1": [
+              30,
+              30
+            ],
+            "0": [
+              24,
+              24
+            ]
+          },
+          "visible": true
+        },
+        "tick_length_mm": 8.200005510118274,
+        "tick_tip_offset_mm": 2.500003517998586,
+        "tick_actual_shaft_offset_mm": 2.500003517998586,
+        "tick_projected_offset_mm": 2.500003517998586,
+        "tick_axis_intersection_mm": [
+          33.00000175899929,
+          263.999949476454
+        ],
+        "tick_actual_shaft_intersection_mm": [
+          33.00000175899929,
+          263.999949476454
+        ],
+        "tick_near_endpoint_mm": [
+          30.499998241000704,
+          263.999949476454
+        ],
+        "tick_far_endpoint_mm": [
+          38.70000375111898,
+          263.999949476454
+        ],
+        "tick_perpendicular_deviation_deg": 0.0,
+        "tick_actual_shaft_perpendicular_deviation_deg": 0.0,
+        "tick_ink": {
+          "total": 4351,
+          "dark": 4351,
+          "fraction": 1.0,
+          "bands": {
+            "0": [
+              152,
+              152
+            ],
+            "1": [
+              190,
+              190
+            ],
+            "2": [
+              190,
+              190
+            ],
+            "3": [
+              190,
+              190
+            ],
+            "4": [
+              190,
+              190
+            ],
+            "5": [
+              190,
+              190
+            ],
+            "6": [
+              190,
+              190
+            ],
+            "7": [
+              190,
+              190
+            ],
+            "8": [
+              190,
+              190
+            ],
+            "9": [
+              190,
+              190
+            ],
+            "10": [
+              190,
+              190
+            ],
+            "11": [
+              190,
+              190
+            ],
+            "12": [
+              190,
+              190
+            ],
+            "13": [
+              171,
+              171
+            ],
+            "14": [
+              190,
+              190
+            ],
+            "15": [
+              190,
+              190
+            ],
+            "16": [
+              190,
+              190
+            ],
+            "17": [
+              190,
+              190
+            ],
+            "18": [
+              190,
+              190
+            ],
+            "19": [
+              190,
+              190
+            ],
+            "20": [
+              190,
+              190
+            ],
+            "21": [
+              190,
+              190
+            ],
+            "22": [
+              190,
+              190
+            ],
+            "23": [
+              38,
+              38
+            ]
+          },
+          "visible": true
+        },
+        "outward_vector": [
+          -1,
+          0
+        ],
+        "actual_label_bbox_mm": [
+          30.29967132144504,
+          280.4496775309245,
+          35.70033488803439,
+          289.943714735243
+        ],
+        "actual_label_role": "А",
+        "actual_main_width_mm": 0.6,
+        "contour_clearance_centerline_mm": 3.2999962488810226,
+        "other_background_role_ink_pixels": 0,
+        "collinear_source_axis_ink_pixels": 774,
+        "strict_tick_dark_pixels": 7144
+      },
+      {
+        "id": "А:right",
+        "role": "cut",
+        "expected_tip_mm": [
+          327.0,
+          264
+        ],
+        "issues": [],
+        "tip_mm": [
+          326.99997999403206,
+          263.999949476454
+        ],
+        "actual_tip_mm": [
+          326.99997999403206,
+          263.999949476454
+        ],
+        "address_delta_mm": 5.434029310246517e-05,
+        "head_mm": 5.49998728434241,
+        "head_midpoint_projection_mm": 5.49998728434241,
+        "head_wing_axial_mm": [
+          5.49998728434241,
+          5.49998728434241
+        ],
+        "head_wing_transverse_mm": [
+          0.8465245564779025,
+          -0.8465245564778456
+        ],
+        "actual_axis_base_intersection_mm": [
+          326.99997999403206,
+          269.4999367607964
+        ],
+        "angle_deg": 17.499909385086646,
+        "head_ink": {
+          "total": 3167,
+          "dark": 3167,
+          "fraction": 1.0,
+          "bands": {
+            "0:True": [
+              19,
+              19
+            ],
+            "0:False": [
+              12,
+              12
+            ],
+            "1:False": [
+              102,
+              102
+            ],
+            "1:True": [
+              118,
+              118
+            ],
+            "2:False": [
+              206,
+              206
+            ],
+            "2:True": [
+              222,
+              222
+            ],
+            "3:False": [
+              310,
+              310
+            ],
+            "3:True": [
+              326,
+              326
+            ],
+            "4:False": [
+              414,
+              414
+            ],
+            "4:True": [
+              430,
+              430
+            ],
+            "5:False": [
+              496,
+              496
+            ],
+            "5:True": [
+              512,
+              512
+            ]
+          },
+          "visible": true
+        },
+        "actual_shaft_tip_mm": [
+          326.99997999403206,
+          263.999949476454
+        ],
+        "actual_shaft_far_mm": [
+          326.99997999403206,
+          275.99994913736975
+        ],
+        "actual_shaft_angle_deviation_deg": 0.0,
+        "shaft_tip_gap_mm": 0.0,
+        "shaft_width_mm": 0.2499998597635163,
+        "actual_shaft_base_intersection_mm": [
+          326.99997999403206,
+          269.4999367607964
+        ],
+        "free_shaft_mm": 6.500012376573352,
+        "head_on_shaft_segment_mm": 5.49998728434241,
+        "free_shaft_declared_axis_projection_mm": 6.500012376573352,
+        "shaft_ink": {
+          "total": 724,
+          "dark": 724,
+          "fraction": 1.0,
+          "bands": {
+            "18": [
+              16,
+              16
+            ],
+            "17": [
+              40,
+              40
+            ],
+            "16": [
+              40,
+              40
+            ],
+            "15": [
+              40,
+              40
+            ],
+            "14": [
+              40,
+              40
+            ],
+            "13": [
+              40,
+              40
+            ],
+            "12": [
+              40,
+              40
+            ],
+            "11": [
+              36,
+              36
+            ],
+            "10": [
+              40,
+              40
+            ],
+            "9": [
+              40,
+              40
+            ],
+            "8": [
+              40,
+              40
+            ],
+            "7": [
+              40,
+              40
+            ],
+            "6": [
+              40,
+              40
+            ],
+            "5": [
+              40,
+              40
+            ],
+            "4": [
+              40,
+              40
+            ],
+            "3": [
+              40,
+              40
+            ],
+            "2": [
+              40,
+              40
+            ],
+            "1": [
+              40,
+              40
+            ],
+            "0": [
+              32,
+              32
+            ]
+          },
+          "visible": true
+        },
+        "tick_length_mm": 8.199951680501272,
+        "tick_tip_offset_mm": 2.49999813503689,
+        "tick_actual_shaft_offset_mm": 2.49999813503689,
+        "tick_projected_offset_mm": 2.49999813503689,
+        "tick_axis_intersection_mm": [
+          326.99997999403206,
+          263.999949476454
+        ],
+        "tick_actual_shaft_intersection_mm": [
+          326.99997999403206,
+          263.999949476454
+        ],
+        "tick_near_endpoint_mm": [
+          329.49997812906895,
+          263.999949476454
+        ],
+        "tick_far_endpoint_mm": [
+          321.3000264485677,
+          263.999949476454
+        ],
+        "tick_perpendicular_deviation_deg": 0.0,
+        "tick_actual_shaft_perpendicular_deviation_deg": 0.0,
+        "tick_ink": {
+          "total": 4351,
+          "dark": 4351,
+          "fraction": 1.0,
+          "bands": {
+            "23": [
+              57,
+              57
+            ],
+            "22": [
+              190,
+              190
+            ],
+            "21": [
+              190,
+              190
+            ],
+            "20": [
+              190,
+              190
+            ],
+            "19": [
+              190,
+              190
+            ],
+            "18": [
+              190,
+              190
+            ],
+            "17": [
+              171,
+              171
+            ],
+            "16": [
+              190,
+              190
+            ],
+            "15": [
+              190,
+              190
+            ],
+            "14": [
+              190,
+              190
+            ],
+            "13": [
+              190,
+              190
+            ],
+            "12": [
+              190,
+              190
+            ],
+            "11": [
+              190,
+              190
+            ],
+            "10": [
+              190,
+              190
+            ],
+            "9": [
+              190,
+              190
+            ],
+            "8": [
+              190,
+              190
+            ],
+            "7": [
+              190,
+              190
+            ],
+            "6": [
+              190,
+              190
+            ],
+            "5": [
+              190,
+              190
+            ],
+            "4": [
+              171,
+              171
+            ],
+            "3": [
+              190,
+              190
+            ],
+            "2": [
+              190,
+              190
+            ],
+            "1": [
+              190,
+              190
+            ],
+            "0": [
+              152,
+              152
+            ]
+          },
+          "visible": true
+        },
+        "outward_vector": [
+          1,
+          0
+        ],
+        "actual_label_bbox_mm": [
+          324.2996926201714,
+          280.4496775309245,
+          329.7003534952799,
+          289.943714735243
+        ],
+        "actual_label_role": "А",
+        "actual_main_width_mm": 0.6,
+        "contour_clearance_centerline_mm": 3.300026448567678,
+        "other_background_role_ink_pixels": 0,
+        "collinear_source_axis_ink_pixels": 774,
+        "strict_tick_dark_pixels": 7144
+      }
+    ],
+    "source_background_sha256": "32dc4321215e56ed892402da3af394cbf686e83373f8a2c991f1c2f02c7e6674",
+    "noncut_vector_and_text_replay_exact": true,
+    "noncut_actual_raster_locality": [
+      {
+        "dpi": 300,
+        "changed_outside": 0,
+        "changed_inside": 7126
+      },
+      {
+        "dpi": 600,
+        "changed_outside": 0,
+        "changed_inside": 27018
+      }
+    ],
+    "manufacturing_release_allowed": false,
+    "complete_normative_review": false,
+    "source_file_sha256": {
+      "assembly_sheet.py": "cba5ae9332a545da51299d3928fdc015f7dc465c0aa329ceca7050eb9a5f8a38",
+      "centerlines.py": "205a2e032dfc554440c58c0e72c198395c62a3d47f985867a40c0d5c2ad1230e",
+      "eccentric_bush_live.py": "aff64a1b6bb1e83e8780cd37b29336826a9a2a6e8fc4b2f591a92ecc124c53db",
+      "form1_layout.py": "fe56e704a33717bacd8ba05646cc8bfe40c4a6bd9e7994358058bad0e0ab95c5",
+      "live_cut_geometry.py": "90d5faaa346c5041456efc2dbe61d2cff551f6c48539702d27d09b5b532f534b",
+      "live_cut_second3.py": "f12dfe207d44500866012cd7b7a8584abc3e45f87e2980caad94be9b0131c68f",
+      "live_cut_terminal.py": "94f43113a0ff6951780f897fe5eb40468c55a5d0f540615c3d8f483ddcb3bd19",
+      "live_cut_v7_pinned.py": "b2fa743cfe336d98cf3ad821eab0949016ea6c65db72cd9732995c22d0b61298",
+      "polar_flange_live.py": "4178daff1997729fcf18740ef20569df69d5bcd2fe8bbc15280a50c8fea7c619",
+      "polar_flange_live_contract.py": "acc048ebb3a2b8308328633b0c455dec7c2835e786c2aa76db0d6e4ac888a2f2",
+      "polar_flange_live_geometry.py": "5ea7ca09519582bdf363d926d6f23e39b2b62a27418fe93fc026998234f9caf3"
+    },
+    "source_authority": {
+      "step_sha256": "2202749d0b47a924f1a4af8073e4e219b9d3432fb2c98e331b941ba2b29f8047",
+      "source": "Авторское учебное задание",
+      "designation": "LIVE.POLAR.2",
+      "revision": "01",
+      "title": "Фланец индексируемый",
+      "material": "Сталь 45 ГОСТ 1050-2013",
+      "orientation": "positive_Z_pin_plus_X_CCW",
+      "deviations": {
+        "outer": "±0,1",
+        "thickness": "±0,1",
+        "bore": "+0,15",
+        "pin_diameter": "±0,1",
+        "pin_radius": "±0,1",
+        "G1_diameter": "+0,15",
+        "G1_pcd": "±0,1",
+        "G1_phase": "±0,1",
+        "G2_diameter": "+0,15",
+        "G2_pcd": "±0,1",
+        "G2_phase": "±0,1"
+      },
+      "roughness": {
+        "bore": "1,6",
+        "pin": "3,2",
+        "G1": "3,2",
+        "G2": "3,2",
+        "general": "6,3"
+      },
+      "group_nominals": {
+        "G1": {
+          "count": 6,
+          "diameter_mm": 8.5,
+          "pcd_mm": 98.0,
+          "phase_deg": 14.0
+        },
+        "G2": {
+          "count": 4,
+          "diameter_mm": 6.5,
+          "pcd_mm": 62.0,
+          "phase_deg": -20.0
+        }
+      }
+    }
+  },
+  "pdf_sha256": "a25a3afe82ce5aa3bf99e4978769e567bd18320180d6c130d7e1ea9c0377c185",
+  "step_sha256": "2202749d0b47a924f1a4af8073e4e219b9d3432fb2c98e331b941ba2b29f8047",
+  "form1": {
+    "format": "А2",
+    "page_mm": [
+      594.0,
+      420.0
+    ],
+    "frame_margins_mm": [
+      20,
+      5,
+      5,
+      5
+    ],
+    "form1_mm": [
+      185,
+      55
+    ],
+    "fields_checked": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "6",
+      "8",
+      "9",
+      "10",
+      "35"
+    ],
+    "approval_checked": false
+  },
+  "ideal_limit_check": {
+    "min_conservative_gap_mm": 3.724999999999998,
+    "scope": "ideal diameters, radial intervals and individual angular intervals; not strength/technology"
+  },
+  "groups_checked": 2,
+  "centers_checked": 10,
+  "section_edges": 12,
+  "dimensions_checked": 11,
+  "roughness_checked": 5,
+  "physical_image_label_heights_mm": [
+    7.013907403488539,
+    7.013907403488539,
+    7.013907403488539,
+    7.013907403488539
+  ],
+  "physical_dimension_digit_height_range_mm": [
+    3.4884106550727862,
+    3.5046358209103343
+  ],
+  "release_allowed": false,
+  "requirements_sha256": "dc9e0c64108f4b8fa13a24501aef86f99f1082d2ccd2dbabefdde1e0b7392ba8"
+}

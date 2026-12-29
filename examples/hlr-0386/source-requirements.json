@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0386",
+  "revision": "SOURCE-PLAN-01",
+  "profile": "civil_block_two_different_perpendicular_edge_open_half_cylindrical_top_recesses_both_finite_length_independent_horizontal_blind_hole",
+  "name": "Образец учебный с двумя полуцилиндрическими выемками",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "source_only_pending_actual_STEP_PDF",
+    "scope": "Учебная гражданская форма, без рабочего назначения и выпуска КД; ни технология, ни эксплуатационные свойства не установлены."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "joining_method": null,
+    "load": null
+  },
+  "geometry": {
+    "body_xyz": [
+      0,
+      100,
+      0,
+      70,
+      0,
+      30
+    ],
+    "A_edge_open_half_cylinder": {
+      "axis": "X",
+      "x": [
+        0,
+        35
+      ],
+      "yz_center": [
+        20,
+        30
+      ],
+      "radius": 8,
+      "actual_terminal_plane_x": 35,
+      "open_to_top_and_x0": true
+    },
+    "B_edge_open_half_cylinder": {
+      "axis": "Y",
+      "y": [
+        45,
+        70
+      ],
+      "xz_center": [
+        75,
+        30
+      ],
+      "radius": 10,
+      "actual_terminal_plane_y": 45,
+      "open_to_top_and_y70": true
+    },
+    "C_independent_side_blind": {
+      "axis": "X",
+      "x": [
+        90,
+        100
+      ],
+      "yz_center": [
+        15,
+        10
+      ],
+      "radius": 4,
+      "flat_floor_x": 90
+    }
+  },
+  "views": {
+    "top": "actual distinct rectangular open slots; source circular cross-sections not inferable from top outline",
+    "side_x0": "actual semicircular A mouth R8, real top opening",
+    "side_y70": "actual semicircular B mouth R10, real top opening",
+    "side_x100": "C true circle, independent actual blind bore",
+    "A-A": "full section x20 actual A half cylinder, no fictional closed bore",
+    "Б-Б": "full section y55 actual B half cylinder; actual distinct direction",
+    "В-В": "full section y20 actual A finite longitudinal length and terminal plane, true rear contour",
+    "Г-Г": "full section x75 actual B terminal y45, separate path",
+    "Д-Д": "full section y15 actual horizontal blind C depth10"
+  }
+}

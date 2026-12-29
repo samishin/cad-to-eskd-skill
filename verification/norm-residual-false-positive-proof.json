@@ -1,0 +1,228 @@
+[
+  {
+    "id": "0045",
+    "pdf_sha256": "29aee5304dc8df1b6065b1dc05c75286ff13921f92d15cd51505cfe21ad1743e",
+    "decision": "unchanged_false_positive",
+    "reason": "table references explicitly not image headings",
+    "addressed_proof": {
+      "digit_outline_mm": 2.874120232186073,
+      "generic_screen": [
+        {
+          "page": 1,
+          "label": "А–А",
+          "label_outline_h_mm": 5.744551181394813,
+          "median_dimension_digit_outline_h_mm": 2.874120232186073,
+          "dimension_samples": 9,
+          "ratio": 1.9987163783421382,
+          "classification": "selected_ratio_screen_ok",
+          "scope": "physical embedded glyph outline from text trace; not raster visibility; numerical screen threshold is internal, not ЕСКД tolerance"
+        },
+        {
+          "page": 1,
+          "label": "Б–Б",
+          "label_outline_h_mm": 5.744551181394813,
+          "median_dimension_digit_outline_h_mm": 2.874120232186073,
+          "dimension_samples": 9,
+          "ratio": 1.9987163783421382,
+          "classification": "selected_ratio_screen_ok",
+          "scope": "physical embedded glyph outline from text trace; not raster visibility; numerical screen threshold is internal, not ЕСКД tolerance"
+        },
+        {
+          "page": 1,
+          "label": "А–А",
+          "label_outline_h_mm": 2.7702140133336393,
+          "median_dimension_digit_outline_h_mm": 2.874120232186073,
+          "dimension_samples": 9,
+          "ratio": 0.9638476436410588,
+          "classification": "requires_font_review",
+          "scope": "physical embedded glyph outline from text trace; not raster visibility; numerical screen threshold is internal, not ЕСКД tolerance"
+        },
+        {
+          "page": 1,
+          "label": "Б–Б",
+          "label_outline_h_mm": 2.7702140133336393,
+          "median_dimension_digit_outline_h_mm": 2.874120232186073,
+          "dimension_samples": 9,
+          "ratio": 0.9638476436410588,
+          "classification": "requires_font_review",
+          "scope": "physical embedded glyph outline from text trace; not raster visibility; numerical screen threshold is internal, not ЕСКД tolerance"
+        }
+      ],
+      "witnesses": [
+        {
+          "t": "А",
+          "height_mm": 5.732638888888888,
+          "ratio": 1.994571703957078
+        },
+        {
+          "t": "А",
+          "height_mm": 5.732638888888888,
+          "ratio": 1.994571703957078
+        },
+        {
+          "t": "Б",
+          "height_mm": 5.732638888888888,
+          "ratio": 1.994571703957078
+        },
+        {
+          "t": "Б",
+          "height_mm": 5.732638888888888,
+          "ratio": 1.994571703957078
+        },
+        {
+          "t": "А–А",
+          "height_mm": 5.732638888888888,
+          "ratio": 1.994571703957078
+        },
+        {
+          "t": "Б–Б",
+          "height_mm": 5.732638888888888,
+          "ratio": 1.994571703957078
+        }
+      ],
+      "tt_address": [
+        [
+          1,
+          405,
+          314
+        ],
+        [
+          2,
+          405,
+          322
+        ],
+        [
+          3,
+          405,
+          330
+        ],
+        [
+          4,
+          405,
+          338
+        ]
+      ],
+      "nominal_dimension_witnesses": false,
+      "table_reference_false_positives": 2
+    },
+    "generic_text_flags": []
+  },
+  {
+    "id": "0060",
+    "pdf_sha256": "c3c6af6bc955d758feb23848f569cc65669c1d70e40498e39632cd35ddffc705",
+    "decision": "unchanged_false_positive",
+    "reason": "full Д glyph including descender physically measured, metadata size screen invalid",
+    "addressed_proof": {
+      "digit_outline_mm": 3.5000000592424634,
+      "witnesses": [
+        {
+          "text": "А",
+          "height_mm": 7.011458333333333,
+          "ratio": 2.00327377561556
+        },
+        {
+          "text": "А",
+          "height_mm": 7.011458333333333,
+          "ratio": 2.00327377561556
+        },
+        {
+          "text": "В",
+          "height_mm": 7.011458333333333,
+          "ratio": 2.00327377561556
+        },
+        {
+          "text": "Б",
+          "height_mm": 6.96736111111111,
+          "ratio": 1.9906745694796129
+        },
+        {
+          "text": "Б",
+          "height_mm": 6.96736111111111,
+          "ratio": 1.9906745694796129
+        },
+        {
+          "text": "Г",
+          "height_mm": 7.011458333333333,
+          "ratio": 2.00327377561556
+        },
+        {
+          "text": "А-А",
+          "height_mm": 7.011458333333333,
+          "ratio": 2.00327377561556
+        },
+        {
+          "text": "Б-Б",
+          "height_mm": 6.96736111111111,
+          "ratio": 1.9906745694796129
+        },
+        {
+          "text": "Д",
+          "height_mm": 7.0555555555555545,
+          "ratio": 2.0158729817515066
+        },
+        {
+          "text": "В",
+          "height_mm": 7.011458333333333,
+          "ratio": 2.00327377561556
+        },
+        {
+          "text": "Г",
+          "height_mm": 7.011458333333333,
+          "ratio": 2.00327377561556
+        },
+        {
+          "text": "Д (5:1)",
+          "height_mm": 7.0555555555555545,
+          "ratio": 2.0158729817515066
+        }
+      ],
+      "generic_screen": [
+        {
+          "page": 1,
+          "label": "А-А",
+          "label_outline_h_mm": 7.013907403488539,
+          "median_dimension_digit_outline_h_mm": 3.5000000592424634,
+          "dimension_samples": 14,
+          "ratio": 2.003973509933775,
+          "classification": "selected_ratio_screen_ok",
+          "scope": "physical embedded glyph outline from text trace; not raster visibility; numerical screen threshold is internal, not ЕСКД tolerance"
+        },
+        {
+          "page": 1,
+          "label": "Б-Б",
+          "label_outline_h_mm": 6.9768213101455725,
+          "median_dimension_digit_outline_h_mm": 3.5000000592424634,
+          "dimension_samples": 14,
+          "ratio": 1.9933774834437086,
+          "classification": "selected_ratio_screen_ok",
+          "scope": "physical embedded glyph outline from text trace; not raster visibility; numerical screen threshold is internal, not ЕСКД tolerance"
+        },
+        {
+          "page": 1,
+          "label": "Д (5:1)",
+          "label_outline_h_mm": 7.047118522045719,
+          "median_dimension_digit_outline_h_mm": 3.5000000592424634,
+          "dimension_samples": 14,
+          "ratio": 2.013462400789499,
+          "classification": "selected_ratio_screen_ok",
+          "scope": "physical embedded glyph outline from text trace; not raster visibility; numerical screen threshold is internal, not ЕСКД tolerance"
+        }
+      ]
+    },
+    "generic_text_flags": [
+      {
+        "page": 1,
+        "code": "IMAGE_LABEL_SIZE_RATIO",
+        "classification": "requires_font_review",
+        "text": "Д (5:1)",
+        "bbox_mm": [
+          471.423,
+          224.026,
+          490.568,
+          232.685
+        ],
+        "source": "ГОСТ Р 2.316-2023 п.5.10"
+      }
+    ]
+  }
+]

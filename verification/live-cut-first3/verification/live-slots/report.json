@@ -1,0 +1,629 @@
+{
+  "scope": "constrained live slotted_plate draft CLI, never manufacturing release",
+  "positive": [
+    {
+      "case": "guide",
+      "step_sha256": "dee4ba541c26cc209f451339a4ea42c604f55075d01c7dec49463884e51d7994",
+      "pdf_sha256": "f23bcad4a4dd2dec9fb5e1a4abdf0dfd9168b3971d9dc38078f817a14626ba50",
+      "features": 3,
+      "tolerance_groups": {
+        "diameter": [
+          {
+            "id": "P1",
+            "nominal_mm": 9.0
+          },
+          {
+            "id": "P3",
+            "nominal_mm": 9.0
+          }
+        ],
+        "length": [
+          {
+            "id": "P2",
+            "nominal_mm": 60.0
+          }
+        ],
+        "length_x": [
+          {
+            "id": "STOCK",
+            "nominal_mm": 136.0
+          }
+        ],
+        "length_y": [
+          {
+            "id": "STOCK",
+            "nominal_mm": 86.0
+          }
+        ],
+        "thickness_z": [
+          {
+            "id": "STOCK",
+            "nominal_mm": 18.0
+          }
+        ],
+        "width": [
+          {
+            "id": "P2",
+            "nominal_mm": 14.0
+          }
+        ],
+        "x": [
+          {
+            "id": "P1",
+            "nominal_mm": 22.0
+          },
+          {
+            "id": "P2",
+            "nominal_mm": 66.0
+          },
+          {
+            "id": "P3",
+            "nominal_mm": 112.0
+          }
+        ],
+        "y": [
+          {
+            "id": "P1",
+            "nominal_mm": 18.0
+          },
+          {
+            "id": "P2",
+            "nominal_mm": 44.0
+          },
+          {
+            "id": "P3",
+            "nominal_mm": 18.0
+          }
+        ]
+      }
+    },
+    {
+      "case": "seat",
+      "step_sha256": "cdda7bab85cf43732985dbda0ec32c6b68fa6ed3310a4bf7da117e4bd6d70117",
+      "pdf_sha256": "b8215daa7b8783cb1bf75c0244585c1786426e6fe17acd415f0a464a9ec11137",
+      "features": 5,
+      "tolerance_groups": {
+        "depth": [
+          {
+            "id": "P3",
+            "nominal_mm": 11.0
+          }
+        ],
+        "diameter": [
+          {
+            "id": "P1",
+            "nominal_mm": 7.0
+          },
+          {
+            "id": "P2",
+            "nominal_mm": 7.0
+          },
+          {
+            "id": "P4",
+            "nominal_mm": 7.0
+          },
+          {
+            "id": "P5",
+            "nominal_mm": 7.0
+          }
+        ],
+        "length": [
+          {
+            "id": "P3",
+            "nominal_mm": 54.0
+          }
+        ],
+        "length_x": [
+          {
+            "id": "STOCK",
+            "nominal_mm": 132.0
+          }
+        ],
+        "length_y": [
+          {
+            "id": "STOCK",
+            "nominal_mm": 90.0
+          }
+        ],
+        "thickness_z": [
+          {
+            "id": "STOCK",
+            "nominal_mm": 20.0
+          }
+        ],
+        "width": [
+          {
+            "id": "P3",
+            "nominal_mm": 18.0
+          }
+        ],
+        "x": [
+          {
+            "id": "P1",
+            "nominal_mm": 20.0
+          },
+          {
+            "id": "P2",
+            "nominal_mm": 20.0
+          },
+          {
+            "id": "P3",
+            "nominal_mm": 65.0
+          },
+          {
+            "id": "P4",
+            "nominal_mm": 110.0
+          },
+          {
+            "id": "P5",
+            "nominal_mm": 110.0
+          }
+        ],
+        "y": [
+          {
+            "id": "P1",
+            "nominal_mm": 17.0
+          },
+          {
+            "id": "P2",
+            "nominal_mm": 73.0
+          },
+          {
+            "id": "P3",
+            "nominal_mm": 45.0
+          },
+          {
+            "id": "P4",
+            "nominal_mm": 17.0
+          },
+          {
+            "id": "P5",
+            "nominal_mm": 73.0
+          }
+        ]
+      }
+    },
+    {
+      "case": "bridge",
+      "step_sha256": "966e66021f55eb5a2ba30da8507535236a93a523618ffb5b73dd4e7597c21269",
+      "pdf_sha256": "33a41740ad6b95e59ddf814d432b4db014e28b838683ea79d508d0998f9841da",
+      "features": 2,
+      "tolerance_groups": {
+        "depth": [
+          {
+            "id": "P2",
+            "nominal_mm": 12.0
+          }
+        ],
+        "length": [
+          {
+            "id": "P1",
+            "nominal_mm": 40.0
+          },
+          {
+            "id": "P2",
+            "nominal_mm": 37.0
+          }
+        ],
+        "length_x": [
+          {
+            "id": "STOCK",
+            "nominal_mm": 146.0
+          }
+        ],
+        "length_y": [
+          {
+            "id": "STOCK",
+            "nominal_mm": 88.0
+          }
+        ],
+        "thickness_z": [
+          {
+            "id": "STOCK",
+            "nominal_mm": 22.0
+          }
+        ],
+        "width": [
+          {
+            "id": "P1",
+            "nominal_mm": 12.0
+          },
+          {
+            "id": "P2",
+            "nominal_mm": 18.0
+          }
+        ],
+        "x": [
+          {
+            "id": "P1",
+            "nominal_mm": 39.0
+          },
+          {
+            "id": "P2",
+            "nominal_mm": 104.0
+          }
+        ],
+        "y": [
+          {
+            "id": "P1",
+            "nominal_mm": 44.0
+          },
+          {
+            "id": "P2",
+            "nominal_mm": 44.0
+          }
+        ]
+      }
+    },
+    {
+      "case": "locators",
+      "step_sha256": "d345d115a1a839bdd3620dde2dc927091fdbe9977b549167ace4b91480c726dc",
+      "pdf_sha256": "573843fe35dfef90b2e25e0f0f946007be817fa3d366d72a537915c56be0b309",
+      "features": 4,
+      "tolerance_groups": {
+        "depth": [
+          {
+            "id": "P2",
+            "nominal_mm": 9.0
+          },
+          {
+            "id": "P3",
+            "nominal_mm": 15.0
+          }
+        ],
+        "diameter": [
+          {
+            "id": "P1",
+            "nominal_mm": 6.0
+          },
+          {
+            "id": "P4",
+            "nominal_mm": 8.0
+          }
+        ],
+        "length": [
+          {
+            "id": "P2",
+            "nominal_mm": 43.0
+          },
+          {
+            "id": "P3",
+            "nominal_mm": 45.0
+          }
+        ],
+        "length_x": [
+          {
+            "id": "STOCK",
+            "nominal_mm": 148.0
+          }
+        ],
+        "length_y": [
+          {
+            "id": "STOCK",
+            "nominal_mm": 90.0
+          }
+        ],
+        "thickness_z": [
+          {
+            "id": "STOCK",
+            "nominal_mm": 24.0
+          }
+        ],
+        "width": [
+          {
+            "id": "P2",
+            "nominal_mm": 12.0
+          },
+          {
+            "id": "P3",
+            "nominal_mm": 16.0
+          }
+        ],
+        "x": [
+          {
+            "id": "P1",
+            "nominal_mm": 34.0
+          },
+          {
+            "id": "P2",
+            "nominal_mm": 42.0
+          },
+          {
+            "id": "P3",
+            "nominal_mm": 107.0
+          },
+          {
+            "id": "P4",
+            "nominal_mm": 117.0
+          }
+        ],
+        "y": [
+          {
+            "id": "P1",
+            "nominal_mm": 17.0
+          },
+          {
+            "id": "P2",
+            "nominal_mm": 45.0
+          },
+          {
+            "id": "P3",
+            "nominal_mm": 45.0
+          },
+          {
+            "id": "P4",
+            "nominal_mm": 71.0
+          }
+        ]
+      }
+    },
+    {
+      "case": "novel",
+      "step_sha256": "9768f278f1675ea143cb1ebc8bd20d4c16f625b988a49d2aa978e414a9fa830a",
+      "pdf_sha256": "0cc4efef4162b7cb13103056750903f4dfc787939b0b72f99f006a8a984dc21b",
+      "features": 4,
+      "tolerance_groups": {
+        "depth": [
+          {
+            "id": "P2",
+            "nominal_mm": 9.25
+          }
+        ],
+        "diameter": [
+          {
+            "id": "P1",
+            "nominal_mm": 8.0
+          },
+          {
+            "id": "P4",
+            "nominal_mm": 7.0
+          }
+        ],
+        "length": [
+          {
+            "id": "P2",
+            "nominal_mm": 37.5
+          },
+          {
+            "id": "P3",
+            "nominal_mm": 36.0
+          }
+        ],
+        "length_x": [
+          {
+            "id": "STOCK",
+            "nominal_mm": 141.5
+          }
+        ],
+        "length_y": [
+          {
+            "id": "STOCK",
+            "nominal_mm": 84.5
+          }
+        ],
+        "thickness_z": [
+          {
+            "id": "STOCK",
+            "nominal_mm": 21.5
+          }
+        ],
+        "width": [
+          {
+            "id": "P2",
+            "nominal_mm": 13.0
+          },
+          {
+            "id": "P3",
+            "nominal_mm": 14.0
+          }
+        ],
+        "x": [
+          {
+            "id": "P1",
+            "nominal_mm": 24.0
+          },
+          {
+            "id": "P2",
+            "nominal_mm": 41.25
+          },
+          {
+            "id": "P3",
+            "nominal_mm": 101.0
+          },
+          {
+            "id": "P4",
+            "nominal_mm": 120.0
+          }
+        ],
+        "y": [
+          {
+            "id": "P1",
+            "nominal_mm": 16.0
+          },
+          {
+            "id": "P2",
+            "nominal_mm": 42.5
+          },
+          {
+            "id": "P3",
+            "nominal_mm": 42.5
+          },
+          {
+            "id": "P4",
+            "nominal_mm": 68.0
+          }
+        ]
+      }
+    },
+    {
+      "case": "demo",
+      "step_sha256": "dee4ba541c26cc209f451339a4ea42c604f55075d01c7dec49463884e51d7994",
+      "pdf_sha256": "f23bcad4a4dd2dec9fb5e1a4abdf0dfd9168b3971d9dc38078f817a14626ba50"
+    }
+  ],
+  "negative": [
+    {
+      "case": "stale_hash",
+      "returncode": 3,
+      "status": "needs_input",
+      "reason": [
+        "SHA-256 требований не совпадает с текущим STEP. Не перепривязывать автоматически."
+      ]
+    },
+    {
+      "case": "extra_topfield",
+      "returncode": 3,
+      "status": "needs_input",
+      "reason": [
+        "Неизвестные/неподдерживаемые требования: GDT. Не удалять; ручная ветка."
+      ]
+    },
+    {
+      "case": "missing_group",
+      "returncode": 3,
+      "status": "needs_input",
+      "reason": [
+        {
+          "field": "tolerances_mm.width",
+          "question": "Каков общий симметричный допуск ±, мм, для группы ширина паза (P2: 13 мм; P3: 14 мм)? При разных допусках требуется ручная ветка."
+        }
+      ]
+    },
+    {
+      "case": "extra_group",
+      "returncode": 3,
+      "status": "needs_input",
+      "reason": [
+        "tolerances_mm: неизвестные адреса radius."
+      ]
+    },
+    {
+      "case": "missing_roughness",
+      "returncode": 3,
+      "status": "needs_input",
+      "reason": [
+        {
+          "field": "slot_roughness_ra_um.P2",
+          "question": "Ra, мкм, стенок паза P2 (X=41.25, Y=42.5; 37.5×13; глубина 9.25 мм)?"
+        }
+      ]
+    },
+    {
+      "case": "extra_roughness",
+      "returncode": 3,
+      "status": "needs_input",
+      "reason": [
+        "slot_roughness_ra_um: неизвестные адреса P99."
+      ]
+    },
+    {
+      "case": "bad_type",
+      "returncode": 3,
+      "status": "needs_input",
+      "reason": [
+        "tolerances_mm.x: значение вне поддерживаемого диапазона/точности."
+      ]
+    },
+    {
+      "case": "bad_precision",
+      "returncode": 3,
+      "status": "needs_input",
+      "reason": [
+        "tolerances_mm.x: значение вне поддерживаемого диапазона/точности."
+      ]
+    },
+    {
+      "case": "missing_title",
+      "returncode": 3,
+      "status": "needs_input",
+      "reason": [
+        {
+          "field": "title",
+          "question": "Наименование детали?"
+        }
+      ]
+    },
+    {
+      "case": "wrong_group_type",
+      "returncode": 3,
+      "status": "needs_input",
+      "reason": [
+        "tolerances_mm: ожидается объект."
+      ]
+    },
+    {
+      "case": "title_collision",
+      "returncode": 2,
+      "status": "blocked",
+      "reason": "Чертёж не выдан: TITLE_DISPLAY: название не помещается в графу 1."
+    },
+    {
+      "case": "material_collision",
+      "returncode": 2,
+      "status": "blocked",
+      "reason": "Чертёж не выдан: PDF_FORM1_FIELD: графа 10: ожидалось «Н. контр.», прочитано «Н. контр. материала»."
+    },
+    {
+      "case": "no_requirements",
+      "returncode": 3
+    },
+    {
+      "case": "duplicate_json_key",
+      "returncode": 2
+    },
+    {
+      "case": "external_section_y",
+      "returncode": 3
+    },
+    {
+      "case": "near_edge",
+      "returncode": 2,
+      "reason": "Ручная ветка slotted_plate: P2: малый отступ от наружного контура."
+    },
+    {
+      "case": "off_axis",
+      "returncode": 2,
+      "reason": "Поддерживаются только продольные пазы на общей линии разреза."
+    },
+    {
+      "case": "thin_floor",
+      "returncode": 2,
+      "reason": "Ручная ветка slotted_plate: P2: недостаточная толщина дна для подтверждённой графики разреза."
+    },
+    {
+      "case": "close_holes",
+      "returncode": 2,
+      "reason": "Ручная ветка slotted_plate: P2/P1: близкие контуры, метки могут конфликтовать."
+    },
+    {
+      "case": "extra_rectangle",
+      "returncode": 2,
+      "reason": "Не помещается в проверенный профиль однолистовой плиты с пазами."
+    },
+    {
+      "case": "blind_hole",
+      "returncode": 2,
+      "reason": "Не поддерживается пересечение крепёжного отверстия с сечением паза."
+    },
+    {
+      "case": "collision",
+      "returncode": 2,
+      "reason": "Не поддерживается пересечение крепёжного отверстия с сечением паза."
+    },
+    {
+      "case": "extra_output_file",
+      "returncode": 2
+    },
+    {
+      "case": "changed_pdf",
+      "returncode": 2
+    }
+  ],
+  "cad_python_argument_invoked": {
+    "inspect": 44,
+    "read": 8
+  },
+  "positive_count": 6,
+  "negative_count": 24,
+  "manufacturing_release_allowed": false
+}

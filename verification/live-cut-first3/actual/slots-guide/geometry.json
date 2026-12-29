@@ -1,0 +1,110 @@
+{
+  "status": "verified_geometry",
+  "dimensions_mm": {
+    "length_x": 136.0,
+    "length_y": 86.0,
+    "thickness_z": 18.0
+  },
+  "datum_step_mm": [
+    0.0,
+    0.0,
+    18.0
+  ],
+  "features": [
+    {
+      "kind": "round",
+      "x": 22.0,
+      "y": 18.0,
+      "diameter": 9.0,
+      "from_top": 0.0,
+      "to_top": 18.0,
+      "depth": 18.0,
+      "id": "P1",
+      "stage": 1,
+      "through_bottom": true
+    },
+    {
+      "kind": "slot",
+      "x": 66.0,
+      "y": 44.0,
+      "length": 60.0,
+      "width": 14.0,
+      "end_radius": 7.0,
+      "direction": "X",
+      "from_top": 0.0,
+      "to_top": 18.0,
+      "depth": 18.0,
+      "id": "P2",
+      "stage": 1,
+      "through_bottom": true
+    },
+    {
+      "kind": "round",
+      "x": 112.0,
+      "y": 18.0,
+      "diameter": 9.0,
+      "from_top": 0.0,
+      "to_top": 18.0,
+      "depth": 18.0,
+      "id": "P3",
+      "stage": 1,
+      "through_bottom": true
+    }
+  ],
+  "symmetric_difference_mm3": 0.0,
+  "verification_tolerance_mm3": 0.0001938748942350668,
+  "requirements": {
+    "designation": "СПУРВ.0014",
+    "material": "Сталь 45 ГОСТ 1050-2013",
+    "slot_roughness_ra_um": {
+      "P2": 3.2
+    },
+    "source": "Учебная КД СПУРВ.0014, ред. А",
+    "step_sha256": "dee4ba541c26cc209f451339a4ea42c604f55075d01c7dec49463884e51d7994",
+    "title": "Плита направляющая",
+    "tolerances_mm": {
+      "diameter": 0.05,
+      "length": 0.1,
+      "length_x": 0.2,
+      "length_y": 0.2,
+      "thickness_z": 0.1,
+      "width": 0.05,
+      "x": 0.1,
+      "y": 0.1
+    }
+  },
+  "live_layout": {
+    "scope": "conservative_A3_layout_subset",
+    "limits_mm": {
+      "length_x": [
+        120,
+        148
+      ],
+      "length_y": [
+        80,
+        92
+      ],
+      "thickness_z": [
+        18,
+        24
+      ],
+      "slot_length": [
+        28,
+        66
+      ],
+      "slot_width": [
+        12,
+        20
+      ],
+      "hole_diameter": [
+        6,
+        10
+      ],
+      "min_edge_clearance": 10,
+      "min_pair_bbox_gap": 6,
+      "min_blind_floor": 4,
+      "min_Ra_leader_spacing": 46
+    },
+    "nominal_precision_decimals": 2
+  }
+}

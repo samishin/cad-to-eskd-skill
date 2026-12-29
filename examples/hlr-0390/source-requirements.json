@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0390",
+  "revision": "SOURCE-PLAN-01",
+  "profile": "civil_plate_opposite_noncoaxial_external_conical_frustum_bosses_different_heights_and_independent_opposed_blind_holes",
+  "name": "Пластина учебная с разнесёнными коническими выступами",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "source_only_pending_actual_STEP_PDF",
+    "scope": "Учебная гражданская форма, без рабочего назначения и выпуска КД; ни технология, ни эксплуатационные свойства не установлены."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "joining_method": null,
+    "load": null
+  },
+  "geometry": {
+    "base_xyz": [
+      0,
+      80,
+      0,
+      60,
+      0,
+      8
+    ],
+    "T_upper_conical_frustum": {
+      "axis": "Z",
+      "center_xy": [
+        20,
+        20
+      ],
+      "z": [
+        8,
+        24
+      ],
+      "radius_bottom": 12,
+      "radius_top": 7,
+      "radius_function": "12-5*(z-8)/16"
+    },
+    "B_lower_conical_frustum": {
+      "axis": "Z",
+      "center_xy": [
+        65,
+        40
+      ],
+      "z": [
+        -12,
+        0
+      ],
+      "radius_bottom": 6,
+      "radius_top": 10,
+      "radius_function": "6+4*(z+12)/12"
+    },
+    "A_top_blind": {
+      "center_xy": [
+        20,
+        20
+      ],
+      "radius": 3,
+      "z": [
+        18,
+        24
+      ],
+      "flat_floor_z": 18
+    },
+    "C_bottom_blind_eccentric": {
+      "center_xy": [
+        67,
+        40
+      ],
+      "radius": 2,
+      "z": [
+        -12,
+        -7
+      ],
+      "flat_floor_z": -7
+    },
+    "H_plate_through": {
+      "center_xy": [
+        40,
+        40
+      ],
+      "radius": 4,
+      "z": [
+        0,
+        8
+      ]
+    }
+  },
+  "views": {
+    "top": "upper cone actual end and base rim, plate hole; hidden lower cone only as required",
+    "bottom": "actual lower cone and eccentric blind end mouth, plate hole",
+    "front": "true opposite protrusions and distinct thickness/length",
+    "A-A": "full vertical y20 through upper true cone and blind A",
+    "Б-Б": "full vertical y40 through lower true cone, eccentric blind C and H; actual rear contours",
+    "В-В": "full vertical x65 through lower cone normal section, not blind C axis; use y40 to address C",
+    "table": "separate cone stations, exact centers, eccentricity2, diameters on true circles not taper silhouette width away from axis"
+  }
+}

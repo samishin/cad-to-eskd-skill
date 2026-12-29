@@ -5,7 +5,7 @@ from pathlib import Path
 from paper_form1_layout import verify_form1
 from auxiliary_check import check_aux
 from cut_arrow_gate import inspect
-from centerlines import check_cross
+from center_width_contract import check_a1_centerlines
 from pdf_glyph_collision_screen import screen
 from OCP.BRepAlgoAPI import BRepAlgoAPI_Section
 from OCP.gp import gp_Pnt,gp_Dir,gp_Pln
@@ -78,14 +78,14 @@ def check_pdf(path,s,gs,glyph=False):
   for x,a,b,label in [(48,124,140,'8'),(352,56,124,'34'),(42,190,370,'90'),(362,210,370,'80'),(362,338,370,'16'),(32,330,370,'20'),(706,60,112,'26'),(632,155,209,'27'),(650,155,169,'7')]:
    seg((x,a),(x,b),.3);need(abs((b-a)/2-float(label))<1e-8 and any(''.join(chr(c[0])for c in t['chars'])==label and abs((t['bbox'][1]+t['bbox'][3])/2/U-(a+b)/2)<1.9 and abs(t['chars'][0][2][0]/U-(x-1.8))<.15 for t in tr),('vertical nominal and physical size',label))
   for label,x,y in [('⌀14',540.5,33.5),('⌀8',164.5,180.5),('⌀10',250,308.5)]:text(label,x,y)
-  for x,y in [(182,88),(130,210),(288,338),(588,60),(588,397)]:check_cross(p,(x,y))
+  a1_centers=check_a1_centerlines(p)
   # raster actual diagonal hatch: sample exact k=x+y=4n, offset .55mm across line.
   # Selected rectangles independently chosen inside true material/specified local boundary and away from dim lines.
   rois=[('A_base',(470,99,500,108),True),('A_local_top',(584,43.5,592,45.4),True),('A_local_bottom',(584,75.2,592,76.4),True),('A_rib_unhatched',(576,33,600,39),False),('A_cylinder_void',(579,53,584,58),False),('B_base',(470,212,505,222),True),('B_local_floor',(582,169.55,590,170.35),True),('B_rib_unhatched',(564,185,603,202),False),('B_notch_void',(582,156.3,590,158.7),False),('C_lower_material',(121,512,131,527),True),('C_upper_material',(121,465,131,481),True),('C_cylinder_void',(121,487,131,499),False),('D_transverse_material',(510,399,523,431),True),('D_open_notch_void',(511,383,523,391),False),('D_rear_A_unhatched',(578,373,599,380),False)]
   hatch=[]
   for name,box,expect in rois:
    x0,y0,x1,y1=box;px=p.get_pixmap(dpi=600,clip=fitz.Rect(*(v*U for v in box)),colorspace=fitz.csGRAY,alpha=False);arr=np.frombuffer(px.samples_mv,dtype=np.uint8).reshape((px.height,px.stride));sc=600/25.4;X,Y=np.meshgrid((px.x+np.arange(px.width)+.5)/sc,(px.y+np.arange(px.height)+.5)/sc);inside=(X>x0+.15)&(X<x1-.15)&(Y>y0+.15)&(Y<y1-.15);on=inside&(abs((X+Y+2)%4-2)<.12);off=inside&(abs((X+Y+2)%4-2)>.65);n=int(on.sum());need(n>20,('enough physical hatch samples',name));fr=float((arr[on]<140).mean());offfr=float((arr[off]<140).mean());need((fr>.68 and offfr<.2)if expect else fr<.02,('addressed hatch/material/void',name,fr,offfr));hatch.append({'id':name,'expected_hatch':expect,'on_lattice_dark_fraction':fr,'off_lattice_dark_fraction':offfr,'samples':n})
-  result={'actual_contour_raster_samples':total,'actual_full_cut_rear_segment_candidates':rears,'actual_hatch_regions':hatch,'actual_cut_roles':cuts,'aux':aux}
+  result={'actual_contour_raster_samples':total,'actual_full_cut_rear_segment_candidates':rears,'actual_hatch_regions':hatch,'actual_cut_roles':cuts,'a1_centerline_width_receipt':a1_centers,'aux':aux}
  if glyph:
   g=screen(path);need(g['state']=='NO_SELECTED_INK_OVERLAP',g);result['glyph_screen']=g
  return result
@@ -105,7 +105,7 @@ def main():
    if m in ('base_shift','A_shift','B_shift','A_hole_shift','B_notch_shift'):
     v=cq.importers.importStep(str(b)).val().Volume();need(abs(v-s.Volume())<1e-5,'actual equal volume');equal.append((m,v-s.Volume()))
    reject(m,lambda:check_model(b))
-  for m in ['reverse_A','wrong_outside','short_tick','wrong_caption','wrong_hole_size','unhatched_local_A','full_rib_hatch','missing_break_A','missing_transverse_C','rear_missing_B']:
+  for m in ['reverse_A','wrong_outside','short_tick','wrong_caption','wrong_hole_size','unhatched_local_A','full_rib_hatch','missing_break_A','missing_transverse_C','rear_missing_B','undersize_A1_centers']:
    b=td/'bad.pdf';render(p,b,m);reject(m,lambda:check_pdf(b,s,g))
   for m,box in [('mask_cut',(67.5,327,68.5,329)),('mask_local_break',(586,41,590,45)),('mask_actual_contour',(100,547,110,549)),('mask_field26',(22,6,88,18))]:
    b=td/'bad.pdf'

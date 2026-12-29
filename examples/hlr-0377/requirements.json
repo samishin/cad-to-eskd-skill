@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0377",
+  "revision": "01",
+  "profile": "civil_static_display_curved_cradle_and_partial_cylinder_segment_two_distinct_occurrences_exact_cylindrical_contact_unequal_axial_extents_independent_blind_and_through_ports",
+  "name": "Образец учебный с цилиндрическим седлом и сегментом",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "source_only_pending_actual_STEP_PDF",
+    "scope": "Учебная геометрия без эксплуатационного назначения и производственного выпуска, не назначает технологию."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "joining_method": null,
+    "load": null
+  },
+  "drawing_designation": "СПУРВ.0377 СБ",
+  "geometry": {
+    "base_world_box": [
+      0,
+      100,
+      0,
+      70,
+      0,
+      20
+    ],
+    "common_axis": {
+      "point": [
+        0,
+        35,
+        30
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "radius": 20
+    },
+    "base_trough": {
+      "x": [
+        0,
+        100
+      ],
+      "remove_cylinder": true
+    },
+    "base_independent_vertical_through_hole": {
+      "center_xy": [
+        8,
+        8
+      ],
+      "radius": 3,
+      "z": [
+        0,
+        20
+      ]
+    },
+    "segment_world": {
+      "x": [
+        20,
+        75
+      ],
+      "inside_same_cylinder": true,
+      "z": [
+        10,
+        24
+      ],
+      "top_plane": 24,
+      "vertical_blind_hole": {
+        "center_xy": [
+          50,
+          35
+        ],
+        "radius": 4,
+        "z": [
+          20,
+          24
+        ]
+      }
+    },
+    "curved_contact": {
+      "x": [
+        20,
+        75
+      ],
+      "z": [
+        10,
+        20
+      ],
+      "angular_interval_about_downward_deg": [
+        -60,
+        60
+      ],
+      "nominal_only": true
+    }
+  },
+  "assembly": {
+    "root": "SPURV_0377_DISPLAY_STATIC",
+    "occurrences": [
+      {
+        "id": "BASE",
+        "definition": "P1",
+        "translation_mm": [
+          0,
+          0,
+          0
+        ],
+        "quantity": 1
+      },
+      {
+        "id": "SEGMENT",
+        "definition": "P2",
+        "translation_mm": [
+          20,
+          0,
+          0
+        ],
+        "quantity": 1
+      }
+    ],
+    "pose": "one explicitly authorized static nominal position only; no motion, load, retaining, joining or fit claim"
+  },
+  "definitions": {
+    "P1": {
+      "designation": "СПУРВ.0377.001",
+      "name": "Основание учебное",
+      "revision": "01",
+      "local_transform_to_world": [
+        0,
+        0,
+        0
+      ],
+      "format": "А2"
+    },
+    "P2": {
+      "designation": "СПУРВ.0377.002",
+      "name": "Сегмент учебный",
+      "revision": "01",
+      "local_transform_to_world": [
+        20,
+        0,
+        0
+      ],
+      "format": "А2"
+    }
+  },
+  "documents": {
+    "required_educational": [
+      "assembly STEP",
+      "assembly A1 PDF",
+      "P1 STEP/A2 PDF",
+      "P2 STEP/A2 PDF",
+      "separate A4 specification PDF",
+      "specification.csv",
+      "occurrences.csv",
+      "detail links evidence"
+    ],
+    "additional_registry_rows": 0,
+    "format_authority": "A2 only after actual linked detail PDFs generated and proved; no БЧ or production release"
+  },
+  "views": {
+    "front": "along -Y, includes base vs segment positions; full HLR",
+    "top": "along -Z, distinguish exposed trough ends, segment x20..75, independent holes",
+    "А-А": "full section x=50: true circular arc, contact interval inside base, top blind floor and material boundaries; hatch each actual definition distinctly; no hatch void",
+    "Б-Б": "full section y=35: longitudinal x span and both ends, actual clear portions; do not imply continuous contact outside x20..75",
+    "В-В": "full section x=8 through base independent through-hole and trough, outside segment; requires rear visible geometry if full cut",
+    "details": "P1 and P2 local origin exact translation; cylindrical arc R20 and chord plane/axial extents, independent hole depths and centers; no functional fit or material inferred"
+  },
+  "source_plan_provenance": {
+    "sha256": "4d6189bf11d603b608d7249fb7da59662f00d9385a5279a2fb5e172816e05a65",
+    "original_revision": "SOURCE-PLAN-01",
+    "archive_sha256": "13b7492fc559ee057ef7e6f4efc49a5aab4b4a9bc725a717bb5c25930149dc42",
+    "metadata_only": "No nominal geometry, pose or requirements changed; actual proofs separate."
+  }
+}

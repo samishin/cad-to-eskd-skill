@@ -1,0 +1,41 @@
+{
+  "designation": "СПУРВ.0375",
+  "drawing_designation": "СПУРВ.0375 СБ",
+  "revision": "01",
+  "profile": "civil_static_display_three_definitions_two_orthogonal_inclined_integral_pads_asymmetric_stepped_prism_and_eccentric_bored_cylinder_true_oblique_bottom_contacts",
+  "step_sha256": "871bf923da5db3b0e931edd2df5c65475c2e6c383be4802850a21ff1a574ce59",
+  "pdf_sha256": "92d748fc96a182122958b3e8f8afce4cb9dc93099444644b03decf234c0767b3",
+  "profile_requirements_sha256": "654ed7db09cb11d8bd8c81ae40f918afd5702b7d2b39a9d589bfc86f3db9f706",
+  "report_sha256": "6fbefb043868628da77ba8522e8010ad690f79b8f7e1e4e5a3cfa439c3693684",
+  "source_requirements_sha256": "654ed7db09cb11d8bd8c81ae40f918afd5702b7d2b39a9d589bfc86f3db9f706",
+  "source_archive_sha256": "bec4336dd8e1900ccb5556214addde85a78640d5d0ab25ebb9aef08bffe54c0e",
+  "source_plan_sha256": "2cc92439e07f5129aff0c031e7ccd35d93c73252eaf92f9740ab64908b6382ae",
+  "source_analytic_sha256": "9afb784a153bb569e47380306b27c4946c2f666d8e1b43c22116f1eb2be62674",
+  "linked_sha256": {
+    "specification.pdf": "219c3d1cdbd86da05c9b56c562a401ef3bfb3934f4414cd333593aece38af6ac",
+    "specification.csv": "7717f4400879c41d516802a1886298e777b40953fd419ba18b20dbd3e9913b20",
+    "occurrences.csv": "4267da848c4ecb0c5fe88d9bb147a0583d43f86ec19634bf4c00f19bcb409449"
+  },
+  "position_correction_proof_sha256": "9f15d4dddcdbfa4a20f01359ef5ffa391196578c64b07b061eed45c02a9ac29b",
+  "fused_proof_sha256": "d247196b1991a4a3a05a9bd782f1f3790838e1329958d2374cb36b291256ca08",
+  "auxiliary_report_sha256": "da4dff88f8ca661d66c9c06c12cfb7aeac79a7a46c875891610a2dbbbc4e8199",
+  "shared_form2_report_sha256": "24c6ab705c7d3d6700f9509c2eedf56d92d0e32f32935536425857a1760b1e0c",
+  "distinctness_sha256": "47428a4fac6bd0ccb72c6cf614137db854458b7e355d079037e2340d9f523ca0",
+  "negative_count": 43,
+  "supplemental_negative_count": 2,
+  "supplemental_negative_breakdown": {
+    "anonymous_fused_actual_STEP": 1,
+    "historical_actual_position3_line_crossing": 1
+  },
+  "exact_pdf_replay": true,
+  "fresh_normalized_STEP_exact": true,
+  "exact_linked_replay": true,
+  "additional_registry_count": 0,
+  "unissued_detail_document_count": 3,
+  "manufacturing_release_allowed": false,
+  "release_blockers": [
+    "Only exact explicitly authored civil educational static geometry; no assertion of holding, fastening, movement, loads, stability or actual function.",
+    "Independent detail documents not issued; specification intentionally leaves three format cells blank, not БЧ. Material, mass, tolerances, roughness, datum system, coating, inspection and manufacturing sequence unknown.",
+    "Native KOMPAS/CDW, physical print, normative approval and manufacturing release not verified."
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "status": "pass",
+  "designation": "СПУРВ.0380",
+  "cad": {
+    "faces": 14,
+    "exact_quadratic_revolved_surfaces": [
+      {
+        "feature": "P",
+        "actual_degree": 2,
+        "actual_knots": [
+          0,
+          1
+        ],
+        "multiplicities": [
+          3,
+          3
+        ],
+        "rational": false,
+        "actual_control_poles": [
+          [
+            24.0,
+            0.0,
+            18.0
+          ],
+          [
+            14.0,
+            0.0,
+            30.0
+          ],
+          [
+            24.0,
+            0.0,
+            42.0
+          ]
+        ],
+        "actual_surface_samples": 1313,
+        "max_station_error_mm": 7.105427357601002e-15,
+        "max_normal_dot_error": 2.220446049250313e-16,
+        "actual_mid_station_r": 19.0,
+        "actual_middle_pole_r": 14,
+        "actual_transition_joins": [
+          {
+            "z": 18,
+            "slope": -0.8333333333333334,
+            "normal_dot": 0.7682212795973759
+          },
+          {
+            "z": 42,
+            "slope": 0.8333333333333334,
+            "normal_dot": 0.7682212795973759
+          }
+        ]
+      },
+      {
+        "feature": "Q",
+        "actual_degree": 2,
+        "actual_knots": [
+          0,
+          1
+        ],
+        "multiplicities": [
+          3,
+          3
+        ],
+        "rational": false,
+        "actual_control_poles": [
+          [
+            24.0,
+            0.0,
+            54.0
+          ],
+          [
+            30.0,
+            0.0,
+            66.0
+          ],
+          [
+            24.0,
+            0.0,
+            78.0
+          ]
+        ],
+        "actual_surface_samples": 1313,
+        "max_station_error_mm": 7.105427357601002e-15,
+        "max_normal_dot_error": 3.3306690738754696e-16,
+        "actual_mid_station_r": 27.0,
+        "actual_middle_pole_r": 30,
+        "actual_transition_joins": [
+          {
+            "z": 54,
+            "slope": 0.5,
+            "normal_dot": 0.8944271909999159
+          },
+          {
+            "z": 78,
+            "slope": -0.5,
+            "normal_dot": 0.8944271909999159
+          }
+        ]
+      }
+    ],
+    "actual_bores": [
+      {
+        "feature": "L",
+        "center": [
+          6,
+          -5
+        ],
+        "radius": 4,
+        "z": [
+          0,
+          14
+        ],
+        "floor": 14
+      },
+      {
+        "feature": "R",
+        "center": [
+          -7,
+          4
+        ],
+        "radius": 5,
+        "z": [
+          82,
+          96
+        ],
+        "floor": 82
+      }
+    ],
+    "actual_flat": {
+      "normal": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "chord_mm": 26.5329983228432,
+      "z": [
+        44,
+        52
+      ],
+      "actual_area_mm2": 212.26398658273604,
+      "removed_cap_volume_mm3": 576.1991184231032
+    },
+    "analytic_volume_mm3": 167879.7688782459,
+    "actual_volume_mm3": 167879.76887824465,
+    "actual_material_void_witnesses": {
+      "void": 1603,
+      "material": 1997
+    },
+    "OCC_classifier_disagreements_resolved_by_actual_boolean": [
+      {
+        "xyz": [
+          -7.729999999999997,
+          -22.71,
+          22.3
+        ],
+        "classifier": true,
+        "Boolean_volume_ratio": 0.0,
+        "distance_to_actual_face_mm": 2.5350440474515206
+      },
+      {
+        "xyz": [
+          -7.729999999999997,
+          -22.71,
+          30.7
+        ],
+        "classifier": true,
+        "Boolean_volume_ratio": 0.0,
+        "distance_to_actual_face_mm": 4.963574007171936
+      },
+      {
+        "xyz": [
+          -7.729999999999997,
+          -22.71,
+          37.4
+        ],
+        "classifier": true,
+        "Boolean_volume_ratio": 0.0,
+        "distance_to_actual_face_mm": 2.693114877394887
+      }
+    ],
+    "source_probes": 615,
+    "actual_BRep_section_areas_mm2": [
+      [
+        4297.667821447892
+      ],
+      [
+        4290.995920640326
+      ],
+      [
+        1737.5324786648175
+      ]
+    ],
+    "analytic_section_areas_mm2": [
+      4297.668870104445,
+      4290.9969692968625,
+      1737.532478664834
+    ],
+    "section_integration_bound_mm2": 0.002,
+    "actual_oblique_cut_normals": [
+      [
+        0.6401843996644799,
+        0.7682212795973759,
+        0
+      ],
+      [
+        0.49613893835683387,
+        0.8682431421244593,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "pdf": {
+    "actual_native_segments": [
+      1512,
+      0,
+      0,
+      170,
+      170,
+      1372
+    ],
+    "actual_contour_raster_witnesses": 5477,
+    "actual_rear_only_witnesses": [
+      240,
+      246,
+      404
+    ],
+    "actual_hatch_witnesses": [
+      {
+        "sample_counts": [
+          372,
+          2031
+        ],
+        "ratios": [
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "sample_counts": [
+          376,
+          2035
+        ],
+        "ratios": [
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "sample_counts": [
+          403,
+          1428
+        ],
+        "ratios": [
+          0.009925558312655087,
+          1.0
+        ]
+      }
+    ],
+    "actual_2_to_1_mappings": 6,
+    "actual_quadratic_cubic_station_residual_mm": [
+      4.821024151624442e-05,
+      0.00011773078396970504,
+      0.00012303481937081528,
+      4.526767327917014e-05,
+      9.437843575099691e-05,
+      9.5355060985014e-05,
+      9.349025117444398e-05,
+      9.528266027913901e-05,
+      0.0001388831274233837,
+      0.0001378363512074543,
+      0.00010815544947817557,
+      0.00010910032109734402
+    ],
+    "actual_covered_HLR_curve_rows": [
+      [
+        0,
+        134
+      ],
+      [
+        0,
+        126
+      ],
+      [
+        0,
+        134
+      ],
+      [
+        0,
+        126
+      ],
+      [
+        1,
+        755
+      ],
+      [
+        1,
+        159
+      ],
+      [
+        1,
+        850
+      ],
+      [
+        2,
+        755
+      ],
+      [
+        2,
+        127
+      ],
+      [
+        2,
+        850
+      ],
+      [
+        3,
+        134
+      ],
+      [
+        3,
+        126
+      ],
+      [
+        3,
+        126
+      ],
+      [
+        3,
+        134
+      ],
+      [
+        3,
+        134
+      ],
+      [
+        3,
+        134
+      ],
+      [
+        3,
+        126
+      ],
+      [
+        3,
+        126
+      ],
+      [
+        4,
+        134
+      ],
+      [
+        4,
+        126
+      ],
+      [
+        4,
+        126
+      ],
+      [
+        4,
+        134
+      ],
+      [
+        4,
+        134
+      ],
+      [
+        4,
+        134
+      ],
+      [
+        4,
+        126
+      ],
+      [
+        4,
+        126
+      ]
+    ],
+    "actual_PDF_circle_cubic_max_error_mm": [
+      0.013132207106671956,
+      0.014811099657130455,
+      0.0029196153900894473,
+      0.013153114013583433,
+      0.014838998917753088,
+      0.0024211924637427273
+    ],
+    "actual_circle_raster_witnesses": 2160,
+    "actual_1200dpi_selected_glyphs": 592,
+    "actual_cut_role_arrows": 6,
+    "actual_open_stroke_mm": 8,
+    "actual_arrow_offset_from_outer_end_mm": 2.5,
+    "actual_axis_segments": 235,
+    "actual_independent_dimension_spans": 5,
+    "unconfirmed_Ra_tolerance_absent": true,
+    "aux": {
+      "cells": 7,
+      "upper_mm": [
+        302.00017700195303,
+        422.00017700195303
+      ],
+      "lower_mm": [
+        444.00017700195303,
+        589.000177001953
+      ],
+      "gap_mm": 22,
+      "field26_designation": "СПУРВ.0380",
+      "rotation_deg": 180,
+      "glyph_dark_pixels": [
+        1006,
+        1347,
+        1306,
+        1387,
+        2193,
+        233,
+        1214,
+        1383,
+        1874,
+        1478
+      ]
+    }
+  },
+  "glyph": {
+    "dpi": 600,
+    "glyph_source_identity": true,
+    "exact_painting_paths_and_clips_identity": true,
+    "all_text_runs": 99,
+    "overlap_cases": [],
+    "new_only_cases": [],
+    "total_added_pixels": 0,
+    "manufacturing_release_allowed": false
+  },
+  "actual_same_volume_negative_deltas_mm3": {
+    "L_mirror": -2.9103830456733704e-10,
+    "R_mirror": 2.9103830456733704e-11,
+    "F_rotate": -8.731149137020111e-10,
+    "F_shift": -8.731149137020111e-11
+  },
+  "rejected_negatives": {
+    "STEP.length": "true exact revolved quadratic surface and analytic cylinders",
+    "STEP.P_shift": "one addressed exact revolved surface",
+    "STEP.P_reverse": "independent exact nominal volume",
+    "STEP.P_flat": "independent exact nominal volume",
+    "STEP.P_wrong": "independent exact nominal volume",
+    "STEP.P_facet": "true exact revolved quadratic surface and analytic cylinders",
+    "STEP.Q_shift": "one addressed exact revolved surface",
+    "STEP.Q_reverse": "independent exact nominal volume",
+    "STEP.Q_flat": "independent exact nominal volume",
+    "STEP.Q_wrong": "independent exact nominal volume",
+    "STEP.Q_facet": "true exact revolved quadratic surface and analytic cylinders",
+    "STEP.L_mirror": "true bore center radius/axis/length",
+    "STEP.L_depth": "independent exact nominal volume",
+    "STEP.L_r": "independent exact nominal volume",
+    "STEP.L_through": "true exact revolved quadratic surface and analytic cylinders",
+    "STEP.L_missing": "true exact revolved quadratic surface and analytic cylinders",
+    "STEP.R_mirror": "true bore center radius/axis/length",
+    "STEP.R_depth": "independent exact nominal volume",
+    "STEP.R_r": "independent exact nominal volume",
+    "STEP.R_through": "true exact revolved quadratic surface and analytic cylinders",
+    "STEP.R_missing": "true exact revolved quadratic surface and analytic cylinders",
+    "STEP.F_rotate": "true indexed bounded flat and normal",
+    "STEP.F_shift": "true indexed bounded flat and normal",
+    "STEP.F_length": "independent exact nominal volume",
+    "STEP.F_depth": "independent exact nominal volume",
+    "STEP.F_missing": "true exact revolved quadratic surface and analytic cylinders",
+    "PDF.missing_rear_A": "('native contour exact address + physical 2:1', (120.0, 292.3795006481867), (120.0, 291.9795006481867))",
+    "PDF.missing_rear_B": "('native contour exact address + physical 2:1', (425.0, 292.139922040017), (425.0, 291.7441205069076))",
+    "PDF.missing_rear_V": "('native contour exact address + physical 2:1', (180.0, 429.0), (179.60404806688123, 429.0016331312548))",
+    "PDF.missing_hatch_A": "('actual material hatch and true void', [372, 2031], [np.float64(0.0), np.float64(0.0009847365829640572)])",
+    "PDF.missing_hatch_B": "('actual material hatch and true void', [376, 2035], [np.float64(0.0), np.float64(0.0019656019656019656)])",
+    "PDF.missing_hatch_V": "('actual material hatch and true void', [403, 1428], [np.float64(0.009925558312655087), np.float64(0.0021008403361344537)])",
+    "PDF.reverse_А": "oblique actual cut stroke8 and offset2.5",
+    "PDF.reverse_Б": "oblique actual cut stroke8 and offset2.5",
+    "PDF.reverse_В": "actual cut stroke8 and offset2.5",
+    "PDF.bad_offset": "oblique actual cut stroke8 and offset2.5",
+    "PDF.short_stroke": "oblique actual cut stroke8 and offset2.5",
+    "PDF.wrong_scale_B": "('native contour exact address + physical 2:1', (425.0, 292.13992204001704), (425.0, 348.0))",
+    "PDF.wrong_caption": "('addressed text', 'Б-Б', 521, 218)",
+    "PDF.wrong_cut_station": "actual cut stroke8 and offset2.5",
+    "PDF.wrong_length": "('addressed text', '96', 416.0, 42.4)",
+    "PDF.wrong_OD": "('addressed text', '⌀48', 538.2, 130.0)",
+    "PDF.wrong_L_d": "('addressed text', 'L: ⌀8', 595.882990642116, 83.26598128423227)",
+    "PDF.wrong_R_d": "('addressed text', 'R: ⌀10', 106.88299064211614, 175.73401871576772)",
+    "PDF.wrong_L_depth": "('addressed text', '14', 134.0, 237.4)",
+    "PDF.wrong_R_depth": "('addressed text', '14', 603.0, 369.4)",
+    "PDF.wrong_flat": "('addressed text', '20', 248.2, 457.0)",
+    "PDF.wrong_P_station": "('addressed text', '19', 794.5, 273)",
+    "PDF.wrong_Q_station": "('addressed text', '27', 794.5, 300)",
+    "PDF.wrong_P_function": "('addressed text', 'P: R=19+5((Z-30)/12)²', 670, 230)",
+    "PDF.wrong_Q_pole": "('addressed text', '(54;24), (66;30), (78;24).', 670, 346)",
+    "PDF.wrong_flat_z": "('addressed text', 'F: плоскость X20, Z44–52, нормаль +X.', 390, 465)",
+    "PDF.wrong_R_addr": "('addressed text', '4', 505.0, 449)",
+    "PDF.solid_axis": "actual main axis",
+    "PDF.polygon_F": "actual projected analytical curve raster",
+    "PDF.polygon_A": "actual projected analytical curve raster",
+    "PDF.polygon_B": "actual projected analytical curve raster",
+    "PDF.polygon_end": "actual smooth circle, not polyline",
+    "PDF.wrong_note": "('addressed text', '3. Материал, допуски, шероховатость', 652, 482)",
+    "masked_field26": "field26 actual ink",
+    "masked_contour": "unsupported overpaint / masked physical ink",
+    "masked_curve": "unsupported overpaint / masked physical ink",
+    "masked_table": "unsupported overpaint / masked physical ink",
+    "masked_cut": "unsupported overpaint / masked physical ink",
+    "material_invent": "raw authority SHA mismatch: manual",
+    "tolerance_invent": "raw authority SHA mismatch: manual",
+    "roughness_invent": "raw authority SHA mismatch: manual",
+    "process_invent": "raw authority SHA mismatch: manual",
+    "release_true": "raw authority SHA mismatch: manual"
+  },
+  "negative_count": 69,
+  "exact_pdf_replay": true,
+  "step_sha256": "b18f525c7c59fa441a8d7e913c2d79c9b3accc1209fc50dcd95250299418a490",
+  "pdf_sha256": "81b4f22de637947f566a71ea093b8e1141b2fd21eadc676785dad70b3484a6f6",
+  "raw_authority_sha256": "5dabe89b4852bb443f55e706133e916cb4f7014057b5910a8d59e507c1b5fc87",
+  "manufacturing_release_allowed": false,
+  "raster_short_segment_rule": "all segments exact vector; below 0.08mm raster sample uses immediate 1-pixel neighbourhood (0.088mm at matrix4), larger segments exact center pixel."
+}

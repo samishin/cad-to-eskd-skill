@@ -1,0 +1,211 @@
+{
+  "scope": "limited dovetail educational draft; confirmed angle interval derived from dimensional chain, no fit or GD&T",
+  "positive": [
+    {
+      "case": "original",
+      "step_sha256": "6dddf963fac64b232f4693f3c8b1fb250345a4eb39e61d0b23f3fe078a6e53d0",
+      "pdf_sha256": "e32b634836dae6a11f2ebd03c732e21e6cffd459185f21a1dfec5db062a0b046",
+      "requirement_sha256": "79a0c47346429c5089d2ef114451c6b61af2b8c0f17268648abe3e14827c7026",
+      "size": {
+        "length": 110.0,
+        "base": 44.0,
+        "crown": 36.0,
+        "neck": 24.0,
+        "height": 20.0,
+        "shelf": 8.0
+      },
+      "holes": [
+        {
+          "id": 1,
+          "station": 18.0,
+          "across": 0,
+          "kind": "top_step",
+          "diameter": 6.6,
+          "step_diameter": 11.0,
+          "depth": 5.0
+        },
+        {
+          "id": 2,
+          "station": 42.0,
+          "across": 0,
+          "kind": "bottom_blind",
+          "diameter": 5.0,
+          "depth": 6.0
+        },
+        {
+          "id": 3,
+          "station": 68.0,
+          "across": 0,
+          "kind": "bottom_blind",
+          "diameter": 5.0,
+          "depth": 6.0
+        },
+        {
+          "id": 4,
+          "station": 92.0,
+          "across": 0,
+          "kind": "top_step",
+          "diameter": 6.6,
+          "step_diameter": 11.0,
+          "depth": 5.0
+        }
+      ],
+      "angle_deg": 63.43494882292201,
+      "BRep_delta": 0.0
+    },
+    {
+      "case": "novel",
+      "step_sha256": "875adeb4e81e947fb5163ef6a69f4feefb49a62724b9e4ff83a6fb57640ea309",
+      "pdf_sha256": "a67a698bc430fbd2745ceed7f694769f5e0dd57584c40421c710fc1e87b240b5",
+      "requirement_sha256": "ec9b7591edc26478a82dd08038ba99da39e5943ae0007f3942accaa1977ea5f2",
+      "size": {
+        "length": 108.0,
+        "base": 43.0,
+        "crown": 35.0,
+        "neck": 23.5,
+        "height": 19.5,
+        "shelf": 7.5
+      },
+      "holes": [
+        {
+          "id": 1,
+          "station": 17.0,
+          "across": 0,
+          "kind": "top_step",
+          "diameter": 6.5,
+          "step_diameter": 10.5,
+          "depth": 4.5
+        },
+        {
+          "id": 2,
+          "station": 40.0,
+          "across": 0,
+          "kind": "bottom_blind",
+          "diameter": 5.0,
+          "depth": 5.0
+        },
+        {
+          "id": 3,
+          "station": 67.0,
+          "across": 0,
+          "kind": "bottom_blind",
+          "diameter": 5.5,
+          "depth": 5.5
+        },
+        {
+          "id": 4,
+          "station": 91.0,
+          "across": 0,
+          "kind": "top_step",
+          "diameter": 7.0,
+          "step_diameter": 11.0,
+          "depth": 5.0
+        }
+      ],
+      "angle_deg": 64.39781244855823,
+      "BRep_delta": 0.0
+    },
+    {
+      "case": "boundary",
+      "step_sha256": "f6db0a738263464d9c8faa24b49367aa80b058a9fc6293e6b4fa93e77dfd6da4",
+      "pdf_sha256": "75061372615f646ff539678d48d4ac5536fbb2175f856f1761de7b8a01e3cc6d",
+      "requirement_sha256": "dec4e1a2b2f925178184824c6ec5638f03014ab0b0ec92097e0f1d0060d59cfa",
+      "size": {
+        "length": 114.0,
+        "base": 46.0,
+        "crown": 38.0,
+        "neck": 26.0,
+        "height": 22.0,
+        "shelf": 9.0
+      },
+      "holes": [
+        {
+          "id": 1,
+          "station": 19.0,
+          "across": 0,
+          "kind": "top_step",
+          "diameter": 7.0,
+          "step_diameter": 11.5,
+          "depth": 5.5
+        },
+        {
+          "id": 2,
+          "station": 43.0,
+          "across": 0,
+          "kind": "bottom_blind",
+          "diameter": 5.5,
+          "depth": 6.0
+        },
+        {
+          "id": 3,
+          "station": 71.0,
+          "across": 0,
+          "kind": "bottom_blind",
+          "diameter": 5.0,
+          "depth": 6.25
+        },
+        {
+          "id": 4,
+          "station": 95.0,
+          "across": 0,
+          "kind": "top_step",
+          "diameter": 7.5,
+          "step_diameter": 12.0,
+          "depth": 6.0
+        }
+      ],
+      "angle_deg": 65.22485943116808,
+      "BRep_delta": 0.0
+    },
+    {
+      "case": "demo",
+      "pdf_sha256": "cc1bbc554533bb36872fff8fa9820235cbd0876fd6f12ef3e02ef9d2d9c5eb32"
+    }
+  ],
+  "negative": [
+    "stale_hash",
+    "wrong_angle_mode",
+    "unknown_gdt",
+    "unknown_fit",
+    "unknown_root",
+    "missing_scope",
+    "wrong_scope",
+    "missing_angle_band",
+    "narrow_angle_band",
+    "wrong_hole_address",
+    "missing_hole_address",
+    "missing_dev",
+    "wrong_across",
+    "extra_dev",
+    "missing_ra",
+    "wrong_ra",
+    "no_requirements",
+    "valid_deviation_syntax_floor_limit_loss",
+    "designation_overflow",
+    "material_overflow",
+    "asymmetry",
+    "missing",
+    "offaxis",
+    "station_swap",
+    "wrong_entry",
+    "through",
+    "extra_pocket",
+    "flat",
+    "shift",
+    "tilt",
+    "same_volume_new_sha_wrong_confirmed_station",
+    "pdf_hole",
+    "pdf_cut",
+    "pdf_section",
+    "pdf_ra",
+    "pdf_ra_swap",
+    "pdf_entry",
+    "pdf_angle_arc",
+    "pdf_angle_text",
+    "pdf_masked_entry",
+    "tamper_pdf"
+  ],
+  "positive_count": 4,
+  "negative_count": 41,
+  "manufacturing_release_allowed": false
+}

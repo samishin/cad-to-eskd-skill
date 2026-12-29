@@ -1,0 +1,60 @@
+{
+  "scope": "separate actual fourth3 civilian live draft",
+  "previous_live_suites": {
+    "spherical_plate": {
+      "positive": 4,
+      "negative": 66
+    },
+    "dual_cone_shaft": {
+      "positive": 4,
+      "negative": 69
+    }
+  },
+  "additional_actual_positive": 6,
+  "additional_actual_negative": 39,
+  "opposed_actual_public_packages": 3,
+  "opposed_original_suite_exact_positives": 2,
+  "opposed_original_suite_negatives": 41,
+  "opposed_original_preflight": 4,
+  "opposed_extra_root": "PASS",
+  "static_legacy_positive_actual_replays": "3 PASS; full historical static negatives not repeated here",
+  "static_files_exact": {
+    "examples/hlr-0169/SPURV-0169.step": "9ab913a0330770439b586cebd83ce6c24374d8a720ea048737c1febf8b077f12",
+    "examples/hlr-0169/SPURV-0169.pdf": "240c936105c176b5a186744f64888f37ca916b03d0045d571695ebd49d63083d",
+    "examples/hlr-0176/SPURV-0176.step": "2888cb4ef38610ea4301e7fbf83d5cee30ecb28efa0bc9010bd4269ae2cbe540",
+    "examples/hlr-0176/SPURV-0176.pdf": "eb7c8fbe3e873daf615799ea1ce01d0523114b32c62477d90a480be496360e2f",
+    "examples/hlr-0235/SPURV-0235.step": "931ad1b11dd1b9a888a05d49ffc1874de7f3304e0492695857a1ee432e45b139",
+    "examples/hlr-0235/SPURV-0235.pdf": "6e33ab3048307f14843f88161852ed98ba72fc413680be5aeb9855a76f900c87"
+  },
+  "counts_overlap": true,
+  "portfolio_increment": 0,
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false,
+  "prior_source_maps_exact": 19,
+  "transition": {
+    "scripts/spherical_plate_live.py": {
+      "old_sha256": "068c7f72c690a1541f728e931375e37b3c010426e01c42704c3e962a07220bbd",
+      "new_sha256": "eddb2223988ee18e5161d3ac22f31a76224a170bcd8e44da7bff123e2789380b"
+    },
+    "scripts/dual_cone_shaft_live.py": {
+      "old_sha256": "9557d331422e69476510f149c0cddb733048f82f1ec1b5ffe22c9abaa520abf9",
+      "new_sha256": "fcafb5792d071753e39c773ea353c5f54f58c4758af06481d74528a867ac803f"
+    },
+    "scripts/opposed_inner_cone_spindle_live.py": {
+      "old_sha256": "eaa030896f9ffbe67585ab7312ffe1211e7d35d0a361b713a7d06d6f66c678c7",
+      "new_sha256": "2b98fe414d28040c202c2871bd0df80c93d5d420da6cbc264a9d60a5acc42b1e"
+    },
+    "scripts/live_cut_fourth3.py": {
+      "old_sha256": null,
+      "new_sha256": "068cf70d2c3e0983df558821b4a641058a99c99f5ed00c19eb8ecaa49c96a841"
+    },
+    "scripts/spurv.py": {
+      "old_sha256": "98d422b714a06d87023ebab6132fe0880610d86b743fdc7cdc174e6a2f60bf64",
+      "new_sha256": "4d5deb971c1f26354f6c04db1784e12745d6e3dec21a037539c0582c0b1c5016"
+    },
+    "tests/live_fourth3_cut_policy.py": {
+      "old_sha256": null,
+      "new_sha256": "f5a3680bdaec67d005601ce7fab2e0181ef634b9447b9bd46a57e50da91e26be"
+    }
+  }
+}

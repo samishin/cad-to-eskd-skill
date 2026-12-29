@@ -124,9 +124,11 @@ def cup_trace(page,g):
             "through_hole_edges_checked":len(nominal),"openings_checked":2}
 
 
-def pocket_trace(page,d):
+def pocket_trace(page,d,*,live_terminal=False):
     y=59+d["width"]-d["offset_y"]-d["pocket_width"]/2
-    return {**verify_trace(page,axis=0,marker_boxes=((49,70,59,149),(215,70,222,149)),
-                           label_boxes=((50,80,58,160),(215,80,221,160)), section_box=(121,187,151,198),
+    mark=((51.4,y-1,59.8,y+1),(61+d["length"]+1.2,y-1,61+d["length"]+9.6,y+1)) if live_terminal else ((49,70,59,149),(215,70,222,149))
+    labels=((49,y+12,59,y+25),(61+d["length"]+2,y+12,61+d["length"]+12,y+25)) if live_terminal else ((50,80,58,160),(215,80,221,160))
+    return {**verify_trace(page,axis=0,marker_boxes=mark,
+                           label_boxes=labels, section_box=(121,187,151,198),
                            direction=(0,-1), outline_limits=(61,61+d["length"]),expected_station=y),
             "features":["середина глухого кармана"]}

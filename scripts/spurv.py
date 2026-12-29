@@ -585,7 +585,7 @@ def draw(a, step, req, out, *, demo=False):
         write_json(rpath,inner)
         if a.profile in ['flange','pocket','slotted_plate','eccentric_bush','conical_sleeve','polar_flange','bearing_cup','dovetail_guide','stepped_section','bent_section','arc_slot_plate','spherical_plate','dual_cone_shaft','opposed_inner_cone_spindle']:
             script={'flange':'run_flange.py','pocket':'pocket_sheet.py','slotted_plate':'slot_sheet.py','eccentric_bush':'eccentric_bush_live.py','conical_sleeve':'conical_sleeve_live.py','polar_flange':'polar_flange_live.py','bearing_cup':'bearing_cup_live.py','dovetail_guide':'dovetail_guide_live.py','stepped_section':'stepped_section_live.py','bent_section':'bent_section_live.py','arc_slot_plate':'arc_slot_live.py','spherical_plate':'spherical_plate_live.py','dual_cone_shaft':'dual_cone_shaft_live.py','opposed_inner_cone_spindle':'opposed_inner_cone_spindle_live.py'}[a.profile]
-            run([sys.executable,SCRIPTS/script,model,rpath,stage,'--freecad-lib',a.freecad_lib,'--cad-python',a.cad_python]+(['--live'] if a.profile=='slotted_plate' else []))
+            run([sys.executable,SCRIPTS/script,model,rpath,stage,'--freecad-lib',a.freecad_lib,'--cad-python',a.cad_python]+(['--live'] if a.profile=='slotted_plate' else ['--live-terminal'] if a.profile in ('flange','pocket') else []))
             report=read_json(stage/'acceptance.json')
             if report.get('release_allowed') is not False or report.get('pdf_sha256')!=sha(stage/'drawing.pdf'): raise ValueError('Не подтверждён PDF профиля.')
             if a.profile=='slotted_plate':
@@ -629,8 +629,8 @@ def draw(a, step, req, out, *, demo=False):
                 if geom!=q['geometry'] or report.get('ideal_limit_check')!=q.get('ideal_limit_check') or report.get('step_sha256')!=before or report.get('requirements_sha256')!=sha(rpath):
                     raise ValueError('Геометрия/требования opposed_inner_cone_spindle не совпали с предварительной проверкой.')
             if a.profile=='polar_flange':
-                geom=read_json(stage/'geometry.json')
-                if geom!=q['geometry'] or report.get('ideal_limit_check')!=q.get('ideal_limit_check') or report.get('step_sha256')!=before or report.get('requirements_sha256')!=sha(rpath):
+                geom=read_json(stage/'geometry.json');measured=dict(geom);confirmed=measured.pop('requirements',None)
+                if confirmed!=req or measured!=q['geometry'] or report.get('ideal_limit_check')!=q.get('ideal_limit_check') or report.get('step_sha256')!=before or report.get('requirements_sha256')!=sha(rpath):
                     raise ValueError('Геометрия/требования polar_flange не совпали с предварительной проверкой.')
             if a.profile=='conical_sleeve':
                 geom=read_json(stage/'geometry.json')
@@ -701,6 +701,21 @@ def verify(out):
         from pdf_form1_aux_gate import review as verify_aux
         aux=verify_aux(out/'drawing.pdf',read_json(out/'requirements.json')['designation'],required=True)
         if read_json(out/'form1-aux-review.json')!=json.loads(json.dumps(aux,ensure_ascii=False)):raise ValueError('Повторная проверка граф 19–26 не совпала.')
+    if r['profile'] in ('flange','pocket','slotted_plate'):
+        from live_cut_terminal import verify_package
+        verify_package(out,r['profile'],files)
+    if r['profile'] in ('eccentric_bush','conical_sleeve','polar_flange'):
+        from live_cut_second3 import verify_package
+        verify_package(out,r['profile'],files)
+    if r['profile'] in ('bearing_cup','dovetail_guide','arc_slot_plate'):
+        from live_cut_third3 import verify_package
+        verify_package(out,r['profile'],files)
+    if r['profile'] in ('spherical_plate','dual_cone_shaft','opposed_inner_cone_spindle'):
+        from live_cut_fourth3 import verify_package
+        verify_package(out,r['profile'],files)
+    if r['profile']=='bent_section':
+        from live_cut_bent import verify_package
+        verify_package(out,r['profile'],files)
     if r['profile']=='slotted_plate':
         if any(not p.is_file() or p.is_symlink() for p in out.iterdir()):raise ValueError('В комплект добавлен каталог или ссылка.')
         acc=read_json(out/'acceptance.json');geom=read_json(out/'geometry.json')
@@ -742,7 +757,7 @@ def verify(out):
         try:again=pdf_audit(out/'drawing.pdf',geom,req)
         except (ValueError,AssertionError,TypeError,KeyError) as exc:raise ValueError('Повторная PDF-приёмка bent_section не прошла: '+str(exc)) from exc
         again['requirements_sha256']=files['requirements.json']
-        if acc!=again:raise ValueError('Повторный протокол bent_section не совпал.')
+        if acc!=json.loads(json.dumps(again,ensure_ascii=False)):raise ValueError('Повторный протокол bent_section не совпал.')
     if r['profile']=='arc_slot_plate':
         if actual!=required:raise ValueError('Неподдерживаемые файлы в комплекте arc_slot_plate.')
         if any(not p.is_file() or p.is_symlink() for p in out.iterdir()):raise ValueError('В комплект добавлен каталог или ссылка.')
@@ -756,7 +771,7 @@ def verify(out):
         try:again=pdf_audit(out/'source.step',out/'drawing.pdf',geom,req)
         except (ValueError,AssertionError,TypeError,KeyError) as exc:raise ValueError('Повторная PDF-приёмка arc_slot_plate не прошла: '+str(exc)) from exc
         again['requirements_sha256']=files['requirements.json']
-        if acc!=again:raise ValueError('Повторный протокол arc_slot_plate не совпал.')
+        if acc!=json.loads(json.dumps(again,ensure_ascii=False)):raise ValueError('Повторный протокол arc_slot_plate не совпал.')
     if r['profile']=='spherical_plate':
         if actual!=required:raise ValueError('Неподдерживаемые файлы в комплекте spherical_plate.')
         if any(not p.is_file() or p.is_symlink() for p in out.iterdir()):raise ValueError('В комплект добавлен каталог или ссылка.')
@@ -770,7 +785,7 @@ def verify(out):
         try:again=pdf_audit(out/'source.step',out/'drawing.pdf',geom,req)
         except (ValueError,AssertionError,TypeError,KeyError) as exc:raise ValueError('Повторная PDF-приёмка spherical_plate не прошла: '+str(exc)) from exc
         again['requirements_sha256']=files['requirements.json']
-        if acc!=again:raise ValueError('Повторный протокол spherical_plate не совпал.')
+        if acc!=json.loads(json.dumps(again,ensure_ascii=False)):raise ValueError('Повторный протокол spherical_plate не совпал.')
     if r['profile']=='dual_cone_shaft':
         if actual!=required:raise ValueError('Неподдерживаемые файлы в комплекте dual_cone_shaft.')
         if any(not p.is_file() or p.is_symlink() for p in out.iterdir()):raise ValueError('В комплект добавлен каталог или ссылка.')
@@ -784,7 +799,7 @@ def verify(out):
         try:again=pdf_audit(out/'source.step',out/'drawing.pdf',geom,req)
         except (ValueError,AssertionError,TypeError,KeyError) as exc:raise ValueError('Повторная PDF-приёмка dual_cone_shaft не прошла: '+str(exc)) from exc
         again['requirements_sha256']=files['requirements.json']
-        if acc!=again:raise ValueError('Повторный протокол dual_cone_shaft не совпал.')
+        if acc!=json.loads(json.dumps(again,ensure_ascii=False)):raise ValueError('Повторный протокол dual_cone_shaft не совпал.')
     if r['profile']=='opposed_inner_cone_spindle':
         if actual!=required or any(not p.is_file() or p.is_symlink() for p in out.iterdir()):raise ValueError('Лишние/недостающие файлы или ссылки в opposed_inner_cone_spindle.')
         from opposed_inner_cone_spindle_live_contract import validate
@@ -793,7 +808,7 @@ def verify(out):
         if acc.get('release_allowed') is not False or acc.get('pdf_sha256')!=files['drawing.pdf'] or geom.get('step_sha256')!=files['source.step'] or acc.get('step_sha256')!=files['source.step'] or acc.get('ideal_limit_check')!=validate(geom,req) or acc.get('requirements_sha256')!=files['requirements.json']:
             raise ValueError('Протокол opposed_inner_cone_spindle не связан с STEP/PDF/требованиями.')
         again=pdf_audit(out/'source.step',out/'drawing.pdf',geom,req);again['requirements_sha256']=files['requirements.json']
-        if acc!=again:raise ValueError('Повторная физическая приёмка opposed_inner_cone_spindle не совпала.')
+        if acc!=json.loads(json.dumps(again,ensure_ascii=False)):raise ValueError('Повторная физическая приёмка opposed_inner_cone_spindle не совпала.')
     if r['profile']=='polar_flange':
         if any(not p.is_file() or p.is_symlink() for p in out.iterdir()):raise ValueError('В комплект добавлен каталог или ссылка.')
         from polar_flange_live_contract import validate
@@ -805,7 +820,7 @@ def verify(out):
         acc=read_json(out/'acceptance.json');geom=read_json(out/'geometry.json');req=read_json(out/'requirements.json')
         if acc.get('release_allowed') is not False or acc.get('pdf_sha256')!=files['drawing.pdf'] or geom.get('step_sha256')!=files['source.step'] or acc.get('live_layout_scope')!=geom.get('live_layout') or geom.get('requirements')!=req or geom.get('control',{}).get('plane_from_flange_mm')!=req.get('plane_from_flange_mm') or acc.get('control_diameter_mm')!=req.get('diameter_at_plane_mm'):
             raise ValueError('Протокол conical_sleeve не связан с PDF, геометрией, контрольной плоскостью и требованиями.')
-    emit({'status':'hashes_match','meaning':'Целостность и повторная адресная физическая проверка; не полный нормоконтроль.' if r['profile']=='opposed_inner_cone_spindle' else 'Целостность после генерации; не повторный нормоконтроль.','manufacturing_release_allowed':False});return 0
+    emit({'status':'hashes_match','meaning':'Целостность и повторная адресная физическая проверка; не полный нормоконтроль.' if r['profile'] in ('opposed_inner_cone_spindle','flange','pocket','slotted_plate') else 'Целостность после генерации; не повторный нормоконтроль.','manufacturing_release_allowed':False});return 0
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);sub=p.add_subparsers(dest='command',required=True)

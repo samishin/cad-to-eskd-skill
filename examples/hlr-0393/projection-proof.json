@@ -1,0 +1,60 @@
+{
+  "T": {
+    "old_actual_polyline_radial_error_mm": 0.5014417563635334,
+    "actual_final_cubic_radial_error_mm": 0.005590146769410609,
+    "old_rejected_as_circular_projection": true
+  },
+  "R": {
+    "old_actual_polyline_radial_error_mm": 0.35100181671140973,
+    "actual_final_cubic_radial_error_mm": 0.004129900387718877,
+    "old_rejected_as_circular_projection": true
+  },
+  "D": {
+    "old_actual_polyline_radial_error_mm": 0.002486543993557966,
+    "actual_final_cubic_radial_error_mm": 0.00228853530471973,
+    "old_rejected_as_circular_projection": true
+  },
+  "glyph_overlap": {
+    "old": {
+      "pdf_sha256": "21d1a4ce4c1740a6110589777a00aaa295f3381619ad29a261685cfadef848b0",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "REVIEW_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 63,
+      "findings": [
+        {
+          "text": "А",
+          "bbox_mm": [
+            85.271,
+            288.921,
+            91.73,
+            299.473
+          ],
+          "overlap_pixels": 296
+        },
+        {
+          "text": "А",
+          "bbox_mm": [
+            228.27,
+            288.921,
+            234.729,
+            299.473
+          ],
+          "overlap_pixels": 291
+        }
+      ],
+      "manufacturing_release_allowed": false
+    },
+    "final": {
+      "pdf_sha256": "1b031b8ce85e94016f509973d325c4d321b69ce168ce43c5b4a6844b786bd378",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 63,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    }
+  },
+  "old_faceted_pdf_sha256": "4c889ba88ec4cabec282df0dcedb2ba1096768ca6a45e7888cf81a001d3bce15",
+  "scope": "actual source-specific complete axial circular projections, no claim of general HLR repair; same two tested negatives not additional count"
+}

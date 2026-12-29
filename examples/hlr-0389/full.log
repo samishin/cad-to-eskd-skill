@@ -1,0 +1,29 @@
+LIGHT {'actual_volume': 204317.58137419063, 'actual_true_sphere_center': [30, 25, 32], 'actual_sphere_radius_mm': 10, 'actual_sphere_opening_radius_mm': 9.797958971133, 'actual_sphere_lowest_z': 22, 'actual_E_ellipse_station_x': [100.0, 88.0], 'actual_E_semiaxes': [8, 5], 'actual_E_flat_floor_x': 88, 'actual_N_two_planes': [{'address': 'N_lower', 'area': 416.77331968349404, 'vertices': [(12.0, 57.0, 0.0), (12.0, 57.0, 30.0), (0.0, 50.0, 30.0), (0.0, 50.0, 0.0)]}, {'address': 'N_upper', 'area': 432.6661530556787, 'vertices': [(0.0, 65.0, 0.0), (0.0, 65.0, 30.0), (12.0, 57.0, 30.0), (12.0, 57.0, 0.0)]}], 'actual_faces': 12, 'actual_top_inner_wires': 1, 'actual_bottom_inner_wires': 0, 'actual_void_components': 3, 'actual_probes': 1542, 'actual_material_sections': {'A': {'loop_areas_mm2': [2882.6610675454003], 'actual_material_area_mm2': 2882.6610675454003, 'independent_exact_area': 2882.6520773418088, 'curve_sampling_bound_mm2': 0.03}, 'B': {'loop_areas_mm2': [2100.0, 125.64202371486144], 'actual_material_area_mm2': 1974.3579762851386, 'independent_exact_area': 1974.3362938564082, 'curve_sampling_bound_mm2': 0.03}, 'V': {'loop_areas_mm2': [6717.999999999969], 'actual_material_area_mm2': 6717.999999999969, 'independent_exact_area': 6718, 'curve_sampling_bound_mm2': 0.001}, 'G': {'loop_areas_mm2': [2581.9052498068886], 'actual_material_area_mm2': 2581.9052498068886, 'independent_exact_area': 2581.9052498068886, 'curve_sampling_bound_mm2': 0.001}}} {'contours': 1358, 'raster': 9810, 'cut_marks': 8, 'cut_stroke_mm': 8, 'cut_offset_mm': 2.5, 'hatch_groups': 4}
+REPLAY PASS
+REJECT S_shift 
+REJECT S_radius 
+REJECT S_depth 
+REJECT E_shift 
+REJECT E_rotate 
+REJECT E_round 
+REJECT E_depth 
+REJECT E_through 
+REJECT N_shift 
+REJECT N_mirror 
+REJECT N_closed 
+REJECT no_S 
+REJECT no_E 
+REJECT no_N 
+REJECT wrong_B ('actual CAD contour', (660.0, 260.0), (800.0, 260.0))
+REJECT missing_hatch actual hatch clips
+REJECT short_cut cut stroke length8 and outer offset2.5
+REJECT reverse_A 
+REJECT wrong_sphere ('address label', 'Сфера R10', 495.0, 234.5)
+REJECT wrong_depth ('address label', '12', 288.0, 390.4)
+REJECT wrong_E ('addressed note', 'E: центр Y=50, Z=14; оси эллипса 16 × 10.')
+REJECT missing_axes 
+REJECT authority_designation 
+REJECT authority_revision 
+REJECT authority_manufacturing_release_allowed 
+REJECT covered_actual_glyph actual selected glyph masked
+PASS 26

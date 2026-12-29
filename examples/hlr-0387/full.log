@@ -1,0 +1,62 @@
+CAD PASS 2700 {'A': {'LEFT': [852.0], 'RIGHT': [1100.0]}, 'B': {'LEFT': [900.0], 'RIGHT': [1020.0]}}
+ASSEMBLY PDF PASS {'actual_CAD_contour_segments': 242, 'actual_dense_raster_witnesses': 5062, 'actual_component_hatch_groups': 4, 'actual_cut_marks': 4, 'cut_mark_length_mm': 8, 'cut_mark_tip_from_outer_end_mm': 2.5, 'selected_label_digit_font_ratio': 2, 'actual_center_crosses': 1, 'actual_axial_roles': 2, 'actual_text_masks': 9}
+P1 PDF PASS {'actual_CAD_contour_segments': 182, 'actual_dense_raster_witnesses': 2243, 'actual_cut_marks': 2, 'actual_center_crosses': 1, 'actual_bore_tip_on_true_arc': True, 'selected_label_digit_font_ratio': 2, 'actual_format': 'А2', 'manufacturing_release_allowed': False, 'actual_text_masks': 6}
+P2 PDF PASS {'actual_CAD_contour_segments': 189, 'actual_dense_raster_witnesses': 3367, 'actual_cut_marks': 2, 'actual_center_crosses': 1, 'actual_bore_tip_on_true_arc': True, 'selected_label_digit_font_ratio': 2, 'actual_format': 'А2', 'manufacturing_release_allowed': False, 'actual_text_masks': 6}
+SPEC PASS 12
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/cadquery/utils.py:82: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+REJECT seam_reverse
+REJECT no_left_hole
+REJECT left_shift
+REJECT left_depth
+REJECT left_through
+REJECT no_right_hole
+REJECT right_shift
+REJECT right_depth
+REJECT right_through
+REJECT seam_gap
+REJECT seam_overlap
+REJECT right_y_shift
+REJECT rotate
+REJECT swapped_ids
+REJECT missing_right
+REJECT duplicate_right
+REJECT wrong_B_plane
+REJECT missing_hatch
+REJECT same_hatch
+REJECT wrong_label
+REJECT short_cut
+REJECT reverse_A
+REJECT wrong_position
+REJECT old_position1
+REJECT wrong_length
+REJECT fake_release
+REJECT missing_axes
+REJECT P1_wrong_length
+REJECT P1_wrong_address
+REJECT P1_wrong_dia
+REJECT P1_missing_axes
+REJECT P1_short_cut
+REJECT P1_wrong_depth
+REJECT P2_wrong_length
+REJECT P2_wrong_address
+REJECT P2_wrong_dia
+REJECT P2_missing_axes
+REJECT P2_short_cut
+REJECT P2_wrong_depth
+REJECT spec_wrong_quantity
+REJECT spec_wrong_detail_format
+REJECT spec_wrong_document
+REJECT spec_fake_release
+REJECT spec_fake_fastener
+REJECT spec_form2_wrong_designation
+REJECT mutated_specification.csv
+REJECT mutated_occurrences.csv
+REJECT authority_designation
+REJECT authority_revision
+REJECT authority_manufacturing_release_allowed
+REJECT masked_actual_A_arrow
+REJECT masked_spec_P2_identity
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/cadquery/utils.py:82: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+PASS 52

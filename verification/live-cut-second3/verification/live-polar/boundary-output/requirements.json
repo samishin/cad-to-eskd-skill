@@ -1,0 +1,43 @@
+{
+  "step_sha256": "0b954c43dc5c4f047d0831a010f8ea0aab4eae8d3f656a70ad0219cee7cea354",
+  "source": "Авторское учебное задание",
+  "designation": "LIVE.POLAR.3",
+  "revision": "01",
+  "title": "Фланец индексируемый",
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "orientation": "positive_Z_pin_plus_X_CCW",
+  "deviations": {
+    "outer": "±0,1",
+    "thickness": "±0,1",
+    "bore": "+0,15",
+    "pin_diameter": "±0,1",
+    "pin_radius": "±0,1",
+    "G1_diameter": "+0,15",
+    "G1_pcd": "±0,1",
+    "G1_phase": "±0,1",
+    "G2_diameter": "+0,15",
+    "G2_pcd": "±0,1",
+    "G2_phase": "±0,1"
+  },
+  "roughness": {
+    "bore": "1,6",
+    "pin": "3,2",
+    "G1": "3,2",
+    "G2": "3,2",
+    "general": "6,3"
+  },
+  "group_nominals": {
+    "G1": {
+      "count": 8,
+      "diameter_mm": 8.0,
+      "pcd_mm": 104.0,
+      "phase_deg": 16.0
+    },
+    "G2": {
+      "count": 4,
+      "diameter_mm": 6.5,
+      "pcd_mm": 66.0,
+      "phase_deg": -24.0
+    }
+  }
+}

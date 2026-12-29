@@ -1,0 +1,1200 @@
+{
+  "scope": "supplemental exact planned source mutations; strict IN separate from ON; no extra count",
+  "step_sha256": "e4f9f7751cee03a8acb62d05afac1508ec713fc6caf3c7073be7f959684597e7",
+  "cases": {
+    "misplace_B": {
+      "individual_volume_delta_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_valid_STEP": true,
+      "actual_changed_address_probes": [
+        {
+          "xyz": [
+            85,
+            24,
+            9
+          ],
+          "nominal": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "mutated": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              true
+            ]
+          ],
+          "source_nominal": [
+            false,
+            false,
+            false
+          ],
+          "source_mutated": [
+            false,
+            false,
+            true
+          ],
+          "decisive_nonboundary_flip": false
+        },
+        {
+          "xyz": [
+            85,
+            26,
+            9
+          ],
+          "nominal": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              true
+            ]
+          ],
+          "mutated": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "source_nominal": [
+            false,
+            false,
+            true
+          ],
+          "source_mutated": [
+            false,
+            false,
+            false
+          ],
+          "decisive_nonboundary_flip": false
+        },
+        {
+          "xyz": [
+            85,
+            42.5,
+            9
+          ],
+          "nominal": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "mutated": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              true,
+              false
+            ]
+          ],
+          "source_nominal": [
+            false,
+            false,
+            false
+          ],
+          "source_mutated": [
+            false,
+            false,
+            true
+          ],
+          "decisive_nonboundary_flip": true
+        },
+        {
+          "xyz": [
+            85,
+            20,
+            9
+          ],
+          "nominal": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              true,
+              false
+            ]
+          ],
+          "mutated": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              true
+            ]
+          ],
+          "source_nominal": [
+            false,
+            false,
+            true
+          ],
+          "source_mutated": [
+            false,
+            false,
+            false
+          ],
+          "decisive_nonboundary_flip": false
+        },
+        {
+          "xyz": [
+            88.173,
+            19.317,
+            6.429
+          ],
+          "nominal": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              true,
+              false
+            ]
+          ],
+          "mutated": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "source_nominal": [
+            false,
+            false,
+            true
+          ],
+          "source_mutated": [
+            false,
+            false,
+            false
+          ],
+          "decisive_nonboundary_flip": true
+        }
+      ],
+      "actual_rejection": "independent definition rigid transform INSERT_B"
+    },
+    "rotate_B_wrong": {
+      "individual_volume_delta_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_valid_STEP": true,
+      "actual_changed_address_probes": [
+        {
+          "xyz": [
+            85,
+            25.7,
+            9
+          ],
+          "nominal": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "mutated": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              true,
+              false
+            ]
+          ],
+          "source_nominal": [
+            false,
+            false,
+            false
+          ],
+          "source_mutated": [
+            false,
+            false,
+            true
+          ],
+          "decisive_nonboundary_flip": true
+        },
+        {
+          "xyz": [
+            85,
+            24,
+            9
+          ],
+          "nominal": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "mutated": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              true,
+              false
+            ]
+          ],
+          "source_nominal": [
+            false,
+            false,
+            false
+          ],
+          "source_mutated": [
+            false,
+            false,
+            true
+          ],
+          "decisive_nonboundary_flip": true
+        },
+        {
+          "xyz": [
+            85,
+            26,
+            9
+          ],
+          "nominal": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              true
+            ]
+          ],
+          "mutated": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              true
+            ]
+          ],
+          "source_nominal": [
+            false,
+            false,
+            true
+          ],
+          "source_mutated": [
+            false,
+            false,
+            false
+          ],
+          "decisive_nonboundary_flip": false
+        },
+        {
+          "xyz": [
+            85,
+            36,
+            6
+          ],
+          "nominal": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              true,
+              false
+            ]
+          ],
+          "mutated": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "source_nominal": [
+            false,
+            false,
+            true
+          ],
+          "source_mutated": [
+            false,
+            false,
+            false
+          ],
+          "decisive_nonboundary_flip": true
+        },
+        {
+          "xyz": [
+            85,
+            37.5,
+            6
+          ],
+          "nominal": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              true,
+              false
+            ]
+          ],
+          "mutated": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "source_nominal": [
+            false,
+            false,
+            true
+          ],
+          "source_mutated": [
+            false,
+            false,
+            false
+          ],
+          "decisive_nonboundary_flip": true
+        },
+        {
+          "xyz": [
+            88.173,
+            35.317,
+            9.429
+          ],
+          "nominal": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              true,
+              false
+            ]
+          ],
+          "mutated": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "source_nominal": [
+            false,
+            false,
+            true
+          ],
+          "source_mutated": [
+            false,
+            false,
+            false
+          ],
+          "decisive_nonboundary_flip": true
+        },
+        {
+          "xyz": [
+            73.173,
+            35.317,
+            8.429
+          ],
+          "nominal": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "mutated": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              true,
+              false
+            ]
+          ],
+          "source_nominal": [
+            false,
+            false,
+            false
+          ],
+          "source_mutated": [
+            false,
+            false,
+            true
+          ],
+          "decisive_nonboundary_flip": true
+        },
+        {
+          "xyz": [
+            90.173,
+            21.317,
+            5.429
+          ],
+          "nominal": [
+            [
+              true,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "mutated": [
+            [
+              true,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              true,
+              false
+            ]
+          ],
+          "source_nominal": [
+            true,
+            false,
+            false
+          ],
+          "source_mutated": [
+            true,
+            false,
+            true
+          ],
+          "decisive_nonboundary_flip": true
+        },
+        {
+          "xyz": [
+            83.173,
+            32.317,
+            5.429
+          ],
+          "nominal": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              true,
+              false
+            ]
+          ],
+          "mutated": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "source_nominal": [
+            false,
+            false,
+            true
+          ],
+          "source_mutated": [
+            false,
+            false,
+            false
+          ],
+          "decisive_nonboundary_flip": true
+        },
+        {
+          "xyz": [
+            82.173,
+            37.317,
+            7.429
+          ],
+          "nominal": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              true,
+              false
+            ]
+          ],
+          "mutated": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "source_nominal": [
+            false,
+            false,
+            true
+          ],
+          "source_mutated": [
+            false,
+            false,
+            false
+          ],
+          "decisive_nonboundary_flip": true
+        },
+        {
+          "xyz": [
+            86.173,
+            39.317,
+            7.429
+          ],
+          "nominal": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              true,
+              false
+            ]
+          ],
+          "mutated": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "source_nominal": [
+            false,
+            false,
+            true
+          ],
+          "source_mutated": [
+            false,
+            false,
+            false
+          ],
+          "decisive_nonboundary_flip": true
+        },
+        {
+          "xyz": [
+            85.173,
+            28.317,
+            9.429
+          ],
+          "nominal": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              true,
+              false
+            ]
+          ],
+          "mutated": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "source_nominal": [
+            false,
+            false,
+            true
+          ],
+          "source_mutated": [
+            false,
+            false,
+            false
+          ],
+          "decisive_nonboundary_flip": true
+        }
+      ],
+      "actual_rejection": "independent definition rigid transform INSERT_B"
+    },
+    "move_hole_definition": {
+      "individual_volume_delta_mm3": [
+        0.0,
+        4.547473508864641e-13,
+        4.547473508864641e-13
+      ],
+      "actual_valid_STEP": true,
+      "actual_changed_address_probes": [
+        {
+          "xyz": [
+            25.7,
+            23,
+            9
+          ],
+          "nominal": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "mutated": [
+            [
+              false,
+              false
+            ],
+            [
+              true,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "source_nominal": [
+            false,
+            false,
+            false
+          ],
+          "source_mutated": [
+            false,
+            true,
+            false
+          ],
+          "decisive_nonboundary_flip": true
+        },
+        {
+          "xyz": [
+            21.5,
+            23,
+            9
+          ],
+          "nominal": [
+            [
+              false,
+              false
+            ],
+            [
+              true,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "mutated": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "source_nominal": [
+            false,
+            true,
+            false
+          ],
+          "source_mutated": [
+            false,
+            false,
+            false
+          ],
+          "decisive_nonboundary_flip": true
+        },
+        {
+          "xyz": [
+            85,
+            25.7,
+            9
+          ],
+          "nominal": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "mutated": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              true,
+              false
+            ]
+          ],
+          "source_nominal": [
+            false,
+            false,
+            false
+          ],
+          "source_mutated": [
+            false,
+            false,
+            true
+          ],
+          "decisive_nonboundary_flip": true
+        }
+      ],
+      "actual_rejection": "('actual independent material/void', 'INSERT_A', np.float64(21.092499999999998), np.float64(22.6), np.float64(8.68))"
+    },
+    "shift_base_hole": {
+      "individual_volume_delta_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_valid_STEP": true,
+      "actual_changed_address_probes": [
+        {
+          "xyz": [
+            60,
+            55,
+            3
+          ],
+          "nominal": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "mutated": [
+            [
+              true,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "source_nominal": [
+            false,
+            false,
+            false
+          ],
+          "source_mutated": [
+            true,
+            false,
+            false
+          ],
+          "decisive_nonboundary_flip": true
+        },
+        {
+          "xyz": [
+            60,
+            62,
+            3
+          ],
+          "nominal": [
+            [
+              true,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "mutated": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "source_nominal": [
+            true,
+            false,
+            false
+          ],
+          "source_mutated": [
+            false,
+            false,
+            false
+          ],
+          "decisive_nonboundary_flip": true
+        },
+        {
+          "xyz": [
+            57.173,
+            63.317,
+            4.429
+          ],
+          "nominal": [
+            [
+              true,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "mutated": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "source_nominal": [
+            true,
+            false,
+            false
+          ],
+          "source_mutated": [
+            false,
+            false,
+            false
+          ],
+          "decisive_nonboundary_flip": true
+        },
+        {
+          "xyz": [
+            59.173,
+            52.317,
+            2.429
+          ],
+          "nominal": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "mutated": [
+            [
+              true,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "source_nominal": [
+            false,
+            false,
+            false
+          ],
+          "source_mutated": [
+            true,
+            false,
+            false
+          ],
+          "decisive_nonboundary_flip": true
+        },
+        {
+          "xyz": [
+            59.173,
+            65.317,
+            1.429
+          ],
+          "nominal": [
+            [
+              true,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "mutated": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              false
+            ]
+          ],
+          "source_nominal": [
+            true,
+            false,
+            false
+          ],
+          "source_mutated": [
+            false,
+            false,
+            false
+          ],
+          "decisive_nonboundary_flip": true
+        }
+      ],
+      "actual_rejection": "('actual independent material/void', 'BASE', np.float64(59.980000000000004), np.float64(53.31666666666667), np.float64(0.11))"
+    }
+  }
+}

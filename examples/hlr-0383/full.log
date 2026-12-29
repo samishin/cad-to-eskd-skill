@@ -1,0 +1,28 @@
+LIGHT {'actual_volume': 87381.00914282064, 'actual_four_P_planes': [{'plane': 0, 'area': 263.878760039523, 'normal': (-0.48507125007288154, 0.8401680504167948, 0.24253562503594078), 'vertices': [(33.196152422707, 22.803847577293, 0.0), (22.803847577293, 16.803847577293, 0.0), (38.660254037844, 21.339745962156, 16.0), (21.339745962156, 11.339745962156, 16.0)]}, {'plane': 1, 'area': 263.8787600395776, 'normal': (-0.8401680504167948, -0.48507125007288154, 0.24253562503594078), 'vertices': [(27.196152422707, 33.196152422707, 0.0), (33.196152422707, 22.803847577293, 0.0), (28.660254037844, 38.660254037844, 16.0), (38.660254037844, 21.339745962156, 16.0)]}, {'plane': 2, 'area': 263.8787600395787, 'normal': (0.48507125007288154, -0.8401680504167948, 0.24253562503594078), 'vertices': [(16.803847577293, 27.196152422707, 0.0), (27.196152422707, 33.196152422707, 0.0), (11.339745962156, 28.660254037844, 16.0), (28.660254037844, 38.660254037844, 16.0)]}, {'plane': 3, 'area': 263.8787600395011, 'normal': (0.8401680504167948, 0.48507125007288154, 0.24253562503594078), 'vertices': [(22.803847577293, 16.803847577293, 0.0), (16.803847577293, 27.196152422707, 0.0), (21.339745962156, 11.339745962156, 16.0), (11.339745962156, 28.660254037844, 16.0)]}], 'actual_Q_end_radii': [(16.0, 6.0), (0.0, 10.0)], 'actual_Q_halfangle': 0.244978663127, 'actual_C_four_corner_axes': [(62.0, 46.0), (62.0, 50.0), (48.0, 50.0), (48.0, 46.0)], 'actual_blind_floor_z10': True, 'actual_faces': 20, 'actual_top_inner_wires': 3, 'actual_bottom_inner_wires': 2, 'actual_void_components': 3, 'actual_probes': 706, 'actual_material_sections': {'A': {'loop_areas_mm2': [333.8802153517142, 930.8718707889841], 'actual_material_area_mm2': 1264.7520861406983}, 'B': {'loop_areas_mm2': [252.19833108745007, 444.19833108744353, 351.99999999996703], 'actual_material_area_mm2': 1048.3966621748607}, 'V': {'loop_areas_mm2': [900.0], 'actual_material_area_mm2': 900.0}}} {'contours': 1185, 'raster': 9751, 'cut_marks': 6, 'cut_stroke_mm': 8, 'cut_offset_mm': 2.5, 'hatch_groups': 3}
+REPLAY PASS
+REJECT P_angle ('true planar square frustum corner address', 0)
+REJECT P_reverse ('true planar square frustum corner address', 0)
+REJECT P_side 
+REJECT Q_reverse 
+REJECT Q_shift 
+REJECT Q_top 
+REJECT C_shift 
+REJECT C_depth 
+REJECT C_through 
+REJECT C_radius 
+REJECT no_P 
+REJECT no_Q 
+REJECT no_C 
+REJECT wrong_B ('actual CAD contour', (390.0, 412.0), (390.0, 380.0))
+REJECT wrong_bottom ('actual CAD contour', (500.0, 180.0), (500.0, 300.0))
+REJECT missing_hatch actual hatch clips
+REJECT short_cut cut stroke length8 and outer offset2.5
+REJECT reverse_A 
+REJECT wrong_depth ('vertical dimension', '6')
+REJECT wrong_P ('addressed note', 'Сторона квадрата P при Z=0: 12; при Z=16: 20.')
+REJECT missing_axes 
+REJECT authority_designation 
+REJECT authority_revision 
+REJECT authority_manufacturing_release_allowed 
+REJECT covered_actual_glyph actual selected glyph masked
+PASS 25

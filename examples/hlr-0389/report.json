@@ -1,0 +1,158 @@
+{
+  "status": "PASS",
+  "geometry": {
+    "actual_volume": 204317.58137419063,
+    "actual_true_sphere_center": [
+      30,
+      25,
+      32
+    ],
+    "actual_sphere_radius_mm": 10,
+    "actual_sphere_opening_radius_mm": 9.797958971133,
+    "actual_sphere_lowest_z": 22,
+    "actual_E_ellipse_station_x": [
+      100.0,
+      88.0
+    ],
+    "actual_E_semiaxes": [
+      8,
+      5
+    ],
+    "actual_E_flat_floor_x": 88,
+    "actual_N_two_planes": [
+      {
+        "address": "N_lower",
+        "area": 416.77331968349404,
+        "vertices": [
+          [
+            12.0,
+            57.0,
+            0.0
+          ],
+          [
+            12.0,
+            57.0,
+            30.0
+          ],
+          [
+            0.0,
+            50.0,
+            30.0
+          ],
+          [
+            0.0,
+            50.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "address": "N_upper",
+        "area": 432.6661530556787,
+        "vertices": [
+          [
+            0.0,
+            65.0,
+            0.0
+          ],
+          [
+            0.0,
+            65.0,
+            30.0
+          ],
+          [
+            12.0,
+            57.0,
+            30.0
+          ],
+          [
+            12.0,
+            57.0,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "actual_faces": 12,
+    "actual_top_inner_wires": 1,
+    "actual_bottom_inner_wires": 0,
+    "actual_void_components": 3,
+    "actual_probes": 1542,
+    "actual_material_sections": {
+      "A": {
+        "loop_areas_mm2": [
+          2882.6610675454003
+        ],
+        "actual_material_area_mm2": 2882.6610675454003,
+        "independent_exact_area": 2882.6520773418088,
+        "curve_sampling_bound_mm2": 0.03
+      },
+      "B": {
+        "loop_areas_mm2": [
+          2100.0,
+          125.64202371486144
+        ],
+        "actual_material_area_mm2": 1974.3579762851386,
+        "independent_exact_area": 1974.3362938564082,
+        "curve_sampling_bound_mm2": 0.03
+      },
+      "V": {
+        "loop_areas_mm2": [
+          6717.999999999969
+        ],
+        "actual_material_area_mm2": 6717.999999999969,
+        "independent_exact_area": 6718,
+        "curve_sampling_bound_mm2": 0.001
+      },
+      "G": {
+        "loop_areas_mm2": [
+          2581.9052498068886
+        ],
+        "actual_material_area_mm2": 2581.9052498068886,
+        "independent_exact_area": 2581.9052498068886,
+        "curve_sampling_bound_mm2": 0.001
+      }
+    }
+  },
+  "pdf": {
+    "contours": 1358,
+    "raster": 9810,
+    "cut_marks": 8,
+    "cut_stroke_mm": 8,
+    "cut_offset_mm": 2.5,
+    "hatch_groups": 4
+  },
+  "negative_count": 26,
+  "negatives": [
+    "S_shift",
+    "S_radius",
+    "S_depth",
+    "E_shift",
+    "E_rotate",
+    "E_round",
+    "E_depth",
+    "E_through",
+    "N_shift",
+    "N_mirror",
+    "N_closed",
+    "no_S",
+    "no_E",
+    "no_N",
+    "wrong_B",
+    "missing_hatch",
+    "short_cut",
+    "reverse_A",
+    "wrong_sphere",
+    "wrong_depth",
+    "wrong_E",
+    "missing_axes",
+    "authority_designation",
+    "authority_revision",
+    "authority_manufacturing_release_allowed",
+    "covered_actual_glyph"
+  ],
+  "exact_pdf_replay": true,
+  "fresh_normalized_STEP_exact": true,
+  "source_semantic_review_required": false,
+  "manufacturing_release_allowed": false
+}

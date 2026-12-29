@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0384",
+  "revision": "01",
+  "profile": "civil_annular_quadrant_oblique_top_truncation_independent_vertical_through_and_bottom_blind_holes",
+  "name": "Сектор учебный кольцевой с наклонным торцом",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "authorial_educational_geometry_confirmed_for_verification",
+    "scope": "Учебная геометрия; проверяемые номиналы, не выпуск КД."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "joining_method": null,
+    "load": null
+  },
+  "geometry": {
+    "body": {
+      "xy": "x>0,y>0, 20<sqrt(x*x+y*y)<50",
+      "z_bottom": 0,
+      "top_plane": "z=12+0.12*x",
+      "top_plane_angle_deg": 6.84277341263094,
+      "true_coaxial_cylindrical_walls": true,
+      "sector_angle_deg": 90
+    },
+    "T_vertical_through": {
+      "center_xy": [
+        30,
+        15
+      ],
+      "radius": 4,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "mouth_on_top_plane": true
+    },
+    "B_bottom_blind": {
+      "center_xy": [
+        15,
+        35
+      ],
+      "radius": 3,
+      "z": [
+        0,
+        5
+      ],
+      "flat_floor_z": 5
+    }
+  },
+  "views": {
+    "top": "true concentric quarter arcs and positions; apparent projected through mouth circle, not actual oblique ellipse on top plane",
+    "front": "z as function of x; actual plane and cylinder projection",
+    "bottom": "blind B circular mouth; T through; full lower profile",
+    "A-A": "full vertical plane y15 through actual T axis, sloping top mouth and flat bottom; preserve real material and interior contour",
+    "Б-Б": "full vertical plane x15 through B axis and actual blind depth5, not a through opening; show actual rear contours",
+    "auxiliary_if_needed": "normal to oblique plane, actual true mouth ellipse if necessary; nominal diameter belongs cylindrical wall, not ellipse"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0378",
+  "revision": "01",
+  "profile": "civil_display_block_two_opposed_disjoint_rectangular_pockets_orthogonal_true_quadratic_ruled_floors_independent_through_capsule",
+  "name": "Блок учебный с двумя криволинейными днищами",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "authorial_educational_geometry_confirmed_for_verification",
+    "scope": "Учебная геометрия; проверяемые номиналы, не выпуск КД."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null
+  },
+  "geometry": {
+    "body_xyz": [
+      0,
+      120,
+      0,
+      80,
+      0,
+      24
+    ],
+    "P_top_pocket": {
+      "footprint_xy": [
+        15,
+        45,
+        12,
+        32
+      ],
+      "z_open": 24,
+      "floor_function": "z=12+4*((x-30)/15)^2",
+      "quadratic_bezier_xz": [
+        [
+          15,
+          16
+        ],
+        [
+          30,
+          8
+        ],
+        [
+          45,
+          16
+        ]
+      ],
+      "ruled_direction": [
+        0,
+        1,
+        0
+      ],
+      "vertical_side_walls": true
+    },
+    "Q_bottom_pocket": {
+      "footprint_xy": [
+        76,
+        104,
+        42,
+        68
+      ],
+      "z_open": 0,
+      "ceiling_function": "z=9-3*((y-55)/13)^2",
+      "quadratic_bezier_yz": [
+        [
+          42,
+          6
+        ],
+        [
+          55,
+          12
+        ],
+        [
+          68,
+          6
+        ]
+      ],
+      "ruled_direction": [
+        1,
+        0,
+        0
+      ],
+      "vertical_side_walls": true
+    },
+    "C_through_capsule": {
+      "centers_xy": [
+        [
+          64,
+          14
+        ],
+        [
+          90,
+          14
+        ]
+      ],
+      "radius": 4,
+      "z": [
+        0,
+        24
+      ]
+    }
+  },
+  "views": {
+    "front": "along -Y, actual exterior projection; do not pretend cavity depth on projection",
+    "top": "P opening + capsule, Q underside only through actual specified hidden representation or separated view",
+    "bottom": "Q opening and capsule; additional direction if not projection placement",
+    "A-A": "full y=22 true P floor parabola; actual noncut geometry behind observer",
+    "Б-Б": "full x=90 true Q ceiling orthogonal parabola and actual capsule if plane intersects",
+    "В-В": "full y=14 capsule through and actual P material if cut; avoid ambiguity of complementary observer",
+    "table": "P/Q local footprint, floor/ceiling functions with explicit axes and exact control-point coordinates, nominal stations, no implied spline tolerance; capsule center endpoints/diameter; all actual dimensions from geometry"
+  }
+}

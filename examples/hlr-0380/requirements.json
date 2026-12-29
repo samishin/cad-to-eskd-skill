@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0380",
+  "revision": "01",
+  "profile": "civil_display_revolved_specimen_two_opposite_signed_quadratic_meridional_bands_separate_eccentric_blind_end_bores_and_indexed_mid_flat",
+  "name": "Образец учебный с двумя криволинейными поясами",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "authorial_educational_geometry_confirmed_for_verification",
+    "scope": "Учебная геометрия; проверяемые номиналы, не выпуск КД."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "load": null
+  },
+  "geometry": {
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "axial_interval": [
+      0,
+      96
+    ],
+    "cylindrical_radius": 24,
+    "cylindrical_z_intervals": [
+      [
+        0,
+        18
+      ],
+      [
+        42,
+        54
+      ],
+      [
+        78,
+        96
+      ]
+    ],
+    "P_waist": {
+      "z": [
+        18,
+        42
+      ],
+      "r_function": "r=24-5*(1-((z-30)/12)^2)",
+      "quadratic_bezier_zr": [
+        [
+          18,
+          24
+        ],
+        [
+          30,
+          14
+        ],
+        [
+          42,
+          24
+        ]
+      ],
+      "intentional_non_tangent_end_junctions": true
+    },
+    "Q_bulge": {
+      "z": [
+        54,
+        78
+      ],
+      "r_function": "r=24+3*(1-((z-66)/12)^2)",
+      "quadratic_bezier_zr": [
+        [
+          54,
+          24
+        ],
+        [
+          66,
+          30
+        ],
+        [
+          78,
+          24
+        ]
+      ],
+      "intentional_non_tangent_end_junctions": true
+    },
+    "L_blind": {
+      "center_xy": [
+        6,
+        -5
+      ],
+      "radius": 4,
+      "z": [
+        0,
+        14
+      ],
+      "open_z": 0
+    },
+    "R_blind": {
+      "center_xy": [
+        -7,
+        4
+      ],
+      "radius": 5,
+      "z": [
+        82,
+        96
+      ],
+      "open_z": 96
+    },
+    "F_indexed_flat": {
+      "remove_if_x_gt": 20,
+      "z": [
+        44,
+        52
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ]
+    }
+  },
+  "views": {
+    "main": "longitudinal projection shows true two signed meridional curves and axial stations; orientation explicitly chosen",
+    "end_left": "look along +Z and show L center in left face",
+    "end_right": "look along -Z and show R center in right face, separately oriented",
+    "A-A": "full longitudinal section plane through z axis and L center, plane horizontal normal (5,6,0); true L floor and all actual geometry behind",
+    "Б-Б": "full longitudinal section plane through z axis and R center, plane horizontal normal (4,7,0); true R floor and actual rear HLR",
+    "В-В": "full transverse section z48 through indexed flat; actual circle chord, not a normative spline or key",
+    "table": "meridian nominal station z/r or exact function/control points separately; control poles not actual curve points; definite eccentric centers and depths, flat angular/address relation"
+  }
+}

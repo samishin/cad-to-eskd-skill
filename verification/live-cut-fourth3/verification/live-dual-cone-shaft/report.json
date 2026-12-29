@@ -1,0 +1,249 @@
+{
+  "scope": "narrow dual-cone shaft: FreeCAD BRep reconstruction and independent adaptive OCP, HLR/section areas; educational numeric only",
+  "positive": [
+    {
+      "case": "original",
+      "step_sha256": "9ab913a0330770439b586cebd83ce6c24374d8a720ea048737c1febf8b077f12",
+      "pdf_sha256": "f24fcfed1072a3bd6ab6e0f8eb4a198af684ed7b797ebb6771e37f2b8bec6e35",
+      "requirement_sha256": "71f9fef8b5089961493496eb8890ee4d3e55617c12f830998e6b64306fa46589",
+      "stations": {
+        "x1": 18.0,
+        "x2": 34.0,
+        "x3": 52.0,
+        "x4": 62.0,
+        "x5": 66.0,
+        "x6": 80.0
+      },
+      "diameters": {
+        "d1": 36.0,
+        "d2": 20.0,
+        "d3": 32.0,
+        "d4": 24.0
+      },
+      "slot": {
+        "width": 8.0,
+        "end_center_x": 10.0,
+        "floor_z": 13.0
+      },
+      "section_areas_compared": [
+        {
+          "loops": 1,
+          "area_mm2": 2189.9999999999695,
+          "freecad_area_mm2": 2189.9999999999673
+        },
+        {
+          "loops": 1,
+          "area_mm2": 2259.9999999999695,
+          "freecad_area_mm2": 2259.999999999504
+        }
+      ],
+      "BRep_delta": [
+        0.0,
+        0.0
+      ],
+      "adaptive_volume_delta_mm3": -1.440785126760602e-07,
+      "raw_FreeCAD_delta_mm3": 0.09067349403630942,
+      "HLR_samples": [
+        1479,
+        1610,
+        821,
+        754
+      ],
+      "hatch_regions_checked": 2,
+      "general_finish": {
+        "result": "absent_as_explicitly_required",
+        "main_scale": null,
+        "bracket_scale": null
+      }
+    },
+    {
+      "case": "novel",
+      "step_sha256": "572cbb755e3f908590c371d5d00b51e5e8b34977b9dc30e37a7ce299c502a39c",
+      "pdf_sha256": "5a4dc51addaa80c4dfa0fdd0dc6133f1b41ebe7541a949c6bacc14556bd15460",
+      "requirement_sha256": "3cc928f34b2f5de8c0ec485cfc397d29809ef63bc25241224c8da4b0f63a66d9",
+      "stations": {
+        "x1": 19.0,
+        "x2": 35.0,
+        "x3": 52.0,
+        "x4": 63.0,
+        "x5": 68.0,
+        "x6": 82.0
+      },
+      "diameters": {
+        "d1": 37.0,
+        "d2": 21.0,
+        "d3": 33.0,
+        "d4": 25.0
+      },
+      "slot": {
+        "width": 8.5,
+        "end_center_x": 10.5,
+        "floor_z": 13.5
+      },
+      "section_areas_compared": [
+        {
+          "loops": 1,
+          "area_mm2": 2334.249999999934,
+          "freecad_area_mm2": 2334.2499999999914
+        },
+        {
+          "loops": 1,
+          "area_mm2": 2407.9999999999336,
+          "freecad_area_mm2": 2408.0000000003147
+        }
+      ],
+      "BRep_delta": [
+        0.0,
+        0.0
+      ],
+      "adaptive_volume_delta_mm3": -1.680455170571804e-07,
+      "raw_FreeCAD_delta_mm3": 0.10132841369340895,
+      "HLR_samples": [
+        1522,
+        1664,
+        832,
+        764
+      ],
+      "hatch_regions_checked": 2,
+      "general_finish": {
+        "result": "pass",
+        "main_scale": 1.5,
+        "bracket_scale": 1,
+        "parameter": "Ra 6,3"
+      }
+    },
+    {
+      "case": "boundary",
+      "step_sha256": "0201b564f4cde5ba2d662360697a064202816ec3dccb29970ce9917baf5bc405",
+      "pdf_sha256": "f730d437a61739155e9f94bdb3c69b71af80632d5926d9a4cec34f212acca344",
+      "requirement_sha256": "c21c4dc2b0ceb49cc1702a7160441185fc98feaeeb9734fe1b24a9048632863e",
+      "stations": {
+        "x1": 17.0,
+        "x2": 32.0,
+        "x3": 50.0,
+        "x4": 60.0,
+        "x5": 64.0,
+        "x6": 78.0
+      },
+      "diameters": {
+        "d1": 35.0,
+        "d2": 18.0,
+        "d3": 30.0,
+        "d4": 23.0
+      },
+      "slot": {
+        "width": 7.0,
+        "end_center_x": 9.0,
+        "floor_z": 12.5
+      },
+      "section_areas_compared": [
+        {
+          "loops": 1,
+          "area_mm2": 2006.0000000000223,
+          "freecad_area_mm2": 2006.0000000000416
+        },
+        {
+          "loops": 1,
+          "area_mm2": 2068.5000000000223,
+          "freecad_area_mm2": 2068.4999999993915
+        }
+      ],
+      "BRep_delta": [
+        0.0,
+        0.0
+      ],
+      "adaptive_volume_delta_mm3": -1.0960502550005913e-07,
+      "raw_FreeCAD_delta_mm3": 0.07575621477735694,
+      "HLR_samples": [
+        1508,
+        1563,
+        795,
+        730
+      ],
+      "hatch_regions_checked": 2,
+      "general_finish": {
+        "result": "absent_as_explicitly_required",
+        "main_scale": null,
+        "bracket_scale": null
+      }
+    },
+    {
+      "case": "demo",
+      "pdf_sha256": "16d4ecfee510ad6e23d1057c62ad7334f24207ece2e8ccf9482789ddb9d888f2"
+    }
+  ],
+  "negative": [
+    "stale_hash",
+    "unknown_gdt",
+    "unknown_fit",
+    "unknown_method",
+    "missing_scope",
+    "wrong_scope",
+    "wrong_orientation",
+    "missing_orientation",
+    "wrong_diameter",
+    "wrong_station",
+    "wrong_slot",
+    "missing_dev",
+    "wrong_dev_type",
+    "extra_dev",
+    "missing_ra",
+    "missing_remaining_ra",
+    "wrong_ra",
+    "wrong_general",
+    "missing_material",
+    "empty_material",
+    "missing_nominal",
+    "oversized_dev",
+    "zero_dev",
+    "no_requirements",
+    "designation_overflow",
+    "material_overflow",
+    "geometry_outside_length",
+    "geometry_slot_width",
+    "geometry_slot_offset",
+    "geometry_slot_mirror",
+    "geometry_slot_long",
+    "geometry_slot_floor",
+    "geometry_wrong_relief",
+    "geometry_wrong_direction",
+    "geometry_rect_slot",
+    "geometry_missing_slot",
+    "geometry_extra_hole",
+    "geometry_extra_flat",
+    "geometry_rotate",
+    "geometry_translate",
+    "geometry_reverse_axis",
+    "geometry_extra_root",
+    "same_volume_new_sha_station",
+    "contract_bound_stations_mm_x1_0",
+    "contract_bound_stations_mm_x6_0.1",
+    "contract_bound_diameters_mm_d1_0",
+    "contract_bound_diameters_mm_d2_0.1",
+    "contract_bound_diameters_mm_d3_0",
+    "contract_bound_diameters_mm_d4_0",
+    "contract_bound_slot_width_0",
+    "contract_bound_slot_width_99",
+    "contract_bound_slot_floor_z_0",
+    "contract_bound_slot_end_center_x_0",
+    "contract_bound_slot_end_center_x_98",
+    "contract_bound_slot_floor_z_98",
+    "forged_equal_volume_geometry_address",
+    "pdf_no_hatch_0",
+    "pdf_no_hatch_1",
+    "pdf_small_label",
+    "pdf_reverse_cut",
+    "pdf_wrong_floor",
+    "pdf_swap_cones",
+    "pdf_wrong_ra",
+    "pdf_unauthorized_general",
+    "pdf_masked_cell",
+    "pdf_masked_trace",
+    "pdf_masked_general",
+    "pdf_masked_axis",
+    "tamper_pdf"
+  ],
+  "positive_count": 4,
+  "negative_count": 69,
+  "manufacturing_release_allowed": false
+}

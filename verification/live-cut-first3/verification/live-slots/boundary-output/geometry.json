@@ -1,0 +1,151 @@
+{
+  "status": "verified_geometry",
+  "dimensions_mm": {
+    "length_x": 148.0,
+    "length_y": 92.0,
+    "thickness_z": 24.0
+  },
+  "datum_step_mm": [
+    0.0,
+    0.0,
+    24.0
+  ],
+  "features": [
+    {
+      "kind": "round",
+      "x": 15.0,
+      "y": 15.0,
+      "diameter": 8.0,
+      "from_top": 0.0,
+      "to_top": 24.0,
+      "depth": 24.0,
+      "id": "P1",
+      "stage": 1,
+      "through_bottom": true
+    },
+    {
+      "kind": "round",
+      "x": 15.0,
+      "y": 77.0,
+      "diameter": 8.0,
+      "from_top": 0.0,
+      "to_top": 24.0,
+      "depth": 24.0,
+      "id": "P2",
+      "stage": 1,
+      "through_bottom": true
+    },
+    {
+      "kind": "slot",
+      "x": 43.0,
+      "y": 46.0,
+      "length": 40.0,
+      "width": 16.0,
+      "end_radius": 8.0,
+      "direction": "X",
+      "from_top": 0.0,
+      "to_top": 12.0,
+      "depth": 12.0,
+      "id": "P3",
+      "stage": 1,
+      "through_bottom": false
+    },
+    {
+      "kind": "slot",
+      "x": 106.0,
+      "y": 46.0,
+      "length": 38.0,
+      "width": 20.0,
+      "end_radius": 10.0,
+      "direction": "X",
+      "from_top": 0.0,
+      "to_top": 24.0,
+      "depth": 24.0,
+      "id": "P4",
+      "stage": 1,
+      "through_bottom": true
+    },
+    {
+      "kind": "round",
+      "x": 133.0,
+      "y": 15.0,
+      "diameter": 8.0,
+      "from_top": 0.0,
+      "to_top": 24.0,
+      "depth": 24.0,
+      "id": "P5",
+      "stage": 1,
+      "through_bottom": true
+    },
+    {
+      "kind": "round",
+      "x": 133.0,
+      "y": 77.0,
+      "diameter": 8.0,
+      "from_top": 0.0,
+      "to_top": 24.0,
+      "depth": 24.0,
+      "id": "P6",
+      "stage": 1,
+      "through_bottom": true
+    }
+  ],
+  "symmetric_difference_mm3": 0.0,
+  "verification_tolerance_mm3": 0.00029875794815751347,
+  "requirements": {
+    "step_sha256": "5638b45d2d8538ae5927a4bd654d1e8616a2864c634ac7ce4194d183f7af2f08",
+    "source": "Авторское учебное задание, рев. 01",
+    "designation": "LIVE.SLOT.02",
+    "title": "Плита с пазами",
+    "material": "Сталь 45 ГОСТ 1050-2013",
+    "tolerances_mm": {
+      "depth": 0.1,
+      "diameter": 0.1,
+      "length": 0.1,
+      "length_x": 0.1,
+      "length_y": 0.1,
+      "thickness_z": 0.1,
+      "width": 0.1,
+      "x": 0.1,
+      "y": 0.1
+    },
+    "slot_roughness_ra_um": {
+      "P3": 3.2,
+      "P4": 3.2
+    }
+  },
+  "live_layout": {
+    "scope": "conservative_A3_layout_subset",
+    "limits_mm": {
+      "length_x": [
+        120,
+        148
+      ],
+      "length_y": [
+        80,
+        92
+      ],
+      "thickness_z": [
+        18,
+        24
+      ],
+      "slot_length": [
+        28,
+        66
+      ],
+      "slot_width": [
+        12,
+        20
+      ],
+      "hole_diameter": [
+        6,
+        10
+      ],
+      "min_edge_clearance": 10,
+      "min_pair_bbox_gap": 6,
+      "min_blind_floor": 4,
+      "min_Ra_leader_spacing": 46
+    },
+    "nominal_precision_decimals": 2
+  }
+}

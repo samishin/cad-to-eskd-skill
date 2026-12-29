@@ -1,0 +1,61 @@
+{
+  "requirements": {
+    "step_sha256": "05fb0048c42445dc182ac06e21a9ced1e414c07da5f8d3c53b6c5bd47cc96512",
+    "source": "Учебная КД СПУРВ.0012, ред. А",
+    "designation": "СПУРВ.0012",
+    "material": "Сталь 45 ГОСТ 1050-2013",
+    "tolerances_mm": {
+      "outer": 0.2,
+      "hub": 0.1,
+      "bore": 0.03,
+      "holes": 0.1,
+      "pcd": 0.1,
+      "total": 0.15,
+      "plate": 0.1
+    },
+    "roughness_um": {
+      "bore_ra": 1.6,
+      "back_ra": 3.2
+    }
+  },
+  "diameters": {
+    "outer": 114.0,
+    "hub": 64.0,
+    "bore": 46.0,
+    "holes": 9.0,
+    "pcd": 88.0
+  },
+  "total": 28.0,
+  "plate": 16.0,
+  "hole_centers": [
+    [
+      44.0,
+      0.0
+    ],
+    [
+      22.0,
+      38.105118
+    ],
+    [
+      -22.0,
+      38.105118
+    ],
+    [
+      -44.0,
+      0.0
+    ],
+    [
+      -22.0,
+      -38.105118
+    ],
+    [
+      22.0,
+      -38.105118
+    ]
+  ],
+  "reconstruction_gap_mm3": [
+    0.0,
+    0.0
+  ],
+  "release_allowed": false
+}

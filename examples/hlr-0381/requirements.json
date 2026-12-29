@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0381",
+  "revision": "01",
+  "profile": "civil_solid_display_block_two_skew_planar_four_wall_through_passages_cross_only_projection_different_z_and_independent_top_blind_cylinder",
+  "name": "Блок учебный с двумя косыми сквозными окнами",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "actual_educational_geometry_only_pending_verification",
+    "scope": "Учебная гражданская форма, не рабочий узел и не выпуск КД; ни технология, ни эксплуатационное назначение не утверждены."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "load": null
+  },
+  "geometry": {
+    "body_xyz": [
+      0,
+      100,
+      0,
+      70,
+      0,
+      40
+    ],
+    "A_through_x": {
+      "x": [
+        0,
+        100
+      ],
+      "y_lower_function": "12+0.1*x",
+      "y_upper_function": "24+0.1*x",
+      "z": [
+        5,
+        12
+      ],
+      "constant_width_y": 12,
+      "actual_two_x_end_mouths": [
+        [
+          12,
+          24
+        ],
+        [
+          22,
+          34
+        ]
+      ]
+    },
+    "B_through_y": {
+      "y": [
+        0,
+        70
+      ],
+      "x_lower_function": "63-0.15*y",
+      "x_upper_function": "80-0.1*y",
+      "z": [
+        26,
+        34
+      ],
+      "mouths_x": [
+        [
+          63,
+          80
+        ],
+        [
+          52.5,
+          73
+        ]
+      ],
+      "variable_width_x": true
+    },
+    "C_top_blind_cylinder": {
+      "center_xy": [
+        20,
+        45
+      ],
+      "radius": 5,
+      "z": [
+        34,
+        40
+      ],
+      "open_z": 40,
+      "flat_floor_z": 34
+    },
+    "minimum_A_B_vertical_separation": 14
+  },
+  "views": {
+    "front": "along -Y, actual B near-mouth/other visible contours; top and end views indicate A and C",
+    "top": "along -Z, independent C and projection of A/B; hidden lines only where necessary and physically correct",
+    "left_end": "along +X, actual A near mouth; right/rear ends as needed with correctly named additional views",
+    "A-A": "horizontal full section z8.5 through A actual skew planar walls and rear geometry",
+    "Б-Б": "horizontal full section z30 through B actual diverging walls and separate C rear if visible; full cut not removed section",
+    "В-В": "vertical full section x66 demonstrates separate z levels and actual overlapping projection but no communication; choose observer explicitly",
+    "Г-Г": "vertical full section x20 through C flat floor; show true material behind",
+    "table": "four end-mouth locations, heights and source axes, independent center and depth; no inferred angle, flow or operating requirement"
+  },
+  "source_plan_provenance": {
+    "sha256": "1677a6146e31024af6f472444bd0d750cea4a6145de6bed573e4fdfab4ab930f",
+    "revision": "SOURCE-PLAN-01",
+    "no_nominal_changes": true
+  }
+}

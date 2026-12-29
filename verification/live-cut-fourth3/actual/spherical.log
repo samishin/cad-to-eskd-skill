@@ -1,0 +1,320 @@
+{
+  "scope": "narrow spherical seat plate: FreeCAD BRep reconstruction and independent CADQuery addresses, HLR/section areas; educational numeric only",
+  "positive": [
+    {
+      "case": "original",
+      "step_sha256": "2888cb4ef38610ea4301e7fbf83d5cee30ecb28efa0bc9010bd4269ae2cbe540",
+      "pdf_sha256": "488518f390f620694203475a91a8906b56366cfe602ca6dbe7fb71e72036a97a",
+      "requirement_sha256": "ca27815189eeeff153f9796fb03ad5f6835e68a613e825928d59363192f95fb5",
+      "size": {
+        "length": 90.0,
+        "width": 68.0,
+        "thickness": 18.0,
+        "corner_cut": 12.0,
+        "corner_angle_deg": 45.0
+      },
+      "seat": {
+        "x": -8.0,
+        "y": 0.0,
+        "step_d": 44.0,
+        "step_depth": 4.0,
+        "sphere_r": 18.0,
+        "sphere_depth": 5.0
+      },
+      "ports": [
+        {
+          "id": "K1",
+          "x": 30.0,
+          "y": -23.0,
+          "bore": 6.0,
+          "sink": 14.0,
+          "angle_deg": 90.0,
+          "derived_depth": 4.0
+        },
+        {
+          "id": "K2",
+          "x": 28.0,
+          "y": 17.0,
+          "bore": 8.0,
+          "sink": 18.0,
+          "angle_deg": 90.0,
+          "derived_depth": 5.0
+        },
+        {
+          "id": "K3",
+          "x": -33.0,
+          "y": -23.0,
+          "bore": 5.0,
+          "sink": 11.0,
+          "angle_deg": 120.0,
+          "derived_depth": 1.73205081
+        }
+      ],
+      "section_areas_compared": [
+        {
+          "loops": 1,
+          "area_mm2": 1358.3869236338342,
+          "freecad_area_mm2": 1358.3818699409542
+        },
+        {
+          "loops": 3,
+          "area_mm2": 1400.8038475773428,
+          "freecad_area_mm2": 1400.8038475772987
+        },
+        {
+          "loops": 2,
+          "area_mm2": 1339.2860796498485,
+          "freecad_area_mm2": 1339.2860796498594
+        }
+      ],
+      "BRep_delta": [
+        0.0,
+        0.0
+      ],
+      "analytic_volume_delta_mm3": -4.94765117764473e-10,
+      "HLR_samples": [
+        540,
+        2832,
+        978,
+        895,
+        933
+      ],
+      "hatch_regions_checked": 6
+    },
+    {
+      "case": "novel",
+      "step_sha256": "0d712ae3313ca4d31b3ed701584a1369631734ec115ca18cb75cabfac45cc900",
+      "pdf_sha256": "cf6267594c010b162fc298895340464fa9fa9c077e0fcc0858f380063dd6d167",
+      "requirement_sha256": "38e7f853978f50ce248c82dbde0f2056e8b00562f4fa09cc76261ea597b76e10",
+      "size": {
+        "length": 92.0,
+        "width": 70.0,
+        "thickness": 19.0,
+        "corner_cut": 11.0,
+        "corner_angle_deg": 45.0
+      },
+      "seat": {
+        "x": -7.5,
+        "y": 0.0,
+        "step_d": 43.0,
+        "step_depth": 4.2,
+        "sphere_r": 17.5,
+        "sphere_depth": 4.8
+      },
+      "ports": [
+        {
+          "id": "K1",
+          "x": 30.5,
+          "y": -23.5,
+          "bore": 6.5,
+          "sink": 14.5,
+          "angle_deg": 90.0,
+          "derived_depth": 4.0
+        },
+        {
+          "id": "K2",
+          "x": 28.5,
+          "y": 17.5,
+          "bore": 8.5,
+          "sink": 18.5,
+          "angle_deg": 90.0,
+          "derived_depth": 5.0
+        },
+        {
+          "id": "K3",
+          "x": -33.5,
+          "y": -23.5,
+          "bore": 5.5,
+          "sink": 11.5,
+          "angle_deg": 120.0,
+          "derived_depth": 1.73205081
+        }
+      ],
+      "section_areas_compared": [
+        {
+          "loops": 1,
+          "area_mm2": 1487.9528089998578,
+          "freecad_area_mm2": 1487.9478427974286
+        },
+        {
+          "loops": 3,
+          "area_mm2": 1498.8038475773433,
+          "freecad_area_mm2": 1498.8038475772987
+        },
+        {
+          "loops": 2,
+          "area_mm2": 1456.5840336269068,
+          "freecad_area_mm2": 1456.584033626918
+        }
+      ],
+      "BRep_delta": [
+        0.0,
+        0.0
+      ],
+      "analytic_volume_delta_mm3": -5.093170329928398e-10,
+      "HLR_samples": [
+        554,
+        2871,
+        983,
+        921,
+        944
+      ],
+      "hatch_regions_checked": 6
+    },
+    {
+      "case": "boundary",
+      "step_sha256": "82f0ffab5d12e18d861146096e3ed1efa5bcdfd49f4117b5384bbf3d1a367a73",
+      "pdf_sha256": "a8b3a8bb9cba9e955f457e3b2c57576330d7e3b67b66c9a623a9190330ae1dba",
+      "requirement_sha256": "866a492cad08bf86b0fbf1d35e1a377b1a15406adf85f2a0ac681ab7a81f01b1",
+      "size": {
+        "length": 88.0,
+        "width": 66.0,
+        "thickness": 17.0,
+        "corner_cut": 10.0,
+        "corner_angle_deg": 45.0
+      },
+      "seat": {
+        "x": -9.0,
+        "y": 0.0,
+        "step_d": 42.0,
+        "step_depth": 3.5,
+        "sphere_r": 17.0,
+        "sphere_depth": 4.5
+      },
+      "ports": [
+        {
+          "id": "K1",
+          "x": 29.0,
+          "y": -22.5,
+          "bore": 5.5,
+          "sink": 13.0,
+          "angle_deg": 90.0,
+          "derived_depth": 3.75
+        },
+        {
+          "id": "K2",
+          "x": 27.0,
+          "y": 16.5,
+          "bore": 7.5,
+          "sink": 17.0,
+          "angle_deg": 90.0,
+          "derived_depth": 4.75
+        },
+        {
+          "id": "K3",
+          "x": -32.0,
+          "y": -22.5,
+          "bore": 4.5,
+          "sink": 10.0,
+          "angle_deg": 120.0,
+          "derived_depth": 1.58771324
+        }
+      ],
+      "section_areas_compared": [
+        {
+          "loops": 1,
+          "area_mm2": 1277.809257412174,
+          "freecad_area_mm2": 1277.8044009457335
+        },
+        {
+          "loops": 3,
+          "area_mm2": 1307.5712885893013,
+          "freecad_area_mm2": 1307.5712885892615
+        },
+        {
+          "loops": 2,
+          "area_mm2": 1255.004832602634,
+          "freecad_area_mm2": 1255.004832602644
+        }
+      ],
+      "BRep_delta": [
+        0.0,
+        0.0
+      ],
+      "analytic_volume_delta_mm3": -4.220055416226387e-10,
+      "HLR_samples": [
+        524,
+        2684,
+        936,
+        865,
+        892
+      ],
+      "hatch_regions_checked": 6
+    },
+    {
+      "case": "demo",
+      "pdf_sha256": "c6c260fda4232a5b70064159957a73fbe10b445ccb8f80e3f37958387ea5958f"
+    }
+  ],
+  "negative": [
+    "stale_hash",
+    "unknown_gdt",
+    "unknown_fit",
+    "unknown_method",
+    "missing_scope",
+    "wrong_scope",
+    "wrong_orientation",
+    "missing_orientation",
+    "wrong_angle",
+    "wrong_radius",
+    "swap_ports",
+    "wrong_port",
+    "missing_dev",
+    "wrong_angle_dev",
+    "extra_dev",
+    "missing_ra",
+    "wrong_ra",
+    "missing_nominal",
+    "wrong_seat",
+    "excessive_limits",
+    "oversized_angle_dev",
+    "zero_lower_angle_dev",
+    "zero_deviation",
+    "no_requirements",
+    "designation_overflow",
+    "material_overflow",
+    "geometry_outside_cut",
+    "geometry_seat_wrong_y",
+    "geometry_outside_sphere",
+    "geometry_missing_sphere",
+    "geometry_bad_row",
+    "geometry_wrong_cone_angle",
+    "geometry_missing_cone",
+    "geometry_cyl_sink",
+    "geometry_extra_hole",
+    "geometry_extra_flat",
+    "geometry_rotate",
+    "geometry_translate",
+    "geometry_extra_root",
+    "same_volume_new_sha_other_seat",
+    "same_volume_new_sha_other_port",
+    "contract_nonpositive_bound_size_mm_length_0",
+    "contract_nonpositive_bound_size_mm_width_0.1",
+    "contract_nonpositive_bound_size_mm_thickness_0.1",
+    "contract_nonpositive_bound_size_mm_corner_cut_0",
+    "contract_nonpositive_bound_seat_step_d_0",
+    "contract_nonpositive_bound_seat_step_depth_0",
+    "contract_nonpositive_bound_seat_sphere_r_0",
+    "contract_nonpositive_bound_seat_sphere_depth_0",
+    "contract_nonpositive_bound_ports_angle_deg_1",
+    "contract_nonpositive_bound_ports_angle_deg_0",
+    "contract_nonpositive_bound_ports_angle_deg_180",
+    "contract_nonpositive_bound_ports_bore_0",
+    "forged_equal_volume_geometry_address",
+    "pdf_no_hatch_0",
+    "pdf_no_hatch_1",
+    "pdf_no_hatch_2",
+    "pdf_small_label",
+    "pdf_reverse_cut",
+    "pdf_wrong_radius",
+    "pdf_swap_holes",
+    "pdf_wrong_ra",
+    "pdf_masked_cell",
+    "pdf_masked_trace",
+    "pdf_masked_general",
+    "tamper_pdf"
+  ],
+  "positive_count": 4,
+  "negative_count": 66,
+  "manufacturing_release_allowed": false
+}

@@ -90,7 +90,7 @@ def section_xy(g):
     L=g['size'][2];return [[(X+2*x,Z+2*(L-z)) for x,z in row] for row in g['section']]
 def surface_witness(g):
     d,e=g['size'][4],g['size'][7];C=X+2*e;return (C+d/math.sqrt(2),Y+d/math.sqrt(2)),(C+6,238)
-def draw(path,g,r,*,mutation=''):
+def draw(path,g,r,*,mutation='',live_terminal=True,live_hidden=False):
     limit_data(g,r,live=True)
     s=Sheet(path);s.c.setTitle(r['designation']+" - "+r['title']);s.rect(20,5,415,292,.6)
     od,fl,L,h,d,D,H,e=g['size'];C=X+2*e;bottom=Z+2*L
@@ -100,7 +100,11 @@ def draw(path,g,r,*,mutation=''):
         s.center((cx,Y-fl-4),(cx,Y+fl+4),anchors=[(cx,Y)])
         s.center((cx,Z-4),(cx,bottom+4))
     for cx in (X-fl-9,X+fl+9):
-        s.line((cx-3,Y),(cx+3,Y),.8);s.line((cx,Y+8),(cx,Y),.22);s.arrow(cx,Y,0,1 if mutation=='reverse_cut' else -1);s.text(cx,Y+16,"А",7)
+        if live_terminal:
+            if not live_hidden:
+                from live_cut_terminal import role_draw
+                role_draw(s,(cx,Y),-1 if cx<X else 1,.8,size=7,label_dy=23.,mutation='wrong_role' if mutation=='reverse_cut' else mutation if mutation in ('short','wrong_offset','wrong_plane','wrong_role') else None)
+        else:s.line((cx-3,Y),(cx+3,Y),.8);s.line((cx,Y+8),(cx,Y),.22);s.arrow(cx,Y,0,1 if mutation=='reverse_cut' else -1);s.text(cx,Y+16,"А",7)
     s.text(X,49,'А-А',4 if mutation=='small_label' else 7)
     for row in section_xy(g):
         poly=[(x+(1 if mutation=='wrong_section' and abs(x-(C+D))<1e-5 else 0),y) for x,y in row]
@@ -124,7 +128,9 @@ def draw(path,g,r,*,mutation=''):
     form1(s,designation=r['designation'],name=r['title'],material=r['material'],scale='2:1',page_format='А3',revision=r['revision'],auxiliary=False,blank_organization=True,name_size=3.5)
     s.finish()
 
-def audit(path,g,r):
+def audit(path,g,r,*,live_terminal=True):
+    from live_cut_second3 import receipt
+    terminal_receipt=receipt(path,None,g,r,'eccentric_bush') if live_terminal else None
     nominal,min_wall=limit_data(g,r,live=True)
     with fitz.open(str(path)) as d:
         assert len(d)==1;p=d[0]
@@ -167,7 +173,8 @@ def audit(path,g,r):
             v=''.join(p.get_text(clip=fitz.Rect(*[v*U for v in rect])).split())
             if v!=expected_txt:raise ValueError(f'ECC_LIVE_DIM_TEXT: {k}: {v!r} != {expected_txt!r}')
             text_rects.append((rect,dev['layout']))
-        for cx in (X-fl-9,X+fl+9):arrow_at((cx,Y),(0,-1))
+        if not live_terminal:
+            for cx in (X-fl-9,X+fl+9):arrow_at((cx,Y),(0,-1))
         for cx in (X,C):
             cross=check_cross(p,(cx,Y))
             if not check_raster_cross(p,cross['center_mm']):raise ValueError('ECC_LIVE_AXIS: пересечение осевых линий.')
@@ -231,7 +238,7 @@ def audit(path,g,r):
             return sum(v<145 for v in q.samples)/len(q.samples)
         if density((105,85,110,100))>.03:raise ValueError('ECC_LIVE_HATCH: пустая полость заштрихована.')
         if density((X-od+4,Z+5,X-od+9,Z+15))<.035:raise ValueError('ECC_LIVE_HATCH: пропущена штриховка материала.')
-        return {'pdf_sha256':sha(path),'form':stamp,'dimensions_checked':8,'section_edges':len(contours),'minimum_wall_nominal_mm':nominal,'minimum_wall_limit_mm':min_wall,'physical_image_label_heights_mm':heights,'dimension_digit_raster_witness_counts':witness_counts,'physical_dimension_digit_height_ranges_mm':dim_height_ranges,'live_layout_scope':g['live_layout'],'release_allowed':False}
+        return {**({'live_cut_terminal':terminal_receipt} if live_terminal else {}),'pdf_sha256':sha(path),'form':stamp,'dimensions_checked':8,'section_edges':len(contours),'minimum_wall_nominal_mm':nominal,'minimum_wall_limit_mm':min_wall,'physical_image_label_heights_mm':heights,'dimension_digit_raster_witness_counts':witness_counts,'physical_dimension_digit_height_ranges_mm':dim_height_ranges,'live_layout_scope':g['live_layout'],'release_allowed':False}
 
 def generate(step,reqpath,out,lib,cad_python):
     if out.exists() or out.is_symlink() or not out.parent.is_dir():raise ValueError("Нужна новая папка результата.")

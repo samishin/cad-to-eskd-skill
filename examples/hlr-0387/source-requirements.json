@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0387",
+  "revision": "SOURCE-PLAN-01",
+  "profile": "civil_static_display_two_side_by_side_prisms_complementary_oblique_full_height_seam_independent_local_blind_bores",
+  "name": "Образец учебный составной с наклонным стыком",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "source_only_pending_actual_STEP_PDF",
+    "scope": "Учебная гражданская форма, без рабочего назначения и выпуска КД; ни технология, ни эксплуатационные свойства не установлены."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "joining_method": null,
+    "load": null
+  },
+  "drawing_designation": "СПУРВ.0387 СБ",
+  "geometry": {
+    "outer_box_xyz": [
+      0,
+      100,
+      0,
+      60,
+      0,
+      20
+    ],
+    "seam_plane": "x=45+0.25*(z-10)",
+    "P1": "x below seam in outer box except top blind hole, center xy20,20 r4 z14..20",
+    "P2": "x above seam in outer box except horizontal blind hole along X at yz45,10 r4 x90..100",
+    "nominal_contact": {
+      "full_seam_face_area_mm2": "60*sqrt(20^2+5^2)",
+      "zero_volume_overlap_expected": true,
+      "nominal_geometry_only": true
+    }
+  },
+  "assembly": {
+    "root": "SPURV_0387_DISPLAY_STATIC",
+    "occurrences": [
+      {
+        "id": "LEFT",
+        "definition": "P1",
+        "rigid_transform_mm": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "id": "RIGHT",
+        "definition": "P2",
+        "rigid_transform_mm": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "pose": "single explicit static placement, no operational fit, retention, joining or movement",
+    "BOM": [
+      {
+        "position": 1,
+        "definition": "P1",
+        "quantity": 1
+      },
+      {
+        "position": 2,
+        "definition": "P2",
+        "quantity": 1
+      }
+    ]
+  },
+  "definitions": {
+    "P1": {
+      "designation": "СПУРВ.0387.001",
+      "name": "Левая часть учебная",
+      "revision": "01",
+      "format": "А2"
+    },
+    "P2": {
+      "designation": "СПУРВ.0387.002",
+      "name": "Правая часть учебная",
+      "revision": "01",
+      "format": "А2"
+    }
+  },
+  "documents": {
+    "required_educational": [
+      "assembly STEP/A1 PDF",
+      "P1 STEP/A2 PDF",
+      "P2 STEP/A2 PDF",
+      "separate A4 root specification PDF",
+      "specification.csv",
+      "occurrences.csv",
+      "detail links actual evidence"
+    ],
+    "additional_registry_rows": 0,
+    "format_authority": "A2 only after actual linked detail PDFs produced and verified; no БЧ or production release"
+  },
+  "views": {
+    "top": "actual seam x47.5 and P1 blind circle, actual position leaders both components",
+    "front": "actual inclined seam bottom x42.5 top47.5; identify both components",
+    "A-A": "full y20 vertical section through P1 blind bore and exact oblique interface, independent hatch direction component",
+    "Б-Б": "full y45 vertical plane through P2 horizontal blind bore and seam, actual ends and rear material",
+    "details": "two independent actual local component documents with true seam geometry and separate bore locations; no fixture process"
+  }
+}

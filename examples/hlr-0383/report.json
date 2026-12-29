@@ -1,0 +1,230 @@
+{
+  "status": "PASS",
+  "geometry": {
+    "actual_volume": 87381.00914282064,
+    "actual_four_P_planes": [
+      {
+        "plane": 0,
+        "area": 263.878760039523,
+        "normal": [
+          -0.48507125007288154,
+          0.8401680504167948,
+          0.24253562503594078
+        ],
+        "vertices": [
+          [
+            33.196152422707,
+            22.803847577293,
+            0.0
+          ],
+          [
+            22.803847577293,
+            16.803847577293,
+            0.0
+          ],
+          [
+            38.660254037844,
+            21.339745962156,
+            16.0
+          ],
+          [
+            21.339745962156,
+            11.339745962156,
+            16.0
+          ]
+        ]
+      },
+      {
+        "plane": 1,
+        "area": 263.8787600395776,
+        "normal": [
+          -0.8401680504167948,
+          -0.48507125007288154,
+          0.24253562503594078
+        ],
+        "vertices": [
+          [
+            27.196152422707,
+            33.196152422707,
+            0.0
+          ],
+          [
+            33.196152422707,
+            22.803847577293,
+            0.0
+          ],
+          [
+            28.660254037844,
+            38.660254037844,
+            16.0
+          ],
+          [
+            38.660254037844,
+            21.339745962156,
+            16.0
+          ]
+        ]
+      },
+      {
+        "plane": 2,
+        "area": 263.8787600395787,
+        "normal": [
+          0.48507125007288154,
+          -0.8401680504167948,
+          0.24253562503594078
+        ],
+        "vertices": [
+          [
+            16.803847577293,
+            27.196152422707,
+            0.0
+          ],
+          [
+            27.196152422707,
+            33.196152422707,
+            0.0
+          ],
+          [
+            11.339745962156,
+            28.660254037844,
+            16.0
+          ],
+          [
+            28.660254037844,
+            38.660254037844,
+            16.0
+          ]
+        ]
+      },
+      {
+        "plane": 3,
+        "area": 263.8787600395011,
+        "normal": [
+          0.8401680504167948,
+          0.48507125007288154,
+          0.24253562503594078
+        ],
+        "vertices": [
+          [
+            22.803847577293,
+            16.803847577293,
+            0.0
+          ],
+          [
+            16.803847577293,
+            27.196152422707,
+            0.0
+          ],
+          [
+            21.339745962156,
+            11.339745962156,
+            16.0
+          ],
+          [
+            11.339745962156,
+            28.660254037844,
+            16.0
+          ]
+        ]
+      }
+    ],
+    "actual_Q_end_radii": [
+      [
+        16.0,
+        6.0
+      ],
+      [
+        0.0,
+        10.0
+      ]
+    ],
+    "actual_Q_halfangle": 0.244978663127,
+    "actual_C_four_corner_axes": [
+      [
+        62.0,
+        46.0
+      ],
+      [
+        62.0,
+        50.0
+      ],
+      [
+        48.0,
+        50.0
+      ],
+      [
+        48.0,
+        46.0
+      ]
+    ],
+    "actual_blind_floor_z10": true,
+    "actual_faces": 20,
+    "actual_top_inner_wires": 3,
+    "actual_bottom_inner_wires": 2,
+    "actual_void_components": 3,
+    "actual_probes": 706,
+    "actual_material_sections": {
+      "A": {
+        "loop_areas_mm2": [
+          333.8802153517142,
+          930.8718707889841
+        ],
+        "actual_material_area_mm2": 1264.7520861406983
+      },
+      "B": {
+        "loop_areas_mm2": [
+          252.19833108745007,
+          444.19833108744353,
+          351.99999999996703
+        ],
+        "actual_material_area_mm2": 1048.3966621748607
+      },
+      "V": {
+        "loop_areas_mm2": [
+          900.0
+        ],
+        "actual_material_area_mm2": 900.0
+      }
+    }
+  },
+  "pdf": {
+    "contours": 1185,
+    "raster": 9751,
+    "cut_marks": 6,
+    "cut_stroke_mm": 8,
+    "cut_offset_mm": 2.5,
+    "hatch_groups": 3
+  },
+  "negative_count": 25,
+  "negatives": [
+    "P_angle",
+    "P_reverse",
+    "P_side",
+    "Q_reverse",
+    "Q_shift",
+    "Q_top",
+    "C_shift",
+    "C_depth",
+    "C_through",
+    "C_radius",
+    "no_P",
+    "no_Q",
+    "no_C",
+    "wrong_B",
+    "wrong_bottom",
+    "missing_hatch",
+    "short_cut",
+    "reverse_A",
+    "wrong_depth",
+    "wrong_P",
+    "missing_axes",
+    "authority_designation",
+    "authority_revision",
+    "authority_manufacturing_release_allowed",
+    "covered_actual_glyph"
+  ],
+  "exact_pdf_replay": true,
+  "fresh_normalized_STEP_exact": true,
+  "source_semantic_review_required": false,
+  "manufacturing_release_allowed": false
+}

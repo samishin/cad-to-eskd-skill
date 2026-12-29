@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0376",
+  "revision": "SOURCE-PLAN-01",
+  "profile": "civil_display_block_two_opposed_blind_sheared_planar_polyhedral_pockets_unequal_rectangular_trapezoid_sections_independent_cylindrical_through_hole",
+  "name": "Блок учебный с двумя разноформными наклонными полостями",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "source_only_pending_actual_STEP_PDF",
+    "scope": "Учебная геометрия без эксплуатационного назначения и производственного выпуска, не назначает технологию."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "joining_method": null,
+    "load": null
+  },
+  "geometry": {
+    "body": {
+      "xyz": [
+        0,
+        120,
+        0,
+        80,
+        0,
+        32
+      ]
+    },
+    "P": {
+      "z": [
+        12,
+        32
+      ],
+      "bottom_xy": [
+        [
+          16,
+          14
+        ],
+        [
+          40,
+          14
+        ],
+        [
+          40,
+          30
+        ],
+        [
+          16,
+          30
+        ]
+      ],
+      "top_xy": [
+        [
+          20,
+          12
+        ],
+        [
+          48,
+          12
+        ],
+        [
+          48,
+          32
+        ],
+        [
+          20,
+          32
+        ]
+      ],
+      "interpolation": "linear corresponding vertices; all four planar walls; z12 blind floor, z32 top open"
+    },
+    "Q": {
+      "z": [
+        0,
+        11
+      ],
+      "bottom_xy": [
+        [
+          82,
+          48
+        ],
+        [
+          106,
+          48
+        ],
+        [
+          82,
+          68
+        ]
+      ],
+      "top_xy": [
+        [
+          84,
+          45
+        ],
+        [
+          102,
+          45
+        ],
+        [
+          84,
+          60
+        ]
+      ],
+      "interpolation": "linear corresponding vertices; scale 1−0.25t and translation (2t,−3t); all three planar walls; z11 blind floor, z0 bottom open"
+    },
+    "C": {
+      "center_xy": [
+        60,
+        60
+      ],
+      "radius": 5,
+      "z": [
+        0,
+        32
+      ]
+    }
+  },
+  "views": {
+    "front": "along -Y; main view shows exterior and coordinate relation",
+    "top": "along -Z; P four-sided mouth and C circle, Q hidden underside not confused",
+    "bottom": "along +Z; explicitly labelled if outside projection; Q triangular mouth",
+    "A-A": "full section y=22 through P, preserves opposite unrelated features behind plane",
+    "Б-Б": "full section x=90 through Q; bottom opening and z11 true floor",
+    "В-В": "full section y=60 shows C actual through condition and Q if cut at that addressed plane",
+    "tables": "P/Q paired nominal vertex coordinates at two z stations (actual scale), C diameter+centers; no arbitrary angle or extra non-authorized tolerances"
+  }
+}

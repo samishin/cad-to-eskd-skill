@@ -95,7 +95,7 @@ def curved_center(s,r,start,span):
 def lead(s,tip,bend,end,text,anchor=None):
     s.line(tip,bend,.22);s.line(bend,end,.22);dx,dy=tip[0]-bend[0],tip[1]-bend[1];m=math.hypot(dx,dy);s.arrow(*tip,dx/m,dy/m)
     if text:s.text(*anchor,text,3.5) if anchor else s.text((bend[0]+end[0])/2,bend[1]-3,text,3.5)
-def render(step,pdf,g,r,mutation=''):
+def render(step,pdf,g,r,mutation='',*,live_terminal=True,live_hidden=False):
     validate(g,r);s=Sheet(pdf);s.c.setTitle(r['designation']+' - '+NAME);s.rect(20,5,589,415,.6)
     f,t,a,b,c,ev=actual_views(step,g);z,leads,arcs,tr=layout(g);R=z['outer_dia']/2;T=z['thickness'];fx=z['flat_x'];P3,P4=g['ports']
     outline(s,f,front);outline(s,t,top);cut(s,a,A);cut(s,b,B);cut(s,a if mutation=='false_section' else c,C)
@@ -116,8 +116,13 @@ def render(step,pdf,g,r,mutation=''):
     for k,(tip,bend,end,at,rough) in leads.items():
         i=int(k[-1]);lead(s,tip,bend,end,str(3-i if mutation=='swap_slots' and i<3 else i),at)
         draw_symbol(s,rough);s.text(rough[0]+7,rough[1]-3,'абвг'[i-1],3.5)
-    for i,(p,d,label) in enumerate(tr):
-        dx,dy=d;x,y=p;s.line((x+2.6*dy,y-2.6*dx),(x-2.6*dy,y+2.6*dx),.8);tail=(x-9*dx,y-9*dy);s.line(tail,p,.22);s.arrow(*p,-dx if mutation=='reverse_cut' and i==0 else dx,-dy if mutation=='reverse_cut' and i==0 else dy);s.text(x-12*dx+5*dy,y-12*dy-3*dx,label,7)
+    if live_terminal:
+        if not live_hidden:
+            from live_cut_third3 import draw_roles
+            draw_roles(s,g,'arc_slot_plate',mutation)
+    else:
+        for i,(p,d,label) in enumerate(tr):
+            dx,dy=d;x,y=p;s.line((x+2.6*dy,y-2.6*dx),(x-2.6*dy,y+2.6*dx),.8);tail=(x-9*dx,y-9*dy);s.line(tail,p,.22);s.arrow(*p,-dx if mutation=='reverse_cut' and i==0 else dx,-dy if mutation=='reverse_cut' and i==0 else dy);s.text(x-12*dx+5*dy,y-12*dy-3*dx,label,7)
     for p,fn,baseline in ((P3,A,TOPS[1]),(P4,B,TOPS[2])):
         cx=fn((p['x'],0))[0];s.center((cx,baseline-2*T-5),(cx,baseline+5));s.text(cx+4,baseline-2*T-5,p['id'][-1],3.5)
     s.center((435,TOPS[3]-2*T-5),(435,TOPS[3]+5))
@@ -140,7 +145,9 @@ def render(step,pdf,g,r,mutation=''):
     s.text(315,345,'2. Ra а, б — стенки пазов; в, г — все поверхности расточек.',3.5,False)
     s.text(315,351,'3. Учебный лист. Не для производства.',3.5,False)
     form1(s,designation=r['designation'],name=NAME,material=r['material'],scale='2:1',page_format='А2',revision=r['revision'],auxiliary=True,blank_organization=True,name_size=3.5);s.finish();return ev
-def audit(step,pdf,g,r):
+def audit(step,pdf,g,r,*,live_terminal=True):
+    from live_cut_third3 import receipt
+    terminal_receipt=receipt(pdf,step,g,r,'arc_slot_plate') if live_terminal else None
     if not __debug__:raise RuntimeError('ARC_SLOT: Python -O audit disabled.')
     limits=validate(g,r);f,t,a,b,c,ev=actual_views(step,g);z,leads,arcs,tr=layout(g);R=z['outer_dia']/2;T=z['thickness'];fx=z['flat_x'];dev=r['size_deviations']
     with fitz.open(str(pdf)) as doc:
@@ -177,8 +184,9 @@ def audit(step,pdf,g,r):
         for aa,bb,ext,dr in (((28.5,TOPS[0]-2*T),(28.5,TOPS[0]),[((X-2*R,TOPS[0]-2*T),(26.5,TOPS[0]-2*T)),((X-2*R,TOPS[0]),(26.5,TOPS[0]))],(0,1)),((X,365),(X+2*fx,365),[((X,Y+2*R),(X,367)),((X+2*fx,Y+2*math.sqrt(R*R-fx*fx)),(X+2*fx,367))],(1,0))):
             line(aa,bb);arrow(aa,-dr[0],-dr[1]);arrow(bb,*dr)
             for u,v in ext:line(u,v)
-        for t0,dr,l in tr:
-            dx,dy=dr;x,y=t0;line((x+2.6*dy,y-2.6*dx),(x-2.6*dy,y+2.6*dx),marks);line((x-9*dx,y-9*dy),t0);arrow(t0,*dr)
+        if not live_terminal:
+            for t0,dr,l in tr:
+                dx,dy=dr;x,y=t0;line((x+2.6*dy,y-2.6*dx),(x-2.6*dy,y+2.6*dx),marks);line((x-9*dx,y-9*dy),t0);arrow(t0,*dr)
         for k,(tip,bend,end,at,rough) in leads.items():
             line(tip,bend);line(bend,end);arrow(tip,tip[0]-bend[0],tip[1]-bend[1]);x,y=rough
             line((x-2.5,y-4),(x,y));line((x,y),(x+4.5,y-7.8))
@@ -306,8 +314,12 @@ def audit(step,pdf,g,r):
             m=math.radians((st+en)/2);x,y=X+(rr+8)*math.cos(m),Y+(rr+8)*math.sin(m)+1.4;txt(lab,(x-8,y-7,x+8,y+4))
         labels=[]
         for text,yy in (('А–А',38),('Б–Б',105),('В–В',172)):labels+=txt(text,(420,yy-10,450,yy+3),7)
-        for p,dr,l in tr:
-            dx,dy=dr;x=p[0]-12*dx+5*dy;y=p[1]-12*dy-3*dx;labels+=txt(l,(x-7,y-10,x+7,y+3),7)
+        if live_terminal:
+            from live_cut_third3 import expected
+            for _,l,(x,y),_ in expected('arc_slot_plate',g):labels+=txt(l,(x-7,y-10,x+7,y+3),7)
+        else:
+            for p,dr,l in tr:
+                dx,dy=dr;x=p[0]-12*dx+5*dy;y=p[1]-12*dy-3*dx;labels+=txt(l,(x-7,y-10,x+7,y+3),7)
         vals,ports=tables(g,r)
         for rows,cols,ys in ((vals,SCOLS,SROWS),(ports,PCOLS,PROWS)):
             for y in ys:line((cols[0],y),(cols[-1],y))
@@ -319,7 +331,7 @@ def audit(step,pdf,g,r):
             txt(text,(314,y-5.0,588,y+2.0))
         # Stamp fields not allowed to overflow adjacent cells.
         txt(r['designation'],(469,360,579,375));txt(r['title'],(469,375,539,400));txt(r['material'],(469,400,539,415))
-    return {'pdf_sha256':sha(pdf),'step_sha256':g['step_sha256'],'ideal_limit_check':limits,'form1':form,'section_areas_compared':ev,'HLR_samples':sample_counts,'HLR_segment_counts':seg_counts,'curved_axis_strokes':chain,'physical_section_label_heights_mm':labels,'physical_dimension_digit_heights_mm':[min(numbers),max(numbers)],'hatch_regions_checked':len(hatch),'size_addresses':6,'slot_addresses':8,'hole_addresses':10,'roughness_groups':6,'general_finish':rough_e,'release_allowed':False}
+    return {**({'live_cut_terminal':terminal_receipt} if live_terminal else {}),'pdf_sha256':sha(pdf),'step_sha256':g['step_sha256'],'ideal_limit_check':limits,'form1':form,'section_areas_compared':ev,'HLR_samples':sample_counts,'HLR_segment_counts':seg_counts,'curved_axis_strokes':chain,'physical_section_label_heights_mm':labels,'physical_dimension_digit_heights_mm':[min(numbers),max(numbers)],'hatch_regions_checked':len(hatch),'size_addresses':6,'slot_addresses':8,'hole_addresses':10,'roughness_groups':6,'general_finish':rough_e,'release_allowed':False}
 def generate(step,req,out,lib,cad_python):
     if out.exists() or out.is_symlink() or not out.parent.is_dir():raise ValueError('Нужна новая папка.')
     p=subprocess.run([cad_python,str(Path(__file__).with_name('arc_slot_live_geometry.py')),str(step),'--freecad-lib',str(lib)],capture_output=True,text=True,timeout=120)

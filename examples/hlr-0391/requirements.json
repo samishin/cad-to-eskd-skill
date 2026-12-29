@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0391",
+  "revision": "01",
+  "profile": "civil_constant_radial_thickness_cylindrical_open_panel_three_independent_through_sector_cuts_closed_and_two_distinct_edge_open_notches",
+  "name": "Панель учебная цилиндрическая с тремя раздельными вырезами",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "actual_educational_geometry_only_pending_verification",
+    "scope": "Учебная гражданская форма, без рабочего назначения и выпуска КД; ни технология, ни эксплуатационные свойства не установлены."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "joining_method": null,
+    "load": null
+  },
+  "geometry": {
+    "body": {
+      "axis": "Z",
+      "inner_radius": 30,
+      "outer_radius": 32,
+      "theta_deg": [
+        0,
+        120
+      ],
+      "z": [
+        0,
+        48
+      ],
+      "constant_normal_thickness": 2,
+      "theta_reference": "+X CCW in XY"
+    },
+    "A_closed_radial_window": {
+      "theta_deg": [
+        20,
+        32
+      ],
+      "z": [
+        12,
+        24
+      ],
+      "radial_extent": "all thickness"
+    },
+    "B_angular_edge_notch": {
+      "theta_deg": [
+        110,
+        120
+      ],
+      "z": [
+        32,
+        40
+      ],
+      "radial_extent": "all thickness"
+    },
+    "C_axial_edge_notch": {
+      "theta_deg": [
+        55,
+        65
+      ],
+      "z": [
+        0,
+        8
+      ],
+      "radial_extent": "all thickness"
+    }
+  },
+  "views": {
+    "end": "actual annular arc R30/R32 and angular limits 120°, no flat development or bending process inferred",
+    "front_side": "actual projection of curved shell and visible/hidden cut edges; no rectangle substitution of curved angular window",
+    "A-A": "full horizontal z18 through closed radial window A; real radial sides and remaining arcuate cross-section",
+    "Б-Б": "full horizontal z36 through B edge cut and true remaining angular arc",
+    "В-В": "full horizontal z4 through C axial-edge opening",
+    "Г-Г": "full radial plane through theta26 vertical, A closed upper/lower boundaries; if disconnected cut material show full actual section not removed unlabelled",
+    "table": "theta start/end and axial start/end each cut; angle dimensions to actual radial planes, not arc length, actual normal t2"
+  },
+  "source_plan_provenance": {
+    "sha256": "37ad3232b1f11946e5d98b24f82d323dd79643a932cdd51e26f7b2b3b68b41d1",
+    "revision": "SOURCE-PLAN-01",
+    "no_nominal_changes": true
+  }
+}

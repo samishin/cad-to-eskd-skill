@@ -1,0 +1,96 @@
+{
+  "step_sha256": "8af8c0f194b12cd060a4ea3170343aaac0becb9ada0862b942b2d1fd021f6eb8",
+  "source": "Авторское учебное задание",
+  "designation": "LIVE.ARC.3",
+  "revision": "01",
+  "title": "Плита поворотная",
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "functional_scope": "educational_numeric_only_grouped_surface_ra_no_fits_gdt_treatment",
+  "orientation": "top_from_plus_Z_flat_plus_X_S1_from_plus_X_S2_from_minus_X_counterbores_plus_Z",
+  "nominals": {
+    "size": {
+      "outer_dia": 108.0,
+      "thickness": 11.0,
+      "flat_x": 46.0,
+      "center_dia": 18.0,
+      "chamfer": 0.8,
+      "chamfer_angle_deg": 45.0
+    },
+    "slots": {
+      "S1": {
+        "radius": 29.0,
+        "width": 7.0,
+        "start_deg": 24.0,
+        "span_deg": 72.0
+      },
+      "S2": {
+        "radius": 39.0,
+        "width": 7.0,
+        "start_deg": 191.0,
+        "span_deg": 64.0
+      }
+    },
+    "ports": {
+      "P3": {
+        "x": -29.0,
+        "y": 19.0,
+        "bore": 6.5,
+        "counter": 11.5,
+        "depth": 3.5
+      },
+      "P4": {
+        "x": 23.0,
+        "y": -26.0,
+        "bore": 8.5,
+        "counter": 13.5,
+        "depth": 4.5
+      }
+    }
+  },
+  "size_deviations": {
+    "outer_dia": "±0,1",
+    "thickness": "±0,1",
+    "flat_x": "±0,1",
+    "center_dia": "±0,1",
+    "chamfer": "±0,1",
+    "chamfer_angle_deg": "±1"
+  },
+  "slot_deviations": {
+    "S1": {
+      "radius": "±0,1",
+      "width": "±0,1",
+      "start_deg": "±1",
+      "span_deg": "±1"
+    },
+    "S2": {
+      "radius": "±0,15",
+      "width": "±0,15",
+      "start_deg": "±1",
+      "span_deg": "±1"
+    }
+  },
+  "port_deviations": {
+    "P3": {
+      "x": "±0,1",
+      "y": "±0,1",
+      "bore": "±0,1",
+      "counter": "±0,1",
+      "depth": "±0,1"
+    },
+    "P4": {
+      "x": "±0,15",
+      "y": "±0,15",
+      "bore": "±0,15",
+      "counter": "±0,15",
+      "depth": "±0,15"
+    }
+  },
+  "roughness": {
+    "center_bore": "1,6",
+    "S1_wall": "0,8",
+    "S2_wall": "1,6",
+    "P3_all_hole_surfaces": "3,2",
+    "P4_all_hole_surfaces": "1,6",
+    "general": "6,3"
+  }
+}

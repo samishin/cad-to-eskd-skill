@@ -1,0 +1,127 @@
+{
+  "status": "verified_geometry",
+  "dimensions_mm": {
+    "length_x": 141.5,
+    "length_y": 84.5,
+    "thickness_z": 21.5
+  },
+  "datum_step_mm": [
+    0.0,
+    0.0,
+    21.5
+  ],
+  "features": [
+    {
+      "kind": "round",
+      "x": 24.0,
+      "y": 16.0,
+      "diameter": 8.0,
+      "from_top": 0.0,
+      "to_top": 21.5,
+      "depth": 21.5,
+      "id": "P1",
+      "stage": 1,
+      "through_bottom": true
+    },
+    {
+      "kind": "slot",
+      "x": 41.25,
+      "y": 42.5,
+      "length": 37.5,
+      "width": 13.0,
+      "end_radius": 6.5,
+      "direction": "X",
+      "from_top": 0.0,
+      "to_top": 9.25,
+      "depth": 9.25,
+      "id": "P2",
+      "stage": 1,
+      "through_bottom": false
+    },
+    {
+      "kind": "slot",
+      "x": 101.0,
+      "y": 42.5,
+      "length": 36.0,
+      "width": 14.0,
+      "end_radius": 7.0,
+      "direction": "X",
+      "from_top": 0.0,
+      "to_top": 21.5,
+      "depth": 21.5,
+      "id": "P3",
+      "stage": 1,
+      "through_bottom": true
+    },
+    {
+      "kind": "round",
+      "x": 120.0,
+      "y": 68.0,
+      "diameter": 7.0,
+      "from_top": 0.0,
+      "to_top": 21.5,
+      "depth": 21.5,
+      "id": "P4",
+      "stage": 1,
+      "through_bottom": true
+    }
+  ],
+  "symmetric_difference_mm3": 0.0,
+  "verification_tolerance_mm3": 0.000241056433622538,
+  "requirements": {
+    "step_sha256": "9768f278f1675ea143cb1ebc8bd20d4c16f625b988a49d2aa978e414a9fa830a",
+    "source": "Авторское учебное задание, рев. 01",
+    "designation": "LIVE.SLOT.01",
+    "title": "Плита с пазами",
+    "material": "Сталь 45 ГОСТ 1050-2013",
+    "tolerances_mm": {
+      "depth": 0.1,
+      "diameter": 0.1,
+      "length": 0.1,
+      "length_x": 0.1,
+      "length_y": 0.1,
+      "thickness_z": 0.1,
+      "width": 0.1,
+      "x": 0.1,
+      "y": 0.1
+    },
+    "slot_roughness_ra_um": {
+      "P2": 1.6,
+      "P3": 1.6
+    }
+  },
+  "live_layout": {
+    "scope": "conservative_A3_layout_subset",
+    "limits_mm": {
+      "length_x": [
+        120,
+        148
+      ],
+      "length_y": [
+        80,
+        92
+      ],
+      "thickness_z": [
+        18,
+        24
+      ],
+      "slot_length": [
+        28,
+        66
+      ],
+      "slot_width": [
+        12,
+        20
+      ],
+      "hole_diameter": [
+        6,
+        10
+      ],
+      "min_edge_clearance": 10,
+      "min_pair_bbox_gap": 6,
+      "min_blind_floor": 4,
+      "min_Ra_leader_spacing": 46
+    },
+    "nominal_precision_decimals": 2
+  }
+}

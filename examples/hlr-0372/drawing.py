@@ -48,9 +48,9 @@ def mark(s,t,d,out,lab,loc,m):
  if m=='reverse_A'and lab=='А':d=tuple(-x for x in d)
  outer,inner=(5.7,2.5)if m=='wrong_outside'else (2.5,3.5)if m=='short_tick'else(2.5,5.7)
  s.line(add(t,out,outer),add(t,out,-inner),.8);s.line(add(t,d,-12),t,.3);b=add(t,d,-5.5);n=(-d[1],d[0]);w=5.5*math.tan(math.radians(8.75));s.poly([t,add(b,n,w),add(b,n,-w)],fill=1);s.text(*loc,lab,7)
-def center(s,x,y,r):
- draw_center(s,(x-r-3,y),(x+r+3,y),anchors=[(x,y)],width=.28)
- draw_center(s,(x,y-r-3),(x,y+r+3),anchors=[(x,y)],width=.28)
+def center(s,x,y,r,width=.30):
+ draw_center(s,(x-r-3,y),(x+r+3,y),anchors=[(x,y)],width=width)
+ draw_center(s,(x,y-r-3),(x,y+r+3),anchors=[(x,y)],width=width)
 
 def render(step,pdf,m=None):
  s=S(pdf);s.c.setTitle(R['designation']+' '+R['name']);s.rect(20,5,836,589,.6);q=views(cq.importers.importStep(str(step)).val());outline(s,q[0],F);outline(s,q[1],T)
@@ -60,11 +60,11 @@ def render(step,pdf,m=None):
  # Main: size and profile of web A, elevation hole located in full section A.
  s.hd(80,320,154,140,140,'120');s.vd(48,124,140,80,80,'8');s.vd(352,56,124,200,320,'34');s.hd(104,200,43,124,56,'48');s.hd(164,200,28,56,56,'18');s.hd(80,104,111,124,124,'12')
  # Four base and station dimensions on plan, away from cut endpoints.
- s.vd(42,190,370,80,80,'90');center(s,182,88,14);center(s,130,210,8);center(s,288,338,10);s.hd(80,130,410,370,221,'25');s.hd(80,288,432,370,351,'104');s.vd(362,210,370,141,320,'80');s.vd(362,338,370,301,320,'16');s.leader((130+8/math.sqrt(2),210-8/math.sqrt(2)),(153,182),(176,182),'⌀8');s.leader((288-10/math.sqrt(2),338-10/math.sqrt(2)),(268,310),(232,310),'⌀10')
+ s.vd(42,190,370,80,80,'90');center(s,182,88,14,width=.28 if m=='undersize_A1_centers' else .30);center(s,130,210,8,width=.28 if m=='undersize_A1_centers' else .30);center(s,288,338,10,width=.28 if m=='undersize_A1_centers' else .30);s.hd(80,130,410,370,221,'25');s.hd(80,288,432,370,351,'104');s.vd(362,210,370,141,320,'80');s.vd(362,338,370,301,320,'16');s.leader((130+8/math.sqrt(2),210-8/math.sqrt(2)),(153,182),(176,182),'⌀8');s.leader((288-10/math.sqrt(2),338-10/math.sqrt(2)),(268,310),(232,310),'⌀10')
  # Web strips location and actual thickness; separately located from base projected edge.
  s.hd(120,132,453,464,464,'6');s.vd(32,330,370,104,80,'20');s.hd(246,262,200,214,214,'8');s.hd(80,246,446,370,300,'83')
  # A actual cut hole: center x51 from right reference (x=0), height z26 from base lower.
- center(s,588,397,14);center(s,588,60,14);s.leader((588-14/math.sqrt(2),60-14/math.sqrt(2)),(556,35),(525,35),'⌀14'if m!='wrong_hole_size'else'⌀12');s.hd(588,690,125,77,112,'51');s.vd(706,60,112,605,690,'26')
+ center(s,588,397,14,width=.28 if m=='undersize_A1_centers' else .30);center(s,588,60,14,width=.28 if m=='undersize_A1_centers' else .30);s.leader((588-14/math.sqrt(2),60-14/math.sqrt(2)),(556,35),(525,35),'⌀14'if m!='wrong_hole_size'else'⌀12');s.hd(588,690,125,77,112,'51');s.vd(706,60,112,605,690,'26')
  # B longitudinal web profile, true open notch; dimensions use actual visible slopes/end.
  s.hd(520,606,137,209,155,'43');s.hd(576,606,147,155,155,'15');s.vd(632,155,209,606,606,'27');s.hd(450,520,241,225,209,'35');s.hd(580,592,165,155,155,'6');s.vd(650,155,169,592,592,'7');s.hd(450,580,120,225,155,'65')
  # Labels and technical requirements only from source; no tolerances/material/Ra.

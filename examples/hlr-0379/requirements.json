@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0379",
+  "revision": "02",
+  "profile": "civil_decorative_plate_parabolic_asymmetric_closed_lens_aperture_rotated_true_ellipse_independent_round_hole_and_open_rectangular_edge_notch",
+  "name": "Пластина учебная с тремя разноформными отверстиями",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "authorial_educational_semantic_boundary_clarification",
+    "scope": "Учебная гражданская геометрия без эксплуатационного назначения и производственного выпуска, не назначает технологию."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null
+  },
+  "geometry": {
+    "body_xyz": [
+      0,
+      120,
+      0,
+      80,
+      0,
+      8
+    ],
+    "edge_open_rect_notch": {
+      "x": [
+        0,
+        10
+      ],
+      "y": [
+        30,
+        40
+      ],
+      "z": [
+        0,
+        8
+      ]
+    },
+    "L_closed_parabolic_lens": {
+      "x": [
+        20,
+        50
+      ],
+      "center_y": 40,
+      "upper_function": "y=40+6*(1-((x-35)/15)^2)",
+      "lower_function": "y=40-4*(1-((x-35)/15)^2)",
+      "upper_quadratic_bezier_xy": [
+        [
+          20,
+          40
+        ],
+        [
+          35,
+          52
+        ],
+        [
+          50,
+          40
+        ]
+      ],
+      "lower_quadratic_bezier_xy": [
+        [
+          20,
+          40
+        ],
+        [
+          35,
+          32
+        ],
+        [
+          50,
+          40
+        ]
+      ],
+      "endpoints_are_intentional_corners": true,
+      "z": [
+        0,
+        8
+      ]
+    },
+    "E_true_ellipse": {
+      "center_xy": [
+        85,
+        25
+      ],
+      "semiaxes": [
+        10,
+        6
+      ],
+      "major_axis_angle_deg": 30,
+      "z": [
+        0,
+        8
+      ]
+    },
+    "R_true_circle": {
+      "center_xy": [
+        82,
+        60
+      ],
+      "radius": 7,
+      "z": [
+        0,
+        8
+      ]
+    }
+  },
+  "views": {
+    "main": "top perpendicular to flat plate; three exact closed apertures + one open notch, not four holes",
+    "side": "orthogonal visible thickness 8",
+    "А-А": "full cut at exact y=40, observer -Y; N existing coplanar wall x0..10 visible unhatched; material actually cut x10..20, x50..120; L aperture x20..50; retained rear contour actual",
+    "Б-Б": "full cut through E center along major-axis direction; true ellipse wall cut and front/back visibility",
+    "detail": "if needed enlarged lens left/right endpoint at allowed scale and true quadratic control-point table; do not introduce fabricated fillet or spline approximation",
+    "table": "independent coordinate origin and three aperture identities, L exact equations/paired control points, E full major/minor axes and azimuth 30°, R diameter and center, open notch width/depth; no duplicate chain"
+  },
+  "source_plan_provenance": {
+    "sha256": "ae29095ddf6801e78547e191aceaea3335a11c19d62d1808fa9d4d0ecbefc141",
+    "revision": "SOURCE-PLAN-01",
+    "no_nominal_changes": true,
+    "semantic_correction": "А-А y=40 совпадает с существующей стенкой N, x0..10; это видимая нештрихованная грань. Разрезает материал x10..20 и x50..120, сквозное L исключает x20..50. Исходная геометрия, значения, плоскость и неизвестные сохранены."
+  }
+}

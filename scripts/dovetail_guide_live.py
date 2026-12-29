@@ -42,7 +42,7 @@ def layout(g):
     # Avoid overlap between the neck's vertical witness and top outline? witness legitimately extends through
     # view; keep extension lines narrow, use dimension outside, never erase hatching.
     return dims
-def draw(path,g,r,mutation=''):
+def draw(path,g,r,mutation='',*,live_terminal=True,live_hidden=False):
     validate(g,r);s=Sheet(path);s.c.setTitle(r['designation']+' - '+NAME);s.rect(20,5,589,415,.6)
     d=g['size'];L,w,c,neck,h,z=(d[k] for k in ('length','base','crown','neck','height','shelf'))
     dims=layout(g);E0=X+2*L
@@ -53,11 +53,16 @@ def draw(path,g,r,mutation=''):
         x=X+2*f['station'];s.circle(x,T,f['diameter']);s.circle(x,T,f['step_diameter']+(.7 if mutation=='hole' and f['id']==1 else 0))
         s.center((x,T-f['step_diameter']-4),(x,T+f['step_diameter']+4),anchors=[(x,T)])
     s.center((X-8,T),(E0+8,T),anchors=[(X+2*f['station'],T) for f in g['holes'] if f['kind']=='top_step'])
-    for xx in (X-12,E0+12):
-        s.line((xx-3,T),(xx+3,T),.8);s.line((xx,T-9),(xx,T),.22);s.arrow(xx,T,0,-1 if mutation=='cut' else 1);s.text(xx,T-12,'А',7)
-    bx=X+2*g['B_station_mm']
-    for yy in (T-w-7,T+w+7):
-        s.line((bx,yy-3),(bx,yy+3),.8);s.line((bx-9,yy),(bx,yy),.22);s.arrow(bx,yy,1,0);s.text(bx-14,yy+1,'Б',7)
+    if live_terminal:
+        if not live_hidden:
+            from live_cut_third3 import draw_roles
+            draw_roles(s,g,'dovetail_guide',mutation)
+    else:
+        for xx in (X-12,E0+12):
+            s.line((xx-3,T),(xx+3,T),.8);s.line((xx,T-9),(xx,T),.22);s.arrow(xx,T,0,-1 if mutation=='cut' else 1);s.text(xx,T-12,'А',7)
+        bx=X+2*g['B_station_mm']
+        for yy in (T-w-7,T+w+7):
+            s.line((bx,yy-3),(bx,yy+3),.8);s.line((bx-9,yy),(bx,yy),.22);s.arrow(bx,yy,1,0);s.text(bx-14,yy+1,'Б',7)
     for j,p in enumerate(g['A_material_polygons_yz']):
         q=[(X+2*y,A-2*zz+(1 if mutation=='section' and j==0 and zz==0 else 0)) for y,zz in p]
         s.poly(q,.6);s.hatch(q,1,3)
@@ -107,7 +112,9 @@ def draw(path,g,r,mutation=''):
     s.text(340,84,'4. Учебный лист. Не для производства.',3.3,False)
     s.text(31,365,'* α — справочный угол каждой наклонной грани к основанию.',3.1,False)
     form1(s,designation=r['designation'],name=NAME,material=r['material'],scale='2:1',page_format='А2',revision=r['revision'],auxiliary=True,blank_organization=True,name_size=3.5);s.finish()
-def audit(path,g,r):
+def audit(path,g,r,*,live_terminal=True):
+    from live_cut_third3 import receipt
+    terminal_receipt=receipt(path,None,g,r,'dovetail_guide') if live_terminal else None
     limit=validate(g,r);d=g['size'];L,w,c,neck,h,z=(d[k] for k in ('length','base','crown','neck','height','shelf'));dims=layout(g)
     with fitz.open(str(path)) as doc:
         page,=doc;assert abs(page.rect.width/U-594)<.02 and abs(page.rect.height/U-420)<.02
@@ -173,13 +180,14 @@ def audit(path,g,r):
             if f['kind']=='top_step':
                 check_cross(page,(xx,T));check_raster_cross(page,(xx,T))
             for a,b in center_segments((xx,A-2*(h if f['kind']=='top_step' else f['depth'])-3),(xx,A+8)):line(a,b)
-        for xx in (X-12,X+2*L+12):
-            assert key((xx-3,T),(xx+3,T)) in thick
-            line((xx,T-9),(xx,T));arrow((xx,T),0,1)
-        bx=X+2*g['B_station_mm']
-        for yy in (T-w-7,T+w+7):
-            assert key((bx,yy-3),(bx,yy+3)) in thick
-            line((bx-9,yy),(bx,yy));arrow((bx,yy),1,0)
+        if not live_terminal:
+            for xx in (X-12,X+2*L+12):
+                assert key((xx-3,T),(xx+3,T)) in thick
+                line((xx,T-9),(xx,T));arrow((xx,T),0,1)
+            bx=X+2*g['B_station_mm']
+            for yy in (T-w-7,T+w+7):
+                assert key((bx,yy-3),(bx,yy+3)) in thick
+                line((bx-9,yy),(bx,yy));arrow((bx,yy),1,0)
         for spec in dims.values():
             for a,b in spec['lines']:line(a,b)
             aa,bb=spec['tips'];dx,dy=(0,1) if spec['vertical'] else (1,0);arrow(aa,-dx,-dy);arrow(bb,dx,dy)
@@ -234,7 +242,7 @@ def audit(path,g,r):
         low,high=r['angle_limits_deg']
         for t,y in [('1. Пределы α: '+low.replace('.',',')+'° ... '+high.replace('.',',')+'°; обеспечиваются размерами.',54),('2. Ra прочих поверхностей '+r['roughness']['general']+'. Наклонные грани симметричны.',64),('3. Опорная нижняя плоскость: Ra '+r['roughness']['sole']+'.',74)]:
             txt(t,(339,y-7,588,y+3))
-    return {'pdf_sha256':sha(path),'step_sha256':g['step_sha256'],'form1':form,'ideal_limit_check':limit,'section_material_polygons':len(g['A_material_polygons_yz'])+len(g['B_material_polygons_xz']),'holes_checked':4,'angle_deg':g['flank_angle_to_base_deg'],'physical_label_heights_mm':hh,'physical_dimension_digit_height_mm':[min(numbers),max(numbers)],'release_allowed':False}
+    return {**({'live_cut_terminal':terminal_receipt} if live_terminal else {}),'pdf_sha256':sha(path),'step_sha256':g['step_sha256'],'form1':form,'ideal_limit_check':limit,'section_material_polygons':len(g['A_material_polygons_yz'])+len(g['B_material_polygons_xz']),'holes_checked':4,'angle_deg':g['flank_angle_to_base_deg'],'physical_label_heights_mm':hh,'physical_dimension_digit_height_mm':[min(numbers),max(numbers)],'release_allowed':False}
 def generate(step,req,out,lib,cad_python):
     if out.exists() or out.is_symlink() or not out.parent.is_dir():raise ValueError('Нужна новая папка.')
     p=subprocess.run([cad_python,str(Path(__file__).with_name('dovetail_guide_live_geometry.py')),str(step),'--freecad-lib',str(lib)],capture_output=True,text=True,timeout=90)

@@ -1,0 +1,54 @@
+{
+  "step_sha256": "78449093845f84b5c97261038ecfaebbed432e40342d12e6db618094aff37c28",
+  "source": "Авторское учебное задание",
+  "designation": "LIVE.BENT.2",
+  "revision": "01",
+  "title": "Диск переходный",
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "functional_scope": "educational_numeric_only_no_fit_gdt_or_treatment",
+  "orientation": "top_from_plus_Z_P1_minus_X_P2_positive_Y_alpha_from_plus_X",
+  "size_deviations": {
+    "diameter": "±0,1",
+    "thickness": "±0,1"
+  },
+  "port_nominals": {
+    "P1": {
+      "termination": "through",
+      "radius": 31.0,
+      "angle_deg": 180.0,
+      "bore": 12.0,
+      "depth": 28.0
+    },
+    "P2": {
+      "termination": "blind",
+      "radius": 50.477718,
+      "angle_deg": 33.690068,
+      "bore": 12.0,
+      "depth": 19.0,
+      "counter": 22.0,
+      "counter_depth": 6.0
+    }
+  },
+  "port_deviations": {
+    "P1": {
+      "radius": "±0,05",
+      "bore": "+0,1"
+    },
+    "P2": {
+      "radius": "±0,15",
+      "angle_deg": "±0,15",
+      "bore": "+0,15",
+      "depth": "±0,1",
+      "counter": "+0,15",
+      "counter_depth": "±0,1"
+    }
+  },
+  "roughness": {
+    "P1_bore": "1,6",
+    "P2_bore": "0,8",
+    "P2_counter": "1,6",
+    "P2_shoulder": "3,2",
+    "P2_floor": "0,8",
+    "general": "6,3"
+  }
+}

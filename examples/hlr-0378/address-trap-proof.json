@@ -1,0 +1,336 @@
+{
+  "scope": "supplemental actual readback of already counted four STEP negatives; no additional negative count",
+  "step_sha256": "65989457cfae0daeb2a31ea7a77a9adf586db296a353070d0dc2886459cbe745",
+  "cases": {
+    "P_shift": {
+      "volume_delta_mm3": 2.9103830456733704e-11,
+      "actual_valid_STEP": true,
+      "actual_changed_address_probes": [
+        {
+          "xyz": [
+            48,
+            22,
+            18
+          ],
+          "nominal": true,
+          "mutated": false
+        },
+        {
+          "xyz": [
+            46.173,
+            17.317,
+            15.429
+          ],
+          "nominal": true,
+          "mutated": false
+        },
+        {
+          "xyz": [
+            18.173,
+            23.317,
+            17.429
+          ],
+          "nominal": false,
+          "mutated": true
+        },
+        {
+          "xyz": [
+            17.173,
+            14.317,
+            17.429
+          ],
+          "nominal": false,
+          "mutated": true
+        }
+      ]
+    },
+    "reverse_P": {
+      "volume_delta_mm3": 2.6193447411060333e-10,
+      "actual_valid_STEP": true,
+      "actual_changed_address_probes": [
+        {
+          "xyz": [
+            30,
+            22,
+            12.5
+          ],
+          "nominal": false,
+          "mutated": true
+        },
+        {
+          "xyz": [
+            30,
+            22,
+            13.5
+          ],
+          "nominal": false,
+          "mutated": true
+        },
+        {
+          "xyz": [
+            16,
+            22,
+            14.4
+          ],
+          "nominal": true,
+          "mutated": false
+        },
+        {
+          "xyz": [
+            29.173,
+            26.317,
+            14.429
+          ],
+          "nominal": false,
+          "mutated": true
+        },
+        {
+          "xyz": [
+            42.173,
+            12.317,
+            12.429
+          ],
+          "nominal": true,
+          "mutated": false
+        }
+      ]
+    },
+    "Q_shift": {
+      "volume_delta_mm3": 5.820766091346741e-11,
+      "actual_valid_STEP": true,
+      "actual_changed_address_probes": [
+        {
+          "xyz": [
+            90,
+            65,
+            6.6
+          ],
+          "nominal": false,
+          "mutated": true
+        },
+        {
+          "xyz": [
+            93.173,
+            64.317,
+            3.429
+          ],
+          "nominal": false,
+          "mutated": true
+        },
+        {
+          "xyz": [
+            94.173,
+            40.317,
+            6.429
+          ],
+          "nominal": true,
+          "mutated": false
+        }
+      ]
+    },
+    "C_shift": {
+      "volume_delta_mm3": 2.9103830456733704e-11,
+      "actual_valid_STEP": true,
+      "actual_changed_address_probes": [
+        {
+          "xyz": [
+            75,
+            14,
+            12
+          ],
+          "nominal": false,
+          "mutated": true
+        },
+        {
+          "xyz": [
+            75,
+            19,
+            12
+          ],
+          "nominal": true,
+          "mutated": false
+        },
+        {
+          "xyz": [
+            90,
+            14,
+            12
+          ],
+          "nominal": false,
+          "mutated": true
+        },
+        {
+          "xyz": [
+            90,
+            19,
+            12
+          ],
+          "nominal": true,
+          "mutated": false
+        },
+        {
+          "xyz": [
+            87.173,
+            21.317,
+            11.429
+          ],
+          "nominal": true,
+          "mutated": false
+        },
+        {
+          "xyz": [
+            76.173,
+            20.317,
+            11.429
+          ],
+          "nominal": true,
+          "mutated": false
+        },
+        {
+          "xyz": [
+            66.173,
+            19.317,
+            6.429
+          ],
+          "nominal": true,
+          "mutated": false
+        },
+        {
+          "xyz": [
+            90.173,
+            19.317,
+            11.429
+          ],
+          "nominal": true,
+          "mutated": false
+        },
+        {
+          "xyz": [
+            74.173,
+            22.317,
+            3.429
+          ],
+          "nominal": true,
+          "mutated": false
+        },
+        {
+          "xyz": [
+            89.173,
+            22.317,
+            13.429
+          ],
+          "nominal": true,
+          "mutated": false
+        },
+        {
+          "xyz": [
+            74.173,
+            12.317,
+            5.429
+          ],
+          "nominal": false,
+          "mutated": true
+        },
+        {
+          "xyz": [
+            60.173,
+            14.317,
+            16.429
+          ],
+          "nominal": false,
+          "mutated": true
+        },
+        {
+          "xyz": [
+            85.173,
+            19.317,
+            4.429
+          ],
+          "nominal": true,
+          "mutated": false
+        },
+        {
+          "xyz": [
+            61.173,
+            11.317,
+            13.429
+          ],
+          "nominal": false,
+          "mutated": true
+        },
+        {
+          "xyz": [
+            61.173,
+            18.317,
+            14.429
+          ],
+          "nominal": true,
+          "mutated": false
+        },
+        {
+          "xyz": [
+            83.173,
+            20.317,
+            3.429
+          ],
+          "nominal": true,
+          "mutated": false
+        },
+        {
+          "xyz": [
+            63.173,
+            18.317,
+            22.429
+          ],
+          "nominal": true,
+          "mutated": false
+        },
+        {
+          "xyz": [
+            91.173,
+            14.317,
+            19.429
+          ],
+          "nominal": false,
+          "mutated": true
+        },
+        {
+          "xyz": [
+            69.173,
+            18.317,
+            16.429
+          ],
+          "nominal": true,
+          "mutated": false
+        },
+        {
+          "xyz": [
+            84.173,
+            21.317,
+            14.429
+          ],
+          "nominal": true,
+          "mutated": false
+        },
+        {
+          "xyz": [
+            71.173,
+            18.317,
+            9.429
+          ],
+          "nominal": true,
+          "mutated": false
+        },
+        {
+          "xyz": [
+            76.173,
+            22.317,
+            18.429
+          ],
+          "nominal": true,
+          "mutated": false
+        }
+      ]
+    }
+  }
+}
