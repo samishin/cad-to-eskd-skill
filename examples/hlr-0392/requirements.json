@@ -1,0 +1,240 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0392",
+  "revision": "01",
+  "profile": "civil_static_crossed_two_prismatic_display_bars_complementary_half_depth_cross_notches_independent_through_holes",
+  "name": "Образец учебный с двумя перекрещёнными планками",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "authorial_educational_geometry_confirmed_for_verification",
+    "scope": "Учебная геометрия; проверяемые номиналы, не выпуск КД."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "joining_method": null,
+    "load": null
+  },
+  "drawing_designation": "СПУРВ.0392 СБ",
+  "geometry": {
+    "P1": {
+      "world_box_xyz": [
+        0,
+        100,
+        25,
+        45,
+        0,
+        12
+      ],
+      "notch_xyz": [
+        40,
+        60,
+        25,
+        45,
+        6,
+        12
+      ],
+      "independent_through_hole_xy": [
+        15,
+        35
+      ],
+      "radius": 3
+    },
+    "P2": {
+      "world_box_xyz": [
+        40,
+        60,
+        0,
+        70,
+        0,
+        12
+      ],
+      "notch_xyz": [
+        40,
+        60,
+        25,
+        45,
+        0,
+        6
+      ],
+      "independent_through_hole_xy": [
+        50,
+        10
+      ],
+      "radius": 4
+    },
+    "nominal_contact": {
+      "horizontal_middle_face_mm2": 400,
+      "P1_notch_two_vertical_faces_mm2": 240,
+      "P2_notch_two_vertical_faces_mm2": 240,
+      "total_mm2": 880,
+      "zero_volume_overlap_expected": true,
+      "nominal_geometry_only": true
+    }
+  },
+  "assembly": {
+    "root": "SPURV_0392_DISPLAY_STATIC",
+    "occurrences": [
+      {
+        "id": "X_BAR",
+        "definition": "P1",
+        "rigid_transform_mm": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            25
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "id": "Y_BAR",
+        "definition": "P2",
+        "rigid_transform_mm": [
+          [
+            0,
+            -1,
+            0,
+            60
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "local_definition_rule": "P1 local x=world x,y=world y-25; P2 local x=world y,y=60-world x; explicitly exact transforms",
+    "pose": "single explicit static placement, no operational fit, retention, joining or movement",
+    "BOM": [
+      {
+        "position": 1,
+        "definition": "P1",
+        "quantity": 1
+      },
+      {
+        "position": 2,
+        "definition": "P2",
+        "quantity": 1
+      }
+    ]
+  },
+  "definitions": {
+    "P1": {
+      "designation": "СПУРВ.0392.001",
+      "name": "Планка продольная учебная",
+      "revision": "01",
+      "format": "А2",
+      "local_box_xyz": [
+        0,
+        100,
+        0,
+        20,
+        0,
+        12
+      ],
+      "local_notch_xyz": [
+        40,
+        60,
+        0,
+        20,
+        6,
+        12
+      ],
+      "local_hole_center_xy": [
+        15,
+        10
+      ]
+    },
+    "P2": {
+      "designation": "СПУРВ.0392.002",
+      "name": "Планка поперечная учебная",
+      "revision": "01",
+      "format": "А2",
+      "local_box_xyz": [
+        0,
+        70,
+        0,
+        20,
+        0,
+        12
+      ],
+      "local_notch_xyz": [
+        25,
+        45,
+        0,
+        20,
+        0,
+        6
+      ],
+      "local_hole_center_xy": [
+        10,
+        10
+      ]
+    }
+  },
+  "documents": {
+    "required_educational": [
+      "assembly STEP/A1 PDF",
+      "P1 STEP/A2 PDF",
+      "P2 STEP/A2 PDF",
+      "separate A4 root specification PDF",
+      "specification.csv",
+      "occurrences.csv",
+      "detail links actual evidence"
+    ],
+    "additional_registry_rows": 0,
+    "format_authority": "A2 only after actual linked detail PDFs produced and verified; no БЧ or production release"
+  },
+  "views": {
+    "top": "actual crossed bars, actual separate circles, central area belongs upper P2, show only real contour and positional leaders",
+    "bottom": "central area belongs bottom P1; distinguish from top",
+    "A-A": "full vertical y35 along X bar and actual middle contact, P1 through circle at x15",
+    "Б-Б": "full vertical x50 along Y bar and actual middle contact, P2 hole at y10",
+    "details": "P1/P2 separate local source geometry and local notch openings; true opposite notch depths, no assembly process inferred"
+  }
+}

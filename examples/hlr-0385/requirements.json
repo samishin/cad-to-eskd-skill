@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0385",
+  "revision": "01",
+  "profile": "civil_plate_two_dissimilar_edge_open_notches_semicircular_and_asymmetric_triangular_independent_blind_triangular_sloped_floor",
+  "name": "Пластина учебная с открытыми вырезами и наклонным дном",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "actual_educational_geometry_only_pending_verification",
+    "scope": "Учебная гражданская форма, без рабочего назначения и выпуска КД; ни технология, ни эксплуатационные свойства не установлены."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "joining_method": null,
+    "load": null
+  },
+  "geometry": {
+    "body_xyz": [
+      0,
+      100,
+      0,
+      70,
+      0,
+      18
+    ],
+    "C_open_semicircle": {
+      "center_xy": [
+        28,
+        0
+      ],
+      "radius": 9,
+      "z": [
+        0,
+        18
+      ],
+      "removed_half": "y>0"
+    },
+    "V_open_triangle": {
+      "vertices_xy": [
+        [
+          100,
+          38
+        ],
+        [
+          100,
+          58
+        ],
+        [
+          84,
+          43
+        ]
+      ],
+      "z": [
+        0,
+        18
+      ]
+    },
+    "P_top_blind_triangle": {
+      "vertices_xy": [
+        [
+          38,
+          32
+        ],
+        [
+          62,
+          32
+        ],
+        [
+          46,
+          52
+        ]
+      ],
+      "top_z": 18,
+      "floor_plane": "z=7+(x-38)*0.25",
+      "true_planar_floor": true
+    }
+  },
+  "views": {
+    "top": "both open notches physically join distinct outside edges; blind triangle independent; actual vertices and radius",
+    "bottom": "actual edge open notches; blind triangle hidden only if needed",
+    "A-A": "full vertical x28 through semicircular center and remaining plate, actual opening",
+    "Б-Б": "full vertical y43 through V apex and actual P cross-section if intersected; no nominal side width inferred from oblique sections",
+    "В-В": "full vertical y36 through P and its true slope; explicit floor z at all source vertices and full outline",
+    "table": "coordinate vertex table relative to geometry origin (not assigned inspection datum); R9 at actual edge notch"
+  },
+  "source_plan_provenance": {
+    "sha256": "5378e69791b9b6dca4cabd782f225f5aba5465c37b44e9614ee2f4655c08fe5b",
+    "revision": "SOURCE-PLAN-01",
+    "no_nominal_changes": true
+  }
+}

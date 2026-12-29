@@ -1,0 +1,28 @@
+LIGHT {'actual_volume': 260628.76110195895, 'actual_8_planar_wall_witnesses': [{'address': 'A_lower', 'area_mm2': 703.4912934784622, 'normal': (-0.09950371902099892, 0.9950371902099892, 0.0), 'vertices': [(0.0, 12.0, 5.0), (0.0, 12.0, 12.0), (100.0, 22.0, 12.0), (100.0, 22.0, 5.0)]}, {'address': 'A_upper', 'area_mm2': 703.4912934784622, 'normal': (0.09950371902099892, -0.9950371902099892, 0.0), 'vertices': [(100.0, 34.0, 5.0), (100.0, 34.0, 12.0), (0.0, 24.0, 12.0), (0.0, 24.0, 5.0)]}, {'address': 'A_z5', 'area_mm2': 1200.0, 'normal': (0.0, 0.0, 1.0), 'vertices': [(0.0, 12.0, 5.0), (100.0, 22.0, 5.0), (100.0, 34.0, 5.0), (0.0, 24.0, 5.0)]}, {'address': 'A_z12', 'area_mm2': 1200.0, 'normal': (-0.0, -0.0, -1.0), 'vertices': [(0.0, 12.0, 12.0), (100.0, 22.0, 12.0), (100.0, 34.0, 12.0), (0.0, 24.0, 12.0)]}, {'address': 'B_lower', 'area_mm2': 566.2649556523871, 'normal': (0.9889363528683269, 0.14834045293004905, 0.0), 'vertices': [(52.5, 70.0, 26.0), (52.5, 70.0, 34.0), (63.0, 0.0, 34.0), (63.0, 0.0, 26.0)]}, {'address': 'B_upper', 'area_mm2': 562.7930347827698, 'normal': (-0.9950371902099892, -0.09950371902099892, 0.0), 'vertices': [(80.0, 0.0, 26.0), (80.0, 0.0, 34.0), (73.0, 70.0, 34.0), (73.0, 70.0, 26.0)]}, {'address': 'B_z26', 'area_mm2': 1312.5000000004734, 'normal': (0.0, 0.0, 1.0), 'vertices': [(63.0, 0.0, 26.0), (80.0, 0.0, 26.0), (73.0, 70.0, 26.0), (52.5, 70.0, 26.0)]}, {'address': 'B_z34', 'area_mm2': 1312.5000000004734, 'normal': (-0.0, -0.0, -1.0), 'vertices': [(63.0, 0.0, 34.0), (80.0, 0.0, 34.0), (73.0, 70.0, 34.0), (52.5, 70.0, 34.0)]}], 'actual_cylindrical_wall_radius_mm': 5, 'actual_blind_floor_z34': True, 'actual_faces': 16, 'actual_void_components': 3, 'actual_probes': 635, 'actual_A_B_min_vertical_separation': 14, 'actual_mouth_areas': [{'axis': 0, 'coord': 0, 'area_mm2': 84.00000000000045, 'actual_corner_vertices': [(0.0, 12.0, 5.0), (0.0, 24.0, 5.0), (0.0, 24.0, 12.0), (0.0, 12.0, 12.0)]}, {'axis': 0, 'coord': 100, 'area_mm2': 84.00000000000045, 'actual_corner_vertices': [(100.0, 34.0, 5.0), (100.0, 22.0, 5.0), (100.0, 22.0, 12.0), (100.0, 34.0, 12.0)]}, {'axis': 1, 'coord': 0, 'area_mm2': 136.0000000000009, 'actual_corner_vertices': [(63.0, 0.0, 26.0), (63.0, 0.0, 34.0), (80.0, 0.0, 34.0), (80.0, 0.0, 26.0)]}, {'axis': 1, 'coord': 70, 'area_mm2': 164.0000000000009, 'actual_corner_vertices': [(52.5, 70.0, 26.0), (73.0, 70.0, 26.0), (73.0, 70.0, 34.0), (52.5, 70.0, 34.0)]}], 'actual_material_sections': {'A': {'loop_areas_mm2': [1700.0, 4100.0], 'actual_material_area_mm2': 5800, 'nested_void_area_mm2': 0}, 'B': {'loop_areas_mm2': [1645.0, 4042.5], 'actual_material_area_mm2': 5687.5, 'nested_void_area_mm2': 0}, 'V': {'loop_areas_mm2': [84.0, 420.0, 1820.0], 'actual_material_area_mm2': 2156, 'nested_void_area_mm2': 84}, 'G': {'loop_areas_mm2': [84.0, 2740.0], 'actual_material_area_mm2': 2656, 'nested_void_area_mm2': 84}}} {'contours': 279, 'raster': 11040, 'cut_marks': 8, 'cut_stroke_mm': 8, 'cut_offset_mm': 2.5, 'hatch_groups': 4}
+REPLAY PASS
+REJECT A_shift ('addressed planar wall corners/area', 'A_lower')
+REJECT A_reverse ('addressed planar wall corners/area', 'A_lower')
+REJECT A_straight ('addressed planar wall corners/area', 'A_lower')
+REJECT A_width 
+REJECT B_reverse ('addressed planar wall corners/area', 'B_lower')
+REJECT B_shift ('addressed planar wall corners/area', 'B_lower')
+REJECT B_parallel ('addressed planar wall corners/area', 'B_lower')
+REJECT B_taper 
+REJECT A_communicate 
+REJECT C_shift 
+REJECT C_depth 
+REJECT C_breakthrough 
+REJECT no_A 
+REJECT no_B 
+REJECT no_C 
+REJECT wrong_B ('actual CAD contour', (620.0, 190.0), (620.0, 330.0))
+REJECT missing_hatch actual hatch clips
+REJECT short_cut cut stroke length8 and outer offset2.5
+REJECT reverse_A 
+REJECT wrong_depth ('vertical dimension', '6')
+REJECT wrong_mouth ('addressed note', 'при Y=70: 52,5 и 73 (прямолинейные стены).')
+REJECT authority_designation 
+REJECT authority_revision 
+REJECT authority_manufacturing_release_allowed 
+REJECT covered_actual_glyph actual selected glyph masked
+PASS 25

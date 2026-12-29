@@ -1,0 +1,28 @@
+CAD PASS {'volume_mm3': 97105.9293694686, 'actual_faces': 23, 'independent_physical_material_void_witnesses': 267, 'actual_cylinder_witnesses': [(5.0, (104.0, 16.0, -1.0), (0.0, 0.0, 1.0), (99.0, 11.0, 0.0, 109.0, 21.0, 8.0)), (4.0, (25.0, 80.0, -1.0), (0.0, 0.0, 1.0), (21.0, 76.0, 0.0, 29.0, 84.0, 8.0)), (7.0, (51.0, 19.0, 26.0), (0.0, 1.0, 0.0), (44.0, 20.0, 19.0, 58.0, 26.0, 33.0))], 'actual_four_material_section_areas_mm2': [1928.0619599743293, 1461.0000000003752, 840.0, 1120.0]}
+LIGHT PASS [{'id': 'A_base', 'expected_hatch': True, 'on_lattice_dark_fraction': 1.0, 'off_lattice_dark_fraction': 0.0, 'samples': 9126}, {'id': 'A_local_top', 'expected_hatch': True, 'on_lattice_dark_fraction': 1.0, 'off_lattice_dark_fraction': 0.02067510548523207, 'samples': 376}, {'id': 'A_local_bottom', 'expected_hatch': True, 'on_lattice_dark_fraction': 1.0, 'off_lattice_dark_fraction': 0.12527964205816555, 'samples': 189}, {'id': 'A_rib_unhatched', 'expected_hatch': False, 'on_lattice_dark_fraction': 0.0, 'off_lattice_dark_fraction': 0.0, 'samples': 4548}, {'id': 'A_cylinder_void', 'expected_hatch': False, 'on_lattice_dark_fraction': 0.0, 'off_lattice_dark_fraction': 0.0, 'samples': 724}, {'id': 'B_base', 'expected_hatch': True, 'on_lattice_dark_fraction': 1.0, 'off_lattice_dark_fraction': 0.0, 'samples': 11064}, {'id': 'B_local_floor', 'expected_hatch': True, 'on_lattice_dark_fraction': 1.0, 'off_lattice_dark_fraction': 0.0, 'samples': 87}, {'id': 'B_rib_unhatched', 'expected_hatch': False, 'on_lattice_dark_fraction': 0.0, 'off_lattice_dark_fraction': 0.0, 'samples': 22700}, {'id': 'B_notch_void', 'expected_hatch': False, 'on_lattice_dark_fraction': 0.0, 'off_lattice_dark_fraction': 0.0, 'samples': 540}, {'id': 'C_lower_material', 'expected_hatch': True, 'on_lattice_dark_fraction': 1.0, 'off_lattice_dark_fraction': 0.0, 'samples': 4694}, {'id': 'C_upper_material', 'expected_hatch': True, 'on_lattice_dark_fraction': 1.0, 'off_lattice_dark_fraction': 0.0, 'samples': 5406}, {'id': 'C_cylinder_void', 'expected_hatch': False, 'on_lattice_dark_fraction': 0.0, 'off_lattice_dark_fraction': 0.0, 'samples': 3909}, {'id': 'D_transverse_material', 'expected_hatch': True, 'on_lattice_dark_fraction': 1.0, 'off_lattice_dark_fraction': 0.0, 'samples': 14274}, {'id': 'D_open_notch_void', 'expected_hatch': False, 'on_lattice_dark_fraction': 0.0, 'off_lattice_dark_fraction': 0.0, 'samples': 3066}, {'id': 'D_rear_A_unhatched', 'expected_hatch': False, 'on_lattice_dark_fraction': 0.0, 'off_lattice_dark_fraction': 0.0, 'samples': 4639}]
+REJECT base_shift ('independent source witness', {'id': 'base_h0', 'xyz': [29.2, 80.0, 0.2], 'material': True})
+REJECT base_radius analytic volume
+REJECT A_shift ('independent source witness', {'id': 'A_opening', 'xyz': [58.2, 20.2, 26.0], 'material': True})
+REJECT B_shift ('independent source witness', {'id': 'B_open', 'xyz': [83.2, 64.8, 8.2], 'material': True})
+REJECT A_thin analytic volume
+REJECT A_radius analytic volume
+REJECT A_blind analytic volume
+REJECT A_hole_shift ('independent source witness', {'id': 'A_opening', 'xyz': [57.8, 20.2, 26.0], 'material': False})
+REJECT B_closed analytic volume
+REJECT B_notch_shift ('independent source witness', {'id': 'B_open', 'xyz': [83.2, 64.8, 28.2], 'material': True})
+REJECT reverse_A ('cut physical', ['HEAD_DIRECTION_OR_SYMMETRY'])
+REJECT wrong_outside ('cut physical', ['CUT_TICK_OFFSET_2_TO_3_MM'])
+REJECT short_tick full cut paper length and outward offset
+REJECT wrong_caption ('addressed label', 'Г-Г', 570, 352)
+REJECT wrong_hole_size ('addressed label', '⌀14', 540.5, 33.5)
+REJECT unhatched_local_A ('addressed hatch/material/void', 'A_local_top', 0.09308510638297872, 0.02067510548523207)
+REJECT full_rib_hatch ('addressed hatch/material/void', 'A_rib_unhatched', 1.0, 0.0)
+REJECT missing_break_A ('actual fixed vector segment', (572, 76), (574.4, 77.2), 0.3)
+REJECT missing_transverse_C ('addressed hatch/material/void', 'C_lower_material', 0.0, 0.0)
+REJECT rear_missing_B ('actual fixed vector segment', (606.0, 209.0), (606.125, 209.0), 0.6)
+REJECT undersize_A1_centers ('A1 centerline nominal .30 physical stroke width', 'A_opening_front', 2745, 0.28000007255209813)
+REJECT mask_cut no overpaint masking
+REJECT mask_local_break no overpaint masking
+REJECT mask_actual_contour no overpaint masking
+REJECT mask_field26 field26 actual ink
+PASS 25

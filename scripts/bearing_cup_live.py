@@ -51,7 +51,7 @@ def dim_label(g,r,k):
     lo,hi=pair(r['deviations'][k]);fit=(k=='seat' and r['seat_fit']=='H7')
     value=('⌀' if k in ('rear','front','small','seat','groove','hole','pcd') else '')+n(nominals(g)[k])+('H7' if fit else '')
     return value,deviation_display(hi,lo,with_fit=fit)
-def draw(path,g,r,mutation=''):
+def draw(path,g,r,mutation='',*,live_terminal=True,live_hidden=False):
     validate(g,r);s=Sheet(path);s.c.setTitle(r['designation']+' - '+NAME);s.rect(20,5,589,415,.6)
     ro,rf,ri,rs,rg,p,h=[g[k] for k in ('rear','front','small','seat','groove','p','h')];a,b,c,d,e=[g[k] for k in ('st','fl','g0','g1','end')]
     dims,groove,detail,hole,pcd=geom_layout(g)
@@ -63,8 +63,13 @@ def draw(path,g,r,mutation=''):
     s.center((CX-2*rf-5,CY),(CX+2*rf+5,CY),anchors=[(CX,CY)])
     s.center((CX,CY-2*rf-5),(CX,CY+2*rf+5),anchors=[(CX,CY)])
     # End view Y=0 along horizontal diameter; arrow direction down, section to right.
-    for xx in (CX-2*rf-8,CX+2*rf+8):
-        s.line((xx-3,CY),(xx+3,CY),.8);s.line((xx,CY-9),(xx,CY),.22);s.arrow(xx,CY,0,-1 if mutation=='cut' else 1);s.text(xx,CY-12,'А',7)
+    if live_terminal:
+        if not live_hidden:
+            from live_cut_third3 import draw_roles
+            draw_roles(s,g,'bearing_cup',mutation)
+    else:
+        for xx in (CX-2*rf-8,CX+2*rf+8):
+            s.line((xx-3,CY),(xx+3,CY),.8);s.line((xx,CY-9),(xx,CY),.22);s.arrow(xx,CY,0,-1 if mutation=='cut' else 1);s.text(xx,CY-12,'А',7)
     s.text(330,17,'А-А',7)
     for i,poly in enumerate(g['section_profile_zr']):
         q=[(X+2*z,Y-2*r0+(1 if mutation=='section' and i==0 and z==c else 0)) for z,r0 in poly]
@@ -102,7 +107,9 @@ def draw(path,g,r,mutation=''):
     for text,yy in notes:s.text(340,yy,text,3.3,False)
     s.text(340,353,'8. Поворот группы не нормирован. Учебный лист. Не для производства.',3.3,False)
     form1(s,designation=r['designation'],name=NAME,material=r['material'],scale='2:1',page_format='А2',revision=r['revision'],auxiliary=True,blank_organization=True,name_size=3.5);s.finish()
-def audit(path,g,r):
+def audit(path,g,r,*,live_terminal=True):
+    from live_cut_third3 import receipt
+    terminal_receipt=receipt(path,None,g,r,'bearing_cup') if live_terminal else None
     limit=validate(g,r);dims,groove,detail,hole,pcd=geom_layout(g)
     with fitz.open(str(path)) as doc:
         page,=doc;assert abs(page.rect.width/U-594)<.02 and abs(page.rect.height/U-420)<.02
@@ -167,7 +174,8 @@ def audit(path,g,r):
         assert density((MX+1,MY-dep+1,MX+w-1,MY-1))<.015 and density((MX-15,MY-26,MX-2,MY-3))>.02,'detail hatch'
         assert density((X+6,Y-2*ro+2,X+2*a-4,Y-2*ri-2))>.02,'section material hatch'
         assert density((X+10,Y-2*ri+3,X+2*a-3,Y-6))<.015,'section bore hatch'
-        for x in (CX-2*rf-8,CX+2*rf+8):arrow((x,CY),0,1)
+        if not live_terminal:
+            for x in (CX-2*rf-8,CX+2*rf+8):arrow((x,CY),0,1)
         for k,spec in dims.items():
             for q,w in spec['lines']:line(q,w)
             a1,b1=spec['tips'];dx,dy=(0,1) if spec['vertical'] else (1,0);arrow(a1,-dx,-dy);arrow(b1,dx,dy)
@@ -223,7 +231,7 @@ def audit(path,g,r):
         angle='4×90° '+deviation_display(pair(r['deviations']['hole_angle'])[1],pair(r['deviations']['hole_angle'])[0])['text']+'°'
         aa=[sp for sp in spans if string(sp)==angle];assert len(aa)==1;visible(aa[0])
         assert sum(string(sp)=='Ra '+r['roughness']['seat'] for sp in spans)==2
-    return {'pdf_sha256':sha(path),'step_sha256':g['step_sha256'],'form1':form,'ideal_limit_check':limit,'section_edges':len(g['section_edges_zr']),'dimensions_checked':13,'roughness_checked':6,'physical_label_heights_mm':heights,'physical_dimension_digit_height_mm':[min(digits),max(digits)],'release_allowed':False}
+    return {**({'live_cut_terminal':terminal_receipt} if live_terminal else {}),'pdf_sha256':sha(path),'step_sha256':g['step_sha256'],'form1':form,'ideal_limit_check':limit,'section_edges':len(g['section_edges_zr']),'dimensions_checked':13,'roughness_checked':6,'physical_label_heights_mm':heights,'physical_dimension_digit_height_mm':[min(digits),max(digits)],'release_allowed':False}
 def generate(step,req,out,lib,cad_python):
     if out.exists() or out.is_symlink() or not out.parent.is_dir():raise ValueError('Нужна новая папка.')
     p=subprocess.run([cad_python,str(Path(__file__).with_name('bearing_cup_live_geometry.py')),str(step),'--freecad-lib',str(lib)],capture_output=True,text=True,timeout=90)

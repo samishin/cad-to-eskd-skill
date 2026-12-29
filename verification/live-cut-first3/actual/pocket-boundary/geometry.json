@@ -1,0 +1,41 @@
+{
+  "requirements": {
+    "step_sha256": "85d16f0681cd45cd12e9a57c5c3ffdc3532f33065048384d4b66ecad602a7ff3",
+    "source": "Авторское учебное задание, рев. 01",
+    "designation": "LIVE.POCKET.BOUNDARY",
+    "material": "Сталь 45 ГОСТ 1050-2013",
+    "tolerances_mm": {
+      "length": 0.2,
+      "width": 0.2,
+      "thickness": 0.1,
+      "pocket_length": 0.1,
+      "pocket_width": 0.1,
+      "offset_x": 0.1,
+      "offset_y": 0.1,
+      "depth": 0.1,
+      "plan_radius": 0.2,
+      "floor_radius": 0.1
+    },
+    "roughness_um": {
+      "floor_ra": 1.6,
+      "wall_ra": 3.2
+    }
+  },
+  "dimensions_mm": {
+    "length": 140.0,
+    "width": 90.0,
+    "thickness": 20.0,
+    "pocket_length": 65.0,
+    "pocket_width": 42.0,
+    "offset_x": 24.0,
+    "offset_y": 20.0,
+    "depth": 11.0,
+    "plan_radius": 4.0,
+    "floor_radius": 0.5
+  },
+  "boolean_gap_mm3": [
+    0.0,
+    0.0
+  ],
+  "release_allowed": false
+}

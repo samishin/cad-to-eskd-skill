@@ -57,6 +57,11 @@ for profile,meta in SIXTH_WAVE_PROFILES.items():
     if profile in PROFILE_CATEGORIES or meta["category"] not in CATEGORIES:raise ValueError("duplicate or unknown sixth wave classification")
     PROFILE_CATEGORIES[profile]=meta["category"]
 
+from seventh_wave_routes import PROFILES as SEVENTH_WAVE_PROFILES
+for profile,meta in SEVENTH_WAVE_PROFILES.items():
+    if profile in PROFILE_CATEGORIES or meta['category'] not in CATEGORIES:raise ValueError('duplicate or unknown seventh wave classification')
+    PROFILE_CATEGORIES[profile]=meta['category']
+
 def coverage(manifest,report=None):
     if sum(t for t,_ in CATEGORIES.values())!=manifest['target']:raise ValueError('target mismatch')
     rows=manifest['sheets']

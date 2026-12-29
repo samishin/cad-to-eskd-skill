@@ -24,7 +24,9 @@ from fifth_wave_routes import ACTIVE_PROFILES as FIFTH_WAVE_PROFILES
 KNOWN_PROFILES.update(FIFTH_WAVE_PROFILES)
 from sixth_wave_routes import PROFILES as SIXTH_WAVE_PROFILES
 KNOWN_PROFILES.update(SIXTH_WAVE_PROFILES)
-FIXED_WAVE_PROFILES={**NEW_WAVE_PROFILES,**THIRD_WAVE_PROFILES,**FOURTH_WAVE_PROFILES,**FIFTH_WAVE_PROFILES,**SIXTH_WAVE_PROFILES}
+from seventh_wave_routes import PROFILES as SEVENTH_WAVE_PROFILES
+KNOWN_PROFILES.update(SEVENTH_WAVE_PROFILES)
+FIXED_WAVE_PROFILES={**NEW_WAVE_PROFILES,**THIRD_WAVE_PROFILES,**FOURTH_WAVE_PROFILES,**FIFTH_WAVE_PROFILES,**SIXTH_WAVE_PROFILES,**SEVENTH_WAVE_PROFILES}
 COUNT_KEYS={'objects','ocr_spans','ocr_eligible','ocr_overlapping','structured_ocr_groups','arrows','yolo_rows'}
 EXTRA_COUNTS={'raw_arrow_emissions','coincident_arrow_overprints'}
 ROW_KEYS={'id','profile','step','pdf','requirements','cad_sha256','pdf_sha256','requirements_sha256','status'}
@@ -130,6 +132,10 @@ def registry_snapshot(root,registry):
                     require(name.startswith('verification/fifth-wave-author-source/'+fixed['sid']+'/') and digest(inside(root,name))==h,f'{sid}: exact external author verification differs: {name}')
             if r['profile'] in SIXTH_WAVE_PROFILES:
                 from sixth_wave_inventory_guard import validate_leaf,validate_external
+                require(fixed['status']=='AUTHOR_FINAL_STAGED_NOT_COMMON_CHECKED',f'{sid}: pending exact author correction or unsupported status')
+                validate_leaf(root,pdf.parent,fixed);validate_external(root,fixed)
+            if r['profile'] in SEVENTH_WAVE_PROFILES:
+                from seventh_wave_inventory_guard import validate_leaf,validate_external
                 require(fixed['status']=='AUTHOR_FINAL_STAGED_NOT_COMMON_CHECKED',f'{sid}: pending exact author correction or unsupported status')
                 validate_leaf(root,pdf.parent,fixed);validate_external(root,fixed)
         allowed_links=linked_profiles.get(r['profile'],set())
@@ -441,6 +447,14 @@ def spec_screen_status(path,s):
                 }
                 require(fixed['sid'] in allowed and set(fixed['linked_sha256'])==allowed[fixed['sid']]==set(links),f'{i}: unsupported sixth-wave specification topology')
                 require(detail['profile_requirements'].get('designation')==i,f'{i}: sixth-wave document authority mismatch')
+                exact_document_designations[(i,'specification.pdf')]=i
+        if s['rows'][i]['profile'] in SEVENTH_WAVE_PROFILES:
+            fixed=SEVENTH_WAVE_PROFILES[s['rows'][i]['profile']]
+            require(i=='СПУРВ.'+fixed['sid'],f'{i}: exact seventh-wave identity mismatch')
+            if fixed['linked_sha256']:
+                allowed={'0375':{'specification.pdf','specification.csv','occurrences.csv'},'0377':{'P1.step','P2.step','P1.pdf','P2.pdf','specification.pdf','specification.csv','occurrences.csv','detail-links.json'},'0382':{'P1.step','P2.step','P1.pdf','P2.pdf','specification.pdf','specification.csv','occurrences.csv'},'0387':{'P1.step','P2.step','P1.pdf','P2.pdf','specification.pdf','specification.csv','occurrences.csv','detail-links.json'},'0392':{'P1.step','P2.step','P1.pdf','P2.pdf','specification.pdf','specification.csv','occurrences.csv'}}
+                require(fixed['sid'] in allowed and set(fixed['linked_sha256'])==allowed[fixed['sid']]==set(links),f'{i}: unsupported seventh-wave specification topology')
+                require(detail['profile_requirements'].get('designation')==i,f'{i}: seventh-wave document authority mismatch')
                 exact_document_designations[(i,'specification.pdf')]=i
         for name,h in nom.items():expected[(i,name)]=(str(Path(s['rows'][i]['pdf']).with_name(name)),h)
     seen=set()

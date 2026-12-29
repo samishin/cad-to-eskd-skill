@@ -71,7 +71,7 @@ def layout(g,r):
     tips=((X-2*R-9,Y),(X+2*R+9,Y))
     ra=((X+2*b,Z+10),(X+12,49))
     return circles,dims,leads,tips,ra
-def draw(path,g,r,mutation=''):
+def draw(path,g,r,mutation='',live_terminal=True,live_hidden=False):
     validate(g,r);s=Sheet(path);s.c.setTitle(r['designation']+' - '+NAME);s.rect(20,5,589,415,.6)
     R=g['outer_diameter_mm']/2;t=g['thickness_mm'];B=Z+2*t;b=g['bore_diameter_mm']/2;p=g['pin_radius_mm'];circles,dims,leads,cuts,ra=layout(g,r)
     for k,xy,rr in circles:
@@ -86,7 +86,11 @@ def draw(path,g,r,mutation=''):
         if center:s.line((X,Y),center,.22)
         leader(leads['G2'][0] if mutation=='group' and k=='G1' else tip,bend,end,at,label)
     for xx,yy in cuts:
-        s.line((xx-3,yy),(xx+3,yy),.8);s.line((xx,yy+9),(xx,yy),.22);s.arrow(xx,yy,0,1 if mutation=='reverse_cut' else -1);s.text(xx,yy+16,'А',7)
+        if live_terminal:
+            if not live_hidden:
+                from live_cut_terminal import role_draw
+                role_draw(s,(xx,yy),-1 if xx<X else 1,.8,size=7,label_dy=23.,mutation='wrong_role' if mutation=='reverse_cut' else mutation if mutation in ('short','wrong_offset','wrong_plane','wrong_role') else None)
+        else:s.line((xx-3,yy),(xx+3,yy),.8);s.line((xx,yy+9),(xx,yy),.22);s.arrow(xx,yy,0,1 if mutation=='reverse_cut' else -1);s.text(xx,yy+16,'А',7)
     s.text(X,43,'А-А',7)
     for i,(lo,hi) in enumerate(g['section_intervals_x']):
         poly=[(X+2*lo,Z),(X+2*hi-(1 if mutation=='section' and i==1 else 0),Z),(X+2*hi,B),(X+2*lo,B)]
@@ -117,7 +121,9 @@ def draw(path,g,r,mutation=''):
             (204,'О — ось расточки. У — луч отсчёта.'),(215,'«+» против часовой стрелки на виде сверху.'),(226,'Допуск угла — каждого центра от номинала.'),(237,'* Размеры для справок.'),(310,'1. Прочие поверхности: Ra '+r['roughness']['general']+'.'),(321,'2. Заусенцы удалить.'),(332,'3. Учебный лист. Не для производства.')]
     for y,text in notes:s.text(343 if y<300 else 408,y,text,3.3,False)
     form1(s,designation=r['designation'],name=NAME,material=r['material'],scale='2:1',page_format='А2',revision=r['revision'],auxiliary=True,blank_organization=True,name_size=3.5);s.finish()
-def audit(path,g,r):
+def audit(path,g,r,*,live_terminal=True):
+    from live_cut_second3 import receipt
+    terminal_receipt=receipt(path,None,g,r,'polar_flange') if live_terminal else None
     limit=validate(g,r);circles,dims,leads,cuts,ra=layout(g,r);R=g['outer_diameter_mm']/2;B=Z+2*g['thickness_mm'];b=g['bore_diameter_mm']/2
     with fitz.open(str(path)) as doc:
         page,=doc;assert abs(page.rect.width/U-594)<.02 and abs(page.rect.height/U-420)<.02
@@ -171,7 +177,8 @@ def audit(path,g,r):
             if center:prove_primitive_line(page,(X,Y),center)
             dx,dy=tip[0]-bend[0],tip[1]-bend[1];m=math.hypot(dx,dy);arrow(tip,dx/m,dy/m)
             expect(label,(at[0]-5,at[1]-6,at[0]+5,at[1]+3))
-        for t in cuts:arrow(t,0,-1);expect('А',(t[0]-7,t[1]+7,t[0]+7,t[1]+20))
+        if not live_terminal:
+            for t in cuts:arrow(t,0,-1);expect('А',(t[0]-7,t[1]+7,t[0]+7,t[1]+20))
         expect('А-А',(X-15,33,X+15,47))
         # Actual material section compared to STEP intersection endpoints, including three distinct strips.
         ex={key((X+2*a[0],Z+2*(g['thickness_mm']-a[1])),(X+2*c[0],Z+2*(g['thickness_mm']-c[1]))) for a,c in g['section_edges_xz']}
@@ -214,7 +221,7 @@ def audit(path,g,r):
             assert all(ink(x+rr*math.cos(math.radians(a)),y+rr*math.sin(math.radians(a))) for a in range(0,360,10)),'masked circular contour'
         for a,b in ex:
             assert all(ink(a[0]+t*(b[0]-a[0]),a[1]+t*(b[1]-a[1])) for t in (.15,.45,.75)),'masked section edge'
-    return {'pdf_sha256':sha(path),'step_sha256':g['step_sha256'],'form1':form,'ideal_limit_check':limit,'groups_checked':2,'centers_checked':sum(q['count'] for q in g['groups'].values()),'section_edges':12,'dimensions_checked':11,'roughness_checked':5,'physical_image_label_heights_mm':label_heights,'physical_dimension_digit_height_range_mm':[min(digits),max(digits)],'release_allowed':False}
+    return {**({'live_cut_terminal':terminal_receipt} if live_terminal else {}),'pdf_sha256':sha(path),'step_sha256':g['step_sha256'],'form1':form,'ideal_limit_check':limit,'groups_checked':2,'centers_checked':sum(q['count'] for q in g['groups'].values()),'section_edges':12,'dimensions_checked':11,'roughness_checked':5,'physical_image_label_heights_mm':label_heights,'physical_dimension_digit_height_range_mm':[min(digits),max(digits)],'release_allowed':False}
 def generate(step,req,out,lib,cad_python):
     if out.exists() or out.is_symlink() or not out.parent.is_dir():raise ValueError('Нужна новая папка.')
     p=subprocess.run([cad_python,str(Path(__file__).with_name('polar_flange_live_geometry.py')),str(step),'--freecad-lib',str(lib)],capture_output=True,text=True,timeout=90)
@@ -222,7 +229,7 @@ def generate(step,req,out,lib,cad_python):
     g=json.loads(p.stdout);r=jsonread(req);validate(g,r)
     with tempfile.TemporaryDirectory(dir=out.parent) as temp:
         t=Path(temp)/'result';t.mkdir();pdf=t/'drawing.pdf';draw(pdf,g,r);a=audit(pdf,g,r);a['requirements_sha256']=sha(req)
-        write(t/'geometry.json',g);write(t/'acceptance.json',a);publish_directory(t,out)
+        write(t/'geometry.json',{**g,'requirements':r});write(t/'acceptance.json',a);publish_directory(t,out)
     return a
 if __name__=='__main__':
     a=argparse.ArgumentParser();a.add_argument('step',type=Path);a.add_argument('requirements',type=Path);a.add_argument('out',type=Path);a.add_argument('--freecad-lib',type=Path,required=True);a.add_argument('--cad-python',required=True);p=a.parse_args()

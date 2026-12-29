@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "geometry": {
+    "actual_volume": 71660.53120606959,
+    "actual_quadratic_edges": [
+      [
+        "lower",
+        8.0
+      ],
+      [
+        "upper",
+        8.0
+      ],
+      [
+        "lower",
+        0.0
+      ],
+      [
+        "upper",
+        0.0
+      ]
+    ],
+    "actual_analytic_edges": [
+      [
+        "ellipse",
+        8.0
+      ],
+      [
+        "circle",
+        8.0
+      ],
+      [
+        "ellipse",
+        0.0
+      ],
+      [
+        "circle",
+        0.0
+      ]
+    ],
+    "actual_faces": 14,
+    "actual_top_closed_holes": 3,
+    "actual_void_components": 4,
+    "actual_probes": 542,
+    "actual_A_hatch_area": 640.0,
+    "actual_B_hatch_area": 563.3161507461933,
+    "source_semantic_review_required": false,
+    "notch_boundary": "x0..10 existing y40 face, not interior cut; witness y39.9 void/y40.1 material"
+  },
+  "pdf": {
+    "contours": 1371,
+    "raster": 6607,
+    "cut_marks": 4,
+    "cut_stroke_mm": 8,
+    "cut_offset_mm": 2.5,
+    "hatch_groups": 2
+  },
+  "negative_count": 27,
+  "negatives": [
+    "notch_shift",
+    "notch_closed",
+    "lens_mirror",
+    "lens_shift",
+    "lens_facet",
+    "ellipse_sign",
+    "ellipse_axes",
+    "circle_shift",
+    "circle_radius",
+    "thickness",
+    "no_L",
+    "no_E",
+    "no_R",
+    "no_N",
+    "wrong_B",
+    "hatch_N",
+    "missing_hatch",
+    "short_cut",
+    "reverse_A",
+    "no_axes",
+    "wrong_thickness",
+    "wrong_E_angle",
+    "omit_N_boundary",
+    "authority_designation",
+    "authority_revision",
+    "authority_manufacturing_release_allowed",
+    "covered_actual_glyph"
+  ],
+  "exact_pdf_replay": true,
+  "fresh_normalized_STEP_exact": true,
+  "source_semantic_review_required": false,
+  "manufacturing_release_allowed": false
+}

@@ -26,7 +26,7 @@ def annotations(g):
     a["back_ra"]="Ra "+fmt(r["back_ra"])
     return a
 
-def drawing(out,g,*,label_factor=1):
+def drawing(out,g,*,label_factor=1,live_terminal=False,live_hidden=False,terminal_mutation=None):
     s=Sheet(out,420,297); a=annotations(g); w={}
     d=g["diameters"]; ro,rh,rb,rr,rp=(d[k]/2 for k in ("outer","hub","bore","holes","pcd"))
     face=BACK-g["total"]; shoulder=BACK-g["plate"]
@@ -35,7 +35,8 @@ def drawing(out,g,*,label_factor=1):
         s.text(x,y,value,size)
         w[key]={"text":value,"box":[x-max(12,len(value)*1.25),y-4.1,x+max(12,len(value)*1.25),y+1.5]}
     def dash(on):s.c.setDash([5*PT_PER_MM,1.3*PT_PER_MM,1.1*PT_PER_MM,1.3*PT_PER_MM] if on else [])
-    def circle(x,y,r,width=.45):
+    def circle(x,y,r,width=None):
+        if width is None:width=.5 if live_terminal else .45
         s.c.setLineWidth(width*PT_PER_MM)
         s.c.circle(*s.p(x,y),r*PT_PER_MM,stroke=1,fill=0)
     def leader(tip,elbow,end,arrow=True):
@@ -71,10 +72,15 @@ def drawing(out,g,*,label_factor=1):
     dash(False)
     for x,y in g["hole_centers"]:
         circle(CX+x,CY-y,rr)
-    for x in (CX-ro-8,CX+ro+8):
-        s.line((x-3,CY),(x+3,CY),.65)
-        s.line((x,CY+8),(x,CY),.42);s.arrow(x,CY,0,-1)
-        s.text(x,CY+15,"А",6.9*label_factor)
+    for side,x in zip((-1,1),(CX-ro-8,CX+ro+8)):
+        if live_terminal:
+            if not live_hidden:
+                from live_cut_terminal import role_draw
+                role_draw(s,(x,CY),side,.65,size=6.9*label_factor,mutation=terminal_mutation if side<0 else None)
+        else:
+            s.line((x-3,CY),(x+3,CY),.65)
+            s.line((x,CY+8),(x,CY),.42);s.arrow(x,CY,0,-1)
+            s.text(x,CY+15,"А",6.9*label_factor)
     p=(CX+rp/sqrt(2),CY-rp/sqrt(2))
     if len(g["hole_centers"])==8:
         # На 45° находится центр отверстия. Указываем свободную дугу между отверстиями.
@@ -122,7 +128,7 @@ def drawing(out,g,*,label_factor=1):
     s.finish()
     return w, (p,q,rb_tip,end_tip)
 
-def check(pdf,g,meta):
+def check(pdf,g,meta,*,live_terminal=False):
     import fitz
     zones,tips=meta
     pages=pdf_words(pdf)
@@ -152,7 +158,7 @@ def check(pdf,g,meta):
                            revision=None,blank_organization=True)
         ro=g["diameters"]["outer"]/2
         label_height=check_labels(page,(SX-20,62,SX+20,70),
-            [("А",(CX-ro-13,CY+7,CX-ro-3,CY+17)),("А",(CX+ro+3,CY+7,CX+ro+13,CY+17)),
+            [("А",(CX-ro-13,CY+(12 if live_terminal else 7),CX-ro-3,CY+(25 if live_terminal else 17))),("А",(CX+ro+3,CY+(12 if live_terminal else 7),CX+ro+13,CY+(25 if live_terminal else 17))),
              ("А",(SX-15,44,SX,54)),("А",(SX,44,SX+15,54))])
         circles=[]
         for path in paths:
@@ -215,8 +221,12 @@ def check(pdf,g,meta):
         if raster.ratio((x-w,y0,x+w,y1))>.012:raise ValueError("Отверстие разреза заштриховано.")
     if any(raster.ratio((x-2,y0,x+2,y1))<.025 for x in (SX-stripe,SX+stripe)):
         raise ValueError("В разрезе не видна штриховка материала.")
-    return {"annotations_checked":len(zones),"circles_checked":len(expected),"leader_tips_checked":len(tips),
+    result={"annotations_checked":len(zones),"circles_checked":len(expected),"leader_tips_checked":len(tips),
             "section_checks":5,"label_height":label_height,"form1":stamp,"derived_axial":{"hub_projection":hub_projection},"pdf_sha256":sha(pdf),"release_allowed":False}
+    if live_terminal:
+        from live_cut_terminal import receipt
+        result['live_cut_terminal']=receipt(pdf,g,'flange',drawing)
+    return result
 
 if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)

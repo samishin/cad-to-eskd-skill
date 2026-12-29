@@ -1,0 +1,160 @@
+{
+  "status": "PASS",
+  "geometry": {
+    "actual_volume": 65007.698689804485,
+    "actual_true_cylinders": [
+      {
+        "address": "T",
+        "radius": 10,
+        "axis": 2,
+        "center": [
+          18,
+          18
+        ],
+        "area": 753.9822368497934,
+        "extent": [
+          20,
+          34
+        ]
+      },
+      {
+        "address": "S",
+        "radius": 7,
+        "axis": 0,
+        "center": [
+          35,
+          10
+        ],
+        "area": 439.82297127469394,
+        "extent": [
+          60,
+          72.1
+        ]
+      },
+      {
+        "address": "B",
+        "radius": 4,
+        "axis": 2,
+        "center": [
+          45,
+          15
+        ],
+        "area": 150.79644737232002,
+        "extent": [
+          0,
+          6
+        ]
+      }
+    ],
+    "actual_oblique_end_ellipses": [
+      {
+        "address": "T",
+        "normal": [
+          -0.19611613513818402,
+          0,
+          0.9805806756909201
+        ],
+        "center": [
+          18,
+          18,
+          32
+        ],
+        "actual_minor_radius": 10.0,
+        "actual_major_radius": 10.198039027186,
+        "actual_area": 320.3808448882954
+      },
+      {
+        "address": "S",
+        "normal": [
+          0.9578262852211513,
+          -0.2873478855663454,
+          0
+        ],
+        "center": [
+          70,
+          35,
+          10
+        ],
+        "actual_minor_radius": 7.0,
+        "actual_major_radius": 7.308214556237,
+        "actual_area": 160.71603212512503
+      }
+    ],
+    "actual_end_ellipse_station_evaluations": 80,
+    "actual_blind_floor_z6": true,
+    "actual_faces": 12,
+    "actual_integral_boss_count": 2,
+    "actual_probes": 1540,
+    "actual_material_sections": {
+      "A": {
+        "loop_areas_mm2": [
+          1408.2509842673433
+        ],
+        "independent_exact_area": 1408.250984267225
+      },
+      "B": {
+        "loop_areas_mm2": [
+          3139.999999999959
+        ],
+        "independent_exact_area": 3140
+      },
+      "V": {
+        "loop_areas_mm2": [
+          1380.9454083401624
+        ],
+        "independent_exact_area": 1380.945408340067
+      }
+    }
+  },
+  "pdf": {
+    "contours": 1019,
+    "raster": 7930,
+    "cut_marks": 6,
+    "cut_stroke_mm": 8,
+    "cut_offset_mm": 2.5,
+    "hatch_groups": 3,
+    "actual_projected_circle_radius_errors_mm": {
+      "T": 0.005590146769410609,
+      "R": 0.004129900387718877,
+      "D": 0.00228853530471973
+    }
+  },
+  "negative_count": 31,
+  "negatives": [
+    "T_reverse",
+    "T_flat",
+    "T_height",
+    "T_radius",
+    "T_shift",
+    "S_reverse",
+    "S_flat",
+    "S_height",
+    "S_radius",
+    "S_shift",
+    "B_shift",
+    "B_depth",
+    "B_through",
+    "B_radius",
+    "no_T",
+    "no_S",
+    "no_B",
+    "wrong_B",
+    "wrong_bottom",
+    "missing_hatch",
+    "short_cut",
+    "reverse_A",
+    "wrong_depth",
+    "wrong_T",
+    "missing_axes",
+    "faceted_projection",
+    "crowded_label_A",
+    "authority_designation",
+    "authority_revision",
+    "authority_manufacturing_release_allowed",
+    "covered_actual_glyph"
+  ],
+  "exact_pdf_replay": true,
+  "fresh_normalized_STEP_exact": true,
+  "source_semantic_review_required": false,
+  "manufacturing_release_allowed": false
+}

@@ -1,0 +1,3 @@
+# Fixed reference only — СПУРВ.0375
+profile: civil_static_display_three_definitions_two_orthogonal_inclined_integral_pads_asymmetric_stepped_prism_and_eccentric_bored_cylinder_true_oblique_bottom_contacts
+Exact fixed original civilian educational static three-definition assembly with two genuinely nonparallel planar nominal contacts. Actual XCAF identity, real inclined contact geometry including the eccentric-bored cylinder's true elliptical lower boundary, a transverse cut and an axial cut, separate A4 specification and exact occurrence CSV. No linked part drawings issued; format cells blank, not БЧ. Not an automatic generator for new STEP. Unknown material/tolerances/roughness/functional intent; no holding/load/process or manufacturing release.

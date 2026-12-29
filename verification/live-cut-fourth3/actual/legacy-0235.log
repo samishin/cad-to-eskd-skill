@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "exact_pdf_repeat": true,
+  "step_sha256": "931ad1b11dd1b9a888a05d49ffc1874de7f3304e0492695857a1ee432e45b139",
+  "pdf_sha256": "6e33ab3048307f14843f88161852ed98ba72fc413680be5aeb9855a76f900c87",
+  "check_pdf": {
+    "form1_checked": true,
+    "vector_raster_samples": [
+      2974,
+      3308,
+      2942,
+      964
+    ],
+    "addressed_dimensions": 24,
+    "hatch_required_probes": 23,
+    "hatch_forbidden_probes": 10,
+    "addressed_roughness": 2,
+    "cut_trace_addresses": 4,
+    "paper_spacing": [
+      {
+        "id": "overall-to-132",
+        "against": "dimension",
+        "centerline_gap_mm": 13,
+        "minimum_mm": 7.0,
+        "both_visible": true,
+        "state": "selected_pair_ok"
+      },
+      {
+        "id": "132-to-88",
+        "against": "dimension",
+        "centerline_gap_mm": 13,
+        "minimum_mm": 7.0,
+        "both_visible": true,
+        "state": "selected_pair_ok"
+      },
+      {
+        "id": "88-to-52",
+        "against": "dimension",
+        "centerline_gap_mm": 13,
+        "minimum_mm": 7.0,
+        "both_visible": true,
+        "state": "selected_pair_ok"
+      },
+      {
+        "id": "52-to-28",
+        "against": "dimension",
+        "centerline_gap_mm": 13,
+        "minimum_mm": 7.0,
+        "both_visible": true,
+        "state": "selected_pair_ok"
+      },
+      {
+        "id": "outer-groove-starts",
+        "against": "dimension",
+        "centerline_gap_mm": 13,
+        "minimum_mm": 7.0,
+        "both_visible": true,
+        "state": "selected_pair_ok"
+      }
+    ],
+    "manufacturing_release_allowed": false
+  },
+  "scope": "selected static positive actual STEP/PDF/replay (historical full static negatives already at frozen338; not repeated here)",
+  "manufacturing_release_allowed": false
+}

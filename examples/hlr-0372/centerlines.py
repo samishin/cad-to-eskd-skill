@@ -91,7 +91,15 @@ def draw_center(sheet,a,b,*,anchors=(),solid=False,width=.2,break_boxes=()):
         for p,q in (center_segments_with_breaks(a,b,anchors=anchors,solid=solid,width=width,break_boxes=break_boxes) if break_boxes else center_segments(a,b,anchors=anchors,solid=solid)):sheet.line(p,q,width)
     finally:sheet.c.restoreState()
 
-def check_cross(page,xy,*,solid=False,radius=2.0):
+# Only used by the explicitly selected A1 paper-centreline contract below.
+# PDF points are serialized via finite decimal and float conversion; this
+# 1e-6 mm numerical equality band is NOT a paper-print tolerance.
+A1_CENTERLINE_WIDTH_MM=.30
+PDF_WIDTH_DECODE_EPS_MM=1e-6
+def is_nominal_a1_centerline_width(w):
+    return isfinite(w) and abs(w-A1_CENTERLINE_WIDTH_MM)<=PDF_WIDTH_DECODE_EPS_MM
+
+def check_cross(page,xy,*,solid=False,radius=2.0,a1_paper_nominal=False):
     """Fixed-address PDF check. A long solid segment must straddle the centre
     on each axis. Small-circle mode additionally requires an unbroken
     cross in the requested radius. Not automatic line-role recognition."""
@@ -101,7 +109,7 @@ def check_cross(page,xy,*,solid=False,radius=2.0):
         intervals=[]
         for d in page.get_drawings():
             w=(d.get('width') or 0)/U
-            if not .18<=w<=.30 or d.get('dashes') not in ('[] 0',None):continue
+            if not (is_nominal_a1_centerline_width(w) if a1_paper_nominal else .18<=w<=.30) or d.get('dashes') not in ('[] 0',None):continue
             for obj in d['items']:
                 if obj[0]!='l':continue
                 a,b=[(v.x/U,v.y/U) for v in obj[1:]]

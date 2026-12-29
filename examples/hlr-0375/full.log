@@ -1,0 +1,51 @@
+CAD PASS 780 {'A': {'P1_BASE': [1320.000000000211], 'P2_STEPPED_PRISM': [405.50000000010095, 19.614259971142133]}, 'B': {'P1_BASE': [880.0], 'P3_OBLIQUE_CYLINDER': [77.01616809015616, 82.68283475682347]}}
+ASSEMBLY PDF PASS {'actual_CAD_contour_segments': 1331, 'actual_dense_raster_witnesses': 9913, 'actual_component_hatch_groups': 4, 'actual_cut_marks': 4, 'actual_directed_arrows': 10, 'cut_mark_length_mm': 8, 'cut_mark_tip_from_outer_end_mm': 2.5, 'cut_mark_minimum_clearance_mm': 10.5, 'actual_table_cells': 16, 'selected_label_digit_font_ratio': 2, 'actual_center_crosses': 5, 'actual_axial_bore_axis': 1, 'actual_text_masks': 11}
+SPEC PASS 15
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/cadquery/utils.py:82: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+REJECT P_pad_slope
+REJECT Q_pad_slope
+REJECT P2_flat_bottom
+REJECT P2_top
+REJECT no_P2_bore
+REJECT P2_bore_radius
+REJECT P2_bore_x
+REJECT P3_flat_bottom
+REJECT no_P3_bore
+REJECT P3_bore_x
+REJECT P2_shift
+REJECT P3_shift
+REJECT P3_gap
+REJECT P3_rotate
+REJECT swapped_ids
+REJECT missing_P3
+REJECT duplicate_P2
+REJECT wrong_B_plane
+REJECT missing_hatch
+REJECT same_hatch
+REJECT section_only
+REJECT wrong_label
+REJECT short_cut
+REJECT reverse_A
+REJECT wrong_position
+REJECT wrong_length
+REJECT wrong_table
+REJECT fake_release
+REJECT missing_axes
+REJECT old_position3
+REJECT spec_wrong_quantity
+REJECT spec_wrong_detail_format
+REJECT spec_wrong_document
+REJECT spec_fake_release
+REJECT spec_fake_fastener
+REJECT spec_form2_wrong_designation
+REJECT mutated_specification.csv
+REJECT mutated_occurrences.csv
+REJECT authority_designation
+REJECT authority_revision
+REJECT authority_manufacturing_release_allowed
+REJECT masked_actual_A_arrow
+REJECT masked_spec_P3_identity
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/cadquery/utils.py:82: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+PASS 43

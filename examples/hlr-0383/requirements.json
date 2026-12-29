@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0383",
+  "revision": "01",
+  "profile": "civil_flat_display_plate_two_opposite_tapered_through_openings_rotated_square_frustum_and_circular_cone_independent_blind_rounded_rectangle",
+  "name": "Пластина учебная с пирамидальным и коническим проёмами",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "actual_educational_geometry_only_pending_verification",
+    "scope": "Учебная гражданская форма, без рабочего назначения и выпуска КД; ни технология, ни эксплуатационные свойства не установлены."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "joining_method": null,
+    "load": null
+  },
+  "geometry": {
+    "body_xyz": [
+      0,
+      100,
+      0,
+      60,
+      0,
+      16
+    ],
+    "P_square_through_frustum": {
+      "center_xy": [
+        25,
+        25
+      ],
+      "azimuth_deg": 30,
+      "z": [
+        0,
+        16
+      ],
+      "side_function": "12+8*z/16",
+      "bottom_side": 12,
+      "top_side": 20,
+      "true_four_planar_walls": true
+    },
+    "Q_circular_through_frustum": {
+      "center_xy": [
+        70,
+        25
+      ],
+      "z": [
+        0,
+        16
+      ],
+      "radius_function": "10-4*z/16",
+      "bottom_radius": 10,
+      "top_radius": 6,
+      "true_cone": true
+    },
+    "C_top_blind_rounded_rectangle": {
+      "footprint_xy": [
+        45,
+        65,
+        43,
+        53
+      ],
+      "corner_radius": 3,
+      "z": [
+        10,
+        16
+      ],
+      "flat_floor_z": 10
+    }
+  },
+  "views": {
+    "main": "top perpendicular to plate, P physically rotated square mouth, Q smaller circle, C blind rounded rectangle",
+    "bottom": "actual independent opposite mouths larger/smaller; C hidden underside, not a third through opening",
+    "side": "orthogonal thickness and correct hidden lines as needed",
+    "A-A": "full vertical section through P center along local square side axis (cos30,sin30), true square frustum width in this section and source angle",
+    "Б-Б": "full vertical cut y25 through Q true cone and actual oblique P section if intersected; do not use P oblique cross-width as side width",
+    "В-В": "full vertical section x55 through C actual floor and radius/end geometry; actual visible rear contours",
+    "table": "separate mouth widths at z0,16 for P; Q diameters same z stations; coordinate centers, P orientation30°; C floor/depth/R3 footprint, no fabricated wall angle/fit"
+  },
+  "source_plan_provenance": {
+    "sha256": "3e495ce299ebf938b5ecad135388e0d8f0fbf4dc09a13b324d02cc85601fee00",
+    "revision": "SOURCE-PLAN-01",
+    "no_nominal_changes": true
+  }
+}

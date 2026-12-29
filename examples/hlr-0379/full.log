@@ -1,0 +1,30 @@
+LIGHT {'actual_volume': 71660.53120606959, 'actual_quadratic_edges': [('lower', 8.0), ('upper', 8.0), ('lower', 0.0), ('upper', 0.0)], 'actual_analytic_edges': [('ellipse', 8.0), ('circle', 8.0), ('ellipse', 0.0), ('circle', 0.0)], 'actual_faces': 14, 'actual_top_closed_holes': 3, 'actual_void_components': 4, 'actual_probes': 542, 'actual_A_hatch_area': 640.0, 'actual_B_hatch_area': 563.3161507461933, 'source_semantic_review_required': False, 'notch_boundary': 'x0..10 existing y40 face, not interior cut; witness y39.9 void/y40.1 material'} {'contours': 1371, 'raster': 6607, 'cut_marks': 4, 'cut_stroke_mm': 8, 'cut_offset_mm': 2.5, 'hatch_groups': 2}
+REPLAY PASS
+REJECT notch_shift ('source probe', {'xyz': [5.173, 40.317, 5.429], 'material': True})
+REJECT notch_closed three closed loops, outer notch only
+REJECT lens_mirror 
+REJECT lens_shift 
+REJECT lens_facet 
+REJECT ellipse_sign 
+REJECT ellipse_axes 
+REJECT circle_shift 
+REJECT circle_radius 
+REJECT thickness 
+REJECT no_L 
+REJECT no_E 
+REJECT no_R 
+REJECT no_N 
+REJECT wrong_B ('actual CAD contour', (447.7756813566454, 378.0), (447.7756813566454, 362.0))
+REJECT hatch_N false hatch in uncut notch/void
+REJECT missing_hatch actual hatch clips
+REJECT short_cut cut stroke length8 and outer offset2.5
+REJECT reverse_A 
+REJECT no_axes actual exact axis segment absent
+REJECT wrong_thickness ('vertical dimension', '8')
+REJECT wrong_E_angle ('addressed note', 'E: центр (85;25), оси 20 × 12, большая ось под 30° к +X.')
+REJECT omit_N_boundary 
+REJECT authority_designation 
+REJECT authority_revision 
+REJECT authority_manufacturing_release_allowed 
+REJECT covered_actual_glyph actual selected glyph masked
+PASS 27

@@ -1,0 +1,93 @@
+{
+  "step_sha256": "2888cb4ef38610ea4301e7fbf83d5cee30ecb28efa0bc9010bd4269ae2cbe540",
+  "designation": "СПУРВ.0176",
+  "revision": "01",
+  "source": "Авторское учебное задание",
+  "title": "Пластина присоединительная",
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "functional_scope": "educational_numeric_only_grouped_surface_ra_no_fits_gdt_treatment",
+  "orientation": "top_plus_Z_X_right_from_midplane_Y_up_from_midplane_K1K3_same_negative_Y_K2_positive_Y",
+  "nominals": {
+    "size": {
+      "length": 90.0,
+      "width": 68.0,
+      "thickness": 18.0,
+      "corner_cut": 12.0,
+      "corner_angle_deg": 45.0
+    },
+    "seat": {
+      "x": -8.0,
+      "y": 0.0,
+      "step_d": 44.0,
+      "step_depth": 4.0,
+      "sphere_r": 18.0,
+      "sphere_depth": 5.0
+    },
+    "ports": {
+      "K1": {
+        "x": 30.0,
+        "y": -23.0,
+        "bore": 6.0,
+        "sink": 14.0,
+        "angle_deg": 90.0
+      },
+      "K2": {
+        "x": 28.0,
+        "y": 17.0,
+        "bore": 8.0,
+        "sink": 18.0,
+        "angle_deg": 90.0
+      },
+      "K3": {
+        "x": -33.0,
+        "y": -23.0,
+        "bore": 5.0,
+        "sink": 11.0,
+        "angle_deg": 120.0
+      }
+    }
+  },
+  "size_deviations": {
+    "length": "±0,1",
+    "width": "±0,1",
+    "thickness": "±0,1",
+    "corner_cut": "±0,1",
+    "corner_angle_deg": "±1"
+  },
+  "seat_deviations": {
+    "x": "±0,1",
+    "y": "±0,1",
+    "step_d": "±0,1",
+    "step_depth": "±0,1",
+    "sphere_r": "±0,1",
+    "sphere_depth": "±0,1"
+  },
+  "port_deviations": {
+    "K1": {
+      "x": "±0,1",
+      "y": "±0,1",
+      "bore": "±0,1",
+      "sink": "±0,1",
+      "angle_deg": "±1"
+    },
+    "K2": {
+      "x": "±0,1",
+      "y": "±0,1",
+      "bore": "±0,1",
+      "sink": "±0,1",
+      "angle_deg": "±1"
+    },
+    "K3": {
+      "x": "±0,1",
+      "y": "±0,1",
+      "bore": "±0,1",
+      "sink": "±0,1",
+      "angle_deg": "±1"
+    }
+  },
+  "roughness": {
+    "sphere": "1,6",
+    "step_floor": "3,2",
+    "general": "6,3"
+  }
+}

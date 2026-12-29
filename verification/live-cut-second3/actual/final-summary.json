@@ -1,0 +1,50 @@
+{
+  "scope": "separate actual second3 civilian live draft",
+  "previous_live_suites": {
+    "eccentric_bush": {
+      "positive": 4,
+      "negative": 37
+    },
+    "conical_sleeve": {
+      "positive": 4,
+      "negative": 43
+    },
+    "polar_flange": {
+      "positive": 4,
+      "negative": 34
+    }
+  },
+  "additional_actual_positive": 6,
+  "additional_actual_negative": 33,
+  "exact_legacy_static_tests": "3 PASS",
+  "counts_overlap": true,
+  "portfolio_increment": 0,
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false,
+  "transition": {
+    "scripts/eccentric_bush_live.py": {
+      "old_sha256": "22aafe8c634983ae7f5d7705424df27e6ac7d672d36ead9d6ba74d66c119c869",
+      "new_sha256": "aff64a1b6bb1e83e8780cd37b29336826a9a2a6e8fc4b2f591a92ecc124c53db"
+    },
+    "scripts/conical_sleeve_live.py": {
+      "old_sha256": "155d051001ba21b6dacfc2709665162d3818f6163536928b72fe7a1db209c661",
+      "new_sha256": "09616fd596e65842ccd2e1882bbd1b429c1077b1e1a2ded4aabdd1616948f03f"
+    },
+    "scripts/polar_flange_live.py": {
+      "old_sha256": "b2c80b9df985088c4f05a817cecb50fa1acf1bc6a40dea8f003cd64f7c1a375f",
+      "new_sha256": "4178daff1997729fcf18740ef20569df69d5bcd2fe8bbc15280a50c8fea7c619"
+    },
+    "scripts/live_cut_second3.py": {
+      "old_sha256": null,
+      "new_sha256": "f12dfe207d44500866012cd7b7a8584abc3e45f87e2980caad94be9b0131c68f"
+    },
+    "scripts/spurv.py": {
+      "old_sha256": "a4929529c741cdbd95e1b911dfd0e1b3718ab2961c65102791fa1d2b607050a8",
+      "new_sha256": "976a2d5b3ca3e6410a438b239369eeacabdf437f778d7e98e1e0d22b3731a3bd"
+    },
+    "tests/live_second3_cut_policy.py": {
+      "old_sha256": null,
+      "new_sha256": "7df81b83d4108bf544c1b44230898f8bb1c70c80a208b397ada3350fcf6efde3"
+    }
+  }
+}

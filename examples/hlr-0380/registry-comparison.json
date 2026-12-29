@@ -1,0 +1,62 @@
+{
+  "registry_sha256": "5ae59dccd5d403e759901f8febc22c4c6582eb3d9d12a043d20862a0492df911",
+  "registered_count": 338,
+  "closest_actual_rows": [
+    {
+      "id": "СПУРВ.0057",
+      "profile": "double_eccentric",
+      "status": "training",
+      "step": "examples/double-eccentric/shaft.step",
+      "cad_sha256": "afbc40fceac101da9615a32a5e5347dc35ca64b6de3dddef83a06a36b552cf82",
+      "pdf": "examples/double-eccentric/drawing.pdf",
+      "pdf_sha256": "65864dc49ecaa00541a41de728eb3898e5688afde890fde638b0c901dac9a0e5",
+      "requirements": "examples/double-eccentric/requirements.json",
+      "requirements_sha256": "7c06809d6a347ec8df574d0216d809a29187532e688b34e7e659da3e8a0727d2"
+    },
+    {
+      "id": "СПУРВ.0292",
+      "profile": "civil_hollow_stepped_roller_elliptic_relief_axisymmetric_outer_two_blind_rings",
+      "step": "examples/hlr-0292/SPURV-0292.step",
+      "pdf": "examples/hlr-0292/SPURV-0292.pdf",
+      "requirements": "examples/hlr-0292/corpus-passport.json",
+      "cad_sha256": "b5f570d7bbb526afe49ee40e43ee5f508b8b8a0c30f94969e727f9d92dc689fd",
+      "pdf_sha256": "14dcf773f4c89df8c49ab349d208808bcb1147c77406cf2bd7beabdf25176ca1",
+      "requirements_sha256": "86a5cb1020029826db8b8bb553f55824f37028a86364045e33888398db678388",
+      "status": "training"
+    },
+    {
+      "id": "СПУРВ.0310",
+      "profile": "civil_authorial_shaft_truncated_spherical_band_independent_collar",
+      "step": "examples/hlr-0310/SPURV-0310.step",
+      "pdf": "examples/hlr-0310/SPURV-0310.pdf",
+      "requirements": "examples/hlr-0310/corpus-passport.json",
+      "cad_sha256": "3f85f1c6c48c157fc033cc227bc6546836cb6261452f3155ce5a50f3c2be5a1e",
+      "pdf_sha256": "96ab888f9afd979aaccee45557a2f6f5d5f4a3fd9a3e30abe286af26fe3b179c",
+      "requirements_sha256": "0d4e1002cea2a0ff9a789951c47d052e40312ebd1874c611639566d6e97f8566",
+      "status": "training"
+    },
+    {
+      "id": "СПУРВ.0312",
+      "profile": "civil_spool_dual_asymmetric_radial_flats_interrupt_distinct_toroidal_end_radii",
+      "step": "examples/hlr-0312/SPURV-0312.step",
+      "pdf": "examples/hlr-0312/SPURV-0312.pdf",
+      "requirements": "examples/hlr-0312/corpus-passport.json",
+      "cad_sha256": "3206367310425556b6e6641a35ceb5ba5bf6038625616b14b0b32905067aca64",
+      "pdf_sha256": "9e929a0505636cf7b2395f7aa63e2acbb8a49b40f10301e61b0386cdd8c2ec12",
+      "requirements_sha256": "4399de16671a75dcf4e3e00c54beb6df4d8f62ebb2fed9c86f0793364b5664b7",
+      "status": "training"
+    },
+    {
+      "id": "СПУРВ.0337",
+      "profile": "civil_measurement_handle_two_distinct_relief_bands_smooth_waist_and_end_slot",
+      "step": "examples/hlr-0337/SPURV-0337.step",
+      "pdf": "examples/hlr-0337/SPURV-0337.pdf",
+      "requirements": "examples/hlr-0337/corpus-passport.json",
+      "cad_sha256": "c7803d3a2ff889cd5a84699039426e2af4273f28eee865881f6c6104347391ec",
+      "pdf_sha256": "7e87d0094e6edc38ed3ae1f106e19f49fec85880dc66e59d0f3aaab795ca0ac2",
+      "requirements_sha256": "caf423e006fa7d90c2f52ae8547c35002d4e1505eb33edc9a473af5fe924ba95",
+      "status": "training"
+    }
+  ],
+  "distinction": "0380 two opposite-signed exact quadratic radius bands with independent nonaxisymmetric ends and isolated axial flat; 0057 eccentric necks, 0310 single truncated sphere band+collar, 0312 toroidal end radii, 0292 hollow ellipse meridian with opposed ring recesses, 0337 smooth waist+slots."
+}

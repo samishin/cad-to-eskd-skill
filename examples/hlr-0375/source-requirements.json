@@ -1,0 +1,324 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0375",
+  "drawing_designation": "СПУРВ.0375 СБ",
+  "revision": "01",
+  "name": "Стенд учебный с наклонными площадками",
+  "profile": "civil_static_display_three_definitions_two_orthogonal_inclined_integral_pads_asymmetric_stepped_prism_and_eccentric_bored_cylinder_true_oblique_bottom_contacts",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_and_static_assembly_only",
+    "status": "source_only_not_model_verified",
+    "scope": "Оригинальная учебная статическая модель гражданского настольного демонстрационного стенда. Не работающее изделие, не утверждение удержания, крепления, перемещения, нагрузки, устойчивости, пригодности или технологического назначения."
+  },
+  "definitions": {
+    "P1": {
+      "designation": "СПУРВ.0375.001",
+      "name": "Основание",
+      "base_xyz": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          120,
+          80,
+          8
+        ]
+      ],
+      "pad_P": {
+        "x": [
+          12,
+          52
+        ],
+        "y": [
+          10,
+          34
+        ],
+        "bottom_z": 8,
+        "top_z_at_x12": 12,
+        "top_z_at_x52": 22,
+        "top_plane": "z=12+(x-12)/4"
+      },
+      "pad_Q": {
+        "x": [
+          70,
+          108
+        ],
+        "y": [
+          46,
+          70
+        ],
+        "bottom_z": 8,
+        "top_z_at_y46": 14,
+        "top_z_at_y70": 22,
+        "top_plane": "z=14+(y-46)/3"
+      },
+      "through_holes": [
+        {
+          "xy": [
+            8,
+            72
+          ],
+          "diameter": 6
+        },
+        {
+          "xy": [
+            112,
+            8
+          ],
+          "diameter": 6
+        }
+      ]
+    },
+    "P2": {
+      "designation": "СПУРВ.0375.002",
+      "name": "Призма фигурная",
+      "local_xz_polygon": [
+        [
+          0,
+          0
+        ],
+        [
+          28,
+          7
+        ],
+        [
+          28,
+          15.5
+        ],
+        [
+          19,
+          20.5
+        ],
+        [
+          12,
+          20.5
+        ],
+        [
+          12,
+          16.5
+        ],
+        [
+          0,
+          16.5
+        ]
+      ],
+      "local_y": [
+        0,
+        16
+      ],
+      "side_through_bore": {
+        "axis": "Y",
+        "center_xz": [
+          6,
+          9
+        ],
+        "diameter": 5,
+        "through": true
+      }
+    },
+    "P3": {
+      "designation": "СПУРВ.0375.003",
+      "name": "Тело цилиндрическое",
+      "local_center_xy": [
+        0,
+        0
+      ],
+      "outer_radius": 9,
+      "upper_z": 14,
+      "lower_plane": "z=y/3",
+      "through_bore": {
+        "axis": "Z",
+        "center_xy": [
+          2,
+          -1
+        ],
+        "radius": 3,
+        "through": true
+      }
+    }
+  },
+  "assembly": {
+    "root": "SPURV_0375_STATIC",
+    "occurrences": [
+      {
+        "id": "P1_BASE",
+        "part": "P1",
+        "position": 1,
+        "translation_xyz": [
+          0,
+          0,
+          0
+        ],
+        "rotation_matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "id": "P2_STEPPED_PRISM",
+        "part": "P2",
+        "position": 2,
+        "translation_xyz": [
+          18,
+          14,
+          13.5
+        ],
+        "rotation_matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "id": "P3_OBLIQUE_CYLINDER",
+        "part": "P3",
+        "position": 3,
+        "translation_xyz": [
+          90,
+          58,
+          18
+        ],
+        "rotation_matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "pair": [
+          "P1",
+          "P2"
+        ],
+        "plane": "z=12+(x-12)/4",
+        "projected_contact_xy_area_mm2": 448,
+        "nominal_contact": "whole bottom rectangular footprint of P2, no volumetric overlap"
+      },
+      {
+        "pair": [
+          "P1",
+          "P3"
+        ],
+        "plane": "z=14+(y-46)/3",
+        "projected_contact_xy_area_formula": "pi*(9^2-3^2)",
+        "nominal_contact": "oblique annular bottom footprint, base remains solid underneath bore"
+      },
+      {
+        "pair": [
+          "P2",
+          "P3"
+        ],
+        "contact_area_mm2": 0,
+        "nominal_contact": "independent separated components"
+      }
+    ],
+    "positive_interference_mm3": 0,
+    "note": "Контакты только геометрические номинальные, не утверждать работоспособность или самофиксацию. Отверстие P3 сквозное только в отдельном теле; основание не прорезано."
+  },
+  "sections": [
+    {
+      "id": "А-А",
+      "plane": "y=22",
+      "observer_from": "-Y",
+      "features": [
+        "true transverse circular section of P2 side bore (axis Y)",
+        "P1 left inclined pad and actual P2 contact",
+        "real rear geometry"
+      ],
+      "role": "full_cut"
+    },
+    {
+      "id": "Б-Б",
+      "plane": "x=92",
+      "observer_from": "+X",
+      "features": [
+        "P3 axial eccentric bore",
+        "P1 right inclined pad and annular P3 contact",
+        "real rear geometry"
+      ],
+      "role": "full_cut"
+    }
+  ],
+  "BOM": {
+    "rows": [
+      {
+        "position": 1,
+        "definition": "P1",
+        "quantity": 1
+      },
+      {
+        "position": 2,
+        "definition": "P2",
+        "quantity": 1
+      },
+      {
+        "position": 3,
+        "definition": "P3",
+        "quantity": 1
+      }
+    ],
+    "spec_table": "ГОСТ Р2.106-2019 Изм.1 приложение А форма1",
+    "titleblock": "ГОСТ Р2.104-2023 форма2",
+    "linked_detail_sheets_pending": true,
+    "detail_doc_scope": "Отдельные документы деталей не выпущены в этом учебном комплекте; не считать БЧ, графа формата пуста."
+  },
+  "unknown_fields": {
+    "material_each": null,
+    "mass_each": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "fits": null,
+    "coating": null,
+    "manufacturing_process": null,
+    "fastening": null,
+    "load": null,
+    "stability": null,
+    "assembly_sequence": null,
+    "service_conditions": null
+  },
+  "layout": "Однолистовой СБ А1 2:1, истинные фронт/план, два полных разреза; номинальные координаты положений и справочные габариты, позиции 1–3. Отдельная А4 спецификация и фактический CSV XCAF. Отдельные чертежи деталей не входят в область этого задания."
+}

@@ -1,0 +1,39 @@
+{
+  "scope": "separate actual final bent civilian live draft",
+  "previous_live_suite": {
+    "positive": 4,
+    "negative": 52
+  },
+  "additional_actual_positive": 2,
+  "additional_actual_negative": 13,
+  "exact_legacy_static_test": "PASS 7 negatives",
+  "static_files_exact": {
+    "examples/bent-section/disk.step": "236b47eed5ddb224328e11659211e7cfaa141631dc4b07a1f6b887a6c11cef78",
+    "examples/bent-section/requirements.json": "b872f0ab774ff16c2eff92158887bb59a5a91464d80641c6f4bacaf91e581e8e",
+    "examples/bent-section/drawing.pdf": "de132ac6e4f3436b2f9aff0ba748705621c746eb222086a25c4fded092d46f2b",
+    "examples/bent-section/live-demo-requirements.json": "eaf3e23b46d29cfb63e6424c0f009fcc2a01f03eb2650cfd7524f59c27db721c"
+  },
+  "counts_overlap": true,
+  "portfolio_increment": 0,
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false,
+  "prior_source_maps_exact": 25,
+  "transition": {
+    "scripts/bent_section_live.py": {
+      "old_sha256": "ba617124209f1a0d6ed52b34699be5e967d2502795e796f643868b561ada296a",
+      "new_sha256": "51054f6d191e30fc68fec42b631b6de2c8792470be905fba9250c9e17a3009c8"
+    },
+    "scripts/live_cut_bent.py": {
+      "old_sha256": null,
+      "new_sha256": "d9c713c6f468b8ec3e2127926355ff7a98918874bdd9d126b310d1edcc777028"
+    },
+    "scripts/spurv.py": {
+      "old_sha256": "4d5deb971c1f26354f6c04db1784e12745d6e3dec21a037539c0582c0b1c5016",
+      "new_sha256": "9459e25192e32144209a9d31c1a9f3c96d6171fc46ca8c5e043fb3edb23667e2"
+    },
+    "tests/live_bent_cut_policy.py": {
+      "old_sha256": null,
+      "new_sha256": "54becded3e5aed0a7b2b58fe399e5f6aaafcde5d13f3536bc3e2ae600b25f98e"
+    }
+  }
+}

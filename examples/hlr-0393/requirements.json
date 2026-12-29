@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0393",
+  "revision": "01",
+  "profile": "civil_monolithic_block_two_orthogonal_external_cylindrical_bosses_with_independent_oblique_end_planes_and_bottom_blind_cavity",
+  "name": "Образец учебный с двумя ортогональными цилиндрическими выступами",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "actual_educational_geometry_only_pending_verification",
+    "scope": "Учебная гражданская форма, без рабочего назначения и выпуска КД; ни технология, ни эксплуатационные свойства не установлены."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "joining_method": null,
+    "load": null
+  },
+  "geometry": {
+    "base_xyz": [
+      0,
+      60,
+      0,
+      50,
+      0,
+      20
+    ],
+    "T_top_cylinder": {
+      "axis": "Z",
+      "center_xy": [
+        18,
+        18
+      ],
+      "radius": 10,
+      "lower_z": 20,
+      "terminal_plane": "z=32+0.2*(x-18)",
+      "true_oblique_end": true
+    },
+    "S_side_cylinder": {
+      "axis": "X",
+      "center_yz": [
+        35,
+        10
+      ],
+      "radius": 7,
+      "lower_x": 60,
+      "terminal_plane": "x=70+0.3*(y-35)",
+      "true_oblique_end": true
+    },
+    "B_independent_bottom_blind": {
+      "axis": "Z",
+      "center_xy": [
+        45,
+        15
+      ],
+      "radius": 4,
+      "z": [
+        0,
+        6
+      ],
+      "flat_floor_z": 6
+    }
+  },
+  "views": {
+    "top": "actual projected circular boss T and independent side protrusion silhouette; bottom B hidden only if needed",
+    "side_x": "actual circular boss S projected in yz plane, true end plane inclined to X",
+    "front": "actual inclined ends in true slope planes, not orthographic projection of both slopes onto same apparent axial direction",
+    "A-A": "full vertical y18 through T cylinder axis; slope along X, true planar end inclination in this section",
+    "Б-Б": "full horizontal z10 through S cylinder axis, slope along Y, true planar end inclination in this section",
+    "В-В": "full vertical y15 through B actual flat floor and real distinct upper contour",
+    "auxiliary_if_needed": "actual normal views of oblique terminal planes, true ellipses; diameter belongs cylinder, not end ellipse"
+  },
+  "source_plan_provenance": {
+    "sha256": "6bf5ab06d749c329a7ecdc002d4875b2d1f6e3c0d3d7956cbcfdb63ed0ea470d",
+    "revision": "SOURCE-PLAN-01",
+    "no_nominal_changes": true
+  }
+}

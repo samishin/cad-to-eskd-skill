@@ -63,7 +63,7 @@ def midpoint_lines(x,y):
     # Центральная метка вокруг позиционного номера, не центр торцевой дуги.
     return (((x-7,y),(x-3,y)),((x+3,y),(x+7,y)),((x,y-4),(x,y-2.25)),((x,y+2.25),(x,y+4)))
 
-def draw(out,g,swap=False,*,label_factor=1):
+def draw(out,g,swap=False,*,label_factor=1,live_terminal=False,live_hidden=False,terminal_mutation=None):
     s=Sheet(out,420,297)
     d,req=g["dimensions_mm"],g["requirements"]
     L,W,T=(d[k] for k in ("length_x","length_y","thickness_z"))
@@ -90,12 +90,12 @@ def draw(out,g,swap=False,*,label_factor=1):
             s.line((v,a),(v,b),.23);s.arrow(v,a,0,-1);s.arrow(v,b,0,1)
             text(key,v-1.65,(a+b)/2,label,3.2,True)
     s.rect(20,5,415,292,.5)
-    s.rect(X,Y,X+L,Y+W,.47)
+    s.rect(X,Y,X+L,Y+W,.5 if live_terminal else .47)
     cx=lambda a:X+a
     cy=lambda a:Y+W-a
     for f in g["features"]:
         x,y=cx(f["x"]),cy(f["y"])
-        s.c.setLineWidth(.43*U)
+        s.c.setLineWidth((.5 if live_terminal else .43)*U)
         if f["kind"]=="round":
             s.c.circle(*s.p(x,y),f["diameter"]*U/2,stroke=1,fill=0)
         else:
@@ -108,9 +108,14 @@ def draw(out,g,swap=False,*,label_factor=1):
     dim("length_x",X,X+L,39,Y,"X")
     dim("length_y",Y,Y+W,30,X,"Y")
     sy=cy(slots[0]["y"])
-    for x in (X-6,X+L+6):
-        s.line((x-2.5,sy),(x+2.5,sy),.62);s.line((x,sy+8),(x,sy),.41)
-        s.arrow(x,sy,0,-1);s.text(x,sy+15,"А",6.5*label_factor)
+    for side,x in zip((-1,1),(X-6,X+L+6)):
+        if live_terminal:
+            if not live_hidden:
+                from live_cut_terminal import role_draw
+                role_draw(s,(x,sy),side,.62,shift=1,size=6.5*label_factor,label_dy=18.,mutation=terminal_mutation if side<0 else None)
+        else:
+            s.line((x-2.5,sy),(x+2.5,sy),.62);s.line((x,sy+8),(x,sy),.41)
+            s.arrow(x,sy,0,-1);s.text(x,sy+15,"А",6.5*label_factor)
     s.text(X-1,Y+W+8,"0",2.9)
     s.line((X+6,Y+W+5),(X+22,Y+W+5));s.arrow(X+22,Y+W+5,1,0)
     s.line((X-6,Y+W-4),(X-6,Y+W-17));s.arrow(X-6,Y+W-17,0,-1)
@@ -168,7 +173,7 @@ def draw(out,g,swap=False,*,label_factor=1):
     s.finish()
     return boxes,tips
 
-def audit(pdf,g,meta):
+def audit(pdf,g,meta,*,live_terminal=False):
     import fitz
     zones,tips=meta
     pages=pdf_words(pdf)
@@ -197,7 +202,7 @@ def audit(pdf,g,meta):
         d=g["dimensions_mm"];L,W=(d["length_x"],d["length_y"])
         sy=Y+W-next(f["y"] for f in g["features"] if f["kind"]=="slot");cx=X+L/2
         label_height=check_labels(page,(cx-20,31,cx+20,39),
-            [("А",(X-11,sy+7,X-1,sy+17)),("А",(X+L+1,sy+7,X+L+11,sy+17)),
+            [("А",(X-12 if live_terminal else X-11,sy+(12 if live_terminal else 7),X-2 if live_terminal else X-1,sy+(21 if live_terminal else 17))),("А",(X+L+2 if live_terminal else X+L+1,sy+(12 if live_terminal else 7),X+L+12 if live_terminal else X+L+11,sy+(21 if live_terminal else 17))),
              ("А",(cx-15,159,cx,169)),("А",(cx,159,cx+15,169))])
         paths=page.get_drawings()
     near=lambda p,q:hypot(p[0]-q[0],p[1]-q[1])<.08
@@ -271,8 +276,12 @@ def audit(pdf,g,meta):
             if bound((xa,SY+T),(xb,SY+T)):raise ValueError("Сквозной паз ошибочно закрыт дном.")
         elif not bound((xa,SY+f["depth"]),(xb,SY+f["depth"])) or gr.ratio((xa+4,SY+T-3,xb-4,SY+T-.4))<.02:
             raise ValueError("Нет подтверждения дна глухого паза.")
-    return {"pdf_sha256":sha(pdf),"labels_checked":len(zones),"features_checked":len(g["features"]),
+    result={"pdf_sha256":sha(pdf),"labels_checked":len(zones),"features_checked":len(g["features"]),
             "finish_leaders_checked":len(tips),"label_height":label_height,"form1":stamp,"release_allowed":False}
+    if live_terminal:
+        from live_cut_terminal import receipt
+        result['live_cut_terminal']=receipt(pdf,g,'slotted_plate',draw)
+    return result
 
 def check_live_pdf_layout(pdf,g,meta):
     """Strictly bound visible text in each generated table cell and stamp."""
@@ -301,7 +310,7 @@ def generate(step,req,out,lib,cad_python="/usr/bin/python3",*,live=False):
     g=json.loads(p.stdout)
     with tempfile.TemporaryDirectory(dir=out.parent) as temp:
         stage=Path(temp)/"checked";stage.mkdir()
-        pdf=stage/"drawing.pdf";meta=draw(pdf,g);result=audit(pdf,g,meta)
+        pdf=stage/"drawing.pdf";meta=draw(pdf,g,live_terminal=live);result=audit(pdf,g,meta,live_terminal=live)
         if live:
             check_live_pdf_layout(pdf,g,meta)
             result["live_layout_scope"]=g["live_layout"]

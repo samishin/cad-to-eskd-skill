@@ -40,6 +40,9 @@ def run(root,profile,given_step,given_pdf,given_passport):
   v=review_layer_pair(pdf,pdf);need(not v['overlap_cases'],'fresh glyph overlap');extra['glyph']={pdf.name:v}
  elif g=='TRI_SCREEN':
   need(sid=='0372','wrong dispatch');s,gs,geo=check.check_model(step);e=check.check_pdf(pdf,s,gs,True)
+  need(sha(leaf/'center-width-locality.json')==meta['center_width_locality_sha256'] and sha(leaf/'registry-transition.json')==meta['center_width_transition_sha256'],'exact historical center width transition')
+  cw=e['a1_centerline_width_receipt'];need(cw['all_50_checked'] is True and len(cw['segments'])==50 and json.loads(json.dumps(cw))==report['pdf']['a1_centerline_width_receipt'],'fresh exact selected A1 centerline receipt')
+  extra['actual_center_width_receipt']=cw
   need(e['glyph_screen']['state']=='NO_SELECTED_INK_OVERLAP' and not e['glyph_screen']['findings'],'fresh author glyph screen')
  elif g=='MODEL4':
   need(sid in ('0361','0363','0367','0371'),'wrong dispatch');s,gs,geo=check.check_model(step);e=check.check_pdf(pdf,s,gs,geo,physical=True)
@@ -122,6 +125,7 @@ def run(root,profile,given_step,given_pdf,given_passport):
    widths={q.stem:screen(q) for q in [pdf,sp,*partpdfs]};need(json.loads(json.dumps(widths))==read(leaf/'paper-width-screen.json') and all(z['candidate_paths_below']==0 for w in widths.values() for z in w['pages']),'exact all five current paper-width receipts');extra['paper_width']=widths
   else:
    width=screen(pdf);need(all(q['candidate_paths_below']==0 for q in width['pages']),'author paper line width physical');extra['paper_width']=width
+   if sid=='0372':need(json.loads(json.dumps(width))==read(leaf/'paper-width-screen.json'),'exact selected paper-width screen only, not plotter')
  # Actual linked separate specification physical grid and designation.
  if linked:
   import fitz

@@ -1,0 +1,3 @@
+# Fixed reference only — СПУРВ.0377
+profile: civil_static_display_curved_cradle_and_partial_cylinder_segment_two_distinct_occurrences_exact_cylindrical_contact_unequal_axial_extents_independent_blind_and_through_ports
+Original fixed civilian educational two-definition assembly of long true open R20 cradle and shorter circular segment, exact real cylindrical contact area on partial 120° arc and finite axial interval, independent base through and segment blind bores. Actual XCAF identity; exact two linked actual independent A2 detail documents and common A4 specification. Fixed exact source/STEP/PDF only, not generator for unknown geometry. No motion, holding, fit, function, material, load or manufacturing release.

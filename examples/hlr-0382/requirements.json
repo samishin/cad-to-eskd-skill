@@ -1,0 +1,264 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0382",
+  "revision": "01",
+  "profile": "civil_static_display_base_two_identical_asymmetric_L_insert_occurrences_rotated_90_two_matching_blind_recesses_independent_base_through_hole",
+  "name": "Образец учебный с двумя одинаковыми угловыми вкладышами",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "authorial_educational_geometry_confirmed_for_verification",
+    "scope": "Учебная геометрия; проверяемые номиналы, не выпуск КД."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "joining_method": null,
+    "load": null
+  },
+  "drawing_designation": "СПУРВ.0382 СБ",
+  "geometry": {
+    "base_world_box": [
+      0,
+      120,
+      0,
+      80,
+      0,
+      8
+    ],
+    "base_independent_through_hole": {
+      "center_xy": [
+        60,
+        55
+      ],
+      "radius": 5,
+      "z": [
+        0,
+        8
+      ]
+    },
+    "L_definition": {
+      "local_polygon_xy": [
+        [
+          0,
+          0
+        ],
+        [
+          24,
+          0
+        ],
+        [
+          24,
+          8
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          10,
+          18
+        ],
+        [
+          0,
+          18
+        ]
+      ],
+      "insert_local_z": [
+        0,
+        5
+      ],
+      "insert_blind_hole": {
+        "center_xy": [
+          6,
+          5
+        ],
+        "radius": 2,
+        "z": [
+          3,
+          5
+        ]
+      },
+      "pocket_world_z": [
+        5,
+        8
+      ]
+    },
+    "pockets": {
+      "A": {
+        "rotation_deg": 0,
+        "translation_xy": [
+          18,
+          18
+        ]
+      },
+      "B": {
+        "rotation_deg": 90,
+        "translation_xy": [
+          90,
+          18
+        ]
+      }
+    },
+    "nominal_contact": {
+      "per_occurrence_floor_area": 292,
+      "per_occurrence_side_area": 252,
+      "zero_volume_overlap_expected": true,
+      "nominal_geometry_only": true
+    }
+  },
+  "assembly": {
+    "root": "SPURV_0382_DISPLAY_STATIC",
+    "occurrences": [
+      {
+        "id": "BASE",
+        "definition": "P1",
+        "rigid_transform_mm": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "id": "INSERT_A",
+        "definition": "P2",
+        "rigid_transform_mm": [
+          [
+            1,
+            0,
+            0,
+            18
+          ],
+          [
+            0,
+            1,
+            0,
+            18
+          ],
+          [
+            0,
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "id": "INSERT_B",
+        "definition": "P2",
+        "rigid_transform_mm": [
+          [
+            0,
+            -1,
+            0,
+            90
+          ],
+          [
+            1,
+            0,
+            0,
+            18
+          ],
+          [
+            0,
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "pose": "single explicit static placement, no operational fit, retention, joining or movement",
+    "BOM": [
+      {
+        "position": 1,
+        "definition": "P1",
+        "quantity": 1
+      },
+      {
+        "position": 2,
+        "definition": "P2",
+        "quantity": 2
+      }
+    ]
+  },
+  "definitions": {
+    "P1": {
+      "designation": "СПУРВ.0382.001",
+      "name": "Основание учебное",
+      "revision": "01",
+      "format": "А2"
+    },
+    "P2": {
+      "designation": "СПУРВ.0382.002",
+      "name": "Вкладыш учебный",
+      "revision": "01",
+      "format": "А2"
+    }
+  },
+  "documents": {
+    "required_educational": [
+      "assembly STEP/A1 PDF",
+      "P1 STEP/A2 PDF",
+      "P2 STEP/A2 PDF",
+      "separate A4 root specification PDF",
+      "specification.csv",
+      "occurrences.csv",
+      "detail links actual evidence"
+    ],
+    "additional_registry_rows": 0,
+    "format_authority": "A2 only after actual linked detail PDFs produced and verified; no БЧ or production release"
+  },
+  "views": {
+    "main": "top perpendicular to flat base; two exact posed L contours and base circle, position 2 on both actual insert occurrences",
+    "side": "orthogonal base thickness and protrusion2, never imply load or fit",
+    "A-A": "full vertical cut x24 through A blind top hole and actual recess floor/side-contact",
+    "Б-Б": "full vertical cut y24 through B blind top hole and actual recess floor/side-contact, source transforms exact",
+    "В-В": "full vertical cut y55 through independent base through hole, other actual contours behind observer",
+    "details": "P1 actual two L pocket orientations and depth; P2 local source L vertices/blind hole and thickness; actual 2 distinct local detail docs (one P2 definition for two occurrences)"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "scope": "exact final338 source profile review, not exhaustive BRep equivalence",
+  "registry_rows": 338,
+  "registry_sha256": "5ae59dccd5d403e759901f8febc22c4c6582eb3d9d12a043d20862a0492df911",
+  "actual_nearest": [
+    {
+      "id": "СПУРВ.0080",
+      "profile": "cantilever_bearing_roller_assembly",
+      "requirements_sha256": "6fd7a3430f3e882b813250fc7a32eb1e51040cc4f8eb830e37c169c0848e6556"
+    },
+    {
+      "id": "СПУРВ.0097",
+      "profile": "double_supported_bushed_roller_assembly",
+      "requirements_sha256": "d607a9b3e99f4f13abb7219e53c941c2758e9a60efb30ca029b329ac240061a4"
+    },
+    {
+      "id": "СПУРВ.0357",
+      "profile": "civil_decorative_dual_curvature_unequal_return_shell_separate_curved_rail",
+      "requirements_sha256": "1c8f9f0e4b919370fa1a1397ee92bc9875500c48f935dd7153479281f4ceae86"
+    },
+    {
+      "id": "СПУРВ.0369",
+      "profile": "civil_display_tray_two_unequal_recesses_clipped_polygon_and_d_shape_three_fixed_definitions_two_open_notches_and_offset_through_insert_bore",
+      "requirements_sha256": "47a8b91b732b96a1e1f5eb2d86d9ea551e4daa3f4b34a6ff7703ea8618a3cad1"
+    },
+    {
+      "id": "СПУРВ.0373",
+      "profile": "civil_static_three_layer_display_plate_stack_open_middle_capsule_channel_connects_round_base_and_elliptic_top_apertures_separate_capped_blind_and_top_hole",
+      "requirements_sha256": "10c3450bbd6e80cb4dfa13d4f7f2ccd0a5bee10a27559fd9fe17de578e6d4c3a"
+    }
+  ],
+  "0377_distinction": "Open long cylindrical trough and shorter solid circular segment with true partial 120-degree curved contact; independent base through and segment blind holes, one exact static position. Not a roller/bearing geometry, not shell/rail0357, not two recessed inserts0369, not planar stack0373 or nonparallel planar pads0375. Actual geometry independently verified."
+}

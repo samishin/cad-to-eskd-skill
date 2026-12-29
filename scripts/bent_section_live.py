@@ -62,7 +62,7 @@ def rough_symbol(s,x,y,letter=None,value=None,k=1):
     if letter is not None:s.text(x+7,y-3,letter,3.5)
     if value is not None:
         s.line((x+5*k,y-9*k),(x+27*k,y-9*k),.30*k);s.text(x+5.5*k,y-3*k,'Ra '+value,3.5*k,False)
-def draw(path,g,r,mutation=''):
+def draw(path,g,r,mutation='',*,live_terminal=True,live_hidden=False):
     validate(g,r);s=Sheet(path);s.c.setTitle(r['designation']+' - '+NAME);s.rect(20,5,589,415,.6)
     R,T=g['radius'],g['top'];a,b=g['port_addresses'];left,right=X-2*R,X+2*R;bottom=TOP+2*T;dims,trace,leads,ra,al=layout(g)
     s.circle(X,Y,2*R);s.center((X-2*R-5,Y),(X+2*R+5,Y),anchors=[(X,Y)]);s.center((X,Y-2*R-5),(X,Y+2*R+5),anchors=[(X,Y)])
@@ -75,10 +75,16 @@ def draw(path,g,r,mutation=''):
     def leader(tip,bend,end,at,label):
         s.line(tip,bend,.22);s.line(bend,end,.22);dx,dy=tip[0]-bend[0],tip[1]-bend[1];m=math.hypot(dx,dy);s.arrow(*tip,dx/m,dy/m);s.text(*at,label,3.5)
     for k,(tip,bend,end,at) in leads.items():leader(tip,bend,end,at,('2' if k=='P1' else '1') if mutation=='swap_id' else k[-1])
-    for i,(a0,a1,a2,p,normal,tail,label) in enumerate(trace):
-        if mutation=='angle' and i==1:a1=(a1[0],a1[1]+4)
-        s.line((X,Y),a0,.8);s.line(a1,a2,.8);s.line(tail,p,.22)
-        dx,dy=normal;s.arrow(*p,(-dx if mutation=='reverse' and i==1 else dx),(-dy if mutation=='reverse' and i==1 else dy));s.text(*label,'А',7)
+    if live_terminal:
+        for a0,*_ in trace:s.line((X,Y),a0,.8)
+        if not live_hidden:
+            from live_cut_bent import draw_roles
+            draw_roles(s,g,'bent_section',mutation)
+    else:
+        for i,(a0,a1,a2,p,normal,tail,label) in enumerate(trace):
+            if mutation=='angle' and i==1:a1=(a1[0],a1[1]+4)
+            s.line((X,Y),a0,.8);s.line(a1,a2,.8);s.line(tail,p,.22)
+            dx,dy=normal;s.arrow(*p,(-dx if mutation=='reverse' and i==1 else dx),(-dy if mutation=='reverse' and i==1 else dy));s.text(*label,'А',7)
     # Polar reference +X and actual counterclockwise alpha arc through the P2 radial construction.
     s.line((X+9,Y),(X+42,Y),.22);s.arrow(X+42,Y,1,0);s.text(X+47,Y+5,'X',3.5)
     s.text(X-5,Y+6,'0',3.5)
@@ -121,7 +127,9 @@ def draw(path,g,r,mutation=''):
     for y,t in ((229,'1. Отверстие 1 задаёт направление -X.'),(240,'2. Глубины от верхней плоскости.'),(251,'3. Плоское дно глухого отверстия 2.'),(262,'4. Шероховатость а–д по таблице обозначений.'),(273,'5. Учебный лист. Не для производства.')):
         s.text(344,y,t,3.3,False)
     form1(s,designation=r['designation'],name=NAME,material=r['material'],scale='2:1',page_format='А2',revision=r['revision'],auxiliary=True,blank_organization=True,name_size=3.5);s.finish()
-def audit(path,g,r):
+def audit(path,g,r,*,live_terminal=True):
+    from live_cut_bent import receipt,expected
+    terminal_receipt=receipt(path,None,g,r,'bent_section') if live_terminal else None
     if not __debug__:raise RuntimeError('BENT_LIVE: проверка не допускает режим Python -O/PYTHONOPTIMIZE.')
     limit=validate(g,r);R,T=g['radius'],g['top'];a,b=g['port_addresses'];left,right=X-2*R,X+2*R;bottom=TOP+2*T;dims,trace,leads,ra,al=layout(g)
     with fitz.open(str(path)) as doc:
@@ -188,11 +196,16 @@ def audit(path,g,r):
         assert density((X+2*b['radius']-b['bore']+1,TOP+2*b['depth']+2,X+2*b['radius']-1,bottom-2))>.02
         xx,yy=g['axes'][1];rad=math.hypot(xx,yy)
         for u,v in center_segments((X,Y),(X+(2*R+3)*xx/rad,Y-(2*R+3)*yy/rad),anchors=[(X+2*xx,Y-2*yy)]):line(u,v)
-        for a0,a1,a2,p,normal,tail,label in trace:
-            assert key((X,Y),a0) in thick and key(a1,a2) in thick,'actual cutting plane'
-            for u,v in (((X,Y),a0),(a1,a2)):
-                assert all(ink(u[0]+t*(v[0]-u[0]),u[1]+t*(v[1]-u[1]),2) for t in (.15,.45,.75)),'masked cutting plane'
-            line(tail,p);arrow(p,*normal)
+        if live_terminal:
+            for a0,*_ in trace:
+                assert key((X,Y),a0) in thick,'actual bent center-leg plane'
+                assert all(ink(X+t*(a0[0]-X),Y+t*(a0[1]-Y),2)for t in (.15,.45,.75)),'masked bent center-leg plane'
+        else:
+            for a0,a1,a2,p,normal,tail,label in trace:
+                assert key((X,Y),a0) in thick and key(a1,a2) in thick,'actual cutting plane'
+                for u,v in (((X,Y),a0),(a1,a2)):
+                    assert all(ink(u[0]+t*(v[0]-u[0]),u[1]+t*(v[1]-u[1]),2) for t in (.15,.45,.75)),'masked cutting plane'
+                line(tail,p);arrow(p,*normal)
         for k,(tip,bend,end,at) in leads.items():
             line(tip,bend);line(bend,end);dx,dy=tip[0]-bend[0],tip[1]-bend[1];m=math.hypot(dx,dy);arrow(tip,dx/m,dy/m)
         for spec in dims.values():
@@ -256,15 +269,19 @@ def audit(path,g,r):
             txt(ROUGH_KEYS[key],(bend[0]+2,bend[1]-10,bend[0]+12,bend[1]+1))
         txt('Ra '+r['roughness']['general'],(524,22,559,33));txt('(',(559,24,568,40));txt(')',(579,24,588,40))
         txt('4. Шероховатость а–д по таблице обозначений.',(343,255,588,265));txt('5. Учебный лист. Не для производства.',(343,266,588,277));txt('1. Отверстие 1 задаёт направление -X.',(343,222,588,232));txt('2. Глубины от верхней плоскости.',(343,233,588,243));txt('R от центра 0. α от +X против часовой стрелки.',(343,129,588,140))
-        for *_,label in trace:
-            x,y=label;heights=txt('А',(x-7,y-10,x+7,y+3),7);assert heights and all(abs(v-7)<.13 for v in heights)
+        if live_terminal:
+            for _,_,(x,y),_ in expected('bent_section',g):
+                heights=txt('А',(x-7,y-10,x+7,y+3),7);assert heights and all(abs(v-7)<.13 for v in heights)
+        else:
+            for *_,label in trace:
+                x,y=label;heights=txt('А',(x-7,y-10,x+7,y+3),7);assert heights and all(abs(v-7)<.13 for v in heights)
         txt('А–А',(X-15,31,X+15,44),7)
         hh=[]
         for sp in spans:
             if string(sp) in ('А','А–А'):
                 visible(sp);hh += [height(sp,gid) for code,gid,_,_ in sp['chars'] if chr(code)=='А']
         assert len(hh)==4 and all(abs(v-7)<.13 for v in hh)
-    return {'pdf_sha256':sha(path),'step_sha256':g['step_sha256'],'form1':form,'ideal_limit_check':limit,'section_material_polygons':2,'ports_checked':2,'dimensions_checked':10,'roughness_checked':6,'section_planes':2,'actual_angle_deg':g['angle_deg'],'physical_label_heights_mm':hh,'physical_dimension_digit_height_mm':[min(numbers),max(numbers)],'release_allowed':False}
+    return {**({'live_cut_terminal':terminal_receipt} if live_terminal else {}),'pdf_sha256':sha(path),'step_sha256':g['step_sha256'],'form1':form,'ideal_limit_check':limit,'section_material_polygons':2,'ports_checked':2,'dimensions_checked':10,'roughness_checked':6,'section_planes':2,'actual_angle_deg':g['angle_deg'],'physical_label_heights_mm':hh,'physical_dimension_digit_height_mm':[min(numbers),max(numbers)],'release_allowed':False}
 def generate(step,req,out,lib,cad_python):
     if out.exists() or out.is_symlink() or not out.parent.is_dir():raise ValueError('Нужна новая папка.')
     p=subprocess.run([cad_python,str(Path(__file__).with_name('bent_section_live_geometry.py')),str(step),'--freecad-lib',str(lib)],capture_output=True,text=True,timeout=90)

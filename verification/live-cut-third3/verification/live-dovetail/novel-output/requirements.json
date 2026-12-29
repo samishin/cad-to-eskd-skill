@@ -1,0 +1,92 @@
+{
+  "step_sha256": "875adeb4e81e947fb5163ef6a69f4feefb49a62724b9e4ff83a6fb57640ea309",
+  "source": "Авторское учебное задание",
+  "designation": "LIVE.DOVE.2",
+  "revision": "01",
+  "title": "Планка направляющая",
+  "material": "Сталь 45 ГОСТ 1050-2013",
+  "functional_scope": "educational_numeric_only_no_fit_gdt_or_root_treatment",
+  "angle_mode": "dimension_chain_controls_angle_confirmed_limits",
+  "angle_limits_deg": [
+    "62",
+    "67"
+  ],
+  "size_deviations": {
+    "length": "±0,1",
+    "base": "±0,1",
+    "crown": "±0,1",
+    "neck": "±0,1",
+    "height": "±0,1",
+    "shelf": "±0,1"
+  },
+  "hole_nominals": {
+    "1": {
+      "kind": "top_step",
+      "station": 17.0,
+      "across": 0,
+      "diameter": 6.5,
+      "depth": 4.5,
+      "step_diameter": 10.5
+    },
+    "2": {
+      "kind": "bottom_blind",
+      "station": 40.0,
+      "across": 0,
+      "diameter": 5.0,
+      "depth": 5.0
+    },
+    "3": {
+      "kind": "bottom_blind",
+      "station": 67.0,
+      "across": 0,
+      "diameter": 5.5,
+      "depth": 5.5
+    },
+    "4": {
+      "kind": "top_step",
+      "station": 91.0,
+      "across": 0,
+      "diameter": 7.0,
+      "depth": 5.0,
+      "step_diameter": 11.0
+    }
+  },
+  "hole_deviations": {
+    "1": {
+      "station": "±0,1",
+      "across": "±0,1",
+      "diameter": "+0,1",
+      "depth": "±0,1",
+      "step_diameter": "+0,1"
+    },
+    "2": {
+      "station": "±0,1",
+      "across": "±0,1",
+      "diameter": "+0,1",
+      "depth": "±0,1"
+    },
+    "3": {
+      "station": "±0,1",
+      "across": "±0,1",
+      "diameter": "+0,1",
+      "depth": "±0,1"
+    },
+    "4": {
+      "station": "±0,1",
+      "across": "±0,1",
+      "diameter": "+0,1",
+      "depth": "±0,1",
+      "step_diameter": "+0,1"
+    }
+  },
+  "roughness": {
+    "flank_left": "1,6",
+    "flank_right": "0,8",
+    "sole": "3,2",
+    "H1": "1,6",
+    "H2": "3,2",
+    "H3": "6,3",
+    "H4": "0,8",
+    "general": "6,3"
+  }
+}

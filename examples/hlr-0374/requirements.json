@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0374",
+  "name": "Блок учебный с наклонными гранями",
+  "revision": "01",
+  "profile": "civil_display_block_two_contiguous_unequal_triangular_roof_planes_diagonal_crease_independent_triangular_through_window_trapezoid_side_recess_vertical_blind_round_on_oblique_roof",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "authorial_nominal_geometry_verified_by_actual_checks",
+    "scope": "Собственный гражданский нефункциональный учебный блок для демонстрации геометрии, не рабочее приспособление и не расчёт нагрузок/прочности/герметичности/обработки. Фактические проверки отдельно в report.json. Не выпуск КД."
+  },
+  "geometry": {
+    "origin": "нижний передний левый угол, X вдоль длины, Y в глубину, Z вверх; геометрическая индексация, не база допуска",
+    "body": {
+      "xy": [
+        [
+          0,
+          0
+        ],
+        [
+          120,
+          0
+        ],
+        [
+          120,
+          80
+        ],
+        [
+          0,
+          80
+        ]
+      ],
+      "bottom_z": 0,
+      "roof_nodes_xyz": [
+        [
+          0,
+          0,
+          24
+        ],
+        [
+          120,
+          0,
+          48
+        ],
+        [
+          120,
+          80,
+          56
+        ],
+        [
+          0,
+          80,
+          68
+        ]
+      ],
+      "roof_facets": [
+        {
+          "id": "R1",
+          "vertices": [
+            0,
+            1,
+            2
+          ],
+          "plane": "z=24+0.2x+0.1y",
+          "domain": "y<=2x/3"
+        },
+        {
+          "id": "R2",
+          "vertices": [
+            0,
+            2,
+            3
+          ],
+          "plane": "z=24-0.1x+0.55y",
+          "domain": "y>=2x/3"
+        }
+      ],
+      "common_true_crease": "segment (0,0,24) to (120,80,56); continuous position, different actual plane normals, not a fillet or separate pads"
+    },
+    "A": {
+      "id": "A",
+      "vertical_through_triangle_xy": [
+        [
+          70,
+          12
+        ],
+        [
+          94,
+          12
+        ],
+        [
+          70,
+          30
+        ]
+      ],
+      "roof": "R1 only",
+      "open_faces": [
+        "Z0",
+        "R1"
+      ],
+      "through": true
+    },
+    "B": {
+      "id": "B",
+      "trapezoid_yz": [
+        [
+          45,
+          8
+        ],
+        [
+          65,
+          8
+        ],
+        [
+          62,
+          20
+        ],
+        [
+          48,
+          20
+        ]
+      ],
+      "x": [
+        0,
+        22
+      ],
+      "open_faces": [
+        "X0"
+      ],
+      "flat_end_x": 22,
+      "independent": true
+    },
+    "C": {
+      "id": "C",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "center_xy": [
+        35,
+        55
+      ],
+      "diameter": 16,
+      "floor_z": 35,
+      "roof": "R2 only",
+      "mouth": "true oblique-plane circular-cylinder intersection, ellipse in that plane (not diameter in the tilted roof plane)",
+      "true_floor": "flat perpendicular to Z",
+      "through": false,
+      "independent": true
+    },
+    "sections": [
+      {
+        "id": "А-А",
+        "plane": "y=18",
+        "observer_from": "+Y",
+        "features": [
+          "A triangular through opening",
+          "both roof facets"
+        ]
+      },
+      {
+        "id": "Б-Б",
+        "plane": "y=55",
+        "observer_from": "+Y",
+        "features": [
+          "B side recess",
+          "C blind",
+          "both roof facets"
+        ]
+      },
+      {
+        "id": "В-В",
+        "plane": "x=35",
+        "observer_from": "+X",
+        "features": [
+          "C blind vertical true axis",
+          "both roof facets"
+        ]
+      }
+    ]
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "individual_tolerances": null,
+    "general_tolerances": null,
+    "surface_roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "heat_treatment": null,
+    "fits": null,
+    "load": null,
+    "manufacturing_process": null,
+    "tooling": null,
+    "function": null,
+    "functional_wall": null
+  },
+  "layout": "Однолистовой A1. Истинные фронтальная и верхняя проекции, левый торец и три полных разреза; 2:1, при компоновке только допустимые масштабы. Высоты четырёх вершин крыши и габариты, координатная таблица A/B и C, истинный Ø16 только в нормальном направлении (вертикальный цилиндр), отметка Z35 плоского дна, глубина B от левого торца. Не указывать численные производные углы как дополнительные рабочие размеры. Никаких выдуманных требований."
+}

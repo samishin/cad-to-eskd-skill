@@ -1,0 +1,67 @@
+CAD PASS 948 {'A': {'BASE': [1154.3330043442], 'SEGMENT': [359.96037600446004]}, 'B': {'BASE': [1000.0], 'SEGMENT': [738.0000000000033]}, 'C': {'BASE': [934.333004344199, 100.0]}}
+ASSEMBLY PDF PASS {'actual_CAD_contour_segments': 1671, 'actual_dense_raster_witnesses': 8733, 'actual_component_hatch_groups': 5, 'actual_cut_marks': 6, 'actual_directed_arrows': 12, 'cut_mark_length_mm': 8, 'cut_mark_tip_from_outer_end_mm': 2.5, 'cut_mark_minimum_clearance_mm': 10.5, 'actual_table_cells': 12, 'selected_label_digit_font_ratio': 2, 'actual_center_crosses': 2, 'actual_axial_roles': 4, 'actual_text_masks': 10}
+P1 PDF PASS {'actual_CAD_contour_segments': 734, 'actual_dense_raster_witnesses': 3713, 'actual_cut_marks': 2, 'actual_center_crosses': 2, 'actual_radius_through_real_center': True, 'actual_radius_tip_on_true_arc': True, 'selected_label_digit_font_ratio': 2, 'actual_format': 'А2', 'manufacturing_release_allowed': False, 'actual_text_masks': 5}
+P2 PDF PASS {'actual_CAD_contour_segments': 477, 'actual_dense_raster_witnesses': 2224, 'actual_cut_marks': 4, 'actual_center_crosses': 2, 'actual_radius_through_real_center': True, 'actual_radius_tip_on_true_arc': True, 'selected_label_digit_font_ratio': 2, 'actual_format': 'А2', 'manufacturing_release_allowed': False, 'actual_text_masks': 4}
+SPEC PASS 12
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/cadquery/utils.py:82: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+REJECT no_trough
+REJECT trough_radius
+REJECT closed_trough
+REJECT no_base_hole
+REJECT base_hole_shift
+REJECT segment_radius
+REJECT chord_plane
+REJECT no_blind
+REJECT blind_depth
+REJECT through_hole
+REJECT blind_shift
+REJECT segment_shift
+REJECT segment_lift
+REJECT segment_sink
+REJECT segment_y_shift
+REJECT rotate
+REJECT swapped_ids
+REJECT missing_segment
+REJECT duplicate_segment
+REJECT wrong_C_plane
+REJECT missing_hatch
+REJECT same_hatch
+REJECT section_only
+REJECT wrong_label
+REJECT short_cut
+REJECT reverse_A
+REJECT wrong_position
+REJECT wrong_length
+REJECT wrong_table
+REJECT fake_release
+REJECT missing_axes
+REJECT P1_wrong_length
+REJECT P1_wrong_address
+REJECT P1_wrong_dia
+REJECT P1_wrong_radius
+REJECT P1_missing_axes
+REJECT P1_short_cut
+REJECT P2_wrong_length
+REJECT P2_wrong_address
+REJECT P2_wrong_dia
+REJECT P2_wrong_radius
+REJECT P2_missing_axes
+REJECT P2_short_cut
+REJECT P2_wrong_depth
+REJECT spec_wrong_quantity
+REJECT spec_wrong_detail_format
+REJECT spec_wrong_document
+REJECT spec_fake_release
+REJECT spec_fake_fastener
+REJECT spec_form2_wrong_designation
+REJECT mutated_specification.csv
+REJECT mutated_occurrences.csv
+REJECT authority_designation
+REJECT authority_revision
+REJECT authority_manufacturing_release_allowed
+REJECT masked_actual_A_arrow
+REJECT masked_spec_P2_identity
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/cadquery/utils.py:82: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+PASS 57
