@@ -121,4 +121,7 @@ class FinalComplete(unittest.TestCase):
   p=ROOT/'examples/hlr-0393';a=rs.read(p/'corpus-passport.json');g=rs.read(p/'projection-proof.json');self.assertEqual(a['projection_proof_sha256'],hashlib.sha256((p/'projection-proof.json').read_bytes()).hexdigest());self.assertTrue(all(g[k]['old_rejected_as_circular_projection'] for k in ('T','R','D')));self.assertEqual(len(g['glyph_overlap']['old']['findings']),2);self.assertEqual(g['glyph_overlap']['final']['findings'],[])
  def test_358_coverage_planning_only(self):
   from corpus_coverage import coverage
-  c=coverage(rs.read(ROOT/'examples/corpus-v1.json'));self.assertEqual(c['registered'],358);self.assertIsNone(c['verified']);self.assertEqual(c['unclassified'],[]);self.assertEqual(sum(x['registered']for x in c['categories'].values()),358)
+  from eighth_wave_routes import PROFILES as eighth_profiles
+  current=rs.read(ROOT/'examples/corpus-v1.json');historical=dict(current);historical['sheets']=[x for x in current['sheets'] if x['profile'] not in eighth_profiles]
+  c=coverage(historical);self.assertEqual(c['registered'],358);self.assertIsNone(c['verified']);self.assertEqual(c['unclassified'],[]);self.assertEqual(sum(x['registered']for x in c['categories'].values()),358)
+  live=coverage(current);self.assertEqual(live['registered'],len(current['sheets']));self.assertIsNone(live['verified']);self.assertEqual(live['unclassified'],[]);self.assertEqual(sum(x['registered']for x in live['categories'].values()),len(current['sheets']))

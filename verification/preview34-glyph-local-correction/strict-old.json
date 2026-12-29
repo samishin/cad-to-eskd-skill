@@ -1,0 +1,112 @@
+{
+  "target": 500,
+  "verified_training_sheets": 3,
+  "sheets": [
+    {
+      "id": "СПУРВ.0028",
+      "profile": "grouped_plate",
+      "pdf_sha256": "ce139be0b620866d9913f3d9c9ec370e4c385d494c40180a444ebf3e901491ba",
+      "status": "passed",
+      "evidence": {
+        "pdf_sha256": "ce139be0b620866d9913f3d9c9ec370e4c385d494c40180a444ebf3e901491ba",
+        "matrix": [
+          [
+            "СПУРВ.0028",
+            1,
+            "3,2"
+          ],
+          [
+            "-01",
+            2,
+            "3,2"
+          ],
+          [
+            "-02",
+            1,
+            "1,6"
+          ],
+          [
+            "-03",
+            2,
+            "1,6"
+          ]
+        ],
+        "ra_boundaries_mm": [
+          294,
+          318.0,
+          342
+        ],
+        "audit": "two_reopened_step_and_group_matrix",
+        "cad": {
+          "figures": [
+            {
+              "x_mm": 18.0,
+              "floor_z_mm": 2.0,
+              "floor_area_mm2": 50.26548245743669,
+              "det_mm3": -3600.0,
+              "volume_mm3": 25411.969110446007
+            },
+            {
+              "x_mm": -18.0,
+              "floor_z_mm": 2.0,
+              "floor_area_mm2": 50.26548245743669,
+              "det_mm3": 3600.0,
+              "volume_mm3": 25411.96911044601
+            }
+          ],
+          "manufacturing_release_allowed": false
+        },
+        "shape_signature": "grouped_plate_fixed_nominals_v1"
+      },
+      "normative_screen": {
+        "scope": "selected text rules, context review required",
+        "findings": [],
+        "complete_normative_review": false
+      },
+      "elapsed_ms": 635
+    },
+    {
+      "id": "СПУРВ.0050",
+      "profile": "keyed_ring",
+      "pdf_sha256": "cd9e36f76af7aa04e83a2739cc7598dc4c7aa88053f5f950ec97da8223981b8f",
+      "status": "passed",
+      "evidence": {
+        "pdf_sha256": "cd9e36f76af7aa04e83a2739cc7598dc4c7aa88053f5f950ec97da8223981b8f",
+        "section_area_mm2": 558.0,
+        "shifted_section_area_mm2": 534.1207567799925,
+        "hole_axes": 7,
+        "manufacturing_release_allowed": false,
+        "audit": "reopened_keyed_ring_phase_cut_and_mouth",
+        "shape_signature": "f60a371c9e2cdffe497a3d92f8495b7fec2481d6f0caa433cf461c26832e1281"
+      },
+      "normative_screen": {
+        "scope": "selected text rules, context review required",
+        "findings": [],
+        "complete_normative_review": false
+      },
+      "elapsed_ms": 367
+    },
+    {
+      "id": "СПУРВ.0056",
+      "profile": "island_pocket",
+      "pdf_sha256": "1c0758c263a3e4f75db0abbbf64a4cb04e12ae23e0b62fc1763dfcacc011cd20",
+      "status": "passed",
+      "evidence": {
+        "pdf_sha256": "1c0758c263a3e4f75db0abbbf64a4cb04e12ae23e0b62fc1763dfcacc011cd20",
+        "checked_dimensions": 15,
+        "manufacturing_release_allowed": false,
+        "audit": "reopened_recessed_island_and_blind_bore",
+        "shape_signature": "recessed_island_blind_bore_v1"
+      },
+      "normative_screen": {
+        "scope": "selected text rules, context review required",
+        "findings": [],
+        "complete_normative_review": false
+      },
+      "elapsed_ms": 543
+    }
+  ],
+  "manufacturing_release_allowed": false,
+  "normative_screen_flag_count": 0,
+  "complete_normative_review": false
+}

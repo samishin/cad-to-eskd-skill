@@ -76,7 +76,7 @@ def draw(path,g,r,mode=""):
     c.saveState();c.translate(*s.p(293,177.5));c.rotate(90);c.setFont("Drawing",3.8*U);c.drawCentredString(0,0,DIMS[5][0]);c.restoreState()
     leader(s,(102.929,107.929),(121,126),(150,126),"4×R5 ±0,1")
     c.setDash([7*U,1.3*U,1*U,1.3*U])
-    s.line((65,135),(255,135),.18);s.line((160,77),(160,193),.18);c.setDash()
+    s.line((65,135),(255,135),.20);s.line((160,77),(160,193),.20);c.setDash()
     for x in (60,260):cutmark(s,x,135,0,1 if mode=="cut_reverse" else -1,"А")
     for y in (77,193):cutmark(s,160,y,-1,0,"Б",5 if y==193 else 0)
     s.text(160,235,"А–А",7.8);s.text(405,228,"Б–Б",7.8)
@@ -113,7 +113,7 @@ def audit(path,g,r):
         def txt(box):return " ".join(p.get_textbox(fitz.Rect(*(x*U for x in box))).split())
         # Direction and placement of cutting planes: A looks along +Y so X increases
         # to the right on A–A. B looks along -X so Y increases to the right.
-        for a,b,w in [((65,135),(255,135),.18),((160,77),(160,193),.18),
+        for a,b,w in [((65,135),(255,135),.20),((160,77),(160,193),.20),
                       ((60,144),(60,135),.25),((260,144),(260,135),.25),
                       ((169,77),(160,77),.25),((169,193),(160,193),.25)]:
             if not has(a,b,w):raise ValueError("RAMP_CUT_DIRECTION")

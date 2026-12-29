@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0407",
+  "revision": "SOURCE-PLAN-01",
+  "name": "Ролик учебный с двумя разнонаклонными кольцевыми канавками",
+  "profile": "civil_display_stepped_roller_two_annular_cylindrical_floor_grooves_bounded_by_orthogonal_distinct_oblique_plane_pairs_independent_bottom_blind",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "SOURCE_ONLY_NO_CAD_NO_PDF",
+    "scope": "Авторская учебная нерабочая геометрия, гражданский выставочный образец. Без функционального назначения."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "load": null,
+    "strength": null,
+    "process": null,
+    "joining_method": null,
+    "flat_pattern": null,
+    "springback": null,
+    "K_factor": null
+  },
+  "geometry": {
+    "axis": "Z, +X and +Y independently signed reference directions, no rotation or operation claim",
+    "outer_cylinders_z_r": [
+      [
+        0,
+        10,
+        14
+      ],
+      [
+        10,
+        50,
+        20
+      ],
+      [
+        50,
+        60,
+        14
+      ]
+    ],
+    "groove_A": {
+      "annular_radius_range": [
+        16,
+        20
+      ],
+      "lower_plane": "z=23+0.15*x",
+      "upper_plane": "z=26+0.15*x",
+      "axial_width": 3,
+      "normal_width_reference": 2.9668090586048925,
+      "azimuth": "all 360°"
+    },
+    "groove_B": {
+      "annular_radius_range": [
+        17,
+        20
+      ],
+      "lower_plane": "z=36-0.12*y",
+      "upper_plane": "z=39-0.12*y",
+      "axial_width": 3,
+      "normal_width_reference": 2.978630515460766,
+      "azimuth": "all 360°"
+    },
+    "blind_H": {
+      "center_xy": [
+        8,
+        0
+      ],
+      "radius": 2.5,
+      "z_open_floor": [
+        0,
+        5
+      ],
+      "bottom": "flat z=5"
+    },
+    "explicit_nominal_only": true
+  },
+  "views": {
+    "main": "XZ from −Y, true lower/upper z bands; need actual projections of B oblique boundaries",
+    "top": "XY true diameters and independent position H; bottom view if not adequately shown",
+    "А-А": "y=0 full axial cut through A incline and H, B transverse plane horizontal in section",
+    "Б-Б": "x=0 full axial cut through B incline and A transverse plane horizontal in section",
+    "В-В": "z=24.5 transverse full section imaging partial outer ring material; only if actual section distinguished from rear geometry",
+    "detail": "optional scaled section detail of oblique cylindrical groove, only with actual scale and contour locator"
+  },
+  "independent_negative_plan": [
+    "mirror slope A same volume",
+    "mirror slope B same volume",
+    "shift A axial band same volume",
+    "rotate B slope direction to X same volume",
+    "mirror H location same volume",
+    "swap radial depth A/B same total groove volume (addresses fail)",
+    "wrong A slope zero same volume",
+    "wrong B slope zero same volume",
+    "wrong axial width or use normal width as axial",
+    "replace cylindrical groove floor with faceted approximation",
+    "missing H or through H",
+    "wrong H depth",
+    "move one groove onto shoulder or join bands",
+    "incorrect cut address x/y",
+    "section hatch omitted",
+    "false rear contour",
+    "dimension label or groove slope masked",
+    "invented fit/load/mass claim"
+  ]
+}

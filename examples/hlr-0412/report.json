@@ -1,0 +1,325 @@
+{
+  "status": "pass",
+  "designation": "СПУРВ.0412",
+  "cad": {
+    "faces": 18,
+    "actual_cylinders": [
+      {
+        "feature": "lower_stem",
+        "radius": 6,
+        "center": [
+          0,
+          0
+        ],
+        "extent": [
+          0,
+          10
+        ],
+        "area": 376.99111843077515,
+        "actual_boundary_arc_lengths": [
+          37.69911184307752,
+          37.69911184307752
+        ]
+      },
+      {
+        "feature": "upper_stem",
+        "radius": 6,
+        "center": [
+          0,
+          0
+        ],
+        "extent": [
+          13,
+          24
+        ],
+        "area": 414.6902302738527,
+        "actual_boundary_arc_lengths": [
+          37.69911184307752,
+          37.69911184307752
+        ]
+      },
+      {
+        "feature": "groove",
+        "radius": 5,
+        "center": [
+          0,
+          0
+        ],
+        "extent": [
+          10,
+          13
+        ],
+        "area": 94.24777960769376,
+        "actual_boundary_arc_lengths": [
+          31.41592653589793,
+          31.41592653589793
+        ]
+      },
+      {
+        "feature": "C1",
+        "radius": 2,
+        "center": [
+          0,
+          -1
+        ],
+        "extent": [
+          29,
+          34
+        ],
+        "area": 31.415926535897928,
+        "actual_boundary_arc_lengths": [
+          6.283185307179586,
+          6.283185307179586
+        ]
+      },
+      {
+        "feature": "C2",
+        "radius": 2,
+        "center": [
+          0,
+          5
+        ],
+        "extent": [
+          29,
+          34
+        ],
+        "area": 31.41592653589999,
+        "actual_boundary_arc_lengths": [
+          6.283185307179586,
+          6.283185307179586
+        ]
+      }
+    ],
+    "actual_roof_planes": [
+      {
+        "feature": "A",
+        "normal": [
+          -0.19611613513818402,
+          0.0,
+          0.9805806756909201
+        ],
+        "center": [
+          9.294141721654007,
+          0,
+          30.6588283443308
+        ],
+        "area": 148.04580099138312,
+        "actual_shared_edge_curve_types": [
+          "ELLIPSE",
+          "ELLIPSE"
+        ],
+        "actual_boundary_samples": 102,
+        "max_residual_mm": 2.8563817977556027e-12
+      },
+      {
+        "feature": "B",
+        "normal": [
+          0.0,
+          0.09950371902099893,
+          0.9950371902099893
+        ],
+        "center": [
+          -9.294141721654007,
+          0,
+          31
+        ],
+        "area": 145.89490020839636,
+        "actual_shared_edge_curve_types": [
+          "ELLIPSE"
+        ],
+        "actual_boundary_samples": 51,
+        "max_residual_mm": 1.9895196601282805e-13
+      }
+    ],
+    "actual_void_volumes": [
+      485.04073451222354,
+      435.51255470799384,
+      182.83185307179724,
+      103.67255756846322
+    ],
+    "analytic_volume_mm3": 7664.7999538965505,
+    "actual_volume_mm3": 7664.799951689186,
+    "source_probes": 7591,
+    "actual_BRep_section_areas_mm2": [
+      492.4000000001158,
+      137.17142559585545,
+      512.0
+    ],
+    "analytic_section_areas_mm2": [
+      492.4,
+      137.17142559585795,
+      512.0
+    ]
+  },
+  "pdf": {
+    "true_HLR_segments": [
+      59,
+      510,
+      151,
+      56,
+      8,
+      49
+    ],
+    "actual_contour_ink": 6211,
+    "actual_rear_and_hatch": [
+      {
+        "sample_counts": [
+          2075,
+          1886
+        ],
+        "ratios": [
+          0.0,
+          1.0
+        ],
+        "rear_only": 86
+      },
+      {
+        "sample_counts": [
+          723,
+          515
+        ],
+        "ratios": [
+          0.0,
+          1.0
+        ],
+        "rear_only": 0
+      },
+      {
+        "sample_counts": [
+          2017,
+          1963
+        ],
+        "ratios": [
+          0.0,
+          1.0
+        ],
+        "rear_only": 177
+      }
+    ],
+    "actual_mappings_5_to_1": 6,
+    "actual_cut_arrows": 6,
+    "actual_sight_arrows": 1,
+    "actual_cut_open_stroke_mm": 8,
+    "actual_cut_outer_offset_mm": 2.5,
+    "actual_centerline_segments": 164,
+    "actual_extension_segments": 13,
+    "actual_extension_raster_samples": 39,
+    "selected_glyph_1200dpi": 515,
+    "aux": {
+      "cells": 7,
+      "upper_mm": [
+        302.00017700195303,
+        422.00017700195303
+      ],
+      "lower_mm": [
+        444.00017700195303,
+        589.000177001953
+      ],
+      "gap_mm": 22,
+      "field26_designation": "СПУРВ.0412",
+      "rotation_deg": 180,
+      "glyph_dark_pixels": [
+        1006,
+        1347,
+        1306,
+        1364,
+        2213,
+        233,
+        1214,
+        1520,
+        779,
+        1191
+      ]
+    }
+  },
+  "glyph": {
+    "dpi": 600,
+    "glyph_source_identity": true,
+    "exact_painting_paths_and_clips_identity": true,
+    "all_text_runs": 93,
+    "overlap_cases": [],
+    "new_only_cases": [],
+    "total_added_pixels": 0,
+    "manufacturing_release_allowed": false
+  },
+  "actual_same_volume_negative_deltas_mm3": {
+    "mirror_reliefs": {
+      "delta_mm3": -2.596351805550512e-06,
+      "actual_changed_address_probes": 238
+    },
+    "A_reverse_centroid": {
+      "delta_mm3": 9.4190118034021e-06,
+      "actual_changed_address_probes": 111
+    },
+    "A_flat_centroid": {
+      "delta_mm3": 4.709204404207412e-06,
+      "actual_changed_address_probes": 74
+    },
+    "B_slope_mirror": {
+      "delta_mm3": -5.003705155104399e-06,
+      "actual_changed_address_probes": 129
+    },
+    "C_mirror": {
+      "delta_mm3": 1.0743679013103247e-07,
+      "actual_changed_address_probes": 392
+    },
+    "groove_shift": {
+      "delta_mm3": 1.8189894035458565e-12,
+      "actual_changed_address_probes": 288
+    }
+  },
+  "rejected_negatives": {
+    "STEP.mirror_reliefs": "actual addressed true inclined plane normal center area",
+    "STEP.A_reverse_centroid": "actual addressed true inclined plane normal center area",
+    "STEP.A_flat_centroid": "actual addressed true inclined plane normal center area",
+    "STEP.B_slope_mirror": "actual addressed true inclined plane normal center area",
+    "STEP.C_mirror": "unique actual addressed cylinder",
+    "STEP.groove_shift": "unique actual addressed cylinder",
+    "STEP.wrong_A_slope": "independent exact nominal volume",
+    "STEP.wrong_cap_boundary": "independent exact nominal volume",
+    "STEP.missing_A": "true six cylinders and twelve planes",
+    "STEP.missing_B": "true six cylinders and twelve planes",
+    "STEP.wrong_C_radius": "independent exact nominal volume",
+    "STEP.C_through": "independent exact nominal volume",
+    "STEP.wrong_C_floor": "independent exact nominal volume",
+    "STEP.missing_C": "true six cylinders and twelve planes",
+    "STEP.wrong_groove_root": "independent exact nominal volume",
+    "STEP.partial_groove": "true six cylinders and twelve planes",
+    "PDF.wrong_head_d": "('addressed text', '⌀28', 130.0, 109.4)",
+    "PDF.wrong_height": "('addressed text', '34', 38.2, 210.0)",
+    "PDF.wrong_groove": "('addressed text', '⌀10', 221.5, 214.5)",
+    "PDF.wrong_R": "('addressed text', 'R2', 230.0, 381.5)",
+    "PDF.wrong_C_depth": "('addressed text', '5', 800.2, 137.5)",
+    "PDF.wrong_slope": "false slope annotation",
+    "PDF.wrong_note": "('addressed text', '1. Материал, допуски, шероховатость', 652, 479)",
+    "PDF.wrong_caption": "('addressed text', 'Б-Б', 345, 414)",
+    "PDF.reverse_А": "actual cut stroke8 and outer offset2.5",
+    "PDF.reverse_Б": "actual cut stroke8 and outer offset2.5",
+    "PDF.reverse_В": "actual cut stroke8 and outer offset2.5",
+    "PDF.bad_offset": "actual cut stroke8 and outer offset2.5",
+    "PDF.short_stroke": "actual cut stroke8 and outer offset2.5",
+    "PDF.solid_axis": "actual addressed centreline segment width",
+    "PDF.wrong_scale_B": "('native contour exact address + physical scale', (296.01020514433645, 480.0), (296.01020514433645, 440.10102051443374))",
+    "PDF.missing_rear_A": "('native contour exact address + physical scale', (525.0, 125.0), (505.0, 125.0))",
+    "PDF.missing_hatch_A": "('actual material hatch', 0, [2075, 1886], [np.float64(0.0), np.float64(0.0)])",
+    "masked_field26": "field26 actual ink",
+    "masked_contour": "unsupported overpaint / masked physical ink",
+    "masked_cut": "unsupported overpaint / masked physical ink",
+    "masked_dimension": "unsupported overpaint / masked physical ink",
+    "masked_axis": "unsupported overpaint / masked physical ink",
+    "masked_table": "unsupported overpaint / masked physical ink",
+    "masked_relief_boundary": "unsupported overpaint / masked physical ink",
+    "material_invent": "raw authority SHA mismatch: manual",
+    "tolerance_invent": "raw authority SHA mismatch: manual",
+    "roughness_invent": "raw authority SHA mismatch: manual",
+    "load_invent": "raw authority SHA mismatch: manual",
+    "release_true": "raw authority SHA mismatch: manual"
+  },
+  "negative_count": 45,
+  "exact_pdf_replay": true,
+  "step_sha256": "9e5e192f406691bd047ac36bba4136968c5372436aec6f08b61db880d023935b",
+  "pdf_sha256": "1ecfc9e7054e7cbb9ee1aea450947f7d9c71fa4d86c86e22150221399785c040",
+  "raw_authority_sha256": "02ff78891d883919ce984b482e3d9e0282df0fb580fda8b8843cd4d56e656104",
+  "manufacturing_release_allowed": false,
+  "raster_short_segment_rule": "all segments exact vector; below 0.08mm raster sample uses immediate 1-pixel neighbourhood (0.088mm at matrix4), larger exact center; if [0.08,0.2] mm segment fails coarse quantized center, require exact local 1200dpi center, no expanded radius."
+}

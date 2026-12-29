@@ -1,0 +1,47 @@
+{
+  "target": 500,
+  "verified_training_sheets": 2,
+  "sheets": [
+    {
+      "id": "СПУРВ.0055",
+      "profile": "ramp_pocket",
+      "pdf_sha256": "37a2a89e73154a243ef309d70c05799cd587c6250cae8a2cce5bfdb17263fe04",
+      "status": "passed",
+      "evidence": {
+        "pdf_sha256": "37a2a89e73154a243ef309d70c05799cd587c6250cae8a2cce5bfdb17263fe04",
+        "checked_dimensions": 10,
+        "manufacturing_release_allowed": false,
+        "audit": "reopened_ramp_floor_addresses",
+        "shape_signature": "ramp_rounded_pocket_v1"
+      },
+      "normative_screen": {
+        "scope": "selected text rules, context review required",
+        "findings": [],
+        "complete_normative_review": false
+      },
+      "elapsed_ms": 450
+    },
+    {
+      "id": "СПУРВ.0056",
+      "profile": "island_pocket",
+      "pdf_sha256": "1c0758c263a3e4f75db0abbbf64a4cb04e12ae23e0b62fc1763dfcacc011cd20",
+      "status": "passed",
+      "evidence": {
+        "pdf_sha256": "1c0758c263a3e4f75db0abbbf64a4cb04e12ae23e0b62fc1763dfcacc011cd20",
+        "checked_dimensions": 15,
+        "manufacturing_release_allowed": false,
+        "audit": "reopened_recessed_island_and_blind_bore",
+        "shape_signature": "recessed_island_blind_bore_v1"
+      },
+      "normative_screen": {
+        "scope": "selected text rules, context review required",
+        "findings": [],
+        "complete_normative_review": false
+      },
+      "elapsed_ms": 501
+    }
+  ],
+  "manufacturing_release_allowed": false,
+  "normative_screen_flag_count": 0,
+  "complete_normative_review": false
+}

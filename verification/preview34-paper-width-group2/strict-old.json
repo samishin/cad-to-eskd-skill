@@ -1,0 +1,72 @@
+{
+  "target": 500,
+  "verified_training_sheets": 3,
+  "sheets": [
+    {
+      "id": "СПУРВ.0047",
+      "profile": "external_adapter",
+      "pdf_sha256": "d99de17135484900b5686b97f0d50886bdf1f951dc7124dc6fc0418c500d86ea",
+      "status": "passed",
+      "evidence": {
+        "pdf_sha256": "d99de17135484900b5686b97f0d50886bdf1f951dc7124dc6fc0418c500d86ea",
+        "verified_axes": 14,
+        "front_mouths": 4,
+        "rear_mouths": 4,
+        "manufacturing_release_allowed": false,
+        "audit": "reopened_external_adapter_addresses_and_source_requirements",
+        "shape_signature": "251d6debe265499711d7a62d51bb4a719d53ffbf2f766a19247710cad011999c"
+      },
+      "normative_screen": {
+        "scope": "selected text rules, context review required",
+        "findings": [],
+        "complete_normative_review": false
+      },
+      "elapsed_ms": 476
+    },
+    {
+      "id": "СПУРВ.0049",
+      "profile": "external_insert",
+      "pdf_sha256": "f7c339fc45ddf5163693bdfd62d930fd115305620385669e3de7fcbd7351e7a7",
+      "status": "passed",
+      "evidence": {
+        "pdf_sha256": "f7c339fc45ddf5163693bdfd62d930fd115305620385669e3de7fcbd7351e7a7",
+        "verified_axes": 8,
+        "insert_records": 4,
+        "bevels": 4,
+        "manufacturing_release_allowed": false,
+        "audit": "reopened_external_insert_addresses_and_source_requirements",
+        "shape_signature": "b0943338013efc1b45546b2683fb6c8590ad144af112b1c1ca5382125a501bea"
+      },
+      "normative_screen": {
+        "scope": "selected text rules, context review required",
+        "findings": [],
+        "complete_normative_review": false
+      },
+      "elapsed_ms": 577
+    },
+    {
+      "id": "СПУРВ.0050",
+      "profile": "keyed_ring",
+      "pdf_sha256": "3f1a9ad076bcab112352ca9e0a2a665c2b2dc19e8d08333b6d77fa59b7282e1c",
+      "status": "passed",
+      "evidence": {
+        "pdf_sha256": "3f1a9ad076bcab112352ca9e0a2a665c2b2dc19e8d08333b6d77fa59b7282e1c",
+        "section_area_mm2": 558.0,
+        "shifted_section_area_mm2": 534.1207567799925,
+        "hole_axes": 7,
+        "manufacturing_release_allowed": false,
+        "audit": "reopened_keyed_ring_phase_cut_and_mouth",
+        "shape_signature": "f60a371c9e2cdffe497a3d92f8495b7fec2481d6f0caa433cf461c26832e1281"
+      },
+      "normative_screen": {
+        "scope": "selected text rules, context review required",
+        "findings": [],
+        "complete_normative_review": false
+      },
+      "elapsed_ms": 301
+    }
+  ],
+  "manufacturing_release_allowed": false,
+  "normative_screen_flag_count": 0,
+  "complete_normative_review": false
+}

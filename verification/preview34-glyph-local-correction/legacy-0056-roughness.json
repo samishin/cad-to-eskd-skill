@@ -1,0 +1,44 @@
+[
+  {
+    "id": "0056",
+    "scope": "historical semantic scenarios recreated on actual width-corrected author, combined legacy-like, earlier historical original PDF bytes not available",
+    "cases": [
+      {
+        "scenario": "local_above_shelf",
+        "sha256": "da9dd8b2da91f65314dd3768609a87df45e2cf4b0be73f05312d7e6ba91012a0",
+        "reason": "ISLAND_RA_VALUE_OR_TEXT_ADDRESS"
+      },
+      {
+        "scenario": "main_above_shelf",
+        "sha256": "052868e950a74ec619d6e144e5f337680fa33db9ebc19017001333f8a7644491",
+        "reason": "ISLAND_RA_VALUE_OR_TEXT_ADDRESS"
+      },
+      {
+        "scenario": "general_unscaled",
+        "sha256": "0457d2db60a6c578555b71b3d8fef0905cf235b20d3a40f9e7a645c9729e2907",
+        "reason": "ISLAND_RA_GEOMETRY_OR_WIDTH"
+      },
+      {
+        "scenario": "bracket_oversized",
+        "sha256": "f047b51dc84af2a5f1467f646d6981f7bf7049f3d81a5d64697a11d7aa66bcba",
+        "reason": "ISLAND_RA_GEOMETRY_OR_WIDTH"
+      },
+      {
+        "scenario": "wrong_local_Ra",
+        "sha256": "d05e195628f304ef226c56e5fded21bb0d27f9396dfa1edd3e4e174b95ec022e",
+        "reason": "ISLAND_RA_VALUE_OR_TEXT_ADDRESS"
+      },
+      {
+        "scenario": "combined_legacy_like_not_historical_bytes",
+        "sha256": "64995bbd5916fb67498e0f2a15f440fe470cc8590bf00fb105ea9a5c6896970c",
+        "reason": "ISLAND_RA_VALUE_OR_TEXT_ADDRESS"
+      },
+      {
+        "scenario": "ra_swap",
+        "sha256": "e697b60a8d6fa90b498609951200e1a6020e234bd9a743db4f84285fd92be2b4",
+        "reason": "ISLAND_RA",
+        "historical_independent_gate": "ISLAND_RA_LEADER_ADDRESS"
+      }
+    ]
+  }
+]

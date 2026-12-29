@@ -1,0 +1,80 @@
+[
+  {
+    "id": "0055",
+    "scope": "historical semantic scenarios recreated on actual width-corrected author, combined legacy-like, earlier historical original PDF bytes not available",
+    "cases": [
+      {
+        "scenario": "local_above_shelf",
+        "sha256": "91901132412661f43a7a18d600c475fd646da58bed8cd56ee2359f03ea8a70a4",
+        "reason": "RAMP_RA_VALUE_OR_TEXT_ADDRESS"
+      },
+      {
+        "scenario": "main_above_shelf",
+        "sha256": "34e21eea1e20d98d9396c6c86740cbaeb6db9aac758652abb884691d5afb3071",
+        "reason": "RAMP_RA_VALUE_OR_TEXT_ADDRESS"
+      },
+      {
+        "scenario": "general_unscaled",
+        "sha256": "11acaef2f19eced5b980cbddc1998e7a0c1df9486e06547077ee3ce405dafef4",
+        "reason": "RAMP_RA_GEOMETRY_OR_WIDTH"
+      },
+      {
+        "scenario": "bracket_oversized",
+        "sha256": "ba5f207e2f1e2a388e4b8dbaa5b1682fceb84f4ef47acdb66a0ac6a119c72ffe",
+        "reason": "RAMP_RA_GEOMETRY_OR_WIDTH"
+      },
+      {
+        "scenario": "wrong_local_Ra",
+        "sha256": "1b6415aa3d86d623d29e583e1e1124e8cd95321d509e34454e285ddc006bb8fc",
+        "reason": "RAMP_RA_VALUE_OR_TEXT_ADDRESS"
+      },
+      {
+        "scenario": "combined_legacy_like_not_historical_bytes",
+        "sha256": "0222dc0cd4bdc7cb2a7cfdff99efdfd6485f54c7061365bba85da545e3085fc9",
+        "reason": "RAMP_RA_VALUE_OR_TEXT_ADDRESS"
+      }
+    ]
+  },
+  {
+    "id": "0056",
+    "scope": "historical semantic scenarios recreated on actual width-corrected author, combined legacy-like, earlier historical original PDF bytes not available",
+    "cases": [
+      {
+        "scenario": "local_above_shelf",
+        "sha256": "2cf641493ad6ed3c20107233be830009cde831b7ce9be4ad1b3a214f44d441dc",
+        "reason": "ISLAND_RA_VALUE_OR_TEXT_ADDRESS"
+      },
+      {
+        "scenario": "main_above_shelf",
+        "sha256": "0e5a752f27d03640cc6121eede00629f45bf0f6a62c2aecadf31d69ecf0fd7a2",
+        "reason": "ISLAND_RA_VALUE_OR_TEXT_ADDRESS"
+      },
+      {
+        "scenario": "general_unscaled",
+        "sha256": "0d9a5bf08e25d2ac35cd26044e56b933c45303b3a222c04d2186a9ae0c8034c5",
+        "reason": "ISLAND_RA_GEOMETRY_OR_WIDTH"
+      },
+      {
+        "scenario": "bracket_oversized",
+        "sha256": "2631c77345f00d591bea8f2ec3b7ea925a00635a9bde4d56c4f6cd2a9104446b",
+        "reason": "ISLAND_RA_GEOMETRY_OR_WIDTH"
+      },
+      {
+        "scenario": "wrong_local_Ra",
+        "sha256": "4a28398ba75c6f8ecc8a8ac8a3ae12aef16b2ac1a4e5f0c2416c0d6028f5d1e4",
+        "reason": "ISLAND_RA_VALUE_OR_TEXT_ADDRESS"
+      },
+      {
+        "scenario": "combined_legacy_like_not_historical_bytes",
+        "sha256": "71a6bb50953fb7dec318a013a5ce9100b605429c4d20fd71d682161f1b512edf",
+        "reason": "ISLAND_RA_VALUE_OR_TEXT_ADDRESS"
+      },
+      {
+        "scenario": "ra_swap",
+        "sha256": "30663037cf10f4e636cb8168edc3fd37d2af9e18e42af04a29e863f743918b5f",
+        "reason": "ISLAND_RA",
+        "historical_independent_gate": "ISLAND_RA_LEADER_ADDRESS"
+      }
+    ]
+  }
+]

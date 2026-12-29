@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0409",
+  "revision": "SOURCE-PLAN-01",
+  "name": "Втулка учебная с пространственным четырёхугольным проходом",
+  "profile": "civil_educational_flanged_bushing_single_bilinear_twisted_quadrilateral_through_bore_distinct_offset_rectangular_mouths_independent_opposite_end_blinds",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "source_only_plan_no_actual_model_or_drawing",
+    "scope": "Original civil nonfunctional educational geometry, no actual CAD/PDF or release."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "load": null,
+    "strength": null,
+    "balance": null,
+    "process": null,
+    "joining_method": null,
+    "thread": null,
+    "fastening_function": null
+  },
+  "geometry": {
+    "outer_cylinders_z_r": [
+      [
+        0,
+        32,
+        24
+      ],
+      [
+        32,
+        40,
+        31
+      ]
+    ],
+    "through_quadrilateral": {
+      "lower_extruded_z": [
+        0,
+        8
+      ],
+      "lower_center_xy": [
+        -2,
+        0
+      ],
+      "lower_half_edge_u": [
+        8,
+        0
+      ],
+      "lower_half_edge_v": [
+        0,
+        5
+      ],
+      "upper_extruded_z": [
+        28,
+        40
+      ],
+      "upper_center_xy": [
+        3,
+        -1
+      ],
+      "upper_half_edge_u": [
+        3.6,
+        4.8
+      ],
+      "upper_half_edge_v": [
+        -6.4,
+        4.8
+      ],
+      "upper_rotation_cos_sin": [
+        0.6,
+        0.8
+      ],
+      "transition_z": [
+        8,
+        28
+      ],
+      "rule": "for t=(z-8)/20 linearly interpolate c,u,v. Four vertices c±u±v with fixed signs. Four true bilinear ruled side surfaces, no interpolation of angle, no faceting, no claim of planar transition walls. Positive determinant throughout."
+    },
+    "independent_lower_blind_H": {
+      "center_xy": [
+        17,
+        0
+      ],
+      "radius": 3,
+      "z_open_floor": [
+        0,
+        5
+      ]
+    },
+    "independent_upper_blind_K": {
+      "center_xy": [
+        -20,
+        0
+      ],
+      "radius": 2.5,
+      "z_floor_open": [
+        35,
+        40
+      ]
+    },
+    "explicit_nominal_only": true,
+    "thread": null
+  },
+  "views": {
+    "A1": "2:1 if actual physical proof. True top/bottom showing rotated upper/lower rectangular opening and independent H/K; two orthogonal longitudinal views; full section A-A y0, B-B x0 across actual changing through quadrilateral and lower H if applicable (separate y0 for both lower H x17 and upper K x−20), true intermediate transverse stages Z8,Z18,Z28 (or Z4/Z18/Z34 showing two constant and one bilinear); physical actual material/behind contours, no fake vertical or conical transition. Coordinate table of four ordered vertices at Z8 and Z28, fixed vertex correspondence and linear interpolation per Z, independent rotation of upper mouth cos3/5 sin4/5. Outer Ø48/62 and Z32/40; separate Ø6 depth5 and Ø5 depth5. Actual BRep bilinear face degree1×1 or exact equivalent; test all 4 nonplanarity triple products and station determinant/actual vertices. Explicit source addresses and axes, no false common axis for bore."
+  },
+  "independent_negative_plan": [
+    "mirror_twist_y (same volume)",
+    "rotate_bore_90 (same volume)",
+    "rotate_bore_180 (same volume)",
+    "shift_bore_y (same volume)",
+    "shift_H (same volume)",
+    "mirror_K_x (same volume)",
+    "wrong_correspondence_one_corner",
+    "smooth_instead_of_ruled",
+    "wrong_upper_phase",
+    "wrong_transition_level",
+    "wrong_lower_rect",
+    "wrong_upper_rect",
+    "missing_transition_or_blind_through",
+    "wrong_H_depth",
+    "wrong_K_depth",
+    "H/K_swapped",
+    "wrong ordered corner address",
+    "fake common axis",
+    "wrong section/arrow/scale",
+    "mask real line",
+    "invented material/tol/Ra/load"
+  ]
+}

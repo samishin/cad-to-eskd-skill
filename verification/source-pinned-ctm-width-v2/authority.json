@@ -1,0 +1,92 @@
+{
+  "0051": {
+    "pdf": "examples/split-instrument-holder/drawing.pdf",
+    "pdf_sha256": "4f8241d24463d3ee6c90d9f9f7e0e8ae7c90f6254781656560bc327bd17ba432",
+    "indices": [
+      12
+    ],
+    "width": 0.24,
+    "role": "diameter dimension line ⌀30 at rotated view angle −45°, source width .24",
+    "sources": {
+      "scripts/split_instrument_holder_sheet.py": "8714a184e06e31ba576cfc2fd0fba0e835636409c24d0d1b26d01d1a5ecf3b2b",
+      "scripts/assembly_sheet.py": "cba5ae9332a545da51299d3928fdc015f7dc465c0aa329ceca7050eb9a5f8a38"
+    },
+    "registry_row": {
+      "id": "СПУРВ.0051",
+      "profile": "split_instrument_holder",
+      "step": "examples/split-instrument-holder/holder.step",
+      "pdf": "examples/split-instrument-holder/drawing.pdf",
+      "requirements": "examples/split-instrument-holder/requirements.json",
+      "cad_sha256": "e1b232493e0ff2ad46421b4f9f365311ce3bde7ee81d58773350d7594034b47d",
+      "pdf_sha256": "4f8241d24463d3ee6c90d9f9f7e0e8ae7c90f6254781656560bc327bd17ba432",
+      "requirements_sha256": "60d0e8500fbfe26fa07d21baa7756bf22d6b05416bcb091377e188b7496ac0f4",
+      "status": "training"
+    },
+    "immutable_authority_files": {
+      "examples/split-instrument-holder/requirements.json": "60d0e8500fbfe26fa07d21baa7756bf22d6b05416bcb091377e188b7496ac0f4",
+      "examples/split-instrument-holder/holder.step": "e1b232493e0ff2ad46421b4f9f365311ce3bde7ee81d58773350d7594034b47d"
+    }
+  },
+  "0071": {
+    "pdf": "examples/hlr-0071/SPURV-0071.pdf",
+    "pdf_sha256": "abfe289ac058485dc58d079afa7e451dd5b1ac6e3106dc24ab22b3ee4b56e37e",
+    "indices": [
+      4136,
+      4137,
+      4138
+    ],
+    "width": 0.22,
+    "role": "rotated local roughness Ra 3,2 symbol; special role not general line conformity",
+    "sources": {
+      "examples/hlr-0071/drawing.py": "986c498a4dda7ded29556512fb83cfcf0005900b8d98ddabafdaf9a2680ab244",
+      "examples/hlr-0071/sheet_style.py": "f412e5982cc6e4a37de1eccbbdcbd106c640f4b124960d2b16b9a6a7319d995f",
+      "examples/hlr-0071/assembly_sheet.py": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94"
+    },
+    "registry_row": {
+      "id": "СПУРВ.0071",
+      "profile": "inclined_metrology_seat",
+      "step": "examples/hlr-0071/SPURV-0071.step",
+      "pdf": "examples/hlr-0071/SPURV-0071.pdf",
+      "requirements": "examples/hlr-0071/corpus-passport.json",
+      "cad_sha256": "211573badea0f2d9219b74e4213547c259ff91d0c80f5c531da5c0089ce6c19d",
+      "pdf_sha256": "abfe289ac058485dc58d079afa7e451dd5b1ac6e3106dc24ab22b3ee4b56e37e",
+      "requirements_sha256": "981cc8a563cfb6dabfb431d2b46af18125a03023138caa961be699fac4068605",
+      "status": "training"
+    },
+    "immutable_authority_files": {
+      "examples/hlr-0071/corpus-passport.json": "981cc8a563cfb6dabfb431d2b46af18125a03023138caa961be699fac4068605",
+      "examples/hlr-0071/SPURV-0071.step": "211573badea0f2d9219b74e4213547c259ff91d0c80f5c531da5c0089ce6c19d",
+      "examples/hlr-0071/requirements.json": "8bafde04f6caaad54b67b14eef508ff7cb8bafe42894a73cb528f7b1624cf0c1"
+    }
+  },
+  "0243": {
+    "pdf": "examples/hlr-0243/SPURV-0243.pdf",
+    "pdf_sha256": "3cd5f5eded71b8b2b97c1007d11d88f9e620c594d45fdb59285a21589b545eb2",
+    "indices": [
+      457
+    ],
+    "width": 0.2,
+    "role": "rotated TED 45° frame, straight side interiors only, miter corners not certified",
+    "sources": {
+      "examples/hlr-0243/drawing.py": "ac2ea4c7e2920c039eee55b6a2064aee7c95a31852dedf0a2f4120322406444c",
+      "examples/hlr-0243/sheet_style.py": "6273c8ee0a0c64566c2c8b5dfa3c39bb5a240277931eab998880e2a8ffeba8be",
+      "examples/hlr-0243/assembly_sheet.py": "49fc3ead18d8d95bc39e6cb469711875048cafca1be635144bf23c01c6f5bc94"
+    },
+    "registry_row": {
+      "id": "СПУРВ.0243",
+      "profile": "civil_measurement_support_limited_planar_datum_two_orthogonal_sloping_planar_faces",
+      "step": "examples/hlr-0243/SPURV-0243.step",
+      "pdf": "examples/hlr-0243/SPURV-0243.pdf",
+      "requirements": "examples/hlr-0243/corpus-passport.json",
+      "cad_sha256": "f3b22e03873fb6cd2f46667ca1ab0c6f630580b4bc95206bcdf975b4879d4ed5",
+      "pdf_sha256": "3cd5f5eded71b8b2b97c1007d11d88f9e620c594d45fdb59285a21589b545eb2",
+      "requirements_sha256": "220f316eb05f330b3c32cabd2f61387913bb000fce8aace1f76f7dbc84eb0f8e",
+      "status": "training"
+    },
+    "immutable_authority_files": {
+      "examples/hlr-0243/corpus-passport.json": "220f316eb05f330b3c32cabd2f61387913bb000fce8aace1f76f7dbc84eb0f8e",
+      "examples/hlr-0243/SPURV-0243.step": "f3b22e03873fb6cd2f46667ca1ab0c6f630580b4bc95206bcdf975b4879d4ed5",
+      "examples/hlr-0243/requirements.json": "f2c9b4e120f8e56b32b9f7efe163979565339516471cdc8e18759fa6b21ca42b"
+    }
+  }
+}

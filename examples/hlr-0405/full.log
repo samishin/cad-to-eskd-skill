@@ -1,0 +1,31 @@
+LIGHT {'actual_adaptive_volume_mm3': 89239.99999999988, 'actual_faces': 23, 'actual_probes': 4116, 'void_components_relative_gross': 2, 'actual_separate_void_volumes': [140712.0, 448.0000000003057], 'actual_floor_normal': (-0.12403473458920847, 0, 0.9922778767136677), 'actual_floor_area': 225.74321695235938, 'actual_material_sections': {'A': {'loop_areas_mm2': [60.0, 816.0], 'independent_exact_area': 876}, 'B': {'loop_areas_mm2': [60.0, 660.0], 'independent_exact_area': 720}, 'C': {'loop_areas_mm2': [858.0], 'independent_exact_area': 858}, 'V': {'loop_areas_mm2': [916.0000000000001], 'independent_exact_area': 916}, 'G': {'loop_areas_mm2': [1560.0], 'independent_exact_area': 1560}, 'E': {'loop_areas_mm2': [1632.0], 'independent_exact_area': 1632}}} {'contours': 150, 'raster': 19558, 'cut_marks': 12, 'cut_stroke_mm': 8, 'cut_offset_mm': 2.5, 'hatch_groups': 6, 'actual_rear_window_unhatched': True, 'actual_min_distinct_role_stroke_clearance_mm': 10.606601717798213, 'actual_signed_slope_symbol': True}
+REPLAY PASS
+REJECT corner_mirror 
+REJECT corner_single 
+REJECT corner_split 
+REJECT corner_low 
+REJECT corner_high 
+REJECT notch_shift 
+REJECT notch_closed 
+REJECT notch_shallow 
+REJECT roof_shift 
+REJECT slope_reverse 
+REJECT flat 
+REJECT breach 
+REJECT wall 
+REJECT wrong_B ('actual CAD contour', (195.0, 395.0), (67.00000000000001, 395.0))
+REJECT wrong_bottom ('actual CAD contour', (260.0, 212.0), (260.0, 340.0))
+REJECT missing_hatch actual hatch clips
+REJECT short_cut cut stroke length8 and outer offset2.5
+REJECT reverse_A 
+REJECT false_gap_hatch actual hatch clips
+REJECT no_rear_G ('actual CAD contour', (460.0, 340.0), (460.0, 312.0))
+REJECT wrong_window_address ('address label', '0–16', 134.5, 534)
+REJECT slope_sign 
+REJECT wrong_slope ('address label', '1:8', 624, 378.5)
+REJECT authority_designation 
+REJECT authority_revision 
+REJECT authority_manufacturing_release_allowed 
+REJECT covered_actual_glyph actual selected glyph masked
+REJECT physical_actual_glyph_collision actual glyph overlap
+PASS 28

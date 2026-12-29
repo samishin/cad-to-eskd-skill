@@ -1,0 +1,60 @@
+[
+  {
+    "id": "0028",
+    "cases": [
+      {
+        "name": "label_back_on_old_collision",
+        "actual_1200_reintroduced_collision": {
+          "dpi": 1200,
+          "glyph_pixels": 4598,
+          "overlap_pixels": 1032
+        },
+        "exact_gate_rejected": "EXACT_OPERATOR_LOCALITY",
+        "sha256": "a5948a370e52bda0ef81d34cd26ceed17e1818ef3c65122de541f37b050541ed"
+      }
+    ],
+    "old_source_audit_rejected": "PDF_RA_TARGET"
+  },
+  {
+    "id": "0050",
+    "cases": [
+      {
+        "name": "label_back_on_old_collision",
+        "actual_1200_reintroduced_collision": {
+          "dpi": 1200,
+          "glyph_pixels": 4674,
+          "overlap_pixels": 294
+        },
+        "exact_gate_rejected": "EXACT_OPERATOR_LOCALITY",
+        "sha256": "8860f080da3ae96d80fbb67441f18db6adc9f00e02a4fbd4d4a23f06eb62aad3"
+      },
+      {
+        "name": "clip_removed_original_axis_restored",
+        "actual_1200_reintroduced_collision": {
+          "dpi": 1200,
+          "glyph_pixels": 4674,
+          "overlap_pixels": 153
+        },
+        "exact_gate_rejected": "EXACT_OPERATOR_LOCALITY",
+        "sha256": "e4d887ecc4f1bc127d65cb64b27e75c7133aaf06ceeac5c80f81be7a258563e4"
+      }
+    ],
+    "old_source_audit_rejected": "RING_PDF_DIMENSION_CLEAR_ADDRESS"
+  },
+  {
+    "id": "0056",
+    "cases": [
+      {
+        "name": "label_back_on_old_collision",
+        "actual_1200_reintroduced_collision": {
+          "dpi": 1200,
+          "glyph_pixels": 24738,
+          "overlap_pixels": 882
+        },
+        "exact_gate_rejected": "EXACT_OPERATOR_LOCALITY",
+        "sha256": "fcb26b5cbc8109ded88245bdf767c3315170ffde003b603bacb79adf8eb12c85"
+      }
+    ],
+    "old_source_audit_rejected": "ISLAND_DIM_46_CLEAR_ADDRESS"
+  }
+]

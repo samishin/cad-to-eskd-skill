@@ -1,0 +1,522 @@
+{
+  "status": "pass",
+  "designation": "СПУРВ.0403",
+  "cad": {
+    "faces": 11,
+    "actual_cylinders": [
+      {
+        "feature": "flange",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "radius": 38,
+        "extent": [
+          0,
+          8
+        ],
+        "actual_area": 1910.0883333825946
+      },
+      {
+        "feature": "body",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "location": [
+          0.0,
+          0.0,
+          8.0
+        ],
+        "radius": 32,
+        "extent": [
+          8,
+          40
+        ],
+        "actual_area": 6433.981754551893
+      },
+      {
+        "feature": "A",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "location": [
+          -6.0,
+          0.0,
+          0.0
+        ],
+        "radius": 9,
+        "extent": [
+          0,
+          28
+        ],
+        "actual_area": 1419.0586810022182
+      },
+      {
+        "feature": "B",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "location": [
+          7.0,
+          0.0,
+          14.0
+        ],
+        "radius": 8,
+        "extent": [
+          14,
+          40
+        ],
+        "actual_area": 1138.600551020521
+      },
+      {
+        "feature": "H",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "location": [
+          16.0,
+          -15.0,
+          0.0
+        ],
+        "radius": 3,
+        "extent": [
+          0,
+          4
+        ],
+        "actual_area": 75.39822368615503
+      }
+    ],
+    "actual_planar_faces": [
+      {
+        "feature": "bottom",
+        "z": 0,
+        "actual_area": 4253.716452960578,
+        "center": [
+          0.25258493353027944,
+          0.09970457902510788,
+          0.0
+        ],
+        "normal": [
+          0,
+          0,
+          -1
+        ]
+      },
+      {
+        "feature": "shoulder",
+        "z": 8,
+        "actual_area": 1319.4689145077118,
+        "center": [
+          3.552713678800501e-14,
+          -8.741704435879145e-15,
+          8.0
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "feature": "top",
+        "z": 40,
+        "actual_area": 3015.9289474462,
+        "center": [
+          -0.46666666666666856,
+          -4.883784222927832e-15,
+          40.0
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "feature": "A_floor",
+        "z": 28,
+        "actual_area": 224.56367338632688,
+        "center": [
+          -6.935529481272889,
+          -8.722932538495554e-16,
+          28.0
+        ],
+        "normal": [
+          0,
+          0,
+          -1
+        ]
+      },
+      {
+        "feature": "B_floor",
+        "z": 14,
+        "actual_area": 171.15659827530476,
+        "center": [
+          8.043975956126946,
+          -6.988137703065676e-17,
+          14.0
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "feature": "H_floor",
+        "z": 4,
+        "actual_area": 28.27433388230813,
+        "center": [
+          16.0,
+          -15.0,
+          4.0
+        ],
+        "normal": [
+          0,
+          0,
+          -1
+        ]
+      }
+    ],
+    "actual_partial_boundaries": [
+      {
+        "feature": "A",
+        "actual_arc_levels": [
+          {
+            "z": 0,
+            "actual_count": 1,
+            "aggregate_length": 56.548667764616276,
+            "actual_curve_types": [
+              "CIRCLE"
+            ]
+          },
+          {
+            "z": 14,
+            "actual_count": 2,
+            "aggregate_length": 11.736001171931303,
+            "actual_curve_types": [
+              "CIRCLE",
+              "CIRCLE"
+            ]
+          },
+          {
+            "z": 28,
+            "actual_count": 1,
+            "aggregate_length": 44.81266659268497,
+            "actual_curve_types": [
+              "CIRCLE"
+            ]
+          }
+        ]
+      },
+      {
+        "feature": "B",
+        "actual_arc_levels": [
+          {
+            "z": 14,
+            "actual_count": 2,
+            "aggregate_length": 38.24391153795065,
+            "actual_curve_types": [
+              "CIRCLE",
+              "CIRCLE"
+            ]
+          },
+          {
+            "z": 28,
+            "actual_count": 1,
+            "aggregate_length": 12.021570919486038,
+            "actual_curve_types": [
+              "CIRCLE"
+            ]
+          },
+          {
+            "z": 40,
+            "actual_count": 1,
+            "aggregate_length": 50.26548245743669,
+            "actual_curve_types": [
+              "CIRCLE"
+            ]
+          }
+        ]
+      }
+    ],
+    "actual_shared_intersection_lines": [
+      {
+        "xy": [
+          1.153846153846,
+          5.460996722861
+        ],
+        "z": [
+          14,
+          28
+        ],
+        "length": 14.0
+      },
+      {
+        "xy": [
+          1.153846153846,
+          -5.460996722861
+        ],
+        "z": [
+          14,
+          28
+        ],
+        "length": 14.0
+      }
+    ],
+    "actual_complement_void_volumes_mm3": [
+      11934.067672152818,
+      113.09733552923257
+    ],
+    "actual_complement_component_count": 2,
+    "actual_common_lens_through_probes": 7,
+    "actual_A_two_material_regions": [
+      {
+        "area": 895.9999999999999,
+        "center": [
+          -21.209821428571427,
+          -3.944304526105059e-31,
+          21.767857142857142
+        ]
+      },
+      {
+        "area": 896.0,
+        "center": [
+          21.397321428571427,
+          2.366582715663035e-30,
+          16.705357142857142
+        ]
+      }
+    ],
+    "analytic_volume_mm3": 127188.22139941753,
+    "actual_volume_mm3": 127188.22139941758,
+    "source_probes": 9992,
+    "actual_BRep_section_areas_mm2": [
+      1792.0,
+      2343.688523216204,
+      2962.5218723351736,
+      2791.365274059878,
+      3015.9289474462
+    ],
+    "analytic_section_areas_mm2": [
+      1792,
+      2343.688523216204,
+      2962.521872335175,
+      2791.36527405987,
+      3015.928947446201
+    ]
+  },
+  "pdf": {
+    "true_HLR_segments": [
+      7,
+      2516,
+      1633,
+      39,
+      35,
+      3772,
+      4104,
+      3774
+    ],
+    "actual_contour_ink": 18868,
+    "short_segment_1200dpi_exact_center_checks": 0,
+    "actual_rear_and_hatch": [
+      {
+        "rear_only": 648,
+        "sample_counts": [
+          2601,
+          3352
+        ],
+        "ratios": [
+          0.05767012687427912,
+          1.0
+        ]
+      },
+      {
+        "rear_only": 604,
+        "sample_counts": [
+          1478,
+          4411
+        ],
+        "ratios": [
+          0.0020297699594046007,
+          1.0
+        ]
+      },
+      {
+        "rear_only": 3582,
+        "sample_counts": [
+          6054,
+          5613
+        ],
+        "ratios": [
+          0.008093822266270234,
+          1.0
+        ]
+      },
+      {
+        "rear_only": 3762,
+        "sample_counts": [
+          6319,
+          5282
+        ],
+        "ratios": [
+          0.008229150181990821,
+          1.0
+        ]
+      },
+      {
+        "rear_only": 3762,
+        "sample_counts": [
+          5898,
+          5735
+        ],
+        "ratios": [
+          0.005764665988470668,
+          1.0
+        ]
+      }
+    ],
+    "actual_mappings_2_to_1": 8,
+    "actual_cut_arrows": 10,
+    "actual_cut_open_stroke_mm": 8,
+    "actual_cut_outer_offset_mm": 2.5,
+    "actual_centerline_segments": 352,
+    "actual_extension_segments": 14,
+    "actual_extension_raster_samples": 42,
+    "selected_glyph_1200dpi": 439,
+    "aux": {
+      "cells": 7,
+      "upper_mm": [
+        302.00017700195303,
+        422.00017700195303
+      ],
+      "lower_mm": [
+        444.00017700195303,
+        589.000177001953
+      ],
+      "gap_mm": 22,
+      "field26_designation": "СПУРВ.0403",
+      "rotation_deg": 180,
+      "glyph_dark_pixels": [
+        1006,
+        1347,
+        1306,
+        1364,
+        2213,
+        233,
+        1214,
+        1520,
+        1234,
+        1383
+      ]
+    }
+  },
+  "glyph": {
+    "dpi": 600,
+    "glyph_source_identity": true,
+    "exact_painting_paths_and_clips_identity": true,
+    "all_text_runs": 85,
+    "overlap_cases": [],
+    "new_only_cases": [],
+    "total_added_pixels": 0,
+    "manufacturing_release_allowed": false
+  },
+  "actual_same_volume_negative_deltas_mm3": {
+    "mirror_A_B_centers_x": {
+      "delta_mm3": 3.055902197957039e-10,
+      "actual_changed_address_probes": 1611
+    },
+    "reverse_A_B_openings": {
+      "delta_mm3": -2.9103830456733704e-11,
+      "actual_changed_address_probes": 1445
+    },
+    "shift_A_B_y_together": {
+      "delta_mm3": -4.3655745685100555e-11,
+      "actual_changed_address_probes": 921
+    },
+    "rotate_A_B_90": {
+      "delta_mm3": -3.637978807091713e-10,
+      "actual_changed_address_probes": 1478
+    },
+    "mirror_H_y": {
+      "delta_mm3": 1.3096723705530167e-10,
+      "actual_changed_address_probes": 69
+    }
+  },
+  "rejected_negatives": {
+    "STEP.mirror_A_B_centers_x": "actual cylinder addressed axis radius extent and clipped area",
+    "STEP.reverse_A_B_openings": "actual cylinder addressed axis radius extent and clipped area",
+    "STEP.shift_A_B_y_together": "actual cylinder addressed axis radius extent and clipped area",
+    "STEP.rotate_A_B_90": "actual cylinder addressed axis radius extent and clipped area",
+    "STEP.mirror_H_y": "actual cylinder addressed axis radius extent and clipped area",
+    "STEP.A_B_different_separation": "independent exact nominal volume with adaptive quadrature",
+    "STEP.no_actual_overlap": "independent exact nominal volume with adaptive quadrature",
+    "STEP.A_depth_wrong": "independent exact nominal volume with adaptive quadrature",
+    "STEP.B_depth_wrong": "independent exact nominal volume with adaptive quadrature",
+    "STEP.A_full_through": "true cylinders planes, no additional connection surface",
+    "STEP.B_full_through": "true cylinders planes, no additional connection surface",
+    "STEP.swap_A_B_radii_without_depth": "independent exact nominal volume with adaptive quadrature",
+    "STEP.remove_H": "true cylinders planes, no additional connection surface",
+    "STEP.H_wrong_floor": "independent exact nominal volume with adaptive quadrature",
+    "STEP.H_communicates_wrong": "true cylinders planes, no additional connection surface",
+    "STEP.missing_A": "true cylinders planes, no additional connection surface",
+    "STEP.missing_B": "true cylinders planes, no additional connection surface",
+    "PDF.wrong_flange_d": "('addressed text', '⌀76', 135.0, 284.4)",
+    "PDF.wrong_H": "('addressed text', '40', 36.2, 230.0)",
+    "PDF.wrong_A_d": "('addressed text', 'A: ⌀18', 247.5, 124.5)",
+    "PDF.wrong_B_d": "('addressed text', 'B: ⌀16', 247.5, 419.5)",
+    "PDF.wrong_H_d": "('addressed text', 'H: ⌀6', 241.5, 31.5)",
+    "PDF.wrong_A_depth": "('addressed text', '28', 328.2, 272.0)",
+    "PDF.wrong_B_depth": "('addressed text', '26', 368.2, 246.0)",
+    "PDF.wrong_H_depth": "('addressed text', '4', 605.2, 296.0)",
+    "PDF.wrong_B_center": "('addressed text', '7', 380.0, 380)",
+    "PDF.wrong_note": "('addressed text', '1. Материал, допуски, шероховатость', 652, 479)",
+    "PDF.wrong_caption": "('addressed text', 'Б-Б', 575, 204)",
+    "PDF.wrong_station": "actual cut stroke8 and outer offset2.5",
+    "PDF.reverse_А": "actual cut stroke8 and outer offset2.5",
+    "PDF.reverse_Б": "actual cut stroke8 and outer offset2.5",
+    "PDF.reverse_В": "actual cut stroke8 and outer offset2.5",
+    "PDF.reverse_Г": "actual cut stroke8 and outer offset2.5",
+    "PDF.reverse_Д": "actual cut stroke8 and outer offset2.5",
+    "PDF.bad_offset": "actual cut stroke8 and outer offset2.5",
+    "PDF.short_stroke": "actual cut stroke8 and outer offset2.5",
+    "PDF.solid_axis": "actual addressed centreline segment width",
+    "PDF.wrong_axis_address": "actual addressed centreline segment width",
+    "PDF.wrong_scale_E": "('native contour exact address + physical scale', (651.0, 100.0), (650.9989477142783, 99.60006710264527))",
+    "PDF.missing_rear_E": "('native contour exact address + physical scale', (651.0, 100.0), (650.9989477142783, 99.60006710264527))",
+    "PDF.missing_hatch_A": "('actual material hatch', 0, [2601, 3352], [np.float64(0.05767012687427912), np.float64(0.0)])",
+    "masked_field26": "field26 actual ink",
+    "masked_contour": "unsupported overpaint / masked physical ink",
+    "masked_cut": "unsupported overpaint / masked physical ink",
+    "masked_dimension": "unsupported overpaint / masked physical ink",
+    "masked_axis": "unsupported overpaint / masked physical ink",
+    "masked_table": "unsupported overpaint / masked physical ink",
+    "masked_overlap_boundary": "unsupported overpaint / masked physical ink",
+    "material_invent": "raw authority SHA mismatch: manual",
+    "tolerance_invent": "raw authority SHA mismatch: manual",
+    "roughness_invent": "raw authority SHA mismatch: manual",
+    "load_invent": "raw authority SHA mismatch: manual",
+    "release_true": "raw authority SHA mismatch: manual"
+  },
+  "negative_count": 53,
+  "exact_pdf_replay": true,
+  "step_sha256": "5a0eb5171ebde2287058b3ced1e5c91b8fe4988609d878132cea49359851592a",
+  "pdf_sha256": "74d950fe652e5838f68f7b15e1e037bcd88f39908dd31d74c25be84b266fe749",
+  "raw_authority_sha256": "fc11587cd965f1a99d0b17fd5fdd165633eadef816247ab507aac4d795ba0649",
+  "manufacturing_release_allowed": false,
+  "raster_short_segment_rule": "all segments exact vector; below 0.08mm raster sample uses immediate 1-pixel neighbourhood (0.088mm at matrix4), larger exact center; if [0.08,0.2] mm segment fails coarse quantized center, require exact local 1200dpi center, no expanded radius."
+}

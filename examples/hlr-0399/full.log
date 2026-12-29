@@ -1,0 +1,32 @@
+REJECT shift_closed_window_angle_same_volume ('independent source witness', {'xyz': [42.32090355104979, 21.45025515132656, 12.01960731331583], 'material': False})
+REJECT shift_inner_notch_angle_same_volume ('independent source witness', {'xyz': [9.6229645304573, 27.019701660237516, -0.14153600188831006], 'material': False})
+REJECT mirror_both_angular_positions_same_volume ('independent source witness', {'xyz': [4.297488948984248, 47.54552173846628, 13.115121891093986], 'material': True})
+REJECT wrong_minor_inner independent analytical volume
+REJECT wrong_minor_outer independent analytical volume
+REJECT wrong_height independent analytical volume
+REJECT wrong_sector_angle independent analytical volume
+REJECT window_to_flat independent analytical volume
+REJECT window_open_end independent analytical volume
+REJECT missing_window independent analytical volume
+REJECT wrong_window_angle independent analytical volume
+REJECT wrong_notch_radius independent analytical volume
+REJECT missing_notch independent analytical volume
+REJECT faceted_arcs ('actual bounded native circular cubic', 0, (300.0, 302.0), (318.0, 284.0), np.float64(17.999999999999947))
+REJECT wrong_scale_B ('native contour exact actual physical 2:1', 4, (560.0, 127.0), (551.4518786277517, 127.0))
+REJECT missing_rear_B ('native contour exact actual physical 2:1', 4, (560.0, 127.0), (551.4518786277517, 127.0))
+REJECT missing_hatch_A ('actual radial hatch/void', 0, 'flat', 0.0)
+REJECT wrong_caption ('actual addressed text', 'Б-Б', 575, 43)
+REJECT reverse_А actual addressed full cut arrow ['HEAD_DIRECTION_OR_SYMMETRY']
+REJECT wrong_offset actual addressed full cut arrow ['CUT_TICK_OFFSET_2_TO_3_MM']
+REJECT short_stroke actual addressed full cut arrow []
+REJECT wrong_sector_label ('actual addressed text', '110°', 311.19865337981634, 359.75482495805034)
+REJECT wrong_height_label actual overall reference height glyph
+REJECT wrong_window_range ('actual addressed text', 'Z3–16', 275, 172)
+REJECT wrong_N_address independent actual feature leader N
+REJECT wrong_W_address independent actual feature leader W
+REJECT missing_axis actual source centerline stroke
+REJECT invent_Ra ('actual addressed textual requirement', '1. Материал, допуски и шероховатость не заданы.')
+REJECT mask_contour unsupported overpaint / masked physical ink
+REJECT mask_cut unsupported overpaint / masked physical ink
+REJECT mask_table unsupported overpaint / masked physical ink
+PASS 31

@@ -74,7 +74,7 @@ def hatching(s,poly):
             u,v=x+y,a+b
             if (u<=k<v) or (v<=k<u):
                 t=(k-u)/(v-u);pts.append((x+(a-x)*t,y+(b-y)*t))
-        if len(pts)==2: s.line(*pts,.19)
+        if len(pts)==2: s.line(*pts,.20)
 
 
 def rough(s,x,y,t,leader=False):

@@ -41,7 +41,7 @@ def cut_hatch(s, x0, y0, x1, y1, step=4):
         d0 = max(0, -i)
         d1 = min(h, x1 - x0 - i)
         if d1 > d0:
-            s.line((x0+i+d0, y1-d0), (x0+i+d1, y1-d1), .15)
+            s.line((x0+i+d0, y1-d0), (x0+i+d1, y1-d1), .20)
 
 
 def dash(s, a, b):

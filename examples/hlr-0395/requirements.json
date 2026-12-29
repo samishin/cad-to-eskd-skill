@@ -1,0 +1,338 @@
+{
+  "designation": "СПУРВ.0395",
+  "revision": "01",
+  "manufacturing_release_allowed": false,
+  "name": "Переходник фланцевый с наклонным торцом, выставочный",
+  "profile": "civil_display_double_integral_flange_adapter_offset_upper_axis_oblique_end_face_central_straight_bore_and_two_disjoint_opposed_face_hole_groups",
+  "status": "SOURCE_ONLY_NO_CAD_NO_PDF",
+  "authority": "Авторское учебное задание, только геометрические номиналы, некритический гражданский выставочный образец. Не копия изделия, не действующее крепление, не предназначено для нагрузки, давления, передачи момента или эксплуатации.",
+  "unknown": [
+    "материал",
+    "масса и плотность",
+    "посадки",
+    "допуски",
+    "шероховатость",
+    "термообработка",
+    "покрытие",
+    "резьба и её стандарт",
+    "рабочая функция",
+    "прочность",
+    "технология и контроль",
+    "утверждение КД"
+  ],
+  "units": "mm",
+  "geometry": {
+    "coordinate_frame": "Z along lower rim/waist/main bore, bottom z0; X positive uphill",
+    "lower_flange": {
+      "center": [
+        0,
+        0
+      ],
+      "radius": 40,
+      "z": [
+        0,
+        8
+      ]
+    },
+    "waist": {
+      "center": [
+        0,
+        0
+      ],
+      "radius": 24,
+      "z": [
+        8,
+        28
+      ]
+    },
+    "upper_flange": {
+      "center": [
+        3,
+        0
+      ],
+      "radius": 36,
+      "lower_z": 28,
+      "upper_plane": "z=36+0.2*x"
+    },
+    "main_bore": {
+      "xy": [
+        0,
+        0
+      ],
+      "radius": 14,
+      "axis": "Z",
+      "through": "bottom through inclined top plane"
+    },
+    "lower_holes": [
+      {
+        "xy": [
+          -30,
+          0
+        ],
+        "radius": 3,
+        "z": [
+          0,
+          8
+        ],
+        "axis": "Z",
+        "through": "lower flange only"
+      },
+      {
+        "xy": [
+          0,
+          30
+        ],
+        "radius": 4,
+        "z": [
+          0,
+          8
+        ],
+        "axis": "Z",
+        "through": "lower flange only"
+      }
+    ],
+    "upper_holes": [
+      {
+        "xy": [
+          3,
+          30
+        ],
+        "radius": 2.5,
+        "bottom_z": 28,
+        "upper_plane": "z=36+0.2*x",
+        "axis": "Z",
+        "through": "upper flange only"
+      },
+      {
+        "xy": [
+          3,
+          -30
+        ],
+        "radius": 3,
+        "bottom_z": 28,
+        "upper_plane": "z=36+0.2*x",
+        "axis": "Z",
+        "through": "upper flange only"
+      },
+      {
+        "xy": [
+          32,
+          0
+        ],
+        "radius": 3.5,
+        "bottom_z": 28,
+        "upper_plane": "z=36+0.2*x",
+        "axis": "Z",
+        "through": "upper flange only"
+      }
+    ],
+    "thread": null
+  },
+  "independent_analytic_witness": {
+    "gross_mm3": 111418.46841515417,
+    "main_bore_volume_mm3": 22167.07776372958,
+    "lower_holes_mm3": [
+      226.1946710584651,
+      402.1238596594935
+    ],
+    "upper_holes_mm3": [
+      168.86060513045138,
+      243.15927138784997,
+      554.1769440932395
+    ],
+    "net_mm3": 87656.8753000951,
+    "integral": "upper body ∫disk(8+.2x)dA = πR²(8+.2 center_x); main bore ∫disk(36+.2x)dA=36π14²; every upper hole ∫disk(8+.2x)dA",
+    "upper_z_extrema": [
+      29.4,
+      43.8
+    ],
+    "upper_plane_angle_deg": 11.309932474020215,
+    "upper_plane_norm": "(-.2,0,1)/sqrt(1.04)",
+    "upper_ellipse_semiaxes": {
+      "outer": [
+        36.712940497868054,
+        36
+      ],
+      "main_bore": [
+        14.277254638059798,
+        14
+      ],
+      "holes": [
+        [
+          2.5495097567963927,
+          2.5
+        ],
+        [
+          3.059411708155671,
+          3
+        ],
+        [
+          3.5693136595149495,
+          3.5
+        ]
+      ]
+    },
+    "void_components": 6,
+    "material_void_probes": [
+      {
+        "xyz": [
+          0,
+          0,
+          15
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          20,
+          0,
+          15
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          -30,
+          0,
+          3
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          -30,
+          0,
+          7
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          -30,
+          0,
+          9
+        ],
+        "solid": false,
+        "meaning": "outside body not bore"
+      },
+      {
+        "xyz": [
+          3,
+          30,
+          30
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          3,
+          26,
+          30
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          3,
+          -30,
+          30
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          32,
+          0,
+          30
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          25,
+          0,
+          30
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          31,
+          0,
+          40
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          25,
+          0,
+          39
+        ],
+        "solid": true
+      }
+    ],
+    "separation": "lower/upper peripheral hole outer radial margin vs waist >1 mm; all individual pockets separated and no bore communication; upper entire disk encloses waist disk; top min29.4>28."
+  },
+  "registry_distinction": {
+    "survey": "all 358 route names reviewed; closest route source inspection below",
+    "closest": [
+      "0190 inclined bore + flange groove",
+      "0157 annular sector with whole inclined face",
+      "0183 slanted face cup with longitudinal channel",
+      "0232 unequal opposing blind arrays",
+      "0364 single face polar/rectangular arrays + angled blind",
+      "0390 opposing offset external conical bosses"
+    ],
+    "distinct": "two full integral cylindrical end flanges separated axially by a true waist, displaced upper rim axis, one entire inclined terminal face, three through holes only in upper rim and two only in lower rim, common straight axial bore; exact upper face true ellipses, no cone. Nonparallel full end faces and independent arrays."
+  },
+  "draw_plan": {
+    "sheet": "A1 preferable",
+    "views": [
+      "principal along Y, shows exact upper inclined line and waist profile",
+      "top projection along Z, circles are true axial projection, not incorrectly ellipses",
+      "bottom view showing lower two through mouths",
+      "auxiliary normal to upper face, true elliptical rims/bore and holes (actual visibility required)"
+    ],
+    "sections": [
+      "A–A y0 cuts bore, lower x−30 through and upper x32 through; true inclined top",
+      "Б–Б x3 cuts upper two through holes, lower y30 hole at offset x3 and bore at offset x3; real chord widths not mislabeled diameters",
+      "В–В optional x0 cuts lower y30 hole and central bore; upper holes may also be intersected tangentially depending actual radius; actual classification, no invented cut"
+    ],
+    "nominal_dimensions": [
+      "Ø80 lower / Ø48 waist / Ø72 upper, datum coordinate offset3 but not GD&T datum",
+      "z8 and z28, top plane intercept36 and slope 1:5 (angle derived11.3099°* only if useful)",
+      "main Ø28 through",
+      "tabular coordinate lower and upper hole groups, exact diameter per row not universal equal size",
+      "do not dimension projected elliptical mouth as independently controlling ellipse; derive from vertical cylinders and sloping plane"
+    ],
+    "notes": [
+      "true upper projected ellipse if normal auxiliary; strict contour/raster check and no generic full-circle replacement",
+      "no pipe/pressure/bolt standard or sealing inference; no fit/Ra/thread; role marks physical and exact replay"
+    ]
+  },
+  "negative_plans": [
+    "upper flange offset mirror -3",
+    "upper plane slope sign reverse",
+    "top plane becomes horizontal preserving mean volume",
+    "upper rim axis restored coaxial (same declared radius)",
+    "upper hole (3,30) mirror x=-3",
+    "swap unequal upper hole radii preserving nominal hole count",
+    "upper third hole floor stops above z28 (blind)",
+    "lower hole becomes blind before z8",
+    "waist enlarged so a peripheral hole communicates with material below/above",
+    "central bore axis moved",
+    "false upper face circle in normal auxiliary or false ellipse in Z projection",
+    "A–A trace shifted / false hatched peripheral hole",
+    "wrong group address in table",
+    "masked Ø28 or slope",
+    "invent sealing/pressure/bolt standard/fit/material/release"
+  ],
+  "standard_basis": {
+    "ГОСТ 2.305-2008": "Виды, разрезы и сечения; п.6.5 только после проверки реальных меток; ранее подтвержденный root source checklist.",
+    "ГОСТ 2.303-68": "Таблица 1: разомкнутая линия 8–20мм; ранее подтвержденный root source checklist.",
+    "ГОСТ 2.307-2011": "Размеры и адресность; ранее подтвержденный root source checklist.",
+    "ГОСТ Р 2.104-2023": "Форма 1, графы 19–26, не выдумывать данные. Ранее подтвержденный root source checklist.",
+    "scope": "Новые первоисточники не проверялись в данном source-only цикле; повторно проверять применимое издание перед фактическим оформлением."
+  }
+}

@@ -1,0 +1,168 @@
+[
+  {
+    "id": "0047",
+    "new_pdf_sha256": "89ee6d92ac73785eafc9a3ba6cac6b1c800b464c5e4915e05ee59d0027e2b8fa",
+    "actual_negative_cases": [
+      {
+        "scenario": "actual_old_author_pdf",
+        "result": "rejected",
+        "reason": "EXACT_OPERATOR_LOCALITY",
+        "fixture_pdf_sha256": "35b9612fa646ed6eabeb66aad3dac6c736fc2d07ac938333d3a68c8ac91e7a4d"
+      },
+      {
+        "scenario": "single_old_width",
+        "result": "rejected",
+        "reason": "EXACT_OPERATOR_LOCALITY",
+        "fixture_pdf_sha256": "28bce79df3445ea2032fe7267f3a490ffffc89407b21275740b63ce64e477518"
+      },
+      {
+        "scenario": "other_role_width",
+        "result": "rejected",
+        "reason": "EXACT_OPERATOR_LOCALITY",
+        "fixture_pdf_sha256": "66ca2132660c3fd9a0d9f735b8ff35f82a5d3b621f7a133d2a3e02cd23de267b"
+      },
+      {
+        "scenario": "actual_mask_on_address",
+        "result": "rejected",
+        "reason": "EXACT_OPERATOR_LOCALITY",
+        "fixture_pdf_sha256": "d96a5b00861195e817578848f843faf1f7a8694313716ab66e2c54548a341bcf"
+      }
+    ],
+    "old_glyph_screen": {
+      "pdf_sha256": "d99de17135484900b5686b97f0d50886bdf1f951dc7124dc6fc0418c500d86ea",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 92,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    },
+    "new_glyph_screen": {
+      "pdf_sha256": "89ee6d92ac73785eafc9a3ba6cac6b1c800b464c5e4915e05ee59d0027e2b8fa",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 92,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    }
+  },
+  {
+    "id": "0049",
+    "new_pdf_sha256": "58e4616690db0e288a6557031ceb71e11afb92966e91a000fe973ccf68c18f85",
+    "actual_negative_cases": [
+      {
+        "scenario": "actual_old_author_pdf",
+        "result": "rejected",
+        "reason": "EXACT_OPERATOR_LOCALITY",
+        "fixture_pdf_sha256": "e64e682626b22727d27ead9f089a6301b5263041d093aaf4c502f1456fa898d0"
+      },
+      {
+        "scenario": "single_old_width",
+        "result": "rejected",
+        "reason": "EXACT_OPERATOR_LOCALITY",
+        "fixture_pdf_sha256": "fc5c5102ec656a10d223463238316f2511e02d16c263ff0cb457329c892b3021"
+      },
+      {
+        "scenario": "other_role_width",
+        "result": "rejected",
+        "reason": "EXACT_OPERATOR_LOCALITY",
+        "fixture_pdf_sha256": "8f43c41124daf9a61c8e60757269eb8be82b40d303e350777a96ff9967245b2c"
+      },
+      {
+        "scenario": "actual_mask_on_address",
+        "result": "rejected",
+        "reason": "EXACT_OPERATOR_LOCALITY",
+        "fixture_pdf_sha256": "70ab28cc9a44011728ebb0b494a03388a92d5d88e28da26098c91ba44c92947f"
+      }
+    ],
+    "old_glyph_screen": {
+      "pdf_sha256": "f7c339fc45ddf5163693bdfd62d930fd115305620385669e3de7fcbd7351e7a7",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 76,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    },
+    "new_glyph_screen": {
+      "pdf_sha256": "58e4616690db0e288a6557031ceb71e11afb92966e91a000fe973ccf68c18f85",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 76,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    }
+  },
+  {
+    "id": "0050",
+    "new_pdf_sha256": "cd9e36f76af7aa04e83a2739cc7598dc4c7aa88053f5f950ec97da8223981b8f",
+    "actual_negative_cases": [
+      {
+        "scenario": "actual_old_author_pdf",
+        "result": "rejected",
+        "reason": "EXACT_OPERATOR_LOCALITY",
+        "fixture_pdf_sha256": "33a9630bb7239b41120bee5e5761abf7630cb0c867488523f0541fb65181f527"
+      },
+      {
+        "scenario": "single_old_width",
+        "result": "rejected",
+        "reason": "EXACT_OPERATOR_LOCALITY",
+        "fixture_pdf_sha256": "95b10f6922ca3a00bdfedb4eaa260127bd89d303f5e207e90e4825b4f998166d"
+      },
+      {
+        "scenario": "other_role_width",
+        "result": "rejected",
+        "reason": "EXACT_OPERATOR_LOCALITY",
+        "fixture_pdf_sha256": "b994d49474d8dda3fa4fac225be696af325427f278f0a792c697c240105eb2a4"
+      },
+      {
+        "scenario": "actual_mask_on_address",
+        "result": "rejected",
+        "reason": "EXACT_OPERATOR_LOCALITY",
+        "fixture_pdf_sha256": "8c8d9ee107bbd14259c21b93e69b27e74b32f6576741086e3a64f6cd75e605eb"
+      }
+    ],
+    "old_glyph_screen": {
+      "pdf_sha256": "3f1a9ad076bcab112352ca9e0a2a665c2b2dc19e8d08333b6d77fa59b7282e1c",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "REVIEW_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 44,
+      "findings": [
+        {
+          "text": "5",
+          "bbox_mm": [
+            170.262,
+            67.984,
+            173.738,
+            72.842
+          ],
+          "overlap_pixels": 82
+        }
+      ],
+      "manufacturing_release_allowed": false
+    },
+    "new_glyph_screen": {
+      "pdf_sha256": "cd9e36f76af7aa04e83a2739cc7598dc4c7aa88053f5f950ec97da8223981b8f",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "REVIEW_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 44,
+      "findings": [
+        {
+          "text": "5",
+          "bbox_mm": [
+            170.262,
+            67.984,
+            173.738,
+            72.842
+          ],
+          "overlap_pixels": 82
+        }
+      ],
+      "manufacturing_release_allowed": false
+    }
+  }
+]

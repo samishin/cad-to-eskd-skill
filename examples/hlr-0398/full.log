@@ -1,0 +1,27 @@
+REJECT mirror_A_y_same_volume ('independent source witness', {'xyz': [44.667088505640116, 64.587950331858, 26.02151161559009], 'material': False})
+REJECT mirror_B_y_same_volume ('independent source witness', {'xyz': [106.244995655172, 68.21369490565853, 25.536757252298745], 'material': True})
+REJECT shift_B_window_y_same_volume ('independent source witness', {'xyz': [119.5817352681938, 61.663815638460946, 15.721909919495864], 'material': True})
+REJECT shift_C_same_volume ('independent source witness', {'xyz': [59, 24.7, 34.1], 'material': False})
+REJECT wrong_A_slope independent analytical volume
+REJECT wrong_B_height independent analytical volume
+REJECT missing_window independent analytical volume
+REJECT merge_voids independent analytical volume
+REJECT C_through independent analytical volume
+REJECT wrong_C_floor independent analytical volume
+REJECT wrong_C_radius independent analytical volume
+REJECT wrong_scale_B ('native contour exact actual physical 2:1', 5, (555.0, 255.0), (555.0, 175.0))
+REJECT missing_rear_B ('native contour exact actual physical 2:1', 5, (779.0, 255.0), (688.4, 255.0))
+REJECT missing_hatch_A ('actual hatch/void region', 'roof', 30, 0.0)
+REJECT wrong_caption ('actual addressed text', 'Б-Б', 675, 160)
+REJECT reverse_А actual addressed full cut arrow ['HEAD_DIRECTION_OR_SYMMETRY']
+REJECT wrong_offset actual addressed full cut arrow ['CUT_TICK_OFFSET_2_TO_3_MM']
+REJECT short_stroke actual addressed full cut arrow []
+REJECT wrong_L actual dimension glyph/address
+REJECT wrong_C_d ('actual addressed text', 'C: ⌀6', 404.89949493661163, 453.7010101267767)
+REJECT wrong_window_addr ('actual addressed text', '40–56', 175, 374)
+REJECT wrong_C_floor ('actual addressed text', '6', 175, 418)
+REJECT invent_Ra ('actual addressed textual requirement', '1. Материал, допуски и шероховатость не заданы.')
+REJECT mask_contour unsupported overpaint / masked physical ink
+REJECT mask_cut unsupported overpaint / masked physical ink
+REJECT mask_table unsupported overpaint / masked physical ink
+PASS 26

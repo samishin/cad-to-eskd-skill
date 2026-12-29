@@ -1,0 +1,120 @@
+[
+  {
+    "id": "0055",
+    "new_pdf_sha256": "37a2a89e73154a243ef309d70c05799cd587c6250cae8a2cce5bfdb17263fe04",
+    "actual_negative_cases": [
+      {
+        "scenario": "actual_old_author_pdf",
+        "result": "rejected",
+        "reason": "EXACT_OPERATOR_LOCALITY",
+        "fixture_pdf_sha256": "a17c85c95fdf2e3bfb169be609c527fce3fad2aa5d4858461a54a28782797b9b"
+      },
+      {
+        "scenario": "single_old_width",
+        "result": "rejected",
+        "reason": "EXACT_OPERATOR_LOCALITY",
+        "fixture_pdf_sha256": "b5fd86ef1b146dc7659841f749cda984b952d3c7c6f927331eb82876440b8c85"
+      },
+      {
+        "scenario": "other_role_width",
+        "result": "rejected",
+        "reason": "EXACT_OPERATOR_LOCALITY",
+        "fixture_pdf_sha256": "e9b3afa8d16f47fbbb5ede445f3cab35cfb6b69e754e0412be983b4762d572f9"
+      },
+      {
+        "scenario": "actual_mask_on_address",
+        "result": "rejected",
+        "reason": "EXACT_OPERATOR_LOCALITY",
+        "fixture_pdf_sha256": "bbb953ad1689da6dbf2cd930531ce92f9fa59b28c613d5b1a5574422e99e7538"
+      }
+    ],
+    "old_glyph_screen": {
+      "pdf_sha256": "db8868346d36da21915063c67724f98845046f7ce8fd0b3345825f0cfdd31f1b",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 58,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    },
+    "new_glyph_screen": {
+      "pdf_sha256": "37a2a89e73154a243ef309d70c05799cd587c6250cae8a2cce5bfdb17263fe04",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "NO_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 58,
+      "findings": [],
+      "manufacturing_release_allowed": false
+    }
+  },
+  {
+    "id": "0056",
+    "new_pdf_sha256": "1c0758c263a3e4f75db0abbbf64a4cb04e12ae23e0b62fc1763dfcacc011cd20",
+    "actual_negative_cases": [
+      {
+        "scenario": "actual_old_author_pdf",
+        "result": "rejected",
+        "reason": "EXACT_OPERATOR_LOCALITY",
+        "fixture_pdf_sha256": "7af04beaefe4fda6e2e566686026678775b16821b54302c77ba9b555ac47fc91"
+      },
+      {
+        "scenario": "single_old_width",
+        "result": "rejected",
+        "reason": "EXACT_OPERATOR_LOCALITY",
+        "fixture_pdf_sha256": "0ac6009dbfe9b6e152a23914a521341aec23741bb7042d374ee6bbb0690e5e7b"
+      },
+      {
+        "scenario": "other_role_width",
+        "result": "rejected",
+        "reason": "EXACT_OPERATOR_LOCALITY",
+        "fixture_pdf_sha256": "cd061354268efb1a8b3cf768a96e9744b57b6a257ee4d5bd55170c1aec93e6fd"
+      },
+      {
+        "scenario": "actual_mask_on_address",
+        "result": "rejected",
+        "reason": "EXACT_OPERATOR_LOCALITY",
+        "fixture_pdf_sha256": "815bac33ee6f041e4d3bb3d98d5d97d420385e9b00c0ee132e2e45e382c5f72e"
+      }
+    ],
+    "old_glyph_screen": {
+      "pdf_sha256": "33988938337ac585ff813415f85254727170166be5c7b96efc1f5dfd2c47fbfa",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "REVIEW_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 64,
+      "findings": [
+        {
+          "text": "46 ±0,2",
+          "bbox_mm": [
+            287.584,
+            121.837,
+            292.442,
+            138.164
+          ],
+          "overlap_pixels": 240
+        }
+      ],
+      "manufacturing_release_allowed": false
+    },
+    "new_glyph_screen": {
+      "pdf_sha256": "1c0758c263a3e4f75db0abbbf64a4cb04e12ae23e0b62fc1763dfcacc011cd20",
+      "scope": "source-separated flat vector page; candidate intersections require contextual review",
+      "state": "REVIEW_SELECTED_INK_OVERLAP",
+      "dpi": 600,
+      "all_text_runs": 64,
+      "findings": [
+        {
+          "text": "46 ±0,2",
+          "bbox_mm": [
+            287.584,
+            121.837,
+            292.442,
+            138.164
+          ],
+          "overlap_pixels": 240
+        }
+      ],
+      "manufacturing_release_allowed": false
+    }
+  }
+]

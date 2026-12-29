@@ -1,0 +1,32 @@
+LIGHT {'actual_adaptive_volume_mm3': 21697.526380388612, 'nonadaptive_cadquery_volume_mm3': 21697.534906765482, 'actual_true_cylinders': [{'radius': 11, 'direction': (0, 0, 1), 'center_address': (0, 0), 'area': 2945.502126187571}, {'radius': 5, 'direction': (1, 0, 0), 'center_address': (0, 34), 'area': 514.2425959381071}, {'radius': 3, 'direction': (0, 0, 1), 'center_address': (8, 0), 'area': 75.39822368616}], 'actual_faces': 16, 'actual_probes': 1494, 'void_components': 2, 'connected_root_slot': True, 'actual_material_sections': {'A': {'sampled_loop_areas_mm2': [1136.836061329021], 'independent_exact_area': 1136.8194341305566}, 'B': {'sampled_loop_areas_mm2': [742.000000003257], 'independent_exact_area': 742}, 'C': {'sampled_loop_areas_mm2': [92.2393896081482, 92.2393896114307], 'independent_exact_area': 184.49387797660344}}, 'false_rear_rows': 2, 'actual_concentric_arc_duplicate_rows': {'F': 4, 'A': 2}} {'contours': 1800, 'raster': 15666, 'cut_marks': 6, 'cut_stroke_mm': 8, 'cut_offset_mm': 2.5, 'hatch_groups': 3, 'arc_projections': [{'view': 'F', 'max_chord_radial_error_paper_mm': 0.004913408244457962}, {'view': 'A', 'max_chord_radial_error_paper_mm': 0.004992202936850987}, {'view': 'D', 'max_chord_radial_error_paper_mm': 0.008201139886114817}], 'false_rear_absent': True}
+REPLAY PASS
+REJECT slot_shift 
+REJECT root_z 
+REJECT root_y 
+REJECT root_radius 
+REJECT root_disjoint 
+REJECT slot_closed 
+REJECT slot_blind 
+REJECT blind_mirror 
+REJECT blind_depth 
+REJECT blind_through 
+REJECT hex_rotate 
+REJECT no_slot 
+REJECT no_root 
+REJECT no_head 
+REJECT wrong_B ('actual CAD contour', (830.0, 320.0), (830.0, 280.0))
+REJECT wrong_side ('actual CAD contour', (445.0, 320.0), (445.0, 280.0))
+REJECT missing_hatch actual hatch clips
+REJECT short_cut cut stroke length8 and outer offset2.5
+REJECT reverse_A 
+REJECT wrong_root_z ('vertical dimension', '34')
+REJECT wrong_depth ('vertical dimension', '4')
+REJECT wrong_address ('addressed note', 'Глухое Ø6: центр X=8, Y=0, ось Z.')
+REJECT missing_axes 
+REJECT false_closed 
+REJECT false_rear rear false contour
+REJECT authority_designation 
+REJECT authority_revision 
+REJECT authority_manufacturing_release_allowed 
+REJECT covered_actual_glyph actual selected glyph masked
+PASS 29

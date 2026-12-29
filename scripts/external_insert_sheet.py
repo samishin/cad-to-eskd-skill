@@ -77,7 +77,7 @@ def draw(path,g,req,mode=""):
    poly=[(a,y),(b,y),(b,y+50),(a,y+50)]
    for k in range(5,115,5):
     q=max(0,k-50);r=min(k,b-a)
-    if r>q:s.line((a+q,y+k-q),(a+r,y+k-r),.16)
+    if r>q:s.line((a+q,y+k-q),(a+r,y+k-r),.20)
    s.poly(poly,.5)
   chain(s,(cx,y-4),(cx,y+54))
   if assembly:

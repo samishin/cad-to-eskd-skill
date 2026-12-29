@@ -1,0 +1,288 @@
+{
+  "status": "PASS",
+  "geometry": {
+    "actual_adaptive_volume_mm3": 87656.87530041618,
+    "actual_true_cylinders": [
+      {
+        "radius": 40,
+        "center": [
+          0,
+          0
+        ],
+        "area": 2010.6192982976002,
+        "mean_axial_extent": 8
+      },
+      {
+        "radius": 24,
+        "center": [
+          0,
+          0
+        ],
+        "area": 3015.9289474464,
+        "mean_axial_extent": 20
+      },
+      {
+        "radius": 36,
+        "center": [
+          3,
+          0
+        ],
+        "area": 1945.2741709536551,
+        "mean_axial_extent": 8.6
+      },
+      {
+        "radius": 14,
+        "center": [
+          0,
+          0
+        ],
+        "area": 3166.725394794219,
+        "mean_axial_extent": 36
+      },
+      {
+        "radius": 3,
+        "center": [
+          -30,
+          0
+        ],
+        "area": 150.79644737232,
+        "mean_axial_extent": 8
+      },
+      {
+        "radius": 4,
+        "center": [
+          0,
+          30
+        ],
+        "area": 201.06192982976,
+        "mean_axial_extent": 8
+      },
+      {
+        "radius": 2.5,
+        "center": [
+          3,
+          30
+        ],
+        "area": 135.0884840259065,
+        "mean_axial_extent": 8.6
+      },
+      {
+        "radius": 3,
+        "center": [
+          3,
+          -30
+        ],
+        "area": 162.10618081222052,
+        "mean_axial_extent": 8.6
+      },
+      {
+        "radius": 3.5,
+        "center": [
+          32,
+          0
+        ],
+        "area": 316.6725393280277,
+        "mean_axial_extent": 14.4
+      }
+    ],
+    "actual_upper_face_ellipses": [
+      {
+        "center": [
+          3,
+          0,
+          36.6
+        ],
+        "semiaxes": [
+          36.712940497868054,
+          36
+        ]
+      },
+      {
+        "center": [
+          32,
+          0,
+          42.4
+        ],
+        "semiaxes": [
+          3.5693136595149495,
+          3.5
+        ]
+      },
+      {
+        "center": [
+          3,
+          30,
+          36.6
+        ],
+        "semiaxes": [
+          2.5495097567963927,
+          2.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          0,
+          36.0
+        ],
+        "semiaxes": [
+          14.277254638059798,
+          14
+        ]
+      },
+      {
+        "center": [
+          3,
+          -30,
+          36.6
+        ],
+        "semiaxes": [
+          3.059411708155671,
+          3
+        ]
+      }
+    ],
+    "actual_faces": 13,
+    "actual_probes": 1728,
+    "void_components": 6,
+    "actual_separate_void_volumes": [
+      22167.077763756453,
+      226.19467105846508,
+      402.1238596594934,
+      168.8606051313265,
+      243.1592713893067,
+      554.1769440955188
+    ],
+    "actual_material_sections": {
+      "A": {
+        "loop_areas_mm2": [
+          54.07500000000937,
+          56.0,
+          366.70000000015904,
+          585.6250000001058
+        ],
+        "independent_exact_area": 1062.4
+      },
+      "B": {
+        "loop_areas_mm2": [
+          25.800000000017462,
+          30.100000000020373,
+          57.93272031434935,
+          431.07175298217965,
+          527.036494273556
+        ],
+        "independent_exact_area": 1071.9409675697698
+      }
+    },
+    "actual_rear_partial_overlap_rows_T": 2,
+    "actual_rear_partial_overlap_rows_D": 1,
+    "actual_hidden_lower_loop_removed": true
+  },
+  "pdf": {
+    "contours": 11030,
+    "raster": 17795,
+    "cut_marks": 4,
+    "cut_stroke_mm": 8,
+    "cut_offset_mm": 2.5,
+    "hatch_groups": 2,
+    "actual_ellipse_projection": [
+      {
+        "center": [
+          3,
+          0
+        ],
+        "radius": 36,
+        "actual_T_chord_error_paper_mm": 0.00013606331361870616,
+        "actual_N_ellipse_midpoint_normalized_error": 3.7795329971279656e-06,
+        "old_HLR_T_radial_error_paper_mm": 1.8051845133092286
+      },
+      {
+        "center": [
+          32,
+          0
+        ],
+        "radius": 3.5,
+        "actual_T_chord_error_paper_mm": 0.001393593665916626,
+        "actual_N_ellipse_midpoint_normalized_error": 0.0003981299841493424,
+        "old_HLR_T_radial_error_paper_mm": 0.17544585090424558
+      },
+      {
+        "center": [
+          3,
+          30
+        ],
+        "radius": 2.5,
+        "actual_T_chord_error_paper_mm": 0.0019362589117042361,
+        "actual_N_ellipse_midpoint_normalized_error": 0.0007743536008183449,
+        "old_HLR_T_radial_error_paper_mm": 0.1252769602674988
+      },
+      {
+        "center": [
+          0,
+          0
+        ],
+        "radius": 14,
+        "actual_T_chord_error_paper_mm": 0.00034950920611009906,
+        "actual_N_ellipse_midpoint_normalized_error": 2.4964787560088908e-05,
+        "old_HLR_T_radial_error_paper_mm": 0.7020147355542612
+      },
+      {
+        "center": [
+          3,
+          -30
+        ],
+        "radius": 3,
+        "actual_T_chord_error_paper_mm": 0.0016326392214498497,
+        "actual_N_ellipse_midpoint_normalized_error": 0.0005441390319278483,
+        "old_HLR_T_radial_error_paper_mm": 0.1503635518270645
+      }
+    ],
+    "false_rear_absent": true
+  },
+  "negative_count": 34,
+  "negatives": [
+    "rim_mirror",
+    "rim_coaxial",
+    "slope_reverse",
+    "horizontal_top",
+    "upper_mirror",
+    "upper_swap",
+    "upper_blind",
+    "lower_blind",
+    "waist_enlarged",
+    "main_shift",
+    "no_main",
+    "no_lower1",
+    "no_lower2",
+    "no_upper1",
+    "no_upper2",
+    "no_upper3",
+    "wrong_B",
+    "missing_hatch",
+    "short_cut",
+    "reverse_A",
+    "false_circle",
+    "old_projection",
+    "false_rear",
+    "wrong_address",
+    "wrong_slope_sign",
+    "wrong_slope_value",
+    "missing_axes",
+    "old_axis_cross",
+    "authority_designation",
+    "authority_revision",
+    "authority_manufacturing_release_allowed",
+    "covered_actual_glyph",
+    "physical_actual_glyph_collision",
+    "physical_masked_contour_tile_and_clip"
+  ],
+  "exact_pdf_replay": true,
+  "fresh_normalized_STEP_exact": true,
+  "source_semantic_review_required": false,
+  "manufacturing_release_allowed": false,
+  "main_negative_count": 33,
+  "tile_proof_sha256": "e48bd228bd847a91585c73cc2c59118cb2b1fac47e42baef6e2b74b72db5e260",
+  "axis_cross_proof_sha256": "7a8da758fd861107200337792f5a5c58345933340b2ec4d5453e8307d5e54dd4",
+  "glyph_audit_sha256": "b137bf085c57386b65084327d3f38f163381f59e16a2e51a4199136e62d6fcb9",
+  "auxiliary_report_sha256": "77a89821dafb631f379d84b1dd5368febcdaa7ede175509642227da18bd15123"
+}

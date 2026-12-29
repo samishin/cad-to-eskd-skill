@@ -1,0 +1,136 @@
+{
+  "scope": "controlled actual synthetic PDF contents, private physical tests only; public gate verifies exact independent source authority",
+  "actual_cases": 23,
+  "results": [
+    {
+      "id": "positive_А-А",
+      "actual": "SELECTED_SAME_FACE_EM_DOUBLE_OBSERVED",
+      "full_outline_ratio": [
+        2.003973509933775,
+        2.003973509933775
+      ],
+      "body_top_ratio": [
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "id": "positive_Д-Д",
+      "actual": "SELECTED_SAME_FACE_EM_DOUBLE_OBSERVED",
+      "full_outline_ratio": [
+        2.4092715231788078,
+        2.4092715231788078
+      ],
+      "body_top_ratio": [
+        1.9973509933774833,
+        1.9973509933774833
+      ]
+    },
+    {
+      "id": "table",
+      "actual": "REJECT",
+      "detail": "missing/ambiguous physical arrow head"
+    },
+    {
+      "id": "position",
+      "actual": "REJECT",
+      "detail": "missing/ambiguous physical arrow head"
+    },
+    {
+      "id": "leader",
+      "actual": "REJECT",
+      "detail": "missing/ambiguous physical arrow head"
+    },
+    {
+      "id": "scale_only",
+      "actual": "REJECT",
+      "detail": "missing/ambiguous physical dimension line or shelf"
+    },
+    {
+      "id": "scale_text",
+      "actual": "REJECT",
+      "detail": "missing or ambiguous source-addressed text: 20"
+    },
+    {
+      "id": "missing_line",
+      "actual": "REJECT",
+      "detail": "missing/ambiguous physical dimension line or shelf"
+    },
+    {
+      "id": "reversed_head",
+      "actual": "REJECT",
+      "detail": "missing/ambiguous physical arrow head"
+    },
+    {
+      "id": "missing_arrow",
+      "actual": "REJECT",
+      "detail": "missing/ambiguous physical arrow head"
+    },
+    {
+      "id": "moved_equal_text",
+      "actual": "REJECT",
+      "detail": "missing or ambiguous source-addressed text: 20"
+    },
+    {
+      "id": "missing_text",
+      "actual": "REJECT",
+      "detail": "missing or ambiguous source-addressed text: 20"
+    },
+    {
+      "id": "duplicate_text",
+      "actual": "REJECT",
+      "detail": "missing or ambiguous source-addressed text: 20"
+    },
+    {
+      "id": "mixed_dimension_font",
+      "actual": "REJECT",
+      "detail": "mixed embedded dimension font; no ratio inference"
+    },
+    {
+      "id": "wrong_label_face",
+      "actual": "REJECT",
+      "detail": "different embedded font face; no EM ratio comparison"
+    },
+    {
+      "id": "masked_glyph",
+      "actual": "REJECT",
+      "detail": "unsupported content operator; no selected result"
+    },
+    {
+      "id": "small_label",
+      "actual": "REVIEW_SELECTED_EM_SIZE_RELATION",
+      "detail": "REVIEW_SELECTED_EM_SIZE_RELATION"
+    },
+    {
+      "id": "insufficient_dimension_samples",
+      "actual": "REJECT",
+      "detail": "insufficient independent source dimension addresses"
+    },
+    {
+      "id": "reuse_same_physical_dimension",
+      "actual": "REJECT",
+      "detail": "same physical dimension geometry reused"
+    },
+    {
+      "id": "false_role_relabel",
+      "actual": "REJECT",
+      "detail": "non-dimension source role in dimension inventory"
+    },
+    {
+      "id": "public_untrusted_synthetic_authority",
+      "actual": "REJECT",
+      "detail": "no independent source authority (synthetic fixtures use private content test only)"
+    },
+    {
+      "id": "public_wrong_authority_pin",
+      "actual": "REJECT",
+      "detail": "independent authority SHA mismatch"
+    },
+    {
+      "id": "public_wrong_pdf_hash",
+      "actual": "REJECT",
+      "detail": "exact source-addressed PDF SHA mismatch"
+    }
+  ],
+  "manufacturing_release_allowed": false
+}

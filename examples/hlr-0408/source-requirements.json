@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0408",
+  "revision": "SOURCE-PLAN-01",
+  "name": "Палец учебный с двурадиусной касательной головкой",
+  "profile": "civil_educational_smooth_pin_convex_biarc_unequal_tangent_lobe_head_integral_stem_finite_flat_hex_blind_minor_through_stem_blind",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "source_only_plan_no_actual_model_or_drawing",
+    "scope": "Original civil nonfunctional educational geometry, no actual CAD/PDF or release."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "load": null,
+    "strength": null,
+    "balance": null,
+    "process": null,
+    "joining_method": null,
+    "thread": null,
+    "fastening_function": null
+  },
+  "geometry": {
+    "stem": {
+      "center_xy": [
+        -10,
+        0
+      ],
+      "radius": 7,
+      "z": [
+        0,
+        32
+      ]
+    },
+    "head": {
+      "z": [
+        32,
+        42
+      ],
+      "outline": "convex hull of two exact circles, two common external tangent lines and two exact circular arcs, not capsule or ellipse",
+      "major_circle": {
+        "center_xy": [
+          -10,
+          0
+        ],
+        "radius": 12
+      },
+      "minor_circle": {
+        "center_xy": [
+          14,
+          0
+        ],
+        "radius": 8
+      },
+      "tangent_normal_XY": [
+        0.16666666666666666,
+        0.9860132971832694
+      ],
+      "minor_major_center_distance": 24
+    },
+    "finite_stem_flat": {
+      "keep_y_le": 5,
+      "z_range": [
+        10,
+        20
+      ],
+      "normal": "Y"
+    },
+    "major_head_hexagonal_blind_pocket": {
+      "center_xy": [
+        -10,
+        0
+      ],
+      "circumradius": 5,
+      "vertices_phase_deg": 0,
+      "z_floor_open": [
+        36,
+        42
+      ]
+    },
+    "minor_head_independent_through_bore": {
+      "center_xy": [
+        14,
+        0
+      ],
+      "radius": 2.5,
+      "z": [
+        32,
+        42
+      ]
+    },
+    "stem_bottom_independent_blind_bore": {
+      "center_xy": [
+        -10,
+        0
+      ],
+      "radius": 2,
+      "z_open_floor": [
+        0,
+        5
+      ]
+    },
+    "explicit_nominal_only": true,
+    "thread": null
+  },
+  "views": {
+    "A1": "1:1 or 2:1 if actual physical proof. Actual head-side/top plan with two true arcs/tangents and circles centers/radii/distance, distinct hex pocket and minor through; lower face plan H; two orthogonal longitudinal views, true A-A y0 through both head centers, hex pocket and minor through, independent Б-Б through stem flat and H axis (x=-10). True stem transverse z15 to show finite flat and actual depth, top/bottom actual contours, local coordinates/center distance24 and R12/R8 tangent rule (not two disconnected circles). Hex circumcircle radius5 and actual vertices or across flats5sqrt3, phase0°, depth6, minor Ø5, H Ø4 depth5. Outer Ø14 and Z32/42; flat y5 z10–20. Distinct axes, no threading symbol or standard fastener claim, no inferred tightening function."
+  },
+  "independent_negative_plan": [
+    "mirror_head_and_minor_180 (same volume)",
+    "rotate_head_and_minor_90 (same volume)",
+    "rotate_hex_30 (same volume)",
+    "shift_minor_hole (same volume)",
+    "flip_stem_flat (same volume)",
+    "shift_stem_flat_z (same volume)",
+    "shift_bottom_H (same volume)",
+    "wrong_tangent_or_gapped_head",
+    "wrong_minor_radius",
+    "wrong_head_height",
+    "wrong_hex_depth",
+    "wrong_minor_through",
+    "wrong_H_depth",
+    "wrong_flat_y",
+    "remove_socket",
+    "wrong physical circle center or hex phase",
+    "wrong partial cut/arrow/axis",
+    "wrong scale",
+    "mask actual contour",
+    "invented material/thread/fit/load"
+  ]
+}

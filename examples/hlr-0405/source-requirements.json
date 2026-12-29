@@ -1,0 +1,404 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0405",
+  "revision": "01",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "name": "Кожух учебный с угловым окном и отдельным краевым вырезом",
+  "profile": "civil_display_open_bottom_rectangular_housing_closed_corner_wrap_window_two_orthogonal_walls_independent_lower_edge_open_side_notch_and_sloped_roof_blind_pocket",
+  "status": "SOURCE_ONLY_NO_CAD_NO_PDF",
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "scope": "Авторское номинальное учебное задание, некритический гражданский выставочный образец. Не копия изделия, не действующее крепление, не предназначено для нагрузок, движения, передачи момента, давления или эксплуатации."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "density": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "fits": null,
+    "thread": null,
+    "thread_standard": null,
+    "heat_treatment": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_performance": null,
+    "kinematics": null,
+    "loads": null,
+    "edge_finish": null,
+    "manufacturing_approval": null
+  },
+  "units": "mm",
+  "geometry": {
+    "coordinates": "origin lower front-left outer corner, XYZ right-handed; open at Z=0",
+    "outer_box_xyz": [
+      [
+        0,
+        90
+      ],
+      [
+        0,
+        64
+      ],
+      [
+        0,
+        40
+      ]
+    ],
+    "main_cavity_xyz": [
+      [
+        6,
+        84
+      ],
+      [
+        6,
+        58
+      ],
+      [
+        0,
+        34
+      ]
+    ],
+    "corner_window": {
+      "xyz": [
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          10,
+          22
+        ]
+      ],
+      "scope": "one connected aperture crosses outside corner X0/Y0 and both adjacent side walls; closed relative to top/bottom edges; communicates only with existing primary cavity"
+    },
+    "edge_notch": {
+      "xyz": [
+        [
+          80,
+          90
+        ],
+        [
+          38,
+          50
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "scope": "opens through opposite X90 wall, reaches bottom edge Z0 and common primary cavity; independent cut location, not separate sealed void"
+    },
+    "roof_blind": {
+      "xy": [
+        [
+          44,
+          60
+        ],
+        [
+          22,
+          36
+        ]
+      ],
+      "top_z": 40,
+      "floor": "z=37+(x-44)/8",
+      "minimum_material_between_floor_and_cavity_ceiling": 3
+    },
+    "thread": null
+  },
+  "independent_analytic_witness": {
+    "outer_mm3": 230400,
+    "main_open_cavity_mm3": 137904,
+    "corner_window_net_removed_mm3": 1728,
+    "edge_notch_net_removed_mm3": 1080,
+    "roof_pocket_mm3": 448,
+    "net_mm3": 89240,
+    "corner_removed_cross_area_mm2": 144,
+    "corner_cavity_overlap_area_mm2": 80,
+    "minimum_corner_aperture_bottom_ligament_mm": 10,
+    "minimum_corner_aperture_top_ligament_mm": 18,
+    "net_edge_notch_cross_area_mm2": 72,
+    "roof_floor_slope": 0.125,
+    "roof_floor_area_mm2": 225.74321695235938,
+    "roof_floor_minmax_z": [
+      37,
+      39
+    ],
+    "minimum_nominal_roof_web_mm": 3,
+    "void_components_relative_outer_box": 2,
+    "common_main_void": "main open-bottom space plus closed corner wrapping aperture and edge-open side notch; primary cavity remains one connected open space; roof pocket independent",
+    "cross_sections_mm2": {
+      "y10": 876,
+      "x10": 720,
+      "y44": 858,
+      "y29": 916,
+      "z16": 1560,
+      "z8": 1632
+    },
+    "material_void_probes": [
+      {
+        "xyz": [
+          3,
+          3,
+          15
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          10,
+          3,
+          15
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          3,
+          10,
+          15
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          10,
+          10,
+          15
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          17,
+          3,
+          15
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          3,
+          15,
+          15
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          3,
+          3,
+          9
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          3,
+          3,
+          23
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          87,
+          44,
+          8
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          87,
+          44,
+          16
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          87,
+          37,
+          8
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          83,
+          44,
+          8
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          40,
+          40,
+          25
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          40,
+          40,
+          35
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          45,
+          28,
+          38
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          45,
+          28,
+          36
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          59,
+          28,
+          38
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          59,
+          28,
+          39.5
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          43,
+          28,
+          39
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          50,
+          21,
+          39
+        ],
+        "solid": true
+      }
+    ]
+  },
+  "registry_distinction": {
+    "closest": [
+      "0253 two-sided housing internal partition/side window",
+      "0301 independent open side pockets with 3 external bosses",
+      "0328 three level interior pockets and curved partitions",
+      "0342 flat flange with round/rectangular windows and ribs",
+      "0354 open shell with machined pads",
+      "0355 drafted cover with internal gussets and blind bosses",
+      "0361 open-bottom cover curved roof with independent roof/side openings",
+      "0298 formed shell corner relief groups",
+      "0398 two separate bottom pockets and one side window",
+      "0399 toroidal transition panel window across curved seam"
+    ],
+    "distinct": "single open-bottom rectangular housing, one physically continuous closed window wraps two orthogonal vertical exterior walls around a sharp external corner; opposite wall notch reaches bottom edge, both communicate with one common cavity but cuts are spatially distinct; separate true sloped-floor blind roof pocket entirely within roof and isolated. Not corner bend relief, not formed sheet transition/toroidal seam, not two disjoint bottom cavities.",
+    "closest_raw": {
+      "0253": {
+        "path": "hlr-0253/requirements.json",
+        "sha256": "f1d5b745dca9bd576b1e0bea725aa409d45cb397a45b9025a33462ac04539fe8"
+      },
+      "0301": {
+        "path": "hlr-0301/requirements.json",
+        "sha256": "24eb1e8c41cfbe001b40ae9786719de11a6e6d653398ffd3ce18dc964a30995b"
+      },
+      "0328": {
+        "path": "hlr-0328/requirements.json",
+        "sha256": "d3a4634f6d1a0d9c08f1eb4f935a5def5800959e4b43de1c44db5df59d38030d"
+      },
+      "0342": {
+        "path": "hlr-0342/requirements.json",
+        "sha256": "b20ec9480b7e6c4caf50368ea4eb771fec35564f7e8987c9f700eb8982505c04"
+      },
+      "0354": {
+        "path": "hlr-0354/requirements.json",
+        "sha256": "72769e36c96e3881f48ac0384dc1a0abd14e0a49be351bec0a5dce564d0c893f"
+      },
+      "0355": {
+        "path": "hlr-0355/requirements.json",
+        "sha256": "d9718213cdf98990c6a0af4b049f2cf44b707f729d02956b03bfbfee523c53df"
+      },
+      "0361": {
+        "path": "hlr-0361/requirements.json",
+        "sha256": "2a726cbc018a62289826e956118e42f51ae7ec79ba02e05937a98086eb61361c"
+      },
+      "0298": {
+        "path": "hlr-0298/requirements.json",
+        "sha256": "2fb70d63e6262f3c4476f2c35c097e444091e4f23e232f658b368a6925bc708e"
+      }
+    }
+  },
+  "draw_plan": {
+    "sheet": "A1/A2 choose after actual layout",
+    "views": [
+      "front (Y0) and left (X0) views both show same connected corner aperture, not 2 unrelated windows",
+      "right X90 wall shows distinct edge-open notch, top roof pocket, bottom actual primary cavity open with preserved corner strips"
+    ],
+    "sections": [
+      "A–A y10 through corner window through X0 wall; B–B x10 through same corner window through Y0 wall, demonstrate actual communication",
+      "C–C y44 through opposite edge-open notch; D–D y29 through sloped roof floor, actual roof web remains",
+      "G–G z16 true horizontal full cut through corner notch but above edge notch; E–E z8 true horizontal full cut below corner window and through edge-opening; verify real visible geometry behind where needed"
+    ],
+    "nominal_dimensions": [
+      "90×64×40, side nominal wall6 and ceiling z34; main cavity clear X78/Y52 derived (not duplicate controlling)",
+      "corner opening bounds X0..16, Y0..14, Z10..22; opposite notch Y38..50, Z0..15, X90 opening to internal cavity not artificial blind floor",
+      "roof pocket XY coordinates/size16×14, true floor slope1:8 at X44 height37; Z range through source formula, no duplicate depth chain; actual slope symbol §5.42 if dimension and clear"
+    ],
+    "notes": [
+      "no fabrication, material, die or bend/flat pattern assumptions; no sharp edge treatment invented",
+      "physical section marks, line styles and true hatch material, exact source replay, no manufactured use."
+    ]
+  },
+  "negative_plans": [
+    "corner opening translated to opposite corner (equal net volume)",
+    "corner window altered so it intersects only one wall (loses wrap)",
+    "corner window split into two separate wall holes without shared corner removal",
+    "corner opening raised to reach roof edge, loses closed wall window",
+    "corner aperture lowered to bottom edge",
+    "move same height rectangular edge notch along Y (equal volume)",
+    "edge notch shifted up leaving lower ligament (wrong open edge)",
+    "edge notch depth reduced so fails to reach main cavity",
+    "roof pocket slope reversed at same mean height (equal volume)",
+    "roof pocket moved elsewhere preserving footprint (equal volume)",
+    "roof pocket replaced horizontal floor at z38 (equal volume)",
+    "roof pocket floor breaches main cavity",
+    "roof wall/side thickness changes, false internal partition",
+    "wrong section hatching over corner aperture or false rear contour",
+    "wrong signed slope/table/depth or view arrow; white mask or physical glyph intersection",
+    "invent sheet/bend/material/fit/Ra/process/release"
+  ],
+  "standard_basis": {
+    "ГОСТ 2.305-2008": "Виды, разрезы и сечения; п.6.5 2–3мм от наружного конца штриха. Проверено в прежних исходниках проекта.",
+    "ГОСТ 2.303-68": "Таблица 1: разомкнутая линия 8–20мм; прежний проверенный источник.",
+    "ГОСТ 2.307-2011": "Адресность размеров и независимые номиналы, §5.31 отсутствие пересечения поля размерного числа; прежний проверенный источник.",
+    "ГОСТ Р 2.104-2023": "Форма 1, графы 19–26, не выдумывать данные.",
+    "scope": "Новые первоисточники не проверялись в данном source-only цикле; повторно проверять применимое издание перед фактическим оформлением."
+  }
+}

@@ -1,0 +1,387 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0411",
+  "revision": "01",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "name": "Корпус учебный сферический с эксцентрической эллипсоидальной полостью",
+  "profile": "civil_display_lower_spherical_cap_housing_eccentric_open_half_ellipsoid_revolved_cavity_independent_outer_plane_flat_and_top_rim_blind",
+  "status": "SOURCE_ONLY_NO_CAD_NO_PDF",
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "scope": "Авторское номинальное учебное задание, некритический гражданский выставочный образец. Не копия изделия, не действующее крепление, не предназначено для нагрузок, движения, передачи момента, давления или эксплуатации."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "density": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "fits": null,
+    "thread": null,
+    "thread_standard": null,
+    "heat_treatment": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_performance": null,
+    "kinematics": null,
+    "loads": null,
+    "edge_finish": null,
+    "manufacturing_approval": null
+  },
+  "units": "mm",
+  "geometry": {
+    "coordinates": "origin center lower Z0 plane; external sphere center (0,0,24), cavity center (3,0,24); XYZ right-handed; open at Z24",
+    "outer_body": {
+      "type": "sphere truncated below and at equator",
+      "center": [
+        0,
+        0,
+        24
+      ],
+      "radius": 30,
+      "z": [
+        0,
+        24
+      ],
+      "flat_clip": "x>=-24; independent true exterior planar facet; does not intersect inner recess"
+    },
+    "main_open_recess": {
+      "type": "true surface of revolution of elliptical meridian",
+      "center": [
+        3,
+        0,
+        24
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "equatorial_radius": 22,
+      "polar_radius": 18,
+      "z": [
+        6,
+        24
+      ],
+      "inequality": "(x-3)^2/484+y^2/484+(z-24)^2/324<=1; only lower half; open at top plane Z24"
+    },
+    "rim_top_blind": {
+      "xy": [
+        27,
+        0
+      ],
+      "radius": 1.5,
+      "z": [
+        20,
+        24
+      ],
+      "floor": "flat plane z20, remains disjoint from main cavity"
+    },
+    "thread": null
+  },
+  "independent_analytic_witness": {
+    "net_mm3": 33523.935206456685,
+    "outer_before_clip_mm3": 53381.94236979776,
+    "flat_clip_removed_mm3": 1583.3626974092558,
+    "open_recess_mm3": 18246.37013204952,
+    "rim_blind_mm3": 28.274333882308138,
+    "bottom_outer_radius": 18,
+    "external_sphere_equatorial_radius": 30,
+    "actual_external_flat_area_mm2": 508.93800988154646,
+    "inner_external_clearance_radial_squared_lower_bound_mm2": 275,
+    "cavity_xmin_at_top": -19,
+    "cavity_xmax_at_top": 25,
+    "rim_blind_xmin": 25.5,
+    "nominal_bottom_to_recess_pole_mm": 6,
+    "void_components_relative_clipped_outer": 2,
+    "cross_sections_mm2": {
+      "y0": 558.954851833694,
+      "x3": 636.1544522620488,
+      "z8": 1688.836033649085,
+      "z22": 1161.4566350601742
+    },
+    "material_void_probes": [
+      {
+        "xyz": [
+          0,
+          0,
+          1
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          3,
+          0,
+          5.9
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          3,
+          0,
+          6.1
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          3,
+          0,
+          23
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          -18.5,
+          0,
+          23
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          -19.1,
+          0,
+          23
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          24.8,
+          0,
+          23
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          25.2,
+          0,
+          23
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          0,
+          22.2,
+          23
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          0,
+          20,
+          23
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          -23.9,
+          0,
+          23
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          -24.1,
+          0,
+          23
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          -24.1,
+          0,
+          12
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          -23.9,
+          0,
+          12
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          27,
+          0,
+          19.9
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          27,
+          0,
+          20.1
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          27,
+          0,
+          23
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          27,
+          1.6,
+          23
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          28.6,
+          0,
+          20.1
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          29.9,
+          0,
+          23.9
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          30.1,
+          0,
+          23.9
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          18.2,
+          0,
+          0.1
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          17.9,
+          0,
+          0.1
+        ],
+        "solid": true
+      }
+    ]
+  },
+  "registry_distinction": {
+    "closest": [
+      "0087 spherical alignment washer",
+      "0176 clipped flange spherical internal seat and three countersinks",
+      "0234 dual inclined pads offset spherical blind chamber",
+      "0241 ecc toroidal face spherical cap and bore",
+      "0292 stepped roller elliptical relief",
+      "0310 truncated spherical shaft band",
+      "0361 curved housing roof with independent openings",
+      "0389 top sphere cap plus side elliptical blind",
+      "0397 stepped cup eccentric island elliptical blind",
+      "0398 two polygonal cavities oblique ceilings"
+    ],
+    "distinct": "Exterior lower spherical zone with actual equatorial truncation, independent vertical chord facet clipping only outside sphere; distinct eccentric true half-ellipsoid-of-revolution internal bowl (different center and curvature, not sphere or cylindrical hole), both open at same top plane but independent peripheral blind bore outside cavity. No uniform sheet gauge, pressure shell, fluid/leak, optical focus, force or function. Not an inward spherical cap on a flat plate or a blind ellipse extrusion.",
+    "closest_raw": {
+      "0087": {
+        "path": "hlr-0087/requirements.json",
+        "sha256": "e0b9ec2c0661ec0a47d94846ab6e4a902cd24c5e2bb53aaa94ab36b784c3eb7c"
+      },
+      "0176": {
+        "path": "hlr-0176/requirements.json",
+        "sha256": "95667857fe331de491503407222f7b21510be7980bcc798ac54d6cc2ad2d4e5a"
+      },
+      "0234": {
+        "path": "hlr-0234/requirements.json",
+        "sha256": "5b4e989b342ebb024af8637e5f9cf1089863ce56a4441d248ec4a0f18c997f00"
+      },
+      "0241": {
+        "path": "hlr-0241/requirements.json",
+        "sha256": "ab240782d5a463d4eddb74e95a93c2e022c2ce482f97d8ecde91a1d4bbb7bea6"
+      },
+      "0292": {
+        "path": "hlr-0292/requirements.json",
+        "sha256": "393d067035631f96769d3e43ec594f4665e9719989fabd5eee1d46fabab148e9"
+      },
+      "0310": {
+        "path": "hlr-0310/requirements.json",
+        "sha256": "320b0e6601e58a846e83a91e10ee3453845a5382cd020a20d33d38ca5b96c8a7"
+      },
+      "0361": {
+        "path": "hlr-0361/requirements.json",
+        "sha256": "2a726cbc018a62289826e956118e42f51ae7ec79ba02e05937a98086eb61361c"
+      },
+      "0389": {
+        "path": "hlr-0389/requirements.json",
+        "sha256": "13d1154858a5796b29b02b73e7c69421d4182e274edd2ad089dd4a2158f46ecf"
+      }
+    }
+  },
+  "draw_plan": {
+    "sheet": "A1/A2 after actual layout",
+    "views": [
+      "top face with circular eccentric mouth and distinct peripheral blind entrance, true external arc and chord flat; bottom circular base actual R18 derived; principal front and side views show spherical surface and vertical flat"
+    ],
+    "sections": [
+      "A–A y0 longitudinal through actual eccentric ellipsoid meridian and rim blind axis and external spherical meridian, actual ellipse not circular or faceted approximation",
+      "B–B x3 longitudinal actual ellipsoid central meridian, external sphere offaxis radius sqrt891; note geometry-derived radius not independent nominal",
+      "C–C z8 true horizontal full cut through spherical outer/chord and small elliptical-cavity circle; G–G z22 true horizontal full cut showing both independent voids with outer clip; hatch actual cut only and rear geometry unhatched."
+    ],
+    "nominal_dimensions": [
+      "Exterior SR30 center Z24, lower plane Z0; outer facet X-24; eccentric cavity axis X3,Y0, equatorial radius22 and meridional semiaxis18, explicit true ellipse of revolution; bottom Ø36 derived reference only, z6 cavity pole derived",
+      "rim blind Ø3 depth4 at X27,Y0; coordinate origin explicit; independent addresses and section plane; no guessed radius blend or process"
+    ],
+    "notes": [
+      "Check real surface basis and analytic radius/ellipse, not merely visually similar projection or numeric volume. No pressure, coating, finish, process or operating properties."
+    ]
+  },
+  "negative_plans": [
+    "mirror cavity eccentricity X+3 to X-3 (equal volume)",
+    "move cavity axis in Y preserving depth/volume",
+    "replace true ellipsoid by sphere same volume (wrong actual curvature)",
+    "replace true ellipsoid by elliptical extruded blind",
+    "swap equatorial and polar radii",
+    "rotate meridian axis or tilt ellipse axis",
+    "shift recess Z to create closed mouth or altered pole",
+    "remove external flat",
+    "mirror external flat to +X (potential hole intersection wrong topology)",
+    "move external flat closer to cavity causing breach",
+    "move rim hole into main cavity",
+    "mirror rim hole into planar facet region",
+    "change rim blind to through",
+    "wrong external spherical center or replace with cone",
+    "draw ellipse as circle or polygon with unacceptable chord error",
+    "false rear contour/fake hatch/arrow/nominal address/glyph masking",
+    "invent functional or production requirements"
+  ],
+  "standard_basis": {
+    "ГОСТ 2.305-2008": "Виды, разрезы и сечения; п.6.5 2–3мм от наружного конца штриха. Проверено в прежних исходниках проекта.",
+    "ГОСТ 2.303-68": "Таблица 1: разомкнутая линия 8–20мм; прежний проверенный источник.",
+    "ГОСТ 2.307-2011": "Адресность размеров и независимые номиналы, §5.31 отсутствие пересечения поля размерного числа; прежний проверенный источник.",
+    "ГОСТ Р 2.104-2023": "Форма 1, графы 19–26, не выдумывать данные.",
+    "scope": "Новые первоисточники не проверялись в данном source-only цикле; повторно проверять применимое издание перед фактическим оформлением."
+  }
+}

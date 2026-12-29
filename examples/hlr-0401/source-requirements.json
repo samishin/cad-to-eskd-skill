@@ -1,0 +1,401 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0401",
+  "revision": "01",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "name": "Образец профильный с двумя эллиптическими поясами",
+  "profile": "civil_display_profile_roller_axially_separated_noncoaxial_rotated_elliptic_integral_lobes_one_clipped_flat_circular_neck_and_independent_opposed_blind_holes",
+  "status": "SOURCE_ONLY_NO_CAD_NO_PDF",
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "scope": "Авторское номинальное учебное задание, некритический гражданский выставочный образец. Не копия изделия, не действующее крепление, не предназначено для нагрузок, движения, передачи момента, давления или эксплуатации."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "density": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "fits": null,
+    "thread": null,
+    "thread_standard": null,
+    "heat_treatment": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_performance": null,
+    "kinematics": null,
+    "loads": null,
+    "edge_finish": null,
+    "manufacturing_approval": null
+  },
+  "units": "mm",
+  "geometry": {
+    "axis": "Z through circular neck and main bore; positive phase CCW from +X in top view; phase is purely geometric, not motion",
+    "lower_elliptic_lobe": {
+      "center_xy": [
+        -3,
+        2
+      ],
+      "local_major_axis_deg": 20,
+      "semiaxes": [
+        24,
+        18
+      ],
+      "z": [
+        0,
+        9
+      ]
+    },
+    "neck": {
+      "center_xy": [
+        0,
+        0
+      ],
+      "radius": 12,
+      "z": [
+        9,
+        27
+      ]
+    },
+    "upper_elliptic_lobe": {
+      "center_xy": [
+        4,
+        -2
+      ],
+      "local_major_axis_deg": -35,
+      "semiaxes": [
+        22,
+        17
+      ],
+      "z": [
+        27,
+        38
+      ],
+      "clip": "keep local u<=17, plane normal along +local major axis"
+    },
+    "main_bore": {
+      "xy": [
+        0,
+        0
+      ],
+      "radius": 4,
+      "z": [
+        0,
+        38
+      ]
+    },
+    "lower_blind": {
+      "local_UV": [
+        -14,
+        0
+      ],
+      "world_xy_reference": [
+        -16.155696691002717,
+        -2.7882820065593616
+      ],
+      "radius": 2.5,
+      "z": [
+        0,
+        3
+      ]
+    },
+    "upper_blind": {
+      "local_UV": [
+        14,
+        0
+      ],
+      "world_xy_reference": [
+        15.468128620045885,
+        -10.030070108914645
+      ],
+      "radius": 2,
+      "z": [
+        34,
+        38
+      ]
+    },
+    "thread": null
+  },
+  "independent_analytic_witness": {
+    "lower_full_ellipse_area_mm2": 1357.1680263507906,
+    "upper_unclipped_area_mm2": 1174.9556524425825,
+    "upper_removed_cap_area_mm2": 73.74911469434032,
+    "upper_clipped_area_mm2": 1101.2065377482422,
+    "upper_clip_chord_length_mm": 21.581098249461093,
+    "gross_mm3": 32470.792310492525,
+    "three_void_total_mm3": 2019.2586780948395,
+    "net_mm3": 30451.533632397684,
+    "interface_note": "neck R12 entirely within each elliptical footprint, even upper clip: lower min radius18 - norm(center)=14.394>12; upper min17 - norm(center)=12.528>12; maximum local u of neck <16.473<17. Main bore R4 common through, other two blind holes entirely within each lobe, separate from bore; nominal geometry only.",
+    "cross_sections_mm2": {
+      "z4": 1306.9025438933538,
+      "z1": 1287.2675898084176,
+      "z18": 402.1238596594935,
+      "z30": 1050.9410552908055,
+      "z36": 1038.3746846764463
+    },
+    "diametral_section_proof": {
+      "A_lower_blind": {
+        "unit_xy_direction": [
+          -0.9854313311529533,
+          -0.17007378275947838
+        ],
+        "lower_chord": [
+          -20.546521048029938,
+          26.435911348029485
+        ],
+        "upper_clipped_chord": [
+          -21.798545130069584,
+          15.935390248947238
+        ],
+        "blind_cross_areas": [
+          15.0,
+          0
+        ],
+        "exact_material_area_mm2": 950.9151807337198
+      },
+      "B_upper_blind": {
+        "unit_xy_direction": [
+          0.8390432652547698,
+          -0.5440647011437278
+        ],
+        "lower_chord": [
+          -23.241616089306238,
+          16.008146685243634
+        ],
+        "upper_clipped_chord": [
+          -17.524926324810817,
+          21.43733734975623
+        ],
+        "blind_cross_areas": [
+          0,
+          16.0
+        ],
+        "exact_material_area_mm2": 893.8327653911865
+      }
+    },
+    "material_void_probes": [
+      {
+        "xyz": [
+          0,
+          0,
+          5
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          0,
+          0,
+          20
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          0,
+          0,
+          35
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          6,
+          0,
+          20
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          15,
+          0,
+          20
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          -16.155696691002717,
+          -2.7882820065593616,
+          1
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          -16.155696691002717,
+          -2.7882820065593616,
+          4
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          15.468128620045885,
+          -10.030070108914645,
+          36
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          15.468128620045885,
+          -10.030070108914645,
+          31
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          18.744736797201853,
+          -12.324375854318829,
+          31
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          20.629636525810295,
+          -7.540323909252615,
+          31
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          18.08941516177066,
+          -11.865514705237992,
+          31
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          19.36468437470462,
+          10.140079411150916,
+          5
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          19.740561423018985,
+          10.276887468481183,
+          5
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          -9.22476660852717,
+          19.10240569830353,
+          5
+        ],
+        "solid": false
+      }
+    ]
+  },
+  "registry_distinction": {
+    "closest": [
+      "0175 rotated elliptical internal groove, single circular body",
+      "0120 eccentric tangent arc disk contour",
+      "0126 noncollinear tangent circular arcs, one disk + hub",
+      "0238 varying axially face track",
+      "0306 two closed dissimilar face tracks on a disk",
+      "0292 external elliptic meridional relief, axisymmetric body",
+      "0310 truncated spherical band",
+      "0380 two opposite quadratic meridional bands",
+      "0388 single oblique translated elliptical prism",
+      "0396 shifted circular stations and oblique transitions",
+      "0395 opposing circular axial flanges, one sloping cap"
+    ],
+    "distinct": "two axially separated noncoaxial true elliptical extrusions with different major-axis phases, only upper contour clipped by true full-height planar chord. Common circular neck connects complete footprints; central through bore plus independent opposed terminal blind holes. No axisymmetric meridian, no tangent circular cam outline, no face groove, no loft transition. No kinematic conjugacy or motion law.",
+    "closest_raw": {
+      "0175": {
+        "path": "hlr-0175/requirements.json",
+        "sha256": "46405be60dfa67c8e64fdb7bc7fe9cab380b1443e5a7a4ed2b2fc1e20e0f675c"
+      },
+      "0120": {
+        "path": "hlr-0120/requirements.json",
+        "sha256": "039e5aa77fcdcfde4e225c6fa42d9a3f380a2eb79a4c47a5bd1fc53ebc6a7b7a"
+      },
+      "0126": {
+        "path": "hlr-0126/requirements.json",
+        "sha256": "b79b116ce5d9f1cc4abb09008e84b5e7cbfc6067a2899a476fd1954fb59286a4"
+      },
+      "0238": {
+        "path": "hlr-0238/requirements.json",
+        "sha256": "2ec70d30c4d82e2fa25b6043622c257500f39b26f3a1233be3dd93f462891cff"
+      },
+      "0306": {
+        "path": "hlr-0306/requirements.json",
+        "sha256": "5efc0ba632028ef02a94c3d70ee4d885949b88b030c05bef721f72c865cc7dde"
+      },
+      "0292": {
+        "path": "hlr-0292/requirements.json",
+        "sha256": "393d067035631f96769d3e43ec594f4665e9719989fabd5eee1d46fabab148e9"
+      },
+      "0310": {
+        "path": "hlr-0310/requirements.json",
+        "sha256": "320b0e6601e58a846e83a91e10ee3453845a5382cd020a20d33d38ca5b96c8a7"
+      },
+      "0380": {
+        "path": "hlr-0380/requirements.json",
+        "sha256": "5dabe89b4852bb443f55e706133e916cb4f7014057b5910a8d59e507c1b5fc87"
+      },
+      "0388": {
+        "path": "hlr-0388/requirements.json",
+        "sha256": "ebe2151d9c99bd68dc7545539b85da6eff623313dc3e25dedba6efc7178bb9c7"
+      }
+    }
+  },
+  "draw_plan": {
+    "sheet": "A2/A1, 2:1 if clear",
+    "views": [
+      "top and bottom true oriented elliptical lobes and clipped upper boundary, actual rear contours may show beyond narrower footprint",
+      "two orthogonal principal views, no false generic circle substitutions"
+    ],
+    "sections": [
+      "A–A diametral plane along world vector from origin to lower blind center cuts main bore and lower blind, actual upper geometry cut per quadratic chord; B–B plane along world vector to upper blind, independent exact clipped chord",
+      "transverse z1 or4 and z36 or30 show true elliptical axes, distinct phase/centers and clipping, select at least one per lobe; actual rear projection if full cut, distinguish removed sections"
+    ],
+    "nominal_dimensions": [
+      "Z0/9/27/38, neck Ø24 and central Ø8 through, ellipse axes full lengths48/36 and44/34, centers (-3,2),(4,-2), phases20° and−35°; true upper chord local u=17, not independent chord length",
+      "lower local bore coordinate U−14,V0 Ø5 depth3; upper U14,V0 Ø4 depth4; derived world coordinates marked reference only",
+      "no derived ellipse arc as circular R; actual vertex/control phase and clipped straight line witness; dimension chains independent"
+    ],
+    "notes": [
+      "physical BRep ellipse surfaces may import as extrusion or rational BSpline; prove actual elliptical cross-sections analytically, no unsupported classification",
+      "no load, performance, bearing, motion law or functional cam claim; no material, fit, thread, finish."
+    ]
+  },
+  "negative_plans": [
+    "mirror lower ellipse phase about X (same volume)",
+    "mirror upper ellipse phase with clip/holes following (same volume)",
+    "shift lower footprint center +1 along X (same volume)",
+    "rotate upper 180° with all local addresses (same volume)",
+    "clip on opposite local side with blind mirrored (same volume)",
+    "clip u=16 instead of17",
+    "replace elliptic lower with equal-area circle",
+    "swap semiaxes by 90° without changing phase",
+    "upper blind moved from local +14 to −14 (same volume)",
+    "lower blind mirrored local U+14 (same volume)",
+    "main bore shifts or stops inside neck",
+    "upper blind becomes through upper lobe",
+    "neck not integral / physical gap",
+    "false projected circles or wrong ellipse phase, wrong cut orientation",
+    "wrong local coordinates, masked depth or angle, glyph collision or unapproved authority"
+  ],
+  "standard_basis": {
+    "ГОСТ 2.305-2008": "Виды, разрезы и сечения; п.6.5 2–3мм от наружного конца штриха. Проверено в прежних исходниках проекта.",
+    "ГОСТ 2.303-68": "Таблица 1: разомкнутая линия 8–20мм; прежний проверенный источник.",
+    "ГОСТ 2.307-2011": "Адресность размеров и независимые номиналы, §5.31 отсутствие пересечения поля размерного числа; прежний проверенный источник.",
+    "ГОСТ Р 2.104-2023": "Форма 1, графы 19–26, не выдумывать данные.",
+    "scope": "Новые первоисточники не проверялись в данном source-only цикле; повторно проверять применимое издание перед фактическим оформлением."
+  }
+}

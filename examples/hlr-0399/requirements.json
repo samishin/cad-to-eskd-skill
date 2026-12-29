@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0399",
+  "revision": "01",
+  "name": "Панель учебная секторная с тороидальным переходом",
+  "profile": "civil_constant_gauge_open_annular_sector_flat_radial_leg_tangent_quarter_torus_to_cylindrical_leg_closed_cross_seam_window_independent_inner_radial_edge_notch",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "authorial_educational_geometry_confirmed_for_verification",
+    "scope": "Учебная гражданская форма, без рабочего назначения и выпуска КД; ни технология, ни эксплуатационные свойства не установлены."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "joining_method": null,
+    "load": null
+  },
+  "geometry": {
+    "axis": "Z",
+    "theta_reference": "+X CCW in XY",
+    "theta_deg": [
+      0,
+      110
+    ],
+    "nominal_normal_thickness": 2,
+    "meridional_midline": {
+      "flat_radial_leg": {
+        "r": [
+          25,
+          40
+        ],
+        "z": 0
+      },
+      "quarter_torus_transition": {
+        "center_rz": [
+          40,
+          8
+        ],
+        "mid_radius": 8,
+        "angle_deg": [
+          -90,
+          0
+        ],
+        "inner_outer_minor_radii": [
+          7,
+          9
+        ]
+      },
+      "cylindrical_leg": {
+        "r": 48,
+        "z": [
+          8,
+          30
+        ]
+      }
+    },
+    "exact_material_domains": {
+      "flat": "25<r<40 and -1<z<1",
+      "torus": "r>40,z<8 and 7²<(r-40)²+(z-8)²<9²",
+      "cylinder": "47<r<49 and 8<z<30"
+    },
+    "closed_through_window": {
+      "theta_deg": [
+        25,
+        37
+      ],
+      "z": [
+        3,
+        16
+      ],
+      "radial_extent": "all material thickness, spans toroid-to-cylinder tangent seam only"
+    },
+    "separate_inner_radial_edge_notch": {
+      "theta_deg": [
+        65,
+        76
+      ],
+      "r": [
+        25,
+        31
+      ],
+      "z": "all thickness"
+    },
+    "process_scope": "ideal finished geometry, no development, springback, process or material assigned"
+  },
+  "views": {
+    "main": "top/end actual annular sector with 110° limit, two independent angular cuts and true toroidal seam; orthogonal elevation shows z extents and actual projection",
+    "A-A": "full radial plane theta15 through intact sheet: exact normal offsets t2, flat leg, true R7/R9 arcs and cylinder R47/R49, tangency at r40,z8, no approximation",
+    "Б-Б": "full radial plane theta31 through closed window z3…16 (may have disconnected cut regions; full cut with real behind material)",
+    "В-В": "full radial plane theta70 through inner-edge notch, residual radial leg from r31",
+    "Г-Г": "full horizontal z5 through actual toroidal band and closed window; additional actual horizontal z12 through cylinder only if needed",
+    "table": "true angular limits for sector and each feature referenced to +X; z3,16 and total z−1…30, r25,31,40, cylinder radii and R7/R9; t2 actual normal, not axial projection thickness"
+  },
+  "independent_negative_plan": [
+    "shift_closed_window_angle_same_volume",
+    "shift_inner_notch_angle_same_volume",
+    "mirror_both_angular_positions_same_volume",
+    "window spans wrong seam",
+    "closed window reaches edge",
+    "torus replaced by faceted polygon",
+    "wrong torus centre",
+    "wrong minor radii",
+    "wrong cylindrical radius",
+    "nonconstant radial or normal thickness",
+    "notch opens outer rather than inner edge",
+    "wrong angular limits",
+    "through depth insufficient",
+    "same nominal outline but false section/hatch",
+    "wrong radial-plane arrow",
+    "fake flat development",
+    "mask angular dimension",
+    "invent material/technology"
+  ]
+}
