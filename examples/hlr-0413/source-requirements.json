@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0413",
+  "revision": "SOURCE-PLAN-01",
+  "name": "Фланец учебный с разнонаправленными полуцилиндрическими выборками",
+  "profile": "civil_display_annular_flange_opposite_face_orthogonal_half_cylindrical_recesses_one_exterior_trim_open_and_one_two_stopped_ends_independent_rim_through_holes",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "SOURCE_ONLY_NO_CAD_NO_PDF",
+    "scope": "Авторская учебная нерабочая геометрия, гражданский выставочный образец. Без функционального назначения."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "load": null,
+    "strength": null,
+    "process": null,
+    "joining_method": null,
+    "thread": null,
+    "heat_treatment": null
+  },
+  "geometry": {
+    "axis": "Z, +X and +Y signed nominal reference, bottom flat z0; civil nonfunctional annular display flange",
+    "outer_solid": {
+      "radius": 34,
+      "z": [
+        0,
+        20
+      ]
+    },
+    "axial_through": {
+      "center_xy": [
+        0,
+        0
+      ],
+      "radius": 10,
+      "z": [
+        0,
+        20
+      ]
+    },
+    "top_A": {
+      "axis": "X",
+      "cross_section": "y²+(z-20)²<25, z<=20",
+      "x_range": "x>22 and x²+y²<34²",
+      "half_radius": 5,
+      "scope": "true half-cylinder cut below top face, one flat stop at x22 and open through exterior cylindrical wall; exact cylinder/cylinder trimming, no planar approximation"
+    },
+    "bottom_B": {
+      "axis": "Y",
+      "cross_section": "x²+z²<16, z>=0",
+      "y_range": [
+        -24,
+        -14
+      ],
+      "half_radius": 4,
+      "scope": "true half-cylinder cut above bottom face, independently bounded at both axial planar ends, closed relative to all rim edges"
+    },
+    "rim_through_H1": {
+      "center_xy": [
+        -23,
+        12
+      ],
+      "radius": 3,
+      "z": [
+        0,
+        20
+      ]
+    },
+    "rim_through_H2": {
+      "center_xy": [
+        -16,
+        -21
+      ],
+      "radius": 2.5,
+      "z": [
+        0,
+        20
+      ]
+    },
+    "explicit_nominal_only": true
+  },
+  "views": {
+    "main": "XZ or actual best revealing A radial edge; orthogonal relation explicitly first angle",
+    "top": "XY top true rim opening A and both through rims; bottom true distinct B position with explicit sight if displaced",
+    "А-А": "y=0 full cut through radial A groove and central bore; actual open cylinder trim at outer radius",
+    "Б-Б": "x=0 full cut parallel YZ through B with both planar stops and bore separate",
+    "В-В": "x=27 full cut perpendicular A horizontal axis shows actual half-circle R5 and trimmed outer rim",
+    "Г-Г": "y=-19 full cut perpendicular B shows true R4 half-circle and uncut top",
+    "detail": "actual scaled enlarged contour only if needed, not mere label"
+  },
+  "independent_negative_plan": [
+    "mirror A outlet to opposite radial side same volume",
+    "rotate A outlet ninety degrees same volume",
+    "mirror B to opposite Y same volume",
+    "rotate B axis and stop interval to negative X same volume",
+    "mirror H1 across X same volume",
+    "mirror H2 across X same volume",
+    "swap H1 and H2 radii same volume",
+    "A ends before exterior (becomes closed mouth)",
+    "A wrong planar stop axis location",
+    "A planar/cylindrical trim substituted with straight edge",
+    "B becomes edge-open",
+    "B axis radius/axial length wrong",
+    "A or B translated to opposite face",
+    "top A becomes full-cylinder embedded hole",
+    "one through rim omitted or made blind",
+    "central aperture wrong radius",
+    "incorrect cut-plane or false rear contour",
+    "wrong source dimension or radius address",
+    "masked actual hatch/glyph",
+    "invent fit/material/load"
+  ]
+}

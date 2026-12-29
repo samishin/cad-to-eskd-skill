@@ -1,0 +1,95 @@
+{
+  "registry_sha256": "31db5d4c500266522ddc94f5ec100a6a1ec1d6d1a8533e5d3e1cf258be28d89b",
+  "registry_count": 358,
+  "adjacent_current_source_plans": [
+    {
+      "designation": "СПУРВ.0394",
+      "profile": "civil_display_fastener_hex_head_integral_round_stem_distal_through_split_connects_larger_transverse_closed_root_cylinder_independent_eccentric_head_blind",
+      "sha256": "f26a5cb6c2ff35078b25cb2ececee7ec472f1cceaaed654f1eec20f3f5afd615",
+      "source_path": "../source0394-0395/SPURV-0394-source.json"
+    },
+    {
+      "designation": "СПУРВ.0395",
+      "profile": "civil_display_double_integral_flange_adapter_offset_upper_axis_oblique_end_face_central_straight_bore_and_two_disjoint_opposed_face_hole_groups",
+      "sha256": "71ca57c58c8ad6d808f658a5e6689b3455e223c5d5b2a2d2ecd025fc654f28a6",
+      "source_path": "../source0394-0395/SPURV-0395-source.json"
+    },
+    {
+      "designation": "СПУРВ.0396",
+      "profile": "civil_educational_stepped_offset_round_shaft_two_distinct_oblique_ruled_radius_transitions_planar_seat_normal_blind_and_axial_blind",
+      "sha256": "c79bf8c6edf595a4f87b73e1fc07b283106fdebc2776097a813c6e3f692239b4",
+      "source_path": "../next378-source-0396-0397/0396-requirements.json"
+    },
+    {
+      "designation": "СПУРВ.0397",
+      "profile": "civil_educational_closed_bottom_stepped_cup_integral_eccentric_island_elliptical_blind_and_independent_flange_blind",
+      "sha256": "66ecea0b232382a1449da783048ce97919c1fa507ecc495f8c4fdd355d41cedb",
+      "source_path": "../next378-source-0396-0397/0397-requirements.json"
+    },
+    {
+      "designation": "СПУРВ.0398",
+      "profile": "civil_open_bottom_housing_two_disjoint_nonparallel_polygonal_cavities_independent_oblique_planar_ceilings_one_side_window_one_top_blind",
+      "sha256": "18300ffaf7ed7880b556373f68c25fb905a67e8ca4593df57dcd6a39aa34f4d5",
+      "source_path": "../next378-source-0398-0399/0398-requirements.json"
+    },
+    {
+      "designation": "СПУРВ.0399",
+      "profile": "civil_constant_gauge_open_annular_sector_flat_radial_leg_tangent_quarter_torus_to_cylindrical_leg_closed_cross_seam_window_independent_inner_radial_edge_notch",
+      "sha256": "d1ee517bc581a98682925863939f589221bff8ec704681d02512392ab6bff7ee",
+      "source_path": "../next378-source-0398-0399/0399-requirements.json"
+    }
+  ],
+  "basis": {
+    "closest": [
+      "0142 open ring with ears, constant gap",
+      "0165 D-shaped washer ears and one radial notch",
+      "0334 split ring with unequal ears coaxial counterbore/blind",
+      "0335 sleeve with separate rounded end slots",
+      "0269 long bayonet sleeve two connected longitudinal/circumferential slots",
+      "0289 radial undercuts at independent elevations",
+      "0291 sector lands on one face",
+      "0371 projected overlap sector pockets with real Z web",
+      "0391 cylindrical open panel with independent edge cuts"
+    ],
+    "distinct": "single thin annular shim body with lower/upper full-radial sector through gaps at different angular phase and actual partial overlap across one axial interface. This is not a constant-width split, not separate independent slots, not a sector pad, not a bayonet path, not overlapping blind pockets. Independent axial through and blind holes opposite gap. No spring/retention or installation function.",
+    "closest_raw": {
+      "0142": {
+        "path": "hlr-0142/requirements.json",
+        "sha256": "6ad24337150097afd3b6ad0b1815f4a16dd1492f5a446f67000ea7d6c8a2f482"
+      },
+      "0165": {
+        "path": "hlr-0165/requirements.json",
+        "sha256": "e91215827889468611e350e861c7075549319f2c63f4b7eeafaa098832e58516"
+      },
+      "0334": {
+        "path": "hlr-0334/requirements.json",
+        "sha256": "3fe82acff44777a6510b549b3ad32ec5be9d632516e62d0ea744779f37de177c"
+      },
+      "0335": {
+        "path": "hlr-0335/requirements.json",
+        "sha256": "e2dcb567dd555e101b20789767a1adb9e5012308b6a0922b4c0ba305a043c296"
+      },
+      "0269": {
+        "path": "hlr-0269/requirements.json",
+        "sha256": "12a707a93b318f4dedae4eb40830295d1d7756407cbdecb2be0e652a9a3f6fc1"
+      },
+      "0289": {
+        "path": "hlr-0289/requirements.json",
+        "sha256": "e1d56bcd409460f3a302ff02b522f3a0be008b8e0f2cbce13b4a636fd2138fc9"
+      },
+      "0291": {
+        "path": "hlr-0291/requirements.json",
+        "sha256": "0d0c8e3c2a58513d6ab61e319c37fbbf303dd0d250d4cfa96c07351fbb2f4bb4"
+      },
+      "0371": {
+        "path": "hlr-0371/requirements.json",
+        "sha256": "7d08dfca579c8e507b34952255d0f3ea0904532ec30e9206739e65877276b77d"
+      },
+      "0391": {
+        "path": "hlr-0391/requirements.json",
+        "sha256": "69c3cae34822ef75128d4d9c76afef2e80a6da10b85f8c2e41692745e2d758b0"
+      }
+    }
+  },
+  "scope": "semantic comparison of all 358 routes and six contemporary source plans with closest actual raw geometry; not universal BRep duplicate detection"
+}

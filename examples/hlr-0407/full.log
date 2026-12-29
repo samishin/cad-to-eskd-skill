@@ -1,0 +1,42 @@
+REJECT A_mirror_same_volume ('independent source witness', {'xyz': [16.337593048704626, 1.4293541810615937, 25.750638957305693], 'material': False})
+REJECT B_mirror_same_volume ('independent source witness', {'xyz': [17.33378774679637, 1.5165099238092519, 36.11801880914289], 'material': False})
+REJECT A_shift_same_volume ('independent source witness', {'xyz': [16.337593048704626, 1.4293541810615937, 25.750638957305693], 'material': False})
+REJECT B_rotate_same_volume ('independent source witness', {'xyz': [17.33378774679637, 1.5165099238092519, 35.518018809142895], 'material': True})
+REJECT H_mirror_same_volume ('independent source witness', {'xyz': [7.969557584733964, 0.6972459419812653, 2], 'material': False})
+REJECT depth_swap_same_volume ('independent source witness', {'xyz': [16.337593048704626, 1.4293541810615937, 25.750638957305693], 'material': False})
+REJECT A_flat_same_volume ('independent source witness', {'xyz': [16.337593048704626, 1.4293541810615937, 25.15063895730569], 'material': True})
+REJECT B_flat_same_volume ('independent source witness', {'xyz': [16.807109377429786, 4.503451384783861, 35.75958583382593], 'material': False})
+REJECT wrong_A_width independent analytical volume
+REJECT wrong_B_width independent analytical volume
+REJECT wrong_A_radius independent analytical volume
+REJECT wrong_H_depth independent analytical volume
+REJECT H_through independent analytical volume
+REJECT B_near_shoulder independent analytical volume
+REJECT missing_A independent analytical volume
+REJECT missing_B independent analytical volume
+REJECT missing_H independent analytical volume
+REJECT faceted_arcs ('actual bounded native ellipse cubic', 0, (60.0, 172.99999999997206), (140.0, 173.0), 40, 4.8)
+REJECT wrong_scale_B ('native contour exact actual physical 2:1', 5, (495.0, 193.0), (495.0448443134489, 193.2813308050317))
+REJECT missing_rear_B ('native contour exact actual physical 2:1', 5, (495.0, 193.0), (495.0448443134489, 193.2813308050317))
+REJECT missing_hatch_A ('actual section hatch/void', 0, 'wall', 0.0)
+REJECT wrong_caption ('actual addressed text', 'Б-Б', 535, 105)
+REJECT reverse_А actual addressed full cut arrow ['HEAD_DIRECTION_OR_SYMMETRY']
+REJECT reverse_sight actual displaced sight role ['HEAD_DIRECTION_OR_SYMMETRY']
+REJECT wrong_offset actual addressed full cut arrow ['CUT_TICK_OFFSET_2_TO_3_MM']
+REJECT short_stroke actual addressed full cut arrow []
+REJECT wrong_height_label actual vertical glyph 60
+REJECT wrong_width_A actual vertical glyph 3
+REJECT wrong_width_B actual vertical glyph 3
+REJECT wrong_H_depth_label actual vertical glyph 5
+REJECT wrong_H_offset_label ('actual addressed text', '8', 108.0, 15)
+REJECT wrong_slope ('actual addressed text', '+X: 0,15', 572.5, 328)
+REJECT wrong_A_address independent actual radius/feature leader Ø32
+REJECT wrong_B_address independent actual radius/feature leader Ø34
+REJECT wrong_H_address independent actual radius/feature leader Ø5
+REJECT missing_axis actual source centerline stroke
+REJECT invent_Ra ('actual addressed textual requirement', '1. Материал, допуски и шероховатость не заданы.')
+REJECT mask_contour unsupported overpaint / masked physical ink
+REJECT mask_cut unsupported overpaint / masked physical ink
+REJECT mask_table unsupported overpaint / masked physical ink
+PASS 40
+[('A_mirror_same_volume', 296), ('B_mirror_same_volume', 224), ('A_shift_same_volume', 356), ('B_rotate_same_volume', 332), ('H_mirror_same_volume', 80), ('depth_swap_same_volume', 180), ('A_flat_same_volume', 356), ('B_flat_same_volume', 244)]

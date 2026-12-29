@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "geometry": {
+    "actual_adaptive_volume_mm3": 89239.99999999988,
+    "actual_faces": 23,
+    "actual_probes": 4116,
+    "void_components_relative_gross": 2,
+    "actual_separate_void_volumes": [
+      140712.0,
+      448.0000000003057
+    ],
+    "actual_floor_normal": [
+      -0.12403473458920847,
+      0,
+      0.9922778767136677
+    ],
+    "actual_floor_area": 225.74321695235938,
+    "actual_material_sections": {
+      "A": {
+        "loop_areas_mm2": [
+          60.0,
+          816.0
+        ],
+        "independent_exact_area": 876
+      },
+      "B": {
+        "loop_areas_mm2": [
+          60.0,
+          660.0
+        ],
+        "independent_exact_area": 720
+      },
+      "C": {
+        "loop_areas_mm2": [
+          858.0
+        ],
+        "independent_exact_area": 858
+      },
+      "V": {
+        "loop_areas_mm2": [
+          916.0000000000001
+        ],
+        "independent_exact_area": 916
+      },
+      "G": {
+        "loop_areas_mm2": [
+          1560.0
+        ],
+        "independent_exact_area": 1560
+      },
+      "E": {
+        "loop_areas_mm2": [
+          1632.0
+        ],
+        "independent_exact_area": 1632
+      }
+    }
+  },
+  "pdf": {
+    "contours": 150,
+    "raster": 19558,
+    "cut_marks": 12,
+    "cut_stroke_mm": 8,
+    "cut_offset_mm": 2.5,
+    "hatch_groups": 6,
+    "actual_rear_window_unhatched": true,
+    "actual_min_distinct_role_stroke_clearance_mm": 10.606601717798213,
+    "actual_signed_slope_symbol": true
+  },
+  "negative_count": 28,
+  "negatives": [
+    "corner_mirror",
+    "corner_single",
+    "corner_split",
+    "corner_low",
+    "corner_high",
+    "notch_shift",
+    "notch_closed",
+    "notch_shallow",
+    "roof_shift",
+    "slope_reverse",
+    "flat",
+    "breach",
+    "wall",
+    "wrong_B",
+    "wrong_bottom",
+    "missing_hatch",
+    "short_cut",
+    "reverse_A",
+    "false_gap_hatch",
+    "no_rear_G",
+    "wrong_window_address",
+    "slope_sign",
+    "wrong_slope",
+    "authority_designation",
+    "authority_revision",
+    "authority_manufacturing_release_allowed",
+    "covered_actual_glyph",
+    "physical_actual_glyph_collision"
+  ],
+  "exact_pdf_replay": true,
+  "fresh_normalized_STEP_exact": true,
+  "source_semantic_review_required": false,
+  "manufacturing_release_allowed": false
+}

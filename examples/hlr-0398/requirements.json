@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0398",
+  "revision": "01",
+  "name": "Корпус учебный с двумя раздельными косыми потолками",
+  "profile": "civil_open_bottom_housing_two_disjoint_nonparallel_polygonal_cavities_independent_oblique_planar_ceilings_one_side_window_one_top_blind",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "authorial_educational_geometry_confirmed_for_verification",
+    "scope": "Учебная гражданская форма, без рабочего назначения и выпуска КД; ни технология, ни эксплуатационные свойства не установлены."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "joining_method": null,
+    "load": null
+  },
+  "geometry": {
+    "body_box_xyz": [
+      120,
+      90,
+      40
+    ],
+    "A_open_bottom_cavity": {
+      "y_range": [
+        10,
+        80
+      ],
+      "x_left": 8,
+      "x_right_formula": "35+0.2*y",
+      "z_floor_open": 0,
+      "ceiling_z_formula": "22+0.1*x"
+    },
+    "B_open_bottom_cavity": {
+      "y_range": [
+        12,
+        78
+      ],
+      "x_left_formula": "55+0.15*y",
+      "x_right": 112,
+      "z_floor_open": 0,
+      "ceiling_z_formula": "30-0.08*y"
+    },
+    "B_side_window": {
+      "x": [
+        112,
+        120
+      ],
+      "y": [
+        40,
+        56
+      ],
+      "z": [
+        12,
+        20
+      ],
+      "communicates_only_with_B": true
+    },
+    "C_top_blind_cylinder": {
+      "axis": "Z",
+      "center_xy": [
+        60,
+        25
+      ],
+      "radius": 3,
+      "z_floor_open": [
+        34,
+        40
+      ]
+    },
+    "topology": "one integral solid, two disjoint lower voids with planar nonparallel separating sides and distinct oblique planar ceilings; side opening only B, C blind separate"
+  },
+  "views": {
+    "main": "bottom view exposes both distinct footprint polygons and diagonal partition; top shows C, lateral through B opening; projection and hidden outlines per actual BRep, not false visibility",
+    "A-A": "full plane y=30, actual planar ceilings A and B with two distinct directions, C not sectioned",
+    "Б-Б": "full plane y=48 through side window B, diagonal separation and actual noncommunication A",
+    "В-В": "full plane y=25 through C, real C flat floor z34, positive ceiling web",
+    "Г-Г": "full plane x=20 through A, actual roof plane slope and end walls",
+    "table": "absolute footprint vertices derived from independent x/y equations; two ceiling slope angles and height at explicit stations, window dimensions and offsets, C diameter/depth and two coordinates"
+  },
+  "independent_negative_plan": [
+    "mirror_A_y_same_volume",
+    "mirror_B_y_same_volume",
+    "shift_B_window_y_same_volume",
+    "shift_C_same_volume",
+    "swap ceiling directions/coordinates",
+    "inverted ceiling slope",
+    "merge A/B by removing partition",
+    "window to A instead of B",
+    "wrong roof height",
+    "C through instead of blind",
+    "shift window Z",
+    "missing material in roof web",
+    "wrong cut actual rear contour",
+    "false scale caption",
+    "wrong section letters or arrows",
+    "mask C dimension or extension",
+    "invented tolerance/Ra/material"
+  ]
+}

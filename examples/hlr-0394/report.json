@@ -1,0 +1,142 @@
+{
+  "status": "PASS",
+  "geometry": {
+    "actual_adaptive_volume_mm3": 21697.526380388612,
+    "nonadaptive_cadquery_volume_mm3": 21697.534906765482,
+    "actual_true_cylinders": [
+      {
+        "radius": 11,
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "center_address": [
+          0,
+          0
+        ],
+        "area": 2945.502126187571
+      },
+      {
+        "radius": 5,
+        "direction": [
+          1,
+          0,
+          0
+        ],
+        "center_address": [
+          0,
+          34
+        ],
+        "area": 514.2425959381071
+      },
+      {
+        "radius": 3,
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "center_address": [
+          8,
+          0
+        ],
+        "area": 75.39822368616
+      }
+    ],
+    "actual_faces": 16,
+    "actual_probes": 1494,
+    "void_components": 2,
+    "connected_root_slot": true,
+    "actual_material_sections": {
+      "A": {
+        "sampled_loop_areas_mm2": [
+          1136.836061329021
+        ],
+        "independent_exact_area": 1136.8194341305566
+      },
+      "B": {
+        "sampled_loop_areas_mm2": [
+          742.000000003257
+        ],
+        "independent_exact_area": 742
+      },
+      "C": {
+        "sampled_loop_areas_mm2": [
+          92.2393896081482,
+          92.2393896114307
+        ],
+        "independent_exact_area": 184.49387797660344
+      }
+    },
+    "false_rear_rows": 2,
+    "actual_concentric_arc_duplicate_rows": {
+      "F": 4,
+      "A": 2
+    }
+  },
+  "pdf": {
+    "contours": 1800,
+    "raster": 15666,
+    "cut_marks": 6,
+    "cut_stroke_mm": 8,
+    "cut_offset_mm": 2.5,
+    "hatch_groups": 3,
+    "arc_projections": [
+      {
+        "view": "F",
+        "max_chord_radial_error_paper_mm": 0.004913408244457962
+      },
+      {
+        "view": "A",
+        "max_chord_radial_error_paper_mm": 0.004992202936850987
+      },
+      {
+        "view": "D",
+        "max_chord_radial_error_paper_mm": 0.008201139886114817
+      }
+    ],
+    "false_rear_absent": true
+  },
+  "negative_count": 30,
+  "negatives": [
+    "slot_shift",
+    "root_z",
+    "root_y",
+    "root_radius",
+    "root_disjoint",
+    "slot_closed",
+    "slot_blind",
+    "blind_mirror",
+    "blind_depth",
+    "blind_through",
+    "hex_rotate",
+    "no_slot",
+    "no_root",
+    "no_head",
+    "wrong_B",
+    "wrong_side",
+    "missing_hatch",
+    "short_cut",
+    "reverse_A",
+    "wrong_root_z",
+    "wrong_depth",
+    "wrong_address",
+    "missing_axes",
+    "false_closed",
+    "false_rear",
+    "authority_designation",
+    "authority_revision",
+    "authority_manufacturing_release_allowed",
+    "covered_actual_glyph",
+    "physical_actual_glyph_collision"
+  ],
+  "exact_pdf_replay": true,
+  "fresh_normalized_STEP_exact": true,
+  "source_semantic_review_required": false,
+  "manufacturing_release_allowed": false,
+  "main_negative_count": 29,
+  "supplemental_report_sha256": "b05c6c328cdeb714022b3c6dd47121ecae00ad2b2d21c244666a0cf2546f0e46",
+  "glyph_audit_sha256": "7910095c68b8ef1f41b46f3124d623e7fa941386a2775e812c65fcbf18cebb8e",
+  "auxiliary_report_sha256": "9901b4bc72fc3229a77fb636ae43cb21d5e0d253c6abd162db700dc91cd258a3"
+}

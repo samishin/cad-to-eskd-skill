@@ -44,7 +44,7 @@ DIM=[
 LD=[((97.515,87.515),(119,95),(145,95),"4×R6 ±0,1"),
     ((154+26/math.sqrt(2),130-26/math.sqrt(2)),(197,102),(237,102),"⌀26 ±0,05"),
     ((154+10/math.sqrt(2),130+10/math.sqrt(2)),(192,148),(234,148),"⌀10 ±0,05")]
-def dim(s,t,a,b,o,p):
+def dim(s,t,a,b,o,p,text_dy=0):
     vertical=a[0]==b[0]
     for end,origin in ((a,o),(b,p)):
         d=end[0]-origin[0] if vertical else end[1]-origin[1]
@@ -54,7 +54,7 @@ def dim(s,t,a,b,o,p):
     s.line(a,b,.22)
     if vertical:
         s.arrow(*a,0,-1);s.arrow(*b,0,1)
-        c=s.c;c.saveState();c.translate(*s.p(a[0]-2,(a[1]+b[1])/2));c.rotate(90)
+        c=s.c;c.saveState();c.translate(*s.p(a[0]-2,(a[1]+b[1])/2+text_dy));c.rotate(90)
         c.setFont("Drawing",3.8*U);c.drawCentredString(0,0,t);c.restoreState()
     else:
         s.arrow(*a,-1,0);s.arrow(*b,1,0);s.text((a[0]+b[0])/2,a[1]-2,t,3.8)
@@ -76,12 +76,12 @@ def draw(path,g,r,mode=""):
     for x,rad in ((186 if mode=="mirror" else 154,26),(158 if mode=="eccentric" else 186 if mode=="mirror" else 154,10)):
         c.circle(*s.p(x,130),rad*U,stroke=1,fill=0)
     c.setDash([7*U,1.3*U,1*U,1.3*U])
-    s.line((64,130),(276,130),.18);s.line((154,54),(154,206),.18);c.setDash()
+    s.line((64,130),(276,130),.20);s.line((154,54),(154,206),.20);c.setDash()
     for x in (61,281):cutmark(s,x,130,0,1 if mode=="cut_reverse" else -1,"А")
     for y in (54,206):cutmark(s,154,y,-1,0,"Б")
     for i,(t,a,b,o,p) in enumerate(DIM):
         if i==11 and mode=="depth_origin":o=(435,113)
-        dim(s,t,a,b,o,p)
+        dim(s,t,a,b,o,p,text_dy=-15 if i==3 else 0)
     for q,b,e,t in LD:leader(s,q,b,e,t)
     s.text(172,254,"А–А",7.8);s.text(425,75,"Б–Б",7.8)
     aa=A if mode!="bore_floor" else [(x,12 if z==8 else z) for x,z in A]
@@ -91,7 +91,7 @@ def draw(path,g,r,mode=""):
         if mode!="no_hatch":hatch(s,pts)
         s.poly(pts,.55)
     c.setDash([7*U,1.3*U,1*U,1.3*U])
-    s.line((154,268),(154,346),.18);s.line((425,105),(425,183),.18);c.setDash()
+    s.line((154,268),(154,346),.20);s.line((425,105),(425,183),.20);c.setDash()
     # Separate roughness addresses. Leader to the annular top is
     # a planar ring, not the cylindrical outside wall.
     ra56(s,(166,292) if mode!="ra_swap" else (196,316),(181,264),211,"Ra 1,6")
@@ -113,7 +113,7 @@ def audit(path,g,r):
             k=(*a,*b);rev=(*b,*a)
             return any(abs(v-w)<.012 and min(math.dist(z,k),math.dist(z,rev))<.04 for z,v,_ in ls)
         def txt(box):return " ".join(p.get_textbox(fitz.Rect(*(x*U for x in box))).split())
-        for a,b,w in [((64,130),(276,130),.18),((154,54),(154,206),.18),
+        for a,b,w in [((64,130),(276,130),.20),((154,54),(154,206),.20),
                       ((61,139),(61,130),.25),((281,139),(281,130),.25),
                       ((163,54),(154,54),.25),((163,206),(154,206),.25)]:
             if not has(a,b,w):raise ValueError("ISLAND_CUT_DIRECTION")
@@ -141,6 +141,7 @@ def audit(path,g,r):
             vertical=a[0]==b[0]
             box=(a[0]-10,a[1]-15,a[0],b[1]+15) if vertical else (a[0]-12,a[1]-8,b[0]+12,a[1])
             if t not in txt(box):raise ValueError("ISLAND_DIM_TEXT:"+t)
+            if t=="46 ±0,2" and t not in txt((285,104,293,124)):raise ValueError("ISLAND_DIM_46_CLEAR_ADDRESS")
             for e,h0 in ((a,o),(b,q)):
                 d=e[0]-h0[0] if vertical else e[1]-h0[1];sign=1 if d>0 else -1
                 end=(e[0]+1.5*sign,e[1]) if vertical else (e[0],e[1]+1.5*sign)

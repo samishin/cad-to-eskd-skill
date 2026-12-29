@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0406",
+  "revision": "SOURCE-PLAN-01",
+  "name": "Панель учебная с двумя встречными полуцилиндрическими переходами",
+  "profile": "civil_constant_gauge_sheet_continuous_two_oppositely_curved_tangent_semicircular_bands_three_flat_levels_one_closed_sector_window_and_independent_edge_notch",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "SOURCE_ONLY_NO_CAD_NO_PDF",
+    "scope": "Авторская учебная нерабочая геометрия, гражданский выставочный образец. Без функционального назначения."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "load": null,
+    "strength": null,
+    "process": null,
+    "joining_method": null,
+    "flat_pattern": null,
+    "springback": null,
+    "K_factor": null
+  },
+  "geometry": {
+    "axis": "Y, y=0…80, planar cross-section XZ, theta positive CCW in XZ from +X, no mechanical loading interpretation",
+    "normal_thickness_nominal": 2,
+    "straight_strips": [
+      {
+        "x": [
+          0,
+          12
+        ],
+        "z_mid": 0
+      },
+      {
+        "x": [
+          -10,
+          12
+        ],
+        "z_mid": 20
+      },
+      {
+        "x": [
+          -10,
+          4
+        ],
+        "z_mid": 44
+      }
+    ],
+    "semicircular_bends": [
+      {
+        "id": "A",
+        "center_xz": [
+          12,
+          10
+        ],
+        "mid_radius": 10,
+        "inner_radius": 9,
+        "outer_radius": 11,
+        "angle_deg": [
+          -90,
+          90
+        ],
+        "side": "x>=12",
+        "arc_travel": "CCW from lower to upper tangent"
+      },
+      {
+        "id": "B",
+        "center_xz": [
+          -10,
+          32
+        ],
+        "mid_radius": 12,
+        "inner_radius": 11,
+        "outer_radius": 13,
+        "angle_deg": [
+          90,
+          270
+        ],
+        "side": "x<=-10",
+        "arc_travel": "clockwise from lower to upper tangent (270 to 90)"
+      }
+    ],
+    "closed_window_A": {
+      "angle_deg": [
+        -40,
+        -10
+      ],
+      "y": [
+        20,
+        45
+      ],
+      "normal_extent": "all material thickness, stays away from both tangent seams and all free boundaries"
+    },
+    "edge_open_notch_B": {
+      "angle_deg": [
+        130,
+        170
+      ],
+      "y": [
+        0,
+        14
+      ],
+      "normal_extent": "all material thickness; opens only at y=0; remains away from tangent seams"
+    },
+    "tangent_seams_xz": [
+      [
+        12,
+        0
+      ],
+      [
+        12,
+        20
+      ],
+      [
+        -10,
+        20
+      ],
+      [
+        -10,
+        44
+      ]
+    ],
+    "semicircular_and_flat_domains_form_one_body": true,
+    "explicit_nominal_only": true
+  },
+  "views": {
+    "main": "XZ from y=−∞ reveals true semicircular cross-section at open edge, with independent side walls as appropriate",
+    "top": "XY",
+    "side": "YZ",
+    "А-А": "y=10 full cut through B notch only",
+    "Б-Б": "y=32 full cut through A closed window only",
+    "В-В": "y=60 full cut through uncut profile",
+    "Г-Г": "x=19 cross-plane optionally if actual receipt clarifies radial boundaries and W",
+    "detail": "only if necessary, actual increased scale and labelled source region"
+  },
+  "independent_negative_plan": [
+    "A angular shift same volume",
+    "A axial shift along Y same volume",
+    "B angular shift same volume",
+    "B notch made closed by Y translation same volume",
+    "A made edge-open by Y shift same volume",
+    "swap A/B arc radii while preserving arc length sum and adjust tangency positions; source coordinates fail",
+    "incorrect normal gauge by axial/Z-only offsets",
+    "A or B arc replaced by facets",
+    "missing B notch",
+    "missing A window",
+    "A window extended into tangent seam",
+    "disconnected tangent join via nominal gap",
+    "incorrect cut-plane address or direction",
+    "removed actual hatch",
+    "damaged physical arrow/tick",
+    "wrong angle or R dimension address",
+    "masked actual dimension glyph",
+    "invented material/Ra/flat-pattern claim"
+  ]
+}

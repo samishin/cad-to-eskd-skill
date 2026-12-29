@@ -1,0 +1,470 @@
+{
+  "status": "pass",
+  "designation": "СПУРВ.0397",
+  "cad": {
+    "faces": 15,
+    "actual_cylinders": [
+      {
+        "feature": "flange",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "radius": 38,
+        "extent": [
+          0,
+          7
+        ],
+        "true_circle_edges": 2
+      },
+      {
+        "feature": "outer_body",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "location": [
+          0.0,
+          0.0,
+          7.0
+        ],
+        "radius": 30,
+        "extent": [
+          7,
+          40
+        ],
+        "true_circle_edges": 2
+      },
+      {
+        "feature": "well_upper",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "location": [
+          0.0,
+          0.0,
+          18.0
+        ],
+        "radius": 24,
+        "extent": [
+          18,
+          40
+        ],
+        "true_circle_edges": 2
+      },
+      {
+        "feature": "well_lower",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "location": [
+          0.0,
+          0.0,
+          8.0
+        ],
+        "radius": 20,
+        "extent": [
+          8,
+          18
+        ],
+        "true_circle_edges": 2
+      },
+      {
+        "feature": "island",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "location": [
+          4.0,
+          -3.0,
+          8.0
+        ],
+        "radius": 8,
+        "extent": [
+          8,
+          26
+        ],
+        "true_circle_edges": 2
+      },
+      {
+        "feature": "H",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "location": [
+          -31.0,
+          0.0,
+          0.0
+        ],
+        "radius": 3,
+        "extent": [
+          0,
+          4
+        ],
+        "true_circle_edges": 2
+      }
+    ],
+    "actual_planar_faces": [
+      {
+        "feature": "bottom",
+        "z": 0,
+        "actual_area": 4508.18545790135,
+        "center": [
+          0.1944250871080131,
+          -2.9859782570101158e-15,
+          0.0
+        ],
+        "normal": [
+          0,
+          0,
+          -1
+        ]
+      },
+      {
+        "feature": "flange_shoulder",
+        "z": 7,
+        "actual_area": 1709.0264035528444,
+        "center": [
+          7.105427357601002e-15,
+          -4.487532713733814e-15,
+          7.0
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "feature": "well_floor",
+        "z": 8,
+        "actual_area": 1055.57513160617,
+        "center": [
+          -0.7619047619047628,
+          0.5714285714285687,
+          8.0
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "feature": "well_step",
+        "z": 18,
+        "actual_area": 552.9203070318039,
+        "center": [
+          -3.552713678800501e-15,
+          -9.86970976109863e-15,
+          18.0
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "feature": "top_rim",
+        "z": 40,
+        "actual_area": 1017.876019763092,
+        "center": [
+          -2.1316282072803002e-14,
+          -5.757809792721305e-15,
+          40.0
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "feature": "island_top",
+        "z": 26,
+        "actual_area": 182.21237390820795,
+        "center": [
+          3.9999999999999973,
+          -3.0000000000000004,
+          26.0
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "feature": "ellipse_floor",
+        "z": 20,
+        "actual_area": 18.849555921538744,
+        "center": [
+          3.9999999999999987,
+          -3.0000000000000004,
+          20.0
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "feature": "H_floor",
+        "z": 4,
+        "actual_area": 28.27433388230813,
+        "center": [
+          -31.0,
+          -2.529204472726204e-16,
+          4.0
+        ],
+        "normal": [
+          0,
+          0,
+          -1
+        ]
+      }
+    ],
+    "actual_elliptical_extrusion": {
+      "semiaxes": [
+        3,
+        2
+      ],
+      "actual_center": [
+        4.0,
+        -3.0,
+        20.0
+      ],
+      "actual_samples": 847,
+      "max_equation_residual": 6.661338147750939e-16,
+      "max_normal_dot_error": 2.220446049250313e-16,
+      "true_ellipse_edges": 2
+    },
+    "analytic_volume_mm3": 76076.80769933043,
+    "actual_volume_mm3": 76076.80769935397,
+    "nonadaptive_default_volume_not_authoritative": 76076.80769933257,
+    "source_probes": 7928,
+    "actual_BRep_section_areas_mm2": [
+      1309.2227215203486,
+      1298.9831455354438,
+      1200.0883936015543
+    ],
+    "analytic_section_areas_mm2": [
+      1309.2227215203482,
+      1298.9831455354438,
+      1200.088393671301
+    ],
+    "actual_material_faces_by_section": [
+      [
+        1309.2227215203486
+      ],
+      [
+        1298.9831455354438
+      ],
+      [
+        182.21237383846244,
+        1017.876019763092
+      ]
+    ],
+    "A_tangent_zero_area": [
+      [
+        [
+          -31.0,
+          0.0
+        ],
+        [
+          -31.0,
+          4.0
+        ]
+      ]
+    ],
+    "integral_material_layer_probes": 8,
+    "C_two_actual_material_regions": true
+  },
+  "pdf": {
+    "true_HLR_segments": [
+      7,
+      3852,
+      1289,
+      67,
+      56,
+      5945
+    ],
+    "actual_contour_ink": 15044,
+    "actual_rear_and_hatch": [
+      {
+        "rear_only": 1122,
+        "sample_counts": [
+          3377,
+          2313
+        ],
+        "ratios": [
+          0.004441812259401836,
+          1.0
+        ]
+      },
+      {
+        "rear_only": 1146,
+        "sample_counts": [
+          3382,
+          2314
+        ],
+        "ratios": [
+          0.009461856889414548,
+          1.0
+        ]
+      },
+      {
+        "rear_only": 5469,
+        "sample_counts": [
+          9211,
+          2130
+        ],
+        "ratios": [
+          0.00890239930517859,
+          1.0
+        ]
+      }
+    ],
+    "actual_mappings_2_to_1": 6,
+    "actual_cut_arrows": 6,
+    "actual_cut_open_stroke_mm": 8,
+    "actual_cut_outer_offset_mm": 2.5,
+    "actual_centerline_segments": 216,
+    "actual_extension_segments": 14,
+    "actual_extension_raster_samples": 42,
+    "selected_glyph_1200dpi": 484,
+    "aux": {
+      "cells": 7,
+      "upper_mm": [
+        302.00017700195303,
+        422.00017700195303
+      ],
+      "lower_mm": [
+        444.00017700195303,
+        589.000177001953
+      ],
+      "gap_mm": 22,
+      "field26_designation": "СПУРВ.0397",
+      "rotation_deg": 180,
+      "glyph_dark_pixels": [
+        1003,
+        1350,
+        1306,
+        1364,
+        2213,
+        233,
+        1268,
+        1326,
+        1463,
+        1025
+      ]
+    }
+  },
+  "glyph": {
+    "dpi": 600,
+    "glyph_source_identity": true,
+    "exact_painting_paths_and_clips_identity": true,
+    "all_text_runs": 97,
+    "overlap_cases": [],
+    "new_only_cases": [],
+    "total_added_pixels": 0,
+    "manufacturing_release_allowed": false
+  },
+  "actual_same_volume_negative_deltas_mm3": {
+    "mirror_island_and_ellipse_y": {
+      "delta_mm3": 1.4551915228366852e-11,
+      "actual_changed_address_probes": 231
+    },
+    "shift_ellipse_only": {
+      "delta_mm3": -1.8917489796876907e-09,
+      "actual_changed_address_probes": 12
+    },
+    "shift_lower_hole_azimuth": {
+      "delta_mm3": 9.70612745732069e-09,
+      "actual_changed_address_probes": 54
+    },
+    "shift_island_and_ellipse_x": {
+      "delta_mm3": -3.14321368932724e-09,
+      "actual_changed_address_probes": 179
+    },
+    "ellipse_axes_swap": {
+      "delta_mm3": -1.7913407646119595e-08,
+      "actual_changed_address_probes": 6
+    }
+  },
+  "rejected_negatives": {
+    "STEP.mirror_island_and_ellipse_y": "actual cylinder address axis radius extent",
+    "STEP.shift_ellipse_only": "true analytical ellipse semiaxes orientation/center and extrusion",
+    "STEP.shift_lower_hole_azimuth": "actual cylinder address axis radius extent",
+    "STEP.shift_island_and_ellipse_x": "actual cylinder address axis radius extent",
+    "STEP.ellipse_axes_swap": "true analytical ellipse semiaxes orientation/center and extrusion",
+    "STEP.wrong_well_step_z": "independent exact nominal volume with adaptive quadrature",
+    "STEP.wrong_well_radius": "independent exact nominal volume with adaptive quadrature",
+    "STEP.wrong_island_top": "independent exact nominal volume with adaptive quadrature",
+    "STEP.island_not_integral": "one actual valid integral body",
+    "STEP.wrong_ellipse_depth": "independent exact nominal volume with adaptive quadrature",
+    "STEP.lower_hole_wrong_depth": "independent exact nominal volume with adaptive quadrature",
+    "STEP.lower_hole_through": "independent exact nominal volume with adaptive quadrature",
+    "STEP.remove_island": "true cylinders planes and exact ellipse extrusion",
+    "STEP.wrong_flange_r": "independent exact nominal volume with adaptive quadrature",
+    "STEP.missing_lower_hole": "true cylinders planes and exact ellipse extrusion",
+    "STEP.missing_ellipse": "true cylinders planes and exact ellipse extrusion",
+    "PDF.wrong_flange_d": "('addressed text', '⌀76', 135.0, 299.4)",
+    "PDF.wrong_H": "('addressed text', '40', 36.2, 243.0)",
+    "PDF.wrong_well_d": "('addressed text', '⌀48', 560.0, 214.4)",
+    "PDF.wrong_lower_well_d": "('addressed text', 'П1: ⌀40', 47.5, 333.5)",
+    "PDF.wrong_lower_d": "('addressed text', 'H: ⌀6', 113.10660171779821, 72.28679656440357)",
+    "PDF.wrong_ellipse_axes": "('addressed text', 'Э: 6×4', 255.0, 418.5)",
+    "PDF.wrong_ellipse_center": "('addressed text', '-3', 745.5, 136)",
+    "PDF.wrong_ellipse_depth": "('addressed text', '   оси X6, Y4; глубина 6 мм.', 652, 232)",
+    "PDF.wrong_lower_depth": "('addressed text', '4', 496.2, 279.0)",
+    "PDF.wrong_note": "('addressed text', '1. Материал, допуски, шероховатость', 652, 479)",
+    "PDF.wrong_caption": "('addressed text', 'Б-Б', 560, 188)",
+    "PDF.wrong_station": "actual cut stroke8 and outer offset2.5",
+    "PDF.reverse_А": "actual cut stroke8 and outer offset2.5",
+    "PDF.reverse_Б": "actual cut stroke8 and outer offset2.5",
+    "PDF.reverse_В": "actual cut stroke8 and outer offset2.5",
+    "PDF.bad_offset": "actual cut stroke8 and outer offset2.5",
+    "PDF.short_stroke": "actual cut stroke8 and outer offset2.5",
+    "PDF.solid_axis": "actual addressed centreline segment width",
+    "PDF.wrong_axis_address": "actual addressed centreline segment width",
+    "PDF.wrong_scale_C": "('native contour exact address + physical scale', (476.0, 105.0), (475.99894771427836, 104.60006710264527))",
+    "PDF.missing_rear_C": "('native contour exact address + physical scale', (476.0, 105.0), (475.99894771427836, 104.60006710264527))",
+    "PDF.missing_hatch_C": "('actual material hatch', 23, [9211, 2130], [np.float64(0.00890239930517859), np.float64(0.016901408450704224)])",
+    "masked_field26": "field26 actual ink",
+    "masked_contour": "unsupported overpaint / masked physical ink",
+    "masked_cut": "unsupported overpaint / masked physical ink",
+    "masked_dimension": "unsupported overpaint / masked physical ink",
+    "masked_axis": "unsupported overpaint / masked physical ink",
+    "masked_table": "unsupported overpaint / masked physical ink",
+    "material_invent": "raw authority SHA mismatch: manual",
+    "tolerance_invent": "raw authority SHA mismatch: manual",
+    "roughness_invent": "raw authority SHA mismatch: manual",
+    "load_invent": "raw authority SHA mismatch: manual",
+    "release_true": "raw authority SHA mismatch: manual"
+  },
+  "negative_count": 49,
+  "exact_pdf_replay": true,
+  "step_sha256": "36818e36963bdaf94addf75946e447d12e0b55ec8861f5f376e15af20bd380f3",
+  "pdf_sha256": "e3903d090d5b7fa255e4a5c1ca1b6f603261f9aa4055937654d92b119094ba2e",
+  "raw_authority_sha256": "5e89955e41e6d36973de07194e87687e47214d9b3f50a0efc44e3e306e712b48",
+  "manufacturing_release_allowed": false,
+  "raster_short_segment_rule": "all segments exact vector; below 0.08mm raster sample uses immediate 1-pixel neighbourhood (0.088mm at matrix4), larger segments exact center pixel."
+}

@@ -1,0 +1,125 @@
+{
+  "0028": {
+    "old_registry": {
+      "id": "СПУРВ.0028",
+      "profile": "grouped_plate",
+      "status": "training",
+      "step": "examples/grouped-plate/base.step",
+      "cad_sha256": "48d1662e763f973a98b515e1f78159ae2a7b9dce6e20e2282da7f31dff21ea6f",
+      "pdf": "examples/grouped-plate/drawing.pdf",
+      "pdf_sha256": "ce139be0b620866d9913f3d9c9ec370e4c385d494c40180a444ebf3e901491ba",
+      "requirements": "examples/grouped-plate/requirements.json",
+      "requirements_sha256": "73c6f6bacb0e352210f1bec43a3ee772b03d015b86e7f251d21556e31ceb26d9"
+    },
+    "source": "scripts/grouped_plate_sheet.py",
+    "old_source_sha256": "5fa2848f1c55693102ac350c613aa7e003197b43ca00b9f62191852b75857d5b",
+    "new_source_sha256": "37bd5c0d85a05a09f2bf954909169e27ed2920a8640f5193a617d36c98effb11",
+    "immutable_linked_sha256": {
+      "examples/grouped-plate/base.step": "48d1662e763f973a98b515e1f78159ae2a7b9dce6e20e2282da7f31dff21ea6f",
+      "examples/grouped-plate/mirror.step": "f732a360be8aa70692971b4b751c426586ae8e321682cd818dfc99c97da78712",
+      "examples/grouped-plate/requirements.json": "73c6f6bacb0e352210f1bec43a3ee772b03d015b86e7f251d21556e31ceb26d9"
+    },
+    "replacements": [
+      [
+        "def rough(s,c,defect):",
+        "def rough(s,c,defect,drop=0):"
+      ],
+      [
+        "end=(x+17,y+15)",
+        "end=(x+17,y+15+drop)"
+      ],
+      [
+        "rough(s,(cb+8,B-4),defect==\"wrong_target\" and i==1)",
+        "rough(s,(cb+8,B-4),defect==\"wrong_target\" and i==1,drop=6 if i==1 else 0)"
+      ],
+      [
+        "for a,b in (((ox+8,y),(ox+5,y+8)),((ox+5,y+8),(ox+25,y+15))):",
+        "drop=6 if i==2 else 0\n            for a,b in (((ox+8,y),(ox+5,y+8)),((ox+5,y+8),(ox+25,y+15+drop))):"
+      ],
+      [
+        "words(ox+35,y+1,ox+48,y+8)",
+        "words(ox+35,y+1+drop,ox+48,y+8+drop)"
+      ]
+    ],
+    "old_width_transition_sha256": "1099bae9388dc27260d3e8c20e3acae065a36fa458e579b0a03d6f99abe1d9b0"
+  },
+  "0050": {
+    "old_registry": {
+      "id": "СПУРВ.0050",
+      "profile": "keyed_ring",
+      "step": "examples/keyed-sensor-ring/ring.step",
+      "pdf": "examples/keyed-sensor-ring/drawing.pdf",
+      "requirements": "examples/keyed-sensor-ring/requirements.json",
+      "cad_sha256": "0f4ad7cb3cff879d1624fd80b132e4af4ae8936ae107c50d48f32be9fc0ad476",
+      "pdf_sha256": "cd9e36f76af7aa04e83a2739cc7598dc4c7aa88053f5f950ec97da8223981b8f",
+      "requirements_sha256": "725ac5c56825b392a7d0eb917b8833f2005cdadb9e1f5541d356fc3b83fea90a",
+      "status": "training"
+    },
+    "source": "scripts/keyed_ring_sheet.py",
+    "old_source_sha256": "e0f0df4fef433cdfe53e8577b3b5ff1db90224068455eb31198fa03565c8d705",
+    "new_source_sha256": "36594acbd48c19c08dc1faddb6de2f1422332f7d5ac8f2db5f614dba1f05edf1",
+    "immutable_linked_sha256": {
+      "examples/keyed-sensor-ring/requirements.json": "725ac5c56825b392a7d0eb917b8833f2005cdadb9e1f5541d356fc3b83fea90a",
+      "examples/keyed-sensor-ring/ring.step": "0f4ad7cb3cff879d1624fd80b132e4af4ae8936ae107c50d48f32be9fc0ad476"
+    },
+    "replacements": [
+      [
+        "width_dim(s,167,177,73,86,\"5\")",
+        "width_dim(s,167,177,78,86,\"5\")"
+      ],
+      [
+        "chain(s,(172,43),(172,67));chain(s,(172,75),(172,222))",
+        "chain(s,(172,43),(172,67))\n # Local blank region: preserve the original lower axis dash origin/phase.\n s.c.saveState();s.c.clipPath(s.path([(171,83.6),(173,83.6),(173,223),(171,223)]),stroke=0,fill=0)\n chain(s,(172,75),(172,222));s.c.restoreState()"
+      ],
+      [
+        "((172,71.4,\"5\",4,4)",
+        "((172,76.4,\"5\",4,4)"
+      ],
+      [
+        "  # Test numerals in their geometric neighbourhood, not a document-wide search.\n",
+        "  # Exact selected key width address and gap: a broad text box can extract an\n  # overlapping old numeral. Require the actual new baseline, line and arrows.\n  tx=[q for q in p.get_texttrace() if ''.join(chr(c[0]) for c in q['chars'])==\"5\" and\n      near(((q['bbox'][0]+q['bbox'][2])/2/U,q['chars'][0][2][1]/U),(172,76.4))]\n  if len(tx)!=1 or not all(vector(a,b,.24) for a,b in\n      (((167,86),(167,76)),((177,86),(177,76)),((167,78),(177,78)))) or not (\n      filled_triangle((167,78),(-1,0)) and filled_triangle((177,78),(1,0))):\n   raise ValueError(\"RING_PDF_DIMENSION_CLEAR_ADDRESS\")\n  ext=p.get_drawings(extended=True)\n  ci=[i for i,q in enumerate(ext) if q['type']=='clip' and near(tuple(v/U for v in q['scissor']),(171,83.6,173,223))]\n  if len(ci)!=1 or ci[0]+1>=len(ext):\n   raise ValueError(\"RING_PDF_DIMENSION_CLEAR_AXIS\")\n  clip,axis=ext[ci[0]:ci[0]+2]\n  if axis.get('level')!=clip['level']+1 or not has(axis,(172,75),(172,222)) or abs(axis['width']/U-.20)>.001 or axis['dashes']!='[ 14.17323 3.685039 2.834646 3.685039 ] 0':\n   raise ValueError(\"RING_PDF_DIMENSION_CLEAR_AXIS\")\n  # Test numerals in their geometric neighbourhood, not a document-wide search.\n"
+      ]
+    ],
+    "old_width_transition_sha256": "9bd55943cecb18af921a243d1a552af869e5a9e414a0f4eea0340e3a78e014d7",
+    "phase_reason": "direct start83.6 introduced 6 actual 600dpi pixels y117.983; original path plus local clip gives unchanged original phase"
+  },
+  "0056": {
+    "old_registry": {
+      "id": "СПУРВ.0056",
+      "profile": "island_pocket",
+      "status": "training",
+      "step": "examples/island-pocket/plate.step",
+      "cad_sha256": "893fcf9f018c7d8dbbf840e57cb7c266e617f91de686d81a91f9af3e8a7bfb5a",
+      "pdf": "examples/island-pocket/drawing.pdf",
+      "pdf_sha256": "1c0758c263a3e4f75db0abbbf64a4cb04e12ae23e0b62fc1763dfcacc011cd20",
+      "requirements": "examples/island-pocket/requirements.json",
+      "requirements_sha256": "7a3711c4c7714b6f4cc4449456597c9f509443dc3170adf3b84cc30419791ffa"
+    },
+    "source": "scripts/island_pocket_sheet.py",
+    "old_source_sha256": "3ad0bcae8b033092a91594505491cc54d0798b63eb7a30c712670173a9818214",
+    "new_source_sha256": "591371ce8808b5a022a9b27698d8de7232f8bb69fdbe1fd89df82a686eaee2f3",
+    "immutable_linked_sha256": {
+      "examples/island-pocket/plate.step": "893fcf9f018c7d8dbbf840e57cb7c266e617f91de686d81a91f9af3e8a7bfb5a",
+      "examples/island-pocket/requirements.json": "7a3711c4c7714b6f4cc4449456597c9f509443dc3170adf3b84cc30419791ffa"
+    },
+    "replacements": [
+      [
+        "def dim(s,t,a,b,o,p):",
+        "def dim(s,t,a,b,o,p,text_dy=0):"
+      ],
+      [
+        "c.translate(*s.p(a[0]-2,(a[1]+b[1])/2));c.rotate(90)",
+        "c.translate(*s.p(a[0]-2,(a[1]+b[1])/2+text_dy));c.rotate(90)"
+      ],
+      [
+        "dim(s,t,a,b,o,p)",
+        "dim(s,t,a,b,o,p,text_dy=-15 if i==3 else 0)"
+      ],
+      [
+        "if t not in txt(box):raise ValueError(\"ISLAND_DIM_TEXT:\"+t)",
+        "if t not in txt(box):raise ValueError(\"ISLAND_DIM_TEXT:\"+t)\n            if t==\"46 ±0,2\" and t not in txt((285,104,293,124)):raise ValueError(\"ISLAND_DIM_46_CLEAR_ADDRESS\")"
+      ]
+    ],
+    "old_width_transition_sha256": "7785d9af21a9383facd71f40b261bc81cc9c21fdb166a48dd9faefe4f729fb37"
+  }
+}

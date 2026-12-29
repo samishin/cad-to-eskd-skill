@@ -1,0 +1,52 @@
+{
+  "scope": "fresh diagnostic evidence only; all 378 PDFs current exact; no complete normative review",
+  "registry_sha256": "1b11658b6ffc3c4eb3ddcb28f35d9ec421797324076bb60793652196b4519d02",
+  "strict_report_sha256": "efcbbe0695e4f433a1b66a66eff44184486841a3ce729d295e7eb5db9754d30d",
+  "source_snapshot_sha256": "0eb93042a67c219d74c90dded2a7a5df2bc31d3f548d37da97422c9e531d07f8",
+  "script_sha256": {
+    "scripts/pdf_label_font_ratio.py": "2e586fc638b539281fc9b7507b467bb0febecb123103d860fc1e68d302759fab",
+    "scripts/pdf_text_normcheck.py": "66eeb4dec2dad08556d665d1967db2857ff4cc2d2ed8e554c7fc17304c1b5618",
+    "scripts/pdf_table_reference_witness.py": "6a9c051d14130d03f1f88abeb8b5e7cad8d79828cefd350556bd1f46314ec58e",
+    "verification/preview29/screen_form1_auxiliary.py": "e8d6b98acd515373200a5765f1bd4351943b67bb5fde0c791573913ed4a3f2e7",
+    "scripts/pdf_paper_line_width_screen.py": "e9f76e6826dfdd31403113f8a449f9f0f79033c63c4594e6268c2395ccf5225a",
+    "scripts/pdf_form1_normcheck.py": "12d1a260c241575d8cf2fd4976d610c2e2befcfbd8feb2f15eb33bb1b667ed4e",
+    "scripts/pdf_roughness_screen.py": "001005752bce385ca96d19c1adf44bf098d963ec30841e555d1c1d1810f94a62",
+    "scripts/shared_spec_form2.py": "0230c3c716be119d040ccdce0d9937348a1a189083d79e7bfbd98f7721596b7e"
+  },
+  "outputs_sha256": {
+    "font-label-current.json": "e43122a1c9f1f2fab6b7a55029f2e3df14f7a1f966724c6f382a03ee47418eee",
+    "text-normcheck-current.json": "3dc55b1a7b31d474a76f7e2ee1673ceeea16b99839761d7e00c3fefc6be8c0bc",
+    "table-reference-screen-current.json": "73ee3cba673174ab9c5b1d241aaddb6adbe2af132074d9dbe736801e7fac0268",
+    "form1-auxiliary-diagnostic-current.json": "f3c30a91583cc0c3d37709c00b2f2ff4ddabdc37d6d9620c2003e6dd1cb85c03",
+    "stamp-current.json": "abeb735d9d8aba5a32b59f197452916cb5ef554ace48859697dad1613a2b505d",
+    "roughness-screen-current.json": "5f1f5f452d31de1f42891687aa7f55bf1260c2610ca3f222d9bf0cc24e88d82a",
+    "paper-linewidth-current.json": "d35f1d7a7640f4d1dd8c69a12c6e59fd1f3262f760dfdef7b89111ea002b1e2a",
+    "spec-form2-current.json": "89a05fb4413dd9fac13b2f1488d9a4141c45397cfdefd6a28eefe93e59d86cec",
+    "coverage-current.json": "0582ece3453b0b70041907ea4e03afd26709700ca0df767f7d35bf6f93c02f0c"
+  },
+  "font_counts": {
+    "unknown_embedded_metrics_or_sample": 434,
+    "requires_font_review": 4,
+    "selected_ratio_screen_ok": 460,
+    "confirmed_table_reference_not_image_label": 19
+  },
+  "text_counts": {},
+  "table_reference_count": 19,
+  "auxiliary_counts": {
+    "MATCHED_POSITION": 358,
+    "NOT_OBSERVED": 20
+  },
+  "field26_counts": {
+    "MATCHED_TEXT_AND_ORIENTATION_ONLY": 358,
+    "REVIEW_NATIVE_A4_SEPARATE": 1,
+    "ABSENT_RECTANGLE_TEXT_NOT_OBSERVED": 19
+  },
+  "field2_counts": {
+    "EXACT": 376,
+    "REVIEW_IDENTITY": 2
+  },
+  "strict_physical_auxiliary_receipts": 160,
+  "paper_candidates_sheets": 41,
+  "manufacturing_release_allowed": false,
+  "complete_normative_review": false
+}

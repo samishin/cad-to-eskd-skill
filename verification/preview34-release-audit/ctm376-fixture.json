@@ -1,0 +1,1631 @@
+[
+  {
+    "case": "rotate45",
+    "expected": 0.24,
+    "result": {
+      "path_index": 0,
+      "paint_operator_index": 10,
+      "raw_width_pdf_points": 0.680315,
+      "source_nominal_width_mm": 0.24000001388888886,
+      "linear_ctm": [
+        [
+          0.707107,
+          -0.707107
+        ],
+        [
+          0.707107,
+          0.707107
+        ]
+      ],
+      "translate_pdf_points": [
+        141.7323,
+        141.7323
+      ],
+      "orientation_reversed": false,
+      "singular_values": [
+        1.0000003094489522,
+        1.0000003094489522
+      ],
+      "nominal_perpendicular_mm": 0.2400000881566417,
+      "mupdf_reported_mm": 0.16970570012927053,
+      "cap": 0,
+      "join": 0,
+      "scope": "straight segment interior; no cap, miter, fill, actual print or general norm claim",
+      "segments_paper_mm": [
+        [
+          [
+            35.85786726209852,
+            64.14214426676432
+          ],
+          [
+            64.14214426676432,
+            35.85786726209852
+          ]
+        ]
+      ],
+      "nominal_state": "PROVEN_NOMINAL_UNIFORM_CTM_INTERIOR",
+      "physical": {
+        "dpi": 2400,
+        "scope": "isolated nominal stroke and deletion differential in original at selected stations; no continuity or actual print",
+        "stations": [
+          {
+            "fraction": 0.3,
+            "paper_station_mm": [
+              44.34315036349826,
+              55.656861165364575
+            ],
+            "dark_span_mm_approx": 0.23900000000000002,
+            "selected_dark_pixels": 3392,
+            "differential_dark_pixels": 3392,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.5,
+            "paper_station_mm": [
+              50.00000576443142,
+              50.00000576443142
+            ],
+            "dark_span_mm_approx": 0.23900000000000002,
+            "selected_dark_pixels": 3424,
+            "differential_dark_pixels": 3424,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.7,
+            "paper_station_mm": [
+              55.656861165364575,
+              44.34315036349826
+            ],
+            "dark_span_mm_approx": 0.23900000000000002,
+            "selected_dark_pixels": 3392,
+            "differential_dark_pixels": 3392,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          }
+        ],
+        "visible_station_count": 3,
+        "review_station_count": 0
+      },
+      "state": "UNBOUND_NOMINAL"
+    }
+  },
+  {
+    "case": "rotate_neg67",
+    "expected": 0.24,
+    "result": {
+      "path_index": 0,
+      "paint_operator_index": 10,
+      "raw_width_pdf_points": 0.680315,
+      "source_nominal_width_mm": 0.24000001388888886,
+      "linear_ctm": [
+        [
+          0.382683,
+          0.92388
+        ],
+        [
+          -0.92388,
+          0.382683
+        ]
+      ],
+      "translate_pdf_points": [
+        141.7323,
+        141.7323
+      ],
+      "orientation_reversed": false,
+      "singular_values": [
+        1.0000002664444647,
+        1.0000002664444645
+      ],
+      "nominal_perpendicular_mm": 0.2400000778355641,
+      "mupdf_reported_mm": 0.09184393477108742,
+      "cap": 0,
+      "join": 0,
+      "scope": "straight segment interior; no cap, miter, fill, actual print or general norm claim",
+      "segments_paper_mm": [
+        [
+          [
+            42.34634664323595,
+            31.52240837944878
+          ],
+          [
+            57.65366757710774,
+            68.47760314941405
+          ]
+        ]
+      ],
+      "nominal_state": "PROVEN_NOMINAL_UNIFORM_CTM_INTERIOR",
+      "physical": {
+        "dpi": 2400,
+        "scope": "isolated nominal stroke and deletion differential in original at selected stations; no continuity or actual print",
+        "stations": [
+          {
+            "fraction": 0.3,
+            "paper_station_mm": [
+              46.93854292339749,
+              42.60896681043836
+            ],
+            "dark_span_mm_approx": 0.241,
+            "selected_dark_pixels": 2799,
+            "differential_dark_pixels": 2799,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.5,
+            "paper_station_mm": [
+              50.00000711017184,
+              50.00000576443142
+            ],
+            "dark_span_mm_approx": 0.241,
+            "selected_dark_pixels": 2827,
+            "differential_dark_pixels": 2827,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.7,
+            "paper_station_mm": [
+              53.06147129694621,
+              57.39104471842447
+            ],
+            "dark_span_mm_approx": 0.241,
+            "selected_dark_pixels": 2803,
+            "differential_dark_pixels": 2803,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          }
+        ],
+        "visible_station_count": 3,
+        "review_station_count": 0
+      },
+      "state": "UNBOUND_NOMINAL"
+    }
+  },
+  {
+    "case": "uniform_nested",
+    "expected": 0.36,
+    "result": {
+      "path_index": 0,
+      "paint_operator_index": 12,
+      "raw_width_pdf_points": 0.680315,
+      "source_nominal_width_mm": 0.24000001388888886,
+      "linear_ctm": [
+        [
+          1.2990375,
+          -0.75
+        ],
+        [
+          0.75,
+          1.2990375
+        ]
+      ],
+      "translate_pdf_points": [
+        141.7323,
+        141.7323
+      ],
+      "orientation_reversed": false,
+      "singular_values": [
+        1.4999994754686583,
+        1.4999994754686583
+      ],
+      "nominal_perpendicular_mm": 0.359999894945804,
+      "mupdf_reported_mm": 0.31176900880204306,
+      "cap": 0,
+      "join": 0,
+      "scope": "straight segment interior; no cap, miter, fill, actual print or general norm claim",
+      "segments_paper_mm": [
+        [
+          [
+            24.019256867302786,
+            65.00000534057617
+          ],
+          [
+            75.9807519700792,
+            35.00000618828667
+          ]
+        ]
+      ],
+      "nominal_state": "PROVEN_NOMINAL_UNIFORM_CTM_INTERIOR",
+      "physical": {
+        "dpi": 2400,
+        "scope": "isolated nominal stroke and deletion differential in original at selected stations; no continuity or actual print",
+        "stations": [
+          {
+            "fraction": 0.3,
+            "paper_station_mm": [
+              39.60770539813571,
+              56.000005594889316
+            ],
+            "dark_span_mm_approx": 0.359,
+            "selected_dark_pixels": 4516,
+            "differential_dark_pixels": 4516,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.5,
+            "paper_station_mm": [
+              50.00000441869099,
+              50.00000576443142
+            ],
+            "dark_span_mm_approx": 0.357,
+            "selected_dark_pixels": 4516,
+            "differential_dark_pixels": 4516,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.7,
+            "paper_station_mm": [
+              60.39230343924626,
+              44.00000593397352
+            ],
+            "dark_span_mm_approx": 0.354,
+            "selected_dark_pixels": 4516,
+            "differential_dark_pixels": 4516,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          }
+        ],
+        "visible_station_count": 3,
+        "review_station_count": 0
+      },
+      "state": "UNBOUND_NOMINAL"
+    }
+  },
+  {
+    "case": "reflection",
+    "expected": 0.24,
+    "result": {
+      "path_index": 0,
+      "paint_operator_index": 10,
+      "raw_width_pdf_points": 0.680315,
+      "source_nominal_width_mm": 0.24000001388888886,
+      "linear_ctm": [
+        [
+          -0.906308,
+          -0.422618
+        ],
+        [
+          -0.422618,
+          0.906308
+        ]
+      ],
+      "translate_pdf_points": [
+        141.7323,
+        141.7323
+      ],
+      "orientation_reversed": true,
+      "singular_values": [
+        1.0000000823939965,
+        1.0000000823939965
+      ],
+      "nominal_perpendicular_mm": 0.24000003366344916,
+      "mupdf_reported_mm": 0.21751393824815748,
+      "cap": 0,
+      "join": 0,
+      "scope": "straight segment interior; no cap, miter, fill, actual print or general norm claim",
+      "segments_paper_mm": [
+        [
+          [
+            68.12616572909884,
+            41.547647009955504
+          ],
+          [
+            31.873845799763995,
+            58.45236451890733
+          ]
+        ]
+      ],
+      "nominal_state": "PROVEN_NOMINAL_UNIFORM_CTM_INTERIOR",
+      "physical": {
+        "dpi": 2400,
+        "scope": "isolated nominal stroke and deletion differential in original at selected stations; no continuity or actual print",
+        "stations": [
+          {
+            "fraction": 0.3,
+            "paper_station_mm": [
+              57.25046975029839,
+              46.61906226264105
+            ],
+            "dark_span_mm_approx": 0.234,
+            "selected_dark_pixels": 2875,
+            "differential_dark_pixels": 2875,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.5,
+            "paper_station_mm": [
+              50.00000576443142,
+              50.00000576443142
+            ],
+            "dark_span_mm_approx": 0.245,
+            "selected_dark_pixels": 2875,
+            "differential_dark_pixels": 2875,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.7,
+            "paper_station_mm": [
+              42.74954177856445,
+              53.380949266221776
+            ],
+            "dark_span_mm_approx": 0.234,
+            "selected_dark_pixels": 2882,
+            "differential_dark_pixels": 2882,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          }
+        ],
+        "visible_station_count": 3,
+        "review_station_count": 0
+      },
+      "state": "UNBOUND_NOMINAL"
+    }
+  },
+  {
+    "case": "double_transform",
+    "expected": 0.24,
+    "result": {
+      "path_index": 0,
+      "paint_operator_index": 10,
+      "raw_width_pdf_points": 0.680315,
+      "source_nominal_width_mm": 0.24000001388888886,
+      "linear_ctm": [
+        [
+          0.866025,
+          -0.5
+        ],
+        [
+          0.5,
+          0.866025
+        ]
+      ],
+      "translate_pdf_points": [
+        141.7323,
+        141.7323
+      ],
+      "orientation_reversed": false,
+      "singular_values": [
+        0.9999996503124389,
+        0.9999996503124389
+      ],
+      "nominal_perpendicular_mm": 0.23999992996386935,
+      "mupdf_reported_mm": 0.2078460128770934,
+      "cap": 0,
+      "join": 0,
+      "scope": "straight segment interior; no cap, miter, fill, actual print or general norm claim",
+      "segments_paper_mm": [
+        [
+          [
+            32.67950560251872,
+            60.00000907050238
+          ],
+          [
+            67.32050323486328,
+            40.00000784132215
+          ]
+        ]
+      ],
+      "nominal_state": "PROVEN_NOMINAL_UNIFORM_CTM_INTERIOR",
+      "physical": {
+        "dpi": 2400,
+        "scope": "isolated nominal stroke and deletion differential in original at selected stations; no continuity or actual print",
+        "stations": [
+          {
+            "fraction": 0.3,
+            "paper_station_mm": [
+              43.07180489222208,
+              54.000008701748314
+            ],
+            "dark_span_mm_approx": 0.24,
+            "selected_dark_pixels": 2982,
+            "differential_dark_pixels": 2982,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.5,
+            "paper_station_mm": [
+              50.00000441869099,
+              50.000008455912266
+            ],
+            "dark_span_mm_approx": 0.233,
+            "selected_dark_pixels": 3004,
+            "differential_dark_pixels": 3004,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.7,
+            "paper_station_mm": [
+              56.92820394515992,
+              46.00000821007622
+            ],
+            "dark_span_mm_approx": 0.232,
+            "selected_dark_pixels": 2987,
+            "differential_dark_pixels": 2987,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          }
+        ],
+        "visible_station_count": 3,
+        "review_station_count": 0
+      },
+      "state": "UNBOUND_NOMINAL"
+    }
+  },
+  {
+    "case": "rotated_rect",
+    "expected": 0.24,
+    "result": {
+      "path_index": 0,
+      "paint_operator_index": 9,
+      "raw_width_pdf_points": 0.680315,
+      "source_nominal_width_mm": 0.24000001388888886,
+      "linear_ctm": [
+        [
+          0.382683,
+          -0.92388
+        ],
+        [
+          0.92388,
+          0.382683
+        ]
+      ],
+      "translate_pdf_points": [
+        141.7323,
+        141.7323
+      ],
+      "orientation_reversed": false,
+      "singular_values": [
+        1.0000002664444647,
+        1.0000002664444645
+      ],
+      "nominal_perpendicular_mm": 0.2400000778355641,
+      "mupdf_reported_mm": 0.09184393477108742,
+      "cap": 0,
+      "join": 0,
+      "scope": "straight segment interior; no cap, miter, fill, actual print or general norm claim",
+      "segments_paper_mm": [
+        [
+          [
+            49.868693796793615,
+            60.76953574286566
+          ],
+          [
+            57.52235560946994,
+            42.291938357883026
+          ]
+        ],
+        [
+          [
+            57.52235560946994,
+            42.291938357883026
+          ],
+          [
+            50.131312349107525,
+            39.23047578599717
+          ]
+        ],
+        [
+          [
+            50.131312349107525,
+            39.23047578599717
+          ],
+          [
+            42.47765322791205,
+            57.70807317097981
+          ]
+        ],
+        [
+          [
+            42.47765322791205,
+            57.70807317097981
+          ],
+          [
+            49.868693796793615,
+            60.76953574286566
+          ]
+        ]
+      ],
+      "nominal_state": "PROVEN_NOMINAL_UNIFORM_CTM_INTERIOR",
+      "physical": {
+        "dpi": 2400,
+        "scope": "isolated nominal stroke and deletion differential in original at selected stations; no continuity or actual print",
+        "stations": [
+          {
+            "fraction": 0.3,
+            "paper_station_mm": [
+              52.16479234059651,
+              55.22625652737087
+            ],
+            "dark_span_mm_approx": 0.232,
+            "selected_dark_pixels": 2803,
+            "differential_dark_pixels": 2803,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.5,
+            "paper_station_mm": [
+              53.695524703131774,
+              51.53073705037434
+            ],
+            "dark_span_mm_approx": 0.241,
+            "selected_dark_pixels": 2803,
+            "differential_dark_pixels": 2803,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.7,
+            "paper_station_mm": [
+              55.226257065667035,
+              47.83521757337782
+            ],
+            "dark_span_mm_approx": 0.241,
+            "selected_dark_pixels": 2795,
+            "differential_dark_pixels": 2795,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.3,
+            "paper_station_mm": [
+              55.30504263136122,
+              41.373499586317266
+            ],
+            "dark_span_mm_approx": 0.241,
+            "selected_dark_pixels": 2817,
+            "differential_dark_pixels": 2817,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.5,
+            "paper_station_mm": [
+              53.82683397928873,
+              40.7612070719401
+            ],
+            "dark_span_mm_approx": 0.24,
+            "selected_dark_pixels": 2793,
+            "differential_dark_pixels": 2793,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.7,
+            "paper_station_mm": [
+              52.34862532721625,
+              40.148914557562925
+            ],
+            "dark_span_mm_approx": 0.241,
+            "selected_dark_pixels": 2823,
+            "differential_dark_pixels": 2823,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.3,
+            "paper_station_mm": [
+              47.83521461274888,
+              44.77375500149196
+            ],
+            "dark_span_mm_approx": 0.241,
+            "selected_dark_pixels": 2824,
+            "differential_dark_pixels": 2824,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.5,
+            "paper_station_mm": [
+              46.30448278850979,
+              48.469274478488494
+            ],
+            "dark_span_mm_approx": 0.241,
+            "selected_dark_pixels": 2804,
+            "differential_dark_pixels": 2804,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.7,
+            "paper_station_mm": [
+              44.7737509642707,
+              52.16479395548502
+            ],
+            "dark_span_mm_approx": 0.241,
+            "selected_dark_pixels": 2794,
+            "differential_dark_pixels": 2794,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.3,
+            "paper_station_mm": [
+              44.69496539857652,
+              58.62651194254556
+            ],
+            "dark_span_mm_approx": 0.241,
+            "selected_dark_pixels": 2804,
+            "differential_dark_pixels": 2804,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.5,
+            "paper_station_mm": [
+              46.17317351235283,
+              59.238804456922736
+            ],
+            "dark_span_mm_approx": 0.24,
+            "selected_dark_pixels": 2800,
+            "differential_dark_pixels": 2800,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.7,
+            "paper_station_mm": [
+              47.651381626129144,
+              59.85109697129991
+            ],
+            "dark_span_mm_approx": 0.241,
+            "selected_dark_pixels": 2824,
+            "differential_dark_pixels": 2824,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          }
+        ],
+        "visible_station_count": 12,
+        "review_station_count": 0
+      },
+      "state": "UNBOUND_NOMINAL"
+    }
+  },
+  {
+    "case": "round_cap",
+    "expected": 0.24,
+    "result": {
+      "path_index": 0,
+      "paint_operator_index": 12,
+      "raw_width_pdf_points": 0.680315,
+      "source_nominal_width_mm": 0.24000001388888886,
+      "linear_ctm": [
+        [
+          0.866025,
+          -0.5
+        ],
+        [
+          0.5,
+          0.866025
+        ]
+      ],
+      "translate_pdf_points": [
+        141.7323,
+        141.7323
+      ],
+      "orientation_reversed": false,
+      "singular_values": [
+        0.9999996503124389,
+        0.9999996503124389
+      ],
+      "nominal_perpendicular_mm": 0.23999992996386935,
+      "mupdf_reported_mm": 0.2078460128770934,
+      "cap": 1,
+      "join": 0,
+      "scope": "straight segment interior; no cap, miter, fill, actual print or general norm claim",
+      "segments_paper_mm": [
+        [
+          [
+            32.67950560251872,
+            60.00000907050238
+          ],
+          [
+            67.32050323486328,
+            40.00000784132215
+          ]
+        ]
+      ],
+      "nominal_state": "PROVEN_NOMINAL_UNIFORM_CTM_INTERIOR",
+      "physical": {
+        "dpi": 2400,
+        "scope": "isolated nominal stroke and deletion differential in original at selected stations; no continuity or actual print",
+        "stations": [
+          {
+            "fraction": 0.3,
+            "paper_station_mm": [
+              43.07180489222208,
+              54.000008701748314
+            ],
+            "dark_span_mm_approx": 0.24,
+            "selected_dark_pixels": 2982,
+            "differential_dark_pixels": 2982,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.5,
+            "paper_station_mm": [
+              50.00000441869099,
+              50.000008455912266
+            ],
+            "dark_span_mm_approx": 0.233,
+            "selected_dark_pixels": 3004,
+            "differential_dark_pixels": 3004,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.7,
+            "paper_station_mm": [
+              56.92820394515992,
+              46.00000821007622
+            ],
+            "dark_span_mm_approx": 0.232,
+            "selected_dark_pixels": 2987,
+            "differential_dark_pixels": 2987,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          }
+        ],
+        "visible_station_count": 3,
+        "review_station_count": 0
+      },
+      "state": "UNBOUND_NOMINAL"
+    }
+  },
+  {
+    "case": "prior_clip_restored",
+    "expected": 0.24,
+    "result": {
+      "path_index": 0,
+      "paint_operator_index": 17,
+      "raw_width_pdf_points": 0.680315,
+      "source_nominal_width_mm": 0.24000001388888886,
+      "linear_ctm": [
+        [
+          0.707107,
+          -0.707107
+        ],
+        [
+          0.707107,
+          0.707107
+        ]
+      ],
+      "translate_pdf_points": [
+        141.7323,
+        141.7323
+      ],
+      "orientation_reversed": false,
+      "singular_values": [
+        1.0000003094489522,
+        1.0000003094489522
+      ],
+      "nominal_perpendicular_mm": 0.2400000881566417,
+      "mupdf_reported_mm": 0.16970570012927053,
+      "cap": 0,
+      "join": 0,
+      "scope": "straight segment interior; no cap, miter, fill, actual print or general norm claim",
+      "segments_paper_mm": [
+        [
+          [
+            35.85786726209852,
+            64.14214426676432
+          ],
+          [
+            64.14214426676432,
+            35.85786726209852
+          ]
+        ]
+      ],
+      "nominal_state": "PROVEN_NOMINAL_UNIFORM_CTM_INTERIOR",
+      "physical": {
+        "dpi": 2400,
+        "scope": "isolated nominal stroke and deletion differential in original at selected stations; no continuity or actual print",
+        "stations": [
+          {
+            "fraction": 0.3,
+            "paper_station_mm": [
+              44.34315036349826,
+              55.656861165364575
+            ],
+            "dark_span_mm_approx": 0.23900000000000002,
+            "selected_dark_pixels": 3392,
+            "differential_dark_pixels": 3392,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.5,
+            "paper_station_mm": [
+              50.00000576443142,
+              50.00000576443142
+            ],
+            "dark_span_mm_approx": 0.23900000000000002,
+            "selected_dark_pixels": 3424,
+            "differential_dark_pixels": 3424,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.7,
+            "paper_station_mm": [
+              55.656861165364575,
+              44.34315036349826
+            ],
+            "dark_span_mm_approx": 0.23900000000000002,
+            "selected_dark_pixels": 3392,
+            "differential_dark_pixels": 3392,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          }
+        ],
+        "visible_station_count": 3,
+        "review_station_count": 0
+      },
+      "state": "UNBOUND_NOMINAL"
+    }
+  },
+  {
+    "case": "anisotropic",
+    "expected": "NONUNIFORM_OR_SKEW",
+    "result": {
+      "path_index": 0,
+      "state": "REVIEW",
+      "reason": "NONUNIFORM_OR_SKEW_CTM_REVIEW"
+    }
+  },
+  {
+    "case": "skew",
+    "expected": "NONUNIFORM_OR_SKEW",
+    "result": {
+      "path_index": 0,
+      "state": "REVIEW",
+      "reason": "NONUNIFORM_OR_SKEW_CTM_REVIEW"
+    }
+  },
+  {
+    "case": "reflected_anisotropic",
+    "expected": "NONUNIFORM_OR_SKEW",
+    "result": {
+      "path_index": 0,
+      "state": "REVIEW",
+      "reason": "NONUNIFORM_OR_SKEW_CTM_REVIEW"
+    }
+  },
+  {
+    "case": "clip",
+    "expected": "CLIPPED_STROKE",
+    "result": {
+      "path_index": 0,
+      "state": "REVIEW",
+      "reason": "CLIPPED_STROKE_REVIEW"
+    }
+  },
+  {
+    "case": "fillstroke",
+    "expected": "NOT_PURE_STROKE",
+    "result": {
+      "path_index": 0,
+      "state": "REVIEW",
+      "reason": "NOT_PURE_STROKE"
+    }
+  },
+  {
+    "case": "fillonly",
+    "expected": "NOT_PURE_STROKE",
+    "result": {
+      "path_index": 0,
+      "state": "REVIEW",
+      "reason": "NOT_PURE_STROKE"
+    }
+  },
+  {
+    "case": "miter",
+    "expected": "UNSUPPORTED_PATH_SHAPE",
+    "result": {
+      "path_index": 0,
+      "state": "REVIEW",
+      "reason": "UNSUPPORTED_PATH_SHAPE"
+    }
+  },
+  {
+    "case": "curved",
+    "expected": "UNSUPPORTED_PATH_SHAPE",
+    "result": {
+      "path_index": 0,
+      "state": "REVIEW",
+      "reason": "UNSUPPORTED_PATH_SHAPE"
+    }
+  },
+  {
+    "case": "dashed",
+    "expected": "DASH_PHASE",
+    "result": {
+      "path_index": 0,
+      "state": "REVIEW",
+      "reason": "DASH_PHASE_REVIEW"
+    }
+  },
+  {
+    "case": "hairline",
+    "expected": "NONPOSITIVE_OR_IMPLICIT_WIDTH",
+    "result": {
+      "path_index": 0,
+      "state": "REVIEW",
+      "reason": "NONPOSITIVE_OR_IMPLICIT_WIDTH"
+    }
+  },
+  {
+    "case": "white_midmask",
+    "expected": "NONBLACK_FILL",
+    "result": {
+      "path_index": 0,
+      "state": "REVIEW",
+      "reason": "NONBLACK_FILL_OR_TEXT_REVIEW"
+    }
+  },
+  {
+    "case": "white_between_stations",
+    "expected": "NONBLACK_FILL",
+    "result": {
+      "path_index": 0,
+      "state": "REVIEW",
+      "reason": "NONBLACK_FILL_OR_TEXT_REVIEW"
+    }
+  },
+  {
+    "case": "alpha",
+    "expected": "UNSUPPORTED_OPERATOR",
+    "result": {
+      "path_index": 0,
+      "state": "REVIEW",
+      "reason": "UNSUPPORTED_OPERATOR_gs"
+    }
+  },
+  {
+    "case": "red",
+    "expected": "NONBLACK_OR_TRANSPARENT",
+    "result": {
+      "path_index": 0,
+      "state": "REVIEW",
+      "reason": "NONBLACK_OR_TRANSPARENT_STROKE"
+    }
+  },
+  {
+    "case": "tiny",
+    "expected": "SHORT_SEGMENT",
+    "result": {
+      "path_index": 0,
+      "state": "REVIEW",
+      "reason": "SHORT_SEGMENT_NO_INTERIOR"
+    }
+  },
+  {
+    "case": "image",
+    "expected": "UNSUPPORTED_OPERATOR",
+    "result": {
+      "path_index": 0,
+      "state": "REVIEW",
+      "reason": "UNSUPPORTED_OPERATOR_INLINE IMAGE"
+    }
+  },
+  {
+    "case": "wide",
+    "expected": "RASTER_CLIPPED_TRANSVERSE",
+    "result": {
+      "path_index": 0,
+      "paint_operator_index": 11,
+      "raw_width_pdf_points": 3.968504,
+      "source_nominal_width_mm": 1.400000022222222,
+      "linear_ctm": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "translate_pdf_points": [
+        141.7323,
+        141.7323
+      ],
+      "orientation_reversed": false,
+      "singular_values": [
+        1.0,
+        1.0
+      ],
+      "nominal_perpendicular_mm": 1.400000022222222,
+      "mupdf_reported_mm": 1.4000000052981905,
+      "cap": 0,
+      "join": 0,
+      "scope": "straight segment interior; no cap, miter, fill, actual print or general norm claim",
+      "segments_paper_mm": [
+        [
+          [
+            30.000007226732038,
+            50.00000576443142
+          ],
+          [
+            70.00000699361165,
+            50.00000576443142
+          ]
+        ]
+      ],
+      "nominal_state": "PROVEN_NOMINAL_UNIFORM_CTM_INTERIOR",
+      "state": "REVIEW",
+      "reason": "RASTER_CLIPPED_TRANSVERSE"
+    }
+  },
+  {
+    "case": "userunit",
+    "expected": "UNSUPPORTED_PAGE_BOX",
+    "result": {
+      "path_index": 0,
+      "state": "REVIEW",
+      "reason": "UNSUPPORTED_PAGE_BOX_OR_UNIT"
+    }
+  },
+  {
+    "case": "rotatepage",
+    "expected": "UNSUPPORTED_PAGE_TRANSFORM",
+    "result": {
+      "path_index": 0,
+      "state": "REVIEW",
+      "reason": "UNSUPPORTED_PAGE_TRANSFORM"
+    }
+  },
+  {
+    "case": "bad_index",
+    "expected": "PATH_INDEX",
+    "result": {
+      "path_index": 99,
+      "state": "REVIEW",
+      "reason": "PATH_INDEX"
+    }
+  },
+  {
+    "case": "ctm_during_path",
+    "expected": "CTM_CHANGED_DURING_PATH",
+    "result": {
+      "path_index": 0,
+      "state": "REVIEW",
+      "reason": "CTM_CHANGED_DURING_PATH"
+    }
+  },
+  {
+    "case": "unbalanced_q",
+    "expected": "UNCLOSED_GRAPHICS_STATE_OR_PATH",
+    "result": {
+      "path_index": 0,
+      "state": "REVIEW",
+      "reason": "UNCLOSED_GRAPHICS_STATE_OR_PATH"
+    }
+  },
+  {
+    "case": "open_text",
+    "expected": "UNCLOSED_GRAPHICS_STATE_OR_PATH",
+    "result": {
+      "path_index": 0,
+      "state": "REVIEW",
+      "reason": "UNCLOSED_GRAPHICS_STATE_OR_PATH"
+    }
+  },
+  {
+    "case": "black_cover",
+    "expected": "AMBIGUOUS_SELECTED_PAINT_CONTRIBUTION",
+    "result": {
+      "path_index": 0,
+      "paint_operator_index": 10,
+      "raw_width_pdf_points": 0.680315,
+      "source_nominal_width_mm": 0.24000001388888886,
+      "linear_ctm": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "translate_pdf_points": [
+        141.7323,
+        141.7323
+      ],
+      "orientation_reversed": false,
+      "singular_values": [
+        1.0,
+        1.0
+      ],
+      "nominal_perpendicular_mm": 0.24000001388888886,
+      "mupdf_reported_mm": 0.24000002013312444,
+      "cap": 0,
+      "join": 0,
+      "scope": "straight segment interior; no cap, miter, fill, actual print or general norm claim",
+      "segments_paper_mm": [
+        [
+          [
+            30.000007226732038,
+            50.00000576443142
+          ],
+          [
+            70.00000699361165,
+            50.00000576443142
+          ]
+        ]
+      ],
+      "nominal_state": "PROVEN_NOMINAL_UNIFORM_CTM_INTERIOR",
+      "physical": {
+        "dpi": 2400,
+        "scope": "isolated nominal stroke and deletion differential in original at selected stations; no continuity or actual print",
+        "stations": [
+          {
+            "fraction": 0.3,
+            "paper_station_mm": [
+              42.00000715679592,
+              50.00000576443142
+            ],
+            "dark_span_mm_approx": 0.243,
+            "selected_dark_pixels": 2645,
+            "differential_dark_pixels": 0,
+            "center_contributes": false,
+            "visibility": "REVIEW_AMBIGUOUS_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.5,
+            "paper_station_mm": [
+              50.00000711017184,
+              50.00000576443142
+            ],
+            "dark_span_mm_approx": 0.243,
+            "selected_dark_pixels": 2645,
+            "differential_dark_pixels": 0,
+            "center_contributes": false,
+            "visibility": "REVIEW_AMBIGUOUS_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.7,
+            "paper_station_mm": [
+              58.00000706354776,
+              50.00000576443142
+            ],
+            "dark_span_mm_approx": 0.243,
+            "selected_dark_pixels": 2645,
+            "differential_dark_pixels": 0,
+            "center_contributes": false,
+            "visibility": "REVIEW_AMBIGUOUS_CONTRIBUTION"
+          }
+        ],
+        "visible_station_count": 0,
+        "review_station_count": 3
+      },
+      "state": "REVIEW",
+      "reason": "AMBIGUOUS_SELECTED_PAINT_CONTRIBUTION"
+    }
+  },
+  {
+    "case": "black_midcover",
+    "expected": "AMBIGUOUS_SELECTED_PAINT_CONTRIBUTION",
+    "result": {
+      "path_index": 0,
+      "paint_operator_index": 10,
+      "raw_width_pdf_points": 0.680315,
+      "source_nominal_width_mm": 0.24000001388888886,
+      "linear_ctm": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "translate_pdf_points": [
+        141.7323,
+        141.7323
+      ],
+      "orientation_reversed": false,
+      "singular_values": [
+        1.0,
+        1.0
+      ],
+      "nominal_perpendicular_mm": 0.24000001388888886,
+      "mupdf_reported_mm": 0.24000002013312444,
+      "cap": 0,
+      "join": 0,
+      "scope": "straight segment interior; no cap, miter, fill, actual print or general norm claim",
+      "segments_paper_mm": [
+        [
+          [
+            30.000007226732038,
+            50.00000576443142
+          ],
+          [
+            70.00000699361165,
+            50.00000576443142
+          ]
+        ]
+      ],
+      "nominal_state": "PROVEN_NOMINAL_UNIFORM_CTM_INTERIOR",
+      "physical": {
+        "dpi": 2400,
+        "scope": "isolated nominal stroke and deletion differential in original at selected stations; no continuity or actual print",
+        "stations": [
+          {
+            "fraction": 0.3,
+            "paper_station_mm": [
+              42.00000715679592,
+              50.00000576443142
+            ],
+            "dark_span_mm_approx": 0.243,
+            "selected_dark_pixels": 2645,
+            "differential_dark_pixels": 2645,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.5,
+            "paper_station_mm": [
+              50.00000711017184,
+              50.00000576443142
+            ],
+            "dark_span_mm_approx": 0.243,
+            "selected_dark_pixels": 2645,
+            "differential_dark_pixels": 0,
+            "center_contributes": false,
+            "visibility": "REVIEW_AMBIGUOUS_CONTRIBUTION"
+          },
+          {
+            "fraction": 0.7,
+            "paper_station_mm": [
+              58.00000706354776,
+              50.00000576443142
+            ],
+            "dark_span_mm_approx": 0.243,
+            "selected_dark_pixels": 2645,
+            "differential_dark_pixels": 2645,
+            "center_contributes": true,
+            "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+          }
+        ],
+        "visible_station_count": 2,
+        "review_station_count": 1
+      },
+      "state": "REVIEW",
+      "reason": "AMBIGUOUS_SELECTED_PAINT_CONTRIBUTION"
+    }
+  },
+  {
+    "case": "actual_native_0011",
+    "expected": "REVIEW",
+    "result": {
+      "path_index": 70,
+      "state": "REVIEW",
+      "reason": "UNSUPPORTED_OPERATOR_gs"
+    }
+  },
+  {
+    "case": "unknown_authority",
+    "expected": "REVIEW",
+    "result": {
+      "id": "0011",
+      "state": "REVIEW",
+      "reason": "UNKNOWN_SOURCE_ROLE"
+    }
+  },
+  {
+    "case": "mismatched_pdf_pin",
+    "expected": "REVIEW",
+    "result": {
+      "state": "REVIEW",
+      "reason": "PDF_PIN_MISMATCH"
+    }
+  },
+  {
+    "case": "mismatched_source_pin",
+    "expected": "REVIEW",
+    "result": {
+      "id": "0051",
+      "state": "REVIEW",
+      "reason": "SOURCE_PIN_MISMATCH"
+    }
+  },
+  {
+    "case": "mismatched_authority_pinmap",
+    "expected": "REVIEW",
+    "result": {
+      "id": "0051",
+      "state": "REVIEW",
+      "reason": "AUTHORITY_PINMAP_CHANGED"
+    }
+  },
+  {
+    "case": "raster_disabled",
+    "result": {
+      "pdf_sha256": "23e89e435a4441766d332f2a1c1f088ef7620803d45be59db970f6e192e1b64c",
+      "manufacturing_release_allowed": false,
+      "scope": "nominal arithmetic, actual selected stroke differential only when available",
+      "authority_bound": false,
+      "selected": [
+        {
+          "path_index": 0,
+          "paint_operator_index": 10,
+          "raw_width_pdf_points": 0.680315,
+          "source_nominal_width_mm": 0.24000001388888886,
+          "linear_ctm": [
+            [
+              0.707107,
+              -0.707107
+            ],
+            [
+              0.707107,
+              0.707107
+            ]
+          ],
+          "translate_pdf_points": [
+            141.7323,
+            141.7323
+          ],
+          "orientation_reversed": false,
+          "singular_values": [
+            1.0000003094489522,
+            1.0000003094489522
+          ],
+          "nominal_perpendicular_mm": 0.2400000881566417,
+          "mupdf_reported_mm": 0.16970570012927053,
+          "cap": 0,
+          "join": 0,
+          "scope": "straight segment interior; no cap, miter, fill, actual print or general norm claim",
+          "segments_paper_mm": [
+            [
+              [
+                35.85786726209852,
+                64.14214426676432
+              ],
+              [
+                64.14214426676432,
+                35.85786726209852
+              ]
+            ]
+          ],
+          "nominal_state": "PROVEN_NOMINAL_UNIFORM_CTM_INTERIOR",
+          "state": "NOT_RASTER_VERIFIED",
+          "reason": "RASTER_DISABLED"
+        }
+      ]
+    }
+  },
+  {
+    "case": "missing_pdf",
+    "result": {
+      "pdf_sha256": null,
+      "manufacturing_release_allowed": false,
+      "scope": "nominal arithmetic, actual selected stroke differential only when available",
+      "authority_bound": false,
+      "selected": [
+        {
+          "path_index": 0,
+          "state": "REVIEW",
+          "reason": "PDF_MISSING"
+        }
+      ]
+    }
+  },
+  {
+    "case": "missing_width",
+    "result": {
+      "state": "REVIEW",
+      "reason": "INVALID_OPERATOR_ARITY"
+    }
+  },
+  {
+    "case": "extra_width",
+    "result": {
+      "state": "REVIEW",
+      "reason": "INVALID_OPERATOR_ARITY"
+    }
+  },
+  {
+    "case": "nan_width",
+    "result": {
+      "state": "REVIEW",
+      "reason": "NONFINITE_NUMERIC_OPERAND"
+    }
+  },
+  {
+    "case": "invalid_numeric",
+    "result": {
+      "state": "REVIEW",
+      "reason": "INVALID_NUMERIC_TYPE"
+    }
+  },
+  {
+    "case": "independent_registry_rows",
+    "result": {
+      "pdf_sha256": "4f8241d24463d3ee6c90d9f9f7e0e8ae7c90f6254781656560bc327bd17ba432",
+      "manufacturing_release_allowed": false,
+      "scope": "nominal arithmetic, actual selected stroke differential only when available",
+      "authority_bound": true,
+      "selected": [
+        {
+          "path_index": 12,
+          "paint_operator_index": 90,
+          "raw_width_pdf_points": 0.680315,
+          "source_nominal_width_mm": 0.24000001388888886,
+          "linear_ctm": [
+            [
+              0.707107,
+              0.707107
+            ],
+            [
+              -0.707107,
+              0.707107
+            ]
+          ],
+          "translate_pdf_points": [
+            517.3228,
+            744.0945
+          ],
+          "orientation_reversed": false,
+          "singular_values": [
+            1.0000003094489522,
+            1.0000003094489522
+          ],
+          "nominal_perpendicular_mm": 0.2400000881566417,
+          "mupdf_reported_mm": 0.16970570012927053,
+          "cap": 0,
+          "join": 0,
+          "scope": "straight segment interior; no cap, miter, fill, actual print or general norm claim",
+          "segments_paper_mm": [
+            [
+              [
+                155.98348066541882,
+                130.98343471950955
+              ],
+              [
+                209.0165054321289,
+                184.0164594862196
+              ]
+            ]
+          ],
+          "nominal_state": "PROVEN_NOMINAL_UNIFORM_CTM_INTERIOR",
+          "physical": {
+            "dpi": 2400,
+            "scope": "isolated nominal stroke and deletion differential in original at selected stations; no continuity or actual print",
+            "stations": [
+              {
+                "fraction": 0.3,
+                "paper_station_mm": [
+                  171.89338809543185,
+                  146.89334214952257
+                ],
+                "dark_span_mm_approx": 0.24,
+                "selected_dark_pixels": 3408,
+                "differential_dark_pixels": 3408,
+                "center_contributes": true,
+                "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+              },
+              {
+                "fraction": 0.5,
+                "paper_station_mm": [
+                  182.49999304877386,
+                  157.49994710286455
+                ],
+                "dark_span_mm_approx": 0.24,
+                "selected_dark_pixels": 3392,
+                "differential_dark_pixels": 2784,
+                "center_contributes": false,
+                "visibility": "REVIEW_AMBIGUOUS_CONTRIBUTION"
+              },
+              {
+                "fraction": 0.7,
+                "paper_station_mm": [
+                  193.10659800211587,
+                  168.1065520562066
+                ],
+                "dark_span_mm_approx": 0.23900000000000002,
+                "selected_dark_pixels": 3392,
+                "differential_dark_pixels": 3392,
+                "center_contributes": true,
+                "visibility": "VISIBLE_SELECTED_CONTRIBUTION"
+              }
+            ],
+            "visible_station_count": 2,
+            "review_station_count": 1
+          },
+          "state": "REVIEW",
+          "reason": "AMBIGUOUS_SELECTED_PAINT_CONTRIBUTION"
+        }
+      ],
+      "id": "0051",
+      "role": "diameter dimension line ⌀30 at rotated view angle −45°, source width .24",
+      "source_sha256": {
+        "scripts/split_instrument_holder_sheet.py": "8714a184e06e31ba576cfc2fd0fba0e835636409c24d0d1b26d01d1a5ecf3b2b",
+        "scripts/assembly_sheet.py": "cba5ae9332a545da51299d3928fdc015f7dc465c0aa329ceca7050eb9a5f8a38"
+      },
+      "source_nominal_mm": 0.24,
+      "registry_row": {
+        "id": "СПУРВ.0051",
+        "profile": "split_instrument_holder",
+        "step": "examples/split-instrument-holder/holder.step",
+        "pdf": "examples/split-instrument-holder/drawing.pdf",
+        "requirements": "examples/split-instrument-holder/requirements.json",
+        "cad_sha256": "e1b232493e0ff2ad46421b4f9f365311ce3bde7ee81d58773350d7594034b47d",
+        "pdf_sha256": "4f8241d24463d3ee6c90d9f9f7e0e8ae7c90f6254781656560bc327bd17ba432",
+        "requirements_sha256": "60d0e8500fbfe26fa07d21baa7756bf22d6b05416bcb091377e188b7496ac0f4",
+        "status": "training"
+      },
+      "immutable_authority_sha256": {
+        "examples/split-instrument-holder/requirements.json": "60d0e8500fbfe26fa07d21baa7756bf22d6b05416bcb091377e188b7496ac0f4",
+        "examples/split-instrument-holder/holder.step": "e1b232493e0ff2ad46421b4f9f365311ce3bde7ee81d58773350d7594034b47d"
+      }
+    }
+  },
+  {
+    "case": "row_profile",
+    "result": {
+      "id": "0051",
+      "state": "REVIEW",
+      "reason": "REGISTRY_PIN_MISMATCH"
+    }
+  },
+  {
+    "case": "row_cad_sha256",
+    "result": {
+      "id": "0051",
+      "state": "REVIEW",
+      "reason": "REGISTRY_PIN_MISMATCH"
+    }
+  },
+  {
+    "case": "row_requirements_sha256",
+    "result": {
+      "id": "0051",
+      "state": "REVIEW",
+      "reason": "REGISTRY_PIN_MISMATCH"
+    }
+  },
+  {
+    "case": "authority_examples/split-instrument-holder/requirements.json",
+    "result": {
+      "id": "0051",
+      "state": "REVIEW",
+      "reason": "REQUIREMENTS_OR_CAD_PIN_MISMATCH"
+    }
+  },
+  {
+    "case": "authority_examples/split-instrument-holder/holder.step",
+    "result": {
+      "id": "0051",
+      "state": "REVIEW",
+      "reason": "REQUIREMENTS_OR_CAD_PIN_MISMATCH"
+    }
+  },
+  {
+    "case": "authority_examples/hlr-0071/corpus-passport.json",
+    "result": {
+      "id": "0071",
+      "state": "REVIEW",
+      "reason": "REQUIREMENTS_OR_CAD_PIN_MISMATCH"
+    }
+  },
+  {
+    "case": "authority_examples/hlr-0071/requirements.json",
+    "result": {
+      "id": "0071",
+      "state": "REVIEW",
+      "reason": "REQUIREMENTS_OR_CAD_PIN_MISMATCH"
+    }
+  }
+]

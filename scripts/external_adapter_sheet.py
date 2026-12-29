@@ -41,7 +41,7 @@ def note_section(s,x,y,t,side):
                 u,v=a+b,c+d
                 if u<=k<v or v<=k<u:
                     a0=(k-u)/(v-u);pts.append((a+(c-a)*a0,b+(d-b)*a0))
-            if len(pts)==2:s.line(*pts,.18)
+            if len(pts)==2:s.line(*pts,.20)
         s.poly(poly,.55)
     chain(s,(x,y-6),(x,y+52))
     s.text(x,y-11,t,7.8)

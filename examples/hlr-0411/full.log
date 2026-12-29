@@ -1,0 +1,36 @@
+LIGHT {'actual_adaptive_volume_mm3': 33523.93516340808, 'actual_faces': 7, 'actual_true_sphere': {'center': [0, 0, 24], 'radius': 30}, 'actual_true_revolved_ellipse': {'center': [3, 0, 24], 'major': 22, 'minor': 18, 'axis': [0, 0, 1], 'basis_type': 'Geom_Ellipse'}, 'actual_surface_parameter_proof': [{'surface': 'sphere', 'sample_count': 135, 'max_implicit_error': 4.440892098500626e-16, 'UV_bounds': [0.0, 6.283185307179586, -0.927295218002, 0.0]}, {'surface': 'ellipse_revolution', 'sample_count': 135, 'max_implicit_error': 4.440892098500626e-16, 'UV_bounds': [0.0, 6.283185307179586, 4.71238898038469, 6.28318530718]}], 'actual_flat_area': 508.9380098813484, 'actual_cavity_clearance_probes': 480, 'analytic_radial_squared_lower_bound': 275, 'actual_sampled_radial_squared_clearance_min': 275.00697532436004, 'actual_probes': 2233, 'void_components_relative_gross': 2, 'actual_separate_void_volumes': [18246.370203559436, 28.27433388230814], 'actual_cavity_to_facet_x_clearance': 5, 'actual_cavity_to_rim_x_clearance': 0.5, 'actual_material_sections': {'A': {'loop_areas_mm2': [558.9614096261043], 'independent_exact_area': 558.954851833694, 'sampled_area_mm2': 558.9614096261043, 'nested_void_loops': 0}, 'B': {'loop_areas_mm2': [636.158948139671], 'independent_exact_area': 636.1544522620488, 'sampled_area_mm2': 636.158948139671, 'nested_void_loops': 0}, 'C': {'loop_areas_mm2': [319.1007629551721, 2007.9410924001622], 'independent_exact_area': 1688.836033649085, 'sampled_area_mm2': 1688.8403294449902, 'nested_void_loops': 1}, 'G': {'loop_areas_mm2': [7.048414379882797, 1501.7280416275332, 2670.267463259206], 'independent_exact_area': 1161.4566350601742, 'sampled_area_mm2': 1161.49100725179, 'nested_void_loops': 2}}, 'actual_blocked_rim_hole_probes': 36} {'contours': 8224, 'raster': 13226, 'cut_marks': 8, 'cut_stroke_mm': 8, 'cut_offset_mm': 2.5, 'hatch_groups': 4, 'actual_rear_sphere_unhatched': True, 'actual_min_distinct_role_stroke_clearance_mm': 28.0, 'actual_min_leader_cut_role_clearance_mm': 2.296100594190548, 'actual_curve_projection': [{'view': 'F', 'analytic_curved_rows': 2, 'elliptical_rows': 0, 'max_upper_chord_error_paper_mm': 0.0003290340441775008}, {'view': 'L', 'analytic_curved_rows': 3, 'elliptical_rows': 0, 'max_upper_chord_error_paper_mm': 0.0005545468888530358}, {'view': 'A', 'analytic_curved_rows': 4, 'elliptical_rows': 2, 'max_upper_chord_error_paper_mm': 0.000674475470243685}, {'view': 'B', 'analytic_curved_rows': 6, 'elliptical_rows': 2, 'max_upper_chord_error_paper_mm': 0.0006744754702827649}, {'view': 'T', 'analytic_curved_rows': 4, 'elliptical_rows': 0, 'max_upper_chord_error_paper_mm': 0.006423230284191561}, {'view': 'D', 'analytic_curved_rows': 3, 'elliptical_rows': 0, 'max_upper_chord_error_paper_mm': 0.0005545468888530358}, {'view': 'C', 'analytic_curved_rows': 3, 'elliptical_rows': 0, 'max_upper_chord_error_paper_mm': 0.0009899376077638342}, {'view': 'G', 'analytic_curved_rows': 4, 'elliptical_rows': 0, 'max_upper_chord_error_paper_mm': 0.006423230284191561}]}
+REPLAY PASS
+REJECT mirror 
+REJECT shift_y 
+REJECT shift_z 
+REJECT swap_axes 
+REJECT wrong_polar 
+REJECT sphere_recess 
+REJECT flat_recess 
+REJECT no_flat 
+REJECT flat_mirror 
+REJECT flat_breach 
+REJECT rim_breach 
+REJECT rim_mirror 
+REJECT rim_through 
+REJECT rim_depth 
+REJECT no_rim 
+REJECT wrong_B ('actual CAD contour', (780.4964786985788, 165.00000000001396), (780.8159295299282, 164.762110421412
+REJECT wrong_bottom ('actual CAD contour', (386.0, 305.0), (385.9977818295292, 305.3996290199894))
+REJECT missing_hatch actual hatch clips
+REJECT short_cut cut stroke length8 and outer offset2.5
+REJECT reverse_A 
+REJECT false_gap_hatch actual hatch clips
+REJECT no_rear_C ('actual CAD contour', (501.99999999999903, 340.99999999999875), (502.2408800493952, 341.31895457669
+REJECT wrong_C_hatch ('C', [28.19398811623978, 6006.911731739019, 10681.074036847946], [319.1007629551721, 2007.941092400
+REJECT wrong_hole_address ('address label', '27', 104.0, 446)
+REJECT wrong_cavity_address ('addressed note', 'Ось полости X=3, Y=0, параллельна Z.')
+REJECT wrong_sphere ('address label', 'Сфера R30', 256.10524579772357, 148.3339337592642)
+REJECT missing_axes 
+REJECT authority_designation 
+REJECT authority_revision 
+REJECT authority_manufacturing_release_allowed 
+REJECT covered_actual_glyph actual selected glyph masked
+REJECT physical_actual_glyph_collision actual glyph overlap
+REJECT old_actual_cut_label_overlap actual glyph overlap
+PASS 33

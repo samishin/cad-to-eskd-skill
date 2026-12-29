@@ -1,0 +1,105 @@
+{
+  "archive_sha256": "526fd00274458f75143b50551b3e16daa7d16937135c8c9d97fbf69cedfc486a",
+  "exact_members": 56,
+  "manifest_sha256": "b6cdfea76a9e73619ef94d387215b615f679b9555a75032c2f358f1038678001",
+  "selected_registry_transition_sha256": "e3a593df14c4b2ca2419c51da055adf98c845946cc9a757a40d1075b4f117ec8",
+  "selected_strict_report_sha256": "d5c2af6fbb2cb7f0c41acfca52c2c0f695584058db8d0e1b8221da4dcf512c8e",
+  "selected_physical_sha256": "34a82a74f4259a87b729645cf2a6a3ebb02d74edb023a018cdf731e404f9017f",
+  "changes": {
+    "0028": {
+      "old": {
+        "id": "СПУРВ.0028",
+        "profile": "grouped_plate",
+        "status": "training",
+        "step": "examples/grouped-plate/base.step",
+        "cad_sha256": "48d1662e763f973a98b515e1f78159ae2a7b9dce6e20e2282da7f31dff21ea6f",
+        "pdf": "examples/grouped-plate/drawing.pdf",
+        "pdf_sha256": "ce139be0b620866d9913f3d9c9ec370e4c385d494c40180a444ebf3e901491ba",
+        "requirements": "examples/grouped-plate/requirements.json",
+        "requirements_sha256": "73c6f6bacb0e352210f1bec43a3ee772b03d015b86e7f251d21556e31ceb26d9"
+      },
+      "new": {
+        "id": "СПУРВ.0028",
+        "profile": "grouped_plate",
+        "status": "training",
+        "step": "examples/grouped-plate/base.step",
+        "cad_sha256": "48d1662e763f973a98b515e1f78159ae2a7b9dce6e20e2282da7f31dff21ea6f",
+        "pdf": "examples/grouped-plate/drawing.pdf",
+        "pdf_sha256": "77df6f154cfd87a4af578cc60d6e18ea5ffb3327d37bd6073205f5a83f712deb",
+        "requirements": "examples/grouped-plate/requirements.json",
+        "requirements_sha256": "73c6f6bacb0e352210f1bec43a3ee772b03d015b86e7f251d21556e31ceb26d9"
+      },
+      "source_old": "5fa2848f1c55693102ac350c613aa7e003197b43ca00b9f62191852b75857d5b",
+      "source_new": "37bd5c0d85a05a09f2bf954909169e27ed2920a8640f5193a617d36c98effb11",
+      "immutable": {
+        "examples/grouped-plate/base.step": "48d1662e763f973a98b515e1f78159ae2a7b9dce6e20e2282da7f31dff21ea6f",
+        "examples/grouped-plate/mirror.step": "f732a360be8aa70692971b4b751c426586ae8e321682cd818dfc99c97da78712",
+        "examples/grouped-plate/requirements.json": "73c6f6bacb0e352210f1bec43a3ee772b03d015b86e7f251d21556e31ceb26d9"
+      },
+      "preserved_width_roles": 16
+    },
+    "0050": {
+      "old": {
+        "id": "СПУРВ.0050",
+        "profile": "keyed_ring",
+        "step": "examples/keyed-sensor-ring/ring.step",
+        "pdf": "examples/keyed-sensor-ring/drawing.pdf",
+        "requirements": "examples/keyed-sensor-ring/requirements.json",
+        "cad_sha256": "0f4ad7cb3cff879d1624fd80b132e4af4ae8936ae107c50d48f32be9fc0ad476",
+        "pdf_sha256": "cd9e36f76af7aa04e83a2739cc7598dc4c7aa88053f5f950ec97da8223981b8f",
+        "requirements_sha256": "725ac5c56825b392a7d0eb917b8833f2005cdadb9e1f5541d356fc3b83fea90a",
+        "status": "training"
+      },
+      "new": {
+        "id": "СПУРВ.0050",
+        "profile": "keyed_ring",
+        "step": "examples/keyed-sensor-ring/ring.step",
+        "pdf": "examples/keyed-sensor-ring/drawing.pdf",
+        "requirements": "examples/keyed-sensor-ring/requirements.json",
+        "cad_sha256": "0f4ad7cb3cff879d1624fd80b132e4af4ae8936ae107c50d48f32be9fc0ad476",
+        "pdf_sha256": "5790a38fe305a327ba0b7b188be44f8d231928a348dff14fe993f113c6bff118",
+        "requirements_sha256": "725ac5c56825b392a7d0eb917b8833f2005cdadb9e1f5541d356fc3b83fea90a",
+        "status": "training"
+      },
+      "source_old": "e0f0df4fef433cdfe53e8577b3b5ff1db90224068455eb31198fa03565c8d705",
+      "source_new": "36594acbd48c19c08dc1faddb6de2f1422332f7d5ac8f2db5f614dba1f05edf1",
+      "immutable": {
+        "examples/keyed-sensor-ring/requirements.json": "725ac5c56825b392a7d0eb917b8833f2005cdadb9e1f5541d356fc3b83fea90a",
+        "examples/keyed-sensor-ring/ring.step": "0f4ad7cb3cff879d1624fd80b132e4af4ae8936ae107c50d48f32be9fc0ad476"
+      },
+      "preserved_width_roles": 72
+    },
+    "0056": {
+      "old": {
+        "id": "СПУРВ.0056",
+        "profile": "island_pocket",
+        "status": "training",
+        "step": "examples/island-pocket/plate.step",
+        "cad_sha256": "893fcf9f018c7d8dbbf840e57cb7c266e617f91de686d81a91f9af3e8a7bfb5a",
+        "pdf": "examples/island-pocket/drawing.pdf",
+        "pdf_sha256": "1c0758c263a3e4f75db0abbbf64a4cb04e12ae23e0b62fc1763dfcacc011cd20",
+        "requirements": "examples/island-pocket/requirements.json",
+        "requirements_sha256": "7a3711c4c7714b6f4cc4449456597c9f509443dc3170adf3b84cc30419791ffa"
+      },
+      "new": {
+        "id": "СПУРВ.0056",
+        "profile": "island_pocket",
+        "status": "training",
+        "step": "examples/island-pocket/plate.step",
+        "cad_sha256": "893fcf9f018c7d8dbbf840e57cb7c266e617f91de686d81a91f9af3e8a7bfb5a",
+        "pdf": "examples/island-pocket/drawing.pdf",
+        "pdf_sha256": "7058388da3ee9db7d031a70859e9f1d19a8e99321c29e9919c947cca56906dcf",
+        "requirements": "examples/island-pocket/requirements.json",
+        "requirements_sha256": "7a3711c4c7714b6f4cc4449456597c9f509443dc3170adf3b84cc30419791ffa"
+      },
+      "source_old": "3ad0bcae8b033092a91594505491cc54d0798b63eb7a30c712670173a9818214",
+      "source_new": "591371ce8808b5a022a9b27698d8de7232f8bb69fdbe1fd89df82a686eaee2f3",
+      "immutable": {
+        "examples/island-pocket/plate.step": "893fcf9f018c7d8dbbf840e57cb7c266e617f91de686d81a91f9af3e8a7bfb5a",
+        "examples/island-pocket/requirements.json": "7a3711c4c7714b6f4cc4449456597c9f509443dc3170adf3b84cc30419791ffa"
+      },
+      "preserved_width_roles": 4
+    }
+  },
+  "count_change": 0
+}

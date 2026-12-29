@@ -1,0 +1,36 @@
+LIGHT {'actual_adaptive_volume_mm3': 13633.046040007339, 'actual_true_cylinders': [{'radius': 28, 'center': [0, 0], 'area': 1321.4236832698439}, {'radius': 14, 'center': [0, 0], 'area': 660.7118416349219}, {'radius': 2.5, 'center': [-20, 0], 'area': 125.66370614360001}, {'radius': 3, 'center': [0, -20], 'area': 56.54866776461999}], 'actual_radial_planes': [{'azimuth': -12, 'center_z': 1.5, 'normal': (0.20791169081775934, 0.9781476007338057, 0), 'area': 42.00000000000172}, {'azimuth': 10, 'center_z': 1.5, 'normal': (0.17364817766693033, -0.984807753012208, 0), 'area': 42.000000000000256}, {'azimuth': 2, 'center_z': 5.5, 'normal': (-0.03489949670250097, 0.9993908270190958, 0), 'area': 70.0000000000033}, {'azimuth': 24, 'center_z': 5.5, 'normal': (0.4067366430758002, -0.9135454576426009, 0), 'area': 70.0000000000023}], 'actual_faces': 13, 'actual_probes': 4099, 'void_components_relative_annular_blank': 3, 'actual_connected_gap_common_interface_mm2': 41.05014400687104, 'actual_retained_material_common_interface_mm2': 1642.8958781946694, 'actual_material_sections': {'A': {'loop_areas_mm2': [36.15585586339208, 53.90884934554461], 'independent_exact_area': 90.0647052089367, 'nested_void_loops': 0}, 'B': {'loop_areas_mm2': [33.054511971359766, 50.27220858200121, 70.0], 'independent_exact_area': 153.32672055336096, 'nested_void_loops': 0}, 'V': {'loop_areas_mm2': [42.0, 112.0], 'independent_exact_area': 154, 'nested_void_loops': 0}, 'E': {'loop_areas_mm2': [94.0, 112.0], 'independent_exact_area': 206, 'nested_void_loops': 0}, 'G': {'loop_areas_mm2': [19.614259971141973, 1734.3685841414635], 'independent_exact_area': 1714.733630206869, 'nested_void_loops': 1}, 'C': {'loop_areas_mm2': [19.614259971141973, 28.25372479923651, 1734.3685841415074], 'independent_exact_area': 1686.459296324561, 'nested_void_loops': 2}}, 'actual_blind_floor_z': 5} {'contours': 8288, 'raster': 13574, 'cut_marks': 12, 'cut_stroke_mm': 8, 'cut_offset_mm': 2.5, 'minimum_role_stroke_clearance_mm': 9.050198214835914, 'hatch_groups': 6, 'actual_angular_reference_arc_radial_errors_mm': [8.792180747718703e-05, 0.00015648921362299006], 'actual_circular_gap_boundaries': [{'view': 'T', 'actual_radial_angles_deg': (2, 10, 24), 'circular_rows': 6, 'max_actual_chord_error_paper_mm': 0.003953013863494448}, {'view': 'D', 'actual_radial_angles_deg': (-12, 2, 10), 'circular_rows': 5, 'max_actual_chord_error_paper_mm': 0.003953013863494448}, {'view': 'G', 'actual_radial_angles_deg': (-12, 10), 'circular_rows': 3, 'max_actual_chord_error_paper_mm': 0.003953013863494448}, {'view': 'C', 'actual_radial_angles_deg': (2, 24), 'circular_rows': 4, 'max_actual_chord_error_paper_mm': 0.003953013863494448}]}
+REPLAY PASS
+REJECT lower_mirror 
+REJECT upper_disjoint 
+REJECT upper_aligned 
+REJECT both_shift 
+REJECT swapped 
+REJECT step_shift 
+REJECT lower_not_radial 
+REJECT upper_not_radial 
+REJECT through_shift 
+REJECT blind_mirror 
+REJECT blind_through 
+REJECT blind_shallow 
+REJECT no_lower_gap 
+REJECT no_upper_gap 
+REJECT no_through 
+REJECT no_blind 
+REJECT wrong_B ('actual CAD contour', (784.0918462721881, 320.0), (784.0918462721881, 314.0))
+REJECT wrong_bottom ('actual CAD contour', (395.149234168682, 145.27570205064268), (395.2157780759468, 145.6609501838893
+REJECT missing_hatch actual hatch clips
+REJECT short_cut cut stroke length8 and outer offset2.5
+REJECT reverse_A 
+REJECT false_gap_hatch actual hatch clips
+REJECT false_gap_contour 
+REJECT wrong_address ('addressed note', 'Нижний разрыв: Z0...3, углы -12° и 10°.')
+REJECT wrong_depth ('vertical dimension', '3')
+REJECT wrong_angle ('address label', '22°*', 619.9878156125113, 156.3961925149827)
+REJECT missing_axes 
+REJECT old_crossed_marks cut stroke length8 and outer offset2.5
+REJECT authority_designation 
+REJECT authority_revision 
+REJECT authority_manufacturing_release_allowed 
+REJECT covered_actual_glyph actual selected glyph masked
+REJECT physical_actual_glyph_collision actual glyph overlap
+PASS 33

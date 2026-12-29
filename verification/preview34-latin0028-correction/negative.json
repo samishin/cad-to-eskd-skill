@@ -1,0 +1,75 @@
+{
+  "scope": "four reference positions and Ra parameter identity; actual author negatives and masks",
+  "cases": [
+    {
+      "scenario": "actual_previous_latin_pdf",
+      "reason": "PDF_RA_LABEL",
+      "pdf_sha256": "77df6f154cfd87a4af578cc60d6e18ea5ffb3327d37bd6073205f5a83f712deb"
+    },
+    {
+      "scenario": "figure1_latin",
+      "reason": "PDF_RA_LABEL",
+      "pdf_sha256": "fa4bb942adc1b81b657d389c982d63b5d1df8da00a34d15bf476f1412a6fbf07"
+    },
+    {
+      "scenario": "figure2_latin",
+      "reason": "PDF_RA_LABEL",
+      "pdf_sha256": "2caf8943779b28fbc73511bcef0c8f04d6c38477c767fa9e5c511252ee5a8bda"
+    },
+    {
+      "scenario": "header_latin",
+      "reason": "PDF_TABLE_HEADER",
+      "pdf_sha256": "92087cd403865423a9a89d4a8e20f6239e17a1113f2355a38b62683277b2f91f"
+    },
+    {
+      "scenario": "tt3_latin",
+      "reason": "PDF_DIMENSION 3. а — шероховатость Ra плоского кольцевого дна цековки. Значение — по таблице исполнений.",
+      "pdf_sha256": "d900f053d9186427209d1e0fda258043cccada1f53e9a27b14f2e7d6958ed192"
+    },
+    {
+      "scenario": "all_four_latin",
+      "reason": "PDF_RA_LABEL",
+      "pdf_sha256": "77df6f154cfd87a4af578cc60d6e18ea5ffb3327d37bd6073205f5a83f712deb"
+    },
+    {
+      "scenario": "header_Ra_cyrillic",
+      "reason": "PDF_TABLE_HEADER",
+      "pdf_sha256": "2d820783e4fb4d5589aac3f383fbc7f0f39d5833054d9662266df2b76f5be76b"
+    },
+    {
+      "scenario": "tt3_Ra_cyrillic",
+      "reason": "PDF_DIMENSION 3. а — шероховатость Ra плоского кольцевого дна цековки. Значение — по таблице исполнений.",
+      "pdf_sha256": "f6f9e05ee3655adcaddb3ad9147317bc1ad724fcf6befceed2da260ebc0d3c07"
+    },
+    {
+      "scenario": "tt3_wrong_description",
+      "reason": "PDF_DIMENSION 3. а — шероховатость Ra плоского кольцевого дна цековки. Значение — по таблице исполнений.",
+      "pdf_sha256": "b862df7c35e52e1b7ab1776e563f5a83c1d14e3d6e0e5ebbea7337469662dd37"
+    },
+    {
+      "scenario": "tt3_missing_reference",
+      "reason": "PDF_DIMENSION 3. а — шероховатость Ra плоского кольцевого дна цековки. Значение — по таблице исполнений.",
+      "pdf_sha256": "57a78c00d8c0925545029285cd8032cb17169886fa4785c6c19bd92947ab2a0c"
+    },
+    {
+      "scenario": "actual_mask_trace_2",
+      "reason": "PDF_HIDDEN_TEXT",
+      "pdf_sha256": "3ff8b6c7ca481a2dafa077839ca916f61a2aa17fe7f3cdf00d6af1afbe32d760"
+    },
+    {
+      "scenario": "actual_mask_trace_18",
+      "reason": "PDF_HIDDEN_TEXT",
+      "pdf_sha256": "f4cb1bd646cef20fb915fcf2f01954da143e59178ff83a81b86eb8e91d5f4603"
+    },
+    {
+      "scenario": "actual_mask_trace_24",
+      "reason": "PDF_ROUGHNESS_REF_VISIBILITY",
+      "pdf_sha256": "d99d4de4c189274541b04159e0d9397ca5b43d18e130e61d4358e19501d9aadf"
+    },
+    {
+      "scenario": "actual_mask_trace_38",
+      "reason": "PDF_HIDDEN_TEXT",
+      "pdf_sha256": "eeacba65c280bd6005f52ad902843fb4c143e77d682ee299ed7bffdcb7f3af54"
+    }
+  ]
+}

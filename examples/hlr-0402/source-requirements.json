@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0402",
+  "revision": "SOURCE-PLAN-01",
+  "name": "Вал учебный с круговой и эллиптической открытыми выборками",
+  "profile": "civil_educational_stepped_shaft_two_distinct_axial_open_circle_and_ellipse_scallops_opposite_azimuth_disjoint_finite_bands_independent_blind_end",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "source_only_plan_no_actual_model_or_drawing",
+    "scope": "Original civil nonfunctional educational geometry, no actual CAD/PDF or release."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "load": null,
+    "strength": null,
+    "balance": null,
+    "process": null,
+    "joining_method": null
+  },
+  "geometry": {
+    "outer_cylinders_z_r": [
+      [
+        0,
+        16,
+        10
+      ],
+      [
+        16,
+        56,
+        18
+      ],
+      [
+        56,
+        70,
+        12
+      ]
+    ],
+    "P_open_circular_axial_scallop": {
+      "center_xy": [
+        18,
+        0
+      ],
+      "radius": 5,
+      "z_range": [
+        22,
+        34
+      ],
+      "axis": "Z",
+      "end_planes": "22 and34 clipped to actual circular overlap; not a blind hole"
+    },
+    "Q_open_elliptical_axial_scallop": {
+      "center_xy": [
+        -18,
+        0
+      ],
+      "semiaxes_XY": [
+        4,
+        6
+      ],
+      "z_range": [
+        39,
+        51
+      ],
+      "axis": "Z",
+      "end_planes": "39 and51 clipped to actual circle/ellipse overlap; not a blind hole"
+    },
+    "H_independent_lower_blind_bore": {
+      "center_xy": [
+        2,
+        -1
+      ],
+      "radius": 3,
+      "z_open_floor": [
+        0,
+        6
+      ]
+    },
+    "explicit_nominal_only": true
+  },
+  "views": {
+    "A1": "1:1 or 2:1, independent physical scale. Front and opposite longitudinal view along ±X to distinguish P and Q visible open scallops, side projection along −Y; bottom plan H and top as required. True A-A y0 through both disjoint P/Q axial bands, independent Б-Б y=-1 through H (avoid redundant if true full cut already adequate; explicitly prove address). Transverse full В-В z28, Г-Г z45 actual clipped open circular vs elliptic scallops, true material behind and end floors. Outer Ø20/36/24 and axial levels0/16/56/70; P radius5, center X18/Y0, range22–34; Q semiaxes4/6, center X−18/Y0, range39–51; local center reference not actual complete hole; separate true lower H Ø6/depth6. Actual positive direction and scale of each view, clear axes of cylindrical portions, no false bore symbol on open scallop."
+  },
+  "independent_negative_plan": [
+    "mirror_both_scallops (same volume)",
+    "swap_P_Q_axial_bands (same volume)",
+    "rotate_P_90 (same volume)",
+    "rotate_Q_90 (same volume)",
+    "shift_H (same volume)",
+    "P_wrong_depth",
+    "Q_wrong_depth",
+    "P_r_changed",
+    "Q_axes_wrong",
+    "Q_rotation_without_center_rotation",
+    "P_through_axial",
+    "Q_through_axial",
+    "H_through",
+    "H_wrong_floor",
+    "missing_scallop",
+    "wrong actual cut or arrow",
+    "same text misaddressed P/Q",
+    "wrong physical scale",
+    "mask dimension or contour",
+    "invented tolerance/roughness/material"
+  ]
+}

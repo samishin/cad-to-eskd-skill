@@ -1,0 +1,399 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0410",
+  "revision": "01",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "name": "Фланец учебный с внутренней поперечной перемычкой",
+  "profile": "civil_display_annular_flange_axially_limited_asymmetric_integral_diametric_septum_divides_through_bore_into_two_rejoining_channels_independent_rim_holes",
+  "status": "SOURCE_ONLY_NO_CAD_NO_PDF",
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "scope": "Авторское номинальное учебное задание, некритический гражданский выставочный образец. Не копия изделия, не действующее крепление, не предназначено для нагрузок, движения, передачи момента, давления или эксплуатации."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "density": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "fits": null,
+    "thread": null,
+    "thread_standard": null,
+    "heat_treatment": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_performance": null,
+    "kinematics": null,
+    "loads": null,
+    "edge_finish": null,
+    "manufacturing_approval": null
+  },
+  "units": "mm",
+  "geometry": {
+    "axis": "Z, lower face Z0; X positive through peripheral through-hole center, +Y as right-handed",
+    "outer_cylinder": {
+      "radius": 32,
+      "z": [
+        0,
+        24
+      ]
+    },
+    "axial_void": {
+      "radius": 12,
+      "z": [
+        0,
+        24
+      ],
+      "exception_material_septum": {
+        "x": [
+          -3,
+          2
+        ],
+        "z": [
+          8,
+          16
+        ],
+        "within_circular_disk_radius": 12,
+        "scope": "solid slab joins opposite Y walls continuously; two unequal circular-segment void regions exist only at midspan; both connect physically through full lower and upper circular mouths"
+      }
+    },
+    "rim_through": {
+      "xy": [
+        22,
+        0
+      ],
+      "radius": 3,
+      "z": [
+        0,
+        24
+      ]
+    },
+    "rim_top_blind": {
+      "xy": [
+        -23,
+        0
+      ],
+      "radius": 2,
+      "z": [
+        20,
+        24
+      ],
+      "floor": "plane z20"
+    },
+    "thread": null
+  },
+  "independent_analytic_witness": {
+    "net_mm3": 66573.74454335448,
+    "septum_cross_area_mm2": 119.0196493963598,
+    "septum_volume_mm3": 952.1571951708784,
+    "left_mid_void_area_mm2": 154.95186420213903,
+    "right_mid_void_area_mm2": 178.41782851843138,
+    "mid_void_regions_inside_central_disk": 2,
+    "full_central_void_components": 1,
+    "central_void_mm3": 9905.187015635445,
+    "separate_rim_through_mm3": 678.5840131753953,
+    "separate_rim_blind_mm3": 50.26548245743669,
+    "void_components_relative_outer_cylinder": 3,
+    "cross_sections_mm2": {
+      "y0": 840,
+      "x0": 1152,
+      "z4": 2736.3272012767097,
+      "z12": 2855.3468506730696,
+      "z22": 2723.7608306623506
+    },
+    "material_void_probes": [
+      {
+        "xyz": [
+          0,
+          0,
+          4
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          0,
+          0,
+          12
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          0,
+          0,
+          20
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          -4,
+          0,
+          12
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          3,
+          0,
+          12
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          -2.9,
+          0,
+          12
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          1.9,
+          0,
+          12
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          2.1,
+          0,
+          12
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          0,
+          11.8,
+          12
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          0,
+          11.8,
+          4
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          0,
+          11.8,
+          20
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          0,
+          12.2,
+          12
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          0,
+          0,
+          7.9
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          0,
+          0,
+          8.1
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          0,
+          0,
+          15.9
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          0,
+          0,
+          16.1
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          22,
+          0,
+          4
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          22,
+          0,
+          20
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          22,
+          3.2,
+          12
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          -23,
+          0,
+          22
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          -23,
+          0,
+          19.9
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          -23,
+          2.1,
+          22
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          30,
+          0,
+          12
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          32.1,
+          0,
+          12
+        ],
+        "solid": false
+      }
+    ]
+  },
+  "registry_distinction": {
+    "closest": [
+      "0050 keyed ring",
+      "0143 axial keyed bushing",
+      "0233 two-level angular windows in measuring cup",
+      "0253 two-sided housing with internal partition and side window",
+      "0255 offset bores two communicate via window",
+      "0289 radial undercut seat ring",
+      "0291 internal groove and sector pads",
+      "0309 eccentric annular pockets one intersects bore",
+      "0371 opposed axial sector pockets",
+      "0403 opposed offcenter bores partial axial overlap",
+      "0404 two terminal flanges with interrupted external web sectors",
+      "0409 bilinear twisted through bore"
+    ],
+    "distinct": "Through central cylindrical void split into two separate unequal circle-segment void regions by one positively retained, asymmetric, integral full-diametric slab ONLY in bounded inner axial band. Both void branches rejoin via both terminal circular mouths. Peripheral through and blind holes independent. Not a longitudinal key tooth, interrupted external web, separate two-blind overlapping bore, split ring, or ordinary counterbore. No operational passage or fastening claim.",
+    "closest_raw": {
+      "0143": {
+        "path": "hlr-0143/requirements.json",
+        "sha256": "8f95c44f4651946f012c21193dfd1f24b8cbd197da7677e3c1a1a64e4727c463"
+      },
+      "0233": {
+        "path": "hlr-0233/requirements.json",
+        "sha256": "016f21882508a90e2b5b9bf398731e757ede7fa354a2882c9423f5c1afb923d7"
+      },
+      "0253": {
+        "path": "hlr-0253/requirements.json",
+        "sha256": "f1d5b745dca9bd576b1e0bea725aa409d45cb397a45b9025a33462ac04539fe8"
+      },
+      "0255": {
+        "path": "hlr-0255/requirements.json",
+        "sha256": "240cc1a0dba2d8400dd87be395ed0d1916f8b87b74f6584c96f85ebd14fcc81a"
+      },
+      "0289": {
+        "path": "hlr-0289/requirements.json",
+        "sha256": "e1d56bcd409460f3a302ff02b522f3a0be008b8e0f2cbce13b4a636fd2138fc9"
+      },
+      "0291": {
+        "path": "hlr-0291/requirements.json",
+        "sha256": "0d0c8e3c2a58513d6ab61e319c37fbbf303dd0d250d4cfa96c07351fbb2f4bb4"
+      },
+      "0309": {
+        "path": "hlr-0309/requirements.json",
+        "sha256": "9db280c19305cc4dbee01bc89315b43908408a7bb49d739145e3e68a4dfb7c39"
+      },
+      "0371": {
+        "path": "hlr-0371/requirements.json",
+        "sha256": "7d08dfca579c8e507b34952255d0f3ea0904532ec30e9206739e65877276b77d"
+      }
+    }
+  },
+  "draw_plan": {
+    "sheet": "A1/A2 after physical layout",
+    "views": [
+      "principal and true top/bottom views with actual septum behind near circular mouth unhatched only where actually visible, independent peripheral hole addresses",
+      "do not confuse full-depth keyway with bounded internal material"
+    ],
+    "sections": [
+      "A–A y0 longitudinal through both rim hole axes and septum thickness5 / axial extent8",
+      "B–B x0 longitudinal through continuous positive septum extending across entire chord disk along Y; prove actual span",
+      "C–C z4 full horizontal section below septum shows complete circular void; G–G z12 full horizontal section exhibits two unequal disconnected internal void regions and separate rim hole; E–E z22 above septum shows both rim holes and full circular central aperture. Hatch only true intersected material; existing rear contours unhatched."
+    ],
+    "nominal_dimensions": [
+      "Ø64×24, Ø24 central circular mouths; inner slab x=-3..2, z8..16 (asymmetric) with explicit coordinate origins, circular boundary derived, no duplicate controlling dims",
+      "Ø6 through at X22 Y0, Ø4 blind X-23 Y0 depth4 from upper face; no bolt circle/standard/fit implied"
+    ],
+    "notes": [
+      "ГОСТ 2.305-2008 §6.5; ГОСТ2.303-68 table1; true geometry/addresses rather than guessed hidden features; no operating claim."
+    ]
+  },
+  "negative_plans": [
+    "mirror central slab in X (equal volume)",
+    "move slab to Y direction (equal volume)",
+    "center slab (approximately/equal area trap via delta adjustment)",
+    "replace with two disconnected positive islands",
+    "extend slab through full central bore length",
+    "move axial slab band preserving length (equal volume)",
+    "remove slab entirely",
+    "convert to fully closed solid disk at same middle axial zone",
+    "remove one terminal mouth leaving branches blind",
+    "swap rim through/blind hole addresses",
+    "turn top blind into through",
+    "change rim hole depth (same gross bbox)",
+    "show slab as full-depth hatch on terminal view",
+    "fake one combined midspan void on section G",
+    "wrong cut arrows/short marks/false rear hatching",
+    "wrong nominal bounds or covered contour/glyph",
+    "invent thread/fit/Ra/process/use/release"
+  ],
+  "standard_basis": {
+    "ГОСТ 2.305-2008": "Виды, разрезы и сечения; п.6.5 2–3мм от наружного конца штриха. Проверено в прежних исходниках проекта.",
+    "ГОСТ 2.303-68": "Таблица 1: разомкнутая линия 8–20мм; прежний проверенный источник.",
+    "ГОСТ 2.307-2011": "Адресность размеров и независимые номиналы, §5.31 отсутствие пересечения поля размерного числа; прежний проверенный источник.",
+    "ГОСТ Р 2.104-2023": "Форма 1, графы 19–26, не выдумывать данные.",
+    "scope": "Новые первоисточники не проверялись в данном source-only цикле; повторно проверять применимое издание перед фактическим оформлением."
+  }
+}

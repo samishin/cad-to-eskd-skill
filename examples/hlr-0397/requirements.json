@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0397",
+  "revision": "01",
+  "name": "Стакан учебный с эксцентричным островком",
+  "profile": "civil_educational_closed_bottom_stepped_cup_integral_eccentric_island_elliptical_blind_and_independent_flange_blind",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "authorial_educational_geometry_confirmed_for_verification",
+    "scope": "Учебный авторский гражданский номинал, не выпуск КД."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "load": null,
+    "strength": null,
+    "balance": null,
+    "process": null,
+    "joining_method": null
+  },
+  "geometry": {
+    "outer_cylinder_steps_z_r": [
+      [
+        0,
+        7,
+        38
+      ],
+      [
+        7,
+        40,
+        30
+      ]
+    ],
+    "open_stepped_blind_well_z_r": [
+      [
+        8,
+        18,
+        20
+      ],
+      [
+        18,
+        40,
+        24
+      ]
+    ],
+    "integral_eccentric_island": {
+      "center_xy": [
+        4,
+        -3
+      ],
+      "radius": 8,
+      "z_range": [
+        8,
+        26
+      ]
+    },
+    "island_elliptical_blind_cavity": {
+      "center_xy": [
+        4,
+        -3
+      ],
+      "semiaxes_xy": [
+        3,
+        2
+      ],
+      "axes_rotation_deg": 0,
+      "z_floor_open": [
+        20,
+        26
+      ]
+    },
+    "independent_lower_flange_blind_hole": {
+      "center_xy": [
+        -31,
+        0
+      ],
+      "radius": 3,
+      "z_open_floor": [
+        0,
+        4
+      ]
+    },
+    "explicit_nominal_only": true
+  },
+  "views": {
+    "A1": "2:1 if actual physical proof. True top and bottom views, longitudinal projection. A-A y=-3 through well and offset island/ellipse; Б-Б y=0 through lower flange blind hole; transverse section Z23 showing open annular well with separate bounded integral island in that plane (use full cut with real behind material per §7.10 where applicable). Explicit independent centers X,Y, radii/diameters, two floor levels8/18 and island top26, independent elliptical axes6/4 and flat floor Z20; lower flange hole Ø6 depth4. No inference of through opening. Orthogonal circle/ellipse and exact glyph/leader address; real section marks and paper checks."
+  },
+  "independent_negative_plan": [
+    "mirror_island_and_ellipse_y (same volume)",
+    "shift_ellipse_only (same volume)",
+    "shift_lower_hole_azimuth (same volume)",
+    "shift_island_and_ellipse_x (same volume)",
+    "wrong_well_step_z",
+    "wrong_well_radius",
+    "wrong_island_top",
+    "island not integral/loose",
+    "ellipse axes swap (same volume)",
+    "wrong ellipse depth",
+    "lower hole wrong depth",
+    "lower hole through",
+    "remove island",
+    "wrong center address or swapped depths in PDF",
+    "wrong scale/cut/arrow direction",
+    "white mask on real ink",
+    "false material/tolerance/roughness"
+  ]
+}

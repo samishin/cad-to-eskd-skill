@@ -1,0 +1,36 @@
+LIGHT {'actual_adaptive_volume_mm3': 87656.87530041618, 'actual_true_cylinders': [{'radius': 40, 'center': [0, 0], 'area': 2010.6192982976002, 'mean_axial_extent': 8}, {'radius': 24, 'center': [0, 0], 'area': 3015.9289474464, 'mean_axial_extent': 20}, {'radius': 36, 'center': [3, 0], 'area': 1945.2741709536551, 'mean_axial_extent': 8.6}, {'radius': 14, 'center': [0, 0], 'area': 3166.725394794219, 'mean_axial_extent': 36}, {'radius': 3, 'center': [-30, 0], 'area': 150.79644737232, 'mean_axial_extent': 8}, {'radius': 4, 'center': [0, 30], 'area': 201.06192982976, 'mean_axial_extent': 8}, {'radius': 2.5, 'center': [3, 30], 'area': 135.0884840259065, 'mean_axial_extent': 8.6}, {'radius': 3, 'center': [3, -30], 'area': 162.10618081222052, 'mean_axial_extent': 8.6}, {'radius': 3.5, 'center': [32, 0], 'area': 316.6725393280277, 'mean_axial_extent': 14.4}], 'actual_upper_face_ellipses': [{'center': [3, 0, 36.6], 'semiaxes': [36.712940497868054, 36]}, {'center': [32, 0, 42.4], 'semiaxes': [3.5693136595149495, 3.5]}, {'center': [3, 30, 36.6], 'semiaxes': [2.5495097567963927, 2.5]}, {'center': [0, 0, 36.0], 'semiaxes': [14.277254638059798, 14]}, {'center': [3, -30, 36.6], 'semiaxes': [3.059411708155671, 3]}], 'actual_faces': 13, 'actual_probes': 1728, 'void_components': 6, 'actual_separate_void_volumes': [22167.077763756453, 226.19467105846508, 402.1238596594934, 168.8606051313265, 243.1592713893067, 554.1769440955188], 'actual_material_sections': {'A': {'loop_areas_mm2': [54.07500000000937, 56.0, 366.70000000015904, 585.6250000001058], 'independent_exact_area': 1062.4}, 'B': {'loop_areas_mm2': [25.800000000017462, 30.100000000020373, 57.93272031434935, 431.07175298217965, 527.036494273556], 'independent_exact_area': 1071.9409675697698}}, 'actual_rear_partial_overlap_rows_T': 2, 'actual_rear_partial_overlap_rows_D': 1, 'actual_hidden_lower_loop_removed': True} {'contours': 11030, 'raster': 17795, 'cut_marks': 4, 'cut_stroke_mm': 8, 'cut_offset_mm': 2.5, 'hatch_groups': 2, 'actual_ellipse_projection': [{'center': [3, 0], 'radius': 36, 'actual_T_chord_error_paper_mm': 0.00013606331361870616, 'actual_N_ellipse_midpoint_normalized_error': 3.7795329971279656e-06, 'old_HLR_T_radial_error_paper_mm': 1.8051845133092286}, {'center': [32, 0], 'radius': 3.5, 'actual_T_chord_error_paper_mm': 0.001393593665916626, 'actual_N_ellipse_midpoint_normalized_error': 0.0003981299841493424, 'old_HLR_T_radial_error_paper_mm': 0.17544585090424558}, {'center': [3, 30], 'radius': 2.5, 'actual_T_chord_error_paper_mm': 0.0019362589117042361, 'actual_N_ellipse_midpoint_normalized_error': 0.0007743536008183449, 'old_HLR_T_radial_error_paper_mm': 0.1252769602674988}, {'center': [0, 0], 'radius': 14, 'actual_T_chord_error_paper_mm': 0.00034950920611009906, 'actual_N_ellipse_midpoint_normalized_error': 2.4964787560088908e-05, 'old_HLR_T_radial_error_paper_mm': 0.7020147355542612}, {'center': [3, -30], 'radius': 3, 'actual_T_chord_error_paper_mm': 0.0016326392214498497, 'actual_N_ellipse_midpoint_normalized_error': 0.0005441390319278483, 'old_HLR_T_radial_error_paper_mm': 0.1503635518270645}], 'false_rear_absent': True}
+REPLAY PASS
+REJECT rim_mirror 
+REJECT rim_coaxial 
+REJECT slope_reverse 
+REJECT horizontal_top 
+REJECT upper_mirror 
+REJECT upper_swap 
+REJECT upper_blind 
+REJECT lower_blind 
+REJECT waist_enlarged 
+REJECT main_shift 
+REJECT no_main 
+REJECT no_lower1 
+REJECT no_lower2 
+REJECT no_upper1 
+REJECT no_upper2 
+REJECT no_upper3 
+REJECT wrong_B ('actual CAD contour', (578.0, 104.0), (578.0, 86.8))
+REJECT missing_hatch actual hatch clips
+REJECT short_cut cut stroke length8 and outer offset2.5
+REJECT reverse_A 
+REJECT false_circle ('actual CAD contour', (743.6650661419966, 330.0), (743.6645111109169, 329.720049825955))
+REJECT old_projection ('actual CAD contour', (223.00000000000273, 330.0), (222.9994557472516, 329.720049825955))
+REJECT false_rear rear false contour
+REJECT wrong_address ('address label', '3', 90.0, 466)
+REJECT wrong_slope_sign 
+REJECT wrong_slope_value ('address label', '1:5', 216, 38.5)
+REJECT missing_axes 
+REJECT old_axis_cross centerline intersects dimension number field
+REJECT authority_designation 
+REJECT authority_revision 
+REJECT authority_manufacturing_release_allowed 
+REJECT covered_actual_glyph actual selected glyph masked
+REJECT physical_actual_glyph_collision actual glyph overlap
+PASS 33

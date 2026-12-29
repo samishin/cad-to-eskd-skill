@@ -1,0 +1,280 @@
+{
+  "status": "PASS",
+  "geometry": {
+    "actual_adaptive_volume_mm3": 64673.30396437412,
+    "actual_default_volume_mm3": 64673.390582856264,
+    "actual_faces": 11,
+    "actual_true_cylinders": [
+      {
+        "name": "outer",
+        "radius": 34,
+        "axis": 2,
+        "axis_transverse_center": [
+          0,
+          0
+        ],
+        "extent": [
+          0,
+          20
+        ]
+      },
+      {
+        "name": "central",
+        "radius": 10,
+        "axis": 2,
+        "axis_transverse_center": [
+          0,
+          0
+        ],
+        "extent": [
+          0,
+          20
+        ]
+      },
+      {
+        "name": "H1",
+        "radius": 3,
+        "axis": 2,
+        "axis_transverse_center": [
+          -23,
+          12
+        ],
+        "extent": [
+          0,
+          20
+        ]
+      },
+      {
+        "name": "H2",
+        "radius": 2.5,
+        "axis": 2,
+        "axis_transverse_center": [
+          -16,
+          -21
+        ],
+        "extent": [
+          0,
+          20
+        ]
+      },
+      {
+        "name": "A",
+        "radius": 5,
+        "axis": 0,
+        "axis_transverse_center": [
+          0,
+          20
+        ],
+        "extent": [
+          22,
+          34
+        ]
+      },
+      {
+        "name": "B",
+        "radius": 4,
+        "axis": 1,
+        "axis_transverse_center": [
+          0,
+          0
+        ],
+        "extent": [
+          -24,
+          -14
+        ]
+      }
+    ],
+    "actual_shared_cylinder_trim": [
+      {
+        "actual_edge_type": "BSPLINE",
+        "shared_by_two_analytic_cylinders": true,
+        "samples": 101,
+        "max_outer_equation_error_mm2": 5.189253897697199e-07,
+        "max_A_equation_error_mm2": 4.988694399798987e-07,
+        "ends": [
+          [
+            34.0,
+            1.914284349463e-15,
+            15.0
+          ],
+          [
+            33.6303434416,
+            5.000000000000031,
+            19.999999999999996
+          ]
+        ]
+      },
+      {
+        "actual_edge_type": "BSPLINE",
+        "shared_by_two_analytic_cylinders": true,
+        "samples": 101,
+        "max_outer_equation_error_mm2": 8.454921953671146e-07,
+        "max_A_equation_error_mm2": 8.74030625652722e-08,
+        "ends": [
+          [
+            33.6303434416,
+            -5.000000000000032,
+            19.99999999999999
+          ],
+          [
+            34.0,
+            -2.6645352591e-15,
+            15.0
+          ]
+        ]
+      }
+    ],
+    "actual_probes": 6533,
+    "void_components_relative_gross": 5,
+    "actual_separate_void_volumes": [
+      6283.185307179585,
+      467.6197077436357,
+      251.32741228714116,
+      565.4866776461628,
+      392.6990816987241
+    ],
+    "actual_material_sections": {
+      "A": {
+        "loop_areas_mm2": [
+          420.0,
+          480.0
+        ],
+        "independent_exact_area": 900,
+        "sampled_area_mm2": 900.0
+      },
+      "B": {
+        "loop_areas_mm2": [
+          440.0,
+          480.0
+        ],
+        "independent_exact_area": 920,
+        "sampled_area_mm2": 920.0
+      },
+      "V": {
+        "loop_areas_mm2": [
+          787.2995741326711
+        ],
+        "independent_exact_area": 787.2892246210006,
+        "sampled_area_mm2": 787.2995741326711
+      },
+      "G": {
+        "loop_areas_mm2": [
+          213.91488719486733,
+          828.7925608218909
+        ],
+        "independent_exact_area": 1042.6970331610164,
+        "sampled_area_mm2": 1042.7074480167582
+      }
+    },
+    "actual_blocked_rear_pocket_probes": 27,
+    "actual_redundant_projected_subset_rows_removed": {
+      "F": 2,
+      "G": 3,
+      "D": 2
+    }
+  },
+  "pdf": {
+    "contours": 3527,
+    "raster": 10893,
+    "cut_marks": 8,
+    "cut_stroke_mm": 8,
+    "cut_offset_mm": 2.5,
+    "hatch_groups": 4,
+    "actual_rear_V_unhatched": true,
+    "actual_min_distinct_role_stroke_clearance_mm": 28.573476529404463,
+    "actual_min_leader_cut_role_clearance_mm": 31.865756022275566,
+    "actual_curve_projection": [
+      {
+        "view": "F",
+        "actual_non_circular_trim_rows": 1,
+        "max_equation_error_mm2": 8.444330887869e-07,
+        "max_chord_horizontal_error_paper_mm_upper": 0.0001829666617511737
+      },
+      {
+        "view": "A",
+        "actual_non_circular_trim_rows": 1,
+        "max_equation_error_mm2": 9.957777820090996e-07,
+        "max_chord_horizontal_error_paper_mm_upper": 0.0001829666743514649
+      },
+      {
+        "view": "G",
+        "actual_non_circular_trim_rows": 1,
+        "max_equation_error_mm2": 8.444328614132246e-07,
+        "max_chord_horizontal_error_paper_mm_upper": 0.00018296666174440662
+      },
+      {
+        "view": "J",
+        "actual_half_circle_rows": 2,
+        "radius": 5,
+        "max_chord_error_paper_mm": 0.0019276747409335826
+      },
+      {
+        "view": "V",
+        "actual_half_circle_rows": 1,
+        "radius": 5,
+        "max_chord_error_paper_mm": 0.0019767022993484318
+      },
+      {
+        "view": "G",
+        "actual_half_circle_rows": 1,
+        "radius": 4,
+        "max_chord_error_paper_mm": 0.0024865439934709244
+      },
+      {
+        "view": "T",
+        "actual_circle_rows": 6,
+        "max_chord_error_paper_mm": 0.003953013863495336
+      },
+      {
+        "view": "D",
+        "actual_circle_rows": 4,
+        "max_chord_error_paper_mm": 0.003953013863495336
+      }
+    ]
+  },
+  "negative_count": 38,
+  "negatives": [
+    "A_mirror",
+    "A_rotate",
+    "B_mirror",
+    "B_rotate",
+    "H1_mirror",
+    "H2_mirror",
+    "H_swap",
+    "A_closed",
+    "A_stop",
+    "A_flat_trim",
+    "A_embedded",
+    "A_opposite_face",
+    "B_open",
+    "B_radius",
+    "B_length",
+    "B_opposite_face",
+    "H1_missing",
+    "H2_missing",
+    "H1_blind",
+    "H2_blind",
+    "central_radius",
+    "wrong_B",
+    "wrong_bottom",
+    "missing_hatch",
+    "short_cut",
+    "reverse_A",
+    "false_gap_hatch",
+    "no_rear_V",
+    "wrong_G_hatch",
+    "wrong_hole_address",
+    "wrong_stop",
+    "wrong_radius",
+    "missing_axes",
+    "authority_designation",
+    "authority_revision",
+    "authority_manufacturing_release_allowed",
+    "covered_actual_glyph",
+    "physical_actual_glyph_collision"
+  ],
+  "exact_pdf_replay": true,
+  "fresh_normalized_STEP_exact": true,
+  "source_semantic_review_required": false,
+  "manufacturing_release_allowed": false
+}

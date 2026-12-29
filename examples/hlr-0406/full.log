@@ -1,0 +1,38 @@
+REJECT A_angle_same_volume ('independent source witness', {'xyz': [19.792953182017392, 22, 4.743586707374979], 'material': False})
+REJECT A_y_same_volume ('independent source witness', {'xyz': [19.792953182017392, 22, 4.743586707374979], 'material': False})
+REJECT B_angle_same_volume ('independent source witness', {'xyz': [-17.628088912490984, 1, 40.47185101044229], 'material': False})
+REJECT B_closed_same_volume ('independent source witness', {'xyz': [-17.628088912490984, 1, 40.47185101044229], 'material': False})
+REJECT A_edge_open_same_volume ('independent source witness', {'xyz': [19.792953182017392, 1, 4.743586707374979], 'material': True})
+REJECT wrong_gauge independent analytical volume
+REJECT wrong_swapped_radii independent analytical volume
+REJECT faceted independent analytical volume
+REJECT wrong_y independent analytical volume
+REJECT wrong_A_sector independent analytical volume
+REJECT wrong_B_depth independent analytical volume
+REJECT A_seam independent analytical volume
+REJECT missing_A independent analytical volume
+REJECT missing_B independent analytical volume
+REJECT separated_join one valid integral sheet
+REJECT faceted_arcs ('actual bounded native circular cubic', 0, (124.0, 147.0), (124.00000000000001, 103.0), np.float64(22.0))
+REJECT wrong_scale_B ('native contour exact actual physical 2:1', 4, (600.0, 147.0), (624.0, 147.0))
+REJECT missing_rear_B ('actual bounded native circular cubic', 4, (640.8529777486176, 139.1413274131037), (645.6657705662686, 128.8202599086721), np.float64(22.000000000000092))
+REJECT missing_hatch_A ('actual section hatch/void', 0, 'straight', 0.0)
+REJECT wrong_caption ('actual addressed text', 'Б-Б', 600, 42)
+REJECT reverse_А actual addressed full cut arrow ['HEAD_DIRECTION_OR_SYMMETRY']
+REJECT reverse_sight actual displaced sight role ['HEAD_DIRECTION_OR_SYMMETRY']
+REJECT wrong_offset actual addressed full cut arrow ['CUT_TICK_OFFSET_2_TO_3_MM']
+REJECT short_stroke actual addressed full cut arrow []
+REJECT wrong_width_label ('actual addressed text', '46*', 100.0, 197.4)
+REJECT wrong_height_label actual overall reference height glyph
+REJECT wrong_length_label ('actual addressed text', '80', 270.0, 170.4)
+REJECT wrong_window_range ('actual addressed text', '20; 45', 485.0, 380)
+REJECT wrong_N_address independent actual radius/feature/coordinate leader N
+REJECT wrong_W_address independent actual radius/feature/coordinate leader W
+REJECT wrong_radius_address independent actual radius/feature/coordinate leader R9
+REJECT missing_axis actual source centerline stroke
+REJECT invent_Ra ('actual addressed textual requirement', '1. Материал, допуски и шероховатость не заданы.')
+REJECT mask_contour unsupported overpaint / masked physical ink
+REJECT mask_cut unsupported overpaint / masked physical ink
+REJECT mask_table unsupported overpaint / masked physical ink
+PASS 36
+[('A_angle_same_volume', 108), ('A_y_same_volume', 48), ('B_angle_same_volume', 108), ('B_closed_same_volume', 90), ('A_edge_open_same_volume', 84)]

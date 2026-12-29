@@ -29,10 +29,10 @@ def validate(req):
         raise ValueError("Требования не соответствуют утверждённому учебному профилю.")
 
 
-def rough(s,c,defect):
+def rough(s,c,defect,drop=0):
     # Знак с полкой для переменной a. Выноска заканчивается на плоской ступени.
     x,y=c
-    end=(x+17,y+15)
+    end=(x+17,y+15+drop)
     elbow=(x-3,y+8)
     target=(x+2,y+2) if defect else (x,y)
     s.line(target,elbow,.24)
@@ -43,7 +43,7 @@ def rough(s,c,defect):
     for a,b in (((end[0]-3,end[1]-4),end),(end,(end[0]+5,end[1]-8)),
                 ((end[0]+1,end[1]-8),(end[0]+21,end[1]-8))):
         s.line(a,b,.30)
-    s.text(end[0]+17,end[1]-9.5,"a",3.9)
+    s.text(end[0]+17,end[1]-9.5,"а",3.9)
 
 
 def hd(s,a,b,start_a,start_b,y,label):
@@ -87,7 +87,7 @@ def draw(path,req,defect=None):
             s.hatch(poly,1,4)
             s.poly(poly,.6)
         cb=ox+36*side
-        rough(s,(cb+8,B-4),defect=="wrong_target" and i==1)
+        rough(s,(cb+8,B-4),defect=="wrong_target" and i==1,drop=6 if i==1 else 0)
         s.c.setDash([6*U,1.3*U,1.2*U,1.3*U])
         for x in (-18,0,18):
             s.line((ox+2*x,B-24),(ox+2*x,B+4),.20)
@@ -97,8 +97,8 @@ def draw(path,req,defect=None):
             cx,cy=ox+2*x,PY-2*y
             s.c.setLineWidth(.6*U);s.c.circle(*s.p(cx,cy),d*U,stroke=1,fill=0)
             s.c.setDash([4*U,1.1*U,1*U,1.1*U])
-            s.line((cx-d-2,cy),(cx+d+2,cy),.18)
-            s.line((cx,cy-d-2),(cx,cy+d+2),.18);s.c.setDash()
+            s.line((cx-d-2,cy),(cx+d+2,cy),.20)
+            s.line((cx,cy-d-2),(cx,cy+d+2),.20);s.c.setDash()
         for x in (ox-69,ox+69):
             s.line((x-3,PY),(x+3,PY),.72)
             s.line((x,PY+8),(x,PY),.3);s.arrow(x,PY,0,-1)
@@ -126,7 +126,7 @@ def draw(path,req,defect=None):
     split=ROWS[3] if defect=="shift_cell" else 321 if defect=="off_row" else ROWS[2]
     if defect!="missing_split":
         s.line((x2,split),(x3,split),.25)
-    for x,t in ((95.5,"Обозначение"),(158,"Рис."),(233.5,"Шероховатость a, Ra мкм")):
+    for x,t in ((95.5,"Обозначение"),(158,"Рис."),(233.5,"Шероховатость а, Ra мкм")):
         s.text(x,289.5,t,3.75)
     for i,(ident,num,_) in enumerate(req["matrix"]):
         y=(ROWS[i]+ROWS[i+1])/2+1.25
@@ -144,7 +144,7 @@ def draw(path,req,defect=None):
         "1. Все четыре отверстия сквозные.",
         "2. Цековка с нижней стороны: ⌀10 +0,10 мм;",
         "    глубина 2 ±0,10 мм от нижней плоскости.",
-        "3. a — шероховатость Ra плоского кольцевого дна",
+        "3. а — шероховатость Ra плоского кольцевого дна",
         "    цековки. Значение — по таблице исполнений.",
         "4. Остальные обработанные поверхности: Ra 6,3 мкм.",
         "5. Острые кромки притупить, не более 0,20 мм.",
@@ -212,10 +212,11 @@ def audit(path,g,req):
                     expected=xc==ox
                     if segment((a,y),(b,y),.6)!=expected or (expected and not visible((a,y),(b,y))):
                         raise ValueError("PDF_FLOOR")
-            for a,b in (((ox+8,y),(ox+5,y+8)),((ox+5,y+8),(ox+25,y+15))):
+            drop=6 if i==2 else 0
+            for a,b in (((ox+8,y),(ox+5,y+8)),((ox+5,y+8),(ox+25,y+15+drop))):
                 if not segment(a,b,.24) or not visible(a,b):
                     raise ValueError("PDF_RA_TARGET")
-            if words(ox+35,y+1,ox+48,y+8)!="a":
+            if words(ox+35,y+1+drop,ox+48,y+8+drop)!="а":
                 raise ValueError("PDF_RA_LABEL")
             for x,y,diameter in BORES:
                 a,b=cx+2*x,PY-2*y
@@ -231,6 +232,7 @@ def audit(path,g,req):
             ((65,94,70.9,116),"10 ±0,10"),((232,224,238.9,248),"12 ±0,10"),
             ((256,199,262.9,235),"32 ±0,10"),
             ((407,288,585,302),"2. Цековка с нижней стороны: ⌀10 +0,10 мм; глубина 2 ±0,10 мм от нижней плоскости."),
+            ((407,301,585,315),"3. а — шероховатость Ra плоского кольцевого дна цековки. Значение — по таблице исполнений."),
         )
         for coords,label in required_labels:
             if words(*coords)!=label:
@@ -255,7 +257,7 @@ def audit(path,g,req):
                     *((((x,Y0),(x,ROWS[-1])) for x in TABLE))):
             if not segment(a,b) or not visible(a,b):
                 raise ValueError("PDF_TABLE_FRAME")
-        for (a,b),label in zip(zip(TABLE,TABLE[1:]),("Обозначение","Рис.","Шероховатость a, Ra мкм")):
+        for (a,b),label in zip(zip(TABLE,TABLE[1:]),("Обозначение","Рис.","Шероховатость а, Ra мкм")):
             if words(a+.5,Y0+.5,b-.5,ROWS[0]-.5)!=label:
                 raise ValueError("PDF_TABLE_HEADER")
         cells=[(a,b,words(x2+.5,a+.5,x3-.5,b-.5)) for a,b in zip(m,m[1:])]
@@ -272,4 +274,34 @@ def audit(path,g,req):
         for want,got in zip(req["matrix"],matrix):
             if want!=got:
                 raise ValueError(f"PDF_EXECUTION {want[0]}: ожидалось рис. {want[1]}, Ra {want[2]}; прочитано рис. {got[1]}, Ra {got[2]}.")
+        # The four source-defined references are Unicode Cyrillic а (not Latin a).
+        # A visible comma or other word glyph must not hide a missing reference.
+        target_texts=("а","Шероховатость а, Ra мкм","3. а — шероховатость Ra плоского кольцевого дна")
+        traces=page.get_texttrace()
+        def trace_text(q):return "".join(chr(c[0]) for c in q["chars"])
+        local_refs=sorted([q for q in traces if trace_text(q)==target_texts[0]],key=lambda q:q["bbox"][0])
+        header_refs=[q for q in traces if trace_text(q)==target_texts[1]]
+        tt_refs=[q for q in traces if trace_text(q)==target_texts[2]]
+        if len(local_refs)!=2 or len(header_refs)!=1 or len(tt_refs)!=1:
+            raise ValueError("PDF_ROUGHNESS_REF_CODEPOINT")
+        if any(abs((q["bbox"][0]+q["bbox"][2])/2/U-x)>.04 or abs(q["chars"][0][2][1]/U-y)>.04
+               for q,x,y in zip(local_refs,(228,426),(116.5,122.5))):
+            raise ValueError("PDF_ROUGHNESS_REF_ADDRESS")
+        refs=[(local_refs[0],0),(local_refs[1],0),(header_refs[0],14),(tt_refs[0],3)]
+        if any(q["chars"][j][0]!=0x430 for q,j in refs) or header_refs[0]["chars"][18][0]!=0x61 or tt_refs[0]["chars"][22][0]!=0x61:
+            raise ValueError("PDF_ROUGHNESS_REF_CODEPOINT")
+        from tempfile import TemporaryDirectory
+        from pdf_glyph_collision_screen import layers,raster
+        try:
+            with TemporaryDirectory() as work:
+                text_path=Path(work)/"text.pdf";stroke_path=Path(work)/"stroke.pdf"
+                layers(path,text_path,stroke_path)
+                with fitz.open(text_path) as text_doc:
+                    if text_doc[0].rect!=page.rect:raise ValueError("page geometry")
+                    for q,j in refs:
+                        box=fitz.Rect(q["chars"][j][3]);k,full=raster(page,box,600);l,expected=raster(text_doc[0],box,600)
+                        dark=expected<128
+                        if k!=l or not dark.any() or (dark & ~(full<128)).any():raise ValueError("glyph hidden")
+        except (ValueError,TypeError,KeyError,AttributeError,RuntimeError,AssertionError,OverflowError,OSError) as exc:
+            raise ValueError("PDF_ROUGHNESS_REF_VISIBILITY") from exc
         return {"pdf_sha256":sha256(Path(path).read_bytes()).hexdigest(),"matrix":matrix,"ra_boundaries_mm":m}

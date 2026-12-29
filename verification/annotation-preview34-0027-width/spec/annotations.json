@@ -1,0 +1,3081 @@
+{
+  "schema_version": 1,
+  "profile": "spec",
+  "designation": "СПУРВ.0027",
+  "revision": "01",
+  "part_group_id": "СПУРВ.0027",
+  "split": "unassigned",
+  "training_only": true,
+  "manufacturing_release_allowed": false,
+  "source": {
+    "pdf_sha256": "d86e010f26b692ccf678fbac5e111a1d07115de181e2fe27338653f080d161ff",
+    "requirements_sha256": "e5681c2045e44dfde47414fc17f671cc4ad310e51d3b0a61bb4508cbc19949b9",
+    "related_specification_sha256": "d86e010f26b692ccf678fbac5e111a1d07115de181e2fe27338653f080d161ff",
+    "step_sha256": {
+      "finished.step": "bcdd6d6bb5249275d48eb625095991b0d6b0eb4ad215084c43d897da56715aab",
+      "blank.step": "02f6a4470af2b0e65227d4aa8c230affd821b8cbc5128b88962aad926fe879c3"
+    },
+    "generator_sha256": {
+      "reworked_assembly_sheet.py": "54c1c9547f89ef65870335a89c0de894d77a36e8c9e96320cc3671398567ea95",
+      "assembly_sheet.py": "cba5ae9332a545da51299d3928fdc015f7dc465c0aa329ceca7050eb9a5f8a38",
+      "form1_layout.py": "fe56e704a33717bacd8ba05646cc8bfe40c4a6bd9e7994358058bad0e0ab95c5",
+      "shared_spec_form2.py": "0230c3c716be119d040ccdce0d9937348a1a189083d79e7bfbd98f7721596b7e"
+    },
+    "regenerated_pdf_exact": true
+  },
+  "page": {
+    "index": 0,
+    "physical_mm": [
+      209.999994,
+      297.000002
+    ],
+    "dpi": 180,
+    "pixel_size": [
+      1489,
+      2105
+    ],
+    "coordinate_origin": "top-left; mm physical PDF; pixels after render matrix",
+    "sheet_image_sha256": "8cda5dcea8fa801f4287fc656408ee3e903477546ece897559433e983ddeaedd"
+  },
+  "objects": [
+    {
+      "id": "header_format",
+      "kind": "table_header",
+      "view": "spec",
+      "span_ids": [
+        0
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "column": "format"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "emitter": "declared_sheet_layout",
+      "cell_bbox_mm": [
+        20,
+        5,
+        26,
+        20
+      ],
+      "text_bbox_mm": [
+        20.834961,
+        12.176569,
+        25.165809,
+        14.576569
+      ],
+      "text_bbox_px": [
+        147,
+        86,
+        179,
+        104
+      ],
+      "printed_text_parts": [
+        "Ф-т"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        20.834961,
+        12.176569,
+        25.165809,
+        14.576569
+      ],
+      "bbox_px": [
+        147,
+        86,
+        179,
+        104
+      ]
+    },
+    {
+      "id": "header_zone",
+      "kind": "table_header",
+      "view": "spec",
+      "span_ids": [
+        1
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "column": "zone"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "emitter": "declared_sheet_layout",
+      "cell_bbox_mm": [
+        26,
+        5,
+        32,
+        20
+      ],
+      "text_bbox_mm": [
+        25.976564,
+        12.176569,
+        32.024065,
+        14.576569
+      ],
+      "text_bbox_px": [
+        184,
+        86,
+        227,
+        104
+      ],
+      "printed_text_parts": [
+        "Зона"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        25.976564,
+        12.176569,
+        32.024065,
+        14.576569
+      ],
+      "bbox_px": [
+        184,
+        86,
+        227,
+        104
+      ]
+    },
+    {
+      "id": "header_position",
+      "kind": "table_header",
+      "view": "spec",
+      "span_ids": [
+        2
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "column": "position"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "emitter": "declared_sheet_layout",
+      "cell_bbox_mm": [
+        32,
+        5,
+        40,
+        20
+      ],
+      "text_bbox_mm": [
+        33.343946,
+        12.176569,
+        38.657236,
+        14.576569
+      ],
+      "text_bbox_px": [
+        236,
+        86,
+        274,
+        104
+      ],
+      "printed_text_parts": [
+        "Поз."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        33.343946,
+        12.176569,
+        38.657236,
+        14.576569
+      ],
+      "bbox_px": [
+        236,
+        86,
+        274,
+        104
+      ]
+    },
+    {
+      "id": "header_designation",
+      "kind": "table_header",
+      "view": "spec",
+      "span_ids": [
+        3
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "column": "designation"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "emitter": "declared_sheet_layout",
+      "cell_bbox_mm": [
+        40,
+        5,
+        110,
+        20
+      ],
+      "text_bbox_mm": [
+        63.89765,
+        11.568757,
+        86.106399,
+        14.768757
+      ],
+      "text_bbox_px": [
+        452,
+        81,
+        611,
+        105
+      ],
+      "printed_text_parts": [
+        "Обозначение"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        63.89765,
+        11.568757,
+        86.106399,
+        14.768757
+      ],
+      "bbox_px": [
+        452,
+        81,
+        611,
+        105
+      ]
+    },
+    {
+      "id": "header_name",
+      "kind": "table_header",
+      "view": "spec",
+      "span_ids": [
+        4
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "column": "name"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "emitter": "declared_sheet_layout",
+      "cell_bbox_mm": [
+        110,
+        5,
+        173,
+        20
+      ],
+      "text_bbox_mm": [
+        129.0664,
+        11.568757,
+        153.934359,
+        14.768757
+      ],
+      "text_bbox_px": [
+        914,
+        81,
+        1091,
+        105
+      ],
+      "printed_text_parts": [
+        "Наименование"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        129.0664,
+        11.568757,
+        153.934359,
+        14.768757
+      ],
+      "bbox_px": [
+        914,
+        81,
+        1091,
+        105
+      ]
+    },
+    {
+      "id": "header_quantity",
+      "kind": "table_header",
+      "view": "spec",
+      "span_ids": [
+        5
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "column": "quantity"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "emitter": "declared_sheet_layout",
+      "cell_bbox_mm": [
+        173,
+        5,
+        183,
+        20
+      ],
+      "text_bbox_mm": [
+        174.353892,
+        11.568757,
+        181.646277,
+        14.768757
+      ],
+      "text_bbox_px": [
+        1235,
+        81,
+        1288,
+        105
+      ],
+      "printed_text_parts": [
+        "Кол."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        174.353892,
+        11.568757,
+        181.646277,
+        14.768757
+      ],
+      "bbox_px": [
+        1235,
+        81,
+        1288,
+        105
+      ]
+    },
+    {
+      "id": "header_remarks",
+      "kind": "table_header",
+      "view": "spec",
+      "span_ids": [
+        6
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "column": "remarks"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "emitter": "declared_sheet_layout",
+      "cell_bbox_mm": [
+        183,
+        5,
+        205,
+        20
+      ],
+      "text_bbox_mm": [
+        183.553912,
+        11.568757,
+        204.447448,
+        14.768757
+      ],
+      "text_bbox_px": [
+        1300,
+        81,
+        1449,
+        105
+      ],
+      "printed_text_parts": [
+        "Примечание"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        183.553912,
+        11.568757,
+        204.447448,
+        14.768757
+      ],
+      "bbox_px": [
+        1300,
+        81,
+        1449,
+        105
+      ]
+    },
+    {
+      "id": "section_7",
+      "kind": "table_section",
+      "view": "spec",
+      "span_ids": [
+        7
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "section": "Документация"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "emitter": "declared_sheet_layout",
+      "cell_bbox_mm": [
+        110,
+        28,
+        173,
+        36
+      ],
+      "text_bbox_mm": [
+        111.99999,
+        31.016792,
+        138.317903,
+        34.416792
+      ],
+      "text_bbox_px": [
+        793,
+        219,
+        981,
+        244
+      ],
+      "printed_text_parts": [
+        "Документация"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        111.99999,
+        31.016792,
+        138.317903,
+        34.416792
+      ],
+      "bbox_px": [
+        793,
+        219,
+        981,
+        244
+      ]
+    },
+    {
+      "id": "documentation_format",
+      "kind": "table_cell",
+      "view": "spec",
+      "span_ids": [
+        8
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "row": "documentation",
+        "column": "format",
+        "printed": "А2",
+        "linked_position": null
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "emitter": "declared_sheet_layout",
+      "cell_bbox_mm": [
+        20,
+        36,
+        26,
+        44
+      ],
+      "text_bbox_mm": [
+        21.151565,
+        39.472658,
+        24.848211,
+        42.272659
+      ],
+      "text_bbox_px": [
+        149,
+        279,
+        177,
+        300
+      ],
+      "printed_text_parts": [
+        "А2"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        21.151565,
+        39.472658,
+        24.848211,
+        42.272659
+      ],
+      "bbox_px": [
+        149,
+        279,
+        177,
+        300
+      ]
+    },
+    {
+      "id": "documentation_designation",
+      "kind": "table_cell",
+      "view": "spec",
+      "span_ids": [
+        9
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "row": "documentation",
+        "column": "designation",
+        "printed": "СПУРВ.0027 СБ",
+        "linked_position": null
+      },
+      "requirement_refs": [
+        "/assembly/drawing_designation"
+      ],
+      "geometry_ref": null,
+      "emitter": "declared_sheet_layout",
+      "cell_bbox_mm": [
+        40,
+        36,
+        110,
+        44
+      ],
+      "text_bbox_mm": [
+        41.999993,
+        39.092774,
+        68.10971,
+        42.392775
+      ],
+      "text_bbox_px": [
+        297,
+        277,
+        483,
+        301
+      ],
+      "printed_text_parts": [
+        "СПУРВ.0027 СБ"
+      ],
+      "source_values": {
+        "/assembly/drawing_designation": "СПУРВ.0027 СБ"
+      },
+      "bbox_mm": [
+        41.999993,
+        39.092774,
+        68.10971,
+        42.392775
+      ],
+      "bbox_px": [
+        297,
+        277,
+        483,
+        301
+      ]
+    },
+    {
+      "id": "documentation_name",
+      "kind": "table_cell",
+      "view": "spec",
+      "span_ids": [
+        10
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "row": "documentation",
+        "column": "name",
+        "printed": "Сборочный чертёж",
+        "linked_position": null
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "emitter": "declared_sheet_layout",
+      "cell_bbox_mm": [
+        110,
+        36,
+        173,
+        44
+      ],
+      "text_bbox_mm": [
+        111.99999,
+        39.092774,
+        145.385699,
+        42.392775
+      ],
+      "text_bbox_px": [
+        793,
+        277,
+        1031,
+        301
+      ],
+      "printed_text_parts": [
+        "Сборочный чертёж"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        111.99999,
+        39.092774,
+        145.385699,
+        42.392775
+      ],
+      "bbox_px": [
+        793,
+        277,
+        1031,
+        301
+      ]
+    },
+    {
+      "id": "section_11",
+      "kind": "table_section",
+      "view": "spec",
+      "span_ids": [
+        11
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "section": "Сборочные единицы"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "emitter": "declared_sheet_layout",
+      "cell_bbox_mm": [
+        110,
+        52,
+        173,
+        60
+      ],
+      "text_bbox_mm": [
+        111.99999,
+        55.016792,
+        148.966672,
+        58.416789
+      ],
+      "text_bbox_px": [
+        793,
+        389,
+        1056,
+        414
+      ],
+      "printed_text_parts": [
+        "Сборочные единицы"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        111.99999,
+        55.016792,
+        148.966672,
+        58.416789
+      ],
+      "bbox_px": [
+        793,
+        389,
+        1056,
+        414
+      ]
+    },
+    {
+      "id": "assembly_unit_position",
+      "kind": "table_cell",
+      "view": "spec",
+      "span_ids": [
+        12
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "row": "assembly_unit",
+        "column": "position",
+        "printed": "1",
+        "linked_position": 1
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "emitter": "declared_sheet_layout",
+      "cell_bbox_mm": [
+        32,
+        60,
+        40,
+        68
+      ],
+      "text_bbox_mm": [
+        34.950219,
+        63.092773,
+        37.049779,
+        66.392777
+      ],
+      "text_bbox_px": [
+        247,
+        447,
+        263,
+        471
+      ],
+      "printed_text_parts": [
+        "1"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        34.950219,
+        63.092773,
+        37.049779,
+        66.392777
+      ],
+      "bbox_px": [
+        247,
+        447,
+        263,
+        471
+      ]
+    },
+    {
+      "id": "assembly_unit_designation",
+      "kind": "table_cell",
+      "view": "spec",
+      "span_ids": [
+        13
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "row": "assembly_unit",
+        "column": "designation",
+        "printed": "СПУРВ.0027.01",
+        "linked_position": 1
+      },
+      "requirement_refs": [
+        "/assembly/blank_designation"
+      ],
+      "geometry_ref": null,
+      "emitter": "declared_sheet_layout",
+      "cell_bbox_mm": [
+        40,
+        60,
+        110,
+        68
+      ],
+      "text_bbox_mm": [
+        41.999993,
+        63.092773,
+        67.740751,
+        66.392777
+      ],
+      "text_bbox_px": [
+        297,
+        447,
+        481,
+        471
+      ],
+      "printed_text_parts": [
+        "СПУРВ.0027.01"
+      ],
+      "source_values": {
+        "/assembly/blank_designation": "СПУРВ.0027.01"
+      },
+      "bbox_mm": [
+        41.999993,
+        63.092773,
+        67.740751,
+        66.392777
+      ],
+      "bbox_px": [
+        297,
+        447,
+        481,
+        471
+      ]
+    },
+    {
+      "id": "assembly_unit_name",
+      "kind": "table_cell",
+      "view": "spec",
+      "span_ids": [
+        14
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "row": "assembly_unit",
+        "column": "name",
+        "printed": "Опора сварная",
+        "linked_position": 1
+      },
+      "requirement_refs": [
+        "/blank_name"
+      ],
+      "geometry_ref": null,
+      "emitter": "declared_sheet_layout",
+      "cell_bbox_mm": [
+        110,
+        60,
+        173,
+        68
+      ],
+      "text_bbox_mm": [
+        111.99999,
+        63.092773,
+        137.986033,
+        66.392777
+      ],
+      "text_bbox_px": [
+        793,
+        447,
+        978,
+        471
+      ],
+      "printed_text_parts": [
+        "Опора сварная"
+      ],
+      "source_values": {
+        "/blank_name": "Опора сварная"
+      },
+      "bbox_mm": [
+        111.99999,
+        63.092773,
+        137.986033,
+        66.392777
+      ],
+      "bbox_px": [
+        793,
+        447,
+        978,
+        471
+      ]
+    },
+    {
+      "id": "assembly_unit_quantity",
+      "kind": "table_cell",
+      "view": "spec",
+      "span_ids": [
+        15
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "row": "assembly_unit",
+        "column": "quantity",
+        "printed": "1",
+        "linked_position": 1
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "emitter": "declared_sheet_layout",
+      "cell_bbox_mm": [
+        173,
+        60,
+        183,
+        68
+      ],
+      "text_bbox_mm": [
+        176.950224,
+        63.092773,
+        179.049784,
+        66.392777
+      ],
+      "text_bbox_px": [
+        1253,
+        447,
+        1269,
+        471
+      ],
+      "printed_text_parts": [
+        "1"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        176.950224,
+        63.092773,
+        179.049784,
+        66.392777
+      ],
+      "bbox_px": [
+        1253,
+        447,
+        1269,
+        471
+      ]
+    },
+    {
+      "id": "text_016",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        16
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Изм."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        20.736342,
+        264.014569,
+        26.263236,
+        266.364555
+      ],
+      "text_bbox_px": [
+        146,
+        1870,
+        187,
+        1888
+      ],
+      "printed_text_parts": [
+        "Изм."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        20.736342,
+        264.014569,
+        26.263236,
+        266.364555
+      ],
+      "bbox_px": [
+        146,
+        1870,
+        187,
+        1888
+      ]
+    },
+    {
+      "id": "text_017",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        17
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Лист"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        29.02234,
+        264.014569,
+        34.978461,
+        266.364555
+      ],
+      "text_bbox_px": [
+        205,
+        1870,
+        248,
+        1888
+      ],
+      "printed_text_parts": [
+        "Лист"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        29.02234,
+        264.014569,
+        34.978461,
+        266.364555
+      ],
+      "bbox_px": [
+        205,
+        1870,
+        248,
+        1888
+      ]
+    },
+    {
+      "id": "text_018",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        18
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "№ докум."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        42.708195,
+        264.014569,
+        54.291039,
+        266.364555
+      ],
+      "text_bbox_px": [
+        302,
+        1870,
+        385,
+        1888
+      ],
+      "printed_text_parts": [
+        "№ докум."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        42.708195,
+        264.014569,
+        54.291039,
+        266.364555
+      ],
+      "bbox_px": [
+        302,
+        1870,
+        385,
+        1888
+      ]
+    },
+    {
+      "id": "text_019",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        19
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Подп."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        63.943443,
+        264.014569,
+        71.056591,
+        266.364555
+      ],
+      "text_bbox_px": [
+        453,
+        1870,
+        504,
+        1888
+      ],
+      "printed_text_parts": [
+        "Подп."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        63.943443,
+        264.014569,
+        71.056591,
+        266.364555
+      ],
+      "bbox_px": [
+        453,
+        1870,
+        504,
+        1888
+      ]
+    },
+    {
+      "id": "text_020",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        20
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Дата"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        76.957517,
+        264.014569,
+        83.043532,
+        266.364555
+      ],
+      "text_bbox_px": [
+        545,
+        1870,
+        589,
+        1888
+      ],
+      "printed_text_parts": [
+        "Дата"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        76.957517,
+        264.014569,
+        83.043532,
+        266.364555
+      ],
+      "bbox_px": [
+        545,
+        1870,
+        589,
+        1888
+      ]
+    },
+    {
+      "id": "text_021",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        21
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Разраб."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        23.784377,
+        268.876568,
+        33.218472,
+        271.276572
+      ],
+      "text_bbox_px": [
+        168,
+        1905,
+        236,
+        1923
+      ],
+      "printed_text_parts": [
+        "Разраб."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        23.784377,
+        268.876568,
+        33.218472,
+        271.276572
+      ],
+      "bbox_px": [
+        168,
+        1905,
+        236,
+        1923
+      ]
+    },
+    {
+      "id": "text_022",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        22
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Пров."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        25.013086,
+        273.876565,
+        31.987176,
+        276.276569
+      ],
+      "text_bbox_px": [
+        177,
+        1940,
+        227,
+        1958
+      ],
+      "printed_text_parts": [
+        "Пров."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        25.013086,
+        273.876565,
+        31.987176,
+        276.276569
+      ],
+      "bbox_px": [
+        177,
+        1940,
+        227,
+        1958
+      ]
+    },
+    {
+      "id": "text_023",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        23
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Т. контр."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        22.91836,
+        278.876561,
+        34.085247,
+        281.276565
+      ],
+      "text_bbox_px": [
+        162,
+        1976,
+        242,
+        1994
+      ],
+      "printed_text_parts": [
+        "Т. контр."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        22.91836,
+        278.876561,
+        34.085247,
+        281.276565
+      ],
+      "bbox_px": [
+        162,
+        1976,
+        242,
+        1994
+      ]
+    },
+    {
+      "id": "text_024",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        24
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Н. контр."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        22.749023,
+        283.876557,
+        34.25431,
+        286.276561
+      ],
+      "text_bbox_px": [
+        161,
+        2011,
+        243,
+        2029
+      ],
+      "printed_text_parts": [
+        "Н. контр."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        22.749023,
+        283.876557,
+        34.25431,
+        286.276561
+      ],
+      "bbox_px": [
+        161,
+        2011,
+        243,
+        2029
+      ]
+    },
+    {
+      "id": "text_025",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        25
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Утв."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        25.981053,
+        288.876553,
+        31.018345,
+        291.276558
+      ],
+      "text_bbox_px": [
+        184,
+        2047,
+        220,
+        2065
+      ],
+      "printed_text_parts": [
+        "Утв."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        25.981053,
+        288.876553,
+        31.018345,
+        291.276558
+      ],
+      "bbox_px": [
+        184,
+        2047,
+        220,
+        2065
+      ]
+    },
+    {
+      "id": "text_026",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        26
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Лит."
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        159.737321,
+        268.876568,
+        165.264223,
+        271.276572
+      ],
+      "text_bbox_px": [
+        1131,
+        1905,
+        1172,
+        1923
+      ],
+      "printed_text_parts": [
+        "Лит."
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        159.737321,
+        268.876568,
+        165.264223,
+        271.276572
+      ],
+      "bbox_px": [
+        1131,
+        1905,
+        1172,
+        1923
+      ]
+    },
+    {
+      "id": "text_027",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        27
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Лист"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        174.458979,
+        268.876568,
+        180.541833,
+        271.276572
+      ],
+      "text_bbox_px": [
+        1236,
+        1905,
+        1280,
+        1923
+      ],
+      "printed_text_parts": [
+        "Лист"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        174.458979,
+        268.876568,
+        180.541833,
+        271.276572
+      ],
+      "bbox_px": [
+        1236,
+        1905,
+        1280,
+        1923
+      ]
+    },
+    {
+      "id": "text_028",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        28
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Листов"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        190.51757,
+        268.876568,
+        199.484831,
+        271.276572
+      ],
+      "text_bbox_px": [
+        1350,
+        1905,
+        1414,
+        1923
+      ],
+      "printed_text_parts": [
+        "Листов"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        190.51757,
+        268.876568,
+        199.484831,
+        271.276572
+      ],
+      "bbox_px": [
+        1350,
+        1905,
+        1414,
+        1923
+      ]
+    },
+    {
+      "id": "text_029",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        29
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "1"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        176.482025,
+        273.068754,
+        178.517958,
+        276.268753
+      ],
+      "text_bbox_px": [
+        1250,
+        1935,
+        1266,
+        1958
+      ],
+      "printed_text_parts": [
+        "1"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        176.482025,
+        273.068754,
+        178.517958,
+        276.268753
+      ],
+      "bbox_px": [
+        1250,
+        1935,
+        1266,
+        1958
+      ]
+    },
+    {
+      "id": "text_030",
+      "kind": "ocr_text",
+      "view": "sheet",
+      "span_ids": [
+        30
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "1"
+      },
+      "requirement_refs": [],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        193.982022,
+        273.068754,
+        196.017966,
+        276.268753
+      ],
+      "text_bbox_px": [
+        1374,
+        1935,
+        1390,
+        1958
+      ],
+      "printed_text_parts": [
+        "1"
+      ],
+      "source_values": {},
+      "bbox_mm": [
+        193.982022,
+        273.068754,
+        196.017966,
+        276.268753
+      ],
+      "bbox_px": [
+        1374,
+        1935,
+        1390,
+        1958
+      ]
+    },
+    {
+      "id": "text_031",
+      "kind": "title_value",
+      "view": "sheet",
+      "span_ids": [
+        31
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "СПУРВ.0027",
+        "field": "designation"
+      },
+      "requirement_refs": [
+        "/designation"
+      ],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        130.713727,
+        258.505087,
+        159.280771,
+        263.105086
+      ],
+      "text_bbox_px": [
+        926,
+        1831,
+        1129,
+        1865
+      ],
+      "printed_text_parts": [
+        "СПУРВ.0027"
+      ],
+      "source_values": {
+        "/designation": "СПУРВ.0027"
+      },
+      "bbox_mm": [
+        130.713727,
+        258.505087,
+        159.280771,
+        263.105086
+      ],
+      "bbox_px": [
+        926,
+        1831,
+        1129,
+        1865
+      ]
+    },
+    {
+      "id": "text_032",
+      "kind": "title_value",
+      "view": "sheet",
+      "span_ids": [
+        32
+      ],
+      "arrow_ids": [],
+      "fields": {
+        "printed": "Опора расточенная",
+        "field": "name"
+      },
+      "requirement_refs": [
+        "/name"
+      ],
+      "geometry_ref": null,
+      "symbol_bbox_mm": null,
+      "emitter": "declared_sheet_layout",
+      "text_bbox_mm": [
+        101.391787,
+        278.264863,
+        138.617809,
+        281.864858
+      ],
+      "text_bbox_px": [
+        718,
+        1971,
+        983,
+        1998
+      ],
+      "printed_text_parts": [
+        "Опора расточенная"
+      ],
+      "source_values": {
+        "/name": "Опора расточенная"
+      },
+      "bbox_mm": [
+        101.391787,
+        278.264863,
+        138.617809,
+        281.864858
+      ],
+      "bbox_px": [
+        718,
+        1971,
+        983,
+        1998
+      ]
+    }
+  ],
+  "ocr_spans": [
+    {
+      "id": 0,
+      "text": "Ф-т",
+      "bbox_pt": [
+        59.059731,
+        34.516258,
+        71.336151,
+        41.319408
+      ],
+      "baseline_mm": [
+        20.834960492451984,
+        14.000006781684027
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 37,
+      "bbox_px": [
+        147,
+        86,
+        179,
+        104
+      ],
+      "bbox_mm": [
+        20.83496,
+        12.176569,
+        25.165809,
+        14.576569
+      ],
+      "crop_bbox_px": [
+        146,
+        85,
+        180,
+        105
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-000.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "a092e0b3ab6cc062ca9cc79c7f8b3e77849c095b2a6be79bf930be58f1aa826e"
+    },
+    {
+      "id": 1,
+      "text": "Зона",
+      "bbox_pt": [
+        73.634354,
+        34.516258,
+        90.776878,
+        41.319408
+      ],
+      "baseline_mm": [
+        25.976563644409175,
+        14.000006781684027
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 38,
+      "bbox_px": [
+        184,
+        86,
+        227,
+        104
+      ],
+      "bbox_mm": [
+        25.976564,
+        12.176569,
+        32.024065,
+        14.576569
+      ],
+      "crop_bbox_px": [
+        183,
+        85,
+        228,
+        105
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-001.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "662bc59321009f2819b29b11ff939fa43efa012e50743b644b8184e216ff9cbd"
+    },
+    {
+      "id": 2,
+      "text": "Поз.",
+      "bbox_pt": [
+        94.518272,
+        34.516258,
+        109.579567,
+        41.319408
+      ],
+      "baseline_mm": [
+        33.34394609663221,
+        14.000006781684027
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 39,
+      "bbox_px": [
+        236,
+        86,
+        274,
+        104
+      ],
+      "bbox_mm": [
+        33.343946,
+        12.176569,
+        38.657236,
+        14.576569
+      ],
+      "crop_bbox_px": [
+        235,
+        85,
+        275,
+        105
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-002.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "3fb165d26eef88ac56a5fb1e6e9757b8382e9ae182b42515eedc836a3167b0a2"
+    },
+    {
+      "id": 3,
+      "text": "Обозначение",
+      "bbox_pt": [
+        181.127197,
+        32.793327,
+        244.081131,
+        41.864193
+      ],
+      "baseline_mm": [
+        63.89765014648437,
+        14.000006781684027
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 40,
+      "bbox_px": [
+        452,
+        81,
+        611,
+        105
+      ],
+      "bbox_mm": [
+        63.89765,
+        11.568757,
+        86.106399,
+        14.768757
+      ],
+      "crop_bbox_px": [
+        451,
+        80,
+        612,
+        106
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-003.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "6b4722c0f0e304de71908c95fc6182590e25ab087e14080a32340972876b33fd"
+    },
+    {
+      "id": 4,
+      "text": "Наименование",
+      "bbox_pt": [
+        365.857513,
+        32.793327,
+        436.349365,
+        41.864193
+      ],
+      "baseline_mm": [
+        129.06640057033962,
+        14.000006781684027
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 41,
+      "bbox_px": [
+        914,
+        81,
+        1091,
+        105
+      ],
+      "bbox_mm": [
+        129.066401,
+        11.568757,
+        153.934359,
+        14.768757
+      ],
+      "crop_bbox_px": [
+        913,
+        80,
+        1092,
+        106
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-004.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "26837a0cdf69e767e882f61713a0661db197699b24db55ca18467871aea0131c"
+    },
+    {
+      "id": 5,
+      "text": "Кол.",
+      "bbox_pt": [
+        494.231506,
+        32.793327,
+        514.902832,
+        41.864193
+      ],
+      "baseline_mm": [
+        174.35389251708983,
+        14.000006781684027
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 42,
+      "bbox_px": [
+        1235,
+        81,
+        1288,
+        105
+      ],
+      "bbox_mm": [
+        174.353893,
+        11.568757,
+        181.646277,
+        14.768757
+      ],
+      "crop_bbox_px": [
+        1234,
+        80,
+        1289,
+        106
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-005.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "c294b8c920c538dae1b11156f285959b52a4842e713ef95ef31f074c01674aca"
+    },
+    {
+      "id": 6,
+      "text": "Примечание",
+      "bbox_pt": [
+        520.310303,
+        32.793327,
+        579.536072,
+        41.864193
+      ],
+      "baseline_mm": [
+        183.5539123535156,
+        14.000006781684027
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 43,
+      "bbox_px": [
+        1300,
+        81,
+        1449,
+        105
+      ],
+      "bbox_mm": [
+        183.553912,
+        11.568757,
+        204.447448,
+        14.768757
+      ],
+      "crop_bbox_px": [
+        1299,
+        80,
+        1450,
+        106
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-006.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "99583e8f06f4f9f0afdb629614290ffa76c6aba5e9bcc68e660b5db0e7fc97d8"
+    },
+    {
+      "id": 7,
+      "text": "Документация",
+      "bbox_pt": [
+        317.480286,
+        87.921616,
+        392.082245,
+        97.55941
+      ],
+      "baseline_mm": [
+        111.99998965793185,
+        33.59999474419487
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 44,
+      "bbox_px": [
+        793,
+        219,
+        981,
+        244
+      ],
+      "bbox_mm": [
+        111.99999,
+        31.016792,
+        138.317903,
+        34.416792
+      ],
+      "crop_bbox_px": [
+        792,
+        218,
+        982,
+        245
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-007.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "7abb7f3a26188c4cadac8855e3fc027dea505e5a6d0ebd60bea638f17c92c4b4"
+    },
+    {
+      "id": 8,
+      "text": "А2",
+      "bbox_pt": [
+        59.957191,
+        111.890999,
+        70.435875,
+        119.828011
+      ],
+      "baseline_mm": [
+        21.151564767625594,
+        41.600001695421
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 46,
+      "bbox_px": [
+        149,
+        279,
+        177,
+        300
+      ],
+      "bbox_mm": [
+        21.151565,
+        39.472658,
+        24.848211,
+        42.272659
+      ],
+      "crop_bbox_px": [
+        148,
+        278,
+        178,
+        301
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-008.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "9400a5fa46984511021182b087cae60906e5b573f0b0d41caf96760337c0469c"
+    },
+    {
+      "id": 9,
+      "text": "СПУРВ.0027 СБ",
+      "bbox_pt": [
+        119.055099,
+        110.814163,
+        193.066895,
+        120.168495
+      ],
+      "baseline_mm": [
+        41.99999343024359,
+        41.600001695421
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 47,
+      "bbox_px": [
+        297,
+        277,
+        483,
+        301
+      ],
+      "bbox_mm": [
+        41.999993,
+        39.092774,
+        68.10971,
+        42.392775
+      ],
+      "crop_bbox_px": [
+        296,
+        276,
+        484,
+        302
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-009.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "d52fca056166ea6eab9b71970484f64986c63c15a6b8321a0a7f9a31c49a6b8d"
+    },
+    {
+      "id": 10,
+      "text": "Сборочный чертёж",
+      "bbox_pt": [
+        317.480286,
+        110.814163,
+        412.116943,
+        120.168495
+      ],
+      "baseline_mm": [
+        111.99998965793185,
+        41.600001695421
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 48,
+      "bbox_px": [
+        793,
+        277,
+        1031,
+        301
+      ],
+      "bbox_mm": [
+        111.99999,
+        39.092774,
+        145.385699,
+        42.392775
+      ],
+      "crop_bbox_px": [
+        792,
+        276,
+        1032,
+        302
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-010.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "fa5fa4917e46522c45d747a3cb2d4789bf7b1ffa2734934897416e6b503673d1"
+    },
+    {
+      "id": 11,
+      "text": "Сборочные единицы",
+      "bbox_pt": [
+        317.480286,
+        155.95311,
+        422.267731,
+        165.590897
+      ],
+      "baseline_mm": [
+        111.99998965793185,
+        57.59999406602647
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 49,
+      "bbox_px": [
+        793,
+        389,
+        1056,
+        414
+      ],
+      "bbox_mm": [
+        111.99999,
+        55.016791,
+        148.966672,
+        58.416789
+      ],
+      "crop_bbox_px": [
+        792,
+        388,
+        1057,
+        415
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-011.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "4a0101610d3de6b6839b41851dc85c9aca5b770f56bc07f7a109783263d79ff0"
+    },
+    {
+      "id": 12,
+      "text": "1",
+      "bbox_pt": [
+        99.071487,
+        178.845657,
+        105.022995,
+        188.199997
+      ],
+      "baseline_mm": [
+        34.95021917555067,
+        65.6000010172526
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 51,
+      "bbox_px": [
+        247,
+        447,
+        263,
+        471
+      ],
+      "bbox_mm": [
+        34.950219,
+        63.092774,
+        37.049779,
+        66.392777
+      ],
+      "crop_bbox_px": [
+        246,
+        446,
+        264,
+        472
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-012.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "5d192f2e4406d1e7617bbb8667b5976f51b8532938bb4d057e15bad47f3a1373"
+    },
+    {
+      "id": 13,
+      "text": "СПУРВ.0027.01",
+      "bbox_pt": [
+        119.055099,
+        178.845657,
+        192.021027,
+        188.199997
+      ],
+      "baseline_mm": [
+        41.99999343024359,
+        65.6000010172526
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 52,
+      "bbox_px": [
+        297,
+        447,
+        481,
+        471
+      ],
+      "bbox_mm": [
+        41.999993,
+        63.092774,
+        67.740751,
+        66.392777
+      ],
+      "crop_bbox_px": [
+        296,
+        446,
+        482,
+        472
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-013.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "c5f49de33d4683af117e5a695fd0340b9b5b961c713c793012266d6f98e41765"
+    },
+    {
+      "id": 14,
+      "text": "Опора сварная",
+      "bbox_pt": [
+        317.480286,
+        178.845657,
+        391.14151,
+        188.199997
+      ],
+      "baseline_mm": [
+        111.99998965793185,
+        65.6000010172526
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 53,
+      "bbox_px": [
+        793,
+        447,
+        978,
+        471
+      ],
+      "bbox_mm": [
+        111.99999,
+        63.092774,
+        137.986033,
+        66.392777
+      ],
+      "crop_bbox_px": [
+        792,
+        446,
+        979,
+        472
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-014.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "3ec2814349e624ad978fb25e038826cab5ea0cd826b689fd7958f9f97ab29b1f"
+    },
+    {
+      "id": 15,
+      "text": "1",
+      "bbox_pt": [
+        501.591187,
+        178.845657,
+        507.542694,
+        188.199997
+      ],
+      "baseline_mm": [
+        176.9502241346571,
+        65.6000010172526
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 54,
+      "bbox_px": [
+        1253,
+        447,
+        1269,
+        471
+      ],
+      "bbox_mm": [
+        176.950224,
+        63.092774,
+        179.049784,
+        66.392777
+      ],
+      "crop_bbox_px": [
+        1252,
+        446,
+        1270,
+        472
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-015.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "25035db417073381c827f8386591693ba96adb5df22e353dc79213c49601ca35"
+    },
+    {
+      "id": 16,
+      "text": "Изм.",
+      "bbox_pt": [
+        58.780182,
+        748.387756,
+        74.446968,
+        755.049133
+      ],
+      "baseline_mm": [
+        20.736341942681204,
+        265.80001186794703
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 76,
+      "bbox_px": [
+        146,
+        1870,
+        187,
+        1888
+      ],
+      "bbox_mm": [
+        20.736342,
+        264.01457,
+        26.263236,
+        266.364555
+      ],
+      "crop_bbox_px": [
+        145,
+        1869,
+        188,
+        1889
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-016.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "b98ee5ccf57d44d49d2c30aa4b59058c7b34a974faf4ee2b7ca13acadc72f8ea"
+    },
+    {
+      "id": 17,
+      "text": "Лист",
+      "bbox_pt": [
+        82.268051,
+        748.387756,
+        99.151543,
+        755.049133
+      ],
+      "baseline_mm": [
+        29.02234026590983,
+        265.80001186794703
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 77,
+      "bbox_px": [
+        205,
+        1870,
+        248,
+        1888
+      ],
+      "bbox_mm": [
+        29.02234,
+        264.01457,
+        34.978461,
+        266.364555
+      ],
+      "crop_bbox_px": [
+        204,
+        1869,
+        249,
+        1889
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-017.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "d402cd1864cdaf544e60583600331ba5d033ccf4b7115bdf5330003a4514b17c"
+    },
+    {
+      "id": 18,
+      "text": "№ докум.",
+      "bbox_pt": [
+        121.062599,
+        748.387756,
+        153.895859,
+        755.049133
+      ],
+      "baseline_mm": [
+        42.70819471147325,
+        265.80001186794703
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 78,
+      "bbox_px": [
+        302,
+        1870,
+        385,
+        1888
+      ],
+      "bbox_mm": [
+        42.708195,
+        264.01457,
+        54.291039,
+        266.364555
+      ],
+      "crop_bbox_px": [
+        301,
+        1869,
+        386,
+        1889
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-018.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "5a44120df7f7eec15c177c4ce73909cdcfef9a5beb5535b23efcd324b5705fc5"
+    },
+    {
+      "id": 19,
+      "text": "Подп.",
+      "bbox_pt": [
+        181.257004,
+        748.387756,
+        201.420258,
+        755.049133
+      ],
+      "baseline_mm": [
+        63.943443001641164,
+        265.80001186794703
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 79,
+      "bbox_px": [
+        453,
+        1870,
+        504,
+        1888
+      ],
+      "bbox_mm": [
+        63.943443,
+        264.01457,
+        71.056591,
+        266.364555
+      ],
+      "crop_bbox_px": [
+        452,
+        1869,
+        505,
+        1889
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-019.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "cb8ea40156cc935b9cce6d3622047c41cec394ced97e7e693bfa01ceabb0bff1"
+    },
+    {
+      "id": 20,
+      "text": "Дата",
+      "bbox_pt": [
+        218.147293,
+        748.387756,
+        235.398987,
+        755.049133
+      ],
+      "baseline_mm": [
+        76.95751728481716,
+        265.80001186794703
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 80,
+      "bbox_px": [
+        545,
+        1870,
+        589,
+        1888
+      ],
+      "bbox_mm": [
+        76.957517,
+        264.01457,
+        83.043531,
+        266.364555
+      ],
+      "crop_bbox_px": [
+        544,
+        1869,
+        590,
+        1889
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-020.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "21fcf0a5e1e1c51af5f1d75649b2a4d7145eeb8518b83f7515115da933706f04"
+    },
+    {
+      "id": 21,
+      "text": "Разраб.",
+      "bbox_pt": [
+        67.42028,
+        762.1698,
+        94.162598,
+        768.972961
+      ],
+      "baseline_mm": [
+        23.784376716613767,
+        270.70001424153645
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 81,
+      "bbox_px": [
+        168,
+        1905,
+        236,
+        1923
+      ],
+      "bbox_mm": [
+        23.784377,
+        268.876568,
+        33.218472,
+        271.276573
+      ],
+      "crop_bbox_px": [
+        167,
+        1904,
+        237,
+        1924
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-021.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "11537e826f0e9d9431ae63d085ee81109e1e4393e277e351c159cbef827c2b42"
+    },
+    {
+      "id": 22,
+      "text": "Пров.",
+      "bbox_pt": [
+        70.903236,
+        776.343018,
+        90.67231,
+        783.146179
+      ],
+      "baseline_mm": [
+        25.013086170620387,
+        275.70001051161023
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 82,
+      "bbox_px": [
+        177,
+        1940,
+        227,
+        1958
+      ],
+      "bbox_mm": [
+        25.013086,
+        273.876565,
+        31.987176,
+        276.276569
+      ],
+      "crop_bbox_px": [
+        176,
+        1939,
+        228,
+        1959
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-022.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "b63d766a073f2ec81c188b725c3aa69757efb5e45c014de334ab7f20754d3930"
+    },
+    {
+      "id": 23,
+      "text": "Т. контр.",
+      "bbox_pt": [
+        64.965431,
+        790.516235,
+        96.619598,
+        797.319397
+      ],
+      "baseline_mm": [
+        22.91836045583089,
+        280.700006781684
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 83,
+      "bbox_px": [
+        162,
+        1976,
+        242,
+        1994
+      ],
+      "bbox_mm": [
+        22.91836,
+        278.876561,
+        34.085247,
+        281.276565
+      ],
+      "crop_bbox_px": [
+        161,
+        1975,
+        243,
+        1995
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-023.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "29e899e1fa56514f4083a19ca0436b9fcad54d7ce882212918c71a3cfd91f7a8"
+    },
+    {
+      "id": 24,
+      "text": "Н. контр.",
+      "bbox_pt": [
+        64.48542,
+        804.689453,
+        97.098831,
+        811.492615
+      ],
+      "baseline_mm": [
+        22.749023246765134,
+        285.7000030517578
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 84,
+      "bbox_px": [
+        161,
+        2011,
+        243,
+        2029
+      ],
+      "bbox_mm": [
+        22.749023,
+        283.876557,
+        34.25431,
+        286.276561
+      ],
+      "crop_bbox_px": [
+        160,
+        2010,
+        244,
+        2030
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-024.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "6c479435302d2f7cb391d1eb343da26eb3caee7a7db7258e9cbab4e4b698a66a"
+    },
+    {
+      "id": 25,
+      "text": "Утв.",
+      "bbox_pt": [
+        73.647079,
+        818.862671,
+        87.926018,
+        825.665833
+      ],
+      "baseline_mm": [
+        25.981053034464516,
+        290.69999932183157
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 85,
+      "bbox_px": [
+        184,
+        2047,
+        220,
+        2065
+      ],
+      "bbox_mm": [
+        25.981053,
+        288.876553,
+        31.018345,
+        291.276558
+      ],
+      "crop_bbox_px": [
+        183,
+        2046,
+        221,
+        2066
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-025.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "ea8ba2da220696afb98aa9681f67252fdf77b1a4f465c2f4e53f42c47d23c352"
+    },
+    {
+      "id": 26,
+      "text": "Лит.",
+      "bbox_pt": [
+        452.798706,
+        762.1698,
+        468.465515,
+        768.972961
+      ],
+      "baseline_mm": [
+        159.73732130262584,
+        270.70001424153645
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 86,
+      "bbox_px": [
+        1131,
+        1905,
+        1172,
+        1923
+      ],
+      "bbox_mm": [
+        159.737321,
+        268.876568,
+        165.264223,
+        271.276573
+      ],
+      "crop_bbox_px": [
+        1130,
+        1904,
+        1173,
+        1924
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-026.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "64b47e3b8f0bf451185acf7e140a91035ddb1b34846128fa722c60c62a455ed6"
+    },
+    {
+      "id": 27,
+      "text": "Лист",
+      "bbox_pt": [
+        494.529388,
+        762.1698,
+        511.772125,
+        768.972961
+      ],
+      "baseline_mm": [
+        174.4589786953396,
+        270.70001424153645
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 87,
+      "bbox_px": [
+        1236,
+        1905,
+        1280,
+        1923
+      ],
+      "bbox_mm": [
+        174.458979,
+        268.876568,
+        180.541833,
+        271.276573
+      ],
+      "crop_bbox_px": [
+        1235,
+        1904,
+        1281,
+        1924
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-027.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "8c8538424b5a1cde951e5eed2dbf9bcedcabf1025e13412cb36e493dac997ce3"
+    },
+    {
+      "id": 28,
+      "text": "Листов",
+      "bbox_pt": [
+        540.049805,
+        762.1698,
+        565.468811,
+        768.972961
+      ],
+      "baseline_mm": [
+        190.51756998697914,
+        270.70001424153645
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 88,
+      "bbox_px": [
+        1350,
+        1905,
+        1414,
+        1923
+      ],
+      "bbox_mm": [
+        190.51757,
+        268.876568,
+        199.484831,
+        271.276573
+      ],
+      "crop_bbox_px": [
+        1349,
+        1904,
+        1415,
+        1924
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-028.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "21162828d418219d7365c0d50752e93478dc907bbf6437665cf4e4b25ded5072"
+    },
+    {
+      "id": 29,
+      "text": "1",
+      "bbox_pt": [
+        500.264008,
+        774.053162,
+        506.035156,
+        783.124023
+      ],
+      "baseline_mm": [
+        176.4820248921712,
+        275.5000011867947
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 89,
+      "bbox_px": [
+        1250,
+        1935,
+        1266,
+        1958
+      ],
+      "bbox_mm": [
+        176.482025,
+        273.068754,
+        178.517958,
+        276.268753
+      ],
+      "crop_bbox_px": [
+        1249,
+        1934,
+        1267,
+        1959
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-029.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "e48ef6375d5f8188f9efdb9bb1f92333e6b177a8307aeebc92473c0d86e86686"
+    },
+    {
+      "id": 30,
+      "text": "1",
+      "bbox_pt": [
+        549.8703,
+        774.053162,
+        555.641479,
+        783.124023
+      ],
+      "baseline_mm": [
+        193.98202260335285,
+        275.5000011867947
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 90,
+      "bbox_px": [
+        1374,
+        1935,
+        1390,
+        1958
+      ],
+      "bbox_mm": [
+        193.982023,
+        273.068754,
+        196.017966,
+        276.268753
+      ],
+      "crop_bbox_px": [
+        1373,
+        1934,
+        1391,
+        1959
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-030.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "e48ef6375d5f8188f9efdb9bb1f92333e6b177a8307aeebc92473c0d86e86686"
+    },
+    {
+      "id": 31,
+      "text": "СПУРВ.0027",
+      "bbox_pt": [
+        370.5271,
+        732.770325,
+        451.504547,
+        745.809692
+      ],
+      "baseline_mm": [
+        130.7137268066406,
+        262.0000069512261
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 91,
+      "bbox_px": [
+        926,
+        1831,
+        1129,
+        1865
+      ],
+      "bbox_mm": [
+        130.713727,
+        258.505087,
+        159.280771,
+        263.105086
+      ],
+      "crop_bbox_px": [
+        925,
+        1830,
+        1130,
+        1866
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-031.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "700e98381559463a53269c314f6faf04555dc7c210082aee2702bf7d540e0952"
+    },
+    {
+      "id": 32,
+      "text": "Опора расточенная",
+      "bbox_pt": [
+        287.40979,
+        788.782288,
+        392.932373,
+        798.987
+      ],
+      "baseline_mm": [
+        101.39178704155815,
+        281.0000100029839
+      ],
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "font": "DejaVuSans",
+      "group": null,
+      "seqno": 92,
+      "bbox_px": [
+        718,
+        1971,
+        983,
+        1998
+      ],
+      "bbox_mm": [
+        101.391787,
+        278.264863,
+        138.617809,
+        281.864858
+      ],
+      "crop_bbox_px": [
+        717,
+        1970,
+        984,
+        1999
+      ],
+      "ocr_eligible": true,
+      "overlapping_text_spans": [],
+      "crop": "ocr/text-032.png",
+      "crop_rotation_deg": 0,
+      "crop_sha256": "406aed5d38b9317524a53ecb5718503840beb98fc81f6224aa0a827d53fc2b2e"
+    }
+  ],
+  "arrow_tips": [],
+  "counts": {
+    "objects": 33,
+    "ocr_spans": 33,
+    "ocr_eligible": 33,
+    "ocr_overlapping": 0,
+    "structured_ocr_groups": 0,
+    "arrows": 0,
+    "yolo_rows": 33
+  }
+}

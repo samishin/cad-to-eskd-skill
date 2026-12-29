@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0403",
+  "revision": "01",
+  "name": "Втулка учебная с перекрывающимися глухими участками",
+  "profile": "civil_educational_flanged_bushing_two_unequal_offset_parallel_opposite_open_blind_bores_partial_overlap_z_distinct_crescent_floors_independent_bottom_blind",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "authorial_educational_geometry_confirmed_for_verification",
+    "scope": "Учебный авторский гражданский номинал, не выпуск КД."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "load": null,
+    "strength": null,
+    "balance": null,
+    "process": null,
+    "joining_method": null
+  },
+  "geometry": {
+    "outer_cylinders_z_r": [
+      [
+        0,
+        8,
+        38
+      ],
+      [
+        8,
+        40,
+        32
+      ]
+    ],
+    "A_lower_axial_bore": {
+      "center_xy": [
+        -6,
+        0
+      ],
+      "radius": 9,
+      "z_open_floor": [
+        0,
+        28
+      ],
+      "end_floor_area": "pi*81 - overlap lens area; remaining floor only, not a full disk"
+    },
+    "B_upper_axial_bore": {
+      "center_xy": [
+        7,
+        0
+      ],
+      "radius": 8,
+      "z_floor_open": [
+        14,
+        40
+      ],
+      "end_floor_area": "pi*64 - overlap lens area; remaining floor only, not a full disk"
+    },
+    "A_B_geometric_overlap": {
+      "axis_parallel": "Z",
+      "center_distance": 13,
+      "axial_overlap": [
+        14,
+        28
+      ],
+      "section": "union of two unequal true circular disks, noncircular connected region; no independent third drilled connecting window, no assertion of flow, pressure, operability"
+    },
+    "H_independent_lower_blind_bore": {
+      "center_xy": [
+        16,
+        -15
+      ],
+      "radius": 3,
+      "z_open_floor": [
+        0,
+        4
+      ]
+    },
+    "explicit_nominal_only": true
+  },
+  "views": {
+    "A1": "2:1 if physical proof. Actual front side, both end views: different mouth circles A and B, not two through-holes. Full A-A y0 through both axes/partial floors, full Б-Б y=-15 through independent H. Three true horizontal stations Z10 (only A), Z20 (overlap region), Z34 (only B), distinguish real visible behind: actual full cut where required; preserve exact partial circular arcs and distinct axes, do not draw fictitious full circles where removed. Actual addresses X−6/X7, centers and Ø18/16 with lower/upper depth28/26, z14/z28 transitions, actual partial floor faces; H Ø6 depth4 at (16,-15). Outer Ø76/64 and Z8/40. Independent station area and clipped cylinder arc extents; all dimension/centerline/section-arrow physical."
+  },
+  "independent_negative_plan": [
+    "mirror_A_B_centers_x (same volume)",
+    "reverse_A_B_openings (same volume)",
+    "shift_A_B_y_together (same volume)",
+    "rotate_A_B_90 (same volume)",
+    "mirror_H_y (same volume)",
+    "A_B_different_separation",
+    "no_actual_overlap",
+    "A_depth_wrong",
+    "B_depth_wrong",
+    "A_full_through",
+    "B_full_through",
+    "swap_A_B_radii_without_depth",
+    "remove_H",
+    "H_wrong_floor",
+    "H_communicates_wrong",
+    "wrong physical partial floor",
+    "wrong actual view or false circles",
+    "wrong centerline address",
+    "wrong scale/arrow",
+    "mask actual line",
+    "unsupported inferred engineering requirement"
+  ]
+}

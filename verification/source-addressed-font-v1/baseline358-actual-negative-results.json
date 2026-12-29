@@ -1,0 +1,25 @@
+{
+  "scope": "three actual in-memory original-PDF masks; no changed PDF persisted, private physical tests only",
+  "original_pdf_sha256": "de99b753acc221d74651767b5239a1cf49bfa7d40e1c134440df4e78468a7828",
+  "results": [
+    {
+      "id": "actual_arrow_mask",
+      "mutant_pdf_sha256": "c2983b02439f037efe4f8a38cae788f8770cd76dd7f118eaca771a77cf964230",
+      "private_physical_reason": "actual physical line ink hidden",
+      "public_exact_sha_rejected": true
+    },
+    {
+      "id": "actual_dimension_line_mask",
+      "mutant_pdf_sha256": "86f16628e4d55fcd644f799ae56212fc925c808be9ef01d373e633a80e053ed5",
+      "private_physical_reason": "actual physical line ink hidden",
+      "public_exact_sha_rejected": true
+    },
+    {
+      "id": "actual_caption_mask",
+      "mutant_pdf_sha256": "ef78af9fc04c99be26d0bd564970523d3ac8403424048ab17ff5404b0c4db3ef",
+      "private_physical_reason": "unsupported content operator; no selected result",
+      "public_exact_sha_rejected": true
+    }
+  ],
+  "manufacturing_release_allowed": false
+}

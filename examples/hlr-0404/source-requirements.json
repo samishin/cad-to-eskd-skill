@@ -1,0 +1,516 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0404",
+  "revision": "01",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "name": "Переходник фланцевый учебный с тремя секторными перемычками",
+  "profile": "civil_display_integral_two_annular_end_flanges_three_disjoint_unequal_sector_webs_midspan_independent_end_hole_groups",
+  "status": "SOURCE_ONLY_NO_CAD_NO_PDF",
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "scope": "Авторское номинальное учебное задание, некритический гражданский выставочный образец. Не копия изделия, не действующее крепление, не предназначено для нагрузок, движения, передачи момента, давления или эксплуатации."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "density": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "fits": null,
+    "thread": null,
+    "thread_standard": null,
+    "heat_treatment": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_performance": null,
+    "kinematics": null,
+    "loads": null,
+    "edge_finish": null,
+    "manufacturing_approval": null
+  },
+  "units": "mm",
+  "geometry": {
+    "axis": "Z, origin center lower face, X positive through upper hole at (25,0), angles CCW in top view",
+    "lower_flange": {
+      "outer_radius": 34,
+      "inner_radius": 14,
+      "z": [
+        0,
+        6
+      ]
+    },
+    "upper_flange": {
+      "outer_radius": 30,
+      "inner_radius": 14,
+      "z": [
+        20,
+        26
+      ]
+    },
+    "intermediate_webs": [
+      {
+        "id": 1,
+        "radius_inner": 14,
+        "radius_outer": 22,
+        "angle_deg": [
+          -25,
+          25
+        ],
+        "z": [
+          6,
+          20
+        ]
+      },
+      {
+        "id": 2,
+        "radius_inner": 14,
+        "radius_outer": 22,
+        "angle_deg": [
+          95,
+          150
+        ],
+        "z": [
+          6,
+          20
+        ]
+      },
+      {
+        "id": 3,
+        "radius_inner": 14,
+        "radius_outer": 22,
+        "angle_deg": [
+          215,
+          285
+        ],
+        "z": [
+          6,
+          20
+        ]
+      }
+    ],
+    "lower_through_holes": [
+      {
+        "xy": [
+          -27,
+          0
+        ],
+        "radius": 3,
+        "z": [
+          0,
+          6
+        ]
+      },
+      {
+        "xy": [
+          0,
+          25
+        ],
+        "radius": 2.5,
+        "z": [
+          0,
+          6
+        ]
+      }
+    ],
+    "upper_through_holes": [
+      {
+        "xy": [
+          25,
+          0
+        ],
+        "radius": 2,
+        "z": [
+          20,
+          26
+        ]
+      },
+      {
+        "xy": [
+          0,
+          -25
+        ],
+        "radius": 2.5,
+        "z": [
+          20,
+          26
+        ]
+      }
+    ],
+    "thread": null
+  },
+  "independent_analytic_witness": {
+    "lower_material_area_mm2": 2968.0196594789572,
+    "upper_material_area_mm2": 2179.479903427919,
+    "mid_web_areas_mm2": [
+      125.66370614359172,
+      138.2300767579509,
+      175.92918860102841
+    ],
+    "mid_material_area_mm2": 439.822971502571,
+    "net_mm3": 37042.51897847725,
+    "web_angles_deg": [
+      50,
+      55,
+      70
+    ],
+    "open_window_angles_deg": [
+      70,
+      65,
+      50
+    ],
+    "single_integral_solid": true,
+    "midspan_disjoint_material_components": 3,
+    "each_web_common_interface_area_mm2": [
+      125.66370614359172,
+      138.2300767579509,
+      175.92918860102841
+    ],
+    "central_void": "opens at each terminal face and radially through all three intermediate angular windows; no isolated sealed cavity",
+    "flange_peripheral_holes": "individual through holes only in respective flange; all radial inner clearances beyond r22, physically distinct from central hole",
+    "diametral_sections_mm2": {
+      "theta0": 484.0,
+      "theta60": 544,
+      "theta90": 484.0,
+      "theta120": 544
+    },
+    "material_void_probes": [
+      {
+        "xyz": [
+          18.0,
+          0.0,
+          3
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          18.0,
+          0.0,
+          13
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          18.0,
+          0.0,
+          23
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          9.000000000000002,
+          15.588457268119894,
+          3
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          9.000000000000002,
+          15.588457268119894,
+          13
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          9.000000000000002,
+          15.588457268119894,
+          23
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          -8.999999999999996,
+          15.588457268119896,
+          3
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          -8.999999999999996,
+          15.588457268119896,
+          13
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          -8.999999999999996,
+          15.588457268119896,
+          23
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          -18.0,
+          2.204364238465236e-15,
+          3
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          -18.0,
+          2.204364238465236e-15,
+          13
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          -18.0,
+          2.204364238465236e-15,
+          23
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          -9.000000000000007,
+          -15.58845726811989,
+          3
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          -9.000000000000007,
+          -15.58845726811989,
+          13
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          -9.000000000000007,
+          -15.58845726811989,
+          23
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          11.570176974357707,
+          -13.788799976141606,
+          3
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          11.570176974357707,
+          -13.788799976141606,
+          13
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          11.570176974357707,
+          -13.788799976141606,
+          23
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          0,
+          0,
+          13
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          0,
+          0,
+          3
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          0,
+          0,
+          23
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          -27,
+          0,
+          3
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          -27,
+          0,
+          23
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          25,
+          0,
+          23
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          25,
+          0,
+          3
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          0,
+          25,
+          3
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          0,
+          -25,
+          23
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          24.0,
+          0.0,
+          13
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          -10.949999999999994,
+          18.965956342879206,
+          13
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          -11.049999999999995,
+          19.139161423636097,
+          13
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          -6.9499999999999975,
+          12.0377531126037,
+          13
+        ],
+        "solid": false
+      }
+    ]
+  },
+  "registry_distinction": {
+    "closest": [
+      "0233 cup with two local windows at different levels",
+      "0257 bell housing with central flange and conical envelope",
+      "0270 annular spool with independent radial bosses",
+      "0291 annular ring with two sector pads on one face",
+      "0240 three sector end lands different heights",
+      "0342 planar flange with two ribs and separate windows",
+      "0395 two integral end flanges joined by full cylindrical waist",
+      "0400 thin annular shim with shifted sector gap",
+      "0403 opposite round partial pockets communication"
+    ],
+    "distinct": "two complete unequal annular terminal flanges joined ONLY by three separate unequal cylindrical sector webs in one middle span. All three openings connect radially into the central axial open space; actual midspan material has three independent regions but full part one solid. No continuous central waist, no separate plates assembly, no blind cup or sector end lands. Two independent opposing peripheral through-hole groups. No pipe/pressure/load/retaining or standard flange claim.",
+    "closest_raw": {
+      "0233": {
+        "path": "hlr-0233/requirements.json",
+        "sha256": "016f21882508a90e2b5b9bf398731e757ede7fa354a2882c9423f5c1afb923d7"
+      },
+      "0257": {
+        "path": "hlr-0257/requirements.json",
+        "sha256": "7075df7b2daad5bc84742a0661e6a59405d4410b3b19df330e29ee9cf74d393f"
+      },
+      "0270": {
+        "path": "hlr-0270/requirements.json",
+        "sha256": "ebdf0754f9554534cb6d7d99d6937da3a00f81141f3de4ff2d60e2bc15ca12e0"
+      },
+      "0291": {
+        "path": "hlr-0291/requirements.json",
+        "sha256": "0d0c8e3c2a58513d6ab61e319c37fbbf303dd0d250d4cfa96c07351fbb2f4bb4"
+      },
+      "0240": {
+        "path": "hlr-0240/requirements.json",
+        "sha256": "6171250db1d82060ddb8c3620c0b485195d5418b88c9280c4991066253fa5dc8"
+      },
+      "0342": {
+        "path": "hlr-0342/requirements.json",
+        "sha256": "b20ec9480b7e6c4caf50368ea4eb771fec35564f7e8987c9f700eb8982505c04"
+      }
+    }
+  },
+  "draw_plan": {
+    "sheet": "A1/A2 choose after actual layout",
+    "views": [
+      "top/bottom actual end holes and flange/central bore outlines, lower/upper outer diameters distinct; visible rear contours only if actual",
+      "two orthogonal principal/side views show real radial windows through web span"
+    ],
+    "sections": [
+      "A–A theta0 along lower and upper X-hole axes, one actual web on + side; B–B theta60 crosses window + side and web opposite; C–C theta120 through upper/lower nominal sector web independent axis, check actual peripheral chord if any",
+      "G–G full horizontal cut z13: three physically separated web regions; preserve actually visible remaining flange behind, hatch ONLY material in cut; may not replace by simplistic graph or hatch entire annulus",
+      "additional D–D theta90 (x0) through both actual peripheral Y holes, one intermediate web opposite side"
+    ],
+    "nominal_dimensions": [
+      "Ø68 lower, Ø60 upper, Ø28 open central, outer web Ø44 on actual radial arc (author nominal), Z6/Z20/Z26, exact angular start/end for each web, table address and signed phase",
+      "two lower and two upper holes actual coordinate table diameter and through in respective rim; independent axes, no asserted bolt circle or standard",
+      "physical angular/centerline/sight marks and separate hatch regions; actual geometry and source review before exact replay"
+    ],
+    "notes": [
+      "ГОСТ 2.305-2008 §7.10 prior validated if separated material regions use full cut, show behind material unhatched only where actually visible",
+      "No pressure/connection/load/fastening function. Unknown requirements are not filled."
+    ]
+  },
+  "negative_plans": [
+    "rotate all intermediate webs +10° keeping end flanges fixed (equal volume)",
+    "swap width 50° and55° at fixed centers (equal total area but different addresses)",
+    "mirror angular web positions (equal volume)",
+    "merge two adjacent middle sectors with same total area into one wider sector (equal volume, wrong component count)",
+    "fill middle into continuous annular waist",
+    "omit one web, preserve flange gross dimensions",
+    "move middle web outer radius or inner radius",
+    "change axial flange thickness/step",
+    "swap lower hole radii preserving same material volume",
+    "mirror one upper hole through Y-axis (equal volume)",
+    "upper hole becomes blind before opposite rim face",
+    "peripheral hole intersects web by shifting radial center",
+    "fake hatch in one of open middle windows / wrong full cut behind geometry",
+    "wrong angular or hole table address; wrong cut arrow/scale",
+    "masked diameter/phase or physical leader collision; invented thread/fit/Ra/pressure/release"
+  ],
+  "standard_basis": {
+    "ГОСТ 2.305-2008": "Виды, разрезы и сечения; п.6.5 2–3мм от наружного конца штриха. Проверено в прежних исходниках проекта.",
+    "ГОСТ 2.303-68": "Таблица 1: разомкнутая линия 8–20мм; прежний проверенный источник.",
+    "ГОСТ 2.307-2011": "Адресность размеров и независимые номиналы, §5.31 отсутствие пересечения поля размерного числа; прежний проверенный источник.",
+    "ГОСТ Р 2.104-2023": "Форма 1, графы 19–26, не выдумывать данные.",
+    "scope": "Новые первоисточники не проверялись в данном source-only цикле; повторно проверять применимое издание перед фактическим оформлением."
+  }
+}

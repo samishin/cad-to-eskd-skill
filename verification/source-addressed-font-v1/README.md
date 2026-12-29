@@ -1,0 +1,3 @@
+# Historical baseline358 evidence and fixed independent role authority
+
+Only exact 20 authorial educational registered leaf PDFs 0374–0393. Authority files, pin map and independent prior proof byte-exact from independently reviewed v1 package. `baseline358-*.json` are historical actual outputs, not live release status; never use to promote generic UNKNOWNs. Run separate CLI `scripts/pdf_source_addressed_font.py --root .` and reference `references/source-addressed-font-diagnostic.md`. No source role inferred from numeric regex or font size alone; unclassified singles retain UNKNOWN. No manufacturing release or complete normative review.

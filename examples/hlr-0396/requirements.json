@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0396",
+  "revision": "01",
+  "name": "Образец учебный с наклонными переходами шеек",
+  "profile": "civil_educational_stepped_offset_round_shaft_two_distinct_oblique_ruled_radius_transitions_planar_seat_normal_blind_and_axial_blind",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "authorial_educational_geometry_confirmed_for_verification",
+    "scope": "Учебный авторский гражданский номинал, не выпуск КД."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "load": null,
+    "strength": null,
+    "balance": null,
+    "process": null,
+    "joining_method": null
+  },
+  "geometry": {
+    "outer_z_xy_radius_stations": [
+      [
+        0,
+        4,
+        -2,
+        9
+      ],
+      [
+        12,
+        4,
+        -2,
+        9
+      ],
+      [
+        20,
+        0,
+        0,
+        16
+      ],
+      [
+        50,
+        0,
+        0,
+        16
+      ],
+      [
+        59,
+        -3,
+        4,
+        10
+      ],
+      [
+        76,
+        -3,
+        4,
+        10
+      ]
+    ],
+    "interpolation": "piecewise linear cx,cy,r between listed parallel XY circles; all generatrices same azimuth; no smooth interpolation, no faceting, no claim of coaxial cone or tangent blend",
+    "lower_end_axial_blind_bore": {
+      "center_xy": [
+        4,
+        -2
+      ],
+      "radius": 3,
+      "z_open_floor": [
+        0,
+        6
+      ]
+    },
+    "central_planar_seat": {
+      "x_plane": 13,
+      "z_range": [
+        28,
+        40
+      ],
+      "remove_x_above_plane": true
+    },
+    "normal_blind_round_on_seat": {
+      "axis": "X",
+      "center_yz": [
+        0,
+        34
+      ],
+      "radius": 2,
+      "x_floor_open": [
+        9,
+        13
+      ]
+    },
+    "explicit_nominal_only": true
+  },
+  "views": {
+    "A1": "1:1 or 2:1 if actual physical proof. Two orthogonal longitudinal projections (+X,−Y) showing the skew centers, both end views. Explicit true full longitudinal cut y=-2 through lower end hole, separate y=0 full cut through seat hole. Transverse true sections Z16 and Z54.5 through the oblique transitions; show them as full cuts if separated areas/visible behind require. Coordinate table Z,Xc,Yc,Ø per station; explicitly linear interpolation of circles with constant azimuth, independent addressed features and seat width/depth via x plane and Z bounds. No false rotational symmetry. True cut arrows 8–20mm, offset2–3mm; exact physical scale, check all ink."
+  },
+  "independent_negative_plan": [
+    "mirror_y_centers (same volume)",
+    "shift_lower_bore (same volume)",
+    "shift_side_bore_z (same volume)",
+    "shift_seat_and_side_bore (same volume)",
+    "wrong_upper_center",
+    "wrong_lower_transition_end",
+    "nonlinear_center_path with same endpoints",
+    "wrong_radii",
+    "wrong_station_z",
+    "wrong_side_bore_depth",
+    "through_instead_of_blind",
+    "wrong_flat_x",
+    "seat omitted",
+    "wrong relative center on same-volume PDF",
+    "wrong section/arrow direction",
+    "wrong physical scale",
+    "mask dimension or contour",
+    "invented tolerance/roughness/material"
+  ]
+}

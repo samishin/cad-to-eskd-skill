@@ -1,0 +1,97 @@
+{
+  "registry_sha256": "31db5d4c500266522ddc94f5ec100a6a1ec1d6d1a8533e5d3e1cf258be28d89b",
+  "registry_count": 358,
+  "adjacent_current_source_plans": [
+    {
+      "designation": "СПУРВ.0394",
+      "profile": "civil_display_fastener_hex_head_integral_round_stem_distal_through_split_connects_larger_transverse_closed_root_cylinder_independent_eccentric_head_blind",
+      "sha256": "f26a5cb6c2ff35078b25cb2ececee7ec472f1cceaaed654f1eec20f3f5afd615",
+      "source_path": "../source0394-0395/SPURV-0394-source.json"
+    },
+    {
+      "designation": "СПУРВ.0395",
+      "profile": "civil_display_double_integral_flange_adapter_offset_upper_axis_oblique_end_face_central_straight_bore_and_two_disjoint_opposed_face_hole_groups",
+      "sha256": "71ca57c58c8ad6d808f658a5e6689b3455e223c5d5b2a2d2ecd025fc654f28a6",
+      "source_path": "../source0394-0395/SPURV-0395-source.json"
+    },
+    {
+      "designation": "СПУРВ.0396",
+      "profile": "civil_educational_stepped_offset_round_shaft_two_distinct_oblique_ruled_radius_transitions_planar_seat_normal_blind_and_axial_blind",
+      "sha256": "c79bf8c6edf595a4f87b73e1fc07b283106fdebc2776097a813c6e3f692239b4",
+      "source_path": "../next378-source-0396-0397/0396-requirements.json"
+    },
+    {
+      "designation": "СПУРВ.0397",
+      "profile": "civil_educational_closed_bottom_stepped_cup_integral_eccentric_island_elliptical_blind_and_independent_flange_blind",
+      "sha256": "66ecea0b232382a1449da783048ce97919c1fa507ecc495f8c4fdd355d41cedb",
+      "source_path": "../next378-source-0396-0397/0397-requirements.json"
+    },
+    {
+      "designation": "СПУРВ.0398",
+      "profile": "civil_open_bottom_housing_two_disjoint_nonparallel_polygonal_cavities_independent_oblique_planar_ceilings_one_side_window_one_top_blind",
+      "sha256": "18300ffaf7ed7880b556373f68c25fb905a67e8ca4593df57dcd6a39aa34f4d5",
+      "source_path": "../next378-source-0398-0399/0398-requirements.json"
+    },
+    {
+      "designation": "СПУРВ.0399",
+      "profile": "civil_constant_gauge_open_annular_sector_flat_radial_leg_tangent_quarter_torus_to_cylindrical_leg_closed_cross_seam_window_independent_inner_radial_edge_notch",
+      "sha256": "d1ee517bc581a98682925863939f589221bff8ec704681d02512392ab6bff7ee",
+      "source_path": "../next378-source-0398-0399/0399-requirements.json"
+    }
+  ],
+  "basis": {
+    "closest": [
+      "0175 rotated elliptical internal groove, single circular body",
+      "0120 eccentric tangent arc disk contour",
+      "0126 noncollinear tangent circular arcs, one disk + hub",
+      "0238 varying axially face track",
+      "0306 two closed dissimilar face tracks on a disk",
+      "0292 external elliptic meridional relief, axisymmetric body",
+      "0310 truncated spherical band",
+      "0380 two opposite quadratic meridional bands",
+      "0388 single oblique translated elliptical prism",
+      "0396 shifted circular stations and oblique transitions",
+      "0395 opposing circular axial flanges, one sloping cap"
+    ],
+    "distinct": "two axially separated noncoaxial true elliptical extrusions with different major-axis phases, only upper contour clipped by true full-height planar chord. Common circular neck connects complete footprints; central through bore plus independent opposed terminal blind holes. No axisymmetric meridian, no tangent circular cam outline, no face groove, no loft transition. No kinematic conjugacy or motion law.",
+    "closest_raw": {
+      "0175": {
+        "path": "hlr-0175/requirements.json",
+        "sha256": "46405be60dfa67c8e64fdb7bc7fe9cab380b1443e5a7a4ed2b2fc1e20e0f675c"
+      },
+      "0120": {
+        "path": "hlr-0120/requirements.json",
+        "sha256": "039e5aa77fcdcfde4e225c6fa42d9a3f380a2eb79a4c47a5bd1fc53ebc6a7b7a"
+      },
+      "0126": {
+        "path": "hlr-0126/requirements.json",
+        "sha256": "b79b116ce5d9f1cc4abb09008e84b5e7cbfc6067a2899a476fd1954fb59286a4"
+      },
+      "0238": {
+        "path": "hlr-0238/requirements.json",
+        "sha256": "2ec70d30c4d82e2fa25b6043622c257500f39b26f3a1233be3dd93f462891cff"
+      },
+      "0306": {
+        "path": "hlr-0306/requirements.json",
+        "sha256": "5efc0ba632028ef02a94c3d70ee4d885949b88b030c05bef721f72c865cc7dde"
+      },
+      "0292": {
+        "path": "hlr-0292/requirements.json",
+        "sha256": "393d067035631f96769d3e43ec594f4665e9719989fabd5eee1d46fabab148e9"
+      },
+      "0310": {
+        "path": "hlr-0310/requirements.json",
+        "sha256": "320b0e6601e58a846e83a91e10ee3453845a5382cd020a20d33d38ca5b96c8a7"
+      },
+      "0380": {
+        "path": "hlr-0380/requirements.json",
+        "sha256": "5dabe89b4852bb443f55e706133e916cb4f7014057b5910a8d59e507c1b5fc87"
+      },
+      "0388": {
+        "path": "hlr-0388/requirements.json",
+        "sha256": "ebe2151d9c99bd68dc7545539b85da6eff623313dc3e25dedba6efc7178bb9c7"
+      }
+    }
+  },
+  "scope": "semantic comparison of all 358 routes and six contemporary source plans with closest actual raw geometry; not universal BRep duplicate detection"
+}

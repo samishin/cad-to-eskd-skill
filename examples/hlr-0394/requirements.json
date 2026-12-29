@@ -1,0 +1,227 @@
+{
+  "designation": "СПУРВ.0394",
+  "revision": "01",
+  "manufacturing_release_allowed": false,
+  "name": "Палец выставочный с продольной прорезью и поперечной полостью",
+  "profile": "civil_display_fastener_hex_head_integral_round_stem_distal_through_split_connects_larger_transverse_closed_root_cylinder_independent_eccentric_head_blind",
+  "status": "SOURCE_ONLY_NO_CAD_NO_PDF",
+  "authority": "Авторское учебное задание, только геометрические номиналы, некритический гражданский выставочный образец. Не копия изделия, не действующее крепление, не предназначено для нагрузки, давления, передачи момента или эксплуатации.",
+  "unknown": [
+    "материал",
+    "масса и плотность",
+    "посадки",
+    "допуски",
+    "шероховатость",
+    "термообработка",
+    "покрытие",
+    "резьба и её стандарт",
+    "рабочая функция",
+    "прочность",
+    "технология и контроль",
+    "утверждение КД"
+  ],
+  "units": "mm",
+  "geometry": {
+    "coordinate_frame": "stem axis Z; right-handed; head bottom z=0",
+    "head": {
+      "regular_hex_circumradius": 19,
+      "vertices_phase_deg": 0,
+      "z": [
+        0,
+        8
+      ]
+    },
+    "stem": {
+      "radius": 11,
+      "z": [
+        8,
+        56
+      ]
+    },
+    "slot": {
+      "x": "through entire stem",
+      "y": [
+        -3,
+        3
+      ],
+      "z": [
+        34,
+        56
+      ]
+    },
+    "relief": {
+      "axis": "X",
+      "center_yz": [
+        0,
+        34
+      ],
+      "radius": 5,
+      "x": "through entire stem"
+    },
+    "head_blind": {
+      "axis": "Z",
+      "xy": [
+        8,
+        0
+      ],
+      "radius": 3,
+      "z": [
+        0,
+        4
+      ],
+      "opens": "bottom",
+      "floor": "plane z4"
+    },
+    "thread": null
+  },
+  "independent_analytic_witness": {
+    "gross_mm3": 25749.614230437895,
+    "hex_area_mm2": 937.9055122985471,
+    "slot_volume_mm3": 2867.5872744274648,
+    "cross_cylinder_cut_mm3": 1682.0165903164382,
+    "intersection_mm3": 610.6133515743384,
+    "head_blind_mm3": 113.09733552923255,
+    "net_mm3": 21697.5263817391,
+    "integrals": "slot = L*int[-w,w] 2sqrt(R²-y²)dy; cross = int[-r,r] 4sqrt(R²-y²)sqrt(r²-y²)dy; overlap = int[-w,w] 2sqrt(R²-y²)sqrt(r²-y²)dy; at z34 the cross cavity continuous with slot; two void components total, connected prong base remains one solid.",
+    "material_void_probes": [
+      {
+        "xyz": [
+          0,
+          0,
+          33
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          0,
+          4,
+          34
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          0,
+          4,
+          40
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          0,
+          0,
+          28
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          0,
+          0,
+          55
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          0,
+          4,
+          55
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          8,
+          0,
+          2
+        ],
+        "solid": false
+      },
+      {
+        "xyz": [
+          8,
+          0,
+          5
+        ],
+        "solid": true
+      },
+      {
+        "xyz": [
+          -8,
+          0,
+          2
+        ],
+        "solid": true
+      }
+    ],
+    "critical_planes": [
+      "slot walls y±3 only where outside relief",
+      "blind floor z4",
+      "head bottom z0, head/stem transition z8, slit begins z34 (inside relief, not visible nominal edge)",
+      "distal end z56"
+    ],
+    "slot_relief_cylinder": "true cylindrical surface axis X, center at y0,z34, interrupted by actual slot opening into it"
+  },
+  "registry_distinction": {
+    "survey": "all 358 route names reviewed; closest route source inspection below",
+    "closest": [
+      "0079 cross hole without connected end split",
+      "0145 hex shaft oblique cross bore/open slot",
+      "0188 rotated square through hole and round-end slot",
+      "0178 eccentric pin independent cross bore/notch",
+      "0337 handle end slot",
+      "0335 sleeve multiple end slots"
+    ],
+    "distinct": "stem terminal split connects a larger transverse circular root void where slot begins at its axis; independent eccentric blind in solid hex head; verify topology, not merely size. No thread guessed."
+  },
+  "draw_plan": {
+    "sheet": "A2 or A1 chosen from actual layout",
+    "views": [
+      "principal along X: fork/relief true keyhole opening; hex-head outline",
+      "end bottom view: eccentric blind mouth and hex orientation",
+      "side along Y: longitudinal stem and slot edge visibility"
+    ],
+    "sections": [
+      "A–A x0 cuts real circular root and slit longitudinally",
+      "Б–Б y0 cuts real through transverse cavity length and head blind axis; distinguish actual cut vs rear",
+      "В–В z36 optional transverse prongs, separated material must be hatched independently where necessary"
+    ],
+    "nominal_dimensions": [
+      "hex circumradius or across flats derived—not both controlling; phase if needed",
+      "Ø22,8,56; head and stem lengths not redundant",
+      "slot width6; root center z34; Ø10 transverse through cylinder; slot from center to free end (derived22*)",
+      "head blind Ø6 depth4 at x8,y0"
+    ],
+    "notes": [
+      "use real diameter arrows to true cylindrical bore; slot/relief contour transition at y±3,z38 has actual analytic cylinder slope and no spurious segment",
+      "no fit/thread/roughness without source; explicitly educational; physical line/mark/glyph masks and exact normalized replay"
+    ]
+  },
+  "negative_plans": [
+    "slot y translated +1 (equal nominal width)",
+    "relief center z shifted +2",
+    "relief center y shifted +1",
+    "relief R4 instead of5",
+    "remove communication by moving relief to z25",
+    "slot stops at z53 (closed distal)",
+    "slot becomes blind along X",
+    "head blind mirror x=-8 (equal volume)",
+    "head blind depth3 or breakthrough",
+    "rotate hex phase 15deg without adjusting declared addresses",
+    "false cylinder drawn as rounded end of planar slot only",
+    "wrong A–A or Б–Б trace",
+    "arrow direction reverse/offset not 2–3mm",
+    "masked Ø10 or depth4",
+    "invent thread/fit/Ra/manufacturing release"
+  ],
+  "standard_basis": {
+    "ГОСТ 2.305-2008": "Виды, разрезы и сечения; п.6.5 только после проверки реальных меток; ранее подтвержденный root source checklist.",
+    "ГОСТ 2.303-68": "Таблица 1: разомкнутая линия 8–20мм; ранее подтвержденный root source checklist.",
+    "ГОСТ 2.307-2011": "Размеры и адресность; ранее подтвержденный root source checklist.",
+    "ГОСТ Р 2.104-2023": "Форма 1, графы 19–26, не выдумывать данные. Ранее подтвержденный root source checklist.",
+    "scope": "Новые первоисточники не проверялись в данном source-only цикле; повторно проверять применимое издание перед фактическим оформлением."
+  }
+}

@@ -1,0 +1,51 @@
+--- a/examples/hlr-0409/drawing.py
++++ b/examples/hlr-0409/drawing.py
+@@ -53,9 +53,10 @@
+  for tx,x,y in [('А-А',490,155),('Б-Б'if m!='wrong_caption'else'А-А',680,155),('В-В',310,305),('Г-Г',490,305),('Д-Д',680,305)]:s.text(x,y,tx,7)
+  s.hd(68,192,156,170,170,'⌀62'if m!='wrong_flange_d'else'⌀60')
+  s.hd(82,178,265,250,250,'⌀48')
+- s.vd(44,170,250,68,82,'40'if m!='wrong_H'else'41')
+- s.vd(210,170,186,192,192,'8')
+- s.vd(59,186,250,82,82,'32')
++ # ГОСТ 2.307-2011 4.13: source-defined Z40 and Z32; flange thickness is derived.
++ if m!='missing_overall':s.vd(44,170,250,68,82,'40'if m!='wrong_H'else'41')
++ if m in ('old_closed_chain','wrong_flange_width'):s.vd(210,170,186,192,192,'8'if m=='old_closed_chain'else'9')
++ if m!='missing_shoulder':s.vd(59,186,250,82,82,'32')
+  for fn,xy,rad,u,el,end,lab in [(D,(17,0),6,(math.sqrt(.5),-math.sqrt(.5)),(218,32),(270,32),'H: ⌀6'if m!='wrong_H_d'else'H: ⌀5'),(T,(-20,0),5,(-math.sqrt(.5),math.sqrt(.5)),(52,451),(92,451),'K: ⌀5'if m!='wrong_K_d'else'K: ⌀6')]:s.leader(plus(fn(xy),u,rad),el,end,lab)
+  s.vd(568,240,250,530,530,'5'if m!='wrong_H_depth'else'6')
+  s.vd(412,170,180,445,445,'5'if m!='wrong_K_depth'else'6')
+--- a/examples/hlr-0409/check.py
++++ b/examples/hlr-0409/check.py
+@@ -164,8 +164,12 @@
+ def check_pdf(path,s,gs):
+  with fitz.open(str(path))as doc:
+   need(len(doc)==1 and doc[0].rotation==0,'one actual A1 sheet');p=doc[0];verify_form1(p,page_format='А1',designation='СПУРВ.0409',name='Втулка учебная с пространственным четырёхугольным проходом',scale='2:1',material='',revision='01',blank_organization=True);aux=check_aux(p,'СПУРВ.0409');z=Probe(p)
+-  for q,r,t,rot in [((68,156),(192,156),'⌀62',False),((82,265),(178,265),'⌀48',False),((44,170),(44,250),'40',True),((210,170),(210,186),'8',True),((59,186),(59,250),'32',True),((568,240),(568,250),'5',True),((412,170),(412,180),'5',True)]:z.dim(q,r,t,rot)
+-  for a,b in [((68,170),(68,154)),((192,170),(192,154)),((82,250),(82,267)),((178,250),(178,267)),((68,170),(42,170)),((82,250),(42,250)),((192,170),(212,170)),((192,186),(212,186)),((82,186),(57,186)),((82,250),(57,250)),((530,240),(570,240)),((530,250),(570,250)),((445,170),(410,170)),((445,180),(410,180))]:
++  for q,r,t,rot in [((68,156),(192,156),'⌀62',False),((82,265),(178,265),'⌀48',False),((44,170),(44,250),'40',True),((59,186),(59,250),'32',True),((568,240),(568,250),'5',True),((412,170),(412,180),'5',True)]:z.dim(q,r,t,rot)
++  # Source-specific rejection of an added third flange-size annotation.
++  need(not any(z.exact((210,170),(210,186),w) for w in (.30,.60,.80)),'unsupported closed flange dimension chain 40 = 32 + 8')
++  # Reject any text in the former vertical dimension corridor, including altered value.
++  need(not any(203<((t['bbox'][0]+t['bbox'][2])/2/U)<213 and 170<((t['bbox'][1]+t['bbox'][3])/2/U)<186 and t['dir'][1]<-.99 for t in z.tr),'redundant flange dimension label')
++  for a,b in [((68,170),(68,154)),((192,170),(192,154)),((82,250),(82,267)),((178,250),(178,267)),((68,170),(42,170)),((82,250),(42,250)),((82,186),(57,186)),((82,250),(57,250)),((530,240),(570,240)),((530,250),(570,250)),((445,170),(410,170)),((445,180),(410,180))]:
+    need(z.exact(a,b,.30),'actual feature extension address')
+    for k in(.25,.5,.75):need(z.black(pos(a,(b[0]-a[0],b[1]-a[1]),k)),'actual extension raster')
+   for fn,xy,rad,u,el,end,lab in [(D,(17,0),6,(math.sqrt(.5),-math.sqrt(.5)),(218,32),(270,32),'H: ⌀6'),(T,(-20,0),5,(-math.sqrt(.5),math.sqrt(.5)),(52,451),(92,451),'K: ⌀5')]:z.leader(pos(fn(xy),u,rad),el,end,lab)
+@@ -212,7 +216,7 @@
+      if md((x,y),fd)<.26 or ai!=2 and not 0<y<40:continue
+      j=int(s.isInside(V(x,co,y)if ai==1 else V(co,x,y)if ai==0 else V(x,y,co),1e-8));cnt[j]+=1;ink[j]+=z.black((xx,yy),0)
+    ratio=[ink[j]/max(1,cnt[j])for j in(0,1)];need(cnt[1]>20 and ratio[1]>.95 and ratio[0]<.16,('actual material hatch',co,cnt,ratio));h.append({'sample_counts':cnt,'ratios':ratio,'rear_only':len(rear)})
+-  return {'true_HLR_segments':counts,'actual_contour_ink':dense,'actual_rear_and_hatch':h,'actual_mappings_2_to_1':9,'actual_cut_arrows':10,'actual_sight_arrows':1,'actual_cut_open_stroke_mm':8,'actual_cut_outer_offset_mm':2.5,'actual_centerline_segments':axis_strokes,'actual_extension_segments':14,'actual_extension_raster_samples':42,'selected_glyph_1200dpi':z.checked,'aux':aux}
++  return {'true_HLR_segments':counts,'actual_contour_ink':dense,'actual_rear_and_hatch':h,'actual_mappings_2_to_1':9,'actual_cut_arrows':10,'actual_sight_arrows':1,'actual_cut_open_stroke_mm':8,'actual_cut_outer_offset_mm':2.5,'actual_centerline_segments':axis_strokes,'actual_extension_segments':12,'actual_extension_raster_samples':36,'closed_chain_4_13':'Z40 and Z32 controlling, flange thickness derived; separate bore Z8 table preserved','selected_glyph_1200dpi':z.checked,'aux':aux}
+ def main():
+  step=ROOT/'SPURV-0409.step';pdf=ROOT/'SPURV-0409.pdf';s,g,m=check_model(step);p=check_pdf(pdf,s,g);glyph=review_layer_pair(pdf,pdf);need(not glyph['overlap_cases'],'actual glyph overlap');print('LIGHT PASS',m['actual_BRep_section_areas_mm2'],p,glyph,flush=True)
+  if '--light'in sys.argv:return
+@@ -233,7 +237,7 @@
+     for w in probes:need(bool(q.isInside(V(*w['xyz']),1e-8))==w['mutated'],('actual source addressed equal-volume mutant',mode,w))
+     same[mode]={'delta_mm3':delta,'actual_changed_address_probes':len(probes)}
+    reject('STEP.'+mode,lambda:check_model(f))
+-  for mode in ('wrong_flange_d','wrong_H','wrong_H_d','wrong_K_d','wrong_H_depth','wrong_K_depth','wrong_corner','wrong_note','wrong_caption','wrong_station','reverse_А','reverse_Б','reverse_В','reverse_Г','reverse_Д','bad_offset','short_stroke','solid_axis','fake_common_axis','wrong_scale_E','missing_rear_E','missing_hatch_A'):
++  for mode in ('wrong_flange_d','wrong_H','wrong_H_d','wrong_K_d','wrong_H_depth','wrong_K_depth','wrong_corner','wrong_note','wrong_caption','wrong_station','reverse_А','reverse_Б','reverse_В','reverse_Г','reverse_Д','bad_offset','short_stroke','solid_axis','fake_common_axis','wrong_scale_E','missing_rear_E','missing_hatch_A','old_closed_chain','missing_overall','missing_shoulder','wrong_flange_width'):
+    f=td/'bad.pdf';render(step,f,mode);reject('PDF.'+mode,lambda:check_pdf(f,s,g))
+   for name,bb in [('masked_field26',(22,6,88,18)),('masked_contour',(81,240,83,247)),('masked_cut',(53,373,57,377)),('masked_dimension',(43,225,45,238)),('masked_axis',(129,220,131,230)),('masked_table',(290,37,295,39)),('masked_passage_boundary',(501.4,237,502.6,239))]:
+    f=td/'bad.pdf'

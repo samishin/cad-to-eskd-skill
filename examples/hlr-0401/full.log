@@ -1,0 +1,39 @@
+LIGHT {'actual_adaptive_volume_mm3': 30451.53366241711, 'actual_true_cylinders': [{'radius': 12, 'center': [0, 0], 'z': [9, 27], 'area': 1357.16802635088}, {'radius': 4, 'center': [0, 0], 'z': [0, 38], 'area': 955.04416669136}, {'radius': 2.5, 'center': [-16.155696691002717, -2.7882820065593616], 'z': [0, 3], 'area': 47.123889803850005}, {'radius': 2, 'center': [15.468128620045885, -10.030070108914645], 'z': [34, 38], 'area': 50.26548245744}], 'actual_elliptical_extrusions': [{'center': [-3, 2], 'semiaxes': [24, 18], 'angle': 20, 'actual_surface': 'EXTRUSION of Geom_Ellipse', 'z': [0, 9]}, {'center': [4, -2], 'semiaxes': [22, 17], 'angle': -35, 'actual_surface': 'EXTRUSION of Geom_Ellipse', 'z': [27, 38]}], 'actual_faces': 13, 'actual_probes': 1995, 'void_components': 3, 'actual_separate_void_volumes': [1910.0883333825946, 58.904862254808634, 50.26548245743673], 'actual_integral_interface_areas_mm2': [402.1238596594919, 402.1238596594991], 'actual_material_sections': {'A': {'loop_areas_mm2': [462.2124948706838, 488.70268586302484], 'independent_exact_area': 950.9151807337198, 'nested_void_loops': 0}, 'B': {'loop_areas_mm2': [427.8840310144657, 465.9487343766631], 'independent_exact_area': 893.8327653911865, 'nested_void_loops': 0}, 'G': {'loop_areas_mm2': [19.614259971141994, 50.24465274598274, 1357.138187191405], 'independent_exact_area': 1287.2675898084176, 'nested_void_loops': 2}, 'C': {'loop_areas_mm2': [12.545548671072865, 50.24465274598274, 1101.187431273905], 'independent_exact_area': 1038.3746846764463, 'nested_void_loops': 2}}, 'actual_rear_visibility_probes': 622, 'actual_clip_chord_length_mm': 21.581098249461093, 'actual_blind_floor_z': [3, 34]} {'contours': 6757, 'raster': 12093, 'cut_marks': 8, 'cut_stroke_mm': 8, 'cut_offset_mm': 2.5, 'hatch_groups': 4, 'actual_ellipse_projection': [{'view': 'T', 'actual_elliptic_rows': 3, 'max_normalized_midpoint_error': 3.457242685855899e-05}, {'view': 'D', 'actual_elliptic_rows': 3, 'max_normalized_midpoint_error': 3.0785673565958405e-05}, {'view': 'G', 'actual_elliptic_rows': 1, 'max_normalized_midpoint_error': 3.99361844689583e-05}, {'view': 'C', 'actual_elliptic_rows': 1, 'max_normalized_midpoint_error': 3.944423994961532e-05}], 'actual_min_leader_cut_role_clearance_mm': 4.47331319685293, 'actual_dimension_field_axis_clear': True}
+REPLAY PASS
+REJECT lower_phase 
+REJECT upper_phase 
+REJECT lower_shift 
+REJECT upper_rotate 
+REJECT clip_mirror 
+REJECT clip_change 
+REJECT lower_circle 
+REJECT axes_swap 
+REJECT upper_blind_mirror 
+REJECT lower_blind_mirror 
+REJECT main_shift 
+REJECT main_stop 
+REJECT upper_through 
+REJECT lower_depth 
+REJECT upper_depth 
+REJECT no_main 
+REJECT no_lower 
+REJECT no_upper 
+REJECT wrong_B ('actual CAD contour', (694.899829513448, 131.0), (694.9014019458521, 131.0))
+REJECT wrong_bottom ('actual CAD contour', (388.22957893229346, 324.17660191311387), (388.1462997161663, 324.56665439405
+REJECT missing_hatch actual hatch clips
+REJECT short_cut cut stroke length8 and outer offset2.5
+REJECT reverse_A 
+REJECT false_clip 
+REJECT false_circle unsupported new circle curve
+REJECT wrong_address ('address label', '-35°', 185.0, 467)
+REJECT wrong_clip ('addressed note', 'Верхняя плоскость: U=17; сохранять U<=17.')
+REJECT wrong_depth ('vertical dimension', '3')
+REJECT missing_axes 
+REJECT old_axis centerline intersects dimension number field
+REJECT old_leader ('address label', '⌀4', 225.0, 340.5)
+REJECT authority_designation 
+REJECT authority_revision 
+REJECT authority_manufacturing_release_allowed 
+REJECT covered_actual_glyph actual selected glyph masked
+REJECT physical_actual_glyph_collision actual glyph overlap
+PASS 36

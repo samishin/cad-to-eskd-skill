@@ -56,8 +56,11 @@ def draw(path,geometry,req,mutation="",alternate=None):
  notch=[point(-2.5,math.sqrt(18**2-2.5**2)),point(-2.5,24),point(2.5,24),point(2.5,math.sqrt(18**2-2.5**2))]
  if mutation!="no_key":
   for p,q in zip(notch,notch[1:]):s.line(p,q,.55)
- width_dim(s,167,177,73,86,"5")
- chain(s,(172,43),(172,67));chain(s,(172,75),(172,222))
+ width_dim(s,167,177,78,86,"5")
+ chain(s,(172,43),(172,67))
+ # Local blank region: preserve the original lower axis dash origin/phase.
+ s.c.saveState();s.c.clipPath(s.path([(171,83.6),(173,83.6),(173,223),(171,223)]),stroke=0,fill=0)
+ chain(s,(172,75),(172,222));s.c.restoreState()
  chain(s,(83,134),(261,134))
  for a,b in (alternate if mutation=="rotate_holes" else geometry)["holes"]:
   u,v=point(a,b);circle(u,v,4,.48);circle(u,v,6,.26)
@@ -87,7 +90,7 @@ def draw(path,geometry,req,mutation="",alternate=None):
     if p<=k<t or t<=k<p:
      f=(k-p)/(t-p);q.append((a+f*(c-a),b+f*(d-b)))
    q.sort()
-   for i in range(0,len(q)-1,2):s.line(q[i],q[i+1],.17)
+   for i in range(0,len(q)-1,2):s.line(q[i],q[i+1],.20)
   s.poly(pp,.55)
  chain(s,(300,257),(300,267));chain(s,(300,274),(300,333))
  s.text(300,248,"А–А (5:1)",7.6)
@@ -151,8 +154,23 @@ def audit(path,geometry,req,linked=True):
    r=fitz.Rect((x-1)*U,(y-4.5)*U,(583 if x>200 else 400)*U,(y+2)*U)
    if " ".join(p.get_textbox(r).split())!=t:raise ValueError("RING_PDF_NOTE")
   verify_form1(p,page_format="А2",designation=req["designation"],name=req["name"],scale="2:1",material="Не задан")
+  # Exact selected key width address and gap: a broad text box can extract an
+  # overlapping old numeral. Require the actual new baseline, line and arrows.
+  tx=[q for q in p.get_texttrace() if ''.join(chr(c[0]) for c in q['chars'])=="5" and
+      near(((q['bbox'][0]+q['bbox'][2])/2/U,q['chars'][0][2][1]/U),(172,76.4))]
+  if len(tx)!=1 or not all(vector(a,b,.24) for a,b in
+      (((167,86),(167,76)),((177,86),(177,76)),((167,78),(177,78)))) or not (
+      filled_triangle((167,78),(-1,0)) and filled_triangle((177,78),(1,0))):
+   raise ValueError("RING_PDF_DIMENSION_CLEAR_ADDRESS")
+  ext=p.get_drawings(extended=True)
+  ci=[i for i,q in enumerate(ext) if q['type']=='clip' and near(tuple(v/U for v in q['scissor']),(171,83.6,173,223))]
+  if len(ci)!=1 or ci[0]+1>=len(ext):
+   raise ValueError("RING_PDF_DIMENSION_CLEAR_AXIS")
+  clip,axis=ext[ci[0]:ci[0]+2]
+  if axis.get('level')!=clip['level']+1 or not has(axis,(172,75),(172,222)) or abs(axis['width']/U-.20)>.001 or axis['dashes']!='[ 14.17323 3.685039 2.834646 3.685039 ] 0':
+   raise ValueError("RING_PDF_DIMENSION_CLEAR_AXIS")
   # Test numerals in their geometric neighbourhood, not a document-wide search.
-  for x,y,t,l,r in ((172,71.4,"5",4,4),(300,271.4,"⌀42",9,9),
+  for x,y,t,l,r in ((172,76.4,"5",4,4),(300,271.4,"⌀42",9,9),
                     (300,341.4,"⌀36",9,9),(300,350.4,"⌀84",9,9)):
    if not label(x,y,t,l,r):raise ValueError("RING_PDF_DIMENSION")
  return dict(pdf_sha256=sha256(path.read_bytes()).hexdigest(),

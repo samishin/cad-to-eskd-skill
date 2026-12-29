@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "designation": "СПУРВ.0412",
+  "revision": "01",
+  "name": "Штифт учебный с двумя разнонаклонными участками головки",
+  "profile": "civil_display_smooth_headed_pin_two_disjoint_opposed_peripheral_oblique_planar_reliefs_orthogonal_slopes_independent_obround_blind_and_annular_stem_groove",
+  "units": "mm",
+  "manufacturing_release_allowed": false,
+  "counts_toward_target": false,
+  "authority": {
+    "type": "authorial_synthetic_civil_geometry_only",
+    "status": "authorial_educational_geometry_only",
+    "scope": "Авторская учебная нерабочая геометрия, гражданский выставочный образец. Без функционального назначения."
+  },
+  "unknown_fields": {
+    "material": null,
+    "mass": null,
+    "tolerances": null,
+    "roughness": null,
+    "datum_system": null,
+    "coating": null,
+    "technology": null,
+    "inspection": null,
+    "operating_properties": null,
+    "functional_fit": null,
+    "edge_finish": null,
+    "load": null,
+    "strength": null,
+    "process": null,
+    "joining_method": null,
+    "thread": null,
+    "heat_treatment": null
+  },
+  "geometry": {
+    "axis": "Z, positive X and Y as depicted in end view; origin lower stem plane, no operation/fastening claim",
+    "stem": {
+      "radius": 6,
+      "z": [
+        0,
+        24
+      ]
+    },
+    "head": {
+      "radius": 14,
+      "z": [
+        24,
+        34
+      ]
+    },
+    "head_relief_A": {
+      "xy_domain": "disk(x²+y²<196) ∩ x>6",
+      "lower_plane": "z=30+0.2*(x-6)",
+      "upper_z": 34,
+      "scope": "open to upper face and peripheral edge; vertical step at x=6"
+    },
+    "head_relief_B": {
+      "xy_domain": "disk(x²+y²<196) ∩ x<-6",
+      "lower_plane": "z=31-0.1*y",
+      "upper_z": 34,
+      "scope": "independent on opposite x side; slope direction perpendicular to A; vertical step at x=-6"
+    },
+    "capsule_blind_C": {
+      "centerline_xy": [
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "radius": 2,
+      "end_floor_open_z": [
+        29,
+        34
+      ],
+      "scope": "true obround (2 circular semicircles and parallel straight sides), flat floor z29 independent of both external reliefs"
+    },
+    "stem_closed_annular_groove": {
+      "z": [
+        10,
+        13
+      ],
+      "root_radius": 5,
+      "nominal_outer_radius": 6
+    },
+    "explicit_nominal_only": true
+  },
+  "views": {
+    "main": "XZ from −Y shows stem annular groove and two step relief heights",
+    "top": "XY shows two sector limits and capsule with actual source phase",
+    "side": "left view according actual orthogonal projection or explicit sight role",
+    "А-А": "y=0 full axial cut through A inclined face and C lower region; B intersects transversely",
+    "Б-Б": "x=−10 full cut parallel YZ through B true incline, not merely side view",
+    "В-В": "x=0 full axial cut through obround capsule true length/floor; show depth 5 and source centers",
+    "detail": "if source dimension labels require enlarged distinct detail, physically measure actual source scale and contour locator"
+  },
+  "independent_negative_plan": [
+    "mirror both reliefs across x center same volume",
+    "reverse A slope about cap centroid same volume",
+    "replace A sloping plane with horizontal mean plane same volume",
+    "mirror B slope direction same volume",
+    "mirror obround centerline Y same volume",
+    "shift stem annular groove axially same volume",
+    "swap radius/width of capsule",
+    "replace capsule ends with faceted or elliptical geometry",
+    "change capsule floor or make through",
+    "missing capsule",
+    "wrong relief cap boundary",
+    "change relief slope or convert to horizontal with wrong height",
+    "one relief omitted",
+    "groove circumferential partial instead of full",
+    "wrong groove root diameter",
+    "wrong section address or missing rear",
+    "dimension data or slope sign wrong",
+    "white mask on real arrow/glyph",
+    "invent thread/material/Ra"
+  ]
+}
