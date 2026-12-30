@@ -2,3 +2,23 @@ __pycache__/
 *.py[cod]
 .venv/
 .pytest_cache/
+
+# Локальные секреты и рабочие данные. Не защищает ранее отслеживаемые файлы.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+/private/
+/local-data/
+/customer-data/
+/production-data/
+/datasets-private/
+/model-weights/
+/local-output/
+/demo-flange/
